@@ -1,10 +1,31 @@
 # NBA Pipeline Status — Hoop Heroes
 
 ## Current Status
-**Last Run:** 2026-11-28
+**Last Run:** 2026-11-29
 **Steps Completed:** All pipeline steps (1-14); WordPress publish blocked by proxy policy; git push via git remote
 
 ## Pipeline Run Log
+
+### 2026-11-29 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 38 claims, HIGH: 72; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 8 tweets, 5 FB posts, 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (28 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: NBA Cup QF bracket preview — Celtics-Pistons, 76ers-Hawks, Spurs-Mavericks, Grizzlies-Blazers; Dec 4-5 Prime Video; Final Dec 11 Indianapolis (Jake Torres)
+2. T1 NEW: Bucks 119, Thunder 111 — Kel'el Ware career-high 30/13; SGA 34; short-handed matchup (Marcus Cole)
+3. T1 NEW: Nets 118, Hornets 116 — Randle 28/Porter 23; Coby White 37-pt near-comeback from 27 down (Damon Pierce)
+4. T2 NEW: Bulls 108, Pacers 107 — Buzelis clutch finger-roll with 55.1s left; Chicago's 3rd straight win (Jake Torres)
+5. T2 NEW: Rockets 131, 76ers 93 — Sengun 21, Thompson 20; short-handed Philly dismantled (Marcus Cole)
+
+---
 
 ### 2026-11-28 ✅ (Automated)
 - Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)

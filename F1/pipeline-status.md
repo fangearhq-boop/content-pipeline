@@ -1,5 +1,32 @@
 # F1 Fanrecap — Pipeline Status
 
+## Last Run: 2026-11-29
+
+**Status:** COMPLETE (with known proxy limitations)
+
+---
+
+### 2026-11-29 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 20 claims, HIGH: 32; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 7 tweets, 5 FB posts, 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (27 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 FOLLOW UP: Qatar GP qualifying — Russell pole (1:21.695); Mercedes front-row lockout; Antonelli P2; Verstappen P6; Hamilton P9 (Ryan Calloway)
+2. T1 FOLLOW UP: Qatar GP race day preview — mandatory 2-stop; championship battles P2/P3/P4; race 3pm ET (Marcus Cole)
+3. T2 FOLLOW UP: Hamilton (261 pts) vs Russell (262 pts) — 1-point P3/P4 championship fight, 2 races to go (Elena Voss)
+4. T2 FOLLOW UP: Verstappen defending P2 (279 pts) with 17-point lead over Russell; starts P6 (Ryan Calloway)
+5. T3 FOLLOW UP: Q1 eliminations — Perez, Sainz, Alonso, Stroll, Bottas, Albon (Marcus Cole)
+
+---
+
 ## Last Run: 2026-11-28
 
 **Status:** COMPLETE (with known proxy limitations)

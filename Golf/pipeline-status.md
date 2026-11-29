@@ -1,5 +1,32 @@
 # Golf Fanrecap — Pipeline Status
 
+## Last Run: 2026-11-29
+
+**Status:** COMPLETE (with known proxy limitations)
+**Niche:** Golf Fanrecap
+
+---
+
+### 2026-11-29 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 28 claims, HIGH: 45; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 7 tweets, 5 FB posts, 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (27 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 FOLLOW UP: Von Dellingshausen wins Australian PGA — first German champion, -16 (272), 2 shots over Barron/Aphibarnrat/Højgaard; thunderstorm drama in final round (Ryan Calloway)
+2. T1 FOLLOW UP: Australian Open preview — Kingston Heath Dec 3-6, McIlroy headlines; Scott/Smith/Min Woo Lee/Neergaard-Petersen in field (Jake Torres)
+3. T2 FOLLOW UP: Adam Scott T5 at -13, final-round 68; heads to Australian Open at Kingston Heath (Marcus Cole)
+4. T2 FOLLOW UP: Haydn Barron T2 — 64-75-66-69, remarkable comeback from R2 stumble, biggest career result (Ryan Calloway)
+5. T3 FOLLOW UP: Cameron Smith's Australian summer continues — The Lakes to Kingston Heath (Jake Torres)
+
+---
+
 ## Last Run: 2026-11-28
 
 **Status:** COMPLETE (with known proxy limitations)

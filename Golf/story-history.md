@@ -2,6 +2,45 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-11-29
+
+### STORY 1: Von Dellingshausen Wins Australian PGA — First German Champion
+- **Tier:** 1
+- **Category:** BMW Australian PGA Championship / Nicolai Von Dellingshausen / The Lakes Sydney / Haydn Barron / Kiradech Aphibarnrat / Nicolai Højgaard / DP World Tour
+- **Key facts:** Von Dellingshausen wins at -16 (272), rounds 67-64-69-72; wins by 2 shots over Barron/Aphibarnrat/Højgaard (-14); first German to win Australian PGA; second DP World Tour title (also won Austrian Alpine Open Jun 2025); prize: 2yr DP World Tour exemption + 2027 US PGA Championship invitation; severe thunderstorm delayed final round
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Australian Open Preview — McIlroy Headlines Kingston Heath
+- **Tier:** 1
+- **Category:** Australian Open / Rory McIlroy / Kingston Heath Melbourne / Cameron Smith / Adam Scott / Min Woo Lee / Rasmus Neergaard-Petersen / DP World Tour
+- **Key facts:** Crown Australian Open Dec 3-6 at Kingston Heath; McIlroy headlines (committed 2025 and 2026); McIlroy won Masters 2026; defending champ Neergaard-Petersen returns; Scott/Smith/Min Woo Lee also in field; Kingston Heath is Sandbelt course; record ticket sales
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: Adam Scott T5 at Australian PGA
+- **Tier:** 2
+- **Category:** Adam Scott / BMW Australian PGA Championship / The Lakes Sydney / Australian Open / Kingston Heath
+- **Key facts:** Scott finishes T5 at -13 (272); final-round 68; former world No. 1, 2013 Masters champion; age 46; heads to Australian Open at Kingston Heath next week
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Haydn Barron T2 — Remarkable Week at Australian PGA
+- **Tier:** 2
+- **Category:** Haydn Barron / BMW Australian PGA Championship / The Lakes Sydney / DP World Tour / Australasian golf
+- **Key facts:** Barron T2 at -14 (274), rounds 64-75-66-69; opened with 64 (low round of R1 to take solo lead); R2 75 knocked him back; came back with 66 and 69; biggest career result; DP World Tour professional; Australasian Rookie of Year 2022-23; has Webex Players Series title
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Cameron Smith's Australian Summer Continues
+- **Tier:** 3
+- **Category:** Cameron Smith / LIV Golf / Australian Open / Kingston Heath / DP World Tour / Australian golf
+- **Key facts:** Smith competed at The Lakes (Australian PGA) and heads to Kingston Heath for Australian Open Dec 3-6; LIV Golf's highest-profile Aussie; 2022 British Open champion; building ranking points via Australasian/DP World Tour circuit; Kingston Heath suits all-around game
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+---
+
 ## 2026-11-28
 
 ### STORY 1: Australian PGA R3 — Von Dellingshausen at 16-Under, Leads by Three
