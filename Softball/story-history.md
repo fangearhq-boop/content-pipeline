@@ -5270,3 +5270,60 @@ _This file tracks every story covered, the angle used, content produced, and fol
   - Dec 1 portal Day 1 activity roundup
   - Dec 4 Signing Day results
   - Dec 15 portal close recap
+
+---
+
+## Pipeline Run: 2026-11-29
+
+### Story 1: LSU's Portal Exodus — 9 Out, 0 In, Torina Safe Through 2028
+- **Date:** 2026-11-29
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** 9 players entered transfer portal post-2026 season, most in program history (Tiger Rag, LSU Reveille). 40-19 record, lost Super Regional, missed WCWS. Heavener (2.81 ERA, 128K, 2yr elig) among departures. AD Ausberry backed Torina publicly; contract through 2028. Dec 1 portal opening is LSU's first chance to respond.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 1 portal entries from LSU
+  - Incoming transfer commitments
+  - Program stability assessment after Dec window
+
+### Story 2: Saylor Davis Confirmed — She WILL Enter Portal Tuesday
+- **Date:** 2026-11-29
+- **Tier:** 1
+- **Classification:** FOLLOW UP (upgraded from "expected" to SI-confirmed announcement on X)
+- **Angle:** SI report confirms Davis announced on X she will enter portal Dec 1. 3 years eligibility. OSU first time missing Oklahoma City since 2018 (Gajewski "major reset"). Arizona most urgent buyer (lost Torres D1Softball POY to TTU). Ole Miss, Auburn, Texas A&M competing. Dec 8-12 dead period creates effective 7-day window.
+- **Content Produced:** Article (article-02, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement
+  - Arizona portal acquisition
+  - Other Day 1 portal entrants Dec 1
+
+### Story 3: Final Silent Hours — Blackout Ends at Midnight; Phones Ring Monday
+- **Date:** 2026-11-29
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Blackout Day 1 Nov 25, Day 2 Nov 26, Day 3 Nov 27, Day 4 Nov 28 — Day 5 finale)
+- **Angle:** Final day of 5-day Thanksgiving blackout. Contact resumes Monday Nov 30. Portal opens Dec 1. Sprint to signing period and portal begins.
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Nov 30 contact resumes — first calls after blackout
+  - Dec 1 portal Day 1 activity
+
+### Story 4: Tennessee's Pitching Depth Puzzle — Mardjetko Steps Up After Pickens
+- **Date:** 2026-11-29
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Karlyn Pickens used eligibility — gone for 2027. Sage Mardjetko (16-3, 1.26 ERA) now ace. Portal exits: Dodge (infielder), Morgan (OF), Plumlee (pitcher → Alabama). First portal add: Karley Shelton (SC, .345/7HR). Tennessee did not reach championship series in 2026.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Tennessee portal pitching addition
+  - Dec 1 portal entries from Vol roster
+
+### Story 5: 2027 Class Snapshot — What Nov. 11 Delivered and What's Still Open
+- **Date:** 2026-11-29
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** NSD Nov 11 recap: OU No. 1 (Williams/Hilliard/Reynolds), Florida No. 2 (6 signees), TTU 4 signees (Gentry No. 11 SA). NLI replaced by "written offer of athletics aid" (Oct 2024). Vivian Knott (No. 7 overall) still uncommitted. December portal can reshape classes.
+- **Content Produced:** Article (article-05, Sarah Mitchell), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Knott commitment
+  - December portal moves reshaping class rankings
+  - Final class rankings mid-January
