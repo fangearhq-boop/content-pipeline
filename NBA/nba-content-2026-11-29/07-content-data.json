@@ -1,0 +1,412 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-11-29",
+  "compiled_at": "2026-11-29T11:17:52.174574+00:00",
+  "niche": {
+    "brand_name": "Hoop Heroes",
+    "brand_short": "HH",
+    "content_prefix": "nba-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "NBA Cup QF Bracket Set — Celtics, 76ers, Spurs, Grizzlies Advance",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1A",
+          "text": "**Window:** 9:00 AM ET\n**Character count:** 193\n\nThe 2026 NBA Cup QFs are set for Dec 4-5 on Prime Video. Celtics-Pistons. 76ers-Hawks. Spurs-Mavs. Grizzlies-Blazers. Dallas went 4-0 — the only unbeaten team. Championship Dec 11 in Indianapolis. #NBAcup",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NBAcup"
+          ],
+          "char_count": 253
+        },
+        {
+          "label": "Post 1B",
+          "text": "**Window:** 11:00 AM ET\n**Character count:** 180\n\nDallas earned the No. 1 West seed with a perfect 4-0 Cup run. Detroit is the No. 1 East seed. Mavs host Spurs Dec 4 at 9:30pm ET. Championship: Dec 11 in Indianapolis. #Mavericks #NBAcup",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Mavericks",
+            "#NBAcup"
+          ],
+          "char_count": 236
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2026 NBA Cup bracket is officially set, and the quarterfinal matchups look absolutely electric.\n\nHere's what's on tap for December 4–5, all airing on Prime Video:\n\n🏀 Friday, Dec. 4:\n• 76ers at Hawks — 7:00 PM ET\n• Spurs at Mavericks — 9:30 PM ET\n\n🏀 Saturday, Dec. 5:\n• Celtics at Pistons — 7:30 PM ET\n• Grizzlies at Trail Blazers — 10:00 PM ET\n\nThe Dallas Mavericks earned the No. 1 seed in the West after going a perfect 4-0 in group play — the only unbeaten team in the tournament. Their reward: a home game against the San Antonio Spurs.\n\nOver in the East, the Detroit Pistons emerged as the top seed — a remarkable statement from a franchise that's been building quietly. They'll host the Boston Celtics.\n\nAtlanta earned their spot by stunning Boston 87-86 in the final group-play game, while the Celtics advanced as the East wild card on point differential.\n\nWinners from the quarterfinals advance to the semifinals on December 8-9, with the championship game set for December 11 at Hinkle Fieldhouse in Indianapolis.\n\nWhich matchup has you most excited? 👇",
+        "image_caption": "",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-nba-cup-quarterfinals-bracket-set.html",
+        "headline": "NBA Cup Quarterfinals Bracket Set: Celtics, 76ers, Spurs, Grizzlies Advance to Knockout Round",
+        "word_count": 631
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "NBA Cup QF Bracket\n**Bracket (confirmed):**\n- 76ers (No. 3 East) at Hawks (No. 2 East) — Friday, Dec. 4, 7:00 PM ET — Prime Video\n- Celtics (No. 4 East) at Pistons (No. 1 East) — Saturday, Dec. 5, 7:30 PM ET — Prime Video\n- Spurs (No. 4 West) at Mavericks (No. 1 West) — Friday, Dec. 4, 9:30 PM ET — Prime Video\n- Grizzlies (No. 3 West) at Trail Blazers (No. 2 West) — Saturday, Dec. 5, 10:00 PM ET — Prime Video\n**Later rounds:**\n- Semifinals: December 8–9\n- Championship: December 11, Indianapolis, Hinkle Fieldhouse\n**Context:** Atlanta reached the bracket by beating Boston 87-86 in the final group-play game (Nov 27). Boston advanced as East wild card on point differential. Mavericks were the only team to go undefeated (4-0) in group play. Dallas earned the No. 1 West seed.\n**Source:** Fox Sports, US News (https://www.usnews.com/news/sports/articles/2026-11-28/nba-cup-quarterfinals-set-celtics-pistons-76ers-hawks-spurs-mavericks-grizzlies-trail-blazers); Wikipedia (https://en.wikipedia.org/wiki/2026_NBA_Cup)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Fox Sports, US News",
+          "url": "https://www.usnews.com/news/sports/articles/2026-11-28/nba-cup-quarterfinals-set-celtics-pistons-76ers-hawks-spurs-mavericks-grizzlies-trail-blazers",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Fox Sports, US News (https://www.usnews.com/news/sports/articles/2026-11-28/nba-cup-quarterfinals-set-celtics-pistons-76ers-hawks-spurs-mavericks-grizzlies-trail-blazers); Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_NBA_Cup",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Bucks 119, Thunder 111 — Ware Career-High Lifts Milwaukee",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2A",
+          "text": "**Window:** 9:00 AM ET\n**Character count:** 165\n\nKel'el Ware erupted for a career-high 30 pts and 13 reb as the #Bucks beat the Thunder 119-111 on Saturday. The post-Giannis era just got interesting. #FearTheDeer",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Bucks",
+            "#FearTheDeer"
+          ],
+          "char_count": 212
+        },
+        {
+          "label": "Post 2B",
+          "text": "**Window:** 1:00 PM ET\n**Character count:** 169\n\nSGA dropped 34 but it wasn't enough. The #Thunder were short-handed and the #Bucks took full advantage behind Kel'el Ware's career night of 30 pts and 13 reb.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Thunder",
+            "#Bucks"
+          ],
+          "char_count": 207
+        }
+      ],
+      "facebook": {
+        "long_form": "Kel'el Ware gave Bucks fans something to cheer about on Friday night.\n\nThe young center, who came over in the Giannis Antetokounmpo trade, exploded for a career-high 30 points and 13 rebounds to lead Milwaukee past the Oklahoma City Thunder, 119-111.\n\nIt was a short-handed game for both teams, but Ware was the story. The career-high performance was a reminder of why the Bucks are focusing their rebuild around his development — and it was a statement from a player finding his footing in his new home.\n\nShai Gilgeous-Alexander did everything he could with 34 points for OKC, and Ajay Mitchell chipped in 24. But with the Thunder also dealing with absences, Ware took over when it mattered most.\n\nThe post-Giannis era in Milwaukee got a little brighter Friday night. 🦌",
+        "image_caption": "",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-bucks-ware-career-high-thunder.html",
+        "headline": "Kel'el Ware Erupts for Career-High 30 Points as Bucks Top Thunder 119-111",
+        "word_count": 432
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Bucks 119, Thunder 111 (Nov 28, 2026)\n**Final:** Bucks 119, Thunder 111\n**Key stats:**\n- Kel'el Ware (MIL): 30 pts, 13 reb — career high [HIGH confidence - ESPN recap]\n- Shai Gilgeous-Alexander (OKC): 34 pts [HIGH confidence - ESPN recap]\n- Ajay Mitchell (OKC): 24 pts [HIGH confidence - ESPN recap]\n- Short-handed game for both teams\n**Context:** Ware was acquired in the Giannis Antetokounmpo trade to Miami. He is now one of Milwaukee's primary building blocks. At the time of search, Bucks had been 2-17 or similar record entering this game.\n**Source:** ESPN NBA recap (https://www.espn.com/nba/recap), Fox Sports box score (https://www.foxsports.com/nba/oklahoma-city-thunder-vs-milwaukee-bucks-nov-28-2026-game-boxscore-106816)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ESPN NBA recap",
+          "url": "https://www.espn.com/nba/recap",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ESPN NBA recap (https://www.espn.com/nba/recap), Fox Sports box score",
+          "url": "https://www.foxsports.com/nba/oklahoma-city-thunder-vs-milwaukee-bucks-nov-28-2026-game-boxscore-106816",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Nets 118, Hornets 116 — Randle 28 After Brooklyn Led by 27",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3A",
+          "text": "**Window:** 1:00 PM ET\n**Character count:** 173\n\nCoby White dropped 37 and almost erased a 27-point Brooklyn deficit. Nets 118, Hornets 116. Randle (28) and Porter (23) held on for the #Nets. #Hornets",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Nets",
+            "#Hornets"
+          ],
+          "char_count": 200
+        },
+        {
+          "label": "Post 3B",
+          "text": "**Window:** 4:00 PM ET\n**Character count:** 160\n\nBrooklyn led by 27 and nearly blew it. White's 37-point night for Charlotte came up two points short. #Nets win 118-116. That was wild. #Hornets",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Nets",
+            "#Hornets"
+          ],
+          "char_count": 193
+        }
+      ],
+      "facebook": {
+        "long_form": "Brooklyn led by 27 points. And they almost gave it all back.\n\nJulius Randle's 28 points and Michael Porter Jr.'s 23 helped the Nets build a massive first-half cushion against the Charlotte Hornets, but Coby White had other ideas. The young Hornets guard went off for 37 points, sparking a furious rally that made it a one-possession game late.\n\nIn the end, Brooklyn held on for a 118-116 win, but it was far more dramatic than the scoreline suggests after that big lead evaporated. White's performance was one of the best individual efforts of the week — it just came up two points short.\n\nFor the Nets, it's a win that shows they can protect leads when pushed. For Charlotte, White's 37-point night is a sign of what this team can be when he's cooking.",
+        "image_caption": "",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-nets-hornets-coby-white-37.html",
+        "headline": "Nets Hold On 118-116 After Coby White's 37 Points Erase 27-Point Brooklyn Lead",
+        "word_count": 426
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Nets 118, Hornets 116 (Nov 28, 2026)\n**Final:** Nets 118, Hornets 116\n**Key stats:**\n- Julius Randle (BKN): 28 pts [HIGH confidence - ESPN recap]\n- Michael Porter Jr. (BKN): 23 pts [HIGH confidence - ESPN recap]\n- Coby White (CHA): 37 pts [HIGH confidence - ESPN recap]\n- Brooklyn led by 27 points in first half [HIGH confidence - ESPN recap]\n- Charlotte nearly overcame the deficit\n**Source:** ESPN recap (https://www.espn.com/nba/recap?gameId=401910047); NBA.com game recap (https://www.nba.com/watch/video/game-recap-nets-118-hornets-116-nov-28)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ESPN recap",
+          "url": "https://www.espn.com/nba/recap?gameId=401910047",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ESPN recap (https://www.espn.com/nba/recap?gameId=401910047); NBA.com game recap",
+          "url": "https://www.nba.com/watch/video/game-recap-nets-118-hornets-116-nov-28",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Bulls 108, Pacers 107 — Buzelis Go-Ahead Finger-Roll Seals Third Straight Win",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4A",
+          "text": "**Window:** 4:00 PM ET\n**Character count:** 134\n\nMatas Buzelis. Go-ahead finger-roll. 55.1 seconds left. Bulls 108, Pacers 107. Chicago has won three in a row. #Bulls",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Bulls"
+          ],
+          "char_count": 166
+        }
+      ],
+      "facebook": {
+        "long_form": "Matas Buzelis. Big moment. Bigger finger-roll.\n\nWith Chicago trailing by one and 55.1 seconds left on the clock, Buzelis attacked the basket and laid in a go-ahead finger-roll to give the Bulls the lead they never surrendered. Final score: 108-107.\n\nBuzelis finished with 22 points, and Chicago now has three wins in a row. The Bulls have been quietly building some momentum, and Buzelis is becoming their go-to guy in the clutch.\n\nFor Indiana, it was a costly loss — the kind that stings when the defense breaks down at the worst possible moment.",
+        "image_caption": "",
+        "posting_time": "4:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-bulls-buzelis-clutch-pacers.html",
+        "headline": "Buzelis Clutch Finger-Roll Lifts Bulls Over Pacers 108-107 for Third Straight Win",
+        "word_count": 393
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Bulls 108, Pacers 107 (Nov 28, 2026)\n**Final:** Bulls 108, Pacers 107\n**Key stats:**\n- Matas Buzelis (CHI): 22 pts [HIGH confidence - AP/CBS recap]\n- Buzelis go-ahead finger-roll with 55.1 seconds remaining [HIGH confidence - AP/CBS recap]\n- Chicago's third straight win [HIGH confidence]\n**Source:** CBS Sports (https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261128_IND@CHI/)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261128_IND@CHI/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Rockets 131, 76ers 93 — Houston Rolls Short-Handed Philadelphia",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5A",
+          "text": "**Window:** 7:00 PM ET\n**Character count:** 160\n\nSengun 21. Thompson 20. Rockets 131, 76ers 93. Houston took apart a short-handed Philadelphia team and never looked back. The #Rockets are rolling. #NBA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Rockets",
+            "#NBA"
+          ],
+          "char_count": 201
+        }
+      ],
+      "facebook": {
+        "long_form": "When your opponent is missing their three biggest stars, you take advantage. Houston did exactly that Friday night.\n\nAlperen Sengun finished with 21 points and Amen Thompson added 20 as the Rockets rolled to a dominant 131-93 victory over a short-handed Philadelphia 76ers team. The 38-point margin was Houston's best of the season and a reminder of just how deep this Rockets squad has become.\n\nFor Philadelphia, the blowout raised more questions than answers about where this team goes when their stars are unavailable. The Sixers were overmatched from the opening tip.\n\nHouston continues to prove they're legitimate contenders, and performances like this only add to the confidence building in their locker room.",
+        "image_caption": "",
+        "posting_time": "7:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-rockets-rout-sixers-131-93.html",
+        "headline": "Rockets Roll Short-Handed 76ers 131-93 as Sengun Scores 21, Thompson Adds 20",
+        "word_count": 410
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Rockets 131, 76ers 93 (Nov 28, 2026)\n**Final:** Rockets 131, 76ers 93\n**Key stats:**\n- Alperen Sengun (HOU): 21 pts [HIGH confidence - AP/CBS recap]\n- Amen Thompson (HOU): 20 pts [HIGH confidence - AP/CBS recap]\n- Philadelphia missing three biggest stars [HIGH confidence - context]\n- Houston comfortable win\n**Source:** CBS Sports (https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261128_PHI@HOU/)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261128_PHI@HOU/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 10
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

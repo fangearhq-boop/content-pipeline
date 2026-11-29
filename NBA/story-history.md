@@ -1643,3 +1643,42 @@
 - **Key facts:** 11 games total; Heat-Knicks, Bucks-Pistons, Spurs-Lakers on Prime Video; first Cup finale on Black Friday; bracket reveal tonight
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-11-29
+
+### STORY 1: NBA Cup Quarterfinals Preview — Celtics-Pistons, 76ers-Hawks, Spurs-Mavericks, Grizzlies-Blazers
+- **Tier:** 1
+- **Category:** NBA Cup / quarterfinals / Dallas Mavericks / Detroit Pistons / Atlanta Hawks / Boston Celtics
+- **Key facts:** Bracket finalized; Dallas 4-0 No. 1 West seed; Detroit No. 1 East seed; QFs Dec 4-5 on Prime Video; Final Dec 11 Indianapolis Hinkle Fieldhouse; Atlanta earned spot by beating Boston 87-86; Celtics wild card on PD
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Bucks 119, Thunder 111 — Kel'el Ware Career-High 30/13
+- **Tier:** 1
+- **Category:** Milwaukee Bucks / Oklahoma City Thunder / Kel'el Ware / Shai Gilgeous-Alexander
+- **Key facts:** Ware career-high 30 pts, 13 reb; SGA 34; Ajay Mitchell 24 for OKC; short-handed matchup; Ware acquired in Giannis trade
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Nets 118, Hornets 116 — Coby White 37-Point Near-Comeback
+- **Tier:** 1
+- **Category:** Brooklyn Nets / Charlotte Hornets / Julius Randle / Coby White / Michael Porter Jr.
+- **Key facts:** Randle 28, Porter 23; Brooklyn led by 27 in first half; Coby White 37 pts; Hornets nearly came back; final margin 2 pts
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Bulls 108, Pacers 107 — Buzelis Clutch Finger-Roll, Chicago Wins Third Straight
+- **Tier:** 2
+- **Category:** Chicago Bulls / Indiana Pacers / Matas Buzelis
+- **Key facts:** Buzelis 22 pts; go-ahead finger-roll 55.1 seconds left; Bulls' third straight win
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Rockets 131, 76ers 93 — Houston Rolls Short-Handed Philadelphia
+- **Tier:** 2
+- **Category:** Houston Rockets / Philadelphia 76ers / Alperen Sengun / Amen Thompson
+- **Key facts:** Sengun 21, Thompson 20; 76ers missing three biggest stars; 38-point win; dominant performance
+- **Byline:** Marcus Cole
+- **Status:** NEW
