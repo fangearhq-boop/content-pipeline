@@ -1251,3 +1251,42 @@
 - **Key facts:** 9 wins; 402 points; clinched at Mexico City; youngest world champion (20 years old, MEDIUM confidence)
 - **Byline:** Ryan Calloway
 - **Status:** FOLLOW UP
+
+---
+
+## 2026-11-29
+
+### STORY 1: Qatar GP Qualifying — Russell Pole, Mercedes Front-Row Lockout
+- **Tier:** 1
+- **Category:** George Russell / Kimi Antonelli / Max Verstappen / Qatar Grand Prix / Mercedes
+- **Key facts:** Russell pole 1:21.695; Antonelli P2 +0.128s; Norris P3; Hadjar P5; Verstappen P6; Hamilton P9; Perez/Sainz/Alonso/Stroll/Bottas/Albon out in Q1
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Qatar GP Race Day Preview — Strategy, Championship, Starting Grid
+- **Tier:** 1
+- **Category:** Qatar Grand Prix / race preview / 2-stop strategy / Pirelli
+- **Key facts:** 57-lap race; mandatory 2-stop (27-lap Pirelli limit); championship battles for P2/P3/P4 all alive; race 3pm ET
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Hamilton vs Russell — 1-Point P3/P4 Championship Battle
+- **Tier:** 2
+- **Category:** Lewis Hamilton / George Russell / Ferrari / Mercedes / championship P3
+- **Key facts:** Russell 262 pts (P3); Hamilton 261 pts (P4); 1-pt gap; Russell on pole; Hamilton starts P9; 2 races to go
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+### STORY 4: Verstappen P2 Defence — 17 Points Up on Russell With 50 Available
+- **Tier:** 2
+- **Category:** Max Verstappen / Red Bull / championship P2
+- **Key facts:** Verstappen 279 pts (P2); Russell 262 pts (P3); 17-pt gap; Verstappen starts P6; 50 pts available; scenario where Russell could overtake P2
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Qatar Q1 Eliminations — Perez, Sainz, Alonso, Stroll, Bottas, Albon
+- **Tier:** 3
+- **Category:** Sergio Perez / Carlos Sainz / Fernando Alonso / Qatar GP qualifying
+- **Key facts:** 6 Q1 eliminations; Perez has struggled all season; mandatory 2-stop offers strategy opportunity from back
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP

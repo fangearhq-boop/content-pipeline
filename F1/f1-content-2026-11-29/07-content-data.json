@@ -1,0 +1,335 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-11-29",
+  "compiled_at": "2026-11-29T11:23:37.207102+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Russell Pole in Qatar — Mercedes Front-Row Lockout, Verstappen P6",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1A",
+          "text": "**Window:** 8:00 AM ET\n**Character count:** 185\n\nGeorge Russell. Pole position. 1:21.695. #Mercedes locks out the front row in Qatar — Antonelli P2 (+0.128s), Norris P3, Verstappen P6, Hamilton P9. Championship race starts at 3pm ET today. #F1 #QatarGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Mercedes",
+            "#F1",
+            "#QatarGP"
+          ],
+          "char_count": 252
+        },
+        {
+          "label": "Post 1B",
+          "text": "**Window:** 10:00 AM ET\n**Character count:** 177\n\nVerstappen starts P6. Russell starts P1. That's a 5-position swing for the runners-up championship battle at the most important moment of the season. #QatarGP #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#QatarGP",
+            "#F1"
+          ],
+          "char_count": 212
+        }
+      ],
+      "facebook": {
+        "long_form": "George Russell delivered a stunning pole position lap at Lusail on Saturday night to claim the front row for today's Qatar Grand Prix.\n\nRussell's 1:21.695 put him 0.128 seconds clear of Mercedes teammate Kimi Antonelli — a front-row lockout for the Silver Arrows on a circuit where championship points couldn't be more critical.\n\nLando Norris starts third for McLaren, with Oscar Piastri in fourth. Isack Hadjar earned an impressive P5 start for Red Bull, outqualifying his teammate Max Verstappen, who will start from sixth.\n\nLewis Hamilton's Ferrari starts from ninth, in one of the most consequential grid slots of the season given his one-point deficit to Russell in the P3 championship battle.\n\nThe race begins at 3:00 PM ET — don't miss it.",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-russell-pole-qatar-mercedes-front-row.html",
+        "headline": "Russell Seizes Qatar GP Pole in Mercedes Front-Row Lockout — Verstappen Sixth, Hamilton Ninth",
+        "word_count": 468
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Qatar GP Qualifying Results\n**Confirmed top 10 (multiple sources):**\n1. George Russell (Mercedes) — 1:21.695 [HIGH confidence]\n2. Kimi Antonelli (Mercedes) — 1:21.823, +0.128s [HIGH confidence]\n3. Lando Norris (McLaren) — 1:22.175 [HIGH confidence]\n4. Oscar Piastri (McLaren) — 1:22.245 [HIGH confidence]\n5. Isack Hadjar (Red Bull) — 1:22.291 [HIGH confidence]\n6. Max Verstappen (Red Bull) — 1:22.332 [HIGH confidence]\n7. Charles Leclerc (Ferrari) — 1:22.955 [HIGH confidence]\n8. Arvid Lindblad (Racing Bulls) — 1:23.032 [HIGH confidence]\n9. Lewis Hamilton (Ferrari) — 1:23.108 [HIGH confidence]\n10. Liam Lawson (Racing Bulls) — 1:23.134 [HIGH confidence]\n**Q1 eliminations:** Carlos Sainz, Alex Albon, Fernando Alonso, Lance Stroll, Valtteri Bottas, Sergio Perez [HIGH confidence - The Race]\n**Race details:**\n- 57 laps, Lusail International Circuit, Qatar\n- Race start: 19:00 local time (approximately 3:00 PM ET on Nov 29)\n- Mandatory 2-stop (Pirelli 27-lap limit per tyre set) [HIGH confidence - multiple sources]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Qatar GP Race Preview — Starting Grid, Strategy, Championship Stakes",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2A",
+          "text": "**Window:** 10:00 AM ET\n**Character count:** 189\n\nQatar GP race day. Russell on pole. Mandatory 2-stop strategy. Championship battles at P2, P3 and P4 all alive. 57 laps at Lusail. Race starts 3pm ET. This one is going to be intense. #F1 #QatarGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#QatarGP"
+          ],
+          "char_count": 246
+        },
+        {
+          "label": "Post 2B",
+          "text": "**Window:** 2:00 PM ET\n**Character count:** 173\n\nPirelli's 27-lap tyre limit means everyone must pit at least twice. That opens the door for undercut and overcut strategies throughout the field. #F1 #QatarGP #strategy",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#QatarGP",
+            "#strategy"
+          ],
+          "char_count": 217
+        }
+      ],
+      "facebook": {
+        "long_form": "Today's Qatar Grand Prix at Lusail is shaping up to be one of the most dramatic races of the 2026 F1 season.\n\nHere's everything you need to know heading into the 57-lap showdown:\n\n🏎️ **Pole:** George Russell (Mercedes)\n🏎️ **P2:** Kimi Antonelli (Mercedes)\n🏎️ **P3:** Lando Norris (McLaren)\n🏎️ **P6:** Max Verstappen (Red Bull)\n🏎️ **P9:** Lewis Hamilton (Ferrari)\n\n**Strategy:** Pirelli has set a 27-lap limit on each tyre compound, meaning every driver must make at least two pit stops. That opens up multiple windows for undercuts, overcuts, and strategic variation — which could shake up the order significantly from the starting grid.\n\n**Championship battles:**\n- P2: Verstappen (279 pts) leads Russell (262 pts) by 17 points\n- P3/P4: Russell leads Hamilton by just one point (262 vs. 261)\n- With 25 points available today and another 25 in Abu Dhabi, everything is still to play for\n\nKimi Antonelli has already secured the 2026 World Championship, but the battles behind him could not be tighter.\n\nRace start: 3:00 PM ET on Sky Sports F1 and ESPN2.",
+        "image_caption": "",
+        "posting_time": "10:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-qatar-gp-race-day-preview.html",
+        "headline": "Qatar Grand Prix Race Day Preview: Championship Battles, Strategy, and Everything to Watch at Lusail",
+        "word_count": 514
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Race Preview / Championship Stakes\n**Championship standings (entering Qatar):**\n- P1: Kimi Antonelli (Mercedes) — champion, ~390 pts [HIGH confidence - DIRECTV tracker]\n- P2: Max Verstappen (Red Bull) — 279 pts [HIGH confidence]\n- P3: George Russell (Mercedes) — 262 pts [HIGH confidence]\n- P4: Lewis Hamilton (Ferrari) — 261 pts [HIGH confidence]\n**Gap analysis:**\n- Verstappen leads Russell for P2 by 17 points [HIGH confidence — derived from above verified standings]\n- Russell leads Hamilton for P3 by 1 point [HIGH confidence — derived from above]\n- 50 total points available across 2 remaining races (Qatar + Abu Dhabi) [HIGH confidence — 25 max per race]\n**Race date:** Qatar GP Nov 29, Abu Dhabi GP (final race) TBD (likely Dec 7)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Hamilton vs Russell — P3/P4 Championship Battle Separated by One Point",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3A",
+          "text": "**Window:** 12:00 PM ET\n**Character count:** 183\n\nRussell (262 pts) vs Hamilton (261 pts). One point between them in the P3 championship fight. Russell starts P1, Hamilton starts P9. Everything is on the line today. #F1 #QatarGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#QatarGP"
+          ],
+          "char_count": 228
+        }
+      ],
+      "facebook": {
+        "long_form": "One. Single. Point.\n\nThat's all that separates Lewis Hamilton (261 pts) from George Russell (262 pts) in the battle for third place in the 2026 F1 World Championship, heading into today's Qatar Grand Prix.\n\nIt's the kind of razor-thin margin that makes the closing stages of a season genuinely nerve-wracking — and both drivers are in very different positions going into the race. Russell starts from pole position, with an ideal opportunity to extend his lead and make it a two-point swing in his favour. Hamilton, meanwhile, starts ninth, needing an excellent race and some fortune on strategy to close the gap.\n\nWith two races left — Qatar today and the Abu Dhabi finale — there's still 50 points available. Either driver could realistically finish the season in third. That's how wide open this fight has become.\n\nIf you're looking for a reason to watch today's race closely, the Russell-Hamilton battle is it.",
+        "image_caption": "",
+        "posting_time": "12:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-hamilton-russell-one-point-championship.html",
+        "headline": "One Point: Hamilton vs Russell in the Season's Tightest Championship Battle Reaches Qatar",
+        "word_count": 439
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Hamilton vs Russell\n**Standing:** Russell P3 (262 pts), Hamilton P4 (261 pts) — 1 point separating them [HIGH confidence]\n**Grid positions for Qatar:** Russell P1 (pole), Hamilton P9 [HIGH confidence]\n**Context:** Russell on pole has strong position to extend lead; Hamilton starting from P9 must manage strategy carefully to close the gap.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Verstappen's P2 Defence — 17 Points Up on Russell With 50 Available",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4A",
+          "text": "**Window:** 2:00 PM ET\n**Character count:** 178\n\nVerstappen leads Russell for P2 in the championship by just 17 points. Russell is on pole. 50 points still available across Qatar and Abu Dhabi. This fight is not over. #F1 #QatarGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#QatarGP"
+          ],
+          "char_count": 230
+        }
+      ],
+      "facebook": {
+        "long_form": "Max Verstappen enters today's Qatar Grand Prix holding second place in the 2026 F1 World Championship by 17 points over George Russell — a gap that looks comfortable until you realise Russell is starting from pole.\n\nIf Russell wins today and Verstappen finishes sixth (his starting position), the gap would close to zero. Suddenly, what felt like a safe buffer becomes a knife-edge fight going into Abu Dhabi.\n\nThere's 50 points left to be distributed across Qatar and the Abu Dhabi season finale. Verstappen won't be panicking — 17 points is still a meaningful cushion — but the fact that Russell is at the front and he's buried in the midfield means today is not a race Verstappen can afford to lose ground.\n\nRed Bull's strategy team will have their work cut out navigating the mandatory two-stop race while trying to maximise the points haul with Verstappen starting from sixth.",
+        "image_caption": "",
+        "posting_time": "2:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-verstappen-p2-defence-qatar.html",
+        "headline": "Verstappen's P2 Defence: 17 Points Up on Russell With 50 Still Available",
+        "word_count": 469
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Verstappen P2 Defence\n**Standing:** Verstappen P2 (279 pts), 17 pts clear of Russell (262) [HIGH confidence]\n**Grid:** Verstappen P6 at Lusail [HIGH confidence]\n**Context:** Russell on pole could score maximum 25 pts; if Verstappen finishes P6 and scores 8, gap would close to 0. Very tight battle for P2.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Perez Q1 Elimination, Sainz and Alonso Also Knocked Out Early",
+      "tier": 3,
+      "status": "FOLLOW UP",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5A",
+          "text": "**Window:** 5:00 PM ET\n**Character count:** 165\n\nPerez. Sainz. Alonso. Stroll. Bottas. Albon. All knocked out in Q1 at Lusail. Big names starting from the back in today's Qatar GP. Mandatory 2-stop means anything is possible. #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 229
+        }
+      ],
+      "facebook": {
+        "long_form": "When the Q1 dust settled at Lusail on Saturday evening, six drivers were left staring at the garage monitors: Sergio Perez, Carlos Sainz, Fernando Alonso, Lance Stroll, Valtteri Bottas, and Alex Albon.\n\nIt was a rough session for a group of experienced racers. Perez in particular has struggled for pace at Red Bull throughout a difficult 2026, and Saturday's Q1 exit underscored how difficult his year has been. Alonso, the veteran of veterans, finds himself starting well down the grid again at a circuit that tends to reward those who nail qualifying.\n\nThe silver lining for all of them is Qatar's mandatory two-stop strategy. With every car required to pit at least twice, the race becomes unpredictable — and the tyre delta opens up opportunities for cars starting from P13 and below to make early strategic moves and work their way through the field.\n\nStill, it's a reminder that the gap between the top teams and the rest remains significant. Starting from the back is never the plan.",
+        "image_caption": "",
+        "posting_time": "5:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-qatar-q1-eliminations-perez-sainz-alonso.html",
+        "headline": "Perez, Sainz, Alonso Among Six Q1 Eliminations at Lusail — Strategy the Only Path Forward",
+        "word_count": 431
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Q1 Eliminations\n**Q1 eliminated:** Perez, Sainz, Alonso, Stroll, Bottas, Albon [HIGH confidence — The Race]\n**Context:** Perez has struggled all season; Alonso (43) has not had pole in 2026; notable that multiple major names exited in Q1.",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 10
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
