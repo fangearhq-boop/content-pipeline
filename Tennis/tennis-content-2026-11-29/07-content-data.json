@@ -1,0 +1,443 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-11-29",
+  "compiled_at": "2026-11-29T12:14:58.730968+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Spain Beat Great Britain 2-0 to Reach Davis Cup Final — Alcaraz Decisive",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "SPAIN ARE IN THE FINAL. Jodar beats Norrie 6-2, 7-5. Then Alcaraz beats Fery 6-2, 6-1 in just 72 minutes.\n\nSpain 2-0 Great Britain. No doubles needed. Italy awaits in Sunday's Davis Cup final. #DavisCup #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#DavisCup",
+            "#Tennis"
+          ],
+          "char_count": 210
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Carlos Alcaraz. Davis Cup semifinal. 6-2, 6-1. 72 minutes.\n\nHe rested vs Austria, came back for the semi, and delivered. Spain are heading to their second straight Davis Cup final.\n\nThe final rematch with Italy is on. #DavisCup #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#DavisCup",
+            "#Tennis"
+          ],
+          "char_count": 235
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-spain-beat-great-britain-davis-cup-semifinal.html",
+        "headline": "Spain Beat Great Britain 2-0 to Reach Davis Cup Final: Jodar and Alcaraz Dominate",
+        "word_count": 666
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Spain Beat Great Britain 2-0\n\n#### Image Concept 1A — Social (1080x1350)\n**Search Term:** Carlos Alcaraz Spain\n**Usage:** X post and Facebook image caption (8:00 AM ET)\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started\n\n#### Image Concept 1B — Social (1080x1350)\n**Search Term:** Rafael Jodar\n**Usage:** Alternate social post\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Spain Beat Great Britain 2-0 — Davis Cup Semifinal Result\n**Key Facts:**\n- Spain beat Great Britain 2-0 in the Davis Cup Finals semifinal on Saturday, November 28, 2026, in Bologna — HIGH (Arab News, Flashscore UK, LTA, The Open Press)\n- Rubber 1: Rafael Jodar beat Cameron Norrie 6-2, 7-5 (1 hour 32-33 minutes, sources vary slightly) — HIGH (Arab News, LaPresse News, Speaks.co.in)\n- Jodar struck 32 winners in his win over Norrie — HIGH (Arab News)\n- Rubber 2: Carlos Alcaraz beat Arthur Fery 6-2, 6-1 in just 72 minutes — HIGH (The Open Press, Arab News)\n- Spain sealed the tie 2-0, no doubles required — HIGH (multiple sources)\n- Spain are in their second consecutive Davis Cup final — HIGH (confirmed)\n- Spain last won the Davis Cup in 2019 — HIGH (confirmed prior research)\n- Arthur Fery is 20 years old — HIGH (confirmed prior research)\n- Great Britain's campaign ends at the semifinal — HIGH (theIntelligent.co.uk)\n- This was GB's first Davis Cup Finals semifinal since 2019 — MEDIUM (theIntelligent.co.uk)\n- Leon Smith is Great Britain's Davis Cup captain — HIGH (confirmed prior research)\n**Sources:**\n- Arab News: Jodar puts Spain ahead in Davis Cup semi against Britain — https://www.arabnews.com/tennis/jodar-puts-spain-ahead-in-davis-cup-semi-against-britain-3014381\n- LTA: Davis Cup 2026: Great Britain vs Spain - Results & updates — https://www.lta.org.uk/fan-zone/davis-cup/news/final-8-great-britain-vs-spain-results-and-updates\n- Flashscore UK: Spain lead Davis Cup semi-finals after Jodar defeats Britain's Norrie — https://www.flashscore.co.uk/news/tennis-davis-cup-world-group-atp-singles-spain-lead-davis-cup-semi-finals-after-jodar-defeats-britain-s-norrie/8Wx3VqZr/\n- The Open Press: Davis Cup Final: Alcaraz Fires Spain Past Britain 2-0 — https://theopenpress.in/article/spain-davis-cup-final-alcaraz-beats-fery-britain\n- theIntelligent.co.uk: Britain's Davis Cup campaign ends with straight-sets defeat to Spain — https://theintelligent.co.uk/sports/2026/britains-davis-cup-campaign-ends-straight-sets-defeat-spain\n- LaPresse News: Davis Cup: Jodar beats Norrie, Spain take the lead over Great Britain — https://uk.lapresse.it/sport-en/2026/11/28/davis-cup-jodar-beats-norrie-spain-take-the-lead-over-great-britain/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Jodar puts Spain ahead in Davis Cup semi against Britain",
+          "url": "https://www.arabnews.com/tennis/jodar-puts-spain-ahead-in-davis-cup-semi-against-britain-3014381",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Arab News"
+        },
+        {
+          "name": "Davis Cup 2026: Great Britain vs Spain - Results & updates",
+          "url": "https://www.lta.org.uk/fan-zone/davis-cup/news/final-8-great-britain-vs-spain-results-and-updates",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "LTA"
+        },
+        {
+          "name": "Spain lead Davis Cup semi-finals after Jodar defeats Britain's Norrie",
+          "url": "https://www.flashscore.co.uk/news/tennis-davis-cup-world-group-atp-singles-spain-lead-davis-cup-semi-finals-after-jodar-defeats-britain-s-norrie/8Wx3VqZr/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Flashscore UK"
+        },
+        {
+          "name": "Davis Cup Final: Alcaraz Fires Spain Past Britain 2-0",
+          "url": "https://theopenpress.in/article/spain-davis-cup-final-alcaraz-beats-fery-britain",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "The Open Press"
+        },
+        {
+          "name": "Britain's Davis Cup campaign ends with straight-sets defeat to Spain",
+          "url": "https://theintelligent.co.uk/sports/2026/britains-davis-cup-campaign-ends-straight-sets-defeat-spain",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "theIntelligent.co.uk"
+        },
+        {
+          "name": "Davis Cup: Jodar beats Norrie, Spain take the lead over Great Britain",
+          "url": "https://uk.lapresse.it/sport-en/2026/11/28/davis-cup-jodar-beats-norrie-spain-take-the-lead-over-great-britain/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "LaPresse News"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Davis Cup Final TODAY — Italy vs Spain in Bologna",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "THE FINAL IS HERE. Italy vs Spain. Bologna. TODAY.\n\nItaly: 3-time defending champions. No Sinner. Still standing.\nSpain: Alcaraz. Hungry for revenge after 2025.\n\nThe Davis Cup final starts at 3:00 PM local time. #DavisCup #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#DavisCup",
+            "#Tennis"
+          ],
+          "char_count": 229
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Italy have won the Davis Cup final 3 consecutive times. All 3 were 2-0.\n\nToday vs Spain, they go for an unprecedented fourth straight title in the modern format.\n\nWithout Jannik Sinner.\n\nThat's the story. #DavisCup #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#DavisCup",
+            "#Tennis"
+          ],
+          "char_count": 222
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-italy-spain-davis-cup-final-preview.html",
+        "headline": "Italy vs Spain: Davis Cup Final Preview — Four in a Row or Spanish Revenge?",
+        "word_count": 635
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Davis Cup Final TODAY\n\n#### Image Concept 2A — Social (1080x1350)\n**Search Term:** Lorenzo Musetti Italy\n**Usage:** X post and Facebook image caption (9:00 AM ET)\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started\n\n#### Image Concept 2B — Article Hero (1200x630)\n**Search Term:** Flavio Cobolli Italy\n**Usage:** Article hero\n**Credit:** (Imagn Images)\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Davis Cup Final TODAY — Italy vs Spain\n**Key Facts:**\n- Italy vs Spain Davis Cup final scheduled for Sunday, November 29, 2026, 3:00 PM local time (CET) at SuperTennis Arena, Bologna — HIGH (daviscup.com, Wikipedia)\n- Italy beat Czech Republic 2-1 in the semifinal — HIGH (confirmed Nov 28 research)\n- Spain beat Great Britain 2-0 in the other semifinal — HIGH (confirmed Story 1)\n- Italy are three-time defending Davis Cup champions (2023, 2024, 2025) — HIGH (multiple sources)\n- A fourth consecutive title would be unprecedented in the modern Davis Cup Finals format — HIGH (multiple sources)\n- Italy beat Spain 2-0 in the 2025 final — HIGH (Olympics.com, Sky Sports, ATP Tour)\n- 2025 final scorers for Italy: Matteo Berrettini and Flavio Cobolli — HIGH (Sky Sports, Olympics.com)\n- Jannik Sinner absent from Italy's squad (knee and tonsil surgery) — HIGH (confirmed multiple prior sessions)\n- Italy squad: Musetti, Cobolli, Berrettini, Vavassori — HIGH (confirmed)\n- Italy captain: Filippo Volandri — HIGH (confirmed)\n- Spain's key player: Carlos Alcaraz — HIGH (confirmed)\n- Italy holds an 8-6 head-to-head lead over Spain in Davis Cup — HIGH (multiple sources)\n- Spain last won Davis Cup in 2019 — HIGH (confirmed)\n**Sources:**\n- Davis Cup official draws: https://www.daviscup.com/en/draws-results/2026/finals\n- Davis Cup Italy vs Spain preview: https://www.daviscup.com/en/news/2026-italy-v-spain-preview\n- Last Word on Tennis: Italy and Spain to meet in 2026 Davis Cup Final — https://lastwordonsports.com/tennis/2026/11/28/italy-spain-2026-davis-cup/\n- Sunday Guardian Live: Davis Cup Final 2026: Italy vs Spain lineups — https://sundayguardianlive.com/sports/davis-cup-final-2026-italy-vs-spain-lineups-date-time-venue-live-streaming-details-329585/\n- ATP Tour 2025 final: https://www.atptour.com/en/news/italy-spain-davis-cup-finals-2025-sunday",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Davis Cup official draws",
+          "url": "https://www.daviscup.com/en/draws-results/2026/finals",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Davis Cup Italy vs Spain preview",
+          "url": "https://www.daviscup.com/en/news/2026-italy-v-spain-preview",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Italy and Spain to meet in 2026 Davis Cup Final",
+          "url": "https://lastwordonsports.com/tennis/2026/11/28/italy-spain-2026-davis-cup/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Last Word on Tennis"
+        },
+        {
+          "name": "Davis Cup Final 2026: Italy vs Spain lineups",
+          "url": "https://sundayguardianlive.com/sports/davis-cup-final-2026-italy-vs-spain-lineups-date-time-venue-live-streaming-details-329585/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Sunday Guardian Live"
+        },
+        {
+          "name": "ATP Tour 2025 final",
+          "url": "https://www.atptour.com/en/news/italy-spain-davis-cup-finals-2025-sunday",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Great Britain's Davis Cup Campaign Ends at Semifinal — A Review",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Great Britain's Davis Cup Finals 2026:\n\n✅ Fery beats world No. 1 Zverev\n✅ Norrie and Skupski/Patten seal Germany\n❌ Jodar beats Norrie 6-2, 7-5\n❌ Alcaraz beats Fery 6-2, 6-1\n\nSemifinal exit. A foundation to build on. #DavisCup #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#DavisCup",
+            "#Tennis"
+          ],
+          "char_count": 233
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-great-britain-davis-cup-campaign-review.html",
+        "headline": "Great Britain's Davis Cup Campaign Ends at Semifinal: Fery's Moment and What It Means",
+        "word_count": 660
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Great Britain Campaign Review\n\n#### Image Concept 3A — Social (1080x1350)\n**Search Term:** Arthur Fery Great Britain\n**Usage:** Social post\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started\n\n#### Image Concept 3B — Social (1080x1350)\n**Search Term:** Cameron Norrie Great Britain\n**Usage:** Alternate social post\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Great Britain's Campaign Review\n**Key Facts:**\n- Great Britain qualified for Davis Cup Finals via 3-0 win over Ecuador — HIGH (LTA, confirmed)\n- GB beat Germany 2-1 in the quarterfinal on November 26 — HIGH (confirmed Nov 26-27 research)\n- Arthur Fery, 20, beat world No. 1 Alexander Zverev in the quarterfinal — HIGH (confirmed)\n- Cameron Norrie beat Jan-Lennard Struff in the quarterfinal — HIGH (confirmed)\n- Neal Skupski and Henry Patten won the doubles vs Germany — HIGH (confirmed)\n- GB's run ended: Jodar beat Norrie 6-2, 7-5; Alcaraz beat Fery 6-2, 6-1 — HIGH (confirmed Story 1)\n- Great Britain have not been in a Davis Cup final since 1937 — MEDIUM (confirmed prior research; \"first Davis Cup final since 1937\" mentioned multiple times in prior sessions)\n- Arthur Fery is a 20-year-old French-born player representing GB — HIGH (confirmed)\n- Fery's win over Zverev was at age 20, in his Davis Cup Finals debut — HIGH (confirmed)\n**Sources:**\n- LTA: https://www.lta.org.uk/fan-zone/davis-cup/news/final-8-great-britain-vs-spain-results-and-updates\n- theIntelligent.co.uk: https://theintelligent.co.uk/sports/2026/britains-davis-cup-campaign-ends-straight-sets-defeat-spain",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "LTA",
+          "url": "https://www.lta.org.uk/fan-zone/davis-cup/news/final-8-great-britain-vs-spain-results-and-updates",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "theintelligent.co.uk",
+          "url": "https://theintelligent.co.uk/sports/2026/britains-davis-cup-campaign-ends-straight-sets-defeat-spain",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "theIntelligent.co.uk"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Alcaraz vs Italy — The Defining Matchup of Sunday's Final",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Alcaraz in this Davis Cup campaign:\n\nRested vs Austria (thigh concern)\nBeat Fery 6-2, 6-1 in the semi\n\nHe's fresh. He's sharp. He's the reason Spain are in the final.\n\nCan Italy's Cobolli match him today? #DavisCup #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#DavisCup",
+            "#Tennis"
+          ],
+          "char_count": 222
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-alcaraz-italy-davis-cup-final-matchup.html",
+        "headline": "All Eyes on Alcaraz: Spain's World No. 2 Is Italy's Biggest Test in the Davis Cup Final",
+        "word_count": 610
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Alcaraz vs Italy Final Matchup\n\n#### Image Concept 4A — Social (1080x1350)\n**Search Term:** Carlos Alcaraz Spain\n**Usage:** Social post (12:30 PM ET)\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Alcaraz vs Italy — Final Matchup\n**Key Facts:**\n- Carlos Alcaraz beat Arthur Fery 6-2, 6-1 in just 72 minutes in the semifinal — HIGH (The Open Press)\n- Alcaraz was absent from Spain's quarterfinal win over Austria (thigh concern, rested) — HIGH (confirmed prior research)\n- Alcaraz returned for the semifinal and was dominant — HIGH (confirmed)\n- Alcaraz vs Cobolli is the anticipated Rubber 2 matchup in the final — MEDIUM (editorial projection based on Italy's SF lineups — Cobolli lost to Lehecka but played R2; Musetti played R1 and doubles)\n- Italy's likely lineup: Musetti as No. 1 singles, Cobolli as No. 2 singles — MEDIUM (based on SF selection)\n- Flavio Cobolli is 23 years old — MEDIUM (Wikipedia)\n- Alcaraz is the world No. 2 (ended year No. 2 in ATP rankings, behind Zverev) — MEDIUM (confirmed prior research)\n- Spain last won Davis Cup in 2019; Spain did not win in 2025 final (Italy beat them 2-0) — HIGH (confirmed)\n**Sources:**\n- The Open Press: Davis Cup Final: Alcaraz Fires Spain Past Britain 2-0 — https://theopenpress.in/article/spain-davis-cup-final-alcaraz-beats-fery-britain\n- Flavio Cobolli Wikipedia: https://en.wikipedia.org/wiki/Flavio_Cobolli\n- TennisWorld Italia: Alcaraz words on the final against Italy and Cobolli — https://www.tennisworlditalia.com/tennis/news/Carlos_Alcaraz/108737/coppa-davis-alcaraz-le-parole-sulla-finale-contro-l-italia-e-su-cobolli/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Davis Cup Final: Alcaraz Fires Spain Past Britain 2-0",
+          "url": "https://theopenpress.in/article/spain-davis-cup-final-alcaraz-beats-fery-britain",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "The Open Press"
+        },
+        {
+          "name": "Flavio Cobolli Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Flavio_Cobolli",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Alcaraz words on the final against Italy and Cobolli",
+          "url": "https://www.tennisworlditalia.com/tennis/news/Carlos_Alcaraz/108737/coppa-davis-alcaraz-le-parole-sulla-finale-contro-l-italia-e-su-cobolli/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TennisWorld Italia"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Italy's Historic Quest — What a Fourth Consecutive Davis Cup Title Would Mean",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "No team has ever won 4 consecutive Davis Cup titles in the modern Finals format.\n\nItaly, without Sinner, are today's away team trying to do exactly that.\n\nHistory is on the line in Bologna. #DavisCup #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#DavisCup",
+            "#Tennis"
+          ],
+          "char_count": 207
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-italy-dynasty-fourth-consecutive-title.html",
+        "headline": "Italy's Historic Quest: What a Fourth Consecutive Davis Cup Title Would Mean",
+        "word_count": 621
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Italy's Historic Quest\n\n#### Image Concept 5A — Social (1080x1350)\n**Search Term:** Italy Davis Cup team\n**Usage:** Social post (3:00 PM ET)\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started\n\n#### Image Concept 5B — Social (1080x1350)\n**Search Term:** Filippo Volandri Italy\n**Usage:** Alternate social post\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Italy's Historic Quest — Fourth Consecutive Title\n**Key Facts:**\n- Italy are three-time defending Davis Cup champions — HIGH (confirmed multiple sources)\n- A fourth consecutive Davis Cup title would be unprecedented in the modern Finals format (introduced 2019) — HIGH (multiple sources cite this as historically remarkable)\n- Italy won the title in 2023, 2024, and 2025 — HIGH (confirmed)\n- Italy's 2026 campaign has been without Jannik Sinner — HIGH (confirmed)\n- Italy beat South Korea 2-1, Czech Republic 2-1 in this year's tournament — HIGH (confirmed prior research)\n- Musetti has won key rubbers throughout this campaign — HIGH (confirmed)\n- Italy's captain Filippo Volandri has led the team through its dynasty — HIGH (confirmed)\n- The USA won 4+ consecutive Davis Cup titles in the 1960s-70s, but the format was different then — MEDIUM (historical context, Wikipedia)\n- Italy's fifth Davis Cup title overall if they win today — MEDIUM (Wikipedia)\n**Sources:**\n- 2026 Davis Cup Finals Wikipedia: https://en.wikipedia.org/wiki/2026_Davis_Cup_Finals\n- Last Word on Tennis: Italy's Road to the 2026 Davis Cup Finals — https://lastwordonsports.com/tennis/2026/11/23/davis-cup-finals-italy/\n- ATP Tour SF recap: https://www.atptour.com/en/news/italy-czechia-davis-cup-finals-2026-sf",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "2026 Davis Cup Finals Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Davis_Cup_Finals",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Italy's Road to the 2026 Davis Cup Finals",
+          "url": "https://lastwordonsports.com/tennis/2026/11/23/davis-cup-finals-italy/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Last Word on Tennis"
+        },
+        {
+          "name": "ATP Tour SF recap",
+          "url": "https://www.atptour.com/en/news/italy-czechia-davis-cup-finals-2026-sf",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

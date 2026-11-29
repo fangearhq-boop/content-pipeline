@@ -3,6 +3,17 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## November 29, 2026
+
+| 2026-11-29 | Spain beat Great Britain 2-0 Davis Cup SF — Jodar beat Norrie 6-2, 7-5 (1h33m, 32 winners); Alcaraz beat Fery 6-2, 6-1 (72 min); no doubles needed; Spain into 2nd consecutive Davis Cup final. Sources: Arab News, LTA, Flashscore UK, The Open Press | T1 | X, FB, Article | Elena Voss; FOLLOW-UP (2026-11-28 S2: Spain vs GB preview → result) |
+| 2026-11-29 | Davis Cup Final TODAY Italy vs Spain preview — Bologna SuperTennis Arena 3 PM local; Italy chasing 4th consecutive title (unprecedented in modern format); 2025 final rematch; Alcaraz vs Cobolli the key matchup; Italy beat Spain 2-0 in 2025 final. Sources: daviscup.com, Last Word on Tennis, Sunday Guardian Live | T1 | X, FB, Article | Marcus Cole; FOLLOW-UP (2026-11-28 S4: Final preview → today's match) |
+| 2026-11-29 | Great Britain Davis Cup campaign review — SF exit vs Spain (Jodar/Alcaraz); Fery beat Zverev at age 20 in QF (biggest tournament moment); GB's deepest Finals run in years; Norrie/Skupski/Patten contributed; Fery is 20 and GB has foundation. Sources: LTA, theIntelligent.co.uk | T2 | X, FB, Article | Ryan Calloway; FOLLOW-UP (2026-11-28 S5: GB's journey → campaign ends) |
+| 2026-11-29 | Alcaraz vs Italy Davis Cup Final matchup — Alcaraz beat Fery 6-2, 6-1 in 72 min in SF; rested vs Austria (thigh concern); Italy's likely lineup Musetti R1/Cobolli R2; Cobolli's 2025 final heroics vs poor 2026 indoor record (0-5); Italy depth in doubles. Sources: The Open Press, tennisworlditalia.com | T2 | X, FB, Article | Elena Voss; NEW ANGLE |
+| 2026-11-29 | Italy's historic quest — 4th consecutive Davis Cup title would be unprecedented in modern format; dynasty without Sinner; beat South Korea QF + Czechia SF; Musetti won singles + doubles in SF; Italy captain Volandri; 5th title overall if win. Sources: 2026 Davis Cup Finals Wikipedia, Last Word on Tennis, ATP Tour | T2 | X, FB, Article | Marcus Cole; FOLLOW-UP (2026-11-28 S4: Final preview → historic context) |
+
+---
+
+
 ## November 28, 2026
 
 | 2026-11-28 | Italy beat Czech Republic 2-1 Davis Cup SF — Musetti beat Mensik 6-3, 6-4 (1h26m); Lehecka beat Cobolli 6-2, 1-6, 6-3; Musetti/Vavassori won decisive doubles; Italy in 4th consecutive final; Final Sunday Nov 29 Bologna vs Spain/GB winner. Sources: La Voce di New York, Kuwait Times, Sunday Guardian | T1 | X, FB, Article | Marcus Cole; FOLLOW-UP (2026-11-27 S1: Italy vs CZE SF preview → result) |
