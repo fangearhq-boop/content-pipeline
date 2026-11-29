@@ -1,6 +1,36 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-11-28
+## Current Run: 2026-11-29
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | CPSC Kidsview bouncer recall #27-092 (~412 units Amazon Aug 2022–Nov 2023, 7 collapses, 2 head injuries, 1 medical, $60–$170, Amazon gift card remedy) — HIGH; AAP RSV guidelines 2026-2027 updated (expanded second-season nirsevimab eligibility 8–19 months high-risk, healthychildren.org) — HIGH; D11 $775M bond Ballot 4A passed Nov 3 51.68% (Palmer $150M, Holmes $80M, AC + security, first bond in 20+ yrs) — HIGH; Cheyenne Mountain Zoo Electric Safari opens Dec 2 (advance tickets required, members free but must reserve, 4PM member / 5PM public) — HIGH; Sunday activity ideas COS (Palmer Park free, Acacia Park skating ~$13, PPLD library) — MEDIUM |
+| Story History Check | COMPLETE | S1 NEW (Kidsview bouncer recall — distinct from Nov 28 pajama recalls, different product/recall#); S2 NEW (AAP RSV 2026-2027 — distinct from prior AAP AI guidance; this is RSV season guidance update); S3 NEW (D11 bond result — distinct from Nov 28 D49 teacher cuts and Nov 27 D11 boundary changes; this is new bond approval result); S4 FOLLOW-UP (Electric Safari — Nov 28 S2 mentioned it in December guide; this is focused opening-day preview); S5 NEW (Sunday activity roundup — no prior COS Sunday activity content this season) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 3 T2, 1 T3); bylines: Sarah Morales [S1, S3, S5], Jamie Rivera [S2, S4]; Sunday; Weekend Roundup is a Thursday-only requirement — not needed today |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; cpsc.gov official URL for S1; healthychildren.org for S2; citizenportal.ai + kktv + gazette for S3; cmzoo.org for S4; evergreen for S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows (8 AM, 10 AM, 12 PM, 3 PM, 5 PM), 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 5 posts (1 per story); all ≤280 chars verified; 4 hashtags each (#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting); max 1 exclamation mark per post |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; **Long-Form Post (timestamp)** format; engagement questions; contractions; no hashtags |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts (2 per story, social + hero); clean bottom third; no celebrity likenesses; brand kit kAHCKfCZgk0 |
+| Articles (5) | COMPLETE | article-01 Kidsview bouncer recall (Sarah Morales T1 ~650w, quick reference table); article-02 AAP RSV guidelines (Jamie Rivera T2 ~650w, quick reference table); article-03 D11 bond (Sarah Morales T2 ~700w, quick reference table); article-04 Electric Safari (Jamie Rivera T2 ~700w, quick reference table); article-05 Sunday activities (Sarah Morales T3 ~550w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 74 claims; image not_started warnings (expected); no char limit violations |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 5 X posts, 5 FB posts, 5 articles, 5 images; sources 5/5 (4 with official URL); all clear |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries (2 per story), all not_started, gemini base_only, brand kit kAHCKfCZgk0; nested dict format for script compatibility |
+| Review Dashboard | COMPLETE | review-dashboard.html — 25 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-11-29.xlsx (5 posts) + cosp-postplanner-tobi-2026-11-29.xlsx (5 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Nov 29 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 3 Tier 2, 1 Tier 3)
+- **Posts:** 5 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Sarah Morales [S1, S3, S5], Jamie Rivera [S2, S4])
+- **Key stories:** Kidsview infant bouncer CPSC recall (412 units Amazon 2022–2023, 7 collapses); AAP updated RSV immunization guidance 2026-2027 (expanded second-season eligibility); D11 $775M bond passes first time in 20 years; Electric Safari opens Dec 2 Cheyenne Mountain Zoo; Sunday activity ideas COS
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); Sunday = no Weekend Roundup required
+
+---
+
+## Prior Run: 2026-11-28
 
 | Step | Status | Notes |
 |------|--------|-------|

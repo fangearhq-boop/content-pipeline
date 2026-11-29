@@ -1,0 +1,343 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-11-29",
+  "compiled_at": "2026-11-29T12:30:51.739915+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Infant Bouncer Recalled After 7 Collapses — What COS Parents Need to Know",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "8:00 AM MT",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "⚠️ RECALL: Kidsview infant bouncers (Amazon, Aug 2022–Nov 2023) are recalled after 7 collapses — 2 infants hit their heads. Stop use immediately. CPSC Recall #27-092.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "8:00 AM MT",
+          "tweet_type": "",
+          "hashtags": [
+            "#27",
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 227
+        }
+      ],
+      "facebook": {
+        "long_form": "```\nHeads up, Colorado Springs parents — this one's important.\n\nCPSC just recalled about 412 Kidsview infant bouncers (Recall #27-092, issued November 19). These were sold on Amazon between August 2022 and November 2023, priced roughly $60–$170. The problem: the bouncer can collapse while your baby is in it. There have been 7 reported incidents — including 2 where infants' heads hit the floor, and 1 that required medical attention.\n\nIf you have one of these, stop using it now. Amazon is offering a gift card remedy. Check your receipt or Amazon order history to see if yours falls in the August 2022–November 2023 window, then contact Amazon to get the remedy.\n\nIt's always worth doing a quick scan of CPSC.gov's recall list every few months, especially for items that go directly under or around infants.\n\nDo you have any other gear you've been meaning to check on the CPSC site? Drop it below and we'll help you look it up. 👇\n```",
+        "image_caption": "```\n⚠️ RECALL: Kidsview infant bouncers sold on Amazon (Aug 2022–Nov 2023) are being recalled after 7 collapse incidents. Stop use now. CPSC Recall #27-092 — check your orders.\n```",
+        "posting_time": "8:00 AM MT"
+      },
+      "article": {
+        "filename": "article-01-kidsview-infant-bouncer-recall.html",
+        "headline": "Infant Bouncer Recalled After 7 Collapses — What COS Parents Need to Know",
+        "word_count": 642
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Infant Bouncer Recalled After 7 Collapses\n\n#### s1-bouncer-recall-social (1080x1350)\n**Prompt:**\nA close-up photograph of a small, empty infant bouncer seat sitting on a clean hardwood floor in a bright, modern nursery. Soft natural light filters through a sheer white curtain. The bouncer is a neutral gray or beige fabric with minimal design. The composition is centered, with the bottom third of the frame showing only the floor — clean, uncluttered, no people or faces. Mood: concerned and cautionary. Color palette: soft warm neutrals (cream, beige, light gray). Photography style, shallow depth of field.\n\n#### s1-bouncer-recall-hero (1200x630)\n**Prompt:**\nA wide shot of a modern nursery room showing a small infant bouncer seat near a crib, with sunlight coming through a window. The room is clean and organized. No people visible. Mood: domestic, calm but with an undercurrent of concern. Color palette: soft whites, warm creams, pale yellows. Photography style, natural light. Bottom third of frame is clear floor space with no distracting elements.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "Kidsview Recalls Infant Bouncers Due to Collapse Hazard",
+          "url": "https://www.cpsc.gov/Recalls/2026/Kidsview-Recalls-Infant-Bouncers-Due-to-Collapse-Hazard",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "articles/article-01-kidsview-infant-bouncer-recall.html"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | s Due to Collapse Hazard\"",
+          "url": "https://www.cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/Recalls",
+          "official": true,
+          "found_in": [
+            "articles/article-01-kidsview-infant-bouncer-recall.html"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "AAP's New RSV Guidelines for 2026-2027: What Changed and Who Needs Protection This Season",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "10:00 AM MT",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "AAP updated RSV guidance for 2026-2027. High-risk kids ages 8–19 months now qualify for second-season nirsevimab. Preemies, heart and lung conditions, immunocompromised — ask your pediatrician.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "10:00 AM MT",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 254
+        }
+      ],
+      "facebook": {
+        "long_form": "```\nRSV season is here and the American Academy of Pediatrics just updated the guidance for 2026-2027 — with one notable change that affects high-risk kids.\n\nFor the first time, children ages 8–19 months with certain conditions are now eligible for second-season protection with nirsevimab (the monoclonal antibody, brand name Beyfortus). That includes preemies, kids with chronic lung disease, congenital heart conditions, Down syndrome, and immunocompromised children. If your little one is in that group, it's worth asking your pediatrician specifically about second-season eligibility before RSV season peaks.\n\nFor most healthy kids, the guidance for first-season protection (one dose in infancy) is unchanged.\n\nOne more thing: nirsevimab is covered by most insurance and Medicaid, and falls under the Vaccines for Children program for uninsured or underinsured families, so cost usually isn't a barrier.\n\nDoes your pediatrician talk through RSV protection at your well-child visits, or do you have to ask specifically? 👇\n```",
+        "image_caption": "```\nAAP updated RSV guidance for 2026-2027. High-risk kids 8–19 months — preemies, heart conditions, chronic lung disease — are now eligible for second-season protection. Talk to your pediatrician.\n```",
+        "posting_time": "10:00 AM MT"
+      },
+      "article": {
+        "filename": "article-02-aap-rsv-guidelines-2026-2027.html",
+        "headline": "AAP's New RSV Guidelines for 2026-2027: What Changed and Who Needs Protection This Season",
+        "word_count": 615
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "AAP's New RSV Guidelines 2026-2027\n\n#### s2-rsv-guidelines-social (1080x1350)\n**Prompt:**\nA parent gently holding a small baby in a cozy, warm home interior. The parent's arms are visible but their face is not shown. The baby is bundled in a soft mint green or light blue onesie. Warm, soft lighting — golden hour indoor light. The mood is protective and nurturing. Color palette: soft mint green, warm cream, pale gold. Photography style with a bokeh background. Clean bottom third showing a soft blurred background.\n\n#### s2-rsv-guidelines-hero (1200x630)\n**Prompt:**\nA close-up of a pediatrician's office scene: a baby sitting on an exam table with a colorful paper cover, viewed from a low angle. No faces visible — just small baby legs and the colorful paper. Soft clinical lighting with warm accents. Mood: health-focused and reassuring. Color palette: soft blue, white, warm peach. Clean, uncluttered bottom third of frame.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "AAP Updates RSV Immunization Recommendations for 2026-2027 Season",
+          "url": "https://www.healthychildren.org/English/news/Pages/aap-updates-rsv-immunization-recommendations-for-2026-2027-season.aspx",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "articles/article-02-aap-rsv-guidelines-2026-2027.html"
+          ],
+          "publisher": "AAP / HealthyChildren.org"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "D11 Bond Passes — What $775 Million in School Renovations Means for Colorado Springs Families",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "12:00 PM MT",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "D11 voters passed a $775M bond on Nov 3 — the district's first in 20+ years. Palmer High: $150M. Holmes Middle: $80M. AC and security upgrades across all schools.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "12:00 PM MT",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 223
+        }
+      ],
+      "facebook": {
+        "long_form": "```\nBig news for Colorado Springs School District 11 families: voters passed the $775 million bond measure on November 3 — the district's first approved bond in more than 20 years.\n\nHere's where the money goes: Palmer High School gets $150 million for renovations. Holmes Middle School is in line for $80 million. And across the district, the bond covers air conditioning (most D11 schools don't have it), plus safety and security upgrades at all campuses.\n\nThis is a genuinely big deal. D11 serves about 23,000 students in central and east Colorado Springs, and many of its buildings are decades old. The bond passed with roughly 51.68% of the vote, which was closer than some expected but enough to get it done.\n\nConstruction is expected to begin in 2027, so the changes won't happen overnight. But the approval unlocks a funding stream the district hasn't had access to since the early 2000s.\n\nDoes your family have kids in D11? Which upgrades are you most looking forward to seeing? 👇\n```",
+        "image_caption": "```\nD11's $775M bond passed on November 3 — the first in 20+ years for Colorado Springs School District 11. Palmer High gets $150M, Holmes Middle gets $80M. AC and safety upgrades district-wide.\n```",
+        "posting_time": "12:00 PM MT"
+      },
+      "article": {
+        "filename": "article-03-d11-bond-passes.html",
+        "headline": "D11 Bond Passes — What $775 Million in School Renovations Means for Colorado Springs Families",
+        "word_count": 637
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "D11 Bond Passes — School Renovations\n\n#### s3-d11-bond-social (1080x1350)\n**Prompt:**\nA wide-angle exterior photograph of a traditional red-brick American high school building with a large lawn in the foreground. Bright autumn day, blue sky with a few clouds. The building is older but dignified. American flag on a pole. No people visible. Mood: civic pride, optimism, community investment. Color palette: warm brick red, deep sky blue, golden autumn grass. Photography style, golden hour lighting. Clean open space at bottom third of frame.\n\n#### s3-d11-bond-hero (1200x630)\n**Prompt:**\nInside a school hallway with large windows letting in afternoon sunlight. Classic school lockers along one wall, freshly painted in gray. The hallway is empty and clean. Mood: hopeful, fresh start, civic investment. Color palette: warm gray, golden sunlight, soft blue accents. Photography style, natural light. Clean open corridor floor in the bottom third of the frame.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "Colorado Springs School District 11",
+          "url": "https://www.d11.org",
+          "official": true,
+          "found_in": [
+            "articles/article-03-d11-bond-passes.html"
+          ]
+        },
+        {
+          "name": "El Paso County Clerk results (citizenportal.ai)",
+          "url": "https://citizenportal.ai/ElPasoCounty/results/2026-11-03/4A",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "D11 Bond Measure Passes, First in Over Two Decades",
+          "url": "https://www.kktv.com/2026/11/04/d11-bond-measure-passes-first-in-over-two-decades/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KKTV 11 News"
+        },
+        {
+          "name": "Colorado Springs D11 voters approve $775 million bond for first time in 20+ years",
+          "url": "https://gazette.com/news/education/d11-bond-passes-colorado-springs/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "The Gazette"
+        },
+        {
+          "name": "| MEDIUM | School District | d11 | ades\"",
+          "url": "https://www.kktv.com/2026/11/04/d11-bond-measur",
+          "official": false,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Electric Safari Opens Tuesday — What COS Families Need to Know Before You Go",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "3:00 PM MT",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "🦒 Electric Safari opens at Cheyenne Mountain Zoo on Tuesday, Dec 2. Advance tickets required — timed entries sell out. Members get in free but still need a reservation. Book now.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "3:00 PM MT",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 239
+        }
+      ],
+      "facebook": {
+        "long_form": "```\nCheyenne Mountain Zoo's Electric Safari is opening THIS Tuesday, December 2 — and tickets are already moving fast.\n\nHere's what you need to know before you go:\n\n✅ Advance tickets are required. Timed entries fill up, so don't wait until Tuesday morning.\n✅ Zoo members get in free — but you still have to reserve a timed entry slot. Members get early access starting at 4:00 PM.\n✅ General public entry begins at 5:00 PM.\n✅ The event runs through January 4, 2027 (not open Christmas Eve/Day).\n✅ All ages welcome, strollers are fine, and it's accessible.\n\nIf you're a member and haven't logged in to grab your reservation yet, now's the time! The zoo's website is the place to go: cmzoo.org.\n\nAre you planning to go this season? First-timers or returning Electric Safari fans? 🦒\n```",
+        "image_caption": "```\nElectric Safari opens Tuesday, Dec 2 at Cheyenne Mountain Zoo! Advance tickets required — timed entries sell out. Members: free but you must reserve. Book at cmzoo.org.\n```",
+        "posting_time": "3:00 PM MT"
+      },
+      "article": {
+        "filename": "article-04-electric-safari-cheyenne-mountain-zoo.html",
+        "headline": "Electric Safari Opens Tuesday — What COS Families Need to Know Before You Go",
+        "word_count": 656
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Electric Safari Opens Tuesday\n\n#### s4-electric-safari-social (1080x1350)\n**Prompt:**\nA magical nighttime scene of colorful illuminated animal sculptures in an outdoor park setting. Glowing trees and light displays surround the scene in warm holiday colors — amber, gold, red, and teal. The path is clear and inviting. No people visible. No text or logos. Mood: festive, magical, holiday wonder. Color palette: warm gold, amber, deep teal, vibrant red. Illustration-photography hybrid style. Clean dark pathway visible in the bottom third of the frame.\n\n#### s4-electric-safari-hero (1200x630)\n**Prompt:**\nA wide shot of a glowing holiday light display in an outdoor nighttime setting — illuminated trees and colorful light sculptures line a stone pathway. Warm holiday glow fills the scene. No people, no signs, no logos. Mood: festive, holiday magic, family anticipation. Color palette: warm amber, gold, deep blue night sky, glowing red and green. Photography style with long exposure bokeh effect. Clean illuminated path at the bottom third of the frame.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "Electric Safari 2026",
+          "url": "https://www.cmzoo.org/events/electric-safari/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "articles/article-04-electric-safari-cheyenne-mountain-zoo.html"
+          ],
+          "publisher": "Cheyenne Mountain Zoo (official)"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Before Monday Hits: 5 Things to Do with Your Kids Today in Colorado Springs",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "5:00 PM MT",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Sunday in Colorado Springs 🏔️ Palmer Park hike (free), Acacia Park skating (~$13), library run, or finally putting up the holiday lights. Five options before the week starts.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "5:00 PM MT",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 235
+        }
+      ],
+      "facebook": {
+        "long_form": "```\nSunday is the last stand before the school week restarts — no pressure, but let's make it count. 😄\n\nHere are five things to do with your kiddos today in Colorado Springs:\n\n🥾 Palmer Park hike — Free, dog-friendly, and the views are great even in late November. Great for burning off that extra energy before bedtime.\n\n⛸️ Acacia Park skating rink — Holiday skating in downtown COS for around $13 (skate rental included). Open now through the holiday season.\n\n📚 Library run — Pikes Peak Library District branches have Sunday hours. Great for restocking the chapter books before the week starts.\n\n🎄 Holiday decorating — If you've been putting it off, today's the day. Even just getting the tree up counts as a win.\n\n🌟 Neighborhood walk for lights — Early-December nights in Colorado Springs are cold but clear, and plenty of neighborhoods are already lit up.\n\nWhat's your Sunday plan — adventure out or stay home and hunker down? 👇\n```",
+        "image_caption": "```\nSunday in Colorado Springs: Palmer Park hike (free), Acacia Park skating (~$13), library run, or finally putting up those holiday decorations. Five ways to end the weekend right before Monday hits.\n```",
+        "posting_time": "5:00 PM MT"
+      },
+      "article": {
+        "filename": "article-05-sunday-activities-colorado-springs.html",
+        "headline": "Before Monday Hits: 5 Things to Do with Your Kids Today in Colorado Springs",
+        "word_count": 604
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Before Monday Hits — Sunday Activities\n\n#### s5-sunday-activities-social (1080x1350)\n**Prompt:**\nA family silhouette walking on a wide mountain trail on a sunny late-autumn day in Colorado. Rocky mountain scenery in the background, golden grass and pine trees. The silhouettes show two adults and two children of different sizes. Warm golden afternoon light. No faces visible. Mood: relaxed, adventurous, end-of-weekend peace. Color palette: warm gold, deep cobalt sky, burnt sienna, forest green. Photography style, backlit golden hour. Clean trail path in the bottom third of the frame.\n\n#### s5-sunday-activities-hero (1200x630)\n**Prompt:**\nA wide outdoor winter scene of a small ice skating rink in a city park decorated with holiday lights and greenery. The rink is empty, illuminated, and inviting. Surrounding trees have string lights. No people, no signs. Mood: festive, cozy, holiday weekend. Color palette: soft white ice, warm string light amber, deep evergreen. Photography style, twilight hour. Clean ice surface at bottom of frame."
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "Pikes Peak Library District",
+          "url": "https://ppld.org",
+          "official": true,
+          "found_in": [
+            "articles/article-05-sunday-activities-colorado-springs.html"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

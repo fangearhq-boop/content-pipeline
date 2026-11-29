@@ -2,6 +2,50 @@
 
 ---
 
+## November 29, 2026
+
+### Story 1: Infant Bouncer Recalled After 7 Collapses — What COS Parents Need to Know
+- **Date:** 2026-11-29
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC Recall #27-092 (November 19, 2026); ~412 Kidsview infant bouncers sold on Amazon Aug 2022–Nov 2023; $60–$170; bouncers collapse while in use; 7 incidents (2 head injuries, 1 medical); remedy = Amazon gift card; stop use immediately; check cpsc.gov
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 2: AAP's New RSV Guidelines for 2026-2027: What Changed and Who Needs Protection This Season
+- **Date:** 2026-11-29
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** AAP updated RSV immunization guidance November 2026 Pediatrics; expanded second-season nirsevimab eligibility to children 8–19 months with high-risk conditions (prematurity, chronic lung disease, congenital heart disease, immunocompromised, Down syndrome); first-season guidance unchanged (all infants); nirsevimab = Beyfortus monoclonal antibody; covered by most insurance and VFC; source: healthychildren.org
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 3: D11 Bond Passes — What $775 Million in School Renovations Means for Colorado Springs Families
+- **Date:** 2026-11-29
+- **Tier:** T2
+- **Pillar:** Local News
+- **Key Facts:** Ballot Issue 4A passed Nov 3, 2026 ~51.68% yes; $775M bond — largest in D11 history; first D11 bond in 20+ years; Palmer High $150M; Holmes Middle $80M; AC upgrades district-wide; security/safety upgrades; ~23,000 students; construction begins 2027
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY (distinct from 2026-11-28 S3 D49 teacher cuts and 2026-11-27 S4 D11 boundary changes — this is a new bond result, different story type)
+
+### Story 4: Electric Safari Opens Tuesday — What COS Families Need to Know Before You Go
+- **Date:** 2026-11-29
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Electric Safari 2026 at Cheyenne Mountain Zoo opens Dec 2; advance tickets required, timed entries sell out; general public 5pm MT, members 4pm MT; members free but must reserve; runs through Jan 4 2027 (closed Dec 24–25); cmzoo.org
+- **Byline:** Jamie Rivera
+- **Status:** FOLLOW-UP (2026-11-28 S2 mentioned Electric Safari within December guide; this is a focused "opens Tuesday" preview with reservation details)
+
+### Story 5: Before Monday Hits: 5 Things to Do with Your Kids Today in Colorado Springs
+- **Date:** 2026-11-29
+- **Tier:** T3
+- **Pillar:** Evergreen
+- **Key Facts:** Palmer Park hike (free), Acacia Park skating (~$13), PPLD library run, holiday decorating, neighborhood lights walk; evergreen Sunday activity ideas
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY (Sunday activity roundup; 2026-11-28 S5 was winter survival tips — different format and purpose)
+
+---
+
 ## November 28, 2026
 
 ### Story 1: CPSC Holiday Pajama Recall Wave — Multiple November 2026 Children's Sleepwear Recalls
