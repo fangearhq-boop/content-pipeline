@@ -5,6 +5,51 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-11-29 (OFF DAY — Sunday. Offseason. CBA 2 days to Dec 1 lockout. Teruaki Sato 6yr/$120M OFFICIAL (physical cleared, ESPN/NBC Sports/CBS Sports confirmed Nov 27). Hiromi Itoh: agreed terms (AP/ESPN/MLB.com), physical still pending. Trevor Rogers 5yr/$120M OFFICIAL (Nov 27). Michael King (12-10, 3.26 ERA, 185 IP) still unsigned — Mets frontrunner per reports. Ben Brown (cervical spine surgery Nov 9) expected mid-2027. Insights: 11 findings — hashtag_count=1 WINNER (19th consecutive override, 1 hashtag used) + len_260+ WINNER + evening_18_24 WINNER + morning_06_12 LOSER + has_stat WINNER + has_allcaps WINNER + content_type=brief LOSER + len_140-200 LOSER + midday_12_18 LOSER minimized + recap_longform WINNER (Story 5).)
+
+### STORY 1: Teruaki Sato — OFFICIALLY a Cub
+- **Angle:** FOLLOW UP — NEW DEVELOPMENT. Physical cleared, 6yr/$120M OFFICIAL (ESPN/NBC Sports/CBS Sports confirmed). Triple Crown winner (.306/.383/.609, 39 HR, 106 RBI for Hanshin in 2026). Two-time CL MVP, five-time All-Star. Press conference Monday alongside Rogers + Itoh.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 1:15 PM CT, midday LOSER exception for Tier 1)
+- **Follow-Up Opportunities:**
+  - Rogers/Sato/Itoh Monday press conference → Tier 1 introductory coverage
+  - Sato HR projection, RF fit analysis → Tier 3 fan engagement
+
+### STORY 2: CBA 2-Day Countdown — Lockout Eve
+- **Angle:** FOLLOW UP. 48 hours until Dec 1 11:59 PM ET expiration. MLB filed federal lawsuit Nov 25. No deal expected; salary cap standoff unchanged. Last lockout = 99 days (2021-22). King window closing Tuesday.
+- **Tier:** 1-2
+- **Content Produced:** X Text Post (1 post — 3:45 PM CT, midday LOSER exception for urgency)
+- **Follow-Up Opportunities:**
+  - Lockout confirmed Dec 1 → Tier 1 breaking
+  - King signs before lockout → Tier 1 breaking
+  - CBA deal reached → Tier 1 breaking
+
+### STORY 3: Michael King — The Clock Is Ticking
+- **Angle:** FOLLOW UP. Best starter remaining (12-10, 3.26 ERA, 159 K, 185 IP in 2026). Mets frontrunner per recent reports. FanGraphs median: 4yr/$100M. Cubs need him. SIGNING WINDOW closes Tuesday.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 6:30 PM CT evening WINNER)
+- **Follow-Up Opportunities:**
+  - King signs with Cubs → Tier 1 breaking
+  - King signs elsewhere → Tier 2 "what's left" post
+  - Lockout before signing → Tier 2 "window closed" post
+
+### STORY 4: NL Central Power Shift Bold Take
+- **Angle:** NEW ANGLE. Brewers WS champs but losing pieces (Bauers to Boston 4yr/$58M). Cardinals in full rebuild. Cubs spent $240M in one week. Division belongs to Chicago now.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT evening WINNER)
+- **Follow-Up Opportunities:**
+  - Brewers add key piece → Tier 2 rival watch
+  - Cardinals/Pirates add star → Tier 3 division update
+
+### STORY 5: Offseason Recap Longform
+- **Angle:** recap_longform digest. Sato/Rogers OFFICIAL, Itoh pending, CBA 2 days, King unsigned. 2027 rotation state. 9:30 PM CT closer format.
+- **Tier:** 2
+- **Content Produced:** X Text Post recap_longform (~1,070 chars — X Premium long post, documented conflict with 280-char engine rule)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap format through offseason
+
+---
+
 ## 2026-11-26 (OFF DAY — Thanksgiving. Offseason. CBA 5 days to Dec 1 lockout. Hiromi Itoh (3.18 ERA, 172.2 IP — Nippon Ham) visited Chicago, decision imminent, Cubs and White Sox both in. Rogers 5yr/$120M + Sato 6yr/$120M both agreed this week ($240M). Michael King (12-10, 3.26 ERA) top remaining starter, Morosi says lands by end of week. Brewers won 2026 WS (franchise first), NLCS MVP Jake Bauers left for Boston 4yr/$58M, Cardinals in full rebuild. Joey Bart claimed off waivers from White Sox (No. 2 pick 2020, .214/44G). Insights: 11 findings — hashtag_count=3 LOSER (16th consecutive override, 1 hashtag used) + hashtag_count=1 WINNER + len_260+ WINNER + evening_18_24 WINNER + morning_06_12 LOSER + opening=statement WINNER + has_stat WINNER + has_allcaps WINNER + content_type=brief LOSER.)
 
 ### STORY 1: Hiromi Itoh — Decision Imminent, 5-Day CBA Window

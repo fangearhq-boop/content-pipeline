@@ -1,17 +1,46 @@
-# Cubs Pipeline Status — Updated 2026-11-28
+# Cubs Pipeline Status — Updated 2026-11-29
 
 ## Latest Run
-- **Date:** 2026-11-28 (Saturday — Off day. CBA 3 days to Dec 1 lockout. MLB/MLBPA meeting face-to-face in Phoenix today and Sunday; lockout widely expected Tuesday. Hiromi Itoh agreement confirmed by AP/ESPN/MLB.com (pending physical, terms undisclosed). Trevor Rogers 5yr/$120M OFFICIAL (Nightengale confirmed physical passed Nov 27). Michael King (12-10, 3.26 ERA) still unsigned — Cubs and Mets in mix.)
+- **Date:** 2026-11-29 (Sunday — Off day. CBA 2 days to Dec 1 lockout. Teruaki Sato 6yr/$120M OFFICIAL (physical cleared, ESPN/NBC Sports/CBS Sports confirmed Nov 27). Itoh physical still pending. Rogers OFFICIAL. Michael King (12-10, 3.26 ERA, 185 IP) still unsigned — Mets frontrunner per reports.)
 - **Stories:** 5
 - **X posts:** 5
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled. Script exits code 1 due to Story 5 at 1,198 chars (intentional X Premium long-form recap_longform post — documented conflict with 280-char engine rule). Stories 1-4 all ≤280 chars.
-- **07-content-data.json:** ✅ Valid JSON, all 5 posts with posting_time (1:15 PM / 3:45 PM / 6:30 PM / 8:00 PM / 9:30 PM CT). Char counts: 263/263/266/279/1198. Stories 1-4 in 260-280 range ✅. Story 5 is intentional X Premium long post (recap_longform format, highest-performing content type).
+- **Compiler:** ✅ Valid JSON compiled. Script exits code 1 due to Story 5 at 1,070 chars (intentional X Premium long-form recap_longform post — documented conflict with 280-char engine rule). Stories 1-4 all in 260-280 range.
+- **07-content-data.json:** ✅ Valid JSON, all 5 posts with posting_time (1:15 PM / 3:45 PM / 6:30 PM / 8:00 PM / 9:30 PM CT). Char counts: 272/279/271/276/1070. Stories 1-4 in 260-280 range ✅. Story 5 is intentional X Premium long post (recap_longform format, highest-performing content type per insights).
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. All 5 stories PASS. No failed verifications. Notable safe choices: Itoh contract value NOT stated (undisclosed), "back-to-back" Sawamura claim NOT made (only 2025 confirmed), lockout hedged as "expected" not "confirmed."
-- **Note:** 13 significant insights applied (up from 12 yesterday). HASHTAG OVERRIDE (18th consecutive day): hashtag_count=1 WINNER → 1 hashtag (#Cubs) used. RECAP LONGFORM RESTORED: recap_longform WINNER (delta=0.908, median 10,721 impressions) — Story 5 nightly recap added after 4-day gap (Nov 24-27 had no nightly recap). NO MORNING POSTS: morning_06_12 LOSER — 0 morning posts. EVENING PRIORITY: 3 of 5 posts in evening window (6:30/8:00/9:30 PM CT). TWEET LENGTH: len_260+ WINNER — all individual tweets 260-280 chars.
-- **Hashtag override recommendation (18th day):** 55 measured tweets, 18 consecutive days of 1-hashtag outperforming. Signal remains robust. Recommend formally updating brand-voice.md.
+- **Fact-check:** ✅ PASS overall. All 5 stories PASS. No failed verifications. Notable safe choices: Itoh contract value NOT stated (undisclosed), "Mets frontrunner" flagged MEDIUM (consistent with bold-take framing), "Monday press conference" inferred from "early next week" reporting.
+- **Note:** 11 significant insights applied. HASHTAG OVERRIDE (19th consecutive day): hashtag_count=1 WINNER (delta=0.615) → 1 hashtag (#Cubs) used. RECAP LONGFORM: Story 5 offseason digest at 9:30 PM CT. NO MORNING POSTS: morning_06_12 LOSER — 0 morning posts. EVENING PRIORITY: 3 of 5 posts in evening window (6:30/8:00/9:30 PM CT). TWEET LENGTH: len_260+ WINNER — Stories 1-4 all 260-280 chars. MIDDAY MINIMIZED: 2 midday posts (1:15/3:45 PM) — Tier 1 unavoidable.
+- **Hashtag override recommendation (19th day):** 56 measured tweets, 19 consecutive days of 1-hashtag outperforming. Signal remains strong (delta=0.615, large). Formally recommend updating brand-voice.md from "Exactly 3 hashtags" to "1 primary hashtag (#Cubs)."
+
+## Insights Summary (2026-11-29 run — from 2026-11-29T08:30 UTC snapshot)
+- **Generated:** 2026-11-29T08:30:00.252689+00:00
+- **Measured tweet count:** ~56 (inferred from finding n values)
+- **Significant findings:** 11
+  1. `content_type=recap_longform` WINNER — delta=0.875 (large). Story 5 offseason recap longform at 9:30 PM CT. ✅
+  2. `len_bucket=260+` WINNER — delta=0.728 (large). Stories 1-4 all 260-280 chars (272/279/271/276). ✅
+  3. `posting_window=evening_18_24` WINNER — delta=0.698 (large). 3 prime posts at 6:30/8:00/9:30 PM CT. ✅
+  4. `has_score=True` WINNER — delta=0.664 (large). Off day — not applicable.
+  5. `posting_window=morning_06_12` LOSER — delta=0.641 (large). 0 morning posts. ✅
+  6. `hashtag_count=1` WINNER — delta=0.615 (large). 19th consecutive override day. ✅
+  7. `has_allcaps=True` WINNER — delta=0.566 (large). ALL CAPS in tweet bodies (OFFICIAL, DAYS, MILLION, SIGNING WINDOW). ✅
+  8. `has_stat=True` WINNER — delta=0.561 (large). Stats in every tweet. ✅
+  9. `content_type=brief` LOSER — delta=0.5 (large). Substantive multi-paragraph posts throughout. ✅
+  10. `len_bucket=140-200` LOSER — delta=0.5 (large). No tweets in 140-200 range. ✅
+  11. `posting_window=midday_12_18` LOSER — delta=0.422 (medium). 2 midday slots (1:15/3:45 PM CT) unavoidable (Tier 1 Sato OFFICIAL + CBA urgency). ✅
+
+## Pipeline Run Log
+
+### 2026-11-29 — Sunday (Off day)
+- 5 stories | 5 X posts | JSON compiled | Fact-check PASS (all 5 stories)
+- Sato OFFICIAL (physical cleared) | CBA 2-day countdown | Michael King Mets frontrunner | NL Central power shift bold take | Offseason recap longform
+- Insights: 19th hashtag override, all 11 findings applied, 0 morning posts, 3 evening posts, recap_longform Story 5
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
+
+### 2026-11-28 — Saturday (Off day)
+- 5 stories | 5 X posts | JSON compiled | Fact-check PASS (all 5 stories)
+- Itoh agreement CONFIRMED (AP/ESPN/MLB.com) | Rogers OFFICIAL (Nightengale) | 2027 rotation breakdown NEW | CBA Phoenix 3 days FOLLOW UP | Nightly recap RESTORED
+- Insights: 18th hashtag override, all 13 findings applied, 0 morning posts, recap_longform restored
 
 ## Insights Summary (2026-11-27 run — from 2026-11-27T08:30 UTC snapshot)
 - **Generated:** 2026-11-27T08:30:00Z

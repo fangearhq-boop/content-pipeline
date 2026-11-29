@@ -1,0 +1,324 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-11-29",
+  "compiled_at": "2026-11-29T09:17:05.824962+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Teruaki Sato — OFFICIALLY a Cub",
+      "tier": 0,
+      "status": "",
+      "angle": "Official announcement update. Physical cleared. 6yr/$120M now official. Triple Crown winner (.306/.383/.609, 39 HR, 106 RBI in 2026). Two-time CL MVP, five-time All-Star. Press conference alongside Rogers + Itoh scheduled early next week.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Teruaki Sato's physical cleared. The 6-year, $120M deal is now OFFICIAL.\n\nThe NPB Triple Crown winner: .306/.383/.609, 39 HR, 106 RBI for Hanshin in 2026. Two-time CL MVP. Five-time All-Star. Coming to Wrigley.\n\nHe'll be introduced Monday alongside Rogers and Itoh.\n\n#Cubs",
+          "posting_time": "1:15 PM CT",
+          "tweet_type": "FOLLOW UP (Tier 1) — NEW DEVELOPMENT (physical cleared, deal officially announced by Cubs Nov 27)",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 272
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Teruaki Sato — OFFICIALLY a Cub\n**Status:** FOLLOW UP — NEW DEVELOPMENT\n**Confidence:** HIGH\n**Key facts:**\n- Teruaki Sato agreed to 6yr/$120M with Cubs (reported Nov 24 as pending physical)\n- Official announcement made by Cubs on Friday, Nov 27 (ESPN confirms \"Cubs finalize deal with OF Teruaki Sato\")\n- Physical cleared (Friday announcement implies physical passed — pending physical was the remaining condition)\n- 2026 NPB stats (Hanshin Tigers): .306/.383/.609, 39 HR, 106 RBI — Triple Crown winner\n- Two-time CL MVP (Central League), five-time All-Star, three-time Gold Glove Award\n- Cubs also paid ~$20M posting fee to Hanshin Tigers\n- Press conference scheduled for Monday early next week alongside Rogers and Itoh\n- Will play RF (replacing Seiya Suzuki, who declined QO and is now a FA)\n**Sources:**\n- ESPN (Nov 27): https://www.espn.com/mlb/story/_/id/50614117/cubs-finalize-deals-p-trevor-rogers-teruaki-sato\n- NBC Sports (Nov 27): https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-27/cubs-teruaki-sato-finalize-six-year-contract\n- CBS Sports: https://www.cbssports.com/mlb/news/cubs-teruaki-sato-free-agency-contract/\n- Bleacher Report: https://bleacherreport.com/articles/25529958-teruaki-sato-cubs-reportedly-agree-contract-full-details-revealed-new-mlb-rumors\n- MLB.com: https://www.mlb.com/news/teruaki-sato-prior-cubs-connections-before-contract",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ESPN (Nov 27)",
+          "url": "https://www.espn.com/mlb/story/_/id/50614117/cubs-finalize-deals-p-trevor-rogers-teruaki-sato",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "NBC Sports (Nov 27)",
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-27/cubs-teruaki-sato-finalize-six-year-contract",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/mlb/news/cubs-teruaki-sato-free-agency-contract/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25529958-teruaki-sato-cubs-reportedly-agree-contract-full-details-revealed-new-mlb-rumors",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/teruaki-sato-prior-cubs-connections-before-contract",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "MLB.com"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "CBA 2-Day Countdown — Lockout Eve",
+      "tier": 0,
+      "status": "",
+      "angle": "2 days. 11:59 PM ET Tuesday. MLB filed preemptive federal lawsuit Nov 25. Owners want hard salary cap; union says no. No deal expected. What it means: Michael King window closing fast. Cubs already protected Rogers/Sato/Itoh before the wall hits.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "48 hours until the CBA expires at 11:59 PM ET Tuesday.\n\nMLB filed a federal lawsuit to protect the right to lock out. No deal in sight. Last lockout: 99 DAYS. The window for Michael King (3.26 ERA, 185 IP) closes Tuesday night.\n\nRogers. Sato. Itoh. King is the last piece.\n\n#Cubs",
+          "posting_time": "3:45 PM CT",
+          "tweet_type": "FOLLOW UP (Tier 1-2)",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 279
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "CBA 2-Day Countdown — Lockout Eve\n**Status:** FOLLOW UP\n**Confidence:** HIGH\n**Key facts:**\n- CBA expires at 11:59 PM ET on Tuesday, December 1, 2026\n- As of today (Nov 29): 2 days remain\n- MLB filed preemptive federal lawsuit on Nov 25 to protect right to implement lockout; MLBPA called it \"completely frivolous\"\n- Core dispute: MLB wants hard salary cap ($258.2M in 2028) + payroll floor ($180.2M); union flatly rejects any salary cap\n- MLB also no longer proposing escrow as part of cap system (minor concession)\n- MLB/MLBPA met face-to-face in Phoenix on Sunday/Monday (Nov 29-30) in final push\n- No deal expected — lockout appears imminent per multiple outlets\n- Manfred says decision will be made \"at the last possible moment\"\n- Precedent: 2021-22 lockout started Dec 2, lasted 99 days\n- Impact on Cubs: Rogers/Sato OFFICIAL, Itoh agreement in place. King unsigned — window closes Tuesday night.\n**Sources:**\n- CBS Sports: https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/\n- ESPN: https://www.espn.com/mlb/story/_/id/50370123/lockout-salary-cap-cba-labor-battle-faq\n- InsiderSport (MLB federal lawsuit): https://insidersport.com/2026/11/27/mlb-players-association-lawsuit-salary\n- Ministry of Sport: https://ministryofsport.com/mlb-files-federal-lawsuit-to-protect-lockout-as-cba-expires-december-1/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/mlb/story/_/id/50370123/lockout-salary-cap-cba-labor-battle-faq",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "InsiderSport (MLB federal lawsuit)",
+          "url": "https://insidersport.com/2026/11/27/mlb-players-association-lawsuit-salary",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Ministry of Sport",
+          "url": "https://ministryofsport.com/mlb-files-federal-lawsuit-to-protect-lockout-as-cba-expires-december-1/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Michael King — The Clock Is Ticking",
+      "tier": 0,
+      "status": "",
+      "angle": "King (12-10, 3.26 ERA, 185 IP, 159 K — career high) still unsigned with 2 days left. Mets appear to be frontrunner per recent coverage. Cubs need him. If he goes elsewhere, the rotation goes Itoh/Assad/plus-maybes for the first half. Urgency is real.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Michael King (12-10, 3.26 ERA, 159 K in 2026) is the best starter left on the market.\n\nThe Mets are the frontrunner. The Cubs need him. Contract projection: 4yr/$100M (FanGraphs median). CBA dies Tuesday. The SIGNING WINDOW closes in 48 hours.\n\nJed. Make the call.\n\n#Cubs",
+          "posting_time": "6:30 PM CT",
+          "tweet_type": "FOLLOW UP (Tier 2)",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "warning",
+        "claims_checked": 0,
+        "claims_flagged": 1,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Michael King — The Clock Is Ticking\n**Status:** FOLLOW UP\n**Confidence:** HIGH (unsigned status); MEDIUM (Mets frontrunner claim)\n**Key facts:**\n- Michael King: RHP, 12-10, 3.21 ERA, 1.18 WHIP, 159 K, career-high 185 IP in 2026 with San Diego Padres\n- Opted out of remaining $32M player option with Padres on Oct 30, 2026\n- Currently a free agent; both Cubs and Mets linked in multiple reports\n- Mets appear to be more active suitor per recent coverage (Mets already signed Tarik Skubal; King would add to rotation)\n- Industry insider said he \"wholeheartedly believes\" King will find a home by end of this week\n- Contract projections: FanGraphs median = 4yr/$100M; Bowden (The Athletic) = 4yr/$118M; Pouliot = 5yr/$140M\n- CBA deadline: If King doesn't sign by Tuesday, market freezes until lockout ends\n- King beat the Cubs in 2026 Wild Card Series: 7 IP, 1 H, 8 K (against them)\n- Cubs' rotation need: If King doesn't sign here, Opening Day rotation = Itoh/Assad/+ depth with Steele/Horton recovering\n**Sources:**\n- Yahoo Sports (Cubs target): https://sports.yahoo.com/articles/cubs-free-agent-target-michael-160000514.html\n- Last Word on Sports (Mets interest): https://lastwordonsports.com/baseball/2026/11/24/mets-target-michael-king/\n- Gaslamp Ball (opt-out confirmed): https://www.gaslampball.com/san-diego-padres-news/62936/michael-king-has-opted-out\n- Yahoo Sports (all eyes on King): https://sports.yahoo.com/mlb/articles/eyes-shift-michael-king-3-110005491.html\n- MLB.com (Nov 24 rumors): https://www.mlb.com/amp/news/mlb-rumors-and-2026-27-free-agent-news-november-24.html",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Yahoo Sports (Cubs target)",
+          "url": "https://sports.yahoo.com/articles/cubs-free-agent-target-michael-160000514.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Last Word on Sports (Mets interest)",
+          "url": "https://lastwordonsports.com/baseball/2026/11/24/mets-target-michael-king/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Gaslamp Ball (opt-out confirmed)",
+          "url": "https://www.gaslampball.com/san-diego-padres-news/62936/michael-king-has-opted-out",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Yahoo Sports (all eyes on King)",
+          "url": "https://sports.yahoo.com/mlb/articles/eyes-shift-michael-king-3-110005491.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "MLB.com (Nov 24 rumors)",
+          "url": "https://www.mlb.com/amp/news/mlb-rumors-and-2026-27-free-agent-news-november-24.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "NL Central Bold Take — The Cubs Are Claiming This Division",
+      "tier": 0,
+      "status": "",
+      "angle": "Brewers won the World Series in 2026 and are losing key pieces (Bauers to Boston). Cardinals in full rebuild. Cubs spent $240M+ in one week. If Itoh's physical clears and King signs, the NL Central power structure flips before spring training begins.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The Brewers won the World Series in 2026. Their NLCS MVP is now in Boston. The Cardinals traded Arenado and Contreras and are rebuilding for 2028.\n\nThe Cubs just spent $240 MILLION in one week.\n\nThis division belongs to Chicago — the North Side is just getting started.\n\n#Cubs",
+          "posting_time": "8:00 PM CT",
+          "tweet_type": "NEW ANGLE (Tier 2) — Bold take",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 276
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "NL Central Bold Take — The Cubs Are Claiming This Division\n**Status:** NEW ANGLE\n**Confidence:** HIGH (all signing facts well-sourced)\n**Key facts:**\n- Brewers won 2026 World Series (franchise first title)\n- Jake Bauers (NLCS MVP, 26 HR in 2026) signed with Boston Red Sox: 4yr/$58M — Brewers lose their breakout star\n- Cardinals in full rebuild: traded Nolan Arenado, Brendan Donovan, Dustin May, Willson Contreras (Red Sox trade)\n- Cubs committed $240M+ in one week: Rogers $120M + Sato $120M (Itoh undisclosed)\n- Cubs 2027 projected lineup: Sato (RF), Amaya (C), + existing Cubs core + Bart depth\n- Cubs 2027 rotation window: Rogers + Itoh + Assad (confirmed) + Steele/Horton returning mid-2027\n- If King signs here: Cubs have arguably the NL's best rotation by mid-2027\n- Context: Brewers (defending champs but losing pieces), Cardinals (rebuilding for 2028+), Cubs (all-in now)\n**Sources:** Established from previous pipeline runs (Nov 26 rival watch, Nov 25 $240M week), confirmed by ongoing research.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Offseason Recap Longform — 10 Days That Changed the Cubs",
+      "tier": 0,
+      "status": "",
+      "angle": "State-of-the-offseason digest. What the Cubs did in one insane week: Rogers ($120M), Sato ($120M), Itoh (pending). What's left (King). What it means (2027 rotation depth). Nightly recap format.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "In case you missed Cubs news this weekend:\n\n> ✅ Teruaki Sato 6yr/$120M is OFFICIAL\n   - Physical cleared; Cubs introducing him Monday alongside Rogers and Itoh\n   - Triple Crown winner in Japan: .306/.383/.609, 39 HR, 106 RBI for Hanshin in 2026\n   - Two-time CL MVP, five-time All-Star — coming to RF at Wrigley\n\n> ✅ Trevor Rogers 5yr/$120M is OFFICIAL\n   - Physical passed Nov 27 (Nightengale confirmed)\n   - 2.90 ERA over final 20 starts in 2026, 121 innings — the left-handed anchor this rotation needed\n\n> ⏳ Hiromi Itoh: Agreed terms, physical pending\n   - 3.18 ERA, 172.2 IP, only 34 walks in 2026 for Nippon Ham\n   - Terms not disclosed; physical must clear before lockout Tuesday\n\n> ⚠️ CBA expires Tuesday, 11:59 PM ET — 48 hours\n   - MLB filed federal lawsuit to protect lockout. No deal expected.\n   - Michael King (12-10, 3.26 ERA) still unsigned — Mets frontrunner, window closing fast\n\n> 📊 2027 rotation: Rogers · Itoh (pending) · Assad confirmed · Steele/Horton returning mid-2027\n\nOne of these every night. Follow for the daily Cubs offseason wrap.\n\n#Cubs",
+          "posting_time": "9:30 PM CT",
+          "tweet_type": "recap_longform (Tier 2 — insights WINNER)",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 1070
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 5,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Offseason Recap Longform — 10 Days That Changed the Cubs\n**Status:** NEW ANGLE (recap_longform format)\n**Confidence:** HIGH (all items well-sourced)\n**Key facts synthesized:**\n- Signings this offseason block:\n- Trevor Rogers: 5yr/$120M (physical passed Nov 27 — OFFICIAL)\n- Teruaki Sato: 6yr/$120M (OFFICIAL Nov 27 — NPB Triple Crown winner)\n- Hiromi Itoh: Agreed terms Nov 27 (pending physical — 3.18 ERA, 172.2 IP, 34 BB in 2026)\n- Joey Bart: Waiver claim from White Sox (Nov 20)\n- CBA: 2 days left. Window closing Tuesday.\n- Still available: Michael King (12-10, 3.26 ERA)\n- Rotation outlook: Rogers + Itoh (pending) + Assad confirmed; Steele/Horton/Brown mid-2027\n- Press conferences: Rogers + Sato + Itoh all Monday early next week\n**Note:** Itoh terms NOT disclosed. Do NOT state contract value for Itoh.",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 5, Post 5: 1070 chars (over 280 limit)"
+    ],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
