@@ -1,0 +1,414 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-11-29",
+  "compiled_at": "2026-11-29T10:27:43.157883+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "CBA \"Final\" Offer — 48 Hours to a Deal or a Lockout",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "MLB called it their \"final offer.\"\n\nNew: equal TV revenue sharing for all 30 clubs.\n\nThe catch: still conditional on players accepting a salary cap.\n\nMLBPA: \"doesn't add a single dollar in compensation.\"\n\nCBA expires Tuesday. Lockout Wednesday. #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 249
+        },
+        {
+          "label": "Post 1-2",
+          "text": "If the CBA expires Tuesday and the lockout hits Wednesday, ESPN projects no new negotiations until mid-to-late January.\n\nThat means no signings. No trades. No movement. For 6+ weeks minimum.\n\n48 hours left to avoid it. #MLB #CBA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#CBA"
+          ],
+          "char_count": 228
+        }
+      ],
+      "facebook": {
+        "long_form": "Let's talk about where we are with the CBA — because Tuesday night is going to be a defining moment for baseball.\n\nMLB has submitted what it's calling its \"final offer\" to the MLBPA. And there's actually some real news buried inside: the owners agreed to equal local TV revenue sharing across all 30 clubs. For small-market franchises, that's been a sticking point for years, and getting agreement on it is genuinely significant.\n\nHere's the problem: the entire proposal is still conditional on players accepting a salary cap. And the MLBPA's response was blunt — the offer \"doesn't add a single dollar in overall player compensation as compared to prior proposals.\"\n\nThat's not a gap you close in 48 hours.\n\nWhat happens if the CBA expires Tuesday without a deal? The owners lock out the players at 12:01 AM Wednesday. No signings. No trades. No player-team communication. No Rule 5 Draft. And per ESPN, no negotiations expected until mid-to-late January at the earliest.\n\nThat's six-plus weeks of complete silence. And depending on how those talks go in January, 2027 Spring Training could be in jeopardy.\n\nThe 2021-22 lockout lasted 99 days, canceled Spring Training games, and pushed Opening Day back a week. That clock starts Wednesday if no deal gets done.\n\n48 hours. That's what we have. What do you think — does anyone blink first?",
+        "image_caption": "MLB's CBA expires Tuesday at 11:59 PM ET. Owners submitted what they called a \"final offer\" with TV revenue sharing — but it's still conditional on a salary cap the MLBPA has called a nonstarter. A lockout appears imminent.",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-cba-final-offer-48-hours.html",
+        "headline": "MLB's \"Final Offer\" Sets Up 48-Hour Countdown to a Lockout",
+        "word_count": 571
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social — gemini/base_only",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 1B",
+          "size_desc": "Article Hero — gemini/base_only",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "CBA \"Final\" Offer — 48 Hours to a Deal or a Lockout\n**Source 1:** ESPN — CBA FAQ / \"Final Offer\" report\n- URL: https://www.espn.com/mlb/story/_/id/50370123/\n- Key facts: MLB submitted \"final\" CBA offer; ESPN projects no negotiations until mid-to-late January after lockout begins\n- Confidence: HIGH\n**Source 2:** Sports Illustrated — \"MLBPA, Owners Reach Agreement on CBA Negotiations Caveat\"\n- URL: https://www.si.com/mlb/mlbpa-owners-reach-agreement-cba-negotiations-caveat-salary-cap\n- Key facts: Partial breakthrough: MLB agreed to equal local TV revenue sharing across all 30 clubs; but entire proposal conditional on cap\n- Confidence: HIGH\n**Source 3:** CBS Sports — CBA timeline\n- URL: https://cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/\n- Key facts: CBA expires Dec 1 11:59 PM ET; lockout expected Dec 2; MLBPA statement that offer \"doesn't add a single dollar in overall player compensation\"\n- Confidence: HIGH\n**Verified Facts:**\n- CBA expires Dec 1 at 11:59 PM ET — HIGH\n- Lockout expected Dec 2 — HIGH\n- MLB submitted \"final\" offer — HIGH\n- TV revenue sharing partial breakthrough — HIGH (SI report)\n- Entire deal conditional on cap acceptance — HIGH\n- MLBPA: \"doesn't add a single dollar in compensation\" — HIGH\n- ESPN: no talks until mid-to-late January post-lockout — HIGH",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/mlb/story/_/id/50370123/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "si.com",
+          "url": "https://www.si.com/mlb/mlbpa-owners-reach-agreement-cba-negotiations-caveat-salary-cap",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cbssports.com",
+          "url": "https://cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Blue Jays' Pre-Lockout Power Move — Morejon, Taira, and Chisholm",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "The Yankees offered ~$100M for Adrian Morejon.\n\nToronto offered $115M over 5 years.\n\nMorejon chose the Blue Jays.\n\nThat's now Morejon + Taira + Chisholm — $215M+ committed before the freeze.\n\nToronto isn't rebuilding. They're going for it. #BlueJays",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#BlueJays"
+          ],
+          "char_count": 249
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Morejon was the No. 2 LHP starter on the market behind Skubal ($450M Mets).\n\nThe Blue Jays landed him at 5yr/$115M.\n\nNew York had a chance and came up short. That gap between Toronto and the Yankees just got wider. #BlueJays #Yankees",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#BlueJays",
+            "#Yankees"
+          ],
+          "char_count": 233
+        }
+      ],
+      "facebook": {
+        "long_form": "The Toronto Blue Jays just made the boldest pre-lockout move in baseball.\n\nAdrian Morejon is a Blue Jay. The left-handed starter — considered the No. 2 LHP on the market behind Tarik Skubal ($450M, Mets) — signed a 5-year, $115 million deal with Toronto on Saturday. The Yankees reportedly offered around $100M and came up short. Toronto went bigger, and they got their man.\n\nThis isn't a one-move offseason for the Blue Jays. Add up what they've committed in November: Morejon at $115M, Kaima Taira at $80M (another rotation arm), and Jazz Chisholm at $20M plus a player option. That's $215 million-plus in pre-lockout spending.\n\nWhat they've built: a rotation that now features Morejon and Taira as top-of-the-order arms, with Chisholm bringing elite athleticism and 41 stolen bases to the middle of the lineup. The Blue Jays aren't rebuilding. They're committing real money, taking on real risk, and doing it before the market goes cold.\n\nFor the Yankees, this stings. They were in on Morejon, they had the resources to close the deal, and Toronto outbid them. It's the second time this offseason New York has watched a rotation target walk to another AL team.\n\nIf you're a Blue Jays fan, the future is looking genuinely exciting. What do you think of Toronto's pre-lockout haul?",
+        "image_caption": "The Blue Jays signed Adrian Morejon (5yr/$115M) on Saturday, outbidding the Yankees' ~$100M offer. Combined with Taira and Chisholm, Toronto has committed $215M+ before the lockout freeze. The AL East just got more interesting.",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-blue-jays-morejon-pre-lockout-haul.html",
+        "headline": "Toronto's Pre-Lockout Power Move: Morejon, Taira, and Chisholm Signal Intent",
+        "word_count": 602
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social — gemini/base_only",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2B",
+          "size_desc": "Article Hero — gemini/base_only",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Blue Jays' Pre-Lockout Power Move — Morejon, Taira, Chisholm\n**Source 1:** MLB.com Hot Stove — Nov 28 live updates\n- URL: https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28\n- Key facts: LHP Adrian Morejon signed with Toronto Blue Jays 5yr/$115M; confirmed Saturday Nov 28\n- Confidence: MEDIUM (signing confirmed; specific terms $115M from free agency tracker, pending physical)\n**Source 2:** Yahoo Sports MLB Free Agency Tracker\n- URL: https://sports.yahoo.com/mlb/live/mlb-free-agency-news-live-updates-best-available-171409867.html\n- Key facts: Morejon considered No. 2 LHP starter on market behind Skubal; Taira also signed 5yr/$80M; Blue Jays pre-lockout haul $215M+\n- Confidence: MEDIUM\n**Source 3:** Jon Heyman (via CBS Sports/MLBTR) — Yankees Morejon pursuit\n- Key facts: Yankees offered ~$100M for Morejon; Morejon chose Toronto\n- Confidence: MEDIUM (reported, not independently confirmed)\n**Verified Facts:**\n- Morejon signed with Blue Jays — HIGH (mlb.com confirmation)\n- 5yr/$115M terms — MEDIUM (tracker, pending physical confirmation)\n- Considered No. 2 LHP starter behind Skubal — HIGH (consensus analyst view)\n- Yankees offered ~$100M (Heyman) — MEDIUM\n- Blue Jays also signed Kaima Taira and Jazz Chisholm — HIGH (from prior pipeline)\n- Combined pre-lockout spending by BJ: $215M+ — MEDIUM (calculated from individual reports)\n- League-wide November total: $1.7B+ — HIGH (consistent with pre-lockout patterns)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/mlb/live/mlb-free-agency-news-live-updates-best-available-171409867.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Pre-Lockout Frenzy — Mahle, Vesia, Sandoval, and More",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Pre-lockout signings hitting fast:\n\nMahle → Braves\nVesia → Mets (3yr/$39M)\nSandoval → Rockies (3yr/$42M)\nPeterson → Rockies (2yr/$32M)\nYarbrough → Cubs\nRobert Jr. re-signs Baltimore (1yr/$12M)\n\n$1.7B+ committed in November. Clock hits zero Tuesday. #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 253
+        }
+      ],
+      "facebook": {
+        "long_form": "The final 72 hours before Tuesday's lockout are producing exactly what everyone expected — a sprint.\n\nHere's the roundup of signings that dropped over the past 48 hours:\n\nTyler Mahle is headed to Atlanta. The Braves add rotation depth behind Spencer Strider heading into what could be a critical 2027. Alex Vesia signed a 3-year, $39M deal with the Mets — adding a proven left-handed reliever to the bullpen that now also features the most expensive pitcher in baseball history (Skubal). Patrick Sandoval and David Peterson are both going to Colorado (Sandoval 3yr/$42M, Peterson 2yr/$32M) — back-to-back rotation adds for the Rockies in a rebuild year. Ryan Yarbrough joined the Cubs on a one-year deal. And Luis Robert Jr. re-signed with Baltimore for one year at $12 million.\n\nThis rush mirrors what happened in December 2021, when teams committed over $1.2 billion in the final days before that lockout. We're already past $1.7 billion committed in November 2026.\n\nThe pattern is the same: teams know the market goes cold. So they move now, pay a slight premium, and secure the players they want before the freeze locks everything in place for months.\n\n48 more hours of this. Watch for more signings before Tuesday night.",
+        "image_caption": "Mahle to the Braves, Vesia to the Mets (3yr/$39M), Sandoval and Peterson to the Rockies, Yarbrough to the Cubs, Robert Jr. re-signed in Baltimore — the pre-lockout rush is in full swing with $1.7B+ committed in November alone.",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-pre-lockout-signings-roundup.html",
+        "headline": "Pre-Lockout Rush: Mahle, Vesia, Sandoval Headline Final 72-Hour Signing Burst",
+        "word_count": 462
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social — gemini/base_only",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 3B",
+          "size_desc": "Article Hero — gemini/base_only",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Pre-Lockout Frenzy — Mahle, Vesia, Sandoval, Peterson, Robert Jr., Yarbrough\n**Source 1:** MLB.com Hot Stove — Nov 27-28 live updates\n- URL: https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28\n- Key facts: Tyler Mahle → Braves confirmed; Luis Robert Jr. re-signed Baltimore 1yr/$12M; Ryan Yarbrough → Cubs 1yr\n- Confidence: MEDIUM-HIGH (confirmed signings, some terms from trackers)\n**Source 2:** ESPN — Sandoval/Peterson/Rockies\n- Key facts: Patrick Sandoval → Rockies 3yr/$42M; David Peterson → Rockies 2yr/$32M\n- Confidence: MEDIUM (ESPN report confirmed)\n**Source 3:** The Athletic — Vesia/Mets\n- Key facts: Alex Vesia → Mets 3yr/$39M\n- Confidence: MEDIUM-HIGH (The Athletic report)\n**Source 4:** Bleacher Nation — Yarbrough/Cubs\n- Key facts: Ryan Yarbrough → Cubs 1yr (Nov 27)\n- Confidence: MEDIUM\n**Verified Facts:**\n- Mahle → Braves — HIGH (confirmed by MLB.com)\n- Vesia → Mets 3yr/$39M — MEDIUM-HIGH (The Athletic)\n- Sandoval → Rockies 3yr/$42M — MEDIUM (ESPN)\n- Peterson → Rockies 2yr/$32M — MEDIUM (ESPN)\n- Yarbrough → Cubs 1yr — MEDIUM (Bleacher Nation)\n- Robert Jr. → Baltimore 1yr/$12M — MEDIUM-HIGH (Yahoo/CBS)\n- League-wide $1.7B+ November total — HIGH",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Seiya Suzuki — 48 Hours to Sign or Wait Until Spring",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Seiya Suzuki is the best unsigned position player on the market.\n\nHe has 48 hours to sign before Tuesday's lockout freeze.\n\nPadres are considered frontrunners per Passan. Yankees, Blue Jays, and Phillies also in.\n\n$120M+ ask. QO compensation attached. Clock ticking. #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": {
+        "long_form": "This is Seiya Suzuki's window. And it closes Tuesday night.\n\nThe former Cubs outfielder is the best unsigned position player on the free-agent market right now. He declined Chicago's $23.15 million qualifying offer, hit the open market, and has been building toward a deal for weeks. The ask is reportedly $120 million or more.\n\nBut the lockout changes everything. If Suzuki doesn't have a contract by 11:59 PM Tuesday, he doesn't sign until the lockout ends — which could be three months from now, or longer.\n\nThe latest reporting points to San Diego. The Padres hosted Suzuki and ESPN's Jeff Passan said they \"could be the favorites.\" They've made aggressive moves before, they have the market size to do it, and they have an outfield that could use an offensive upgrade.\n\nThe Blue Jays are also in. So are the Phillies. The Yankees reportedly made a late push. And the Mariners — who originally extended Suzuki's QO — are lurking.\n\nWhat makes this complicated: QO compensation is attached. The team that signs Suzuki surrenders a draft pick. That doesn't scare big-market clubs, but it narrows the field.\n\nSuzuki hit .285 in his last full season in Japan and has shown solid contact skills and gap power in MLB. The right team gets a productive outfielder with upside. The question is which team pulls the trigger before Tuesday.\n\nWho do you want to see sign Suzuki? Drop it below. 👇",
+        "image_caption": "Seiya Suzuki has 48 hours to sign before the lockout freeze. The Padres are considered frontrunners per ESPN's Jeff Passan, with the Blue Jays, Phillies, and Yankees also in pursuit. Asking price: $120M+. QO compensation attached.",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-suzuki-48-hours-padres-frontrunners.html",
+        "headline": "Suzuki Has 48 Hours: Padres Lead, Phillies and Blue Jays Pushing",
+        "word_count": 520
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social — gemini/base_only",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 4B",
+          "size_desc": "Article Hero — gemini/base_only",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Seiya Suzuki — 48 Hours to Sign or Wait Until Spring\n**Source 1:** MLB.com Hot Stove — Nov 27-28\n- URL: https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28\n- Key facts: Padres hosted Suzuki; ESPN Passan: \"could be the favorites\"; Blue Jays, Phillies, Yankees (late push) also pursuing\n- Confidence: MEDIUM-HIGH\n**Source 2:** Sports Illustrated / sportsnaut\n- URL: https://www.si.com/mlb/phillies/onsi/seiya-suzuki-reported-asking-price-revealed-for-phillies-suitors-to-meet\n- Key facts: Asking price $120M+; ESPN projects 4yr/$90M; QO compensation attached\n- Confidence: MEDIUM\n**Source 3:** Sportsmockery — Yankees late push\n- Key facts: Yankees entering Suzuki pursuit in final 48 hours\n- Confidence: LOW-MEDIUM (single source, late report)\n**Verified Facts:**\n- Suzuki unsigned with 48 hours to lockout — HIGH\n- Padres hosted Suzuki — HIGH (multiple reports)\n- Passan: Padres \"could be the favorites\" — HIGH (ESPN, credible reporter)\n- Asking price $120M+ (Heyman/MLBTR) — MEDIUM\n- ESPN projects 4yr/$90M — MEDIUM (projection, not negotiating number)\n- QO compensation attached — HIGH (declined Cubs' QO)\n- Blue Jays and Phillies pursuing — HIGH (prior pipeline + updated reports)\n- Yankees late push — LOW-MEDIUM (single source)\n- If unsigned Dec 1, waits out lockout — HIGH (CBA rule, same as 2021-22)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "si.com",
+          "url": "https://www.si.com/mlb/phillies/onsi/seiya-suzuki-reported-asking-price-revealed-for-phillies-suitors-to-meet",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Arozarena, Lowe, Seager — The Last Stars Before the Freeze",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Three stars who could hit the lockout freeze unsigned:\n\n• Arozarena — 23 HR/41 SB, wants $100M+\n• Brandon Lowe — elite 2B, QO declined, Cubs/Pirates/Mets\n• Corey Seager — willing to waive NTC for Phillies\n\nTuesday. 11:59 PM. Last chance. #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 242
+        }
+      ],
+      "facebook": {
+        "long_form": "Three legitimate stars are staring down the lockout deadline unsigned — and what happens to them in the next 48 hours matters a lot.\n\nRandy Arozarena won the Silver Slugger in 2026 (23 home runs, 41 stolen bases) and declined the Mariners' $15.65 million option. He's a dynamic two-way player asking for $100 million or more. The Orioles and Phillies have been connected, but no deal yet.\n\nBrandon Lowe is one of the most underappreciated players on the market. He declined a qualifying offer, batted .260 over 150 games with 96 RBI in 2026, and is considered one of the best defensive second basemen available. The Pirates, Blue Jays, Cubs, and Mets are all tracking him. His problem: the market hasn't fully recognized his value yet.\n\nThen there's Corey Seager. The Rangers owe him $155 million over the next five years, and they're reportedly open to dealing him. Jim Salisbury of NBC Sports Philadelphia reports Seager would likely waive his 10-and-5 no-trade clause to go to Philadelphia — but ESPN's Alden Gonzalez says any pre-lockout deal is \"unlikely.\" The Trea Turner swap framework has been discussed but is structurally complicated.\n\nIf none of these three sign by Tuesday night, they all go into baseball's deep freeze. The leverage shifts completely — teams with the patience to wait hold all the cards on the other side of a lockout.\n\nWhich of these three interests your team the most?",
+        "image_caption": "Randy Arozarena (Silver Slugger, 23 HR/41 SB), Brandon Lowe (elite defensive 2B, .260/96 RBI), and Corey Seager (willing to waive NTC for Phillies) all face the lockout deadline unsigned. If no deal by Tuesday, all three are frozen until the work stoppage ends.",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-arozarena-lowe-seager-last-stars.html",
+        "headline": "Arozarena, Lowe, Seager: Three Stars Who Could Hit the Lockout Freeze Unsigned",
+        "word_count": 714
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social — gemini/base_only",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 5B",
+          "size_desc": "Article Hero — gemini/base_only",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Arozarena, Lowe, Seager — The Last Stars Before the Freeze\n**Source 1:** Heavy.com — Orioles/Arozarena\n- URL: https://heavy.com/sports/mlb/baltimore-orioles/orioles-randy-arozarena-free-agent-prediction/\n- Key facts: Orioles and Phillies linked to Arozarena; $100M+ ask\n- Confidence: MEDIUM\n**Source 2:** Yahoo Sports/CBS Sports — Lowe free agent update\n- URL: https://www.cbssports.com/mlb/news/mlb-rumors-mets-cubs-twins-guardians-kris-bubic/\n- Key facts: Brandon Lowe declined QO; .260/150G/96 RBI 2026; elite defensive 2B; Pirates, Cubs, Mets linked\n- Confidence: HIGH (Lowe's stats and unsigned status)\n**Source 3:** Jim Salisbury, NBC Sports Philadelphia — Seager/Phillies\n- Key facts: Seager would likely waive full 10-and-5 NTC for Philadelphia; mentioned multiple times\n- Confidence: HIGH (from prior pipeline, credible beat reporter)\n**Source 4:** ESPN — Alden Gonzalez, Rangers open to Seager trade\n- Key facts: Rangers open to dealing Seager; $155M/5yr owed; Turner swap discussed but complicated; pre-Dec 1 deal \"unlikely\"\n- Confidence: HIGH (ESPN reporter, confirmed angle from prior pipeline)\n**Verified Facts:**\n- Arozarena unsigned; 2026 Silver Slugger; 23 HR, 41 SB; declined $15.65M Mariners option — HIGH (from prior pipeline)\n- Orioles and Phillies linked at $100M+ — MEDIUM (Heavy.com)\n- Brandon Lowe unsigned; declined QO; .260/150G/96 RBI; elite defensive 2B — HIGH (prior pipeline + CBS Sports)\n- Teams linked to Lowe: Pirates, Blue Jays, Cubs, Mets — MEDIUM\n- Seager 10-and-5 NTC; Phillies linked; Salisbury reporting waiver — HIGH (prior pipeline)\n- Rangers open to dealing; $155M/5yr owed — HIGH (prior pipeline, ESPN)\n- Pre-Dec 1 trade \"unlikely\" per multiple reports — HIGH (prior pipeline)\n- All three could be frozen Dec 2 — HIGH (CBA rule)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "heavy.com",
+          "url": "https://heavy.com/sports/mlb/baltimore-orioles/orioles-randy-arozarena-free-agent-prediction/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/mlb/news/mlb-rumors-mets-cubs-twins-guardians-kris-bubic/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 10
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

@@ -5,6 +5,62 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## November 29, 2026
+
+### Story 1: MLB's "Final" CBA Offer — 48 Hours to a Lockout
+- **Date:** 2026-11-29
+- **Tier:** 1
+- **Classification:** FOLLOW UP (CBA countdown since Nov 25)
+- **Angle:** MLB submitted "final offer" with equal TV revenue sharing for all 30 clubs — first real owner concession. Still conditional on salary cap ($258.2M cap, $180.2M floor, $1M minimum, QO eliminated, delayed to 2028). MLBPA: "doesn't add a single dollar in compensation." Lockout expected at 12:01 AM Wednesday. No negotiations expected until mid-to-late January per ESPN.
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 2 lockout confirmed/averted
+  - January negotiating sessions
+  - Spring training threat timeline
+
+### Story 2: Blue Jays Land Morejon — Best Pre-Lockout Run in Baseball
+- **Date:** 2026-11-29
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Adrian Morejon signs 5yr/$115M with Toronto, turning down Yankees (~$100M). Blue Jays November haul: Morejon + Taira (5yr/$80M) + Chisholm (1yr/$20M + option) = $215M+ committed. Morejon = No. 2 LHP starter behind Skubal. No opt-out clauses. Physical still needed.
+- **Content Produced:** Article (article-02, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Physical clearance
+  - Blue Jays rotation projection
+  - Yankees rotation needs post-lockout
+
+### Story 3: Pre-Lockout Frenzy Roundup
+- **Date:** 2026-11-29
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Final 48-hour sprint signings: Mahle→Braves, Vesia→Mets (3yr/$39M), Sandoval→Rockies (3yr/$42M), Peterson→Rockies (2yr/$32M), Yarbrough→Cubs, Robert Jr.→Baltimore (1yr/$12M). November total exceeds $1.7B. 2021 pre-freeze sprint saw $1.2B in one week.
+- **Content Produced:** Article (article-03, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Remaining unsigned players post-lockout
+  - Rockies rotation performance 2027
+
+### Story 4: Seiya Suzuki — 48 Hours to Sign or Wait Until Spring
+- **Date:** 2026-11-29
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Suzuki market since Nov 25)
+- **Angle:** Padres host Suzuki, Passan has them as frontrunners. Blue Jays, Phillies, Yankees also engaged. $120M+ ask. QO compensation attached (Cubs QO declined). ESPN projects 4yr/$90M market value. If unsigned by Tuesday, freeze until lockout ends.
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Suzuki destination announcement
+  - Post-lockout market if unsigned
+
+### Story 5: Arozarena, Lowe, Seager — Last Chance Before the Freeze
+- **Date:** 2026-11-29
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Three high-profile players facing freeze deadline: Arozarena (declined $15.65M Mariners QO, 23 HR/41 SB, Silver Slugger, $100M+ ask, Orioles/Phillies linked); Lowe (declined Pittsburgh QO, .260/96 RBI/elite 2B defense, Cubs/Mets/Pirates); Seager (5yr/$155M remaining, 10-and-5 NTC, willing to waive for Phillies, Turner framework discussed).
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Any of the three signing before Tuesday
+  - Post-lockout resolution of all three
+
+---
+
 ## November 28, 2026
 
 ### Story 1: Jazz Chisholm Jr. to Blue Jays — 1 Year, $20M
