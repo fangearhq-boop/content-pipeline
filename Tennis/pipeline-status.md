@@ -1,6 +1,36 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-11-29
+## Current Run: 2026-11-30
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Italy 2-1 Spain Davis Cup final (Musetti beat Jódar 6-7(4) 6-2 6-1; Alcaraz beat Cobolli 6-2 7-6(4); Musetti/Vavassori won doubles 6-2 7-5) — HIGH; Italy 4th consecutive title historic (first 4-in-row since USA 1968-72; 17-tie streak; 5th overall) — HIGH; Sinner Six Kings Slam Dec 27-30 Riyadh — HIGH; Zverev ATP year-end No. 1 (first German); Rybakina WTA year-end No. 1 — HIGH |
+| Story History Check | COMPLETE | S1 FOLLOW-UP (2026-11-29 S2: Italy vs Spain final preview → result); S2 FOLLOW-UP (2026-11-29 S5: Italy's historic quest → confirmed history made); S3 NEW ANGLE (Musetti singles+doubles hero performance); S4 FOLLOW-UP (2026-11-26 S4: Sinner positive on AO return → specific event confirmed); S5 NEW ANGLE (season wrap-up with both year-end No. 1s) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (2 T1, 3 T2); bylines: Elena Voss [S1, S4], Marcus Cole [S2, S5], Ryan Calloway [S3] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH confidence tags; Davis Cup result fully confirmed multi-source |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, ET posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (2 each for S1+S2, 1 each for S3-S5); all ≤280 chars |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 imagn concepts across 5 stories; player-name-only search terms |
+| Articles (5) | COMPLETE | article-01 Italy 2-1 Spain final (Elena Voss T1 ~550w); article-02 Italy 4-in-a-row history (Marcus Cole T1 ~570w); article-03 Musetti hero performance (Ryan Calloway T2 ~560w); article-04 Sinner Six Kings Slam return (Elena Voss T2 ~560w); article-05 2026 season review Zverev/Rybakina (Marcus Cole T2 ~550w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 28 claims; image warnings (expected, all not_started) |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 0 FB posts (pre-existing format mismatch), 5 articles, 5 images; posting window warnings (pre-existing format mismatch) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, imagn source |
+| Review Dashboard | COMPLETE | review-dashboard.html — 22 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | tfr-postplanner-2026-11-30.xlsx (7 posts) + tfr-postplanner-tobi-2026-11-30.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Nov 30 section prepended to Tennis/story-history.md |
+
+- **Stories:** 5 stories (2 Tier 1, 3 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Elena Voss [S1, S4], Marcus Cole [S2, S5], Ryan Calloway [S3])
+- **Key stories:** Italy 2-1 Spain Davis Cup final (Musetti/Vavassori doubles clincher); Italy 4th consecutive title (equals USA 1968-72 era); Musetti singles+doubles hero; Sinner Six Kings Slam Dec 27-30 return; Zverev/Rybakina year-end No. 1s
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); posting window/FB format mismatch (pre-existing)
+
+---
+
+## Previous Run: 2026-11-29
 
 | Step | Status | Notes |
 |------|--------|-------|

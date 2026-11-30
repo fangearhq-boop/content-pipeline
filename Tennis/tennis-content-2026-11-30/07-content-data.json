@@ -1,0 +1,469 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-11-30",
+  "compiled_at": "2026-11-30T12:11:52.281187+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Italy Beat Spain 2-1 to Win Fourth Consecutive Davis Cup Title",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "ITALY ARE CHAMPIONS AGAIN. Musetti beats Jódar. Alcaraz levels for Spain. Then Musetti/Vavassori win the doubles 6-2, 7-5.\n\nItaly 2-1 Spain. Four consecutive Davis Cup titles. No Sinner. No problem. #DavisCup #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#DavisCup",
+            "#Tennis"
+          ],
+          "char_count": 216
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The 2026 Davis Cup final in one sequence:\n\nMusetti loses the first-set tiebreak, wins 6-7(4) 6-2 6-1.\nAlcaraz beats Cobolli 6-2 7-6(4) to level.\nVavassori closes with an ace. Italy win doubles 6-2 7-5.\n\nItaly. Champions. Again. #DavisCup #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#DavisCup",
+            "#Tennis"
+          ],
+          "char_count": 245
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-italy-beat-spain-2026-davis-cup-final.html",
+        "headline": "Italy Beat Spain 2-1 to Win Fourth Consecutive Davis Cup Title: Musetti and Vavassori the Heroes",
+        "word_count": 691
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Italy Beat Spain 2-1\n\n#### Image Concept 1A — Social (1080x1350)\n**Search Term:** Lorenzo Musetti Italy\n**Usage:** X post and Facebook image caption (8:00 AM ET)\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started\n\n#### Image Concept 1B — Social (1080x1350)\n**Search Term:** Andrea Vavassori Italy\n**Usage:** Alternate social post\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Italy Beat Spain 2-1 — Davis Cup Final Result\n**Key Facts:**\n- Italy beat Spain 2-1 in the Davis Cup final on Sunday, November 29, 2026, in Bologna — HIGH (Al Jazeera, Tennis Majors, Tico Times, Tennisnerd.net)\n- Rubber 1: Lorenzo Musetti beat Rafael Jódar 6-7(4), 6-2, 6-1 — HIGH (Al Jazeera, Tennis Majors, Aceify)\n- Rubber 2: Carlos Alcaraz beat Flavio Cobolli 6-2, 7-6(4) to level the tie — HIGH (Al Jazeera, Tennis Majors, Aceify)\n- Rubber 3 (Doubles): Musetti and Vavassori beat Alcaraz and Marcel Granollers 6-2, 7-5 — HIGH (Al Jazeera, Tico Times, Tennisnerd.net)\n- Vavassori closed out with an ace on Italy's first match point — HIGH (Tennisnerd.net)\n- Spain had two break points to level in the final game before Vavassori's ace — HIGH (Tennisnerd.net)\n- Italy won the tie 2-1 — HIGH (multiple sources)\n- The final was held at SuperTennis Arena, Bologna — HIGH (prior research)\n**Sources:**\n- Al Jazeera: Musetti guides Italy past Alcaraz's Spain to fourth straight Davis Cup win — https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win\n- Tennis Majors: Despite Alcaraz, Italy too strong for Spain to win fourth consecutive Davis Cup title — https://www.tennismajors.com/others-news/davis-cup-news/breaking-news-italy-beat-spain-to-win-fourth-consecutive-davis-cup-title-868002.html\n- Tico Times: Italy Beats Spain to Win Fourth Straight Davis Cup Title — https://ticotimes.net/2026/11/29/italy-beats-spain-davis-cup-final-2026\n- Tennisnerd.net: Four in a Row: Italy Beat Spain to Win the 2026 Davis Cup — https://www.tennisnerd.net/news/four-in-a-row-italy-beat-spain-to-win-the-2026-davis-cup/70882\n- Aceify: Italy Wins Fourth Consecutive Davis Cup Title in 2026 — https://aceify.me/the-ace/italy-wins-2026-davis-cup/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Musetti guides Italy past Alcaraz's Spain to fourth straight Davis Cup win",
+          "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Al Jazeera"
+        },
+        {
+          "name": "Despite Alcaraz, Italy too strong for Spain to win fourth consecutive Davis Cup title",
+          "url": "https://www.tennismajors.com/others-news/davis-cup-news/breaking-news-italy-beat-spain-to-win-fourth-consecutive-davis-cup-title-868002.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Majors"
+        },
+        {
+          "name": "Italy Beats Spain to Win Fourth Straight Davis Cup Title",
+          "url": "https://ticotimes.net/2026/11/29/italy-beats-spain-davis-cup-final-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tico Times"
+        },
+        {
+          "name": "Four in a Row: Italy Beat Spain to Win the 2026 Davis Cup",
+          "url": "https://www.tennisnerd.net/news/four-in-a-row-italy-beat-spain-to-win-the-2026-davis-cup/70882",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennisnerd.net"
+        },
+        {
+          "name": "Italy Wins Fourth Consecutive Davis Cup Title in 2026",
+          "url": "https://aceify.me/the-ace/italy-wins-2026-davis-cup/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Aceify"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Italy's Four-in-a-Row — What It Means and How They Did It",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Four consecutive Davis Cup titles. 17 ties without a loss. Without Sinner. \n\nThe last team to win four straight? The USA from 1968 to 1972.\n\nItaly belong in tennis history. #DavisCup #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#DavisCup",
+            "#Tennis"
+          ],
+          "char_count": 190
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Italy's Davis Cup titles in the modern era:\n\n2023 ✅\n2024 ✅ (without Sinner)\n2025 ✅ (without Sinner)\n2026 ✅ (without Sinner)\n\nFive titles total. 17-tie winning streak. This is a dynasty. #DavisCup #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#DavisCup",
+            "#Tennis"
+          ],
+          "char_count": 203
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-italy-four-consecutive-davis-cup-titles-history.html",
+        "headline": "Four in a Row: Italy Join the USA in Davis Cup History With an Unprecedented Modern Streak",
+        "word_count": 730
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Italy's Four-in-a-Row\n\n#### Image Concept 2A — Social (1080x1350)\n**Search Term:** Italy Davis Cup team\n**Usage:** X post and Facebook image caption (9:00 AM ET)\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started\n\n#### Image Concept 2B — Article Hero (1200x630)\n**Search Term:** Filippo Volandri Italy\n**Usage:** Article hero\n**Credit:** (Imagn Images)\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Italy's Historic Four-in-a-Row\n**Key Facts:**\n- Italy's fourth consecutive Davis Cup title is the first such streak since the United States won five in a row from 1968 to 1972 — HIGH (Wikipedia 2026 Davis Cup Finals, Tennisnerd.net)\n- Italy's winning streak in Davis Cup ties is now 17 — HIGH (Al Jazeera)\n- Italy's fifth Davis Cup title overall (1976, 2023, 2024, 2025, 2026) — HIGH (Wikipedia Italy Davis Cup team)\n- Italy won the 2024, 2025 and 2026 finals all without Jannik Sinner — HIGH (Tennisnerd.net, Al Jazeera)\n- Italy captain: Filippo Volandri — HIGH (confirmed prior research)\n- Italy squad for 2026 Finals: Musetti, Cobolli, Berrettini, Vavassori — HIGH (confirmed prior research)\n- Vavassori has been part of Italy's winning team in 2024, 2025 and 2026 (Wikipedia lists his Davis Cup record as 4-2) — HIGH (Wikipedia Andrea Vavassori)\n**Sources:**\n- Wikipedia: 2026 Davis Cup Finals — https://en.wikipedia.org/wiki/2026_Davis_Cup_Finals\n- Wikipedia: Italy Davis Cup team — https://en.wikipedia.org/wiki/Italy_Davis_Cup_team\n- Wikipedia: Andrea Vavassori — https://en.wikipedia.org/wiki/Andrea_Vavassori\n- Al Jazeera: Musetti guides Italy past Alcaraz's Spain to fourth straight Davis Cup win — https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "2026 Davis Cup Finals",
+          "url": "https://en.wikipedia.org/wiki/2026_Davis_Cup_Finals",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Wikipedia"
+        },
+        {
+          "name": "Italy Davis Cup team",
+          "url": "https://en.wikipedia.org/wiki/Italy_Davis_Cup_team",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Wikipedia"
+        },
+        {
+          "name": "Andrea Vavassori",
+          "url": "https://en.wikipedia.org/wiki/Andrea_Vavassori",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Wikipedia"
+        },
+        {
+          "name": "Musetti guides Italy past Alcaraz's Spain to fourth straight Davis Cup win",
+          "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Musetti Wins Singles Then Clinches Doubles — Davis Cup Final Hero",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Lorenzo Musetti in Sunday's Davis Cup final:\n\nLost first set 4-7 in a tiebreak.\nWon the next two 6-2, 6-1.\nThen won the decisive doubles 6-2, 7-5 with Vavassori.\n\nHe also won singles AND doubles in the semifinal.\n\nThe player of the tournament. #DavisCup #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#DavisCup",
+            "#Tennis"
+          ],
+          "char_count": 261
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-musetti-singles-doubles-davis-cup-final-hero.html",
+        "headline": "Musetti Wins Singles Then Clinches Doubles: Davis Cup Final's Defining Performance",
+        "word_count": 738
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Musetti's Day\n\n#### Image Concept 3A — Social (1080x1350)\n**Search Term:** Lorenzo Musetti celebration\n**Usage:** Social post\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started\n\n#### Image Concept 3B — Social (1080x1350)\n**Search Term:** Musetti Vavassori doubles\n**Usage:** Alternate social post\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Musetti's Day — Singles and Doubles Hero\n**Key Facts:**\n- Musetti came back from losing the first-set tiebreak (4-7) to beat Jódar 6-7(4), 6-2, 6-1 — HIGH (Al Jazeera, Tennis Majors)\n- Musetti then partnered Vavassori in doubles to win 6-2, 7-5 vs Alcaraz/Granollers — HIGH (Tico Times, Tennisnerd)\n- This follows Musetti also winning singles AND doubles in the semifinal vs Czech Republic — HIGH (confirmed prior research Nov 28)\n- Vavassori closed the match with an ace on Italy's first match point — HIGH (Tennisnerd.net)\n- Spain had two break points before the ace — HIGH (Tennisnerd.net)\n- Marcel Granollers was Alcaraz's doubles partner for Spain — HIGH (Aceify, Al Jazeera)\n**Sources:**\n- Al Jazeera: Musetti guides Italy past Alcaraz's Spain — https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win\n- Tennisnerd.net: Four in a Row: Italy Beat Spain to Win the 2026 Davis Cup — https://www.tennisnerd.net/news/four-in-a-row-italy-beat-spain-to-win-the-2026-davis-cup/70882\n- Tennis Majors: Despite Alcaraz, Italy too strong for Spain — https://www.tennismajors.com/others-news/davis-cup-news/breaking-news-italy-beat-spain-to-win-fourth-consecutive-davis-cup-title-868002.html",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Musetti guides Italy past Alcaraz's Spain",
+          "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Al Jazeera"
+        },
+        {
+          "name": "Four in a Row: Italy Beat Spain to Win the 2026 Davis Cup",
+          "url": "https://www.tennisnerd.net/news/four-in-a-row-italy-beat-spain-to-win-the-2026-davis-cup/70882",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennisnerd.net"
+        },
+        {
+          "name": "Despite Alcaraz, Italy too strong for Spain",
+          "url": "https://www.tennismajors.com/others-news/davis-cup-news/breaking-news-italy-beat-spain-to-win-fourth-consecutive-davis-cup-title-868002.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Majors"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Sinner to Return at Six Kings Slam, December 27–30 in Riyadh",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Jannik Sinner will return to tennis at the Six Kings Slam in Riyadh, December 27–30.\n\nHis first action since September. No ATP points, but the Australian Open is six weeks away.\n\nAlcaraz, Zverev and Djokovic will all be there. #Tennis #Sinner",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis",
+            "#Sinner"
+          ],
+          "char_count": 242
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-sinner-six-kings-slam-december-return.html",
+        "headline": "Sinner Returns at Six Kings Slam, December 27–30 in Riyadh: First Action Since September",
+        "word_count": 739
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Sinner at Six Kings Slam\n\n#### Image Concept 4A — Social (1080x1350)\n**Search Term:** Jannik Sinner\n**Usage:** X post and Facebook image caption (12:30 PM ET)\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started\n\n#### Image Concept 4B — Article Hero (1200x630)\n**Search Term:** Jannik Sinner training\n**Usage:** Article hero\n**Credit:** (Imagn Images)\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Sinner to Return at Six Kings Slam, Dec 27–30\n**Key Facts:**\n- Sinner is set to return at the rescheduled Six Kings Slam in Riyadh, Saudi Arabia, from December 27–30 — HIGH (The Star, Daily Sabah, Deadspin, TSN)\n- The event was originally scheduled for October 21–24 but was postponed due to security concerns after Houthi attacks on Saudi Arabia — HIGH (Bleacher Report, Daily Sabah)\n- Field includes Alcaraz, Zverev, Djokovic, Fritz and de Minaur — HIGH (Beinsports, TSN)\n- The event does not award ATP ranking points — HIGH (prior research)\n- Sinner is currently World No. 2; Zverev is No. 1 — HIGH (prior research confirmed Oct 2026)\n- Sinner had knee surgery concerns and tonsil surgery in November 2026; \"won't rush\" return — HIGH (The Star Nov 10)\n- Australian Open 2027 starts January 17 — HIGH (confirmed prior research)\n**Sources:**\n- The Star: Tennis-Sinner positive on Australian Open prospects, but won't rush return — https://www.thestar.com.my/sport/tennis/2026/11/10/tennis-sinner-positive-on-australian-open-prospects-but-won039t-rush-return\n- TSN: Sinner plans late December return at Saudi exhibition ahead of Australian Open — https://www.tsn.ca/tennis/article/sinner-plans-late-december-return-at-saudi-exhibition-ahead-of-australian-open/\n- Daily Sabah: Sinner confirms 6 Kings Slam return after Saudi security concerns — https://www.dailysabah.com/sports/tennis/sinner-confirms-6-kings-slam-return-after-saudi-security-concerns\n- Deadspin: Jannik Sinner to return at Six Kings Slam in December — https://deadspin.com/jannik-sinner-to-return-at-six-kings-slam-in-december/\n- Beinsports: Sinner to defend title at Six Kings Slam with Alcaraz and Djokovic also involved — https://www.beinsports.com/en-au/tennis/articles/sinner-to-defend-title-at-six-kings-slam-with-alcaraz-and-djokovic-also-involved-2026-07-28",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Tennis-Sinner positive on Australian Open prospects, but won't rush return",
+          "url": "https://www.thestar.com.my/sport/tennis/2026/11/10/tennis-sinner-positive-on-australian-open-prospects-but-won039t-rush-return",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "The Star"
+        },
+        {
+          "name": "Sinner plans late December return at Saudi exhibition ahead of Australian Open",
+          "url": "https://www.tsn.ca/tennis/article/sinner-plans-late-december-return-at-saudi-exhibition-ahead-of-australian-open/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TSN"
+        },
+        {
+          "name": "Sinner confirms 6 Kings Slam return after Saudi security concerns",
+          "url": "https://www.dailysabah.com/sports/tennis/sinner-confirms-6-kings-slam-return-after-saudi-security-concerns",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Daily Sabah"
+        },
+        {
+          "name": "Jannik Sinner to return at Six Kings Slam in December",
+          "url": "https://deadspin.com/jannik-sinner-to-return-at-six-kings-slam-in-december/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Deadspin"
+        },
+        {
+          "name": "Sinner to defend title at Six Kings Slam with Alcaraz and Djokovic also involved",
+          "url": "https://www.beinsports.com/en-au/tennis/articles/sinner-to-defend-title-at-six-kings-slam-with-alcaraz-and-djokovic-also-involved-2026-07-28",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Beinsports"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "2026 Season Closes — Zverev and Rybakina Are Year-End No. 1",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The 2026 tennis season is over.\n\nATP year-end No. 1: Alexander Zverev — Roland Garros, US Open, first German to finish top.\nWTA year-end No. 1: Elena Rybakina — 17th player in WTA history.\n\nWhat a year. #Tennis #ATP #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis",
+            "#ATP",
+            "#WTA"
+          ],
+          "char_count": 220
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-2026-season-review-zverev-rybakina-year-end-no1.html",
+        "headline": "Zverev and Rybakina: The 2026 Tennis Season Ends With Two Worthy Year-End No. 1s",
+        "word_count": 696
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Year-End No. 1s\n\n#### Image Concept 5A — Social (1080x1350)\n**Search Term:** Alexander Zverev\n**Usage:** X post and Facebook image caption (3:00 PM ET)\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started\n\n#### Image Concept 5B — Social (1080x1350)\n**Search Term:** Elena Rybakina\n**Usage:** Alternate social post\n**Credit:** (USA TODAY Sports Images)\n**Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2026 Season Ends — Zverev and Rybakina Year-End No. 1\n**Key Facts:**\n- Alexander Zverev clinched ATP Year-End No. 1 on October 12, 2026 — HIGH (ATP Tour, NBC Sports, TSN, ABC News)\n- Zverev is the first German player to finish the year as ATP No. 1 — HIGH (ATP Tour official)\n- Zverev's 2026 season: won Roland Garros and US Open; first two Grand Slam titles — HIGH (multiple sources)\n- Year-end ATP rankings: No. 1 Zverev, No. 2 Sinner, No. 3 Alcaraz (by November) — HIGH (prior research)\n- Final year-end ATP rankings date was November 23, 2026 — MEDIUM (search result snippet)\n- Elena Rybakina secured WTA Year-End No. 1 on October 29; 8,099 points — HIGH (WTA official)\n- Rybakina is the 17th player in WTA history to secure year-end No. 1 — HIGH (WTA official)\n- Mirra Andreeva ends at career-high WTA No. 2; won 2026 WTA Finals; 7,806 points — HIGH (WTA official)\n- Aryna Sabalenka ends at WTA No. 3; 6,685 points — HIGH (WTA official)\n**Sources:**\n- ATP Tour: Alexander Zverev Clinches Year-End No. 1 — https://www.atptour.com/en/news/alexander-zverev-clinches-year-end-no-1-2026\n- NBC Sports: Zverev clinches year-end No. 1 ranking — https://www.nbcsports.com/tennis/news/zverev-clinches-year-end-no-1-ranking-after-alcaraz-loss-and-with-sinner-out-injured\n- WTA: Elena Rybakina Celebrates First WTA Year-End No. 1 — https://www.wtatennis.com/news/4600636/elena-rybakina-celebrates-first-wta-year-end-no-1-ranking-presented-by-pif\n- WTA Rankings Wrap: 2026 Year-End Rankings Wrap — https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Alexander Zverev Clinches Year-End No. 1",
+          "url": "https://www.atptour.com/en/news/alexander-zverev-clinches-year-end-no-1-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "ATP Tour"
+        },
+        {
+          "name": "Zverev clinches year-end No. 1 ranking",
+          "url": "https://www.nbcsports.com/tennis/news/zverev-clinches-year-end-no-1-ranking-after-alcaraz-loss-and-with-sinner-out-injured",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "NBC Sports"
+        },
+        {
+          "name": "Elena Rybakina Celebrates First WTA Year-End No. 1",
+          "url": "https://www.wtatennis.com/news/4600636/elena-rybakina-celebrates-first-wta-year-end-no-1-ranking-presented-by-pif",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "2026 Year-End Rankings Wrap",
+          "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA Rankings Wrap"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## November 30, 2026
+
+| 2026-11-30 | Italy beat Spain 2-1 Davis Cup final — Musetti beat Jódar 6-7(4) 6-2 6-1; Alcaraz beat Cobolli 6-2 7-6(4) to level; Musetti/Vavassori won decisive doubles 6-2, 7-5 vs Alcaraz/Granollers; Vavassori ace on first match point; Italy won 4th consecutive Davis Cup title. Sources: Al Jazeera, Tennis Majors, Tico Times, Tennisnerd.net | T1 | X, FB, Article | Elena Voss; FOLLOW-UP (2026-11-29 S2: Italy vs Spain final preview → result) |
+| 2026-11-30 | Italy's historic 4th consecutive Davis Cup title — first four-in-a-row since USA 1968–72 (5 in a row); 17-tie winning streak; 5th title overall (1976, 2023, 2024, 2025, 2026); won 3 of last 3 without Sinner; captain Volandri 4/4 finals. Sources: Wikipedia 2026 Davis Cup Finals, Al Jazeera, Wikipedia Italy Davis Cup team | T1 | X, FB, Article | Marcus Cole; FOLLOW-UP (2026-11-29 S5: Italy's historic quest → confirmed history made) |
+| 2026-11-30 | Musetti wins singles AND doubles in Davis Cup final — lost first set 4-7 tiebreak, won 6-2 6-1; then partnered Vavassori to win doubles 6-2 7-5; same pattern in SF vs CZE (also won singles + doubles). Sources: Al Jazeera, Tennisnerd.net, Tennis Majors | T2 | X, FB, Article | Ryan Calloway; NEW ANGLE |
+| 2026-11-30 | Sinner to return at Six Kings Slam Dec 27–30 Riyadh — first action since Sept Shanghai withdrawal; event postponed from Oct due to Houthi security concerns; field includes Alcaraz/Zverev/Djokovic/Fritz/de Minaur; no ATP points; AO prep for Jan 17. Sources: TSN, Daily Sabah, Deadspin, Beinsports | T2 | X, FB, Article | Elena Voss; FOLLOW-UP (2026-11-26 S4: Sinner positive on AO return → specific event confirmed) |
+| 2026-11-30 | 2026 season ends — Zverev ATP year-end No. 1 (first German; Roland Garros + US Open); Rybakina WTA year-end No. 1 (17th in WTA history; 8,099pts); Andreeva career-high No. 2 (WTA Finals winner; 7,806pts); Sabalenka No. 3 (6,685pts). Sources: ATP Tour, NBC Sports, WTA official | T2 | X, FB, Article | Marcus Cole; NEW ANGLE |
+
+---
+
 ## November 29, 2026
 
 | 2026-11-29 | Spain beat Great Britain 2-0 Davis Cup SF — Jodar beat Norrie 6-2, 7-5 (1h33m, 32 winners); Alcaraz beat Fery 6-2, 6-1 (72 min); no doubles needed; Spain into 2nd consecutive Davis Cup final. Sources: Arab News, LTA, Flashscore UK, The Open Press | T1 | X, FB, Article | Elena Voss; FOLLOW-UP (2026-11-28 S2: Spain vs GB preview → result) |
