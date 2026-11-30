@@ -5,7 +5,7 @@
 - **Steps Completed**: Full pipeline (Steps 1-15) — research (WebSearch; 5 stories HIGH confidence; KEY FACTS: Padres blitz Suzuki 5yr/$110M+King 4yr/$108M+Bieber+Abreu 3yr/$37.5M+France re-signed all in ~12hrs Sunday night HIGH; CBA expires Dec 1 11:59PM/Manfred "can't imagine" deal without cap/$258.2M cap $180.2M floor/Meyer "virtually certain" lockout/2021 precedent 99 days HIGH; Blue Jays Chisholm+Taira presser Rogers Centre/$215M+ 4 days/Morejon 5yr/$115M+Taira 5yr/$80M opt-out Year 3/Davidi "not done" HIGH; Rangers Imanaga 3yr/$51M+Mullins 1yr/NPB 15-6 1.98 ERA Yomiuri 2026 HIGH; Unsigned relievers Iglesias/Alvarado/Fairbanks/Estevez/Jansen midnight deadline HIGH), brief (5 stories), research notes, story analysis, X posts (7; all verified under 280), FB posts (5 stories), image concepts (8 items), image manifest (8 entries YAML not_started), articles (5; Ryan Calloway/Marcus Cole/Jake Torres/Ryan Calloway/Marcus Cole), fact-check (verify-facts.py ran; 32 claims; 52 HIGH), compile (content-data.json generated; 5 stories, 7 tweets, 5 articles, 5 images; 27 dashboard items), dashboard (review-dashboard.html generated; 27 items), PostPlanner exports (standard 7 posts + TOBI 7 posts). WordPress publish blocked (403 proxy restriction — known issue). Dashboard push failed (content-dashboards not authorized — known restriction). Story history updated.
 - **Dashboard Published**: Attempted via publish-unified-dashboard.py (push failed, proxy known restriction — content-dashboards not authorized)
 - **GitHub Pages Status**: unknown (push failed, known proxy restriction)
-- **Git Push**: PENDING
+- **Git Push**: SUCCESS — pushed to main
 
 ## Pipeline Run: 2026-11-29
 - **Date**: 2026-11-29
