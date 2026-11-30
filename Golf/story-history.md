@@ -2,6 +2,45 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-11-30
+
+### STORY 1: Australian Open Preview — McIlroy, Fox, Smith Head Kingston Heath Field
+- **Tier:** 1
+- **Category:** Australian Open / Rory McIlroy / Ryan Fox / Cameron Smith / Adam Scott / Kingston Heath / DP World Tour
+- **Key facts:** Capital.com Australian Open Dec 3-6, Kingston Heath Melbourne; par 71 7316 yds; McIlroy headlines (called it "one of my favourites"); Ryan Fox reigning 2026 Open champion in field; Smith, Scott, Neergaard-Petersen (defending), Noren, Conners confirmed; winner earns 2027 Masters invite; top 3 not exempt earn St Andrews spots; record ticket sales
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 2: Von Dellingshausen Reaction — PGA Championship Invite Surprise and Family Celebration
+- **Tier:** 1
+- **Category:** Nicolai Von Dellingshausen / BMW Australian PGA Championship / The Lakes Sydney / DP World Tour
+- **Key facts:** Won at -16 (272); 350-1 longshot; first German Australian PGA champion; $425,000 cheque + 2yr DP World Tour exemption + 2027 US PGA Championship invite; reportedly didn't know about PGA Championship berth until after win; albatross hole 14 R2; celebrated with wife and nine-month-old son; quote: "It has to sink in still"
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 3: McIlroy's Kingston Heath Quest — Chasing First Australian Open Win Since 2013
+- **Tier:** 1
+- **Category:** Rory McIlroy / Australian Open / Kingston Heath / 2026 Masters / 2013 Australian Open / Royal Sydney
+- **Key facts:** McIlroy last won Australian Open 2013 at Royal Sydney; won 2026 Masters; calls Kingston Heath "one of my favourites"; finished T14 at 2025 Australian Open; planning Cathedral Invitational appearance after Kingston Heath
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Hero World Challenge Preview — Scheffler Seeks Third Albany Title, Dec 3-6
+- **Tier:** 2
+- **Category:** Hero World Challenge / Scottie Scheffler / Hideki Matsuyama / Albany Bahamas / PGA Tour
+- **Key facts:** Albany Golf Club Bahamas Dec 3-6; 20-player field; $5M purse; Scheffler (world No. 1) seeks record 3rd Albany title; Matsuyama defending; 7 of top 10 in field; debutants Si Woo Kim, Ryan Gerard, Jacob Bridgeman; Golf Channel + NBC/Peacock coverage
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Ryan Fox at Kingston Heath — Reigning Open Champion Eyes Australian Open Glory
+- **Tier:** 2
+- **Category:** Ryan Fox / New Zealand / 2026 Open Championship / Royal Birkdale / Australian Open / Kingston Heath
+- **Key facts:** Fox won 2026 Open at Royal Birkdale July 16-19; final round 68 (-10 total 270); beat Cameron Young; third NZ man to win men's major; in Australian Open field at Kingston Heath as reigning major champion
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+---
+
 ## 2026-11-29
 
 ### STORY 1: Von Dellingshausen Wins Australian PGA — First German Champion

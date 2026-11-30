@@ -1,5 +1,33 @@
 # Golf Fanrecap — Pipeline Status
 
+## Last Run: 2026-11-30
+
+**Status:** COMPLETE (with known proxy limitations)
+**Niche:** Golf Fanrecap
+
+---
+
+### 2026-11-30 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 18 claims, HIGH: 37; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 6 tweets, 5 FB posts, 5 articles; fixed 2 tweets over 280 chars; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (26 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (credentials not in env + proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 FOLLOW UP: Australian Open Dec 3-6 Kingston Heath — McIlroy headlines, Fox (reigning Open champion), Smith, Scott, Neergaard-Petersen (defending) in field; winner gets 2027 Masters invite (Jake Torres)
+2. T1 FOLLOW UP: Von Dellingshausen post-win reaction — 350-1 longshot; PGA Championship berth surprise; albatross R2; family celebration on 18th green (Ryan Calloway)
+3. T1 FOLLOW UP: McIlroy's Kingston Heath quest — 13 years since 2013 Australian Open win; 2026 Masters champion; calls it "one of my favourites" (Marcus Cole)
+4. T2 NEW: Hero World Challenge Dec 3-6 Albany Bahamas — Scheffler seeks record 3rd title; Matsuyama defending; $5M/20-player field (Jake Torres)
+5. T2 FOLLOW UP: Ryan Fox (2026 Open champion) at Kingston Heath Australian Open — third NZ man to win men's major (Ryan Calloway)
+
+---
+
 ## Last Run: 2026-11-29
 
 **Status:** COMPLETE (with known proxy limitations)
