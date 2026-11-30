@@ -1,0 +1,309 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-11-30",
+  "compiled_at": "2026-11-30T11:30:20.099342+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Antonelli Wins Qatar GP — 10th Victory of the Season",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1A",
+          "text": "**Window:** 8:00 AM ET\n**Character count:** 219\n\nKimi Antonelli wins the 2026 Qatar Grand Prix — his 10th victory of the season. Russell led from pole but debris damage cost him the win. Piastri P3, Verstappen P4. One race left. Abu Dhabi on December 6. #F1 #QatarGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#QatarGP"
+          ],
+          "char_count": 266
+        },
+        {
+          "label": "Post 1B",
+          "text": "**Window:** 10:00 AM ET\n**Character count:** 198\n\n10 wins in 2026. Kimi Antonelli is the most dominant first-year champion in a generation. Qatar confirmed it once more. Final race: Abu Dhabi, December 6. #F1 #KimiAntonelli #QatarGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#KimiAntonelli",
+            "#QatarGP"
+          ],
+          "char_count": 232
+        }
+      ],
+      "facebook": {
+        "long_form": "Kimi Antonelli. 10 wins. One historic season.\n\nThe 20-year-old Mercedes driver claimed victory at yesterday's Qatar Grand Prix at Lusail Circuit — his 10th win of the 2026 Formula 1 season. It was a commanding performance from start to finish, though the race's most dramatic storyline belonged to his team mate George Russell, who started from pole and led the opening stint before car damage from debris forced him to settle for second place.\n\nOscar Piastri finished third for McLaren, with Max Verstappen fourth for Red Bull, as Ferrari's Lewis Hamilton came home in sixth and Charles Leclerc seventh.\n\nOne race remains. Abu Dhabi on December 6. Antonelli goes in as the already-crowned champion — but winning his 11th race of the year would be the perfect full stop on a historic debut campaign.",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-antonelli-wins-qatar-gp-10th-victory.html",
+        "headline": "Antonelli Claims 10th Win of 2026 at Qatar Grand Prix as Russell Falls to Debris Damage",
+        "word_count": 525
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 1B",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Russell Denied at Qatar — Leads from Pole, Loses to Debris",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2A",
+          "text": "**Window:** 10:00 AM ET\n**Character count:** 194\n\nGeorge Russell qualified on pole, led the Qatar GP... then debris cost him the win. P2, 31.4s behind Antonelli. He now sits P3 in the standings with 282 pts. Abu Dhabi next. #F1 #GeorgeRussell",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#GeorgeRussell"
+          ],
+          "char_count": 242
+        }
+      ],
+      "facebook": {
+        "long_form": "George Russell had the Qatar Grand Prix in the palm of his hand.\n\nThe Mercedes driver qualified on pole position, led the race from the start, and was on course for a commanding victory at Lusail Circuit. Then debris found its way under his car during the second pit stop phase — slowing him dramatically and handing the win to team mate Kimi Antonelli.\n\nRussell finished second, 31.4 seconds behind Antonelli. It wasn't the result his weekend deserved, and yet he ends it in a better championship position than he started it: his P2 finish, combined with Lewis Hamilton's P6, saw Russell reclaim third place in the drivers' standings.\n\nHe heads to Abu Dhabi with 282 championship points, seven ahead of Hamilton and eight ahead of Norris. One final race to hold on.",
+        "image_caption": "",
+        "posting_time": "10:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-russell-heartbreak-qatar-gp-pole-to-p2.html",
+        "headline": "Russell's Qatar GP Heartbreak: Pole Position to P2 as Debris Damage Ends Victory Bid",
+        "word_count": 742
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2B",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Championship Standings — Russell P3, Hamilton P4, Norris P5 by 7 Points Total",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3A",
+          "text": "**Window:** 12:00 PM ET\n**Character count:** 203\n\nAfter Qatar: Russell P3 (282 pts), Hamilton P4 (275), Norris P5 (274). Eight points separates all three. 25 available at Abu Dhabi. Any can finish P3 in the championship. It's electric. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 251
+        }
+      ],
+      "facebook": {
+        "long_form": "Three drivers. Eight points. One race.\n\nAfter yesterday's Qatar Grand Prix, the battle for third place in the 2026 F1 Drivers' Championship has never been tighter:\n\n🏆 Antonelli: 427 pts (Champion)\n2nd: Verstappen: 316 pts (locked)\n3rd: Russell: 282 pts\n4th: Hamilton: 275 pts\n5th: Norris: 274 pts\n\nRussell leads Hamilton by just 7 points. Hamilton leads Norris by just 1 point. With 25 points up for grabs at Abu Dhabi's season finale on December 6, any of the three can finish third in the championship.\n\nThe math is simple: a race win puts any of them in control. A bad result — a retirement, a penalty, a mechanical failure — could see them fall. The Abu Dhabi Grand Prix just became the most important race of the season for three very different drivers.\n\nWho finishes P3 in the championship? Drop your prediction below.",
+        "image_caption": "",
+        "posting_time": "12:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-championship-standings-8-point-battle-abu-dhabi.html",
+        "headline": "Eight Points, Three Drivers, One Race: The 2026 F1 Championship P3 Battle Heads to Abu Dhabi",
+        "word_count": 900
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 3B",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "McLaren vs Red Bull — Constructors P3 Tied at 456 Into Abu Dhabi",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4A",
+          "text": "**Window:** 2:00 PM ET\n**Character count:** 196\n\nMcLaren and Red Bull head into Abu Dhabi TIED on 456 constructors points. Mercedes champion (709). Ferrari P2 (531). The P3 battle between two F1 giants goes to the final lap of the season. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 254
+        }
+      ],
+      "facebook": {
+        "long_form": "McLaren vs Red Bull. Tied on points. One race to decide.\n\nHeading into the Abu Dhabi Grand Prix — the final round of the 2026 F1 season — McLaren and Red Bull are perfectly level on 456 constructors' championship points. Mercedes (709 pts) has long since sealed the title, and Ferrari (531 pts) has locked up second. But third place goes to the wire between two of motorsport's most storied brands.\n\nThe outcome of Abu Dhabi could come down to the head-to-head result between Verstappen (Red Bull) and Norris/Piastri (McLaren). Every single point counts, and the tiniest margin of performance could swing a trophy that neither team is ready to give up.\n\nMercedes wins the constructors' title. Ferrari is second. But third? That gets decided on December 6 at Yas Marina.",
+        "image_caption": "",
+        "posting_time": "2:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-mclaren-redbull-constructors-p3-tied-abu-dhabi.html",
+        "headline": "McLaren vs Red Bull: Perfectly Tied at 456 Points, Constructors P3 Decided at Abu Dhabi",
+        "word_count": 721
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 4B",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Abu Dhabi GP — Season Finale Preview, Dec 4-6, Yas Marina",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5A",
+          "text": "**Window:** 8:00 PM ET\n**Character count:** 230\n\nThe 2026 F1 season finale is here. Abu Dhabi Grand Prix: December 4-6 at Yas Marina. Race on Sunday at 13:00 GMT. Russell, Hamilton and Norris all fighting for P3. Constructors P3 also a toss-up. Don't miss it. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 275
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2026 Formula 1 season ends this weekend. Here's what's at stake.\n\nThe Abu Dhabi Grand Prix at Yas Marina Circuit (December 4-6) is the 24th and final round of the season, and it carries more drama than any finale in recent memory:\n\n🏆 Drivers P3: Russell (282) vs Hamilton (275) vs Norris (274) — 8 points, 3 drivers, 25 available\n🏆 Constructors P3: McLaren vs Red Bull — both on 456 pts\n🏆 Antonelli's victory lap: Can the champion add an 11th win?\n\nRace: Sunday, December 6 at 13:00 GMT (09:00 ET)\nQualifying: Saturday, December 5 at 14:00 GMT\n\nAbu Dhabi's Yas Marina Circuit is a circuit where strategy plays a major role. With this many simultaneous battles resolved on the same day, Saturday's qualifying and Sunday's race will be unmissable.\n\nSet your alarms. This one matters.",
+        "image_caption": "",
+        "posting_time": "5:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-abu-dhabi-gp-season-finale-preview.html",
+        "headline": "Abu Dhabi Grand Prix Preview: Everything at Stake in the 2026 F1 Season Finale",
+        "word_count": 861
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 5B",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 6,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 10
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

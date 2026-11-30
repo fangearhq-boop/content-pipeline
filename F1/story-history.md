@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-11-30
+
+### STORY 1: Antonelli Wins Qatar GP — 10th Victory of 2026
+- **Tier:** 1
+- **Category:** Qatar Grand Prix / Kimi Antonelli / Mercedes / Race Result / George Russell
+- **Key facts:** Antonelli wins Qatar GP (10th win of 2026 season); Russell P2 +31.4s (led from pole, debris damage); Piastri P3; Verstappen P4; Hamilton P6; Leclerc P7; race Nov 29, Lusail Circuit
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Russell's Heartbreak — Pole to P2 Due to Debris Damage
+- **Tier:** 1
+- **Category:** George Russell / Mercedes / Qatar Grand Prix / Race Analysis / Human Interest
+- **Key facts:** Russell qualified on pole; led opening stint; car damaged by debris during second pit phase (~lap 34-35); finished P2 +31.4s; now P3 in standings with 282 pts (7 ahead of Hamilton)
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+### STORY 3: Championship Standings — 8-Point Battle for P3 to Abu Dhabi
+- **Tier:** 1
+- **Category:** Championship / George Russell / Lewis Hamilton / Lando Norris / Drivers Standings
+- **Key facts:** Russell 282 pts (P3), Hamilton 275 (P4), Norris 274 (P5) — 8-point gap; 25 pts available at Abu Dhabi; any of three can claim P3; Verstappen P2 locked (316); Antonelli champion (427)
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: McLaren vs Red Bull — Constructors P3 Tied at 456 Into Abu Dhabi
+- **Tier:** 2
+- **Category:** Constructors Championship / McLaren / Red Bull / Abu Dhabi GP
+- **Key facts:** McLaren = Red Bull = 456 constructors pts; Mercedes champion 709; Ferrari P2 531; P3 constructors decided at Abu Dhabi Dec 6
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Abu Dhabi GP — Season Finale Preview, Dec 4-6
+- **Tier:** 2
+- **Category:** Abu Dhabi Grand Prix / Season Finale / Preview / Yas Marina
+- **Key facts:** Race Dec 6 at 13:00 GMT; qualifying Dec 5 at 14:00 GMT; Yas Marina Circuit; drivers P3 and constructors P3 both unresolved; Antonelli seeks 11th win
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+---
+
 ## 2026-11-28
 
 ### STORY 1: Qatar GP Qualifying Tonight — Antonelli Fastest in Both Practice Sessions

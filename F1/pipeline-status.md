@@ -1,5 +1,32 @@
 # F1 Fanrecap — Pipeline Status
 
+## Last Run: 2026-11-30
+
+**Status:** COMPLETE (with known proxy limitations)
+
+---
+
+### 2026-11-30 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 22 claims, HIGH: 42; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 6 tweets, 5 FB posts, 5 articles; fixed 2 tweets over 280 chars; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (26 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (credentials not in env + proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 FOLLOW UP: Antonelli wins Qatar GP (10th win); Russell P2 +31.4s (debris damage from pole); Piastri P3; Verstappen P4; Hamilton P6 (Ryan Calloway)
+2. T1 FOLLOW UP: Russell heartbreak — qualified pole, led race, lost to debris damage; now P3 in standings (282 pts) (Elena Voss)
+3. T1 FOLLOW UP: Championship P3 battle — Russell (282), Hamilton (275), Norris (274), 8 pts between all three; 25 available at Abu Dhabi (Marcus Cole)
+4. T2 FOLLOW UP: McLaren = Red Bull = 456 constructors pts; P3 constructors decided at Abu Dhabi Dec 6 (Ryan Calloway)
+5. T2 FOLLOW UP: Abu Dhabi GP season finale preview — Dec 4-6, race Dec 6 13:00 GMT, Yas Marina (Elena Voss)
+
+---
+
 ## Last Run: 2026-11-29
 
 **Status:** COMPLETE (with known proxy limitations)
