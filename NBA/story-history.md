@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-11-30
+
+### STORY 1: Spurs 126, Celtics 105 — Wembanyama 40/10/7
+- **Tier:** 1
+- **Category:** San Antonio Spurs / Victor Wembanyama / Boston Celtics / Game Recap
+- **Key facts:** Final: Spurs 126, Celtics 105 (Nov 29); Wembanyama 40 pts, 10 reb, 7 blocks; Celtics outscored 32-17 in Q4; Spurs head to Cup QF vs Dallas Dec 4 (9:30pm ET, Prime)
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Raptors 118, Nuggets 105 — Scottie Barnes 41/10 Career High
+- **Tier:** 1
+- **Category:** Toronto Raptors / Scottie Barnes / Denver Nuggets / Game Recap
+- **Key facts:** Final: Raptors 118, Nuggets 105 (Nov 29); Barnes 41 pts/10 reb (matched career high); Quickley 18 pts/14 ast (season-high assists); Toronto trailed 75-87 with 4:14 in Q3, used 12-0 run to tie; Toronto 8-11; Denver 11-7
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Lakers 103, Grizzlies 95 — Doncic 38 Pts
+- **Tier:** 1
+- **Category:** Los Angeles Lakers / Luka Doncic / Memphis Grizzlies / Game Recap
+- **Key facts:** Final: Lakers 103, Grizzlies 95 (Nov 29); Doncic 38 pts (10 in closing mins); Lakers led 33-16 after Q1; Q splits 33-16, 25-24, 19-24, 26-31; Grizzlies nearly completed comeback
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: NBA Cup QF Preview — Pistons Shorthanded as Dec 4-5 Bracket Set
+- **Tier:** 2
+- **Category:** NBA Cup / Detroit Pistons / Boston Celtics / Dallas Mavericks / San Antonio Spurs
+- **Key facts:** QF matchups: Celtics at Pistons; 76ers at Hawks 7pm ET Dec 4 Prime; Spurs at Mavs 9:30pm ET Dec 4 Prime; Grizzlies at Trail Blazers; Cunningham (knee) OUT; Duren (hamstring) OUT; Semis Dec 8-9; Final Dec 11 Hinkle Fieldhouse Indianapolis
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Warriors Exploring Porzingis Trade Amid POTS Health Issue
+- **Tier:** 2
+- **Category:** Golden State Warriors / Kristaps Porzingis / Milwaukee Bucks / Trade Rumors
+- **Key facts:** Porzingis has POTS, hasn't played all season; Warriors exploring trades (per ESPN Shams); Bucks primary suitor; proposed deal: Porzingis + Moody + picks for Myles Turner + Rollins; Warriors being patient; no deal imminent
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
 ## 2026-11-28
 
 ### STORY 1: NBA Cup Knockout Bracket Set — Mavericks the Only Unbeaten Team
