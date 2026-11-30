@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-11-29T08:30:00.252689+00:00",
+  "generated_at": "2026-11-30T08:30:00.313245+00:00",
   "account": "cubs",
   "window_days": 21,
   "tweet_count": 56,
   "measured_tweet_count": 56,
   "measured_median_impressions": 3476.5,
-  "measured_mean_impressions": 6543.82,
+  "measured_mean_impressions": 5831.95,
   "median_impressions": 3476.5,
-  "mean_impressions": 6543.82,
-  "max_impressions": 51650,
+  "mean_impressions": 5831.95,
+  "max_impressions": 27771,
   "significant_findings": [
     {
       "dimension": "content_type=recap_longform",
       "kind": "category_vs_rest",
       "winner": "recap_longform",
       "loser": "not_recap_longform",
-      "median_impressions_winner": 10541,
-      "median_impressions_loser": 1960,
+      "median_impressions_winner": 9610,
+      "median_impressions_loser": 2003,
       "n_winner": 21,
       "n_loser": 35,
       "p_value": 0.0,
-      "effect_size_cliffs_delta": 0.875,
+      "effect_size_cliffs_delta": 0.81,
       "effect_size_label": "large"
     },
     {
@@ -28,12 +28,12 @@
       "kind": "category_vs_rest",
       "winner": "260+",
       "loser": "not_260+",
-      "median_impressions_winner": 6725.0,
+      "median_impressions_winner": 6722.5,
       "median_impressions_loser": 951.5,
       "n_winner": 40,
       "n_loser": 16,
       "p_value": 0.0,
-      "effect_size_cliffs_delta": 0.728,
+      "effect_size_cliffs_delta": 0.716,
       "effect_size_label": "large"
     },
     {
@@ -42,24 +42,11 @@
       "winner": "evening_18_24",
       "loser": "not_evening_18_24",
       "median_impressions_winner": 7625,
-      "median_impressions_loser": 1549,
+      "median_impressions_loser": 1626,
       "n_winner": 31,
       "n_loser": 25,
       "p_value": 0.0,
-      "effect_size_cliffs_delta": 0.698,
-      "effect_size_label": "large"
-    },
-    {
-      "dimension": "has_score",
-      "kind": "binary",
-      "winner": "True",
-      "loser": "False",
-      "median_impressions_winner": 12094,
-      "median_impressions_loser": 2610,
-      "n_winner": 9,
-      "n_loser": 47,
-      "p_value": 0.0018,
-      "effect_size_cliffs_delta": 0.664,
+      "effect_size_cliffs_delta": 0.683,
       "effect_size_label": "large"
     },
     {
@@ -71,8 +58,21 @@
       "median_impressions_loser": 1096,
       "n_winner": 47,
       "n_loser": 9,
-      "p_value": 0.0026,
-      "effect_size_cliffs_delta": 0.641,
+      "p_value": 0.0037,
+      "effect_size_cliffs_delta": 0.617,
+      "effect_size_label": "large"
+    },
+    {
+      "dimension": "has_score",
+      "kind": "binary",
+      "winner": "True",
+      "loser": "False",
+      "median_impressions_winner": 11317.5,
+      "median_impressions_loser": 2636.5,
+      "n_winner": 8,
+      "n_loser": 48,
+      "p_value": 0.0068,
+      "effect_size_cliffs_delta": 0.604,
       "effect_size_label": "large"
     },
     {
@@ -80,12 +80,12 @@
       "kind": "category_vs_rest",
       "winner": "1",
       "loser": "not_1",
-      "median_impressions_winner": 4096.5,
+      "median_impressions_winner": 4178.0,
       "median_impressions_loser": 951.5,
       "n_winner": 48,
       "n_loser": 8,
-      "p_value": 0.0059,
-      "effect_size_cliffs_delta": 0.615,
+      "p_value": 0.0079,
+      "effect_size_cliffs_delta": 0.594,
       "effect_size_label": "large"
     },
     {
@@ -94,37 +94,11 @@
       "winner": "True",
       "loser": "False",
       "median_impressions_winner": 5885.0,
-      "median_impressions_loser": 1516.5,
+      "median_impressions_loser": 1555.0,
       "n_winner": 40,
       "n_loser": 16,
-      "p_value": 0.0011,
-      "effect_size_cliffs_delta": 0.566,
-      "effect_size_label": "large"
-    },
-    {
-      "dimension": "has_stat",
-      "kind": "binary",
-      "winner": "True",
-      "loser": "False",
-      "median_impressions_winner": 8367,
-      "median_impressions_loser": 2272,
-      "n_winner": 25,
-      "n_loser": 31,
-      "p_value": 0.0003,
-      "effect_size_cliffs_delta": 0.561,
-      "effect_size_label": "large"
-    },
-    {
-      "dimension": "content_type=brief",
-      "kind": "category_vs_rest",
-      "winner": "not_brief",
-      "loser": "brief",
-      "median_impressions_winner": 8539.5,
-      "median_impressions_loser": 2268.5,
-      "n_winner": 28,
-      "n_loser": 28,
-      "p_value": 0.0014,
-      "effect_size_cliffs_delta": 0.5,
+      "p_value": 0.0015,
+      "effect_size_cliffs_delta": 0.55,
       "effect_size_label": "large"
     },
     {
@@ -132,13 +106,39 @@
       "kind": "category_vs_rest",
       "winner": "not_140-200",
       "loser": "140-200",
-      "median_impressions_winner": 3975.5,
+      "median_impressions_winner": 4060.5,
       "median_impressions_loser": 1335.5,
       "n_winner": 48,
       "n_loser": 8,
-      "p_value": 0.0253,
-      "effect_size_cliffs_delta": 0.5,
+      "p_value": 0.0269,
+      "effect_size_cliffs_delta": 0.495,
       "effect_size_label": "large"
+    },
+    {
+      "dimension": "has_stat",
+      "kind": "binary",
+      "winner": "True",
+      "loser": "False",
+      "median_impressions_winner": 8092,
+      "median_impressions_loser": 2272,
+      "n_winner": 25,
+      "n_loser": 31,
+      "p_value": 0.0016,
+      "effect_size_cliffs_delta": 0.494,
+      "effect_size_label": "large"
+    },
+    {
+      "dimension": "content_type=brief",
+      "kind": "category_vs_rest",
+      "winner": "not_brief",
+      "loser": "brief",
+      "median_impressions_winner": 7996.0,
+      "median_impressions_loser": 2268.5,
+      "n_winner": 28,
+      "n_loser": 28,
+      "p_value": 0.004,
+      "effect_size_cliffs_delta": 0.449,
+      "effect_size_label": "medium"
     },
     {
       "dimension": "posting_window=midday_12_18",
@@ -149,8 +149,21 @@
       "median_impressions_loser": 2112.5,
       "n_winner": 40,
       "n_loser": 16,
-      "p_value": 0.0147,
-      "effect_size_cliffs_delta": 0.422,
+      "p_value": 0.0155,
+      "effect_size_cliffs_delta": 0.419,
+      "effect_size_label": "medium"
+    },
+    {
+      "dimension": "opening=statement",
+      "kind": "category_vs_rest",
+      "winner": "statement",
+      "loser": "not_statement",
+      "median_impressions_winner": 4503.5,
+      "median_impressions_loser": 2268.5,
+      "n_winner": 42,
+      "n_loser": 14,
+      "p_value": 0.0365,
+      "effect_size_cliffs_delta": 0.378,
       "effect_size_label": "medium"
     }
   ],
@@ -159,57 +172,57 @@
     "window_days": 90,
     "sample": "brief posts with a complete impressions snapshot",
     "signals": "reach (impressions, all measured briefs) and engagement rate (engagements / impressions, briefs with above-median reach only), each hour vs the rest of the day, Mann-Whitney + Cliff's delta, Holm-corrected across all hour x signal contrasts",
-    "brief_count": 326,
+    "brief_count": 319,
     "instruction": "When assigning posting_time, prefer recommended_hours and never use avoid_hours, but keep the day's usual shape: the same number of posts, spread across the day, at least 20 minutes apart, no more than 2 posts in any one hour, and within the caps of 5 posts 6AM-noon, 4 posts noon-6PM, 3 posts 6PM-midnight CT. Hours without a verdict are neutral. If recommended_hours is empty, keep the current schedule.",
     "hours": [
       {
         "hour_ct": 7,
-        "n": 55,
-        "median_impressions": 70,
-        "engagement_n": 24,
-        "median_engagement_rate": 0.003,
+        "n": 54,
+        "median_impressions": 69.5,
+        "engagement_n": 23,
+        "median_engagement_rate": 0.0032,
         "reach_verdict": null,
-        "reach_p_value": 0.21308033386495095,
-        "reach_effect_size": -0.10654142905065414,
+        "reach_p_value": 0.2107887965606312,
+        "reach_effect_size": -0.10810621942697414,
         "engagement_verdict": null,
-        "engagement_p_value": 0.7743896923512008,
-        "engagement_effect_size": -0.0357565011820331
+        "engagement_p_value": 0.8820341850528544,
+        "engagement_effect_size": -0.019080387863622147
       },
       {
         "hour_ct": 8,
-        "n": 36,
-        "median_impressions": 82.0,
+        "n": 35,
+        "median_impressions": 83,
         "engagement_n": 20,
         "median_engagement_rate": 0.0031,
         "reach_verdict": null,
-        "reach_p_value": 0.46007360816724585,
-        "reach_effect_size": 0.07557471264367815,
+        "reach_p_value": 0.44004819711395315,
+        "reach_effect_size": 0.0800804828973843,
         "engagement_verdict": null,
-        "engagement_p_value": 0.7804971595124617,
-        "engagement_effect_size": 0.037586206896551726
+        "engagement_p_value": 0.8439823868865612,
+        "engagement_effect_size": 0.02676056338028169
       },
       {
         "hour_ct": 9,
-        "n": 49,
-        "median_impressions": 61,
+        "n": 48,
+        "median_impressions": 61.0,
         "engagement_n": 16,
         "median_engagement_rate": 0.0072,
         "reach_verdict": null,
-        "reach_p_value": 0.006137548156887274,
-        "reach_effect_size": -0.2456347159802549,
+        "reach_p_value": 0.006711800745782259,
+        "reach_effect_size": -0.24554120541205413,
         "engagement_verdict": null,
-        "engagement_p_value": 0.8154811803001369,
-        "engagement_effect_size": 0.03481543624161074
+        "engagement_p_value": 0.8735659039762635,
+        "engagement_effect_size": 0.023972602739726026
       },
       {
         "hour_ct": 10,
-        "n": 25,
-        "median_impressions": 61,
+        "n": 24,
+        "median_impressions": 60.0,
         "engagement_n": 7,
         "median_engagement_rate": 0.0072,
         "reach_verdict": null,
-        "reach_p_value": 0.030190990559920916,
-        "reach_effect_size": -0.26099667774086377,
+        "reach_p_value": 0.03204170292605646,
+        "reach_effect_size": -0.2632768361581921,
         "engagement_verdict": null,
         "engagement_p_value": null,
         "engagement_effect_size": null
@@ -229,16 +242,16 @@
       },
       {
         "hour_ct": 12,
-        "n": 54,
-        "median_impressions": 90.5,
+        "n": 53,
+        "median_impressions": 92,
         "engagement_n": 32,
         "median_engagement_rate": 0.0047,
         "reach_verdict": null,
-        "reach_p_value": 0.5475301560877368,
-        "reach_effect_size": 0.051879084967320264,
+        "reach_p_value": 0.4501534814113264,
+        "reach_effect_size": 0.06575400766066108,
         "engagement_verdict": null,
-        "engagement_p_value": 0.3137139219389584,
-        "engagement_effect_size": -0.11137218045112782
+        "engagement_p_value": 0.25591936156770556,
+        "engagement_effect_size": -0.12620192307692307
       },
       {
         "hour_ct": 13,
@@ -247,24 +260,24 @@
         "engagement_n": 9,
         "median_engagement_rate": 0.0088,
         "reach_verdict": null,
-        "reach_p_value": 0.08024399226173617,
-        "reach_effect_size": 0.29777070063694266,
+        "reach_p_value": 0.08065989691291198,
+        "reach_effect_size": 0.2975027144408252,
         "engagement_verdict": null,
-        "engagement_p_value": 0.21140082671515992,
-        "engagement_effect_size": 0.24074074074074073
+        "engagement_p_value": 0.2381914457970673,
+        "engagement_effect_size": 0.2280319535221496
       },
       {
         "hour_ct": 14,
-        "n": 34,
-        "median_impressions": 111.5,
-        "engagement_n": 23,
-        "median_engagement_rate": 0.0073,
+        "n": 33,
+        "median_impressions": 109,
+        "engagement_n": 22,
+        "median_engagement_rate": 0.0077,
         "reach_verdict": null,
-        "reach_p_value": 0.03282875122966766,
-        "reach_effect_size": 0.22371071716357777,
+        "reach_p_value": 0.048102203555138834,
+        "reach_effect_size": 0.21021402839584657,
         "engagement_verdict": null,
-        "engagement_p_value": 0.9167321896673264,
-        "engagement_effect_size": 0.013472137170851195
+        "engagement_p_value": 0.8010626830116858,
+        "engagement_effect_size": 0.03279220779220779
       },
       {
         "hour_ct": 15,
@@ -273,11 +286,11 @@
         "engagement_n": 9,
         "median_engagement_rate": 0.0071,
         "reach_verdict": null,
-        "reach_p_value": 0.08657595001885254,
-        "reach_effect_size": -0.20637873754152825,
+        "reach_p_value": 0.09262043719843449,
+        "reach_effect_size": -0.20272108843537415,
         "engagement_verdict": null,
-        "engagement_p_value": 0.6010570315670758,
-        "engagement_effect_size": -0.10113960113960115
+        "engagement_p_value": 0.5566158980520148,
+        "engagement_effect_size": -0.1140159767610748
       },
       {
         "hour_ct": 16,
@@ -294,23 +307,23 @@
       },
       {
         "hour_ct": 17,
-        "n": 22,
-        "median_impressions": 78.5,
-        "engagement_n": 11,
-        "median_engagement_rate": 0.008,
+        "n": 21,
+        "median_impressions": 76,
+        "engagement_n": 10,
+        "median_engagement_rate": 0.0081,
         "reach_verdict": null,
-        "reach_p_value": 0.9747715529645256,
-        "reach_effect_size": -0.004186602870813397,
+        "reach_p_value": 0.8028193070958429,
+        "reach_effect_size": -0.03275806967082135,
         "engagement_verdict": null,
-        "engagement_p_value": 0.8289346792053676,
-        "engagement_effect_size": 0.03837072018890201
+        "engagement_p_value": 0.6105250534888418,
+        "engagement_effect_size": 0.09407894736842105
       },
       {
         "hour_ct": 18,
         "n": 4,
         "median_impressions": 4837.0,
         "engagement_n": 4,
-        "median_engagement_rate": 0.005,
+        "median_engagement_rate": 0.0047,
         "reach_verdict": null,
         "reach_p_value": null,
         "reach_effect_size": null,
@@ -321,9 +334,9 @@
       {
         "hour_ct": 20,
         "n": 4,
-        "median_impressions": 1894.0,
+        "median_impressions": 2137.5,
         "engagement_n": 4,
-        "median_engagement_rate": 0.0051,
+        "median_engagement_rate": 0.0056,
         "reach_verdict": null,
         "reach_p_value": null,
         "reach_effect_size": null,
@@ -348,7 +361,7 @@
     "recommended_hours": [],
     "avoid_hours": [],
     "note": "No hour cleared the Holm-corrected significance gates against the rest of the day; keep the current schedule.",
-    "overall_median_impressions": 81.0
+    "overall_median_impressions": 81
   },
   "methodology": {
     "test": "Mann-Whitney U (two-sided, tie-corrected, normal approximation with continuity correction)",
@@ -363,17 +376,17 @@
   "raw_buckets": {
     "by_hour_ct": {
       "21": {
-        "n": 3,
-        "mean": 1502.67,
-        "median": 1600,
+        "n": 4,
+        "mean": 2655,
+        "median": 1588.0,
         "top": {
-          "impressions": 2471,
-          "text": "The CBA expires in 8 days. Rob Manfred won't do a deal without a salary cap. The union says that's not on the table. A lockout December 1 is now expected.\n\nFor the Cubs, that means every free agent and trade freezes \u2014 and Assad is their onl"
+          "impressions": 7007,
+          "text": "Missed today's Cubs news? Here's everything that matters \ud83d\udc47\n\n\ud83c\uddef\ud83c\uddf5 HIROMI ITOH\n\u25b8 The Cubs reportedly agreed to a deal with right-hander Hiromi Itoh, who was posted by Nippon-Ham; terms haven't been reported\n\u25b8 Itoh, 29, won the 2025 Sawamura Awa"
         }
       },
       "20": {
         "n": 23,
-        "mean": 10239,
+        "mean": 10267.57,
         "median": 8897,
         "top": {
           "impressions": 27771,
@@ -382,16 +395,16 @@
       },
       "18": {
         "n": 4,
-        "mean": 4830.5,
+        "mean": 6065.25,
         "median": 4837.0,
         "top": {
-          "impressions": 7467,
+          "impressions": 12406,
           "text": "Where the Cubs 2027 rotation stands \u2014 right now, post-Itoh:\n\nLOCKED IN\n\u25b8 Rogers (5yr/$120M \u2014 official)\n\u25b8 Itoh (agreed, pending physical)\n\u25b8 Javier Assad\n\nRETURNING MID-2027\n\u25b8 Steele \u00b7 Horton \u00b7 Ben Brown\n\nThat's SIX starters. All before the l"
         }
       },
       "11": {
         "n": 6,
-        "mean": 1189.5,
+        "mean": 1202.33,
         "median": 918.5,
         "top": {
           "impressions": 2610,
@@ -460,22 +473,22 @@
           "impressions": 4702,
           "text": "Cubs and Michael King are reportedly not a fit.\n\nFreddy Peralta is the top target \u2014 two-time All-Star, former Brewer under Craig Counsell.\n\n#Cubs #MLB"
         }
-      },
-      "22": {
-        "n": 1,
-        "mean": 51650,
-        "median": 51650,
-        "top": {
-          "impressions": 51650,
-          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab Don't hold your breath on a Bryce Harper or Ronald Acu\u00f1a Jr. blockbuster\n   - Cubs insiders don't expect Chicago to land either star\n   - The likelier path: shorter deals for veteran bats to help rep"
-        }
       }
     },
     "by_weekday_ct": {
+      "Sun": {
+        "n": 7,
+        "mean": 5322.14,
+        "median": 3518,
+        "top": {
+          "impressions": 12918,
+          "text": "In case you missed Cubs news today:\n\n> \ud83d\udcb0 LHP Tarik Skubal, the top free agent and the one starter the Cubs had reportedly ruled out, agreed to a record nine-year, $450 million deal with the Mets, pending a physical\n   - It's the largest con"
+        }
+      },
       "Sat": {
         "n": 9,
-        "mean": 5109.33,
-        "median": 3979,
+        "mean": 6313,
+        "median": 7007,
         "top": {
           "impressions": 13010,
           "text": "In case you missed Cubs news today:\n\n> \ud83d\udd25 The Cubs are reportedly among the suitors for free agent RHP Freddy Peralta, along with the White Sox, Padres, Blue Jays and at least two other teams\n   - The Rays also remain seriously engaged on Pe"
@@ -492,8 +505,8 @@
       },
       "Thu": {
         "n": 8,
-        "mean": 4348.62,
-        "median": 3260.0,
+        "mean": 4379.5,
+        "median": 3345.0,
         "top": {
           "impressions": 8712,
           "text": "In case you missed Cubs news today:\n\n> \ud83c\udfc6 Pete Crow-Armstrong is the unanimous NL MVP\n   - All 30 first-place votes and 420 points\n   - Shohei Ohtani was 2nd (264) and Brice Turang 3rd (190)\n   - He's the first Cub ever to win it unanimously"
@@ -525,42 +538,33 @@
           "impressions": 27771,
           "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab The Cubs won't be in the Tarik Skubal bidding war\n   - They're expected to be very active on the rotation, just not at the top of the market\n   - Michael King and Adrian Morejon could also end up pri"
         }
-      },
-      "Sun": {
-        "n": 7,
-        "mean": 12600,
-        "median": 4305,
-        "top": {
-          "impressions": 51650,
-          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab Don't hold your breath on a Bryce Harper or Ronald Acu\u00f1a Jr. blockbuster\n   - Cubs insiders don't expect Chicago to land either star\n   - The likelier path: shorter deals for veteran bats to help rep"
-        }
       }
     },
     "by_content_type": {
       "recap_longform": {
         "n": 21,
-        "mean": 13164.9,
-        "median": 10541,
+        "mean": 11004.52,
+        "median": 9610,
         "top": {
-          "impressions": 51650,
-          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab Don't hold your breath on a Bryce Harper or Ronald Acu\u00f1a Jr. blockbuster\n   - Cubs insiders don't expect Chicago to land either star\n   - The likelier path: shorter deals for veteran bats to help rep"
+          "impressions": 27771,
+          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab The Cubs won't be in the Tarik Skubal bidding war\n   - They're expected to be very active on the rotation, just not at the top of the market\n   - Michael King and Adrian Morejon could also end up pri"
         }
       },
       "brief": {
         "n": 28,
-        "mean": 2928.18,
+        "mean": 3121.96,
         "median": 2268.5,
         "top": {
-          "impressions": 8092,
-          "text": "Michael King has narrowed his free-agent search, and the Cubs reportedly aren't on the short list.\n\nKing went 12-10 with a 3.21 ERA and 185 innings in 2026. With projections at $75-90M over 3-4 years, Chicago needs to pivot fast \u2014 and the l"
+          "impressions": 12406,
+          "text": "Where the Cubs 2027 rotation stands \u2014 right now, post-Itoh:\n\nLOCKED IN\n\u25b8 Rogers (5yr/$120M \u2014 official)\n\u25b8 Itoh (agreed, pending physical)\n\u25b8 Javier Assad\n\nRETURNING MID-2027\n\u25b8 Steele \u00b7 Horton \u00b7 Ben Brown\n\nThat's SIX starters. All before the l"
         }
       },
       "x_article": {
         "n": 5,
-        "mean": 905.4,
+        "mean": 920.8,
         "median": 741,
         "top": {
-          "impressions": 1549,
+          "impressions": 1626,
           "text": "Cubs Make Defining Lineup Bet With Their Latest Power Move"
         }
       },
@@ -575,22 +579,22 @@
       }
     },
     "by_opening": {
-      "statement": {
-        "n": 43,
-        "mean": 7602.67,
-        "median": 4305,
-        "top": {
-          "impressions": 51650,
-          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab Don't hold your breath on a Bryce Harper or Ronald Acu\u00f1a Jr. blockbuster\n   - Cubs insiders don't expect Chicago to land either star\n   - The likelier path: shorter deals for veteran bats to help rep"
-        }
-      },
       "emoji_lead": {
-        "n": 5,
-        "mean": 5057.6,
-        "median": 3972,
+        "n": 6,
+        "mean": 4360.5,
+        "median": 3717.0,
         "top": {
           "impressions": 10721,
           "text": "\ud83d\udea8 The Cubs have reportedly had extensive talks with Freddy Peralta. Here's the full day \ud83d\udc47\n\n\u26be ROTATION HUNT\n\u25b8 The Cubs have reportedly had extensive talks with free agent RHP Freddy Peralta\n\u25b8 They also reportedly have strong interest in Japa"
+        }
+      },
+      "statement": {
+        "n": 42,
+        "mean": 6813.69,
+        "median": 4503.5,
+        "top": {
+          "impressions": 27771,
+          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab The Cubs won't be in the Tarik Skubal bidding war\n   - They're expected to be very active on the rotation, just not at the top of the market\n   - Michael King and Adrian Morejon could also end up pri"
         }
       },
       "stat_lead": {
@@ -615,19 +619,19 @@
     "by_len_bucket": {
       "260+": {
         "n": 40,
-        "mean": 8488.8,
-        "median": 6725.0,
+        "mean": 7490.25,
+        "median": 6722.5,
         "top": {
-          "impressions": 51650,
-          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab Don't hold your breath on a Bryce Harper or Ronald Acu\u00f1a Jr. blockbuster\n   - Cubs insiders don't expect Chicago to land either star\n   - The likelier path: shorter deals for veteran bats to help rep"
+          "impressions": 27771,
+          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab The Cubs won't be in the Tarik Skubal bidding war\n   - They're expected to be very active on the rotation, just not at the top of the market\n   - Michael King and Adrian Morejon could also end up pri"
         }
       },
       "<140": {
         "n": 6,
-        "mean": 862.33,
+        "mean": 875.17,
         "median": 730.5,
         "top": {
-          "impressions": 1549,
+          "impressions": 1626,
           "text": "Cubs Make Defining Lineup Bet With Their Latest Power Move"
         }
       },
@@ -653,19 +657,19 @@
     "by_hashtag_count": {
       "1": {
         "n": 48,
-        "mean": 7353.81,
-        "median": 4096.5,
+        "mean": 6521.69,
+        "median": 4178.0,
         "top": {
-          "impressions": 51650,
-          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab Don't hold your breath on a Bryce Harper or Ronald Acu\u00f1a Jr. blockbuster\n   - Cubs insiders don't expect Chicago to land either star\n   - The likelier path: shorter deals for veteran bats to help rep"
+          "impressions": 27771,
+          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab The Cubs won't be in the Tarik Skubal bidding war\n   - They're expected to be very active on the rotation, just not at the top of the market\n   - Michael King and Adrian Morejon could also end up pri"
         }
       },
       "0": {
         "n": 5,
-        "mean": 905.4,
+        "mean": 920.8,
         "median": 741,
         "top": {
-          "impressions": 1549,
+          "impressions": 1626,
           "text": "Cubs Make Defining Lineup Bet With Their Latest Power Move"
         }
       },
@@ -681,37 +685,37 @@
     },
     "by_has_score": {
       "False": {
-        "n": 47,
-        "mean": 4586.28,
-        "median": 2610,
+        "n": 48,
+        "mean": 4736.25,
+        "median": 2636.5,
         "top": {
           "impressions": 25206,
           "text": "In case you missed Cubs news today:\n\n> \u2708\ufe0f The Padres reportedly hosted Seiya Suzuki for a visit Monday and could be the favorites to sign him\n   - Signing Suzuki could let San Diego move Fernando Tatis Jr. back to the infield full-time\n   -"
         }
       },
       "True": {
-        "n": 9,
-        "mean": 16766.56,
-        "median": 12094,
+        "n": 8,
+        "mean": 12406.12,
+        "median": 11317.5,
         "top": {
-          "impressions": 51650,
-          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab Don't hold your breath on a Bryce Harper or Ronald Acu\u00f1a Jr. blockbuster\n   - Cubs insiders don't expect Chicago to land either star\n   - The likelier path: shorter deals for veteran bats to help rep"
+          "impressions": 27771,
+          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab The Cubs won't be in the Tarik Skubal bidding war\n   - They're expected to be very active on the rotation, just not at the top of the market\n   - Michael King and Adrian Morejon could also end up pri"
         }
       }
     },
     "by_has_stat": {
       "True": {
         "n": 25,
-        "mean": 10173.96,
-        "median": 8367,
+        "mean": 8359.24,
+        "median": 8092,
         "top": {
-          "impressions": 51650,
-          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab Don't hold your breath on a Bryce Harper or Ronald Acu\u00f1a Jr. blockbuster\n   - Cubs insiders don't expect Chicago to land either star\n   - The likelier path: shorter deals for veteran bats to help rep"
+          "impressions": 27771,
+          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab The Cubs won't be in the Tarik Skubal bidding war\n   - They're expected to be very active on the rotation, just not at the top of the market\n   - Michael King and Adrian Morejon could also end up pri"
         }
       },
       "False": {
         "n": 31,
-        "mean": 3616.29,
+        "mean": 3793.81,
         "median": 2272,
         "top": {
           "impressions": 25206,
@@ -721,38 +725,38 @@
     },
     "by_has_emoji_first_line": {
       "True": {
-        "n": 8,
-        "mean": 4746.25,
-        "median": 3632.0,
+        "n": 9,
+        "mean": 4916.89,
+        "median": 4142,
         "top": {
           "impressions": 10721,
           "text": "\ud83d\udea8 The Cubs have reportedly had extensive talks with Freddy Peralta. Here's the full day \ud83d\udc47\n\n\u26be ROTATION HUNT\n\u25b8 The Cubs have reportedly had extensive talks with free agent RHP Freddy Peralta\n\u25b8 They also reportedly have strong interest in Japa"
         }
       },
       "False": {
-        "n": 48,
-        "mean": 6843.42,
-        "median": 3476.5,
+        "n": 47,
+        "mean": 6007.17,
+        "median": 3435,
         "top": {
-          "impressions": 51650,
-          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab Don't hold your breath on a Bryce Harper or Ronald Acu\u00f1a Jr. blockbuster\n   - Cubs insiders don't expect Chicago to land either star\n   - The likelier path: shorter deals for veteran bats to help rep"
+          "impressions": 27771,
+          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab The Cubs won't be in the Tarik Skubal bidding war\n   - They're expected to be very active on the rotation, just not at the top of the market\n   - Michael King and Adrian Morejon could also end up pri"
         }
       }
     },
     "by_has_allcaps": {
       "True": {
         "n": 40,
-        "mean": 8296.77,
+        "mean": 7298.23,
         "median": 5885.0,
         "top": {
-          "impressions": 51650,
-          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab Don't hold your breath on a Bryce Harper or Ronald Acu\u00f1a Jr. blockbuster\n   - Cubs insiders don't expect Chicago to land either star\n   - The likelier path: shorter deals for veteran bats to help rep"
+          "impressions": 27771,
+          "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab The Cubs won't be in the Tarik Skubal bidding war\n   - They're expected to be very active on the rotation, just not at the top of the market\n   - Michael King and Adrian Morejon could also end up pri"
         }
       },
       "False": {
         "n": 16,
-        "mean": 2161.44,
-        "median": 1516.5,
+        "mean": 2166.25,
+        "median": 1555.0,
         "top": {
           "impressions": 7126,
           "text": "The Cubs' entire starting rotation is gone.\n\nImanaga. Gausman. Peterson. Boyd. Holmes \u2014 all free agents. Horton won't pitch until mid-2027. Ben Brown had spine surgery. Javier Assad is the only arm on the roster.\n\nJed Hoyer has 10 days. The"
@@ -762,65 +766,55 @@
   },
   "raw_buckets_engagement_above_median": {
     "by_content_type": {
-      "brief": {
-        "n": 9,
-        "mean_rate": 0.0071,
-        "median_rate": 0.0063
-      },
       "recap_longform": {
         "n": 19,
-        "mean_rate": 0.0073,
+        "mean_rate": 0.0074,
         "median_rate": 0.0068
+      },
+      "brief": {
+        "n": 9,
+        "mean_rate": 0.007,
+        "median_rate": 0.0063
       }
     },
     "by_opening": {
       "statement": {
         "n": 25,
-        "mean_rate": 0.0073,
+        "mean_rate": 0.0074,
         "median_rate": 0.0068
       },
       "emoji_lead": {
         "n": 3,
-        "mean_rate": 0.0068,
-        "median_rate": 0.0055
+        "mean_rate": 0.0067,
+        "median_rate": 0.0053
       }
     },
     "by_has_score": {
       "False": {
-        "n": 20,
+        "n": 21,
         "mean_rate": 0.0073,
         "median_rate": 0.0066
       },
       "True": {
-        "n": 8,
-        "mean_rate": 0.0071,
-        "median_rate": 0.0076
+        "n": 7,
+        "mean_rate": 0.0075,
+        "median_rate": 0.0084
       }
     },
     "by_has_stat": {
+      "True": {
+        "n": 18,
+        "mean_rate": 0.0076,
+        "median_rate": 0.0068
+      },
       "False": {
         "n": 10,
         "mean_rate": 0.0068,
         "median_rate": 0.006
-      },
-      "True": {
-        "n": 18,
-        "mean_rate": 0.0075,
-        "median_rate": 0.0068
       }
     }
   },
   "top_performers": [
-    {
-      "posted_at": "2026-11-08 22:02 CT",
-      "content_type": "recap_longform",
-      "impressions": 51650,
-      "engagement": 222,
-      "engagement_rate": 0.0043,
-      "opening": "statement",
-      "len": 1830,
-      "text": "In case you missed Cubs news today:\n\n> \ud83d\udeab Don't hold your breath on a Bryce Harper or Ronald Acu\u00f1a Jr. blockbuster\n   - Cubs insiders don't expect Chicago to land either star\n   - The likelier path: shorter deals for veteran bats to help replace Seiya Suzuki\n   - Harper is signed through 2031 on his 13-year, $330M deal\n\n> \ud83d\udcb0 Don't expect a Dodgers- or Mets-style spending spree, either\n   - The Cubs have never gone past Jason Heyward's $184M deal, and that history hangs over any Tarik Skubal chase\n\n> \ud83d\udd04 The trade market could be where the Cubs find an arm\n   - Seattle, Miami, Tampa Bay and Minnesota have been floated as trade partners, with Joe Ryan and Drew Rasmussen among the names\n   - Rasmussen went 16-5 with a 2.67 ERA and 174 strikeouts in 2026\n   - The Rays picked up his $20M option for 2027 and say they intend to keep him for now\n\n> \ud83d\udee1\ufe0f Bullpen help may come with a draft-pick cost\n   - Padres lefty Adri\u00e1n Morej\u00f3n is one of eight free agents who got a qualifying offer\n   - A team over the luxury tax that signs a QO player loses its second- and fifth-highest picks plus $1M in international bonus pool money\n\n> \u2753 40-man questions for Kevin Alcantara and Jordan Wicks\n   - Alcantara has played just 34 MLB games over the last two seasons\n   - Wicks made four appearances in 2026 with a 10.45 ERA\n\n> \ud83c\udf35 Kade Snell repped the Cubs in tonight's Arizona Fall League Fall Stars Game\n\n> \ud83d\udc2f Former Cub Shota Imanaga is being floated as a Tigers rotation target\n   - He's projected for around two years and $40M\n\n> \ud83d\udcc5 Hot stove calendar\n   - GM Meetings start Tuesday in Las Vegas\n   - NL MVP is announced Thursday, and Pete Crow-Armstrong is a finalist\n   - Nov. 17: Suzuki's qualifying offer deadline and Silver Slugger winners\n   - The CBA expires Dec. 1\n\nOne of these every night. Follow for the daily Cubs recap.\n\n#Cubs\n"
-    },
     {
       "posted_at": "2026-11-09 20:33 CT",
       "content_type": "recap_longform",
@@ -860,18 +854,28 @@
       "opening": "statement",
       "len": 1711,
       "text": "In case you missed Cubs news today:\n\n> \ud83c\uddef\ud83c\uddf5 The Cubs reportedly have strong interest in Japanese RHP Kaima Taira\n   - The White Sox are interested too, and both teams plan to meet with his agent, Scott Boras, at the GM Meetings\n   - The 27-year-old power arm sits 95 to 100 mph\n   - The Cubs have reportedly done extensive homework on him as a starter\n\n> \ud83d\udeab Michael King and Freddy Peralta reportedly don't look like likely targets\n   - The concern on Peralta is his dip in swing-and-miss\n\n> \ud83d\udc4b Seiya Suzuki thanked Cubs fans on Instagram\n   - \"Thank you for five amazing years\"\n   - The Phillies are reportedly interested, joining the Padres, Mariners and Blue Jays\n\n> \ud83c\udf32 The Mariners are reportedly interested in Ian Happ\n   - New Seattle manager Jason Kanzler knows him from their time together with the Cubs\n\n> \ud83c\udf31 The Cubs promoted Ben Martin to farm director, replacing Kanzler\n   - Martin, 29, worked closely with Alex Bregman on the big league staff this year\n   - Carter Hawkins: \"I don't think we're going to miss a beat\"\n\n> \ud83d\udde3\ufe0f Hawkins on the offense: \"We have a great core coming back,\" so a lot of the focus will be on pitching\n\n> \ud83d\udd12 The trade market may be slow\n   - Logan Gilbert, Steven Kwan, Joe Ryan and Sandy Alc\u00e1ntara are reportedly unlikely to be moved for prospects this month\n\n> \ud83c\udfc6 Cy Young winners were both unanimous\n   - NL: Jacob Misiorowski of the Brewers, 16-5 with an MLB-best 1.80 ERA and 252 strikeouts\n   - AL: Cam Schlittler of the Yankees, 14-6 with a 1.95 ERA and 239 strikeouts\n\n> \ud83e\udde2 Former Cub Chris Martin retired after 11 MLB seasons with seven teams\n\n> \ud83d\udcc5 NL MVP is tomorrow, and Pete Crow-Armstrong is a finalist.\n\nOne of these every night. Follow for the daily Cubs recap.\n\n#Cubs\n"
+    },
+    {
+      "posted_at": "2026-11-21 20:16 CT",
+      "content_type": "recap_longform",
+      "impressions": 13010,
+      "engagement": 74,
+      "engagement_rate": 0.0057,
+      "opening": "statement",
+      "len": 1259,
+      "text": "In case you missed Cubs news today:\n\n> \ud83d\udd25 The Cubs are reportedly among the suitors for free agent RHP Freddy Peralta, along with the White Sox, Padres, Blue Jays and at least two other teams\n   - The Rays also remain seriously engaged on Peralta, who had a 3.25 ERA in 10 starts for Tampa Bay after the deadline trade\n   - Peralta reportedly isn't waiting on Tarik Skubal to sign before making his own decision\n\n> \u270d\ufe0f The Cubs tendered 2027 contracts to nine arbitration-eligible players\n   - The group: C Miguel Amaya, 1B Michael Busch, LHPs Justin Steele, Braxton Garrett and Ryan Rolison, and RHPs Javier Assad, Ben Brown, Edward Cabrera and Daniel Palencia\n\n> \ud83e\udde2 OF Jarren Duran, whom the Cubs reportedly have interest in, stayed with the Red Sox through the non-tender deadline, so any Cubs move for him would now take a trade\n\n> \u26be Around MLB\n   - The Giants are reportedly open to hearing trade offers for RHP Logan Webb\n   - The Yankees non-tendered RHP Luis Gil, the 2024 AL Rookie of the Year, who went 15-7 with a 3.50 ERA in 29 starts that season but has thrown 84 1/3 innings over the last two years\n\n> \ud83d\udcc5 What's next for the Cubs\n   - The CBA expires Dec. 1, with a lockout expected\n\nOne of these every night. Follow for the daily Cubs recap.\n\n#Cubs"
     }
   ],
   "bottom_performers": [
     {
-      "posted_at": "2026-11-25 11:02 CT",
-      "content_type": "x_article",
-      "impressions": 720,
+      "posted_at": "2026-11-29 21:02 CT",
+      "content_type": "recap_longform",
+      "impressions": 705,
       "engagement": 2,
       "engagement_rate": 0.0028,
-      "opening": "statement",
-      "len": 56,
-      "text": "Cubs Just Made A Rotation Bet Fans Will Instantly Debate"
+      "opening": "emoji_lead",
+      "len": 1323,
+      "text": "\ud83d\udea8 Seiya Suzuki is reportedly headed to San Diego. Here's the full Sunday \ud83d\udc47\n\n\ud83d\udc4b SEIYA SUZUKI\n\u25b8 Seiya Suzuki reportedly agreed to a five-year, $110 million deal with the Padres, pending a physical\n\u25b8 Suzuki hit 113 homers with an .823 OPS over five seasons with the Cubs, including 26 homers and 86 RBI in 2026\n\u25b8 He turned down the Cubs' qualifying offer, so Chicago is in line for a compensation draft pick\n\n\ud83e\udd20 SHOTA IMANAGA\n\u25b8 Shota Imanaga reportedly agreed to a three-year, $51 million deal with the Rangers\n\u25b8 Imanaga had a 3.45 ERA over 86 starts in three seasons with the Cubs and was an All-Star in 2024\n\n\ud83c\udfaf ROTATION SEARCH\n\u25b8 The Cubs have reportedly monitored the trade market for Giants right-hander Logan Webb, with the White Sox also interested\n\u25b8 Webb is owed $47 million over the final two years of his deal and had a 4.31 ERA over 160 2/3 innings in 2026\n\n\ud83c\udf0e AROUND MLB\n\u25b8 Michael King reportedly agreed to a four-year, $108 million deal to return to the Padres\n\u25b8 Luis Arraez reportedly agreed to a three-year, $45 million deal with the Yankees\n\u25b8 The rival Cardinals reportedly agreed to a four-year, $55 million extension with Alec Burleson\n\n\ud83d\udcc5 WHAT'S NEXT\n\u25b8 The CBA expires Tuesday, Dec. 1 at 10:59 p.m. CT, with a lockout expected to begin that night\n\nOne of these every night. Follow for the daily Cubs recap.\n\n#Cubs"
     },
     {
       "posted_at": "2026-11-13 12:09 CT",
