@@ -3,6 +3,60 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2026-11-30
+
+### Story 1: Blackout Ends, Portal Eve — The Phone Lines Open Today
+- **Date:** 2026-11-30
+- **Tier:** 1
+- **Classification:** FOLLOW UP (blackout Day 1-5 Nov 25-29)
+- **Angle:** NCAA 5-day Thanksgiving blackout ends Nov 30. Coaches can contact recruits again. Transfer portal opens at midnight (Dec 1). Programs have 7 effective days before Dec 8-12 dead period. Arizona, OU, LSU, Ole Miss most urgent buyers.
+- **Content Produced:** Article (article-01, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 1 portal Day 1 entries
+  - First Arizona portal pursuit of Saylor Davis
+
+### Story 2: Vivian Knott Commits to Stanford — OU's Ace Hunt Continues
+- **Date:** 2026-11-30
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Five-star pitcher Vivian Knott (No. 7 nationally, Softball America) committed to Stanford. Visited OU, UCLA, Northwestern. OU's No. 1 class still lacks ace; heads to portal.
+- **Content Produced:** Article (article-02, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - OU portal ace announcement
+  - Stanford 2027 class rankings update
+
+### Story 3: Saylor Davis Portal Preview — The Pitcher Every Program Wants
+- **Date:** 2026-11-30
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Davis portal entry covered Nov 19-29)
+- **Angle:** Final preview before Davis's Dec 1 portal entry. 3 years eligibility. Arizona most urgent. Ole Miss, Auburn, Texas A&M competing. 7-day window before dead period.
+- **Content Produced:** Article (article-03, Sarah Mitchell), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement
+  - Arizona response post-Davis
+
+### Story 4: Tennessee Post-Pickens Era — Mardjetko Steps Into the Spotlight
+- **Date:** 2026-11-30
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Pickens AUSL draft covered Oct 31; Mardjetko covered multiple dates)
+- **Angle:** Karlyn Pickens drafted No. 1 by Carolina Blaze (AUSL), gone from college softball. Mardjetko (16-3, 1.26 ERA, 171 K) becomes unquestioned ace. 9 starters return. Weekly extended 2030. Tennessee doesn't need desperate Dec portal hunting.
+- **Content Produced:** Article (article-04, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Tennessee 2027 preseason ranking
+  - Tennessee portal add (if any)
+
+### Story 5: The December Sprint — Which Teams Win the 2027 Portal Race
+- **Date:** 2026-11-30
+- **Tier:** 2
+- **Classification:** NEW STORY (portal eve synthesis)
+- **Angle:** Portal opens at midnight. Five programs profiled: Arizona (urgent), OU (high priority), LSU (depth), Ole Miss (rebuild), TTU (defending No. 1 transfer class). 7 effective days before dead period.
+- **Content Produced:** Article (article-05, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 1-7 portal entry and commitment tracker
+  - Which program wins the sprint
+
+---
+
 ## Pipeline Run: 2026-11-28
 
 ### Story 1: Blackout Day 4 — Contact Resumes Monday, Then the Race Begins
