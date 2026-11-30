@@ -5,6 +5,65 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## November 30, 2026
+
+### Story 1: Padres' Pre-Lockout Explosion — Suzuki, King, Bieber, Abreu, France in One Night
+- **Date:** 2026-11-30
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Padres executed the most aggressive single-night FA blitz ahead of Dec. 1 CBA expiration. Seiya Suzuki 5yr/$110M, Michael King 4yr/$108M (retained), Shane Bieber added, Bryan Abreu 3yr/$37.5M, Ty France re-signed — all in roughly 12 hours Sunday night. Hundreds of millions committed; San Diego positioned as NL title contender.
+- **Content Produced:** Article (article-01, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Full roster projection post-lockout
+  - NL West contender analysis
+  - King/Bieber health/performance updates spring 2027
+
+### Story 2: T-Minus 36 Hours — The CBA Expires Tomorrow Night
+- **Date:** 2026-11-30
+- **Tier:** 1
+- **Classification:** FOLLOW UP (CBA countdown since Nov 25)
+- **Angle:** CBA expires 11:59 PM ET Dec. 1. Manfred "can't imagine" owners ratifying without salary cap ($258.2M cap/$180.2M floor). MLBPA's Bruce Meyer: lockout "virtually certain." Last full trading day. 2021 precedent: 99-day lockout.
+- **Content Produced:** Article (article-02, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Lockout confirmed Dec. 2
+  - Negotiation timeline updates
+  - Spring training threat assessment
+
+### Story 3: Blue Jays' $215M Press Conference Day — Chisholm and Taira Introduced
+- **Date:** 2026-11-30
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Blue Jays signing spree Nov 29)
+- **Angle:** Jazz Chisholm Jr. and Kaima Taira (5yr/$80M, opt-out Year 3) introduced at Rogers Centre. Combined with Morejon (5yr/$115M), Toronto spent $215M+ in four days. Manager Davidi says offseason "not done."
+- **Content Produced:** Article (article-03, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Additional Blue Jays moves before midnight
+  - Spring training roster preview
+  - AL East contender analysis
+
+### Story 4: Rangers Pivot — Imanaga Signs 3yr/$51M, Mullins Added
+- **Date:** 2026-11-30
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Texas finalized 3yr/$51M with Shota Imanaga (Yomiuri Giants, 15-6 1.98 ERA NPB 2026) and 1yr with Cedric Mullins. Quick-strike rotation addition before lockout freeze.
+- **Content Produced:** Article (article-04, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Imanaga MLB debut spring 2027
+  - NPB-to-MLB translation analysis
+  - Rangers rotation projection
+
+### Story 5: The Last-Minute Race — Who's Still Unsigned Before Midnight?
+- **Date:** 2026-11-30
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Relief market still active with Raisel Iglesias, José Alvarado, Pete Fairbanks, Carlos Estévez, Kenley Jansen unsigned. After midnight Dec. 1-2, all transactions freeze. Potentially 99-day wait if 2021 precedent holds.
+- **Content Produced:** Article (article-05, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Post-midnight unsigned player tracker
+  - Lockout free agent limbo coverage
+  - Spring 2027 signings when market reopens
+
+---
+
 ## November 29, 2026
 
 ### Story 1: MLB's "Final" CBA Offer — 48 Hours to a Lockout
