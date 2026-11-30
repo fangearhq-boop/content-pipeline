@@ -5,10 +5,13 @@ Roster, rotation, starter-count, injury and return claims come from the MLB
 Stats API (public, no key), or from an article cited in this run's research.
 They never come from story-history.md, an earlier brief, prior research, or
 memory. On Nov 27 and Nov 28, 2026 posts said "TWO starters for Opening Day",
-"That's SIX starters", "Steele (TJ rehab)" and "RETURNING MID-2027 / Steele ·
-Horton · Ben Brown" because stale story-history lines overrode the sources.
-The 40-man showed Steele, Horton and Brown activated from the 60-day IL on
-2026-11-02, and Edward Cabrera (15 starts in 2026) was left out of every list.
+"That's SIX starters" and "Steele (TJ rehab)" because stale story-history
+lines overrode the sources. The 40-man showed Steele activated from the
+60-day IL on 2026-11-02, the run's cited Nov 23 article said he "is set to
+rejoin the club this spring", and Edward Cabrera (15 starts in 2026) was left
+out of every rotation list. (Horton's and Brown's return timelines are not
+something the feed can confirm or refute: an offseason 60-day activation is
+routine. Those need this run's cited article.)
 
 Research:
 
@@ -19,21 +22,26 @@ Fact-check (also invoked by ``verify-facts.py`` for the Cubs niche):
     python Cubs/mlb_roster.py --date YYYY-MM-DD --check Cubs/cubs-content-YYYY-MM-DD
 
 Exit 2 means a roster claim disagrees with the league feed, or cannot be
-computed from it (HOLD). There is no "soften the wording" outcome.
+computed from it (HOLD). There is no "soften the wording" outcome. A HOLD on a
+claim backed by an article cited in this run is cleared only by a human entry
+in ``<content folder>/roster-clearances.json`` (see CLEARANCE_FILE).
 
-Endpoints (GET only):
+Endpoints (GET only; shapes read live on 2026-11-30):
 - 40-man: /api/v1/teams/112/roster?rosterType=40Man&date=D
   &hydrate=person(stats(type=season,season=S,group=pitching))
   fields used: roster[].person.{id,fullName,firstName,lastName,useName,
-  useLastName}, roster[].position.{abbreviation,type}, roster[].status.{code,
-  description}, roster[].person.stats[].splits[].stat.gamesStarted
+  useLastName,stats[].splits[].stat.gamesStarted}, roster[].position.{abbreviation,
+  type}, roster[].status.{code,description} (A active; D7/D10/D15/D60 IL;
+  RM reassigned to minors; NYR not yet reported)
 - transactions: /api/v1/transactions?playerId=P&startDate=..&endDate=..
-  fields used: transactions[].{date,effectiveDate,description,person.id}
+  fields used: transactions[].{date,effectiveDate,description,person.id};
+  a season with none returns {"transactions": []}
 """
 
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import os
 import re
@@ -51,12 +59,23 @@ TRANSACTIONS_URL = API_ROOT + "/transactions"
 USER_AGENT = "CubsContentPipeline/1.0 (roster check)"
 
 # A pitcher with this many starts in the stats season is an established
-# starter. The backed starter count is how many of them are on the 40-man and
-# not on the injured list on the content date.
+# starter. The backed starter count is how many of them are on the 40-man
+# with Active status on the content date. Off the IL is not "healthy".
 ESTABLISHED_STARTS = 5
-# Latest IL transaction lookup walks back season by season, with no
-# write-day window. Eight seasons covers any current 40-man IL history.
-IL_LOOKBACK_SEASONS = 8
+# Latest IL transaction lookup walks back one season at a time with no
+# write-day window. Twelve seasons is the documented bound; a player whose
+# only IL history is older reads as "none found" and his claim HOLDs.
+IL_LOOKBACK_SEASONS = 12
+
+# Human sign-off for a claim backed by an article cited in this run:
+# {"clearances": [{"claim": "<text as it appears in the copy>",
+#                  "source": "https://... (must appear in 00-research.md or
+#                             01-research-notes.md of this run)",
+#                  "approved_by": "<the human who checked it>",
+#                  "reason": "..."}]}
+# The pipeline model never writes this file. It is not publishable copy.
+CLEARANCE_FILE = "roster-clearances.json"
+RESEARCH_FILES = ("00-research.md", "01-research-notes.md")
 
 # Publishable copy. The fact-check log quotes this copy; scanning it would flag
 # the record of a bad claim instead of the claim. Same list as mlb_schedule.py.
@@ -68,92 +87,162 @@ PUBLISHABLE_FILES = (
     "03-social-posts-x.md",
     "04-social-posts-facebook.md",
 )
+CONTENT_DATA = "07-content-data.json"
+
+# ---------------------------------------------------------------------------
+# Patterns
+# ---------------------------------------------------------------------------
 
 NUMBER_WORDS = {
     "zero": 0, "no": 0, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5,
     "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11,
-    "twelve": 12,
+    "twelve": 12, "half a dozen": 6, "a dozen": 12,
 }
-_NUM = r"\d{1,2}|" + "|".join(sorted(NUMBER_WORDS, key=len, reverse=True))
+_NUM = (
+    r"half\s+a\s+dozen|a\s+dozen|\d{1,2}|"
+    + "|".join(w for w in sorted(NUMBER_WORDS, key=len, reverse=True) if " " not in w)
+)
+_FILLER = r"(?P<filler>(?:[A-Za-z][\w'’\-]*,?\s+){0,4}?)"
 COUNT_RE = re.compile(
-    rf"(?<![\w$#.\-/])(?P<num>{_NUM})\s+"
-    r"(?P<filler>(?:[A-Za-z][\w'’\-]*\s+){0,2}?)"
+    rf"(?<![\w$#.\-/])(?P<num>{_NUM})"
+    rf"(?P<range>\s*(?:-|–|or|to)\s*(?:{_NUM}))?"
+    rf"(?:\s+|-)" + _FILLER +
     r"(?P<noun>starting\s+pitchers?|starters?|SPs?)\b",
     re.IGNORECASE,
 )
-# Words between the number and "starters" that make it something other than
-# a count of the current staff ("one of the starters", "two more starters").
+# "Assad is the only arm", "the lone healthy starter".
+ONLY_RE = re.compile(
+    r"\b(?:only|lone|sole)\s+(?P<filler>(?:[A-Za-z][\w'’\-]*,?\s+){0,3}?)"
+    r"(?:arm|starter|starting\s+pitcher|SP)\b(?!\s*(?:to|who|in)\b)",
+    re.IGNORECASE,
+)
+# Filler words that make the number something other than the current staff.
 COUNT_FILLER_STOP = {
     "of", "the", "a", "an", "to", "for", "in", "and", "or", "with", "from",
     "his", "their", "our", "more", "additional", "new", "other", "former",
-    "fa", "free-agent", "potential", "possible", "target", "targeted",
-    # Signings are a transaction count, not a staff count ("no signed starters").
-    "signed", "added", "acquired",
+    "fa", "free-agent", "free", "agent", "potential", "possible", "target",
+    "targeted", "signed", "added", "acquired", "different", "top", "best",
+    "remaining", "available", "market", "opposing", "rival",
 }
-# "Assad is the only arm on the roster" is a count of one.
-ONLY_RE = re.compile(
-    r"\bonly\s+(?P<filler>(?:[A-Za-z][\w'’\-]*\s+){0,2}?)"
-    r"(?:arm|starter|starting\s+pitcher|SP)\b(?!\s*(?:to|who)\b)",
+COUNT_PREFIX_SKIP_RE = re.compile(
+    r"(?:\b(?:need|needs|needed|needing|add|adds|adding|sign|signs|signing|acquire|"
+    r"acquiring|land|landing|target|targets|targeting|want|wants|another|top|"
+    r"at\s+least|at\s+most|up\s+to|expected\s+to\s+add|look(?:ing)?\s+for|used|"
+    r"Game)\s+|(?:No\.|#)\s*)$",
     re.IGNORECASE,
 )
-# A line about what the club needs or targets is not a rotation list.
-NEED_LINE_RE = re.compile(
-    r"\b(?:need|needs|still\s+need|target|targets|shopping|wish\s*list|wants?)\b",
+COUNT_SENTENCE_SKIP_RE = re.compile(
+    r"\b(?:market|free[\s\-]agent\s+(?:class|market|list)|used|different|faced|met|"
+    r"opposing|matchup|signed\s+beyond|under\s+contract\s+(?:through|beyond))\b",
     re.IGNORECASE,
 )
-COUNT_NEED_RE = re.compile(
-    r"\b(?:need|needs|needed|needing|add|adds|adding|sign|signs|signing|acquire|"
-    r"acquiring|land|landing|target|targets|targeting|want|wants|another|"
-    r"at\s+least|at\s+most|up\s+to|expected\s+to\s+add|look(?:ing)?\s+for)\s+$",
+# Health or a future projection cannot be computed from a 40-man snapshot.
+PROJECTION_RE = re.compile(
+    r"\b(?:healthy|health|opening\s+day|confirmed|reliable|locked|ready|projected|"
+    r"projection|next\s+(?:season|year)|for\s+20\d\d|in\s+20\d\d|20\d\d\s+rotation|"
+    r"viable|legit\w*|proven)\b",
     re.IGNORECASE,
 )
-RANK_PREFIX_RE = re.compile(r"(?:No\.|#)\s*$", re.IGNORECASE)
 DEPARTED_RE = re.compile(
     r"\b(?:elsewhere|gone|departed|departures?|lost|losses|leaving|walked|exodus|"
     r"(?:have|has|had|who)\s+left|left\s+(?:for|in|via|as)|"
     r"free\s+agen\w*|signed\s+with|playing\s+for|traded)\b|\(FA\)",
     re.IGNORECASE,
 )
+NEED_RE = re.compile(
+    r"\b(?:need|needs|still\s+need|target|targets|shopping|wish\s*list|wants?)\b",
+    re.IGNORECASE,
+)
+OTHER_CLUB_RE = re.compile(
+    r"\b(?:Diamondbacks|D-backs|Braves|Orioles|Red\s+Sox|White\s+Sox|Reds|Guardians|"
+    r"Rockies|Tigers|Astros|Royals|Angels|Dodgers|Marlins|Brewers|Twins|Mets|Yankees|"
+    r"Athletics|A's|Phillies|Pirates|Padres|Giants|Mariners|Cardinals|Rays|Rangers|"
+    r"Blue\s+Jays|Nationals)\b"
+)
+CUBS_RE = re.compile(r"\b(?:Cubs|Hoyer|Counsell|Wrigley)\b", re.IGNORECASE)
+YEAR_RE = re.compile(r"\b(20\d\d)\b")
 
-# Injury / return wording. "first half" and "second half" only count inside
-# parentheses or on a short heading line (see _injury_matches).
-INJURY_RE = re.compile(
-    r"\b(?:"
-    r"return(?:s|ing)?\s+(?:in\s+|by\s+)?(?:mid|early|late)[\s\-]?\d{4}"
-    r"|back\s+(?:in|by)\s+(?:mid|early|late)[\s\-]?\d{4}"
-    r"|(?:mid|early|late)[\s\-]\d{4}"
-    r"|t\.?j\.?s?\s+(?:rehab|recovery|surgery)"
-    r"|tommy\s+john(?:\s+(?:rehab|recovery|surgery))?"
-    r"|(?:ucl|elbow|shoulder|spine|spinal|back|hamstring|oblique|neck|forearm)\s+"
-    r"(?:surgery|rehab|recovery|injury|strain|revision)"
-    r"|rehabb?ing|rehab|recovering"
+# Injury / return wording, in three kinds. Status wording ("on the 60-day IL")
+# is what the feed can back. Timelines and diagnoses need this run's article.
+_MONTHS = r"jan\w*|feb\w*|mar\w*|apr\w*|may|jun\w*|jul\w*|aug\w*|sep\w*|oct\w*|nov\w*|dec\w*"
+STATUS_RE = re.compile(
+    r"\b(?:(?:on|to|off)\s+(?:the\s+)?(?:\d{1,2}-day\s+)?(?:IL|injured\s+list)"
+    r"|\d{1,2}-day\s+(?:IL|injured\s+list)|injured\s+list|sidelined|shelved|"
+    r"injured|day-to-day|rehab\s+(?:assignment|start|outing)s?)\b",
+    re.IGNORECASE,
+)
+TIMELINE_RE = re.compile(
+    r"\b(?:return(?:s|ing|ed)?\s+(?:in\s+|by\s+|around\s+)?(?:mid|early|late)[\s\-]?\d{4}"
+    r"|back\s+(?:in\s+|by\s+|around\s+)?(?:mid|early|late)[\s\-]?\d{4}"
     r"|out\s+(?:until|through|till|for)\s+(?:the\s+)?(?:season|year|\d{4}|mid|early|late|"
-    r"jan\w*|feb\w*|mar\w*|apr\w*|may|jun\w*|jul\w*|aug\w*|sep\w*|oct\w*)"
-    r"|sidelined|shelved|season[\s\-]ending"
-    r"|(?:on|to)\s+the\s+(?:\d{1,2}-day\s+)?(?:il|injured\s+list)"
-    r"|\d{1,2}-day\s+(?:il|injured\s+list)"
-    r"|tjs?"
-    r")\b",
+    rf"opening\s+day|spring|all-star|{_MONTHS})"
+    r"|won['’]?t\s+(?:pitch|return|be\s+(?:back|ready))\s+(?:until|before|for|by)\b[^.;\n]{0,30}"
+    r"|(?:not|isn['’]?t)\s+(?:be\s+)?ready\s+(?:for|until|by)\s+[^.;\n]{0,30}"
+    r"|season[\s\-]ending)",
     re.IGNORECASE,
 )
-# Copy that reports the activation itself ("ACTIVATED from 60-day IL") agrees
-# with a feed whose latest IL transaction is that activation.
+DIAG_RE = re.compile(
+    r"\b(?:t\.?j\.?s?\s+(?:rehab|recovery|surgery)|tommy\s+john(?:\s+(?:rehab|recovery|surgery))?"
+    r"|(?:ucl|elbow|shoulder|spine|spinal|cervical|back|hamstring|oblique|neck|forearm|knee|"
+    r"hip|lat|groin|calf|finger|wrist|ankle)\s+(?:surgery|rehab|recovery|injury|strain|"
+    r"revision|soreness|inflammation|tightness|fracture|sprain)"
+    r"|surgery|rehabb?ing|rehab|recovering)\b",
+    re.IGNORECASE,
+)
+# Only an injury/return claim in context: "Horton (mid-2027)", "Steele (TJ)",
+# "RETURNING MID-2027", "back mid-2027", "(elbow)". Bare "late 2025"
+# ("acquired in late 2025") or "TJ" (a first name) is not.
+WEAK_INJURY_RE = re.compile(
+    r"\b(?:(?:mid|early|late)[\s\-]\d{4}|(?:first|second)\s+half|TJS?)\b"
+    r"|\((?:left\s+|right\s+)?(?:elbow|shoulder|neck|spine|knee|hamstring|oblique|"
+    r"forearm|UCL|back|hip|groin|calf|lat)\)",
+    re.IGNORECASE,
+)
+RETURN_CONTEXT_RE = re.compile(
+    r"\b(?:return\w*|back|out|miss\w*|until|till|through|target\w*|expected|"
+    r"timeline|recover\w*|sidelined|rehab\w*|healthy|ready)\W+(?:\w+\W+){0,3}$",
+    re.IGNORECASE,
+)
+# Past-tense background right before the phrase: "missed 2026 after Tommy John
+# surgery", "was placed on the 60-day IL". Words may not cross a comma, so
+# "was activated, but is out until mid-2027" is not history.
+HISTORY_CUE_RE = re.compile(
+    r"(?:\b(?:missed|had|underwent|recovered\s+from|returned\s+from|came\s+back\s+from|"
+    r"was|were|spent)\b(?:\s+[\w'’\-]+){0,4}|\b(?:after|following)(?:\s+[\w'’\-]+)?)\s*$",
+    re.IGNORECASE,
+)
+NEGATION_RE = re.compile(
+    r"\b(?:not|no\s+longer|never|isn['’]?t|aren['’]?t|wasn['’]?t)\s+(?:\w+\s+){0,2}$",
+    re.IGNORECASE,
+)
 ACTIVATION_RE = re.compile(
-    r"\b(?:activated|activation|reinstated|came\s+off|returned\s+from|back\s+from|"
-    r"off\s+the\s+(?:il|injured\s+list))\b",
+    r"\b(?:activated|activation|reinstated|came\s+off|returned\s+from|back\s+from)\b",
     re.IGNORECASE,
 )
-HALF_RE = re.compile(r"\b(?:first|second)\s+half\b", re.IGNORECASE)
+DAY_TO_DAY_RE = re.compile(r"\bday-to-day\b", re.IGNORECASE)
 IL_TX_RE = re.compile(r"injured list", re.IGNORECASE)
 IL_OFF_RE = re.compile(r"\b(?:activated|reinstated)\b", re.IGNORECASE)
+IL_DAYS_RE = re.compile(r"(\d{1,2})-day", re.IGNORECASE)
 ROTATION_RE = re.compile(r"\brotation\b", re.IGNORECASE)
+STORY_HEADER_RE = re.compile(r"^\s*#{1,6}\s*STOR(?:Y|IES)\s+\d", re.IGNORECASE)
 LIST_ITEM_RE = re.compile(r"^\s*(?:[▸•·*\-–>]|\d{1,2}[.)])\s*")
-LIST_SEP_RE = re.compile(r"\s(?:\+|·|/|&|\|)\s|,|\s·|·\s|\+")
+ENTRY_SPLIT_RE = re.compile(r"\s*(?:[+·,;|&/▸•]|\band\b|\bor\b|\s[-–—]\s)\s*")
+NAME_TOKEN_RE = re.compile(r"[A-Z][\w'’.\-]*(?:\s+[A-Z][\w'’.\-]*){0,2}")
+METADATA_LABELS = {
+    "type", "tier", "hook", "angle", "posting", "source", "sources", "status", "story",
+    "summary", "note", "notes", "why", "format", "content", "priority", "time", "slot",
+    "window", "result", "verdict", "new", "follow-up", "context", "query", "claim",
+}
+VENUE_AFTER_RE = re.compile(r"^\s+(?:Stadium|Field|Park|Arena|Center|Centre)\b")
 
 
 class RosterUnavailable(OSError):
-    """The league feed could not be read. Claims become unverifiable (HOLD)."""
+    """The league feed could not be read or was malformed. Claims HOLD."""
 
+
+# ---------------------------------------------------------------------------
+# Feed model
+# ---------------------------------------------------------------------------
 
 @dataclass(frozen=True)
 class Player:
@@ -176,6 +265,10 @@ class Player:
         # D7 / D10 / D15 / D60 are injured-list codes on the 40-man feed.
         return bool(re.fullmatch(r"D\d{1,2}", self.status_code or ""))
 
+    @property
+    def active(self) -> bool:
+        return self.status_code == "A"
+
     def label(self) -> str:
         gs = "n/a" if self.games_started is None else str(self.games_started)
         return f"{self.full_name} ({self.status_desc or self.status_code}, {gs} GS)"
@@ -191,11 +284,23 @@ class ILTransaction:
         return bool(IL_OFF_RE.search(self.description))
 
 
+@dataclass(frozen=True)
+class ILRecord:
+    """What the transactions feed says about a player's latest IL stint."""
+    latest: ILTransaction | None          # newest IL placement/transfer/activation
+    placement: ILTransaction | None       # newest placement/transfer (names the injury)
+    rehab_assignment: bool                # a rehab assignment after that placement
+
+
 @dataclass
 class Roster:
     as_of: str
     stats_season: int
     players: list[Player] = field(default_factory=list)
+
+    @property
+    def in_season(self) -> bool:
+        return in_season(_parse_date(self.as_of))
 
     def pitchers(self) -> list[Player]:
         return [p for p in self.players if p.is_pitcher]
@@ -209,16 +314,24 @@ class Roster:
         return sorted(found, key=lambda p: (-(p.games_started or 0), p.full_name))
 
     def available_starters(self) -> list[Player]:
-        """Established starters who are not on the injured list. This is the count."""
-        return [p for p in self.established_starters() if not p.on_il]
+        """Established starters with Active status (not IL, not optioned). The count."""
+        return [p for p in self.established_starters() if p.active]
+
+
+def in_season(on: date_cls) -> bool:
+    """April through September. Rotations change weekly and season-to-date
+    starts lag, so counts and omissions cannot be computed from the feed then."""
+    return 4 <= on.month <= 9
 
 
 def stats_season(on: date_cls) -> int:
-    """Most recent season with a meaningful starts total on ``on``.
-
-    Before June the current season has too few starts, so use last year.
-    """
+    """Most recent season with a meaningful starts total on ``on``."""
     return on.year if on.month >= 6 else on.year - 1
+
+
+def reference_year(on: date_cls) -> int:
+    """The season copy is about: next year in Oct-Dec, this year otherwise."""
+    return on.year + 1 if on.month >= 10 else on.year
 
 
 def _parse_date(date_str: str) -> date_cls:
@@ -235,7 +348,7 @@ def http_get_json(url: str, timeout: float = 20.0) -> dict:
     try:
         with urllib.request.urlopen(request, timeout=timeout) as response:
             body = response.read().decode("utf-8")
-    except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+    except (urllib.error.URLError, TimeoutError, ConnectionError, UnicodeDecodeError) as exc:
         raise RosterUnavailable(f"Stats API request failed: {exc}") from exc
     try:
         return json.loads(body)
@@ -264,16 +377,20 @@ def transactions_url(person_id: int, start: str, end: str) -> str:
 def _games_started(person: dict) -> int | None:
     """Season gamesStarted from the hydrated person. Total split wins over team splits."""
     splits: list[dict] = []
-    for block in person.get("stats") or []:
-        if isinstance(block, dict):
-            splits.extend(s for s in block.get("splits") or [] if isinstance(s, dict))
+    blocks = person.get("stats")
+    if not isinstance(blocks, list):
+        return None
+    for block in blocks:
+        if isinstance(block, dict) and isinstance(block.get("splits"), list):
+            splits.extend(s for s in block["splits"] if isinstance(s, dict))
     if not splits:
         return None
     totals = [s for s in splits if "team" not in s]
     chosen = totals or splits
     values = []
     for split in chosen:
-        value = (split.get("stat") or {}).get("gamesStarted")
+        stat = split.get("stat")
+        value = stat.get("gamesStarted") if isinstance(stat, dict) else None
         if isinstance(value, int):
             values.append(value)
     if not values:
@@ -282,54 +399,64 @@ def _games_started(person: dict) -> int | None:
 
 
 def roster_from_payload(payload: dict, as_of: str, season: int) -> Roster:
+    """Strict parse. Any malformed entry makes the whole roster unavailable."""
     if not isinstance(payload, dict) or not isinstance(payload.get("roster"), list):
         raise RosterUnavailable("40-man payload had no roster list")
     players: list[Player] = []
+    hydrated = False
     for entry in payload["roster"]:
         if not isinstance(entry, dict):
-            continue
-        person = entry.get("person") or {}
-        pid = person.get("id")
-        full = person.get("fullName") or ""
-        if not isinstance(pid, int) or not full:
-            continue
-        position = entry.get("position") or person.get("primaryPosition") or {}
-        status = entry.get("status") or {}
+            raise RosterUnavailable("40-man entry is not an object")
+        person, position, status = entry.get("person"), entry.get("position"), entry.get("status")
+        if not isinstance(person, dict) or not isinstance(position, dict) or not isinstance(status, dict):
+            raise RosterUnavailable("40-man entry is missing person, position or status")
+        pid, full = person.get("id"), person.get("fullName")
+        code = status.get("code")
+        if not isinstance(pid, int) or not isinstance(full, str) or not full.strip():
+            raise RosterUnavailable("40-man entry has no person id or name")
+        if not isinstance(code, str) or not code:
+            raise RosterUnavailable(f"40-man entry for {full} has no status code")
+        if "stats" in person:
+            hydrated = True
         first = person.get("useName") or person.get("firstName") or full.split()[0]
         last = person.get("useLastName") or person.get("lastName") or full.split()[-1]
         players.append(Player(
             person_id=pid,
             full_name=full,
-            first_name=first,
-            last_name=last,
-            position=position.get("abbreviation") or "",
-            position_type=position.get("type") or "",
-            status_code=status.get("code") or "",
-            status_desc=status.get("description") or "",
+            first_name=str(first),
+            last_name=str(last),
+            position=str(position.get("abbreviation") or ""),
+            position_type=str(position.get("type") or ""),
+            status_code=code,
+            status_desc=str(status.get("description") or ""),
             games_started=_games_started(person),
         ))
     if not players:
         raise RosterUnavailable("40-man payload was empty")
+    if not hydrated:
+        raise RosterUnavailable("40-man payload has no season stats (hydrate missing); starts unknown")
     return Roster(as_of=as_of, stats_season=season, players=players)
 
 
 class RosterAPI:
-    """Stats API reads with a per-run cache. ``fetch(url) -> dict`` is injectable."""
+    """Stats API reads with a per-run cache (failures cached too). ``fetch(url) -> dict``."""
 
     def __init__(self, fetch=None):
         self._fetch = fetch or http_get_json
         self._cache: dict[str, dict] = {}
+        self._failed: dict[str, str] = {}
 
     def get(self, url: str) -> dict:
+        if url in self._failed:
+            raise RosterUnavailable(self._failed[url])
         if url not in self._cache:
             try:
                 payload = self._fetch(url)
-            except RosterUnavailable:
-                raise
+                if not isinstance(payload, dict):
+                    raise RosterUnavailable(f"non-object JSON from {url}")
             except (OSError, ValueError) as exc:
+                self._failed[url] = str(exc)
                 raise RosterUnavailable(str(exc)) from exc
-            if not isinstance(payload, dict):
-                raise RosterUnavailable(f"non-object JSON from {url}")
             self._cache[url] = payload
         return self._cache[url]
 
@@ -337,33 +464,50 @@ class RosterAPI:
         season = stats_season(_parse_date(date_str))
         return roster_from_payload(self.get(roster_url(date_str, season)), date_str, season)
 
-    def latest_il_transaction(self, person_id: int, date_str: str) -> ILTransaction | None:
-        """Latest IL placement/transfer/activation on or before ``date_str``.
+    def il_record(self, person_id: int, date_str: str) -> ILRecord:
+        """Latest IL stint on or before ``date_str``.
 
-        Walks back one season at a time (no write-day window) and stops at the
-        first season that has an IL transaction for this player.
+        Walks back one season at a time (no write-day window) until it finds the
+        latest IL placement or transfer, noting the newest IL line overall and any
+        rehab assignment after that placement.
         """
         end = _parse_date(date_str)
+        latest: ILTransaction | None = None
+        rehab = False
         for year in range(end.year, end.year - IL_LOOKBACK_SEASONS, -1):
             stop = date_str if year == end.year else f"{year}-12-31"
             payload = self.get(transactions_url(person_id, f"{year}-01-01", stop))
-            found: list[ILTransaction] = []
-            for tx in payload.get("transactions") or []:
-                if not isinstance(tx, dict):
+            rows = payload.get("transactions")
+            if not isinstance(rows, list):
+                raise RosterUnavailable(f"transactions payload for {person_id} in {year} is not a list")
+            found: list[tuple[str, int, str]] = []
+            for index, tx in enumerate(rows):
+                if not isinstance(tx, dict) or not isinstance(tx.get("person"), dict):
+                    raise RosterUnavailable(f"malformed transaction for {person_id} in {year}")
+                if tx["person"].get("id") != person_id:
                     continue
-                if ((tx.get("person") or {}).get("id")) != person_id:
+                text = tx.get("description")
+                if not isinstance(text, str):
                     continue
-                text = tx.get("description") or ""
-                if not IL_TX_RE.search(text):
-                    continue
-                when = tx.get("effectiveDate") or tx.get("date") or ""
+                when = str(tx.get("effectiveDate") or tx.get("date") or "")
                 if when and when > date_str:
                     continue
-                found.append(ILTransaction(date=str(when), description=text))
-            if found:
-                # Stable: later date wins; same-day ties keep feed order (last wins).
-                return sorted(enumerate(found), key=lambda item: (item[1].date, item[0]))[-1][1]
-        return None
+                found.append((when, index, text))
+            # Newest first; same-day ties keep feed order (last wins).
+            for when, _index, text in sorted(found, reverse=True):
+                if IL_TX_RE.search(text):
+                    tx = ILTransaction(date=when, description=text)
+                    if latest is None:
+                        latest = tx
+                    if not tx.is_activation:
+                        return ILRecord(latest, tx, rehab)
+                elif re.search(r"rehab assignment", text, re.IGNORECASE):
+                    rehab = True
+        return ILRecord(latest, None, rehab)
+
+    def latest_il_transaction(self, person_id: int, date_str: str) -> ILTransaction | None:
+        """Latest IL placement/transfer/activation on or before ``date_str``."""
+        return self.il_record(person_id, date_str).latest
 
 
 # ---------------------------------------------------------------------------
@@ -371,6 +515,8 @@ class RosterAPI:
 # ---------------------------------------------------------------------------
 
 def _clean(text: str) -> str:
+    text = re.sub(r"<[^>]+>", "", text)
+    text = html.unescape(text)
     return text.replace("**", "").replace("__", "")
 
 
@@ -378,6 +524,15 @@ def _line_bounds(text: str, index: int) -> tuple[int, int]:
     start = text.rfind("\n", 0, index) + 1
     end = text.find("\n", index)
     return start, (len(text) if end < 0 else end)
+
+
+def _is_abbrev_dot(text: str, cursor: int) -> bool:
+    if text[cursor] != ".":
+        return False
+    before = text[max(0, cursor - 3):cursor]
+    after = text[cursor + 1:cursor + 2]
+    # "No. 4", "Jr.", "vs.", "2.90"
+    return bool(re.search(r"(?:No|Jr|Sr|vs|St|Dr|Mr)$", before)) or after.isdigit()
 
 
 def _sentence_bounds(text: str, index: int) -> tuple[int, int]:
@@ -394,15 +549,6 @@ def _sentence_bounds(text: str, index: int) -> tuple[int, int]:
     return start, end
 
 
-def _is_abbrev_dot(text: str, cursor: int) -> bool:
-    if text[cursor] != ".":
-        return False
-    before = text[max(0, cursor - 3):cursor]
-    after = text[cursor + 1:cursor + 2]
-    # "No. 4", "Jr.", "vs.", "2.90"
-    return bool(re.search(r"(?:No|Jr|Sr|vs|St|Dr|Mr)$", before)) or after.isdigit()
-
-
 @dataclass(frozen=True)
 class NameHit:
     start: int
@@ -417,28 +563,31 @@ class NameHit:
 def find_names(text: str, players: list[Player]) -> list[NameHit]:
     """Roster names in ``text``. Full names first, then bare surnames.
 
-    Surnames match as written (Title case) or in all caps. A surname shared
-    by two 40-man players is returned as one ambiguous hit.
+    Matches as written (Title case) or all caps, with an optional possessive.
+    A surname followed by Stadium/Field/Park is a place ("Busch Stadium").
+    A surname shared by two 40-man players is one ambiguous hit.
     """
     hits: list[NameHit] = []
     taken = [False] * len(text)
 
     def claim(start: int, end: int) -> bool:
-        if any(taken[start:end]):
+        if any(taken[start:end]) or VENUE_AFTER_RE.match(text[end:end + 12]):
             return False
         for i in range(start, end):
             taken[i] = True
         return True
 
+    def pattern(variant: str) -> re.Pattern:
+        return re.compile(rf"(?<![\w’'.]){re.escape(variant)}(?=(?:['’]s)?(?!\w))")
+
     full_forms: list[tuple[str, Player]] = []
     for player in players:
-        forms = {player.full_name, f"{player.first_name} {player.last_name}"}
-        for form in forms:
+        for form in {player.full_name, f"{player.first_name} {player.last_name}"}:
             full_forms.append((form, player))
     full_forms.sort(key=lambda item: len(item[0]), reverse=True)
     for form, player in full_forms:
         for variant in {form, form.upper()}:
-            for match in re.finditer(rf"(?<![\w’']){re.escape(variant)}(?![\w’'])", text):
+            for match in pattern(variant).finditer(text):
                 if claim(match.start(), match.end()):
                     hits.append(NameHit(match.start(), match.end(), (player,)))
 
@@ -447,65 +596,91 @@ def find_names(text: str, players: list[Player]) -> list[NameHit]:
         by_last.setdefault(player.last_name, []).append(player)
     for last, group in sorted(by_last.items(), key=lambda item: len(item[0]), reverse=True):
         for variant in {last, last.upper()}:
-            for match in re.finditer(rf"(?<![\w’'.]){re.escape(variant)}(?![\w’'])", text):
+            for match in pattern(variant).finditer(text):
                 if claim(match.start(), match.end()):
                     hits.append(NameHit(match.start(), match.end(), tuple(group)))
     hits.sort(key=lambda hit: hit.start)
     return hits
 
 
+# --- counts ----------------------------------------------------------------
+
 @dataclass(frozen=True)
 class CountClaim:
     label: str
     snippet: str
-    value: int
-    departed: bool
+    value: int | None          # None = a range ("four or five")
+    kind: str                  # "staff" | "projection" | "departed" | "range"
     phrase: str = ""
 
 
-def count_claims(label: str, text: str) -> list[CountClaim]:
+def _years_all_past(sentence: str, ref_year: int | None) -> bool:
+    years = [int(y) for y in YEAR_RE.findall(sentence)]
+    return bool(ref_year and years and all(y < ref_year for y in years))
+
+
+def count_claims(label: str, text: str, ref_year: int | None = None) -> list[CountClaim]:
+    """Starter counts in copy, classified. Not-a-staff-count forms are skipped."""
     text = _clean(text)
     claims: list[CountClaim] = []
+
+    def classify(match, value, ranged, is_only=False):
+        filler = [w.lower().strip(",") for w in match.group("filler").split()]
+        if any(w in COUNT_FILLER_STOP for w in filler):
+            return
+        prefix = text[max(0, match.start() - 40):match.start()]
+        if not is_only and COUNT_PREFIX_SKIP_RE.search(prefix):
+            return
+        s_start, s_end = _sentence_bounds(text, match.start())
+        sentence = text[s_start:s_end]
+        if OTHER_CLUB_RE.search(sentence) and not CUBS_RE.search(sentence):
+            return
+        departed = bool(DEPARTED_RE.search(sentence))
+        if not departed and (COUNT_SENTENCE_SKIP_RE.search(sentence) or _years_all_past(sentence, ref_year)):
+            return
+        snippet = re.sub(r"\s+", " ", sentence).strip()[:200]
+        if departed:
+            kind = "departed"
+        elif ranged:
+            kind = "range"
+        elif PROJECTION_RE.search(sentence):
+            kind = "projection"
+        else:
+            kind = "staff"
+        claims.append(CountClaim(label, snippet, value, kind, match.group(0)))
+
     for match in COUNT_RE.finditer(text):
-        raw = match.group("num").lower()
+        raw = re.sub(r"\s+", " ", match.group("num").lower())
         value = int(raw) if raw.isdigit() else NUMBER_WORDS[raw]
         noun = match.group("noun").lower()
-        plural = noun.endswith("s") and noun not in {"sp"}
-        if value != 1 and not plural:
+        plural = noun.endswith("s") and noun != "sp"
+        hyphenated = text[match.end("num"):match.end("num") + 1] == "-" and not match.group("range")
+        if not plural and not hyphenated:
+            # "one starter the Cubs trust", "the Game 1 starter": not a count.
+            # "only one starter" is caught by ONLY_RE.
             continue
-        if raw == "no" and not plural:
-            continue
-        filler = [w.lower() for w in match.group("filler").split()]
-        if any(w in COUNT_FILLER_STOP for w in filler):
-            continue
-        prefix = text[max(0, match.start() - 40):match.start()]
-        if RANK_PREFIX_RE.search(prefix) or COUNT_NEED_RE.search(prefix):
-            continue
-        s_start, s_end = _sentence_bounds(text, match.start())
-        sentence = text[s_start:s_end]
-        snippet = re.sub(r"\s+", " ", sentence).strip()[:160]
-        claims.append(CountClaim(
-            label, snippet, value, bool(DEPARTED_RE.search(sentence)), match.group(0),
-        ))
+        classify(match, None if match.group("range") else value, bool(match.group("range")))
     for match in ONLY_RE.finditer(text):
-        filler = [w.lower() for w in match.group("filler").split()]
-        if any(w in COUNT_FILLER_STOP for w in filler):
-            continue
-        s_start, s_end = _sentence_bounds(text, match.start())
-        sentence = text[s_start:s_end]
-        snippet = re.sub(r"\s+", " ", sentence).strip()[:160]
-        claims.append(CountClaim(
-            label, snippet, 1, bool(DEPARTED_RE.search(sentence)), match.group(0),
-        ))
+        classify(match, 1, False, is_only=True)
     return claims
+
+
+# --- injuries --------------------------------------------------------------
+
+@dataclass(frozen=True)
+class Phrase:
+    start: int
+    end: int
+    text: str
+    kind: str  # "status" | "timeline" | "diagnosis"
 
 
 def _in_parens(text: str, start: int, end: int) -> tuple[int, int] | None:
     line_start, line_end = _line_bounds(text, start)
-    open_at = text.rfind("(", line_start, start)
+    open_at = text.rfind("(", line_start, start + 1)
     if open_at < 0 or ")" in text[open_at:start]:
         return None
-    close_at = text.find(")", end, line_end)
+    close_at = text.find(")", end - 1, line_end)
     if close_at < 0:
         return None
     return open_at, close_at
@@ -514,8 +689,7 @@ def _in_parens(text: str, start: int, end: int) -> tuple[int, int] | None:
 def _is_heading_line(line: str, names_on_line: int) -> bool:
     """A short heading ("RETURNING MID-2027", "### Injuries", "Out:") with no names.
 
-    A bullet is never a heading: "- Completed five rehab outings" is a note,
-    not a label for the lines under it.
+    A bullet is never a heading: "- Completed five rehab outings" is a note.
     """
     if LIST_ITEM_RE.match(line) or names_on_line:
         return False
@@ -526,168 +700,253 @@ def _is_heading_line(line: str, names_on_line: int) -> bool:
     return raw.startswith("#") or raw.endswith(":") or body.upper() == body
 
 
+def injury_phrases(text: str) -> list[Phrase]:
+    """Injury/return wording in cleaned text, each tagged with its kind."""
+    found: list[Phrase] = []
+
+    def overlaps(start: int, end: int) -> bool:
+        return any(p.start < end and start < p.end for p in found)
+
+    for regex, kind in ((TIMELINE_RE, "timeline"), (STATUS_RE, "status"), (DIAG_RE, "diagnosis")):
+        for match in regex.finditer(text):
+            if not overlaps(match.start(), match.end()):
+                found.append(Phrase(match.start(), match.end(), match.group(0), kind))
+    for match in WEAK_INJURY_RE.finditer(text):
+        if overlaps(match.start(), match.end()):
+            continue  # already inside a stronger phrase ("RETURNING MID-2027")
+        line_start, line_end = _line_bounds(text, match.start())
+        line = text[line_start:line_end]
+        before = text[max(line_start, match.start() - 40):match.start()]
+        word = match.group(0)
+        if (
+            word.startswith("(")
+            or _in_parens(text, match.start(), match.end())
+            or _is_heading_line(line, 0)
+            or RETURN_CONTEXT_RE.search(before)
+        ):
+            kind = "diagnosis" if word.startswith("(") or word.upper().startswith("TJ") else "timeline"
+            found.append(Phrase(match.start(), match.end(), word, kind))
+    found.sort(key=lambda p: p.start)
+    return found
+
+
 @dataclass(frozen=True)
 class InjuryClaim:
     label: str
-    phrase: str
+    phrase: Phrase
     snippet: str
+    context: str
     players: tuple[NameHit, ...]
-    reports_activation: bool  # the line says he came off the IL
+    historical: bool
+    negated: bool
+    day_to_day: bool
+    reports_activation: bool
 
 
-def injury_phrases(text: str) -> list[tuple[int, int, str]]:
-    """(start, end, phrase) for injury/return wording in cleaned text."""
-    found = [(m.start(), m.end(), m.group(0)) for m in INJURY_RE.finditer(text)]
-    for match in HALF_RE.finditer(text):
-        line_start, line_end = _line_bounds(text, match.start())
-        line = text[line_start:line_end]
-        if _in_parens(text, match.start(), match.end()) or _is_heading_line(line.replace(match.group(0), ""), 0):
-            found.append((match.start(), match.end(), match.group(0)))
-    found.sort()
-    return found
+_SEPARATORS_ONLY = re.compile(r"^[\s,&+·/]*(?:and\s+)?[\s,&+·/]*$", re.IGNORECASE)
+_OTHER_FULL_NAME = re.compile(r"\b[A-Z][a-z]+\s+[A-Z][a-z]+(?:\s+(?:Jr|Sr)\.?)?\b")
+
+
+def _bind_injury(text: str, phrase: Phrase, names: list[NameHit]) -> list[NameHit]:
+    start, end = phrase.start, phrase.end
+    # 1. "Steele (TJ rehab)" / "Horton (mid-2027)": the name right before "(".
+    parens = _in_parens(text, start, end)
+    if parens:
+        open_at = parens[0]
+        before = [h for h in names if h.end <= open_at and not text[h.end:open_at].strip(" '’s")]
+        if before:
+            return [before[-1]]
+    # 2. A heading line ("RETURNING MID-2027") owns the rows under it, up to
+    #    the next heading or a blank line after at least one row.
+    line_start, line_end = _line_bounds(text, start)
+    on_line = [h for h in names if line_start <= h.start < line_end]
+    if _is_heading_line(text[line_start:line_end], len(on_line)):
+        bound: list[NameHit] = []
+        cursor, rows, blanks = line_end + 1, 0, 0
+        while cursor < len(text) and rows < 12:
+            next_start, next_end = _line_bounds(text, cursor)
+            row = text[next_start:next_end]
+            cursor = next_end + 1
+            if not row.strip():
+                blanks += 1
+                if rows or blanks > 1:
+                    break
+                continue
+            row_names = [h for h in names if next_start <= h.start < next_end]
+            if _is_heading_line(row, len(row_names)) or row.lstrip().startswith(("```", "#", "---")):
+                break
+            bound.extend(row_names)
+            rows += 1
+        return bound
+    # 3. Same clause. The nearest name before the phrase, plus names joined to
+    #    it by separators ("Steele, Horton and Brown are out until ...").
+    s_start, s_end = _sentence_bounds(text, start)
+    clause_start = max([s_start] + [text.rfind(mark, s_start, start) + len(mark)
+                                     for mark in (";", " — ", " – ") if text.rfind(mark, s_start, start) >= 0])
+    before = [h for h in names if clause_start <= h.start and h.end <= start]
+    if not before:
+        # "RETURNING MID-2027 (...): Steele, Horton" - the names that follow,
+        # joined by separators, up to ";" or the end of the sentence.
+        seg_end = min([i for i in (text.find(";", end, s_end),) if i >= 0] or [s_end])
+        after = [h for h in names if end <= h.start and h.end <= seg_end]
+        group: list[NameHit] = []
+        for hit in after:
+            if group and not _SEPARATORS_ONLY.match(text[group[-1].end:hit.start]):
+                break
+            group.append(hit)
+        return group
+    nearest = before[-1]
+    between = text[nearest.end:start]
+    # Someone else is the subject: "Assad faced Brandon Woodruff, who is returning".
+    if _OTHER_FULL_NAME.search(between):
+        return []
+    if re.search(r"\b(?:who|which|whose)\b", between) and not re.match(r"^['’]?s?\s*,?\s*(?:who|whose)\b", between):
+        return []
+    group = [nearest]
+    for hit in reversed(before[:-1]):
+        if _SEPARATORS_ONLY.match(text[hit.end:group[0].start]):
+            group.insert(0, hit)
+        else:
+            break
+    return group
 
 
 def injury_claims(label: str, text: str, players: list[Player]) -> list[InjuryClaim]:
     text = _clean(text)
     names = find_names(text, players)
     claims: list[InjuryClaim] = []
-    for start, end, phrase in injury_phrases(text):
-        bound = _bind_injury(text, start, end, names)
+    for phrase in injury_phrases(text):
+        bound = _bind_injury(text, phrase, names)
         if not bound:
             continue
-        line_start, line_end = _line_bounds(text, start)
-        line = text[line_start:line_end]
-        snippet = re.sub(r"\s+", " ", line).strip()[:160]
+        line_start, line_end = _line_bounds(text, phrase.start)
+        s_start, s_end = _sentence_bounds(text, phrase.start)
+        sentence = text[s_start:s_end]
+        clause_before = text[max(s_start, phrase.start - 60):phrase.start]
+        negated = bool(NEGATION_RE.search(text[max(s_start, phrase.start - 25):phrase.start])) or \
+            phrase.text.lower().startswith("off")
         claims.append(InjuryClaim(
-            label, phrase, snippet, tuple(bound), bool(ACTIVATION_RE.search(line)),
+            label=label,
+            phrase=phrase,
+            snippet=re.sub(r"\s+", " ", text[line_start:line_end]).strip()[:200],
+            context=text[line_start:line_end],
+            players=tuple(bound),
+            historical=bool(HISTORY_CUE_RE.search(clause_before)),
+            negated=negated,
+            day_to_day=bool(DAY_TO_DAY_RE.search(sentence)),
+            reports_activation=bool(ACTIVATION_RE.search(sentence)),
         ))
     return claims
 
 
-def _bind_injury(text: str, start: int, end: int, names: list[NameHit]) -> list[NameHit]:
-    # 1. "Steele (TJ rehab)" / "Horton (mid-2027)": the name right before "(".
-    parens = _in_parens(text, start, end)
-    if parens:
-        open_at = parens[0]
-        before = [h for h in names if h.end <= open_at and not text[h.end:open_at].strip()]
-        if before:
-            return [before[-1]]
-    # 2. Heading line ("RETURNING MID-2027") binds the names on the lines under it.
-    line_start, line_end = _line_bounds(text, start)
-    on_line = [h for h in names if line_start <= h.start < line_end]
-    if _is_heading_line(text[line_start:line_end], len(on_line)):
-        bound: list[NameHit] = []
-        cursor = line_end + 1
-        for _ in range(8):
-            if cursor >= len(text):
-                break
-            next_start, next_end = _line_bounds(text, cursor)
-            line = text[next_start:next_end]
-            if not line.strip():
-                break
-            bound.extend(h for h in names if next_start <= h.start < next_end)
-            cursor = next_end + 1
-        return bound
-    # 3. Same clause: names in the comma segment, else the nearest name before
-    #    the phrase in the sentence, else names after it in the segment.
-    s_start, s_end = _sentence_bounds(text, start)
-    seg_start = max(s_start, text.rfind(",", s_start, start) + 1, text.rfind("—", s_start, start) + 1)
-    seg_end_candidates = [i for i in (text.find(",", end, s_end), text.find("—", end, s_end)) if i >= 0]
-    seg_end = min(seg_end_candidates) if seg_end_candidates else s_end
-    in_segment = [h for h in names if seg_start <= h.start and h.end <= start]
-    if in_segment:
-        return in_segment
-    earlier = [h for h in names if s_start <= h.start and h.end <= start]
-    if earlier:
-        return [earlier[-1]]
-    return [h for h in names if end <= h.start and h.end <= seg_end]
-
+# --- rotation lists --------------------------------------------------------
 
 @dataclass(frozen=True)
 class RotationList:
     label: str
     snippet: str
-    names: tuple[NameHit, ...]
+    entries: tuple[str, ...]
 
 
-def rotation_lists(label: str, text: str, players: list[Player]) -> list[RotationList]:
-    """Rotation lists: a "rotation" line with 2+ roster names joined by + · , /,
-    or a "rotation" line followed by list lines (▸ - • 1.) and short headings.
+def _entries_from(region: str) -> list[str]:
+    region = re.sub(r"\([^)]*\)", " ", region)
+    entries: list[str] = []
+    for part in ENTRY_SPLIT_RE.split(region):
+        part = LIST_ITEM_RE.sub("", part).strip(" .:*-–—>#\t")
+        part = re.sub(r"^[^\w]+", "", part)
+        match = NAME_TOKEN_RE.match(part)
+        if match:
+            entries.append(match.group(0).strip())
+    return entries
+
+
+def _is_entry_row(row: str) -> bool:
+    body = LIST_ITEM_RE.sub("", row).strip()
+    body = re.sub(r"^[^\w]+", "", body)
+    if not body or not body[0].isupper():
+        return False
+    label = re.match(r"^([^:]{1,30}):", body)
+    if label:
+        words = label.group(1).strip().split()
+        if not words or words[0].lower() in METADATA_LABELS or len(words) > 3:
+            return False
+    return len(body) <= 120
+
+
+def rotation_lists(label: str, text: str) -> list[RotationList]:
+    """Rotation lists, found by structure alone (so the outage path sees the same
+    lists as the live path):
+
+    - inline: "...rotation...: A + B · C" or "...rotation... = A + B", up to "=", ";",
+      or the end of the sentence;
+    - block: a line mentioning the rotation that ends with ":" (or a markdown
+      heading that is not a STORY header), then entry rows (▸ - • 1.) with
+      short ALL-CAPS sub-headings allowed between them.
     """
     text = _clean(text)
-    names = find_names(text, players)
     found: list[RotationList] = []
-    used_lines: set[int] = set()
+    seen_lines: set[int] = set()
     for match in ROTATION_RE.finditer(text):
         line_start, line_end = _line_bounds(text, match.start())
-        if line_start in used_lines:
+        if line_start in seen_lines:
             continue
-        used_lines.add(line_start)
+        seen_lines.add(line_start)
         line = text[line_start:line_end]
-        if DEPARTED_RE.search(line) or NEED_LINE_RE.search(line):
+        if STORY_HEADER_RE.match(line) or DEPARTED_RE.search(line):
             continue
-        collected = [h for h in names if line_start <= h.start < line_end and h.start > match.start() - 200]
+        after = text[match.end():line_end]
+        inline = re.match(r"^[^:=\n]{0,60}?[:=]\s*(?P<region>.+)$", after)
         lines = [line.strip()]
-        cursor = line_end + 1
-        blank_run = 0
-        # Only an intro line ("...rotation stands:" or a "### Rotation" heading)
-        # owns the list lines under it. A bullet that merely mentions the
-        # rotation does not own its sibling bullets.
-        intro = line.rstrip().endswith(":") or line.lstrip().startswith("#")
-        for _ in range(16 if intro else 0):
-            if cursor >= len(text):
-                break
-            next_start, next_end = _line_bounds(text, cursor)
-            row = text[next_start:next_end]
-            stripped = row.strip()
-            cursor = next_end + 1
-            if not stripped:
-                blank_run += 1
-                if blank_run > 1:
+        entries: list[str] = []
+        if inline and inline.group("region").strip():
+            head = text[line_start:match.end()] + after[:inline.start("region")]
+            if NEED_RE.search(head):
+                continue
+            region = re.split(r"\s=|;|[.!?](?:\s|$)", inline.group("region"), maxsplit=1)[0]
+            entries = _entries_from(region)
+        elif line.rstrip().endswith(":") or line.lstrip().startswith("#"):
+            if NEED_RE.search(line):
+                continue
+            cursor, blanks = line_end + 1, 0
+            while cursor < len(text) and len(lines) < 20:
+                next_start, next_end = _line_bounds(text, cursor)
+                row = text[next_start:next_end]
+                cursor = next_end + 1
+                stripped = row.strip()
+                if not stripped:
+                    blanks += 1
+                    if blanks > 1:
+                        break
+                    continue
+                blanks = 0
+                if stripped.startswith(("```", "#", "---", "[")):
                     break
-                continue
-            if stripped.startswith(("```", "#", "---", "[")):
+                if LIST_ITEM_RE.match(row) and _is_entry_row(row):
+                    if DEPARTED_RE.search(row):
+                        break
+                    entries.extend(_entries_from(row))
+                    lines.append(stripped)
+                    continue
+                if _is_heading_line(row, 0) and stripped.upper() == stripped:
+                    lines.append(stripped)
+                    continue
                 break
-            row_names = [h for h in names if next_start <= h.start < next_end]
-            if LIST_ITEM_RE.match(row) or (row_names and LIST_SEP_RE.search(row) and len(stripped) <= 120):
-                if DEPARTED_RE.search(row):
-                    break
-                collected.extend(row_names)
-                lines.append(stripped)
-                used_lines.add(next_start)
-                blank_run = 0
-                continue
-            if _is_heading_line(row, len(row_names)) and stripped.upper() == stripped:
-                lines.append(stripped)
-                blank_run = 0
-                continue
-            break
-        pitchers = [h for h in collected if any(p.is_pitcher for p in h.players)]
-        distinct = {h.players for h in pitchers}
-        if len(distinct) < 2:
-            continue
-        if len(lines) == 1 and not LIST_SEP_RE.search(line):
-            continue
-        snippet = re.sub(r"\s+", " ", " / ".join(lines)).strip()[:200]
-        found.append(RotationList(label, snippet, tuple(pitchers)))
+        if entries:
+            snippet = re.sub(r"\s+", " ", " / ".join(lines)).strip()[:220]
+            found.append(RotationList(label, snippet, tuple(entries)))
     return found
 
 
 def roster_claims_present(items: list[tuple[str, str]]) -> bool:
     """True when any copy states a count, injury/return status or rotation list.
 
-    Used when the feed is down: a present claim is unverifiable, so HOLD.
+    Uses the same structural detectors as the live check. When the feed is
+    down, a present claim is unverifiable, so it HOLDs.
     """
     for label, text in items:
         cleaned = _clean(text)
-        if count_claims(label, cleaned):
+        if count_claims(label, cleaned) or injury_phrases(cleaned) or rotation_lists(label, cleaned):
             return True
-        if injury_phrases(cleaned):
-            return True
-        for match in ROTATION_RE.finditer(cleaned):
-            line_start, line_end = _line_bounds(cleaned, match.start())
-            if LIST_SEP_RE.search(cleaned[line_start:line_end]) or cleaned[line_end:line_end + 3].strip()[:1] in {"▸", "-", "•", "*"}:
-                return True
     return False
 
 
@@ -695,117 +954,281 @@ def roster_claims_present(items: list[tuple[str, str]]) -> bool:
 # Checks
 # ---------------------------------------------------------------------------
 
+@dataclass(frozen=True)
+class Issue:
+    text: str
+    context: str  # the full copy the issue quotes (for clearance matching)
+    clearable: bool = True
+
+
+_BODY_PART_RE = re.compile(
+    r"\b(ucl|elbow|shoulder|spine|spinal|cervical|back|hamstring|oblique|neck|forearm|knee|"
+    r"hip|lat|groin|calf|finger|wrist|ankle|hand|rib|blister)\b",
+    re.IGNORECASE,
+)
+
+
+def _diagnosis_backed(phrase: str, record: ILRecord) -> bool:
+    """Diagnosis wording the transactions feed itself shows, for a player on the IL.
+
+    Tommy John, surgery and revisions are never in the feed: they need an article.
+    """
+    text = phrase.lower()
+    if re.search(r"tommy\s+john|\bt\.?j\.?s?\b|surgery|revision", text):
+        return False
+    if re.fullmatch(r"\(?\s*(?:rehabb?ing|rehab|recovering)\s*\)?", text):
+        return text.strip("() ").startswith("recover") or record.rehab_assignment
+    part = _BODY_PART_RE.search(text)
+    placement = record.placement.description.lower() if record.placement else ""
+    return bool(part and part.group(1).lower() in placement)
+
+
 def _names(players: list[Player]) -> str:
     return ", ".join(f"{p.full_name} ({p.games_started} GS)" for p in players) or "none"
+
+
+CLEAR_HINT = (
+    "Fix the copy, or, if this run's cited article backs it, a human adds it to "
+    f"{CLEARANCE_FILE}."
+)
 
 
 def check_items(
     items: list[tuple[str, str]],
     roster: Roster,
     api: RosterAPI | None,
-) -> list[str]:
-    """Compare copy to the 40-man. Returns blocking issue strings (HOLD)."""
-    issues: list[str] = []
+) -> list[Issue]:
+    """Compare copy to the 40-man. Returns blocking issues (HOLD)."""
+    issues: list[Issue] = []
     seen: set[str] = set()
 
-    def add(issue: str) -> None:
-        if issue not in seen:
-            seen.add(issue)
-            issues.append(issue)
+    def add(text: str, context: str, clearable: bool = True) -> None:
+        if text not in seen:
+            seen.add(text)
+            issues.append(Issue(text, context, clearable))
 
+    as_of = _parse_date(roster.as_of)
+    ref_year = reference_year(as_of)
+    season_on = roster.in_season
     available = roster.available_starters()
     established = roster.established_starters()
     backed = (
-        f"MLB Stats API 40-man on {roster.as_of} backs {len(available)}: "
-        f"{_names(available)} (40-man pitchers not on the IL with "
-        f"{ESTABLISHED_STARTS}+ starts in {roster.stats_season})"
+        f"MLB Stats API 40-man on {roster.as_of}: {len(available)} pitchers with "
+        f"{ESTABLISHED_STARTS}+ starts in {roster.stats_season} and Active status "
+        f"({_names(available)}). That is a roster fact, not a health claim"
     )
     players = roster.players
+    il_cache: dict[int, ILRecord | RosterUnavailable] = {}
 
-    for label, text in items:
+    def il_record(player: Player) -> ILRecord | RosterUnavailable:
+        if api is None:
+            return RosterUnavailable("no feed")
+        if player.person_id not in il_cache:
+            try:
+                il_cache[player.person_id] = api.il_record(player.person_id, roster.as_of)
+            except RosterUnavailable as exc:
+                il_cache[player.person_id] = exc
+        return il_cache[player.person_id]
+
+    for label, raw in items:
+        text = _clean(raw)
+
         # a. Counts.
-        for claim in count_claims(label, text):
-            if claim.departed:
-                add(
-                    f"{label}: \"{claim.snippet}\" states a count of {claim.value} starters "
-                    f"who left or are gone. That count cannot be computed from the 40-man feed. "
-                    f"HOLD: cite this run's article for it, or cut the number."
-                )
-                continue
-            if claim.value != len(available):
+        for claim in count_claims(label, text, ref_year):
+            quote = f"{label}: \"{claim.snippet}\""
+            if claim.kind == "departed":
+                add(f"{quote} counts starters who left or are gone. The 40-man feed cannot "
+                    f"compute that. HOLD. {CLEAR_HINT}", claim.snippet)
+            elif claim.kind == "range":
+                add(f"{quote} gives a range of starters. A range cannot be checked against the "
+                    f"feed. HOLD. {backed}. {CLEAR_HINT}", claim.snippet)
+            elif season_on:
+                add(f"{quote} states a starter count in season, when rotations move weekly and "
+                    f"the feed cannot compute it. HOLD. {CLEAR_HINT}", claim.snippet)
+            elif claim.kind == "projection":
+                add(f"{quote} counts {claim.value} healthy/confirmed/projected starters. Off the IL "
+                    f"is not healthy, so the feed cannot compute that count. HOLD. {backed}. "
+                    f"{CLEAR_HINT}", claim.snippet)
+            elif claim.value is not None and claim.value != len(available):
                 direction = "over-count" if claim.value > len(available) else "under-count"
-                add(
-                    f"{label}: \"{claim.snippet}\" claims {claim.value} starters ({direction}). "
-                    f"{backed}. HOLD."
-                )
+                add(f"{quote} claims {claim.value} starters ({direction}). {backed}. HOLD.",
+                    claim.snippet)
 
         # b. Injury / return wording.
         for claim in injury_claims(label, text, players):
+            quote = f"{label}: \"{claim.snippet}\""
+            phrase = claim.phrase
             for hit in claim.players:
                 if len(hit.players) > 1:
-                    add(
-                        f"{label}: \"{claim.snippet}\" puts \"{claim.phrase}\" next to an "
-                        f"ambiguous name ({hit.text_label} are both on the 40-man). "
-                        f"Unverifiable. HOLD: use the full name."
-                    )
+                    add(f"{quote} puts \"{phrase.text}\" next to an ambiguous name ({hit.text_label} "
+                        f"are all on the 40-man). Unverifiable. HOLD: use the full name.", claim.context)
                     continue
                 player = hit.players[0]
+                status = f"{player.status_desc or player.status_code} ({player.status_code})"
                 if player.on_il:
+                    stated = IL_DAYS_RE.search(phrase.text)
+                    if claim.negated and phrase.kind == "status":
+                        add(f"{quote} says {player.full_name} is not on the IL; the 40-man on "
+                            f"{roster.as_of} lists him {status}. HOLD.", claim.context)
+                        continue
+                    if stated and f"D{stated.group(1)}" != player.status_code:
+                        add(f"{quote} says \"{phrase.text}\" for {player.full_name}; the 40-man on "
+                            f"{roster.as_of} lists him {status}. HOLD.", claim.context)
+                        continue
+                    if phrase.kind == "status":
+                        continue  # IL status is what the feed shows
+                    record = il_record(player)
+                    if isinstance(record, RosterUnavailable):
+                        add(f"{quote}: could not read {player.full_name}'s IL transactions ({record}). "
+                            f"Unverifiable. HOLD.", claim.context, clearable=False)
+                        continue
+                    if phrase.kind == "diagnosis" and _diagnosis_backed(phrase.text, record):
+                        continue  # "oblique strain" named in his IL placement; rehab assignment on file
+                    placement = record.placement.description.rstrip(".") if record.placement else "none found"
+                    add(f"{quote} says \"{phrase.text}\" for {player.full_name}. The 40-man on "
+                        f"{roster.as_of} confirms he is on the IL ({player.status_code}), but the feed "
+                        f"does not show this return timeline or diagnosis (his IL placement: "
+                        f"{placement}). HOLD. {CLEAR_HINT}", claim.context)
                     continue
-                latest = "not checked"
+                # Not on the IL.
+                if claim.negated or (claim.day_to_day and phrase.kind != "timeline"):
+                    continue  # "not on the injured list" / a day-to-day knock agree with the feed
+                record = il_record(player)
+                if isinstance(record, RosterUnavailable):
+                    add(f"{quote}: could not read {player.full_name}'s IL transactions ({record}). "
+                        f"Unverifiable. HOLD.", claim.context, clearable=False)
+                    continue
+                tx = record.latest
+                stated = IL_DAYS_RE.search(phrase.text)
+                length_ok = not stated or (tx is not None and f"{stated.group(1)}-day" in tx.description)
+                if phrase.kind == "status" and claim.reports_activation and tx and tx.is_activation and length_ok:
+                    continue  # "ACTIVATED from the 60-day IL" matches the feed
+                backed_history = phrase.kind == "status" or (
+                    phrase.kind == "diagnosis" and _diagnosis_backed(phrase.text, record))
+                if claim.historical and tx is not None and backed_history and length_ok:
+                    continue  # "was on the 60-day IL", "missed August with a neck strain": in the feed
+                first_year = as_of.year - IL_LOOKBACK_SEASONS + 1
+                latest = f"{tx.date}: {tx.description.rstrip('.')}" if tx else f"none since {first_year}"
                 routine = ""
-                if api is not None:
-                    try:
-                        tx = api.latest_il_transaction(player.person_id, roster.as_of)
-                    except RosterUnavailable as exc:
-                        add(
-                            f"{label}: \"{claim.snippet}\": could not read {player.full_name}'s "
-                            f"IL transactions ({exc}). Unverifiable. HOLD."
-                        )
-                        continue
-                    if tx and tx.is_activation and claim.reports_activation:
-                        # "Palencia ACTIVATED from 60-day IL" matches the feed.
-                        continue
-                    first_year = int(roster.as_of[:4]) - IL_LOOKBACK_SEASONS + 1
-                    latest = (
-                        f"{tx.date}: {tx.description.rstrip('.')}" if tx
-                        else f"none since {first_year}"
-                    )
-                    if tx and tx.is_activation and "60-day" in tx.description and tx.date[5:7] in {"10", "11", "12"}:
-                        routine = (
-                            " An offseason activation from the 60-day IL is routine and does not "
-                            "prove health, so a return timeline still needs this run's cited article."
-                        )
-                add(
-                    f"{label}: \"{claim.snippet}\" says \"{claim.phrase}\" for "
-                    f"{player.full_name}, but the 40-man on {roster.as_of} lists him as "
-                    f"{player.status_desc or player.status_code} (not on the injured list). "
-                    f"Latest IL transaction: {latest}. HOLD: an injury or return claim needs "
-                    f"the league feed or an article cited in this run; a human clears it "
-                    f"against that article, or the wording is cut.{routine}"
-                )
+                if tx and tx.is_activation and "60-day" in tx.description and tx.date[5:7] in {"10", "11", "12"}:
+                    routine = (" An offseason activation from the 60-day IL is routine and does not "
+                               "prove health, so a return timeline still needs this run's article.")
+                add(f"{quote} says \"{phrase.text}\" for {player.full_name}, but the 40-man on "
+                    f"{roster.as_of} lists him {status}, not on the injured list. Latest IL "
+                    f"transaction: {latest}. HOLD.{routine} {CLEAR_HINT}", claim.context)
 
-        # c. Rotation lists that leave out established starters.
-        required = [p for p in established if not p.on_il]
-        for rotation in rotation_lists(label, text, players):
-            listed = {p.person_id for hit in rotation.names for p in hit.players}
+        # c. Rotation lists.
+        required = [p for p in established if p.active]
+        for rotation in rotation_lists(label, text):
+            quote = f"{label}: rotation list \"{rotation.snippet}\""
+            listed: set[int] = set()
+            for entry in rotation.entries:
+                hits = find_names(entry, players)
+                if not hits:
+                    add(f"{quote} names \"{entry}\", who is not on the Cubs 40-man on {roster.as_of}. "
+                        f"HOLD. {CLEAR_HINT}", rotation.snippet)
+                    continue
+                for hit in hits:
+                    if len(hit.players) > 1:
+                        add(f"{quote} names \"{entry}\", which matches {hit.text_label}. "
+                            f"Ambiguous. HOLD: use the full name.", rotation.snippet)
+                        continue
+                    player = hit.players[0]
+                    listed.add(player.person_id)
+                    if not player.is_pitcher:
+                        add(f"{quote} lists {player.full_name}, who is not a pitcher on the 40-man "
+                            f"({player.position}). HOLD.", rotation.snippet)
+            if season_on:
+                continue  # in season the omission set cannot be computed from the feed
             missing = [p for p in required if p.person_id not in listed]
             if missing:
-                add(
-                    f"{label}: rotation list \"{rotation.snippet}\" leaves out "
-                    f"{_names(missing)}: 40-man pitchers not on the IL with "
-                    f"{ESTABLISHED_STARTS}+ starts in {roster.stats_season} "
-                    f"(MLB Stats API, {roster.as_of}). HOLD: add them or say why not, with a source."
-                )
+                add(f"{quote} leaves out {_names(missing)}: 40-man pitchers with Active status and "
+                    f"{ESTABLISHED_STARTS}+ starts in {roster.stats_season} (MLB Stats API, "
+                    f"{roster.as_of}). HOLD: add them, or {CLEAR_HINT[0].lower() + CLEAR_HINT[1:]}",
+                    rotation.snippet)
     return issues
+
+
+# ---------------------------------------------------------------------------
+# Clearances (human sign-off against this run's cited article)
+# ---------------------------------------------------------------------------
+
+def _norm(text: str) -> str:
+    return re.sub(r"\s+", " ", _clean(text)).strip()
+
+
+def load_clearances(content_folder: str) -> tuple[list[dict], list[str]]:
+    """Valid clearance entries, plus notes about rejected ones."""
+    path = os.path.join(content_folder, CLEARANCE_FILE)
+    if not os.path.isfile(path):
+        return [], []
+    notes: list[str] = []
+    try:
+        with open(path, encoding="utf-8") as handle:
+            payload = json.load(handle)
+    except (OSError, ValueError) as exc:
+        return [], [f"{CLEARANCE_FILE} could not be read ({exc}); no clearances applied."]
+    research = ""
+    for name in RESEARCH_FILES:
+        try:
+            with open(os.path.join(content_folder, name), encoding="utf-8") as handle:
+                research += handle.read()
+        except (OSError, UnicodeDecodeError):
+            continue
+    entries = payload.get("clearances") if isinstance(payload, dict) else None
+    valid: list[dict] = []
+    for index, entry in enumerate(entries if isinstance(entries, list) else []):
+        if not isinstance(entry, dict):
+            notes.append(f"{CLEARANCE_FILE} entry {index} is not an object; ignored.")
+            continue
+        claim = _norm(str(entry.get("claim") or ""))
+        source = str(entry.get("source") or "").strip()
+        approver = str(entry.get("approved_by") or "").strip()
+        if len(claim) < 8 or not re.match(r"^https?://\S+$", source) or not approver:
+            notes.append(f"{CLEARANCE_FILE} entry {index} needs claim (8+ chars), an http(s) source "
+                         f"and approved_by; ignored.")
+            continue
+        if source not in research:
+            notes.append(f"{CLEARANCE_FILE} entry {index}: {source} is not cited in this run's "
+                         f"{' or '.join(RESEARCH_FILES)}; ignored.")
+            continue
+        valid.append({"claim": claim, "source": source, "approved_by": approver})
+    return valid, notes
+
+
+def apply_clearances(issues: list[Issue], clearances: list[dict]) -> tuple[list[Issue], list[str]]:
+    open_issues: list[Issue] = []
+    cleared: list[str] = []
+    for issue in issues:
+        context = _norm(issue.context)
+        match = next((c for c in clearances if issue.clearable and c["claim"] in context), None)
+        if match:
+            cleared.append(f"{issue.text} — cleared by {match['approved_by']} against {match['source']}")
+        else:
+            open_issues.append(issue)
+    return open_issues, cleared
 
 
 # ---------------------------------------------------------------------------
 # Folder loading (same publishable set as mlb_schedule.py)
 # ---------------------------------------------------------------------------
 
-def load_publishable_items(content_folder: str) -> list[tuple[str, str]]:
+def _content_data_is_stale(content_folder: str) -> bool:
+    """07-content-data.json is compiled from the markdown in Step 10b, after this
+    check. A copy older than the markdown is from an earlier compile and would
+    hold already-corrected text, so it is skipped (Step 10b rebuilds it)."""
+    data_path = os.path.join(content_folder, CONTENT_DATA)
+    newest = 0.0
+    for name in PUBLISHABLE_FILES:
+        path = os.path.join(content_folder, name)
+        if os.path.isfile(path):
+            newest = max(newest, os.path.getmtime(path))
+    return newest > 0 and os.path.getmtime(data_path) + 2 < newest
+
+
+def load_publishable_items(content_folder: str) -> tuple[list[tuple[str, str]], list[str]]:
     items: list[tuple[str, str]] = []
+    notes: list[str] = []
     for name in PUBLISHABLE_FILES:
         path = os.path.join(content_folder, name)
         if not os.path.isfile(path):
@@ -823,12 +1246,16 @@ def load_publishable_items(content_folder: str) -> list[tuple[str, str]]:
                 text = handle.read()
             if text.strip():
                 items.append((f"articles/{name}", text))
-    data_path = os.path.join(content_folder, "07-content-data.json")
+    data_path = os.path.join(content_folder, CONTENT_DATA)
     if os.path.isfile(data_path):
-        with open(data_path, encoding="utf-8") as handle:
-            payload = json.load(handle)
-        items.extend(_items_from_content_data(payload))
-    return items
+        if _content_data_is_stale(content_folder):
+            notes.append(f"{CONTENT_DATA} is older than the markdown (an earlier compile); skipped. "
+                         f"Step 10b recompiles it from the checked markdown.")
+        else:
+            with open(data_path, encoding="utf-8") as handle:
+                payload = json.load(handle)
+            items.extend(_items_from_content_data(payload))
+    return items, notes
 
 
 def _items_from_content_data(payload: dict) -> list[tuple[str, str]]:
@@ -842,10 +1269,10 @@ def _items_from_content_data(payload: dict) -> list[tuple[str, str]]:
         for key in ("title", "angle"):
             value = story.get(key)
             if isinstance(value, str) and value.strip():
-                items.append((f"07-content-data.json story {number} {key}", value))
+                items.append((f"{CONTENT_DATA} story {number} {key}", value))
         for post in story.get("x_posts") or []:
             if isinstance(post, dict) and isinstance(post.get("text"), str):
-                items.append((f"07-content-data.json story {number} post", post["text"]))
+                items.append((f"{CONTENT_DATA} story {number} post", post["text"]))
     return items
 
 
@@ -859,6 +1286,8 @@ def render_report(
     issues: list[str],
     fetch_error: str | None,
     claims_present: bool,
+    notes: list[str] | None = None,
+    cleared: list[str] | None = None,
 ) -> dict:
     lines = [
         f"## Official MLB Roster ({date_str})",
@@ -872,13 +1301,18 @@ def render_report(
     if roster is not None:
         available = roster.available_starters()
         lines.append(
-            f"- Backed starter count: {len(available)} — {_names(available)} "
-            f"(40-man pitchers not on the IL, {ESTABLISHED_STARTS}+ starts in {roster.stats_season})"
+            f"- 40-man pitchers with {ESTABLISHED_STARTS}+ starts in {roster.stats_season} and "
+            f"Active status: {len(available)} — {_names(available)} (a roster fact, not a health claim)"
         )
         il = [p for p in roster.pitchers() if p.on_il]
         lines.append(f"- Pitchers on the IL: {', '.join(p.label() for p in il) or 'none'}")
+        if roster.in_season:
+            lines.append("- In season: starter counts and rotation omissions are not computable "
+                         "from the feed; count claims HOLD unless cleared.")
     elif fetch_error:
-        lines.append(f"- {fetch_error}")
+        lines.append(f"- Roster feed: {fetch_error}")
+    for note in notes or []:
+        lines.append(f"- Note: {note}")
     lines.append("")
     if issues:
         lines.append("**Result: HOLD.** Fix or source these before this fact-check can pass.")
@@ -889,30 +1323,40 @@ def render_report(
         if fetch_error and not claims_present:
             lines.append("")
             lines.append("The roster feed was unreachable, and this copy states no roster claim.")
+    if cleared:
+        lines.append("")
+        lines.append("Cleared by a human against this run's cited source:")
+        lines.extend(f"- {item}" for item in cleared)
     return {"markdown": "\n".join(lines), "blocking": bool(issues), "issues": list(issues)}
 
 
 def check_content_folder(content_folder: str, date_str: str, fetch=None) -> dict:
     """Fact-check hook. ``fetch(url) -> dict`` defaults to the live Stats API."""
     try:
-        items = load_publishable_items(content_folder)
-    except (OSError, json.JSONDecodeError) as exc:
+        items, notes = load_publishable_items(content_folder)
+    except (OSError, ValueError) as exc:  # includes UnicodeDecodeError, JSONDecodeError
         message = f"Could not read the brief folder {content_folder}: {exc}. HOLD."
-        return render_report(date_str, None, [message], message, True)
+        return render_report(date_str, None, [message], None, True)
     present = roster_claims_present(items)
     api = RosterAPI(fetch)
     try:
         roster = api.roster(date_str)
     except (RosterUnavailable, ValueError) as exc:
-        fetch_error = (
-            f"Could not read the MLB Stats API 40-man for {date_str}: {exc}. "
-            "Roster, rotation, count and injury claims are unverifiable -> HOLD. "
-            "Do not fall back to story-history.md, an earlier brief or memory."
-        )
-        issues = [fetch_error] if present else []
-        return render_report(date_str, None, issues, fetch_error, present)
-    issues = check_items(items, roster, api)
-    return render_report(date_str, roster, issues, None, present)
+        fetch_error = f"could not read the MLB Stats API 40-man for {date_str}: {exc}"
+        issues = []
+        if present:
+            issues = [
+                f"Roster feed unavailable ({exc}). Roster, rotation, count and injury claims are "
+                "unverifiable -> HOLD. Do not fall back to story-history.md, an earlier brief or memory."
+            ]
+        return render_report(date_str, None, issues, fetch_error, present, notes)
+    found = check_items(items, roster, api)
+    clearances, clearance_notes = load_clearances(content_folder)
+    open_issues, cleared = apply_clearances(found, clearances)
+    return render_report(
+        date_str, roster, [i.text for i in open_issues], None, present,
+        notes + clearance_notes, cleared,
+    )
 
 
 def format_roster(roster: Roster, api: RosterAPI) -> str:
@@ -931,9 +1375,10 @@ def format_roster(roster: Roster, api: RosterAPI) -> str:
     available = roster.available_starters()
     lines.extend([
         "",
-        f"Backed starter count: {len(available)} ({_names(available)}).",
-        "Copy counts, rotation lists and injury/return wording from this output or "
-        "from an article cited in this run. Never from story-history.md.",
+        f"40-man pitchers with {ESTABLISHED_STARTS}+ starts in {roster.stats_season} and Active "
+        f"status: {len(available)} ({_names(available)}). Not a health claim.",
+        "Copy counts, rotation lists and injury/return wording from this output or from an "
+        "article cited in this run. Never from story-history.md.",
     ])
     return "\n".join(lines)
 

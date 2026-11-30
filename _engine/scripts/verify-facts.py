@@ -186,6 +186,24 @@ def load_official_roster_checker(niche_root):
     return _load_niche_checker(niche_root, "mlb_roster.py", "niche_mlb_roster")
 
 
+def run_official_checker(checker, title, content_folder, date_str):
+    """Run an official-feed checker. A crash or a malformed report is a HOLD,
+    never a pass and never a traceback that skips writing the fact-check log."""
+    try:
+        report = checker(content_folder, date_str)
+        if not isinstance(report, dict):
+            raise TypeError(f"checker returned {type(report).__name__}, not a report")
+        return report
+    except Exception as exc:  # noqa: BLE001 - any failure must fail closed
+        issue = (f"{title} check crashed ({type(exc).__name__}: {exc}). "
+                 "Its claims are unverifiable -> HOLD.")
+        return {
+            "markdown": f"## {title} ({date_str})\n\n**Result: HOLD.**\n\n- {issue}",
+            "blocking": True,
+            "issues": [issue],
+        }
+
+
 def load_niche_priority_labels(niche_root):
     """Load niche-specific priority labels, with universal defaults."""
     labels = {1: 'HIGH', 2: 'MEDIUM', 3: 'LOW'}
@@ -707,7 +725,7 @@ def main():
 
         checker = load_official_schedule_checker(niche_root)
         if checker:
-            report = checker(content_folder, date_str)
+            report = run_official_checker(checker, "Official MLB Schedule", content_folder, date_str)
             schedule_markdown = report.get("markdown") or ""
             schedule_blocking = bool(report.get("blocking"))
             if schedule_blocking:
@@ -719,7 +737,7 @@ def main():
 
         roster_checker = load_official_roster_checker(niche_root)
         if roster_checker:
-            report = roster_checker(content_folder, date_str)
+            report = run_official_checker(roster_checker, "Official MLB Roster", content_folder, date_str)
             roster_markdown = report.get("markdown") or ""
             roster_blocking = bool(report.get("blocking"))
             if roster_blocking:

@@ -211,12 +211,12 @@ def extract_niche_claims(text, claim_list, story_num):
     # "RETURNING MID-2027", "Steele (TJ rehab)", "rehabbing", "out until July
     # 2027", "(mid-2027)". Checked against 40-man status and the player's
     # latest IL transaction, with no date window.
-    cleaned = text.replace("**", "").replace("__", "")
-    for start, end, phrase in roster.injury_phrases(cleaned):
-        context = cleaned[max(0, start - 50):end + 50].strip()
+    cleaned = roster._clean(text)
+    for phrase in roster.injury_phrases(cleaned):
+        context = cleaned[max(0, phrase.start - 50):phrase.end + 50].strip()
         claim_list.append({
             'type': 'Injury/Return',
-            'value': phrase.strip()[:80],
+            'value': phrase.text.strip()[:80],
             'context': re.sub(r'\s+', ' ', context),
             'story': story_num,
             'priority': 1

@@ -77,12 +77,15 @@ Prior research, story-history.md, earlier briefs and memory are never a source.
 A fact-check log line like "confirmed from previous research" or "from prior pipeline
 context" is a FAIL, not a PASS. So is "math correct" on a count whose parts were never
 sourced: adding up six names proves the arithmetic, not that six starters exist. The
-Cubs fact-check runs `Cubs/mlb_roster.py` (from `verify-facts.py`); a HOLD there is not
-cleared until the copy matches the feed or cites this run's article, and a human signs
-off on it. What this caught: on Nov 27 and Nov 28, 2026 posts said "TWO starters for
-Opening Day", "That's SIX starters" and "Steele (TJ rehab)" from stale story-history
-lines, while the run's own cited articles said Steele rejoins this spring and Cabrera,
-Garrett and Assad are rotation options. The logs marked them PASS.
+Cubs fact-check runs `Cubs/mlb_roster.py` (from `verify-facts.py`). A HOLD there clears
+only when the copy matches the feed, or when a human (never the pipeline model) adds an
+entry to `roster-clearances.json` in the content folder naming the claim, a source URL
+that is cited in this run's research notes, and themselves as approver (see the HARD
+RULE in `Cubs/research-playbook.md`). What this caught: on Nov 27 and Nov 28, 2026 posts
+said "TWO starters for Opening Day", "That's SIX starters" and "Steele (TJ rehab)" from
+stale story-history lines, while the run's own cited article said Steele "is set to
+rejoin the club this spring" and named Assad, Cabrera and Garrett for the last rotation
+spot. The logs marked them PASS.
 
 ---
 
