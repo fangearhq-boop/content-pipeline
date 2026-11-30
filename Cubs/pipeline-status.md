@@ -1,17 +1,42 @@
-# Cubs Pipeline Status — Updated 2026-11-29
+# Cubs Pipeline Status — Updated 2026-11-30
 
 ## Latest Run
-- **Date:** 2026-11-29 (Sunday — Off day. CBA 2 days to Dec 1 lockout. Teruaki Sato 6yr/$120M OFFICIAL (physical cleared, ESPN/NBC Sports/CBS Sports confirmed Nov 27). Itoh physical still pending. Rogers OFFICIAL. Michael King (12-10, 3.26 ERA, 185 IP) still unsigned — Mets frontrunner per reports.)
+- **Date:** 2026-11-30 (Monday — Off day. CBA 1 day to Dec 1 lockout. Sato intro press conference at Wrigley today. Itoh physical still pending. Michael King: Cubs reportedly OUT per The Athletic's Sharma — Mets frontrunner. Ryan Yarbrough 1yr deal.)
 - **Stories:** 5
 - **X posts:** 5
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled. Script exits code 1 due to Story 5 at 1,070 chars (intentional X Premium long-form recap_longform post — documented conflict with 280-char engine rule). Stories 1-4 all in 260-280 range.
-- **07-content-data.json:** ✅ Valid JSON, all 5 posts with posting_time (1:15 PM / 3:45 PM / 6:30 PM / 8:00 PM / 9:30 PM CT). Char counts: 272/279/271/276/1070. Stories 1-4 in 260-280 range ✅. Story 5 is intentional X Premium long post (recap_longform format, highest-performing content type per insights).
+- **Compiler:** ✅ Valid JSON compiled. Script exits code 1 due to Story 5 at 1,054 chars (intentional X Premium long-form recap_longform post — documented conflict with 280-char engine rule). Stories 1-4 all in 260-280 range.
+- **07-content-data.json:** ✅ Valid JSON, all 5 posts with posting_time (1:15 PM / 3:45 PM / 6:30 PM / 8:00 PM / 9:30 PM CT). Char counts: 276/278/273/271/1054. Stories 1-4 in 260-280 range ✅. Story 5 is intentional X Premium long post (recap_longform format, highest-performing content type per insights).
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. All 5 stories PASS. No failed verifications. Notable safe choices: Itoh contract value NOT stated (undisclosed), "Mets frontrunner" flagged MEDIUM (consistent with bold-take framing), "Monday press conference" inferred from "early next week" reporting.
-- **Note:** 11 significant insights applied. HASHTAG OVERRIDE (19th consecutive day): hashtag_count=1 WINNER (delta=0.615) → 1 hashtag (#Cubs) used. RECAP LONGFORM: Story 5 offseason digest at 9:30 PM CT. NO MORNING POSTS: morning_06_12 LOSER — 0 morning posts. EVENING PRIORITY: 3 of 5 posts in evening window (6:30/8:00/9:30 PM CT). TWEET LENGTH: len_260+ WINNER — Stories 1-4 all 260-280 chars. MIDDAY MINIMIZED: 2 midday posts (1:15/3:45 PM) — Tier 1 unavoidable.
-- **Hashtag override recommendation (19th day):** 56 measured tweets, 19 consecutive days of 1-hashtag outperforming. Signal remains strong (delta=0.615, large). Formally recommend updating brand-voice.md from "Exactly 3 hashtags" to "1 primary hashtag (#Cubs)."
+- **Fact-check:** ✅ PASS overall. All 5 stories PASS. No failed verifications. Notable safe choices: FanGraphs projection framed as projection (MEDIUM), Cubs-out claim attributed to Sharma/The Athletic (MEDIUM), Yarbrough contract value NOT stated.
+- **Note:** 12 significant insights applied. HASHTAG OVERRIDE (20th consecutive day): hashtag_count=1 WINNER (delta=0.594) → 1 hashtag (#Cubs) used. RECAP LONGFORM: Story 5 offseason digest at 9:30 PM CT. NO MORNING POSTS: morning_06_12 LOSER — 0 morning posts. EVENING PRIORITY: 3 of 5 posts in evening window (6:30/8:00/9:30 PM CT). TWEET LENGTH: len_260+ WINNER — Stories 1-4 all 260-280 chars (276/278/273/271). MIDDAY MINIMIZED: 2 midday posts (1:15/3:45 PM CT) — Tier 1 unavoidable.
+- **Hashtag override recommendation (20th day):** 20 consecutive days. Signal remains strong (delta=0.594, large; hashtag_count=1: n=48 vs n=8). Formally recommend updating brand-voice.md from "Exactly 3 hashtags" to "1 primary hashtag (#Cubs)."
+
+## Insights Summary (2026-11-30 run — from 2026-11-30T08:30 UTC snapshot)
+- **Generated:** 2026-11-30T08:30:00.313245+00:00
+- **Measured tweet count:** inferred from finding n values (n_winner+n_loser = up to 56)
+- **Significant findings:** 12
+  1. `content_type=recap_longform` WINNER — delta=0.81 (large). Story 5 offseason recap longform at 9:30 PM CT. ✅
+  2. `len_bucket=260+` WINNER — delta=0.716 (large). Stories 1-4 all 260-280 chars (276/278/273/271). ✅
+  3. `posting_window=evening_18_24` WINNER — delta=0.683 (large). 3 prime posts at 6:30/8:00/9:30 PM CT. ✅
+  4. `posting_window=morning_06_12` LOSER — delta=0.617 (large). 0 morning posts. ✅
+  5. `has_score=True` WINNER — delta=0.604 (large). Off day — not applicable.
+  6. `hashtag_count=1` WINNER — delta=0.594 (large). 20th consecutive override day. ✅
+  7. `has_allcaps=True` WINNER — delta=0.55 (large). ALL CAPS in every tweet. ✅
+  8. `len_bucket=140-200` LOSER — delta=0.495 (large). No tweets in 140-200 range. ✅
+  9. `has_stat=True` WINNER — delta=0.494 (large). Stats in every tweet. ✅
+  10. `content_type=brief` LOSER — delta=0.449 (medium). Substantive multi-paragraph posts throughout. ✅
+  11. `posting_window=midday_12_18` LOSER — delta=0.419 (medium). 2 midday slots (1:15/3:45 PM CT) — Tier 1 unavoidable. ✅
+  12. `opening=statement` WINNER — delta=0.378 (medium). All 5 posts open with declarative statement. ✅
+
+## Pipeline Run Log
+
+### 2026-11-30 — Monday (Off day — CBA lockout eve)
+- 5 stories | 5 X posts | JSON compiled | Fact-check PASS (all 5 stories)
+- Sato intro press conference at Wrigley | CBA 24-hour countdown | Michael King Cubs OUT | Yarbrough 1yr deal | Offseason recap longform
+- Insights: 20th hashtag override, all 12 findings applied, 0 morning posts, 3 evening posts, recap_longform Story 5
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ## Insights Summary (2026-11-29 run — from 2026-11-29T08:30 UTC snapshot)
 - **Generated:** 2026-11-29T08:30:00.252689+00:00

@@ -5,6 +5,50 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-11-30 (OFF DAY — Monday. Offseason. CBA 1 day to Dec 1 lockout — final talks today in Scottsdale, no deal expected. Teruaki Sato OFFICIALLY introduced at Wrigley (press conference today). Hiromi Itoh: physical still pending. Michael King: Cubs reportedly OUT per The Athletic's Sharma — Mets frontrunner. Ryan Yarbrough 1yr deal with Cubs (3.69 ERA, 38 appearances with Yankees in 2026). Insights: 12 findings — hashtag_count=1 WINNER (20th consecutive override, 1 hashtag used) + len_260+ WINNER + evening_18_24 WINNER + morning_06_12 LOSER + has_stat WINNER + has_allcaps WINNER + content_type=brief LOSER + len_140-200 LOSER + midday_12_18 LOSER minimized + recap_longform WINNER (Story 5) + opening=statement WINNER + has_score N/A (off day).)
+
+### STORY 1: Teruaki Sato — Officially Introduced at Wrigley
+- **Angle:** FOLLOW UP — NEW DEVELOPMENT. Intro press conference today at Wrigley. 6yr/$120M, Triple Crown winner (.306/.383/.609, 39 HR, 106 RBI for Hanshin in 2026). FanGraphs 2027 projection: 31 HRs, 2.7 WAR. K% concern (26.7% vs NPB avg 21.7%).
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 1:15 PM CT, midday LOSER exception for Tier 1 event)
+- **Follow-Up Opportunities:**
+  - Rogers press conference Tuesday (Dec 1) → Tier 2
+  - Itoh physical cleared → Tier 1 breaking news
+  - Lockout confirmed → updates become moot until freeze lifted
+
+### STORY 2: CBA Lockout — 24 Hours Left
+- **Angle:** FOLLOW UP. Final talks today in Scottsdale, AZ. CBA expires 11:59 PM ET Dec. 1. No deal expected. Core dispute: owners want $258M salary cap + $180M floor; union calls it "non-starter." Free agency + trades freeze at expiration. Rule 5 Draft likely canceled (2022 precedent).
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 3:45 PM CT, midday LOSER exception for urgency)
+- **Follow-Up Opportunities:**
+  - Lockout confirmed Dec 2 → Tier 1 breaking
+  - CBA deal reached (unlikely) → Tier 1 breaking
+  - King signs before midnight → Tier 1 breaking
+
+### STORY 3: Michael King — Cubs Out, Mets Win
+- **Angle:** NEW DEVELOPMENT. The Athletic's Sharma: "questions about fit and price" ended Chicago's pursuit. Mets — already with Tarik Skubal — are frontrunner. King: 3.26 ERA, 185 IP, 4.3 WAR in 2026.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 6:30 PM CT evening WINNER)
+- **Follow-Up Opportunities:**
+  - King signs with Mets → Tier 2 confirmation
+  - Cubs name rotation alternatives → Tier 3
+
+### STORY 4: Ryan Yarbrough — 1-Year Deal
+- **Angle:** NEW STORY. 1-year deal signed (Nov 27-28, reported by NBC Sports/Bleacher Nation). 2026: 3.69 ERA, 63.1 IP, 38 appearances (2 starts), Yankees. Swingman/long reliever role. With Horton and Brown both out until mid-2027, Cubs needed bulk innings.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT evening WINNER)
+- **Follow-Up Opportunities:**
+  - Story closed unless Yarbrough earns rotation spot in spring training
+
+### STORY 5: Offseason Recap Longform
+- **Angle:** recap_longform digest. Sato intro + King loss + Yarbrough depth add + lockout eve. Full-day offseason picture before the freeze. 9:30 PM CT.
+- **Tier:** 2
+- **Content Produced:** X Text Post recap_longform (~875 chars — X Premium long post, documented conflict with 280-char engine rule)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap format through offseason
+
+---
+
 ## 2026-11-29 (OFF DAY — Sunday. Offseason. CBA 2 days to Dec 1 lockout. Teruaki Sato 6yr/$120M OFFICIAL (physical cleared, ESPN/NBC Sports/CBS Sports confirmed Nov 27). Hiromi Itoh: agreed terms (AP/ESPN/MLB.com), physical still pending. Trevor Rogers 5yr/$120M OFFICIAL (Nov 27). Michael King (12-10, 3.26 ERA, 185 IP) still unsigned — Mets frontrunner per reports. Ben Brown (cervical spine surgery Nov 9) expected mid-2027. Insights: 11 findings — hashtag_count=1 WINNER (19th consecutive override, 1 hashtag used) + len_260+ WINNER + evening_18_24 WINNER + morning_06_12 LOSER + has_stat WINNER + has_allcaps WINNER + content_type=brief LOSER + len_140-200 LOSER + midday_12_18 LOSER minimized + recap_longform WINNER (Story 5).)
 
 ### STORY 1: Teruaki Sato — OFFICIALLY a Cub

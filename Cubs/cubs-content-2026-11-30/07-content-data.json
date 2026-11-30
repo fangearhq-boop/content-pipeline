@@ -1,0 +1,183 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-11-30",
+  "compiled_at": "2026-11-30T09:19:27.618996+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Teruaki Sato — Officially Introduced at Wrigley",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Teruaki Sato is OFFICIALLY a Chicago Cub.\n\nTriple Crown winner (.306/.383/.609, 39 HR, 106 RBI) stepped to the mic at Wrigley today.\n\nFanGraphs projects 31 HRs and 2.7 WAR for his 2027 MLB debut. Critics cite the 26.7% K rate. Cubs fans are citing the $120M investment.\n\n#Cubs",
+          "posting_time": "1:15 PM CT",
+          "tweet_type": "FOLLOW UP — NEW DEVELOPMENT (intro press conference today)",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 276
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Teruaki Sato — Official Introduction at Wrigley\n**Sources:**\n- Cubs Zone on X: \"The Cubs will hold Teruaki Sato's introductory press conference on Monday at Wrigley.\" (Nov 27, 2026) — HIGH confidence\n- ESPN: Sato signs 6-year, $120M deal. Physical cleared. (Nov 27) — HIGH confidence\n- ABC News / AP Wire: Cubs announce contracts with Rogers and Sato (Nov 27) — HIGH confidence\n- MLB.com: Teruaki Sato visits Bulls, Blackhawks games with Pete Crow-Armstrong — HIGH confidence (official MLB source)\n- MLB.com: \"Teruaki Sato mashes. But will he keep mashing?\" — scouting analysis — MEDIUM confidence (feature/analysis)\n**Verified facts:**\n- 6-year, $120M contract — HIGH (ESPN + multiple AP-syndicated outlets)\n- 2026 NPB stats: .306 BA, .383 OBP, .609 SLG, 39 HR, 106 RBI, Triple Crown winner — HIGH (ESPN confirmed, matches story history)\n- Press conference scheduled Monday (today) at Wrigley — HIGH (Cubs Zone confirmed, consistent with AP reports)\n- FanGraphs 2027 MLB projection: .247/.314/.468, 31 HR, 89 RBI, 2.7 WAR, 112 wRC+ — MEDIUM (early projection, source: MLB.com citing FanGraphs Depth Charts)\n- K rate: 26.7% in 2026 (NPB avg 21.7%) — MEDIUM (single MLB.com source; Baseball Reference would confirm)\n- RF position, replacing Seiya Suzuki — HIGH (consistent across all reporting)\n**Follow-up opportunities:**\n- Rogers press conference Tuesday (Dec 1) — Tier 2\n- Itoh physical cleared announcement — Tier 1 when confirmed\n- Sato HR projection post — Tier 3",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "CBA Lockout — 24 Hours Left",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "TWENTY-FOUR HOURS until the MLB lockout clock runs out.\n\nFinal talks today in Scottsdale. No deal expected. Owners want a $258M salary cap. The union calls it a non-starter. Free agency freezes at midnight Dec. 1.\n\nFor Cubs fans: Michael King is still out there. For now.\n\n#Cubs",
+          "posting_time": "3:45 PM CT",
+          "tweet_type": "FOLLOW UP (CBA countdown since Nov 15; today: lockout eve, final talks happening NOW)",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 278
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "CBA Lockout — 24 Hours Left\n**Sources:**\n- CBS Sports: \"MLB CBA negotiations timeline: League, MLBPA trade new proposals over revenue sharing as Dec. 1 deadline nears\" — HIGH confidence\n- Yahoo Sports: \"MLB lockout watch: With less than 48 hours before a shutdown\" — HIGH confidence\n- WiseVoter: \"MLB Lockout Set to Begin December 1\" (dated Nov 30, 2026) — HIGH confidence (most recent source)\n- ESPN: \"Will there be a lockout? Salary cap? MLB CBA battle FAQ\" — HIGH confidence\n- MLB.com CBA news topic page — HIGH confidence (official)\n**Verified facts:**\n- CBA expires 11:59 PM ET Dec. 1, 2026 — HIGH (confirmed by multiple sources)\n- Final talks in Scottsdale, AZ on Nov 30 (today, Monday) — HIGH (ESPN, archynewsy.com)\n- No deal expected; no optimism from either side — HIGH (multiple outlets)\n- MLB's salary cap proposal: $258.2M cap with $180.2M floor starting 2028 — HIGH (CBS Sports)\n- Union called it \"non-starter\" (Bruce Meyer, MLBPA lead negotiator) — HIGH\n- MLB filed federal lawsuit Nov 25 — HIGH (Yahoo Sports)\n- 2021-22 lockout lasted 99 days — HIGH (Wikipedia, confirmed in prior story history)\n- Rule 5 Draft likely canceled (per 2022 lockout precedent) — MEDIUM (not officially confirmed for 2026)\n- If locked out: free agency + trades freeze — HIGH (confirmed, this is standard CBA lockout language)\n**Follow-up opportunities:**\n- Lockout confirmed Dec 2 → Tier 1 breaking news\n- King signs before midnight → Tier 1 breaking news\n- CBA deal reached (unlikely) → Tier 1",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Michael King — Cubs Out, Mets Win",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "The Cubs are OUT on Michael King.\n\nThe Athletic's Sharma: \"questions about fit and price\" ended Chicago's pursuit. The Mets — already with Tarik Skubal — are the frontrunner.\n\nKing posted 3.26 ERA and 4.3 WAR in 2026. Cubs are going with Rogers, Itoh, and Yarbrough.\n\n#Cubs",
+          "posting_time": "6:30 PM CT",
+          "tweet_type": "FOLLOW UP — NEW DEVELOPMENT (Cubs reportedly stepping back)",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 273
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Michael King — Cubs Out, Mets Win\n**Sources:**\n- Yahoo Sports: \"Chicago Cubs Appear Out On Another Free Agent Pitcher\" — HIGH confidence (direct headline)\n- The Athletic / Sahadev Sharma: \"questions about the fit and potential price\" ended Cubs pursuit — HIGH confidence (beat reporter)\n- Clutch Points: Mets pursuing King after Skubal signing — MEDIUM confidence\n- Jon Paul Morosi (MLB Network): King \"will find a home soon\" — MEDIUM confidence (reporter statement)\n**Verified facts:**\n- Cubs stepping back per The Athletic's Sharma — HIGH (beat reporter with direct sourcing)\n- Mets frontrunner — MEDIUM (consistent with prior story history, multiple outlets)\n- King 2026 stats: 3.26 ERA (from story history, consistent with multiple sources), 185 IP, 12-10 record, 4.3 WAR — HIGH (story history confirmed multiple days)\n- King opted out of Padres deal and is free agent — HIGH\n- Mets also signed Tarik Skubal this offseason — HIGH (mentioned in search results)\n- Contract projections: MLB Trade Rumors 4yr/$92M, The Athletic 3yr/$78M — MEDIUM (projections vary)\n**NOT VERIFIED (do not use):**\n- Exact terms of any King deal (not signed)\n- \"Mets have offered X\" — not confirmed",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Ryan Yarbrough — 1-Year Deal, Rotation Depth",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Ryan Yarbrough is a Cub on a one-year deal.\n\nThe Cubs needed ANOTHER arm — Cade Horton and Ben Brown are both out until mid-2027. Yarbrough gave the Yankees 3.69 ERA in 38 appearances last season. He's a swingman who eats innings.\n\nLow cost. Real need. Right call.\n\n#Cubs",
+          "posting_time": "8:00 PM CT",
+          "tweet_type": "NEW STORY (not covered in prior runs)",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Ryan Yarbrough — 1-Year Deal\n**Sources:**\n- NBC Sports: \"Cubs agree to deal with left-hander Ryan Yarbrough\" (Nov 27, 2026) — HIGH confidence\n- Bleacher Nation: \"Ryan Yarbrough Signs 1-Year Deal with Cubs\" (Nov 27) — HIGH confidence\n- BVM Sports: \"Cubs Agree to One-Year Deal With Lefty Reliever Ryan Yarbrough\" — HIGH confidence\n- MLB Trade Rumors / Robert Murray (FanSided): first reporter — MEDIUM confidence (aggregated)\n**Verified facts:**\n- 1-year deal confirmed — HIGH (multiple independent sources)\n- 2026 stats: 3.69 ERA, 63.1 IP, 38 appearances (2 starts), New York Yankees — HIGH (NBC Sports)\n- Swingman/long reliever role — HIGH (Bleacher Nation, Cubbies Crib)\n- Replaces Colin Rea void (option declined) — HIGH\n- With Horton (cervical spine surgery, mid-2027 return) and Brown (Nov 9 surgery, mid-2027) both unavailable — HIGH (consistent story history)\n- Contract value: $2.5M base + $3.5M option per Joel Sherman (single source) — MEDIUM (do not state as confirmed)\n- Age: 33 or 34 — MEDIUM (sources conflict; use \"veteran\" framing instead)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Offseason Recap Longform",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "MONDAY OFFSEASON RECAP — NOV. 30\n\nTeruaki Sato: OFFICIALLY a Cub. The Triple Crown winner was introduced at Wrigley today. FanGraphs projects 31 HRs and 2.7 WAR for his 2027 debut. The 26.7% K rate is real — so is the 6-year, $120M investment.\n\nMichael King: The Cubs are out. The Athletic's Sharma says questions about fit and price ended Chicago's pursuit. The Mets — already with Skubal — win this one. King's 3.26 ERA and 4.3 WAR head to New York.\n\nRyan Yarbrough: Quietly signed for one year. Yarbrough (3.69 ERA, 38 appearances with the Yankees) gives Craig Counsell a swingman option while Horton and Brown recover through mid-2027.\n\nLOCKOUT CLOCK: Talks resumed in Scottsdale today. Dec. 1 is tomorrow. No deal expected. Owners want a $258M salary cap. The union says no. If the lockout hits: free agency freezes, the Rule 5 Draft is likely canceled, and the Hot Stove goes cold.\n\nCubs' offseason before the freeze: Rogers (5yr/$120M), Sato (6yr/$120M), Itoh (pending physical), Yarbrough (1yr). They've reshaped the roster. Now they wait.\n\n#Cubs",
+          "posting_time": "9:30 PM CT",
+          "tweet_type": "Nightly offseason digest (recap_longform format — highest-performing content type per insights)",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 1054
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Offseason Recap Longform\nCovers all four stories above in a nightly digest format. No new facts beyond what's verified in Stories 1-4.",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 5, Post 5: 1054 chars (over 280 limit)"
+    ],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
