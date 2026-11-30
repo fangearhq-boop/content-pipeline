@@ -147,24 +147,43 @@ def load_niche_claim_patterns(niche_root):
         return None
 
 
-def load_official_schedule_checker(niche_root):
-    """Load niche mlb_schedule.check_content_folder when that file exists.
+def _load_niche_checker(niche_root, filename, module_name):
+    """Load ``check_content_folder`` from an optional niche file, by path.
 
-    Niches without the module are unchanged. The Cubs brief uses it so a
-    first pitch or ballpark cannot pass on two secondary listings.
+    Returns None when the niche has no such file, so other niches are
+    unchanged.
     """
-    path = os.path.join(niche_root, "mlb_schedule.py")
+    path = os.path.join(niche_root, filename)
     if not os.path.isfile(path):
         return None
-    spec = importlib.util.spec_from_file_location("niche_mlb_schedule", path)
+    spec = importlib.util.spec_from_file_location(module_name, path)
     module = importlib.util.module_from_spec(spec)
     # dataclass needs the module registered before execution.
     sys.modules[spec.name] = module
     spec.loader.exec_module(module)
     checker = getattr(module, "check_content_folder", None)
     if checker is None:
-        print("WARNING: mlb_schedule.py has no check_content_folder()")
+        print(f"WARNING: {filename} has no check_content_folder()")
     return checker
+
+
+def load_official_schedule_checker(niche_root):
+    """Load niche mlb_schedule.check_content_folder when that file exists.
+
+    Niches without the module are unchanged. The Cubs brief uses it so a
+    first pitch or ballpark cannot pass on two secondary listings.
+    """
+    return _load_niche_checker(niche_root, "mlb_schedule.py", "niche_mlb_schedule")
+
+
+def load_official_roster_checker(niche_root):
+    """Load niche mlb_roster.check_content_folder when that file exists.
+
+    Niches without the module are unchanged. The Cubs brief uses it so a
+    roster count, rotation list, or injury/return claim cannot pass on
+    story-history carry-forward or prior research (Nov 27-28, 2026).
+    """
+    return _load_niche_checker(niche_root, "mlb_roster.py", "niche_mlb_roster")
 
 
 def load_niche_priority_labels(niche_root):
@@ -599,6 +618,8 @@ def main():
 
     schedule_markdown = ""
     schedule_blocking = False
+    roster_markdown = ""
+    roster_blocking = False
 
     try:
         date_obj = datetime.strptime(date_str, '%Y-%m-%d')
@@ -696,10 +717,26 @@ def main():
             else:
                 print("✓ Official schedule check found no first-pitch or ballpark mismatches")
 
+        roster_checker = load_official_roster_checker(niche_root)
+        if roster_checker:
+            report = roster_checker(content_folder, date_str)
+            roster_markdown = report.get("markdown") or ""
+            roster_blocking = bool(report.get("blocking"))
+            if roster_blocking:
+                print("\n⚠ OFFICIAL ROSTER HOLD:")
+                for issue in report.get("issues") or []:
+                    print(f"  - {issue}")
+            else:
+                print("✓ Official roster check found no count, rotation or injury mismatches")
+
+        official_markdown = "\n\n".join(
+            part for part in (schedule_markdown, roster_markdown) if part
+        )
+
         # Generate the log
         log_content, claim_count = generate_fact_check_log(
             display_date, brand_name, brief_stories, all_claims,
-            consistency_issues, priority_labels, schedule_markdown
+            consistency_issues, priority_labels, official_markdown
         )
 
         output_path = os.path.join(content_folder, '06-fact-check-log.md')
@@ -752,6 +789,9 @@ def main():
 
     if schedule_blocking:
         print("\nOfficial schedule check FAILED. Do not mark this fact-check PASS.")
+    if roster_blocking:
+        print("\nOfficial roster check HOLD. Do not mark this fact-check PASS.")
+    if schedule_blocking or roster_blocking:
         sys.exit(2)
 
 

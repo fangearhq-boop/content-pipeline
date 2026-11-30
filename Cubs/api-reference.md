@@ -12,6 +12,16 @@ These three facts do not come from news sites, even when two news sites agree.
 
 Not a source for any of the three: CBS, Yahoo, ESPN, Fox, local TV listings, team blogs. Those pages often repeat one national listing, including an Eastern clock with no zone. See the hard rule in `research-playbook.md`.
 
+## Official roster, IL and rotation facts (required)
+
+| Fact | Source | Command / URL |
+|------|--------|----------------|
+| Who is on the 40-man, and IL status | Stats API 40-man `roster[].status.code` (`A`, `D10`/`D15`/`D60` = IL, `RM` = minors) | `python Cubs/mlb_roster.py --date YYYY-MM-DD` |
+| Latest IL placement / activation | Stats API transactions for that player, newest IL line, no date window | same command (`/api/v1/transactions?playerId=...`) |
+| Established starters / starter count | 40-man pitchers with 5+ `gamesStarted` in the season, not on the IL | same command |
+
+Not a source for a roster count, a rotation list, or an injury/return claim: `story-history.md`, an earlier brief, prior research, or memory. A cited article from this run can back an injury timeline the feed cannot show (an offseason activation from the 60-day IL is routine). See the hard rule in `research-playbook.md`.
+
 ## Primary News Sources
 
 | Source | URL Pattern | Best For |

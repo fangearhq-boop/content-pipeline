@@ -28,9 +28,36 @@ fact-check runs Cubs/mlb_schedule.py (from verify-facts.py) and compares
 publishable copy to the Stats API gameDate in America/Chicago and venue.name.
 Two secondary sites agreeing is not a source for those, or for a game line
 when the Stats API box score exists.
+
+Roster counts ("That's SIX starters", "zero confirmed starters", "the only
+arm") and injury/return wording ("RETURNING MID-2027", "Steele (TJ rehab)",
+"out until July 2027") are surfaced here as Priority 1 claims, using the same
+patterns as Cubs/mlb_roster.py. verify-facts.py also runs that module, which
+compares them to the MLB Stats API 40-man and IL transactions and fails the
+fact-check on a mismatch. Prior research and story-history.md are never a
+source for them.
 """
 
+import importlib.util
+import os
 import re
+import sys
+
+_ROSTER_MODULE = None
+
+
+def _roster_patterns():
+    """Load Cubs/mlb_roster.py once so both checks share one set of patterns."""
+    global _ROSTER_MODULE
+    if _ROSTER_MODULE is None:
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "mlb_roster.py")
+        spec = importlib.util.spec_from_file_location("cubs_claims_mlb_roster", path)
+        module = importlib.util.module_from_spec(spec)
+        # dataclass needs the module registered before execution.
+        sys.modules[spec.name] = module
+        spec.loader.exec_module(module)
+        _ROSTER_MODULE = module
+    return _ROSTER_MODULE
 
 
 def is_date_range(text, start, end):
@@ -164,4 +191,33 @@ def extract_niche_claims(text, claim_list, story_num):
             'context': get_context(match, 50),
             'story': story_num,
             'priority': 2
+        })
+
+    # 8. ROSTER / ROTATION COUNTS — Priority 1 (HIGH)
+    # "TWO starters for Opening Day", "That's SIX starters", "zero confirmed
+    # starters", "the only arm on the roster". Checked against the 40-man by
+    # Cubs/mlb_roster.py; a count that cannot be computed there is a HOLD.
+    roster = _roster_patterns()
+    for claim in roster.count_claims(story_num, text):
+        claim_list.append({
+            'type': 'Roster count',
+            'value': (claim.phrase or f"{claim.value} starters").strip()[:80],
+            'context': claim.snippet[:120],
+            'story': story_num,
+            'priority': 1
+        })
+
+    # 9. INJURY / RETURN STATUS — Priority 1 (HIGH)
+    # "RETURNING MID-2027", "Steele (TJ rehab)", "rehabbing", "out until July
+    # 2027", "(mid-2027)". Checked against 40-man status and the player's
+    # latest IL transaction, with no date window.
+    cleaned = text.replace("**", "").replace("__", "")
+    for start, end, phrase in roster.injury_phrases(cleaned):
+        context = cleaned[max(0, start - 50):end + 50].strip()
+        claim_list.append({
+            'type': 'Injury/Return',
+            'value': phrase.strip()[:80],
+            'context': re.sub(r'\s+', ' ', context),
+            'story': story_num,
+            'priority': 1
         })

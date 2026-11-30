@@ -32,6 +32,32 @@ Exit code 2 means do not mark the fact-check PASS. Fix the copy so it matches th
 
 What this caught: on Oct 4, 2026 the brief labeled NLDS Game 2 as 4:00 PM CT and 8:00 PM CT because CBS and Yahoo agreed. Official `gameDate` values were `2026-10-04T20:00:00Z` and `2026-10-05T00:00:00Z`, which are 3:00 PM CT and 7:00 PM CT. On Oct 6, 2026 the brief put Brewers at Padres Game 3 at American Family Field. The official venue was Petco Park, 8:30 PM CT.
 
+## HARD RULE — No unbacked roster counts
+
+Every roster, rotation, starter-count, injury or return claim must trace to the official league feed (MLB Stats API via Cubs/mlb_roster.py) or a cited article from this run. Prior research, story-history.md, earlier briefs and memory are never a source.
+
+1. Before writing a rotation list, a starter count, or an injury or return line, run:
+
+```bash
+python Cubs/mlb_roster.py --date YYYY-MM-DD
+```
+
+2. Paste that output into `00-research.md` and `01-research-notes.md`. It lists the 40-man pitchers, their IL status, each one's latest IL transaction, their starts last season, and the backed starter count.
+3. A rotation list names every pitcher that output marks as an established starter (5+ starts, not on the IL), or says why one is left out, with a source.
+4. A count ("TWO starters", "That's SIX starters", "zero confirmed starters", "the only arm") must equal the backed count. If it counts something the feed cannot show (players who left, signings), cite this run's article or cut the number.
+5. An injury or return line ("TJ rehab", "rehabbing", "RETURNING MID-2027", "Horton (mid-2027)") needs the player on the IL in that output, or this run's cited article. An offseason activation from the 60-day IL is routine and does not prove health, so the article carries the timeline.
+6. `story-history.md` is a list of what we posted, not a fact source. A line there is not a reason to repeat a status.
+
+The fact-check runs the comparison again. `verify-facts.py` calls this script, and a HOLD fails the fact-check:
+
+```bash
+python Cubs/mlb_roster.py --date YYYY-MM-DD --check Cubs/cubs-content-YYYY-MM-DD
+```
+
+In `06-fact-check-log.md`, "confirmed from previous research" or "from prior pipeline context" is a FAIL, not a PASS. "Math correct" on a count of unsourced names is a FAIL.
+
+What this caught: Nov 27, 2026 "Rotation: Rogers + Assad + Horton (mid-2027) = TWO starters for Opening Day" and Nov 28 "RETURNING MID-2027 / Steele · Horton · Ben Brown ... That's SIX starters" and "Steele (TJ rehab)". The 40-man showed Steele, Horton and Ben Brown activated from the 60-day IL on 2026-11-02, the cited Nov 23 articles said Steele rejoins this spring, and Edward Cabrera (15 starts in 2026) was missing from every list.
+
 ## Research Categories
 
 Run **8-10 web searches** across these categories before writing content.
