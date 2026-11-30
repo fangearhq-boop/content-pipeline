@@ -1,0 +1,383 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-11-30",
+  "compiled_at": "2026-11-30T12:27:02.437703+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "D11 Has 11 Underused School Buildings — What It Means for COS Families",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "D11: 11 buildings are at 70% utilization or less — the state's \"underused\" threshold.\n\nNo closures planned. The district is exploring co-location options.\n\nWatch this as $775M bond construction starts in 2027. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 269
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-d11-underused-school-buildings-cos-families.html",
+        "headline": "D11 Says 11 of Its School Buildings Are Underused — Here's What That Means for Families",
+        "word_count": 767
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "D11 Underused School Buildings\n\n#### Concept A — Exterior School Hallway\n**Dimensions:** X: 1200x675 | Facebook: 1200x630\n**Prompt:**\nWide-angle photo of a bright, clean elementary school hallway interior, empty of people, warm natural light streaming through large windows, rows of colorful student lockers along the walls, polished linoleum floor reflecting light, soft teal and slate blue color palette, calm and open atmosphere, professional editorial photography style, clean bottom third of image left as open floor space for text overlay, no text, no people, no watermarks\n\n#### Concept B — Aerial Neighborhood School\n**Dimensions:** X: 1200x675 | Facebook: 1200x630\n**Prompt:**\nAerial view looking slightly downward at a mid-century brick elementary school building surrounded by a green playground and tree-lined residential streets in a suburban Colorado neighborhood, golden afternoon light, blue sky with light clouds, warm earthy tones with hints of teal, clean editorial illustration style with photorealistic detail, no text overlay, no people visible, clean open foreground area at bottom of image for text placement\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "D11 Has 11 Underused School Buildings\n**Key Facts:**\n- D11 presented at November 18-19 board work session that 11 schools meet state criteria for underused buildings — HIGH (KRDO Nov 18/19, Gazette Nov 18)\n- State utilization criteria for underused: capacity 300 or fewer students, projected enrollment under 200, and/or utilization rate of 70% or less — HIGH (Gazette)\n- District says it is NOT closing schools but is exploring co-location of some campuses — HIGH (KRDO Nov 18/19)\n- D11 has approximately 23,000+ students (23,458 total served per 2025-26 state data) — HIGH (CDE SchoolView data)\n- D11 $775M bond Ballot 4A passed November 3, 2026 (~51.68% yes) — HIGH (confirmed prior research Nov 29 S3)\n- Bond is first in D11 in more than 20 years and largest in county history — HIGH (confirmed prior research)\n- Construction on bond-funded projects begins 2027 — HIGH (confirmed prior research)\n- Utilization defined as: enrollment divided by capacity — HIGH (D11 official)\n- Longfellow students potentially moved to Audubon and Twain elementaries per Gazette — MEDIUM (Gazette snippet, date unclear)\n**Sources:**\n- KRDO: Colorado Springs School District 11 presents enrollment updates ahead of 2026-27 school year — https://krdo.com/news/2026/11/18/d11-board-discusses-school-capacity/\n- KRDO: Colorado Springs School District 11 reports 11 underused campuses, shares capacity updates ahead of 2026-27 school year — https://krdo.com/news/2026/11/19/d11-enrollment-school-capacity/\n- Gazette: District 11 board reviews current enrollment, building capacity — https://gazette.com/2026/11/18/district-11-board-reviews-current-enrollment-building-capacity/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Colorado Springs School District 11 presents enrollment updates ahead of 2026-27 school year",
+          "url": "https://krdo.com/news/2026/11/18/d11-board-discusses-school-capacity/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KRDO"
+        },
+        {
+          "name": "Colorado Springs School District 11 reports 11 underused campuses, shares capacity updates ahead of 2026-27 school year",
+          "url": "https://krdo.com/news/2026/11/19/d11-enrollment-school-capacity/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KRDO"
+        },
+        {
+          "name": "District 11 board reviews current enrollment, building capacity",
+          "url": "https://gazette.com/2026/11/18/district-11-board-reviews-current-enrollment-building-capacity/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Gazette"
+        },
+        {
+          "name": "| MEDIUM | School District | d11 | year",
+          "url": "https://krdo.com/news/2026/11/18/d11-board-discu",
+          "official": false,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Cipton Bicycle Helmet Recall — 16,730 Units Could Fail in a Crash",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "⚠ RECALL: Cipton recalls ~16,730 youth bicycle helmets (size small).\n\nSold at Dick's & JCPenney for ~$35. They fail the federal bicycle helmet standard.\n\nStop using. Full refund at cpsc.gov #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 249
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-cipton-bicycle-helmet-recall-cpsc-november-2026.html",
+        "headline": "CPSC Recalls 16,730 Cipton Bike Helmets: They Could Fail in a Crash",
+        "word_count": 643
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Cipton Bicycle Helmet Recall\n\n#### Concept A — Youth Bicycle Helmet Close-Up\n**Dimensions:** X: 1200x675 | Facebook: 1200x630\n**Prompt:**\nClose-up product-style photograph of a bright blue youth bicycle helmet resting on a clean white surface, natural soft studio lighting, helmet styled at a slight angle, no brand logos visible, no text on helmet, clean minimal background in soft white and light gray, safety warning mood through careful lighting, clean bottom third of image left as open flat surface for text overlay, no watermarks\n\n#### Concept B — Child's Bicycle Parked Outdoors\n**Dimensions:** X: 1200x675 | Facebook: 1200x630\n**Prompt:**\nA small colorful children's bicycle with a helmet hanging from the handlebars, parked on a sunny suburban sidewalk or driveway, warm afternoon sunlight, green grass in soft focus background, cheerful but cautionary mood, editorial documentary photography style, coral and teal accent colors, clean lower third of image showing smooth pavement for text overlay, no people, no visible brand names or logos\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Cipton Bicycle Helmet Recall\n**Key Facts:**\n- CPSC announced Cipton recall on November 19, 2026 — HIGH (cpsc.gov, bicycleretailer.com)\n- Approximately 16,730 units recalled — HIGH (cpsc.gov, bicycleretailer.com)\n- Helmet size: youth size small — HIGH (bicycleretailer.com)\n- Sold at Dick's Sporting Goods and JCPenney — HIGH (bicycleretailer.com)\n- Price: approximately $35 — HIGH (bicycleretailer.com)\n- Hazard: Helmets fail to meet mandatory federal bicycle helmet safety standard — HIGH (cpsc.gov)\n- Risk: Serious injury or death from head injury in a crash — HIGH (cpsc.gov)\n- Remedy: Full refund — HIGH (cpsc.gov, bicycleretailer.com)\n- No injuries reported as of recall announcement — MEDIUM (search result summary)\n- Manufactured in China — HIGH (bicycleretailer.com)\n**Sources:**\n- CPSC: Cipton Recalls Bicycle Helmets Due to Risk of Serious Injury or Death — https://cpsc.gov/Recalls/2027/Cipton-Recalls-Bicycle-Helmets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets\n- Bicycle Retailer: Cipton kids helmets recalled lacking safety requirements — https://bicycleretailer.com/recalls/2026/11/19/cipton-kids-helmets-recalled-lacking-safety-requirements",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Cipton Recalls Bicycle Helmets Due to Risk of Serious Injury or Death",
+          "url": "https://cpsc.gov/Recalls/2027/Cipton-Recalls-Bicycle-Helmets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "Cipton kids helmets recalled lacking safety requirements",
+          "url": "https://bicycleretailer.com/recalls/2026/11/19/cipton-kids-helmets-recalled-lacking-safety-requirements",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Bicycle Retailer"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "D20 Is Looking for a New Superintendent — What COS Parents Need to Know",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "D20 is searching for a new superintendent after parting ways with Jinger Haberer in May.\n\nSusan Field is serving as interim. A search firm was selected at an October board meeting.\n\nFollow updates at asd20.org #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 269
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-d20-superintendent-search-colorado-springs.html",
+        "headline": "D20 Is Searching for a Permanent Superintendent — What COS Parents Need to Know",
+        "word_count": 686
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "D20 Superintendent Search\n\n#### Concept A — School Board Meeting Room\n**Dimensions:** X: 1200x675 | Facebook: 1200x630\n**Prompt:**\nModern school district board meeting room interior, empty curved conference table with name placards, comfortable chairs, American and Colorado state flags in background, professional institutional lighting, warm wood tones with blue accents, clean and organized atmosphere, editorial photography style, clean bottom third of frame showing the table surface for text overlay, no people, no text on name placards\n\n#### Concept B — School Administration Building Exterior\n**Dimensions:** X: 1200x675 | Facebook: 1200x630\n**Prompt:**\nExterior of a clean modern school district administration office building, low-angle perspective looking upward at the building facade, blue sky with light clouds, landscaped entry with mature trees and manicured grass, professional institutional architecture, warm sunlight in late afternoon, teal and slate color tones, clean editorial photography, lower third of image showing concrete walkway for text overlay, no people, no visible school district names or signage text\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "D20 Superintendent Search\n**Key Facts:**\n- Superintendent Jinger Haberer was ousted/parted ways with D20 in May 2026 — HIGH (KOAA, Gazette)\n- Susan Field (former assistant superintendent for learning services) was unanimously selected as interim superintendent — HIGH (KOAA, Gazette)\n- Field is serving through the 2026-27 school year — HIGH (Gazette)\n- Board held a special meeting in October 2026 to review and select a search firm for permanent superintendent search — HIGH (board meeting records, Gazette)\n- Two firms interviewed: HYA and Zeal Education Group — HIGH (board meeting records)\n- Board President Amy Shandy announced resignation in August 2026 (moving out of state) — HIGH (Gazette)\n- D20 serves approximately 29,000+ students (North Colorado Springs area) — MEDIUM (prior context, estimate)\n- McPherson & Jacobson was the search consultant firm mentioned at February 2026 board meeting — MEDIUM (board meeting documents)\n**Sources:**\n- KOAA: Academy School District 20 names interim superintendent after ousting former leader — https://www.koaa.com/news/covering-colorado/education/academy-school-district-20-names-interim-superintendent-after-ousting-former-leader\n- Gazette: Academy D-20 to part ways with superintendent — https://gazette.com/?p=2020526\n- Gazette: Academy D-20 board president Amy Shandy to resign — https://gazette.com/2026/08/07/academy-d-20-board-president-amy-shandy-to-resign/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Academy School District 20 names interim superintendent after ousting former leader",
+          "url": "https://www.koaa.com/news/covering-colorado/education/academy-school-district-20-names-interim-superintendent-after-ousting-former-leader",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KOAA"
+        },
+        {
+          "name": "Academy D-20 to part ways with superintendent",
+          "url": "https://gazette.com/?p=2020526",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Gazette"
+        },
+        {
+          "name": "Academy D-20 board president Amy Shandy to resign",
+          "url": "https://gazette.com/2026/08/07/academy-d-20-board-president-amy-shandy-to-resign/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Gazette"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "AAP Says Every Well-Child Visit Should Include Mental Health Screening",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "New AAP guidance: mental health should be part of EVERY well-child visit — not just when parents raise a concern.\n\nPediatricians and parents are partners in this.\n\nAsk your pediatrician about it. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 255
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-aap-mental-health-every-well-child-visit.html",
+        "headline": "AAP's New Framework: Mental Health Should Be Discussed at Every Pediatric Visit",
+        "word_count": 766
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "AAP Mental Health at Every Visit\n\n#### Concept A — Pediatrician and Child at Checkup\n**Dimensions:** X: 1200x675 | Facebook: 1200x630\n**Prompt:**\nA friendly pediatrician in a white coat sitting at the same level as a young child aged 6-8 in a bright and welcoming pediatric exam room, the pediatrician is a woman with warm expression making eye contact with the child, the child is seated on an exam table looking engaged and calm, soft warm clinical lighting, clean teal and white color palette with soft yellow accent, editorial medical photography style, no recognizable faces or specific ethnic identifiers, clean bottom third of frame showing exam table paper for text overlay, no visible medical text or labels\n\n#### Concept B — Parent and Doctor Talking\n**Dimensions:** X: 1200x675 | Facebook: 1200x630\n**Prompt:**\nA parent and a pediatrician having a thoughtful conversation across a small desk in a bright pediatric office, both seated, calm collaborative atmosphere, soft natural window light, warm white walls with colorful child-friendly decor visible in background, teal and coral accent colors, professional editorial photography style, neither face fully detailed, clean lower portion of image showing desk surface for text overlay, no visible charts, no brand names, no watermarks\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "AAP Mental Health at Every Well-Child Visit\n**Key Facts:**\n- AAP published clinical report \"Framework for Approaching Healthy Mental and Emotional Development in Pediatrics\" — HIGH (aap.org, healthychildren.org)\n- Published online April 27, 2026; appeared in May 2026 Pediatrics journal — HIGH (aap.org news release)\n- Key recommendation: Integrate mental and emotional health into every well-child visit, not only when concerns are raised — HIGH (healthychildren.org)\n- Stresses parents and pediatricians work best as partners — HIGH (healthychildren.org)\n- Adverse childhood experiences (ACEs) should be part of routine screening — MEDIUM (aap.org summary)\n- Framework applies to all pediatric well-child visits, all ages — HIGH (aap.org)\n**Sources:**\n- AAP News Release: American Academy of Pediatrics offers framework on integrating mental, emotional and relational health into every visit — https://www.aap.org/en/news-room/news-releases/aap/2026/american-academy-of-pediatrics-offers-framework-on-integrating-mental-emotional-and-relational-health-into-every-visit/\n- HealthyChildren.org: Integrating mental, emotional and relational health into every well-child visit — https://www.healthychildren.org/English/news/Pages/integrating-mental-emotional-and-relational-health-into-every-well-child-visit-new-AAP-report.aspx",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "American Academy of Pediatrics offers framework on integrating mental, emotional and relational health into every visit",
+          "url": "https://www.aap.org/en/news-room/news-releases/aap/2026/american-academy-of-pediatrics-offers-framework-on-integrating-mental-emotional-and-relational-health-into-every-visit/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "AAP News Release"
+        },
+        {
+          "name": "Integrating mental, emotional and relational health into every well-child visit",
+          "url": "https://www.healthychildren.org/English/news/Pages/integrating-mental-emotional-and-relational-health-into-every-well-child-visit-new-AAP-report.aspx",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "HealthyChildren.org"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Winter Break Is Coming — Free and Low-Cost Things to Do with Kids in COS",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Winter break planning:\n\n🆓 Bancroft Park market opens Dec 4 (free, noon–8pm)\n🌲 Great Wolf Lodge packages through Dec 23\n🦒 Electric Safari through Jan 4\n\nMore COS ideas this December. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 241
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-winter-break-activities-cos-families-december-2026.html",
+        "headline": "Winter Break Is Coming: Free and Low-Cost Things to Do with Kids in Colorado Springs",
+        "word_count": 802
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Winter Break Activities\n\n#### Concept A — Outdoor Holiday Market at Night\n**Dimensions:** X: 1200x675 | Facebook: 1200x630\n**Prompt:**\nAn outdoor winter holiday market at dusk with warm string lights glowing overhead, small vendor booths decorated with greenery and lights, light snow dusting on rooftops, families silhouetted in soft warm light browsing between stalls, cold clear evening sky in deep blue, golden and teal accent tones, festive and welcoming mood, editorial photography style, clean foreground area showing snow-dusted ground for text overlay, no visible brand names or faces, no watermarks\n\n#### Concept B — Children at an Outdoor Winter Activity\n**Dimensions:** X: 1200x675 | Facebook: 1200x630\n**Prompt:**\nTwo young children aged 5-9 wearing winter jackets and hats looking upward in wonder at holiday lights or decorations in an outdoor setting, warm golden holiday lights bokeh in background, cold crisp evening atmosphere with soft breath visible, Rocky Mountain landscape hints in far background, joy and wonder mood, editorial photography style with cinematic quality, coral and teal accent colors, clean lower portion of frame showing snow-covered ground for text overlay, no logos, no text, no watermarks"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Winter Break — Free and Low-Cost COS Family Activities\n**Key Facts:**\n- Bancroft Park holiday market: Opens December 4, runs Dec 4-6, 9-13, 16-23, 2026; noon-8pm; free and open to all — HIGH (visitcos.com search result)\n- Great Wolf Lodge holiday events: November 29 - December 23, 2026; priced by package — HIGH (visitcos.com/eventbrite search result)\n- Electric Safari at Cheyenne Mountain Zoo: Runs through January 4, 2027; advance tickets required; closed Dec 24-25 — HIGH (confirmed prior research Nov 29 S4)\n- North Pole visits at rink: through December 2026; tickets available at rink only, no presale — HIGH (visitcos.com search result)\n- Christmas at Flying W Ranch: December 3-23, 2026 — HIGH (confirmed prior research Nov 28 S2)\n- Festival of Lights Family Fun Day at CSPM: December 5, 2026, 10am-2pm — HIGH (confirmed prior research Nov 28 S2)\n- Pikes Peak Library District (PPLD) has free story times and holiday programs throughout December — MEDIUM (prior research/evergreen)\n- D11, D20, D49 winter breaks typically late December through early January — MEDIUM (general knowledge, not independently verified with 2026-27 specific dates)\n**Sources:**\n- VisitCOS: Top Winter Holiday Events in 2026 — https://www.visitcos.com/events/holidays/christmas/\n- CSPM: Festival of Lights Family Fun Day — https://www.cspm.org/events/festival-of-lights-family-fun-day/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Top Winter Holiday Events in 2026",
+          "url": "https://www.visitcos.com/events/holidays/christmas/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "VisitCOS"
+        },
+        {
+          "name": "Festival of Lights Family Fun Day",
+          "url": "https://www.cspm.org/events/festival-of-lights-family-fun-day/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "CSPM"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

@@ -1,6 +1,36 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-11-29
+## Current Run: 2026-11-30
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | D11 Nov 18-19 board work session: 11 buildings at ≤70% utilization, no closures, co-location focus, $775M bond context — HIGH (KRDO, Gazette); Cipton bike helmet recall #27 Nov 19: ~16,730 units youth small, Dick's + JCPenney ~$35, fail federal standard, full refund at cpsc.gov — HIGH (cpsc.gov, bicycleretailer.com); D20 superintendent search: Haberer out May 2026, Susan Field interim through 2026-27, search firm (HYA or Zeal) selected Oct 2026 special meeting, Shandy resigned Aug 2026 — HIGH (KOAA, Gazette); AAP clinical report May 2026 Pediatrics: mental/emotional health at every well-child visit, ACE screening, parents as partners — HIGH (aap.org, healthychildren.org); Winter break activities: Bancroft Park market Dec 4-23 (free, noon–8pm), Electric Safari through Jan 4, Flying W Ranch Dec 3-23, Great Wolf Lodge through Dec 23, PPLD free all Dec — HIGH (visitcos.com) |
+| Story History Check | COMPLETE | S1 NEW (D11 building utilization Nov 18-19 board session — distinct from Nov 29 S3 bond pass result and Nov 27 S4 boundary changes); S2 NEW (Cipton bicycle helmet recall — distinct from Nov 28 S1 pajama recalls and Nov 29 S1 bouncer recall; different product category); S3 NEW (D20 leadership transition — distinct from all D11 and D49 prior coverage); S4 NEW (AAP mental health framework — distinct from Nov 29 S2 RSV guidelines and Nov 28 S4 AAP AI guidance); S5 NEW (winter break planning guide — distinct from Nov 28 S2 December events guide) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (2 T1, 3 T2); bylines: Jamie Rivera [S1, S3, S5], Sarah Morales [S2, S4]; Monday; Weekend Roundup is a Thursday-only requirement — not needed today |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; cpsc.gov official URL for S2; aap.org + healthychildren.org for S4; full source URLs for all factual stories |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows (8 AM, 10 AM, 12 PM, 3 PM, 5 PM), 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 5 posts (1 per story); all ≤280 chars (5 violations fixed on first verify-facts pass); 4 hashtags each (#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting); max 1 exclamation mark per post |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; contractions; engagement questions; no hashtags; 0 exclamation marks |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts (2 per story); clean bottom third; no celebrity likenesses; brand kit kAHCKfCZgk0 |
+| Articles (5) | COMPLETE | article-01 D11 underused buildings (Jamie Rivera T1 ~650w, quick reference table); article-02 Cipton recall (Sarah Morales T1 ~600w, quick reference table); article-03 D20 superintendent search (Jamie Rivera T2 ~600w, timeline table); article-04 AAP mental health every visit (Sarah Morales T2 ~700w, quick reference table); article-05 winter break activities (Jamie Rivera T2 ~600w, quick reference table) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 74 claims; image not_started warnings (expected, pre-existing format mismatch); no char limit violations after fixes |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 5 X posts, 0 FB posts (pre-existing format mismatch), 5 articles, 5 images; sources 5/5 (2 with official URL); posting window warnings (pre-existing) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries (2 per story), all not_started, gemini base_only, brand kit kAHCKfCZgk0 |
+| Review Dashboard | COMPLETE | review-dashboard.html — 20 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-11-30.xlsx (5 posts) + cosp-postplanner-tobi-2026-11-30.xlsx (5 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Nov 30 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (2 Tier 1, 3 Tier 2)
+- **Posts:** 5 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Jamie Rivera [S1, S3, S5], Sarah Morales [S2, S4])
+- **Key stories:** D11 11 buildings underused at ≤70% utilization (no closures, co-location focus, bond context); Cipton bicycle helmet recall (~16,730 units youth small, Dick's + JCPenney, full refund cpsc.gov); D20 superintendent search (Haberer out, Field interim, search firm hired Oct 2026); AAP mental health every well-child visit (May 2026 Pediatrics, ACE screening, parents as partners); Winter break activities COS (Bancroft Park free Dec 4-23, Electric Safari through Jan 4, Flying W Dec 3-23, PPLD free programs)
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); PostPlanner FB=0 compiled (pre-existing format mismatch); 5 tweet char-limit violations fixed on first verify-facts pass
+
+---
+
+## Prior Run: 2026-11-29
 
 | Step | Status | Notes |
 |------|--------|-------|

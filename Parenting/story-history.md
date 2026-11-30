@@ -2,6 +2,50 @@
 
 ---
 
+## November 30, 2026
+
+### Story 1: D11 Says 11 of Its School Buildings Are Underused — Here's What That Means for Families
+- **Date:** 2026-11-30
+- **Tier:** T1
+- **Pillar:** Local News
+- **Key Facts:** D11 presented at Nov 18-19 board work session; 11 buildings at ≤70% utilization (state threshold); district NOT closing schools — exploring co-location; $775M bond 4A just passed; construction starts 2027; ~23,000+ D11 students; Longfellow → Audubon/Twain possibility per Gazette
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (distinct from Nov 29 S3 D11 bond pass and Nov 27 S4 D11 boundary changes — this is building utilization data from Nov 18-19 board work session)
+
+### Story 2: CPSC Recalls 16,730 Cipton Bike Helmets: They Could Fail in a Crash
+- **Date:** 2026-11-30
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC recall Nov 19, 2026; ~16,730 Cipton youth bicycle helmets size small; sold Dick's Sporting Goods + JCPenney ~$35; fail mandatory federal bicycle helmet standard; risk serious injury/death in crash; full refund; no injuries reported as of announcement; cpsc.gov for refund
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY (distinct from Nov 28 S1 pajama recalls and Nov 29 S1 bouncer recall — different product category, bicycle helmet)
+
+### Story 3: D20 Is Searching for a Permanent Superintendent — What COS Parents Need to Know
+- **Date:** 2026-11-30
+- **Tier:** T2
+- **Pillar:** Local News
+- **Key Facts:** Supt. Jinger Haberer ousted May 2026; Susan Field (asst. supt. learning services) unanimously selected interim; Field serving through 2026-27; search firm selected at Oct 2026 special board meeting (HYA vs. Zeal Education Group); Board President Amy Shandy resigned Aug 2026 (moving out of state); ~29,000 D20 students
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (D20 leadership transition; distinct from D11 and D49 prior coverage)
+
+### Story 4: AAP's New Framework: Mental Health Should Be Discussed at Every Pediatric Visit
+- **Date:** 2026-11-30
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** AAP clinical report published April 27, 2026 online; May 2026 Pediatrics journal; "Framework for Approaching Healthy Mental and Emotional Development in Pediatrics"; mental/emotional health at every well-child visit all ages; parents + pediatricians as partners; ACE screening routine; sources: aap.org, healthychildren.org
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY (distinct from Nov 29 S2 RSV guidelines and Nov 28 S4 AAP AI guidance — different AAP clinical topic)
+
+### Story 5: Winter Break Is Coming: Free and Low-Cost Things to Do with Kids in Colorado Springs
+- **Date:** 2026-11-30
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Bancroft Park Holiday Market Dec 4-23 (selected days), free, noon–8pm; Electric Safari Cheyenne Mountain Zoo through Jan 4, 2027 (closed Dec 24-25, advance tickets required); Christmas at Flying W Ranch Dec 3-23; Great Wolf Lodge holiday packages through Dec 23; PPLD free programs all December; D11/D20/D49 winter breaks late December
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (winter break planning guide; distinct from Nov 28 S2 December events guide which focused on specific ticketed events)
+
+---
+
 ## November 29, 2026
 
 ### Story 1: Infant Bouncer Recalled After 7 Collapses — What COS Parents Need to Know
