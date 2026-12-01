@@ -1,5 +1,32 @@
 # Golf Fanrecap — Pipeline Status
 
+## Last Run: 2026-12-01
+
+**Status:** COMPLETE (with known proxy limitations)
+**Niche:** Golf Fanrecap
+
+---
+
+### 2026-12-01 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 32 claims, HIGH: 49; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 10 tweets, 0 FB posts, 5 articles; fixed 2 tweets over 280 chars; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (20 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: Australian Open Dec 3-6 Kingston Heath — McIlroy headlines as Masters champion, Fox (Open champion), Neergaard-Petersen defending; winner gets 2027 Masters invite (Ryan Calloway)
+2. T1 NEW: Hero World Challenge Dec 3-6 Albany — Tiger Woods returns (first time since 2023); Scheffler seeks record 3rd consecutive title; Matsuyama defending; $5M/20-player field (Jake Torres)
+3. T1 FOLLOW UP: McIlroy's Kingston Heath quest — 13 years since 2013 Australian Open win; 2026 Masters champion; calls it "one of my favourites" (Marcus Cole)
+4. T2 FOLLOW UP: Ryan Fox (2026 Open champion) at Kingston Heath Australian Open — third NZ man to win men's major (Ryan Calloway)
+5. T2 FOLLOW UP: Scheffler seeks record 3rd consecutive HWC title — Matsuyama defending; Cameron Young No. 3; debutants Si Woo Kim, Ryan Gerard, Jacob Bridgeman (Jake Torres)
+
+---
+
 ## Last Run: 2026-11-30
 
 **Status:** COMPLETE (with known proxy limitations)

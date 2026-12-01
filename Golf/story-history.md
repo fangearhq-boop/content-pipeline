@@ -2,6 +2,45 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-12-01
+
+### STORY 1: Australian Open Preview — McIlroy Headlines at Kingston Heath, Dec. 3-6
+- **Tier:** 1
+- **Category:** Australian Open / Rory McIlroy / Kingston Heath / DP World Tour
+- **Key facts:** Crown Australian Open Dec 3-6, Kingston Heath Melbourne; McIlroy headlines as 2026 Masters champion / career Grand Slam holder; Ryan Fox (2026 Open champion, 3rd NZ major winner) in field; Rasmus Neergaard-Petersen defending; Adam Scott, Cameron Smith, Min Woo Lee in field; first tee times 6:45 AM AEST; winner earns 2027 Masters invitation
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Hero World Challenge Preview — Tiger, Scheffler, Matsuyama at Albany Dec. 3-6
+- **Tier:** 1
+- **Category:** Hero World Challenge / Tiger Woods / Scottie Scheffler / Hideki Matsuyama / Albany
+- **Key facts:** Albany Golf Course Nassau Bahamas Dec 3-6; 20-player field $5M purse; Tiger Woods in field for first time since 2023; Scheffler seeks record 3rd consecutive title (won 2024, 2025); Matsuyama defending 2025 champion; Cameron Young world No. 3; debutants Si Woo Kim, Ryan Gerard, Jacob Bridgeman; Golf Channel + NBC broadcast
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: McIlroy's Kingston Heath Quest — 2026 Masters Champion Returns to Course He Loves
+- **Tier:** 1
+- **Category:** Rory McIlroy / Australian Open / Kingston Heath / career Grand Slam
+- **Key facts:** McIlroy last won Australian Open 2013 (13-year gap); 2026 Masters champion, career Grand Slam holder; publicly praised Kingston Heath over Royal Melbourne; described Australian Open as "one of my favourites"
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Ryan Fox and the Australian Summer — Open Champion at Kingston Heath
+- **Tier:** 2
+- **Category:** Ryan Fox / Australian Open / New Zealand golf / 2026 Open Championship
+- **Key facts:** Fox won 2026 Open Championship at Royal Portrush; third New Zealander to win a men's major; in field for Australian Open at Kingston Heath; affinity for Australian summer circuit
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Scheffler Seeks Record 3rd Consecutive Hero World Challenge Title
+- **Tier:** 2
+- **Category:** Scottie Scheffler / Hero World Challenge / Hideki Matsuyama / Tiger Woods / Albany
+- **Key facts:** Scheffler won HWC 2024 and 2025; no player has won three consecutive times; Matsuyama defending (2025 champion); Cameron Young world No. 3; debutants Si Woo Kim, Ryan Gerard, Jacob Bridgeman; Tiger Woods in field (first time since 2023)
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+---
+
 ## 2026-11-30
 
 ### STORY 1: Australian Open Preview — McIlroy, Fox, Smith Head Kingston Heath Field
