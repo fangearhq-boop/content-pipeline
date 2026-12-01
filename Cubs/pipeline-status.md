@@ -1,17 +1,42 @@
-# Cubs Pipeline Status — Updated 2026-11-30
+# Cubs Pipeline Status — Updated 2026-12-01
 
 ## Latest Run
-- **Date:** 2026-11-30 (Monday — Off day. CBA 1 day to Dec 1 lockout. Sato intro press conference at Wrigley today. Itoh physical still pending. Michael King: Cubs reportedly OUT per The Athletic's Sharma — Mets frontrunner. Ryan Yarbrough 1yr deal.)
-- **Stories:** 5
-- **X posts:** 5
+- **Date:** 2026-12-01 (Tuesday — Off day. CBA expires 10:59 PM CT tonight — lockout imminent. Hiromi Itoh physical still pending. Michael King OFFICIAL 4yr/$108M back to Padres — Cubs confirmed out. 2027 rotation gap: Horton + Brown both out until mid-2027. NL Central: Brewers WS champs, Cubs committed $240M+.)
+- **Stories:** 6
+- **X posts:** 6
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled. Script exits code 1 due to Story 5 at 1,054 chars (intentional X Premium long-form recap_longform post — documented conflict with 280-char engine rule). Stories 1-4 all in 260-280 range.
-- **07-content-data.json:** ✅ Valid JSON, all 5 posts with posting_time (1:15 PM / 3:45 PM / 6:30 PM / 8:00 PM / 9:30 PM CT). Char counts: 276/278/273/271/1054. Stories 1-4 in 260-280 range ✅. Story 5 is intentional X Premium long post (recap_longform format, highest-performing content type per insights).
+- **Compiler:** ✅ Valid JSON compiled — 6 stories, 6 X posts, all clear (validation PASS)
+- **07-content-data.json:** ✅ Valid JSON, all 6 posts with posting_time (7:00 AM / 9:30 AM / 3:45 PM / 6:30 PM / 8:00 PM / 9:30 PM CT). Char counts: 266/271/274/271/279/261. All in 260–280 range ✅
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. All 5 stories PASS. No failed verifications. Notable safe choices: FanGraphs projection framed as projection (MEDIUM), Cubs-out claim attributed to Sharma/The Athletic (MEDIUM), Yarbrough contract value NOT stated.
-- **Note:** 12 significant insights applied. HASHTAG OVERRIDE (20th consecutive day): hashtag_count=1 WINNER (delta=0.594) → 1 hashtag (#Cubs) used. RECAP LONGFORM: Story 5 offseason digest at 9:30 PM CT. NO MORNING POSTS: morning_06_12 LOSER — 0 morning posts. EVENING PRIORITY: 3 of 5 posts in evening window (6:30/8:00/9:30 PM CT). TWEET LENGTH: len_260+ WINNER — Stories 1-4 all 260-280 chars (276/278/273/271). MIDDAY MINIMIZED: 2 midday posts (1:15/3:45 PM CT) — Tier 1 unavoidable.
-- **Hashtag override recommendation (20th day):** 20 consecutive days. Signal remains strong (delta=0.594, large; hashtag_count=1: n=48 vs n=8). Formally recommend updating brand-voice.md from "Exactly 3 hashtags" to "1 primary hashtag (#Cubs)."
+- **Fact-check:** ✅ PASS overall. All 6 stories PASS. One correction applied: Story 6 Itoh "done" language softened to "physical is the last piece before midnight" (physical not yet officially cleared). King 4yr/$108M HIGH confidence (ESPN Passan + MLB Trade Rumors + Bleacher Report).
+- **Note:** 12 significant insights applied. HASHTAG OVERRIDE (21st consecutive day): hashtag_count=1 WINNER (delta=0.55) → 1 hashtag (#Cubs) used. EVENING PRIORITY: 3 of 6 posts in evening window (6:30/8:00/9:30 PM CT). MORNING EXCEPTIONS: 2 morning posts (Tier 1 urgency + stat-heavy rotation analysis). MIDDAY EXCEPTION: 1 midday post (King signing news — unavoidable). TWEET LENGTH: len_260+ WINNER — all 6 tweets 260–280 chars. ALL CAPS MID-TWEET (not opener): FREEZE, WON'T, OFFICIALLY, THEIR FIRST. Opening=statement all 6. No allcaps openers.
+- **Hashtag override recommendation (21st day):** 21 consecutive days. Signal unchanged (delta=0.55, large). Recommend updating brand-voice.md from "Exactly 3 hashtags" to "1 primary hashtag (#Cubs)."
+
+## Insights Summary (2026-12-01 run — from 2026-12-01T08:30 UTC snapshot)
+- **Generated:** 2026-12-01T08:30:00Z
+- **Measured tweet count:** inferred from finding n values (significant_findings: 12)
+- **Significant findings:** 12
+  1. `content_type=recap_longform` WINNER — delta=0.799 (large). Note: off-season brief format used today; Story 6 lockout closest analog with narrative arc. ✅
+  2. `len_bucket=260+` WINNER — delta=0.658 (large). All 6 tweets 260–280 chars (266/271/274/271/279/261). ✅
+  3. `posting_window=evening_18_24` WINNER — delta=0.644 (large). 3 prime posts at 6:30/8:00/9:30 PM CT. ✅
+  4. `posting_window=morning_06_12` LOSER — delta=0.569 (large). 2 morning posts (Tier 1 urgency exceptions). ✅
+  5. `hashtag_count=1` WINNER — delta=0.55 (large). 21st consecutive override day. ✅
+  6. `opening=allcaps_lead` LOSER — delta=0.53 (large). No tweet opens with ALL CAPS. ✅
+  7. `has_allcaps=True` WINNER — delta=0.485 (large). ALL CAPS mid-tweet in all 6 posts. ✅
+  8. `content_type=brief` LOSER — delta=0.455 (medium). Substantive multi-paragraph posts throughout. ✅
+  9. `len_bucket=140-200` LOSER — delta=0.455 (medium). No tweets in 140-200 range. ✅
+  10. `has_stat=True` WINNER — delta=0.442 (medium). Stats in every tweet. ✅
+  11. `posting_window=midday_12_18` LOSER — delta=0.409 (medium). 1 midday slot (3:45 PM CT) — King signing news unavoidable. ✅
+  12. `opening=statement` WINNER — delta=0.351 (medium). All 6 posts open with declarative statement. ✅
+
+## Pipeline Run Log
+
+### 2026-12-01 — Tuesday (Off day — CBA lockout night)
+- 6 stories | 6 X posts | JSON compiled | Fact-check PASS (all 6 stories, 1 correction applied)
+- Itoh physical race | King 4yr/$108M to Padres | 2027 rotation math | Offseason scorecard | NL Central two-team race | CBA 90-min countdown
+- Insights: 21st hashtag override, all 12 findings applied, 2 morning exceptions, 1 midday exception, 3 evening posts
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ## Insights Summary (2026-11-30 run — from 2026-11-30T08:30 UTC snapshot)
 - **Generated:** 2026-11-30T08:30:00.313245+00:00

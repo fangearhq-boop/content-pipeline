@@ -5,6 +5,59 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-01 (OFF DAY — Tuesday. Offseason. CBA expires 10:59 PM CT tonight — lockout imminent, no deal expected. Hiromi Itoh: physical still pending (race against lockout clock). Michael King: OFFICIAL 4yr/$108M back to Padres — Cubs confirmed out. 2027 rotation gap: Horton (TJ) + Brown (cervical spine surgery Nov 9) both out until mid-2027. NL Central: Brewers 2026 WS champs, Cubs committed $240M+. Insights: 12 findings — hashtag_count=1 WINNER (21st consecutive override, 1 hashtag used) + len_260+ WINNER + evening_18_24 WINNER (3 of 6) + morning_06_12 LOSER (2 exceptions) + has_stat WINNER + has_allcaps WINNER + content_type=brief LOSER + len_140-200 LOSER + midday_12_18 LOSER minimized + opening=statement WINNER (all 6) + opening=allcaps_lead LOSER + has_score N/A (off day).)
+
+### STORY 1: Hiromi Itoh — Race Against the Lockout Clock
+- **Angle:** FOLLOW UP — NEW DEVELOPMENT — physical still pending with lockout 16 hours away; Transactions FREEZE at 10:59 PM CT; Sawamura Award winner (3.18 ERA, 172.2 IP, 159 K in 2026); No second chance if physical not cleared before midnight
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 7:00 AM CT)
+- **Follow-Up Opportunities:**
+  - Physical cleared → official signing announcement
+  - Lockout hits with physical still pending → Itoh in limbo post
+
+### STORY 2: Cubs 2027 Rotation — Rogers + Itoh Can't Fill a Horton-Sized Hole
+- **Angle:** NEW ANALYSIS — Rogers (5yr/$120M) + Itoh (3.18 ERA) are real upgrades; Horton WON'T pitch on Opening Day; Brown had cervical spine surgery November 9; two top arms out until mid-2027; ceiling depends entirely on Horton returning healthy
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:30 AM CT)
+- **Follow-Up Opportunities:**
+  - Horton spring training update
+  - Opening Day rotation announcement
+
+### STORY 3: Michael King — Back to Padres on 4yr/$108M
+- **Angle:** FOLLOW UP — NEW DEVELOPMENT — King OFFICIAL 4yr/$108M back to San Diego; opted out of 3yr/$75M old deal (got $5M buyout); Cubs OFFICIALLY out per The Athletic's Sharma ("questions about fit and price"); 12-10, 3.26 ERA, 185 IP in 2026
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 3:45 PM CT)
+- **Follow-Up Opportunities:**
+  - Cubs find replacement rotation arm
+  - King performance vs. Cubs in 2027
+
+### STORY 4: Cubs Offseason Scorecard — Everything Done Before the Freeze
+- **Angle:** NEW SYNTHESIS — Pre-lockout scorecard; IN: Sato (6yr/$120M, NPB Triple Crown), Rogers (5yr/$120M), Itoh (pending), Yarbrough (1yr/$2.5M); OUT: King (Padres), Holmes (Dodgers 2yr/$34M); $240M+ committed; rotation still needs Horton back healthy
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 6:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Post-lockout offseason review
+  - Spring training roster update
+
+### STORY 5: NL Central Watch — Cubs All-In, Brewers Still the Champs
+- **Angle:** FOLLOW UP — NEW ANGLE — Brewers 2026 WS champs (franchise first) but lost NLCS MVP Jake Bauers to Boston (4yr/$58M); Cardinals in full rebuild; Cubs committed $240M+; Jesse Rogers (ESPN Nov 30): still isn't enough; two-team division now
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Brewers offseason moves update
+  - Spring training division preview
+
+### STORY 6: CBA Lockout — Baseball Goes Dark at Midnight
+- **Angle:** FOLLOW UP — ESCALATION — 90-minute countdown post; no deal expected; second lockout in five years; free agency stops cold; last lockout 99 days (Dec 2021–March 2022); Cubs locked in Sato and Rogers; Itoh physical is the last piece before midnight
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 9:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Lockout Day 1 status post
+  - Itoh official if physical clears before midnight
+  - Deal reached → "no lockout" breaking post
+
+---
+
 ## 2026-11-30 (OFF DAY — Monday. Offseason. CBA 1 day to Dec 1 lockout — final talks today in Scottsdale, no deal expected. Teruaki Sato OFFICIALLY introduced at Wrigley (press conference today). Hiromi Itoh: physical still pending. Michael King: Cubs reportedly OUT per The Athletic's Sharma — Mets frontrunner. Ryan Yarbrough 1yr deal with Cubs (3.69 ERA, 38 appearances with Yankees in 2026). Insights: 12 findings — hashtag_count=1 WINNER (20th consecutive override, 1 hashtag used) + len_260+ WINNER + evening_18_24 WINNER + morning_06_12 LOSER + has_stat WINNER + has_allcaps WINNER + content_type=brief LOSER + len_140-200 LOSER + midday_12_18 LOSER minimized + recap_longform WINNER (Story 5) + opening=statement WINNER + has_score N/A (off day).)
 
 ### STORY 1: Teruaki Sato — Officially Introduced at Wrigley
