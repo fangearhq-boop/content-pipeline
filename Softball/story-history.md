@@ -5381,3 +5381,59 @@ _This file tracks every story covered, the angle used, content produced, and fol
   - Knott commitment
   - December portal moves reshaping class rankings
   - Final class rankings mid-January
+
+---
+
+## 2026-12-01
+
+### Story 1: Transfer Portal Day 1 — The Gate Is Open
+- **Date:** 2026-12-01
+- **Tier:** 1
+- **Classification:** FOLLOW UP (blackout ended Nov 30, portal eve Nov 30 — now live)
+- **Angle:** NCAA transfer portal officially opened at midnight Dec 1. 7 effective days before dead period Dec 8-12. Oklahoma State's Saylor Davis confirmed as Day 1 entry. Arizona, Ole Miss, Auburn, Texas A&M all in pursuit. Compression amplifies every move.
+- **Content Produced:** Article (article-01, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Portal entries throughout Dec 1-7
+  - Davis commitment announcement
+  - Other significant Day 1 entries
+
+### Story 2: Saylor Davis Enters Portal — Arizona, Ole Miss, Auburn in the Race
+- **Date:** 2026-12-01
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis announced portal entry Nov 29 — now officially in)
+- **Angle:** Davis officially in portal with 3 years of eligibility. OSU 35-20, missed WCWS, Gajewski "major reset." Arizona frontrunner (lost Torres to TTU). Ole Miss, Auburn, Texas A&M competing. 7-day window before dead period.
+- **Content Produced:** Article (article-02, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment
+  - Arizona official visit announcement
+  - Other portal moves reshaping 2027 picture
+
+### Story 3: Karlyn Pickens' AUSL Rookie Year — From No. 1 Pick to Pro
+- **Date:** 2026-12-01
+- **Tier:** 2
+- **Classification:** NEW STORY (AUSL draft covered previously; rookie season stats not covered)
+- **Angle:** Pickens completed AUSL rookie season: 15 appearances, 10 starts, 4 complete games, 3.13 ERA for Carolina Blaze. No. 1 overall pick May 4 2026. 2x SEC POY (2024, 2025). 194K, 1.70 ERA final college season. Transition working.
+- **Content Produced:** Article (article-03, Jordan Reeves), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - AUSL Year 2 season preview
+  - Blaze 2027 roster
+
+### Story 4: Signing Day Opens Dec. 2 — Class of 2027 Rankings Set to Shift
+- **Date:** 2026-12-01
+- **Tier:** 2
+- **Classification:** NEW STORY (second signing period opens; portal + signing window overlap)
+- **Angle:** Written offers of athletics aid (NLI eliminated Oct 2024). OU No. 1 D1Softball; LSU No. 1 Softball America. Stanford signed Knott No. 7 (281 K, 0.29 ERA, .092 OBA). December portal moves will reshape final January class rankings.
+- **Content Produced:** Article (article-04, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - January preseason class rankings
+  - Portal impact on class standings
+
+### Story 5: Tennessee's December Advantage — 9 Starters, No Desperation
+- **Date:** 2026-12-01
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Mardjetko/Tennessee covered multiple dates — new December frame)
+- **Angle:** Tennessee enters portal from position of strength: 9 starters, 6 pitchers, Mardjetko (16-3, 1.26 ERA, 171K, NFCA First Team AA) confirmed back, Weekly extended 2030. Structural stability as competitive weapon vs. desperate programs.
+- **Content Produced:** Article (article-05, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Tennessee targeted portal addition
+  - Mardjetko 2027 season preview
