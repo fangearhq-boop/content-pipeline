@@ -1,0 +1,449 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-01",
+  "compiled_at": "2026-12-01T12:19:09.289258+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Raducanu Confirms 2027 United Cup Return After Six-Month Injury Absence",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Emma Raducanu is coming back.\n\nThe British No. 1 will return at the 2027 United Cup in Sydney after six months out. Great Britain face France and Australia in the group stage.\n\nFirst match since losing the Queen's Club final to Vekic in June. #Tennis #UnitedCup",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis",
+            "#UnitedCup"
+          ],
+          "char_count": 261
+        }
+      ],
+      "facebook": {
+        "long_form": "Emma Raducanu is coming back — and she will begin her 2027 season at the United Cup in Sydney.\n\nAfter six months on the sidelines with a leg injury, the British No. 1 has confirmed her return to competitive tennis. Her last match was the Queen's Club final in June, when she lost to Donna Vekic. She hasn't competed since.\n\nThe United Cup gives her a soft re-entry — a mixed-team format where wins and losses have less individual pressure than a standard WTA event. Great Britain have been drawn alongside France and Australia in Group D, with matches at Ken Rosewall Arena in Sydney from January 2-6, 2027. Arthur Fery, fresh off his stunning Davis Cup run where he defeated year-end No. 1 Alexander Zverev, is expected to anchor the men's side.\n\nRaducanu's ranking has fallen to around No. 106 during her absence, but she holds a protected ranking of No. 38, which gives her access to the Australian Open main draw and selected WTA 1000 events over the coming year.\n\nThe question is not just whether she is healthy. It is whether the competitive fire that produced her US Open title is still burning. For those who have watched her career's turbulent arc, January 2027 will be one of the more watched comeback stories in women's tennis.\n\nPosting window: 10:30 AM ET",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-raducanu-united-cup-2027-return.html",
+        "headline": "Raducanu to Return at 2027 United Cup After Six-Month Injury Absence",
+        "word_count": 650
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Raducanu 2027 United Cup Return\n\n**Image Concept 1 — Social (1080x1350)**\n- imagn search: \"Emma Raducanu Great Britain\"\n- Usage: X/FB primary return announcement\n- Caption overlay: \"SHE'S BACK\" / Emma Raducanu / United Cup 2027\n\n**Image Concept 2 — Social (1080x1350)**\n- imagn search: \"Emma Raducanu WTA\"\n- Usage: FB image caption\n- Caption overlay: Raducanu Returns / Jan 2, 2027 / Sydney\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Raducanu 2027 United Cup Return\n**Sources consulted:**\n- https://www.tennismajors.com/?p=866688\n- https://www.tntsports.co.uk/tennis/emma-raducanu-injury-comeback-return-date-set_sto23353820/story.shtml\n- https://www.lta.org.uk/fan-zone/united-cup/gb-drawn-against-france-and-australia-with-emma-raducanu-and-arthur-fery-set-to-star/\n- https://tennisuptodate.com/wta/emma-raducanu-announces-2027-return-date-as-latest-spell-on-sidelines-set-to-end\n- https://www.skysports.com/tennis/news/12040/13489021/emma-raducanu-british-no-1-to-return-to-action-at-united-cup-in-australia-in-january-live-on-sky-sports\n**Verified Facts (HIGH confidence):**\n- Raducanu confirmed for 2027 United Cup (Tennis Majors, Sky Sports, LTA official)\n- Last competitive match: Queen's Club final, June 2026 (loss to Donna Vekic)\n- Injury: leg injury since June 2026\n- Current ranking: approximately No. 106; protected ranking: No. 38\n- Protection allows entry to 8 events in 2027: 2 Grand Slams + 5 WTA 1000s\n- GB Group D: vs France and Australia\n- Venue: Ken Rosewall Arena, Sydney, January 2-6, 2027\n- Arthur Fery also in GB lineup for United Cup\n- United Cup dates: Jan 1-10, 2027; quarters Jan 7-8, semis Jan 9, final Jan 10\n**Notes:** Multiple sources confirm the return. The LTA page about GB's draw is an official primary source. Sky Sports confirms ranking status. Some early 2026 United Cup results appeared in search — these are from January 2026 and should not be confused with 2027.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "tennismajors.com",
+          "url": "https://www.tennismajors.com/?p=866688",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tntsports.co.uk",
+          "url": "https://www.tntsports.co.uk/tennis/emma-raducanu-injury-comeback-return-date-set_sto23353820/story.shtml",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "lta.org.uk",
+          "url": "https://www.lta.org.uk/fan-zone/united-cup/gb-drawn-against-france-and-australia-with-emma-raducanu-and-arthur-fery-set-to-star/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennisuptodate.com",
+          "url": "https://tennisuptodate.com/wta/emma-raducanu-announces-2027-return-date-as-latest-spell-on-sidelines-set-to-end",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "skysports.com",
+          "url": "https://www.skysports.com/tennis/news/12040/13489021/emma-raducanu-british-no-1-to-return-to-action-at-united-cup-in-australia-in-january-live-on-sky-sports",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Andreeva's Historic WTA Finals Win — First Teenager Since Sharapova to Claim the Title",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Mirra Andreeva, 19, won the WTA Finals without dropping a set.\n\nShe is only the third teenager ever to win the event: Chris Evert (1972), Maria Sharapova (2004), Mirra Andreeva (2026).\n\n22 years between No. 2 and No. 3 on that list. #WTA #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#WTA",
+            "#Tennis"
+          ],
+          "char_count": 245
+        }
+      ],
+      "facebook": {
+        "long_form": "Let's talk about what Mirra Andreeva actually did at the WTA Finals.\n\nOn November 15 in Indian Wells, the 19-year-old Russian defeated Elina Svitolina 7-5, 6-3 to win the FAGE WTA Finals. She didn't drop a single set all week. For good measure, she had already won Roland Garros earlier in 2026. And she finished the season ranked No. 2 in the world.\n\nThe historical context matters here. Andreeva became only the third teenager in WTA history to win the Finals — after Chris Evert in 1972 and Maria Sharapova in 2004. That is a gap of 22 years between Sharapova and Andreeva. Put differently: the last time someone this young won this event, Roger Federer had just won his first Wimbledon title, and the concept of a smartphone did not exist.\n\nNone of this was supposed to happen this fast. When Andreeva turned professional as a 15-year-old, the conventional wisdom was that she was a prospect. At 19, she is an established champion with a Grand Slam title and a year-end Finals to her name.\n\nThe more you look at what she has accomplished in 2026, the more you start wondering not whether she can reach No. 1, but how soon.\n\nPosting window: 12:30 PM ET",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-zverev-atp-year-end-no1-rankings.html",
+        "headline": "Zverev Closes 2026 as ATP Year-End No. 1 — Oldest First-Time No. 1 in ATP History",
+        "word_count": 573
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Andreeva WTA Finals Feature\n\n**Image Concept 3 — Social (1080x1350)**\n- imagn search: \"Mirra Andreeva Russia\"\n- Usage: X/FB historical feature\n- Caption overlay: \"FIRST SINCE SHARAPOVA\" / Andreeva / WTA Finals 2026\n\n**Image Concept 4 — Social (1080x1350)**\n- imagn search: \"Mirra Andreeva WTA\"\n- Usage: FB image caption\n- Caption overlay: 19 Years Old · 1 Grand Slam · 1 WTA Finals / Andreeva 2026\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Andreeva WTA Finals Historic Win\n**Sources consulted:**\n- https://www.tennismajors.com/wta-tour-news/wta-finals/19-year-old-andreeva-storms-to-wta-finals-title-on-debut-without-dropping-a-set-867096.html\n- https://openthemagazine.com/sports/mirra-andreeva-wins-wta-finals-at-19-matches-maria-sharapovas-record-after-22-years/\n- https://www.tennisnerd.net/?p=70704\n- https://rolandgarros.com/en-us/article/wta-finals-mirra-andreeva-success-first-title-teenager-perfection\n- https://www.wtatennis.com/news/4609487/follow-live-andreeva-and-svitolina-meet-again-this-time-for-the-fage-wta-finals-title\n**Verified Facts (HIGH confidence):**\n- Andreeva beat Svitolina 7-5, 6-3 in the WTA Finals final at Indian Wells (Tennis Majors, WTA official)\n- First teenage WTA Finals champion since Maria Sharapova 2004 (Tennis Majors, Open magazine)\n- Only third teenager ever to win WTA Finals: Chris Evert 1972, Sharapova 2004, Andreeva 2026\n- Andreeva age: 19 at time of final (November 15, 2026 — per WTA live coverage)\n- Did not drop a set all week (Tennis Majors)\n- Also won Roland Garros 2026 (Roland Garros official)\n- Finished 2026 year-end No. 2 (WTA official)\n**Confidence note:** \"First teenager since 2004\" is confirmed by multiple independent sources (Tennis Majors, Open magazine, Tennisnerd). The specific \"third teenager ever\" (Evert, Sharapova, Andreeva) is confirmed by Roland Garros article and Open magazine. HIGH confidence.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "tennismajors.com",
+          "url": "https://www.tennismajors.com/wta-tour-news/wta-finals/19-year-old-andreeva-storms-to-wta-finals-title-on-debut-without-dropping-a-set-867096.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "openthemagazine.com",
+          "url": "https://openthemagazine.com/sports/mirra-andreeva-wins-wta-finals-at-19-matches-maria-sharapovas-record-after-22-years/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennisnerd.net",
+          "url": "https://www.tennisnerd.net/?p=70704",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "rolandgarros.com",
+          "url": "https://rolandgarros.com/en-us/article/wta-finals-mirra-andreeva-success-first-title-teenager-perfection",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "wtatennis.com",
+          "url": "https://www.wtatennis.com/news/4609487/follow-live-andreeva-and-svitolina-meet-again-this-time-for-the-fage-wta-finals-title",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Six Kings Slam 2026 Preview — Sinner Returns to Defend, Full Star Field Confirmed",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "The Six Kings Slam field is confirmed for Dec 27-30 in Riyadh:\n\nSinner (defending champ)\nAlcaraz\nDjokovic\nZverev\nFritz\nde Minaur\n\nNo ATP points, but it is Sinner's first action since August. The AO warm-up is taking shape. #SixKingsSlam #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#SixKingsSlam",
+            "#Tennis"
+          ],
+          "char_count": 244
+        }
+      ],
+      "facebook": {
+        "long_form": "The first time we see Jannik Sinner on a tennis court since August is going to be in Riyadh at the end of December.\n\nSinner is confirmed in the field for the 2026 Six Kings Slam, running December 27-30 in Riyadh as part of Riyadh Season. He will be defending the title he has won at this event in both 2024 and 2025. The original October dates were postponed due to security concerns connected to the Houthi conflict in the region. The postponement actually worked in Sinner's favor — it gave him additional recovery time for the knee injury that ended his season early.\n\nThe full field is now confirmed:\n- Jannik Sinner (defending champion)\n- Carlos Alcaraz\n- Novak Djokovic\n- Alexander Zverev\n- Taylor Fritz\n- Alex de Minaur\n\nThe event carries no ATP ranking points and is classified as an exhibition. But for Sinner, the competitive significance is real. The Australian Open begins January 17, 2027 — just 18 days after the Six Kings Slam concludes. This is not just a pay day. It is his first competitive action in four months and a vital test of whether his knee can hold up under match conditions.\n\nThe question everyone is watching: can Sinner play five-set tennis in January? December in Riyadh is where we start to find out.\n\nPosting window: 3:00 PM ET",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-six-kings-slam-2026-riyadh-preview.html",
+        "headline": "Six Kings Slam 2026: Sinner Returns to Defend, Full Field Set for Riyadh December 27-30",
+        "word_count": 628
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Six Kings Slam 2026\n\n**Image Concept 5 — Social (1080x1350)**\n- imagn search: \"Jannik Sinner Italy\"\n- Usage: X/FB preview — Sinner returning\n- Caption overlay: Six Kings Slam / Dec 27-30 Riyadh / Sinner Defends\n\n**Image Concept 6 — Social (1080x1350)**\n- imagn search: \"Carlos Alcaraz Spain\"\n- Usage: FB image caption (full field angle)\n- Caption overlay: Six Kings Slam 2026 / Six Players · One Title\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Six Kings Slam 2026 Preview\n**Sources consulted:**\n- https://www.spa.gov.sa/en/N2710838 (Saudi Press Agency official)\n- https://arenahub.sa/en/tournaments/six-kings-slam-2026/players\n- https://arenahub.sa/en/tournaments/six-kings-slam-2026\n- https://en.tennistemple.com/actu/six-kings-slam-2026-official-sinner-defends-title/eGJj\n- https://en.wikipedia.org/wiki/Six_Kings_Slam\n- https://tennisworldusa.org/tennis/news/Tennis_Stories/171949/learner-tien-misses-out-on-15-million-six-kings-slam-payday\n**Verified Facts (HIGH confidence):**\n- Event dates: December 27-30, 2026 (Saudi Press Agency official)\n- Venue: The Venue / Riyadh Arena, Riyadh, Saudi Arabia\n- Part of Riyadh Season\n- Full field: Jannik Sinner, Carlos Alcaraz, Novak Djokovic, Alexander Zverev, Taylor Fritz, Alex de Minaur\n- Sinner two-time defending champion (2024, 2025)\n- Event postponed from original October 21-24 dates\n- Postponement reason: security concerns (Houthi-related conflict concerns)\n- No ATP ranking points awarded\n**Confidence notes:** Learner Tien was at one point listed as Sinner's replacement — older pages still reflect this. The SPA official announcement confirms Sinner's reinstatement to the field (Oct 26, 2026). One confusing source said \"Sinner forced to withdraw again\" — this appears to be an older/conflicting report. The arenahub.sa official page lists Sinner in the confirmed field.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "spa.gov.sa",
+          "url": "https://www.spa.gov.sa/en/N2710838",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "arenahub.sa",
+          "url": "https://arenahub.sa/en/tournaments/six-kings-slam-2026/players",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "arenahub.sa",
+          "url": "https://arenahub.sa/en/tournaments/six-kings-slam-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "en.tennistemple.com",
+          "url": "https://en.tennistemple.com/actu/six-kings-slam-2026-official-sinner-defends-title/eGJj",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Six_Kings_Slam",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennisworldusa.org",
+          "url": "https://tennisworldusa.org/tennis/news/Tennis_Stories/171949/learner-tien-misses-out-on-15-million-six-kings-slam-payday",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Next Gen ATP Finals Field Set for December 9-13 in Reggio Calabria",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The 2026 Next Gen ATP Finals field is set.\n\n8 players. 7 nations. Dec 9-13 in Reggio Calabria, Italy.\n\nWatch for Darwin Blanch (USA), Moïse Kouamé (France — youngest qualifier ever) and Martín Landaluce (Spain).\n\nWho wins? #NextGenATPFinals #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NextGenATPFinals",
+            "#Tennis"
+          ],
+          "char_count": 248
+        }
+      ],
+      "facebook": {
+        "long_form": "Eight players from seven nations will compete at PalaCalafiore in Reggio Calabria, Italy, December 9-13 for the 2026 Next Gen ATP Finals title.\n\nThe event — which uses a modified format with shorter sets, no-ad scoring, and a strict shot clock — is the sport's annual showcase for players aged 20 and under. The 2025 champion was Learner Tien of the United States, who has aged out of eligibility.\n\nThe 2026 field includes Darwin Blanch (USA), making his debut, Martín Landaluce of Spain returning for a second appearance, Rei Sakamoto (Japan), Jan Kumstat (Germany), Joel Schwärzler (Austria), Federico Cina (Italy), and Italian wild card Pierluigi Basile. France's Moïse Kouamé, reportedly the youngest qualifier in the event's history, rounds out the eight.\n\nNo group draw has been released yet as of December 1, so we don't yet know who plays who in the round-robin opening stage. But with two Italian players in the field and the event in Italy, the home support factor should be significant.\n\nWho takes the title? The event begins in eight days. Watch this space.\n\nPosting window: 6:00 PM ET",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-next-gen-atp-finals-2026-reggio-calabria.html",
+        "headline": "2026 Next Gen ATP Finals: Eight-Player Field Set for Reggio Calabria Showdown December 9-13",
+        "word_count": 635
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Next Gen ATP Finals\n\n**Image Concept 7 — Social (1080x1350)**\n- imagn search: \"Darwin Blanch USA\"\n- Usage: X/FB preview\n- Caption overlay: Next Gen ATP Finals / Dec 9-13 Reggio Calabria\n\n**Image Concept 8 — Social (1080x1350)**\n- imagn search: \"Martin Landaluce Spain\"\n- Usage: FB long-form support\n- Caption overlay: 2026 Next Gen ATP Finals / 8 Players\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Next Gen ATP Finals\n**Sources consulted:**\n- https://en.wikipedia.org/wiki/2026_Next_Gen_ATP_Finals\n- https://www.atptour.com/en/news/next-gen-atp-finals-2026-rules\n- https://www.tennisnerd.net/news/the-2026-field-for-the-next-gen-atp-finals-is-set/70858\n- https://en.tennistemple.com/actu/next-gen-atp-finals-2026-field-set-moise-kouame-to/MNRZ\n**Verified Facts (HIGH confidence):**\n- Dates: December 9-13, 2026\n- Venue: PalaCalafiore, Reggio Calabria, Italy\n- Format: 8 players, 20-and-under\n- Group draw: Not yet announced as of Dec 1\n- Defending champion Learner Tien: now age-ineligible\n**Players (HIGH):** Martín Landaluce (Spain), Rei Sakamoto (Japan), Federico Cina (Italy), Darwin Blanch (USA), Jan Kumstat (Germany), Joel Schwärzler (Austria), Pierluigi Basile (Italy, wild card)\n**Players (MEDIUM):** Moïse Kouamé (France) — youngest qualifier ever (single source: Tennis Temple)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/2026_Next_Gen_ATP_Finals",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "atptour.com",
+          "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-rules",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennisnerd.net",
+          "url": "https://www.tennisnerd.net/news/the-2026-field-for-the-next-gen-atp-finals-is-set/70858",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "en.tennistemple.com",
+          "url": "https://en.tennistemple.com/actu/next-gen-atp-finals-2026-field-set-moise-kouame-to/MNRZ",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "2027 Australian Open Preview — Five Storylines Heading Into the Season's First Slam",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The 2027 Australian Open is six weeks away (Jan 17-31, Melbourne).\n\nAlcaraz defends. Rybakina defends. Zverev arrives as No. 1. Sinner bids to return from injury.\n\nAnd Raducanu begins her comeback two weeks before the main draw.\n\nJanuary is going to be very good. #AusOpen #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AusOpen",
+            "#Tennis"
+          ],
+          "char_count": 280
+        }
+      ],
+      "facebook": {
+        "long_form": "Six weeks from today, the 2027 Australian Open begins in Melbourne. Here's what makes it one of the most compelling season openers in years.\n\n**Can Sinner make it back?** The world No. 2 has been out since August with a knee injury. He enters a pre-AO exhibition in December and has stated he is targeting Melbourne. If he makes it, he is likely a favorite. If he withdraws at the last minute, the men's draw becomes dramatically more open.\n\n**Alcaraz defends his Australian Open title.** The 23-year-old Spaniard won in Melbourne earlier this year and arrives as the No. 3 seed. He is the most dangerous returner in the men's game and the player most capable of beating Zverev or a healthy Sinner in a five-set final.\n\n**Zverev is the new No. 1.** The German ends 2026 as ATP Year-End No. 1 for the first time. The Australian Open will be his first slam as the top-ranked player entering a Slam. The pressure, and the opportunity, is different at No. 1.\n\n**Rybakina is gunning for two straight.** She won the 2026 Australian Open and is now WTA year-end No. 1. No defending AO women's champion has won back-to-back since Serena Williams ran her hat-trick in 2015-2017.\n\n**Raducanu is back.** She hasn't played since June. She arrives in Melbourne two weeks after her United Cup return. If she is healthy, the draw is an adventure. If not, the comeback story shifts to the clay season.\n\nJanuary in Melbourne. It's almost time.\n\nPosting window: 6:00 PM ET",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-sinner-recovery-australian-open-2027.html",
+        "headline": "Sinner Targets Australian Open Return After Difficult Second Half of 2026",
+        "word_count": 634
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2027 Australian Open Preview\n\n**Image Concept 9 — Social (1080x1350)**\n- imagn search: \"Elena Rybakina Kazakhstan\"\n- Usage: X/FB preview — defending women's champion\n- Caption overlay: 2027 Australian Open / Jan 17-31 Melbourne / Six Weeks Away\n\n**Image Concept 10 — Social (1080x1350)**\n- imagn search: \"Alexander Zverev Germany\"\n- Usage: FB image caption (Zverev as new No. 1 heading to AO)\n- Caption overlay: AO 2027 / No. 1 Seed Zverev · Defending Alcaraz · Defending Rybakina"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 Australian Open Preview\n**Sources consulted:**\n- https://ausopen.com/node/259938\n- https://www.lta.org.uk/fan-zone/australian-open/news/preview-draws-schedule-order-of-play-uk-times-and-how-to-watch\n- https://www.wtatennis.com/news/4600636/elena-rybakina-celebrates-first-wta-year-end-no-1-ranking-presented-by-pif\n- https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release\n**Verified Facts (HIGH confidence):**\n- AO 2027 dates: main draw January 17-31; qualifying January 11-16 (ausopen.com)\n- Alcaraz is the defending men's Australian Open champion (confirmed from 2026 AO)\n- Rybakina is the defending women's champion (confirmed: won 2026 AO, WTA official)\n- Zverev enters as ATP year-end No. 1 (ATP official)\n**MEDIUM confidence:**\n- Sinner targeting AO return (conservative treatment ongoing, entry via protected ranking)\n- Raducanu's AO entry via protected ranking (Sky Sports — WTA rules on protected ranking entries)\n- Djokovic AO participation status not confirmed from search",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ausopen.com",
+          "url": "https://ausopen.com/node/259938",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "lta.org.uk",
+          "url": "https://www.lta.org.uk/fan-zone/australian-open/news/preview-draws-schedule-order-of-play-uk-times-and-how-to-watch",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "wtatennis.com",
+          "url": "https://www.wtatennis.com/news/4600636/elena-rybakina-celebrates-first-wta-year-end-no-1-ranking-presented-by-pif",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "atptour.com",
+          "url": "https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

@@ -3,6 +3,17 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 1, 2026
+
+| 2026-12-01 | Emma Raducanu confirms return at 2027 United Cup in Sydney (Jan 2-6); six months out with leg injury since Queen's Club final loss to Vekic June 2026; ranking ~106, protected ranking 38; GB Group D vs France and Australia at Ken Rosewall Arena; Arthur Fery also confirmed. Sources: Tennis Majors, Sky Sports, LTA official | T2 | X, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-01 | Andreeva WTA Finals feature — first teenage champion since Maria Sharapova 2004; only third teenager ever (Evert 1972, Sharapova 2004, Andreeva 2026); beat Svitolina 7-5 6-3 without dropping a set all week; also won Roland Garros 2026; year-end No. 2 at 19. Sources: Tennis Majors, Open magazine, WTA official | T2 | X, FB, Article | Elena Voss; FOLLOW-UP (deeper feature) |
+| 2026-12-01 | Six Kings Slam 2026 Riyadh full preview — Dec 27-30; Sinner defends (2x champion 2024/2025); full field: Sinner, Alcaraz, Djokovic, Zverev, Fritz, de Minaur; postponed from Oct due to Houthi security concerns; no ATP points; Sinner first action since August; AO 2027 starts Jan 17. Sources: Saudi Press Agency, arenahub.sa, Wikipedia | T2 | X, FB, Article | Marcus Cole; FOLLOW-UP (fuller preview) |
+| 2026-12-01 | 2026 Next Gen ATP Finals field set — Dec 9-13 PalaCalafiore Reggio Calabria; 8 players: Landaluce (ESP), Blanch (USA), Kouamé (FRA — youngest qualifier ever), Sakamoto (JPN), Cina (ITA), Kumstat (GER), Schwärzler (AUT), Basile (ITA wildcard); defending champion Tien age-ineligible. Sources: ATP Tour, Tennisnerd, Tennis Temple | T2 | X, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-01 | 2027 Australian Open preview — 5 storylines: Sinner return question (knee); Alcaraz defends men's title; Zverev arrives as ATP year-end No. 1; Rybakina defends women's title (first back-to-back since Serena 2017 attempt); Raducanu comeback starts at United Cup 2 weeks before AO. Sources: ausopen.com, LTA, WTA/ATP official | T2 | X, FB, Article | Elena Voss; NEW STORY |
+
+---
+
+
 ## November 30, 2026
 
 | 2026-11-30 | Italy beat Spain 2-1 Davis Cup final — Musetti beat Jódar 6-7(4) 6-2 6-1; Alcaraz beat Cobolli 6-2 7-6(4) to level; Musetti/Vavassori won decisive doubles 6-2, 7-5 vs Alcaraz/Granollers; Vavassori ace on first match point; Italy won 4th consecutive Davis Cup title. Sources: Al Jazeera, Tennis Majors, Tico Times, Tennisnerd.net | T1 | X, FB, Article | Elena Voss; FOLLOW-UP (2026-11-29 S2: Italy vs Spain final preview → result) |

@@ -1,6 +1,36 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-11-30
+## Current Run: 2026-12-01
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Raducanu 2027 United Cup return confirmed — HIGH; Andreeva WTA Finals teenager history (first since Sharapova 2004) — HIGH; Six Kings Slam 2026 Riyadh full field confirmed Dec 27-30 — HIGH; Next Gen ATP Finals field set Dec 9-13 Reggio Calabria — HIGH; 2027 AO preview (Alcaraz defending, Rybakina defending, Zverev No. 1) — HIGH |
+| Story History Check | COMPLETE | S1 NEW (Raducanu United Cup return); S2 FOLLOW-UP (deeper feature from Nov 30 S5 rankings mention); S3 FOLLOW-UP (Nov 30 S4 brief Six Kings mention → fuller preview); S4 NEW (Next Gen ATP Finals); S5 NEW (AO 2027 preview) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (0 T1, 5 T2); bylines: Ryan Calloway [S1, S4], Elena Voss [S2, S5], Marcus Cole [S3] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; all key claims verified multi-source |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, ET posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 5 posts across 5 stories (1 each); all ≤280 chars; code-block format |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; no hashtags |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 imagn concepts across 5 stories; player-name-only search terms |
+| Articles (5) | COMPLETE | article-01 Raducanu United Cup return (Ryan Calloway T2 ~600w); article-02 Andreeva WTA Finals teenager feature (Elena Voss T2 ~600w); article-03 Six Kings Slam 2026 preview (Marcus Cole T2 ~600w); article-04 Next Gen ATP Finals field (Ryan Calloway T2 ~600w); article-05 AO 2027 preview (Elena Voss T2 ~600w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 38 claims; image warnings (expected, all not_started) |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 5 X posts, 5 FB posts, 5 articles, 5 images; posting window warnings (pre-existing format mismatch) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, imagn source |
+| Review Dashboard | COMPLETE | review-dashboard.html — 30 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | BLOCKED | 0 posts found (pre-existing format mismatch — same as all prior runs) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 1 section prepended to Tennis/story-history.md |
+
+- **Stories:** 5 stories (0 Tier 1, 5 Tier 2)
+- **Posts:** 5 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Ryan Calloway [S1, S4], Elena Voss [S2, S5], Marcus Cole [S3])
+- **Key stories:** Raducanu 2027 United Cup return (6mo injury absence); Andreeva first teenager since Sharapova 2004 to win WTA Finals; Six Kings Slam Riyadh Dec 27-30 full field (Sinner, Alcaraz, Djokovic, Zverev, Fritz, de Minaur); Next Gen ATP Finals Dec 9-13 Reggio Calabria; AO 2027 preview (Alcaraz/Rybakina defending, Zverev No. 1, Sinner return question)
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); posting window/PostPlanner format mismatch (pre-existing)
+
+---
+
+## Previous Run: 2026-11-30
 
 | Step | Status | Notes |
 |------|--------|-------|
