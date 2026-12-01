@@ -1,6 +1,36 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-11-30
+## Current Run: 2026-12-01
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Festival of Lights: Family Fun Day Dec 5 Pioneers Museum 10am-2pm free, Parade Dec 5 5:50pm Tejon Street free, Holiday Stroll Dec 9 5-8pm free — MEDIUM (city event listings); Kikea Store recall #27-071 Nov 5 2026: ~19,596 X-VESOLJE Nursing Pillows model NP001, Amazon Apr 2025–Jun 2026 $24-$34, suffocation hazard, no injuries, zsally929@gmail.com for refund — HIGH (cpsc.gov); COS school zones: 22 new zones citywide, Palmer/Mann/Cheyenne Mountain/Sierra named, 2023 Doherty student death catalyst — HIGH (KOAA, Gazette); Manitou Springs events: Elf Hunt free ongoing, Christmas Parade Dec 6 6pm free, Tinsel Trinkets Dec 10 4-5pm Woodland Park PPLD free — HIGH (local listings); Indoor activities evergreen: PPLD 12+ branches, Pioneers Museum free, city rec centers — MEDIUM |
+| Story History Check | COMPLETE | S1 NEW (Festival of Lights Dec 5 events — not covered before); S2 NEW (Kikea nursing pillow recall #27-071 — distinct from Nov 24 Kidsview bouncer, Nov 23 SHEIN/CHE-US recalls); S3 NEW (school zones middle/high — distinct from Nov 23 D11 co-location and Nov 24 D11 bond, different topic); S4 NEW (Manitou holiday events — distinct from Nov 22 Thanksgiving events); S5 NEW (winter indoor activities evergreen — distinct from Nov 24 holiday self-care) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (2 T1, 2 T2, 1 T3); bylines: Sarah Morales [S1, S3, S5], Jamie Rivera [S2, S4]; Tuesday Dec 1 — Weekend Roundup Thursday-only, not needed |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; CPSC official URL for S2; KOAA + Gazette URLs for S3 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts (2 T1 stories × 2 posts + 3 T2/T3 × 1 post); all ≤280 chars; 4 hashtags each |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; contractions; engagement questions; no hashtags; 0 exclamation marks |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 9 Gemini base_only prompts (2 per T1/T2 story, 1 for T3); clean bottom third; brand kit kAHCKfCZgk0 |
+| Articles (5) | COMPLETE | article-01 Festival of Lights (Sarah Morales T1 ~650w, quick reference table); article-02 Nursing pillow recall (Jamie Rivera T1 ~600w, quick reference table); article-03 School zones (Sarah Morales T2 ~550w); article-04 Manitou events (Jamie Rivera T2 ~650w, quick reference table); article-05 Indoor activities (Sarah Morales T3 ~650w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 72 claims; no char limit violations |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles, 5 images; sources 2/5 with official URL; posting window warnings (pre-existing) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 9 entries, all not_started, gemini base_only, brand kit kAHCKfCZgk0 |
+| Review Dashboard | COMPLETE | review-dashboard.html — 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE (0 posts) | Pre-existing format mismatch — 0 posts exported (known issue) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 1 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (2 Tier 1, 2 Tier 2, 1 Tier 3)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Sarah Morales [S1, S3, S5], Jamie Rivera [S2, S4])
+- **Key stories:** Festival of Lights Family Fun Day + Parade Dec 5 (Pioneers Museum free, parade 5:50pm free); X-VESOLJE nursing pillow recall #27-071 (19,596 units, suffocation hazard, zsally929@gmail.com); COS 22 new school zones including middle/high (Palmer/Mann/Cheyenne Mountain/Sierra); Manitou Springs Elf Hunt + Christmas Parade Dec 6 + Tinsel Trinkets Dec 10; Indoor winter activities evergreen guide
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); PostPlanner 0 posts (pre-existing format mismatch)
+
+---
+
+## Previous Run: 2026-11-30
 
 | Step | Status | Notes |
 |------|--------|-------|

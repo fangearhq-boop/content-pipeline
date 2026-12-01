@@ -2,6 +2,50 @@
 
 ---
 
+## December 1, 2026
+
+### Story 1: COS Festival of Lights — Family Fun Day and Parade This Saturday
+- **Date:** 2026-12-01
+- **Tier:** T1
+- **Pillar:** Local Events
+- **Key Facts:** Family Fun Day Dec 5, Pioneers Museum 215 S. Tejon St, 10am–2pm, FREE; crafts/face painting/live music; Festival of Lights Parade Dec 5, 5:50pm Tejon Street, FREE viewing; Evening Holiday Stroll Dec 9, 5–8pm Tejon/Bijou streets, FREE
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 2: X-VESOLJE Nursing Pillow Recall (CPSC #27-071)
+- **Date:** 2026-12-01
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC Recall #27-071, announced Nov 5, 2026; Kikea Store; X-VESOLJE Nursing Pillow model NP001; ~19,596 units; Amazon Apr 2025–Jun 2026; $24–$34; infant suffocation hazard — fails mandatory federal nursing pillow standard; no injuries; remedy: stop use, email zsally929@gmail.com for full refund; photo of pillow cut in half required; no labels on pillows — identify by CPSC photos
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 3: Colorado Springs Adding 22 School Zones Including Middle and High Schools
+- **Date:** 2026-12-01
+- **Tier:** T2
+- **Pillar:** Local News
+- **Key Facts:** City implementing 22 new school zones citywide; Palmer High School, Mann Middle School, Cheyenne Mountain High School, Sierra High School named; Sierra signs operational 2026-27 school year; initiative follows 2023 Doherty High student death; goal was 21 zones by end of 2026 (described as ambitious)
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 4: Manitou Springs Holiday Family Events — Elf Hunt, Christmas Parade Dec 6
+- **Date:** 2026-12-01
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Manitou Springs Elf Hunt free scavenger hunt running through holiday season; Christmas Parade Dec 6, 6pm downtown Manitou Springs, FREE; Tinsel Trinkets Dec 10, 4–5pm, Woodland Park Public Library, FREE drop-in
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 5: Best Indoor Activities for Kids in Colorado Springs This Winter
+- **Date:** 2026-12-01
+- **Tier:** T3
+- **Pillar:** Evergreen
+- **Key Facts:** Pikes Peak Library District 12+ branches (ppld.org); Pioneers Museum 215 S. Tejon free admission; city rec centers (Nor'wood, Academy, Meadows Park); indoor climbing; Fine Arts Center at CC; evergreen guide, no specific official source required
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+---
+
 ## November 30, 2026
 
 ### Story 1: D11 Says 11 of Its School Buildings Are Underused — Here's What That Means for Families

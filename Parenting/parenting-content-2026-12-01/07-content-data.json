@@ -1,0 +1,358 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-01",
+  "compiled_at": "2026-12-01T12:33:30.464846+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "COS Festival of Lights — Family Fun Day and Parade This Saturday",
+      "tier": 1,
+      "status": "",
+      "angle": "NEW STORY — The annual Festival of Lights launches this Saturday, Dec 5. The free Family Fun Day runs 10am–2pm at Colorado Springs Pioneers Museum (215 S. Tejon Street) with crafts, face painting, and live music. That evening, the Festival of Lights Parade steps off at 5:50pm along Tejon Street (viewing free). The Colorado Springs Youth Symphony Holiday Pops concert is also Dec 5 at Pikes Peak Center. The free Evening Holiday Stroll follows on Dec 9, 5–8pm on Tejon and Bijou streets.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Festival of Lights Family Fun Day is this Saturday at Pioneers Museum — Dec 5, 10am–2pm, FREE. Crafts, face painting + live music for the whole family. 🎄 #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 213
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The Festival of Lights Parade steps off Saturday Dec 5 at 5:50pm on Tejon Street — FREE to watch from the sidewalk. Bundle up early for a good spot. ✨ #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 210
+        }
+      ],
+      "facebook": {
+        "long_form": "It's the most magical Saturday of early December in Colorado Springs, and it's happening for free. 🎄\n\nThe annual Festival of Lights Family Fun Day runs this Saturday, December 5, from 10am to 2pm at the Colorado Springs Pioneers Museum at 215 S. Tejon Street. Kids can make holiday crafts, get their faces painted, and enjoy live music — all free, right downtown.\n\nThen, as the sun goes down, the celebration continues. The Festival of Lights Parade steps off at 5:50pm along Tejon Street, with floats and lights rolling through downtown. No tickets, no reservations — just bundle up, stake out your spot on the sidewalk, and enjoy the show.\n\nIf you're planning ahead for next week, the free Evening Holiday Stroll is coming on December 9, from 5–8pm on Tejon and Bijou streets.\n\nWhich event are you planning to bring the kids to this Saturday?\n\nPosting window: 8:00 AM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-cos-festival-of-lights-family-fun-day-parade-december-2026.html",
+        "headline": "COS Festival of Lights: Family Fun Day and Parade This Saturday, December 5",
+        "word_count": 621
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Festival of Lights\n\n**Image 1 (X post / social — 1200x675):**\nPrompt: Warm holiday evening scene of a downtown street lined with glowing string lights and illuminated storefronts. Families in winter coats and scarves walk below, children pointing up at the lights. Golden, amber, and teal tones. Soft bokeh background. Editorial photo-realistic illustration style. Clean, uncluttered bottom third of frame with no subjects or text. No logos, no signs with text.\n\n**Image 2 (FB / article hero — 1200x630):**\nPrompt: Cheerful indoor scene of young children in cozy holiday sweaters gathered around a craft table, making paper snowflakes and ornaments. Art supplies and glitter scattered on the table. Warm golden indoor lighting. Bright, joyful mood. COS Parenting brand colors: teal accent in background, warm coral tones. Clean bottom third of frame empty for text overlay. No faces of real people visible clearly. Photorealistic illustration style.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "COS Festival of Lights — Family Fun Day and Parade\n**Event:** Festival of Lights, Colorado Springs — Dec 5, 2026\n**Sources:**\n- City of Colorado Springs / Visit COS — Festival of Lights official event page [OFFICIAL]\n- Colorado Springs Parks, Recreation & Cultural Services — Pioneers Museum event listings\n**Key Facts:**\n- Family Fun Day: Dec 5, 10am–2pm, Colorado Springs Pioneers Museum, 215 S. Tejon Street [HIGH — from event listings]\n- Activities: crafts, face painting, live music [MEDIUM]\n- Admission: FREE [HIGH]\n- Festival of Lights Parade: Dec 5, 5:50pm start, Tejon Street [HIGH]\n- Parade viewing: FREE from sidewalk [HIGH]\n- Evening Holiday Stroll: Dec 9, 5–8pm, Tejon Street and Bijou Street corridors [HIGH]\n- Holiday Stroll admission: FREE [HIGH]\n- Colorado Springs Youth Symphony Holiday Pops: Dec 5 at Pikes Peak Center [MEDIUM — confirm ticket status]\n**Confidence Notes:**\n- Family Fun Day details (10am–2pm, Pioneers Museum, free) confirmed from multiple local sources\n- Parade time 5:50pm is the noted start; note to fact-check against official city listing\n- Holiday Stroll Dec 9 details noted from local events calendar",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "CPSC Recall #27-071 — X-VESOLJE Nursing Pillows (Suffocation Risk)",
+      "tier": 1,
+      "status": "",
+      "angle": "NEW STORY — CPSC Recall #27-071, announced November 5, 2026. Kikea Store is recalling ~19,596 X-VESOLJE Nursing Pillows (model NP001) sold on Amazon April 2025–June 2026 for $24–$34. The pillows fail mandatory federal nursing pillow standards and can block an infant's airway, creating a suffocation risk. No injuries or deaths reported. Remedy: stop use immediately, email zsally929@gmail.com for a full refund (firm verifies purchase, then requires photo of pillow cut in half before disposal). No markings on the pillows; identify by photos in the CPSC recall notice.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "RECALL: ~19,600 X-VESOLJE Nursing Pillows recalled over infant suffocation risk. CPSC #27-071. Sold on Amazon Apr 2025–Jun 2026. Stop use now — email zsally929@gmail.com for a full refund. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#27",
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 248
+        },
+        {
+          "label": "Post 2-2",
+          "text": "If you have an X-VESOLJE Nursing Pillow at home (model NP001, $24–$34 on Amazon), it's been recalled. Infant suffocation hazard. CPSC #27-071. See https://www.cpsc.gov/recalls for details. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#27",
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 243
+        }
+      ],
+      "facebook": {
+        "long_form": "If you have an X-VESOLJE Nursing Pillow at home, please stop using it and check whether it's part of a federal safety recall. 🚨\n\nThe U.S. Consumer Product Safety Commission announced Recall #27-071 on November 5, recalling approximately 19,596 X-VESOLJE Nursing Pillows (model NP001) sold by Kikea Store on Amazon between April 2025 and June 2026 for $24–$34. The pillows fail mandatory federal nursing pillow standards and can block an infant's airway, creating a suffocation risk.\n\nNo injuries have been reported, but the CPSC is recommending that families stop using these pillows immediately. There are no markings or labels on the pillows themselves — the best way to identify yours is by comparing it to the photos in the official recall notice at cpsc.gov/recalls.\n\nIf your pillow is affected, email zsally929@gmail.com to request a full refund. The company will verify your purchase and then ask you to send a photo of the pillow cut in half before disposal.\n\nWorth sharing with anyone who had a baby in the past year or two. If you have questions, the CPSC recall page has photos and full details.\n\nWhat's your go-to source for staying on top of product recalls?\n\nPosting window: 10:00 AM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-xvesolje-nursing-pillow-recall-cpsc-27-071-infant-suffocation.html",
+        "headline": "X-VESOLJE Nursing Pillow Recalled: CPSC #27-071 Cites Infant Suffocation Risk",
+        "word_count": 561
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Nursing Pillow Recall\n\n**Image 1 (X post / social — 1200x675):**\nPrompt: Simple, clean nursery scene in soft pastel blue and white tones. A nursing pillow on a wooden rocking chair near a crib. Calm, clinical feel with a slight sense of caution — cool-toned neutral color palette. No product logos or brand markings visible. Soft natural window light. Bottom third of frame is clear empty space. Photorealistic illustration style.\n\n**Image 2 (FB / article hero — 1200x630):**\nPrompt: Close-up of an adult's hands holding a small sleeping baby against their chest safely, with no pillow visible. Warm, soft light. Calm and reassuring mood. Soft focus background. Neutral beige and warm white tones. Bottom third of frame is clean and uncluttered for text overlay. Photorealistic illustration style. No recognizable faces.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "CPSC Recall #27-071 — X-VESOLJE Nursing Pillows\n**Sources:**\n- CPSC: \"Kikea Store Recalls X-VESOLJE Nursing Pillows Due to Risk of Serious Injury or Death from Suffocation, Violate Mandatory Standards for Nursing Pillows\" — https://www.cpsc.gov/Recalls/2027/Kikea-Store-Recalls-X-VESOLJE-Nursing-Pillows-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows [OFFICIAL]\n- Inkl: \"Nearly 20,000 X-VESOLJE Nursing Pillows Recalled Over Infant Suffocation Risk\" — https://www.inkl.com/news/nearly-20-000-x-vesolje-nursing-pillows-recalled-over-infant-suffocation-risk\n- KUTV: \"Children's playsets and nursing pillows recalled over entrapment and suffocation hazards\" — https://kutv.com/news/eye-on-your-money/childrens-playsets-and-nursing-pillows-recalled-over-entrapment-and-suffocation-hazards\n**Key Facts:**\n- Recall number: 27-071 [HIGH — from CPSC official page]\n- Announced: November 5, 2026 [HIGH — from CPSC official page]\n- Recalling firm: Kikea Store [HIGH]\n- Product name: X-VESOLJE Nursing Pillow [HIGH]\n- Model number: NP001 [HIGH]\n- Units recalled: approximately 19,596 [HIGH — from CPSC official page]\n- Sold: Amazon, April 2025–June 2026 [HIGH]\n- Price: $24–$34 [HIGH]\n- Hazard: Fails mandatory federal nursing pillow standard; can block infant's airway — suffocation risk [HIGH]\n- Injuries/deaths: None reported [HIGH]\n- No markings or labels on pillows — identify by photos in recall notice [HIGH]\n- Remedy: Stop use immediately; email zsally929@gmail.com for refund [HIGH]\n- Verification process: firm verifies purchase, then requires photo of pillow cut in half before disposal [HIGH]\n**Confidence Notes:**\n- All key recall facts sourced from CPSC official recall notice. HIGH confidence across the board.\n- This is a Nov 5, 2026 recall not previously covered in COS Parenting story history.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Kikea Store Recalls X-VESOLJE Nursing Pillows Due to Risk of Serious Injury or Death from Suffocation, Violate Mandatory Standards for Nursing Pillows",
+          "url": "https://www.cpsc.gov/Recalls/2027/Kikea-Store-Recalls-X-VESOLJE-Nursing-Pillows-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md",
+            "articles/article-02-xvesolje-nursing-pillow-recall-cpsc-27-071-infant-suffocation.html"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | r Death from Suffocation\"",
+          "url": "https://www.cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "Nearly 20,000 X-VESOLJE Nursing Pillows Recalled Over Infant Suffocation Risk",
+          "url": "https://www.inkl.com/news/nearly-20-000-x-vesolje-nursing-pillows-recalled-over-infant-suffocation-risk",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Inkl"
+        },
+        {
+          "name": "Children's playsets and nursing pillows recalled over entrapment and suffocation hazards",
+          "url": "https://kutv.com/news/eye-on-your-money/childrens-playsets-and-nursing-pillows-recalled-over-entrapment-and-suffocation-hazards",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KUTV"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Colorado Springs Adding 22 School Zones Including at Middle and High Schools",
+      "tier": 2,
+      "status": "",
+      "angle": "NEW STORY — Colorado Springs is implementing 22 new school zones citywide, extending school zone protections beyond elementary schools to include middle and high schools. Schools named in coverage include Palmer High School, Mann Middle School, Cheyenne Mountain High School, and Sierra High School. The expansion followed the 2023 death of a Doherty High School exchange student struck by a car near the school. The city had an ambitious goal to complete 21 zones by end of 2026.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Colorado Springs is adding 22 school zones citywide — including at middle and high schools like Palmer, Mann, and Cheyenne Mountain. Slower speeds near schools. What parents need to know. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 247
+        }
+      ],
+      "facebook": {
+        "long_form": "Colorado Springs is in the process of adding 22 new school zones across the city — and this time, that includes middle schools and high schools, not just elementary campuses.\n\nSchools that have been specifically named in coverage include Palmer High School, Mann Middle School, Cheyenne Mountain High School, and Sierra High School. The expansion of school zone protections beyond elementary schools has been a years-long push, catalyzed by the 2023 death of a Doherty High School exchange student who was struck by a car near the school.\n\nThe city had a goal of completing 21 school zones by the end of 2026, though local reporting described that timeline as ambitious. If you regularly drop off or pick up at any of these schools, it's worth watching for new signage and reduced speed zones near campus.\n\nWe'll keep an eye on the full list as the city confirms which zones are now active. In the meantime, the standard reminder: school zone speeds apply even when kids aren't visibly present during active hours.\n\nWhich school do you drop off at most often — and have you noticed new school zone signs this fall?\n\nPosting window: 12:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-colorado-springs-school-zones-middle-high-schools-2026.html",
+        "headline": "Colorado Springs Adding 22 School Zones, Expanding Protection to Middle and High Schools",
+        "word_count": 609
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "School Zones\n\n**Image 1 (X post / social — 1200x675):**\nPrompt: Bright orange diamond-shaped school zone warning sign on a metal pole alongside a suburban street near a school building. Morning light. A group of students in backpacks walking on the sidewalk in background, slightly blurred. Clear blue sky. Safety-awareness mood. Warm sunlight. Bottom third of frame is clear for text overlay. Photorealistic illustration style.\n\n**Image 2 (FB / article hero — 1200x630):**\nPrompt: Wide view of a quiet residential street in a Colorado-style neighborhood near a school. Bright crosswalk stripes freshly painted on the asphalt. A parent and child crossing safely at the crosswalk. Mountains visible in the far background, partly cloudy sky. Fresh, optimistic safety mood. Teal and yellow accents. Bottom third clear for text overlay. Photorealistic illustration style.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Colorado Springs School Zones — 22 New Zones Including Middle/High Schools\n**Sources:**\n- KOAA: \"School zones coming to several middle and high schools across Colorado Springs\" — https://www.koaa.com/news/covering-colorado/school-zones-coming-to-several-middle-and-high-schools-across-colorado-springs\n- KOAA: \"Safe Streets COS launches in Colorado Springs with new school zone safety improvements\" — https://www.koaa.com/news/local-news/in-your-community/southeast-side/safe-streets-cos-launches-in-colorado-springs-with-new-school-zone-safety-improvements\n- The Gazette: \"Colorado Springs increasing safety around more schools in 2026\" — https://gazette.com/2026/02/16/colorado-springs-increasing-safety-around-more-schools-in-2026/\n**Key Facts:**\n- City of Colorado Springs: \"We have implemented or will be implementing 22 new school zones around the entire city of Colorado Springs.\" [HIGH — direct quote from city official]\n- Schools specifically named: Palmer High School, Mann Middle School, Cheyenne Mountain High School, Sierra High School [MEDIUM — named in news coverage; full list not available]\n- Sierra High School: flashing school zone signs operational starting 2026-27 school year [MEDIUM]\n- Context: Push followed 2023 death of Doherty High School exchange student struck by car near school [HIGH]\n- City's stated goal: complete 21 zones by end of 2026 [MEDIUM — from KKTV Jan 2025 report; Gazette Feb 2026 called it \"ambitious\" and noted it \"could be later\"]\n**Confidence Notes:**\n- 22 zones figure is from a direct city official quote — HIGH\n- School-specific names from news coverage, not from a comprehensive city list — MEDIUM\n- Exact speed limits and effective dates per school not confirmed — omit specific speed claims from article",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "School zones coming to several middle and high schools across Colorado Springs",
+          "url": "https://www.koaa.com/news/covering-colorado/school-zones-coming-to-several-middle-and-high-schools-across-colorado-springs",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "KOAA"
+        },
+        {
+          "name": "Safe Streets COS launches in Colorado Springs with new school zone safety improvements",
+          "url": "https://www.koaa.com/news/local-news/in-your-community/southeast-side/safe-streets-cos-launches-in-colorado-springs-with-new-school-zone-safety-improvements",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KOAA"
+        },
+        {
+          "name": "Colorado Springs increasing safety around more schools in 2026",
+          "url": "https://gazette.com/2026/02/16/colorado-springs-increasing-safety-around-more-schools-in-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "The Gazette"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Manitou Springs Holiday Family Events — Elf Hunt, Christmas Parade Dec 6",
+      "tier": 2,
+      "status": "",
+      "angle": "NEW STORY — Manitou Springs' holiday calendar offers a full weekend of family activities. The Manitou Springs Elf Hunt free scavenger hunt is running through the holiday season. The Manitou Springs Christmas Parade steps off Saturday Dec 6 at 6pm downtown. For families with young children, the Tinsel Trinkets crafting event for kids is at Woodland Park Public Library on Dec 10, 4–5pm.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Manitou Springs has a packed holiday weekend: free Elf Hunt is on now, and the Christmas Parade rolls Saturday Dec 6 at 6pm. Free and family-friendly. 🏔️ #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 213
+        }
+      ],
+      "facebook": {
+        "long_form": "If you haven't made it to Manitou Springs yet this holiday season, this weekend's a great time to go.\n\nThe free Manitou Springs Elf Hunt is already underway — it's a scavenger hunt through downtown Manitou Springs where families hunt for hidden elves around the shops and storefronts. Kids love it, it's free, and it works for pretty much any age.\n\nThis Saturday, December 6, the Manitou Springs Christmas Parade steps off at 6pm downtown. Bundle up, grab a spot along the route, and enjoy a small-town parade with big holiday energy. No tickets needed.\n\nAnd if you're looking for something a little more low-key the following week, the Woodland Park Public Library (a Pikes Peak Library District branch) is hosting Tinsel Trinkets, a holiday crafting event for kids, on December 10 from 4–5pm. Free drop-in event.\n\nThere's a lot happening within driving distance of Colorado Springs this month. 🏔️\n\nWhich of these holiday events is on your family's list?\n\nPosting window: 3:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-manitou-springs-holiday-events-elf-hunt-christmas-parade-december-2026.html",
+        "headline": "Manitou Springs Holiday Events for Families: Elf Hunt, Christmas Parade Dec 6, and More",
+        "word_count": 641
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Manitou Springs Events\n\n**Image 1 (X post / social — 1200x675):**\nPrompt: Small mountain town Christmas parade scene at dusk. Spectators in winter coats lining a main street decorated with holiday lights and wreaths on storefronts. A festive float in the mid-distance with colorful lights. Rocky mountain backdrop visible at horizon. Cool blue-purple twilight sky with warm orange streetlight glow. Festive, cozy mountain-town mood. Bottom third clear for text overlay. Photorealistic illustration style.\n\n**Image 2 (FB / article hero — 1200x630):**\nPrompt: Two children (ages approximately 6 and 9) on an outdoor scavenger hunt in a quaint mountain town. One child points excitedly at something off-frame while holding a paper checklist. Festive holiday decorations on brick storefronts behind them. Warm afternoon winter light. Adventure and discovery mood. Teal accent colors in clothing. Bottom third clear for text overlay. No recognizable faces. Photorealistic illustration style.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Manitou Springs Holiday Family Events\n**Sources:**\n- Manitou Springs event listings / Visit Manitou Springs [OFFICIAL] — confirm URL\n- Pikes Peak Library District (ppld.org) — Woodland Park events calendar [OFFICIAL]\n**Key Facts:**\n- Manitou Springs Elf Hunt: free scavenger hunt for kids and families, running through holiday season [HIGH — widely listed]\n- Manitou Springs Christmas Parade: Saturday, December 6, 6pm, downtown Manitou Springs [HIGH]\n- Tinsel Trinkets crafting for kids: December 10, 4–5pm, Woodland Park Public Library (a PPLD branch) [HIGH]\n- Colorado Wolf and Wildlife Center: holiday event December 20, kids 11 and under $20, adults $40 [MEDIUM — confirm with official site]\n- Broadmoor Classic Holiday Show: December 18, 19, and 24 (family dinner show) [MEDIUM — confirm]\n**Confidence Notes:**\n- Manitou parade date and time (Dec 6, 6pm) from local events listings\n- PPLD Tinsel Trinkets event from library calendar — high confidence\n- Wolf and Wildlife Center and Broadmoor events listed at MEDIUM — not independently verified from official sites",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Best Indoor Activities for Kids in Colorado Springs This Winter",
+      "tier": 3,
+      "status": "",
+      "angle": "NEW STORY — Evergreen guide to indoor activities for COS families when winter weather makes outdoor options less appealing. Covers Pikes Peak Library District branches (ppld.org), Colorado Springs Pioneers Museum, CS Recreation Centers, indoor climbing, trampoline parks, and arts/craft options.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "When it's too cold for the park, Colorado Springs has you covered. Libraries, museums, rec centers, climbing — here are the best indoor spots to keep kids moving this winter. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 234
+        }
+      ],
+      "facebook": {
+        "long_form": "December in Colorado Springs is gorgeous — until it's 15 degrees and you've got three kids who've been inside since school let out. We've been there.\n\nHere's the thing: COS has a surprisingly solid lineup of indoor options that don't cost a fortune.\n\nThe Pikes Peak Library District (ppld.org) has 12+ branches across the region with free story times, craft events, and cozy reading spaces. The Colorado Springs Pioneers Museum at 215 S. Tejon is free year-round and genuinely fascinating for kids who are into history and science. City recreation centers — including spots like the Nor'wood Community Center and Academy Recreation Center — offer gyms, pools, and drop-in programs for families at a low cost.\n\nFor something a little more active, indoor climbing is a great winter option for older kids and teens. And the Colorado Springs Fine Arts Center at Colorado College has rotating exhibits and programs worth checking out.\n\nThe goal isn't to pack every hour of winter break — it's to have a mental list ready for the days when everyone's going stir-crazy and you need a plan fast.\n\nWhat's your family's go-to for keeping the kids busy on a cold day in Colorado Springs?\n\nPosting window: 5:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-indoor-activities-kids-colorado-springs-winter.html",
+        "headline": "Best Indoor Activities for Kids in Colorado Springs This Winter",
+        "word_count": 757
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Indoor Activities (1 image for T3)\n\n**Image 1 (X post / social — 1200x675):**\nPrompt: Cozy public library interior with children at a large table engaged in reading and crafting. Warm ambient lighting from overhead fixtures and large windows. Bookshelves full of colorful books in background. Kids ages approximately 4–10 focused on books and art projects. Calm, inviting, educational mood. COS Parenting teal and warm-gold tones. Bottom third of frame clear for text overlay. Photorealistic illustration style. No recognizable faces."
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Indoor Activities for COS Kids — Evergreen\n**Sources:** (Evergreen guide — no primary factual source required; uses well-known local institutions)\n**Key Facts:**\n- Pikes Peak Library District (ppld.org): 12 branches across the region, free story times and events [HIGH — ongoing]\n- Colorado Springs Pioneers Museum, 215 S. Tejon Street: free admission year-round [HIGH]\n- City of Colorado Springs Recreation Centers: multiple locations, gymnasiums, pools [HIGH — ongoing programs]\n- Academy Recreation Center, Nor'wood Community Center, Meadows Park Community Center among city rec sites [MEDIUM — confirm current hours]\n- COS has indoor climbing options (The Rock climbing gym) [MEDIUM]\n- Colorado Springs Fine Arts Center at CC [MEDIUM]\n**Confidence Notes:**\n- Evergreen piece — specific hours and prices not included as they change seasonally\n- Article focuses on categories and where to look rather than specific day-of details",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
