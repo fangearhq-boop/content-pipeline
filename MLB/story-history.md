@@ -5,6 +5,62 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 1, 2026
+
+### Story 1: CBA Expires Tonight — The Last Day Before the Freeze
+- **Date:** 2026-12-01
+- **Tier:** 1
+- **Classification:** FOLLOW UP (CBA countdown since Nov 25)
+- **Angle:** CBA expires 11:59 PM ET tonight. 3-hour negotiating session Monday, longest since talks began, ended without deal. MLB wants salary cap, union says no. 46 of 188 free agents still unsigned. Lockout begins at midnight.
+- **Content Produced:** Article (article-01, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Lockout confirmed Dec. 2
+  - Negotiation progress updates
+  - Spring training threat assessment
+
+### Story 2: Padres' Pre-Lockout Explosion — Suzuki and Four More
+- **Date:** 2026-12-01
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Padres pre-lockout blitz first reported Nov 30)
+- **Angle:** Padres confirmed 5 deals overnight: Seiya Suzuki 5yr/$110M (declined Cubs $23.15M QO), Michael King 4yr/$108M, Bryan Abreu 3yr/$37.5M, Shane Bieber, Ty France (re-signed). Most aggressive pre-lockout FA haul of the offseason.
+- **Content Produced:** Article (article-02, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Padres full roster projection
+  - NL West contender analysis
+  - Suzuki vs. Sato (Cubs) comparison when both play in 2027
+
+### Story 3: Ketel Marte's Trade Deadline — Tonight or Never
+- **Date:** 2026-12-01
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Marte (10-and-5 rights) will only approve trade tonight before midnight lockout. Blue Jays out (committed $215M+ on Chisholm/Taira/Morejon). Orioles, Padres, Rays remain. Arizona has ~$76-89M remaining obligation. Must deal or face fractured roster dynamic through lockout.
+- **Content Produced:** Article (article-03, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Trade announced or Marte stays in Arizona
+  - Post-lockout Arizona rebuild direction
+
+### Story 4: Reliever Market Clears Before the Freeze
+- **Date:** 2026-12-01
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Jansen to Giants (1yr/$9M), Phillips to Braves (3yr/$35M), Pagan to Tigers (1yr/$11M), Rasmussen extension with Rays (3yr/$60M). Iglesias (~$14M projected) and Fairbanks (6.32 ERA) unsigned entering midnight.
+- **Content Produced:** Article (article-04, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Iglesias/Fairbanks post-lockout landing spots
+  - Giants/Braves/Tigers bullpen construction
+
+### Story 5: Final Deals Before the Freeze — Cubs Get Sato
+- **Date:** 2026-12-01
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Cubs responded to losing Suzuki with Teruaki Sato 6yr/$120M. Daulton Varsho to Phillies (1yr/$12M), Luis Arraez to Yankees. Teams that moved decisively vs. those entering lockout with needs.
+- **Content Produced:** Article (article-05, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Sato vs. Suzuki production comparison 2027
+  - Teams entering lockout with unfinished rosters
+
+---
+
 ## November 30, 2026
 
 ### Story 1: Padres' Pre-Lockout Explosion — Suzuki, King, Bieber, Abreu, France in One Night
