@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-01
+
+### STORY 1: Rockets 110, Lakers 105 — Sengun 27, Breaks Harden Franchise Record
+- **Tier:** 1
+- **Category:** Houston Rockets / Alperen Sengun / Los Angeles Lakers / Luka Doncic / Game Recap
+- **Key facts:** Final: Rockets 110, Lakers 105 (Nov 30); Sengun 27 pts (10-14 FG, 20 in 2nd half), 8 ast, 2 blk; Sengun broke Harden franchise record for most 20pt-5ast games before 25; Thompson 22 pts; Doncic 26 pts/9ast/9-26 FG; Houston 4th straight win, 16-5; Redick to contact NBA on officiating
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Celtics 125, Mavericks 101 — Cup-Prep Blowout Snaps Dallas Win Streak
+- **Tier:** 1
+- **Category:** Boston Celtics / Dallas Mavericks / NBA Cup
+- **Key facts:** Final: Celtics 125, Mavericks 101 (Nov 30); snapped Mavs' 4-game win streak; both teams in Cup QF Dec. 4 — Boston vs. Pistons, Dallas vs. Spurs
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Bucks 132, Spurs 125 — Wembanyama Rests on Back-to-Back
+- **Tier:** 1
+- **Category:** Milwaukee Bucks / San Antonio Spurs / Victor Wembanyama / NBA Cup
+- **Key facts:** Final: Bucks 132, Spurs 125 (Nov 30); Wembanyama out (back-to-back rest after 40/10/7 on Nov 29); Spurs managing star ahead of Cup QF vs. Dallas Dec. 4; Milwaukee wins road game
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: NBA Cup Quarterfinals Preview — Dec. 4-5 Bracket, Final Dec. 11 Indianapolis
+- **Tier:** 2
+- **Category:** NBA Cup / Dallas Mavericks / Detroit Pistons / Atlanta Hawks / 76ers / Boston Celtics / Grizzlies / Trail Blazers
+- **Key facts:** QFs: 76ers vs. Hawks 7pm ET Dec 4 Prime; Spurs vs. Mavs 9:30pm ET Dec 4 Prime; Celtics vs. Pistons Dec 5 Prime; Grizzlies vs. Blazers Dec 5 Prime; Semis Dec 8-9; Final Dec 11 Hinkle Fieldhouse Indianapolis; Dallas No. 1 West seed (4-0); Detroit No. 1 East seed
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: December 1 NBA Preview — 8-Game Slate, Hawks-Heat and Knicks-Bulls Headline
+- **Tier:** 2
+- **Category:** Atlanta Hawks / Miami Heat / New York Knicks / Chicago Bulls / Cleveland Cavaliers / Indiana Pacers
+- **Key facts:** 8-game slate Dec. 1; Hawks (13-6) at Heat (12-7); Knicks (12-8) at Bulls; Pacers at Cavaliers; Raptors at Rockets; Clippers at Suns; Jazz at Warriors; Timberwolves at Trail Blazers
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
 ## 2026-11-30
 
 ### STORY 1: Spurs 126, Celtics 105 — Wembanyama 40/10/7

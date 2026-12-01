@@ -1,10 +1,31 @@
 # NBA Pipeline Status — Hoop Heroes
 
 ## Current Status
-**Last Run:** 2026-11-30
+**Last Run:** 2026-12-01
 **Steps Completed:** All pipeline steps (1-14); WordPress publish blocked by proxy policy; git push via git remote
 
 ## Pipeline Run Log
+
+### 2026-12-01 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 51 claims, HIGH: 97; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 7 tweets, 5 FB posts, 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (27 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: Rockets 110, Lakers 105 — Sengun 27/8/2, breaks Harden franchise record; Doncic 9-26; Houston 4th straight win 16-5 (Jake Torres)
+2. T1 NEW: Celtics 125, Mavericks 101 — snaps Mavs' 4-game win streak; both teams in Cup QF Dec. 4 (Marcus Cole)
+3. T1 NEW: Bucks 132, Spurs 125 — Wembanyama sits (back-to-back rest after 40/10/7); Cup QF vs Dallas Dec. 4 (Damon Pierce)
+4. T2 NEW: NBA Cup QF preview — 76ers/Hawks 7pm; Spurs/Mavs 9:30pm Dec 4 Prime; Celtics/Pistons; Grizzlies/Blazers Dec 5; Final Dec 11 Indianapolis (Jake Torres)
+5. T2 NEW: December 1 preview — 8 games; Hawks at Heat, Knicks at Bulls, Pacers at Cavs headline (Marcus Cole)
+
+---
 
 ### 2026-11-30 ✅ (Automated)
 - Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
