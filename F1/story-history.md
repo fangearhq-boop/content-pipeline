@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-01
+
+### STORY 1: Abu Dhabi GP Race Week — Season Finale Dec. 4-6 at Yas Marina
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / Yas Marina Circuit / 2026 F1 season finale
+- **Key facts:** Race Dec 6 13:00 GMT; Practice Dec 4 (09:30 GMT FP1, 13:00 GMT FP2); FP3 Dec 5; Qualifying Dec 6; Antonelli champion (427 pts, 10 wins); Verstappen P2 sealed; McLaren = Red Bull = 456 pts constructors P3; Russell 282, Hamilton 275, Norris 274 drivers P3 fight
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Russell vs Hamilton vs Norris — P3 Championship Fight, 8 Points Between Them
+- **Tier:** 1
+- **Category:** George Russell / Lewis Hamilton / Lando Norris / drivers championship / P3
+- **Key facts:** Russell 282 pts (P3); Hamilton 275 pts (7 back); Norris 274 pts (8 back); 25 available for win; a race win guarantees P3 for any of the three
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: McLaren vs Red Bull — Constructors P3 Tied at 456 Points
+- **Tier:** 1
+- **Category:** McLaren / Red Bull Racing / constructors championship / Abu Dhabi
+- **Key facts:** Both 456 pts for constructors P3; Mercedes champion (constructors); Ferrari P2; final race decides; Verstappen key anchor for Red Bull; Norris and teammate for McLaren
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+### STORY 4: Verstappen 6/4 Favourite to Win Abu Dhabi GP
+- **Tier:** 2
+- **Category:** Max Verstappen / Red Bull / Abu Dhabi GP / race odds
+- **Key facts:** Verstappen 6/4 favourite; Antonelli 2/1; P2 championship locked; Verstappen racing for wins and constructors points; Yas Marina historically strong for Red Bull
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Antonelli's Historic 2026 Season — Youngest Champion, 10 Wins, 427 Points
+- **Tier:** 2
+- **Category:** Kimi Antonelli / Mercedes / world championship / season review / history
+- **Key facts:** 10 wins; 427 pts; youngest F1 world champion in history; clinched title at Mexico City; won Qatar GP (10th win) from pole; Mercedes dominant in new regulations
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+---
+
 ## 2026-11-30
 
 ### STORY 1: Antonelli Wins Qatar GP — 10th Victory of 2026
