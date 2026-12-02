@@ -1,15 +1,19 @@
 # Cubs Pipeline Status — Updated 2026-11-30
 
+> NARRATIVE AND STYLE ONLY. These notes record what we covered and when, the angle, tier, format and posting slot. They are never evidence for a fact.
+> No roster, injury, IL, contract, transaction, rotation, count, record or status fact goes here. Facts come from verified sources each run (MLB Stats API via Cubs/mlb_roster.py and Cubs/mlb_schedule.py, or an article cited in that run).
+> `python _engine/scripts/check_notes_no_facts.py` fails when a fact-shaped line is added.
+
 ## Latest Run
-- **Date:** 2026-11-30 (Monday — Off day. CBA 1 day to Dec 1 lockout. Sato intro press conference at Wrigley today. Itoh physical still pending. Michael King: Cubs reportedly OUT per The Athletic's Sharma — Mets frontrunner. Ryan Yarbrough 1yr deal.)
+- **Date:** 2026-11-30 (Monday — Off day.)
 - **Stories:** 5
 - **X posts:** 5
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled. Script exits code 1 due to Story 5 at 1,054 chars (intentional X Premium long-form recap_longform post — documented conflict with 280-char engine rule). Stories 1-4 all in 260-280 range.
+- **Compiler:** ✅ Valid JSON compiled. Script exits code 1 due to Story 5 at 1,054 chars (intentional X Premium long-form recap_longform post — documented conflict with 280-char engine rule). Stories 1 to 4 all in the 260 to 280 char range.
 - **07-content-data.json:** ✅ Valid JSON, all 5 posts with posting_time (1:15 PM / 3:45 PM / 6:30 PM / 8:00 PM / 9:30 PM CT). Char counts: 276/278/273/271/1054. Stories 1-4 in 260-280 range ✅. Story 5 is intentional X Premium long post (recap_longform format, highest-performing content type per insights).
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. All 5 stories PASS. No failed verifications. Notable safe choices: FanGraphs projection framed as projection (MEDIUM), Cubs-out claim attributed to Sharma/The Athletic (MEDIUM), Yarbrough contract value NOT stated.
+- **Fact-check:** ✅ PASS overall. All 5 stories PASS. No failed verifications.
 - **Note:** 12 significant insights applied. HASHTAG OVERRIDE (20th consecutive day): hashtag_count=1 WINNER (delta=0.594) → 1 hashtag (#Cubs) used. RECAP LONGFORM: Story 5 offseason digest at 9:30 PM CT. NO MORNING POSTS: morning_06_12 LOSER — 0 morning posts. EVENING PRIORITY: 3 of 5 posts in evening window (6:30/8:00/9:30 PM CT). TWEET LENGTH: len_260+ WINNER — Stories 1-4 all 260-280 chars (276/278/273/271). MIDDAY MINIMIZED: 2 midday posts (1:15/3:45 PM CT) — Tier 1 unavoidable.
 - **Hashtag override recommendation (20th day):** 20 consecutive days. Signal remains strong (delta=0.594, large; hashtag_count=1: n=48 vs n=8). Formally recommend updating brand-voice.md from "Exactly 3 hashtags" to "1 primary hashtag (#Cubs)."
 
@@ -32,9 +36,9 @@
 
 ## Pipeline Run Log
 
-### 2026-11-30 — Monday (Off day — CBA lockout eve)
+### 2026-11-30 — Monday (Off day)
 - 5 stories | 5 X posts | JSON compiled | Fact-check PASS (all 5 stories)
-- Sato intro press conference at Wrigley | CBA 24-hour countdown | Michael King Cubs OUT | Yarbrough 1yr deal | Offseason recap longform
+- covered: Teruaki Sato | CBA | Michael King | Ryan Yarbrough | Offseason recap longform
 - Insights: 20th hashtag override, all 12 findings applied, 0 morning posts, 3 evening posts, recap_longform Story 5
 - Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
@@ -58,13 +62,13 @@
 
 ### 2026-11-29 — Sunday (Off day)
 - 5 stories | 5 X posts | JSON compiled | Fact-check PASS (all 5 stories)
-- Sato OFFICIAL (physical cleared) | CBA 2-day countdown | Michael King Mets frontrunner | NL Central power shift bold take | Offseason recap longform
+- covered: Teruaki Sato | CBA | Michael King | NL Central power shift bold take | Offseason recap longform
 - Insights: 19th hashtag override, all 11 findings applied, 0 morning posts, 3 evening posts, recap_longform Story 5
 - Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ### 2026-11-28 — Saturday (Off day)
 - 5 stories | 5 X posts | JSON compiled | Fact-check PASS (all 5 stories)
-- Itoh agreement CONFIRMED (AP/ESPN/MLB.com) | Rogers OFFICIAL (Nightengale) | 2027 rotation breakdown NEW | CBA Phoenix 3 days FOLLOW UP | Nightly recap RESTORED
+- covered: Hiromi Itoh | Trevor Rogers | 2027 rotation breakdown NEW | CBA Phoenix FOLLOW UP | Nightly recap RESTORED
 - Insights: 18th hashtag override, all 13 findings applied, 0 morning posts, recap_longform restored
 
 ## Insights Summary (2026-11-27 run — from 2026-11-27T08:30 UTC snapshot)
@@ -107,12 +111,12 @@
 
 ### 2026-11-28 — Saturday (Off day)
 - 5 stories | 5 X posts | JSON compiled | Fact-check PASS (all 5 stories)
-- Itoh agreement CONFIRMED (AP/ESPN/MLB.com) | Rogers OFFICIAL (Nightengale) | 2027 rotation breakdown NEW | CBA Phoenix 3 days FOLLOW UP | Nightly recap RESTORED
+- covered: Hiromi Itoh | Trevor Rogers | 2027 rotation breakdown NEW | CBA Phoenix FOLLOW UP | Nightly recap RESTORED
 - Insights: 18th hashtag override, all 13 findings applied, 0 morning posts, recap_longform restored
 
 ### 2026-11-27 — Friday (Off day)
 - 5 stories | 5 X posts | JSON valid | Fact-check PASS (2 WITH FLAG, non-blocking)
-- MLB federal lawsuit NEW | Michael King end-of-week clock FOLLOW UP | Hiromi Itoh last arm FOLLOW UP | Gausman/five starters NEW | After $240M holes NEW
+- covered: MLB federal lawsuit NEW | Michael King FOLLOW UP | Hiromi Itoh FOLLOW UP | Kevin Gausman NEW | Rotation holes NEW
 - Insights: 17th hashtag override, all 12 findings applied, no morning posts
 - Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
@@ -138,7 +142,7 @@
 
 ### 2026-11-26 — Thursday (Thanksgiving — Off day)
 - 5 stories | 5 X posts | JSON valid | Fact-check PASS (3 MEDIUM flags, non-blocking)
-- Hiromi Itoh decision imminent (5-day CBA window) | Rogers+Sato $240M combined picture | Michael King NEW target (12-10/3.26 ERA) | Brewers WS champs/rival watch | Joey Bart waiver claim NEW
+- covered: Hiromi Itoh | Rogers + Sato | Michael King NEW | Brewers rival watch | Joey Bart NEW
 - Insights: 16th hashtag override, all 11 findings applied, no morning posts
 - Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
@@ -165,7 +169,7 @@
 
 ### 2026-11-25 — Wednesday (Black Friday — Off day)
 - 4 stories | 5 X posts | JSON valid | Fact-check PASS (3 MEDIUM flags, non-blocking)
-- Teruaki Sato 6yr/$120M CONFIRMED (NPB Triple Crown winner, .306/.383/.609, 39 HR) | Kaima Taira to Blue Jays 5yr/$80M (Cubs missed, story closed) | Trevor Rogers physical pending (rotation shape) | CBA 6 days + Hiromi Itoh last quality arm
+- covered: Teruaki Sato | Kaima Taira (story closed) | Trevor Rogers | CBA + Hiromi Itoh
 - Insights: 15th hashtag override, all 14 findings applied, morning exception for Sato breaking
 - Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
@@ -192,7 +196,7 @@
 
 ### 2026-11-24 — Tuesday (Thanksgiving — Off day)
 - 5 stories | 6 X posts | JSON valid | Fact-check PASS (3 MEDIUM flags, non-blocking)
-- Trevor Rogers 5yr/$120M CONFIRMED (first rotation signing) | CBA 7-day lockout clock | Hiromi Itoh Cubs host confirmed | Kaima Taira Dec 2 vs Dec 1 math | Teruaki Sato Cubs top 5
+- covered: Trevor Rogers | CBA lockout clock | Hiromi Itoh | Kaima Taira | Teruaki Sato
 - Insights: 14th hashtag override, all 14 findings applied, morning exception for Rogers breaking news
 - Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
@@ -219,13 +223,13 @@
 
 ### 2026-11-23 — Monday (Off day)
 - 5 stories | 5 X posts | JSON valid | Fact-check PASS (all HIGH confidence)
-- Skubal $450M to Mets (market reset) | NL Central Brewers extend lead | Hiromi Itoh visit NEW | Sato Triple Crown | CBA 8-day countdown
+- covered: Tarik Skubal (market reset) | NL Central Brewers | Hiromi Itoh NEW | Teruaki Sato | CBA countdown
 - Insights: 13th hashtag override, all 14 findings applied, morning exception for Skubal breaking news
 - Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ### 2026-11-22 — Sunday (Off day)
-- 5 stories | 5 X posts | JSON valid | Fact-check PASS (3 MEDIUM flags: May ±$500K, Itoh age, Taira deadline)
-- CBA 9-day countdown | Hiromi Itoh visit NEW | Teruaki Sato NPB Triple Crown | Taira 9 days | NL Central rival watch
+- 5 stories | 5 X posts | JSON valid | Fact-check PASS (3 MEDIUM flags)
+- covered: CBA countdown | Hiromi Itoh NEW | Teruaki Sato | Kaima Taira | NL Central rival watch
 - Insights: 12th hashtag override, all 14 findings applied
 - Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
@@ -251,8 +255,8 @@
 ## Pipeline Run Log
 
 ### 2026-11-22 — Sunday (Off day)
-- 5 stories | 5 X posts | JSON valid | Fact-check PASS (3 MEDIUM flags: May ±$500K, Itoh age, Taira deadline)
-- CBA 9-day countdown | Hiromi Itoh visit NEW | Teruaki Sato NPB Triple Crown | Taira 9 days | NL Central rival watch
+- 5 stories | 5 X posts | JSON valid | Fact-check PASS (3 MEDIUM flags)
+- covered: CBA countdown | Hiromi Itoh NEW | Teruaki Sato | Kaima Taira | NL Central rival watch
 - Insights: 12th hashtag override, all 14 findings applied
 - Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
@@ -279,7 +283,7 @@
 
 ### 2026-11-21 — Saturday (Off day)
 - 5 stories | 5 X posts | JSON valid | Fact-check PASS (2 MEDIUM flags on Story 3)
-- CBA 10-day countdown (market moving) | Joey Bart claim NEW | Taira 9 teams | Rogers QO declined | Rotation vacuum bold take
+- covered: CBA countdown | Joey Bart NEW | Kaima Taira | Trevor Rogers | Rotation bold take
 - Insights: 11th hashtag override, all 14 findings applied
 - Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
@@ -305,7 +309,7 @@
 
 ### 2026-11-20 — Friday (Off day) [archived below]
 - 5 stories | 5 X posts | JSON valid | Fact-check PASS
-- CBA 11-day countdown (Manfred hardball) | Trevor Rogers NEW | Taira virtual meetings | AFL wrap | NL Central rival watch
+- covered: CBA countdown | Trevor Rogers NEW | Kaima Taira | AFL wrap | NL Central rival watch
 - Insights: 10th hashtag override, all 12 findings applied
 - Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
@@ -316,7 +320,7 @@
 # Cubs Pipeline Status — Updated 2026-11-19
 
 ## Latest Run
-- **Date:** 2026-11-19 (Thursday — Off day. CBA 12 days to Dec 1 lockout. Cubs reportedly out on Michael King (Sharma/Athletic). Kaima Taira Dec 16 deadline complicates lockout. Two Cubs AFL All-Stars. Five starters + Horton = blank rotation.)
+- **Date:** 2026-11-19 (Thursday — Off day.)
 - **Stories:** 5
 - **X posts:** 6
 - **Platforms:** X/Twitter only
@@ -324,7 +328,7 @@
 - **Compiler:** ✅ Valid JSON, 0 errors, 0 warnings, 5 stories, 6 tweets
 - **07-content-data.json:** ✅ Valid JSON, all 6 posts with posting_time (12:00 PM / 1:15 PM / 3:45 PM / 5:00 PM / 6:30 PM / 8:00 PM CT), all strptime-parseable. Char counts: 265/279/270/273/264/274 — all 260+ bucket, all under 280. ✅
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ All 11 claims passed. One MEDIUM-confidence claim (Taira window lockout pause) uses conditional language ("could pause") — appropriate.
+- **Fact-check:** ✅ All 11 claims passed.
 - **Note:** 12 significant insights applied. HASHTAG OVERRIDE (9th consecutive day): hashtag_count=3 is LOSER (p=0.0, large) + hashtag_count=1 is WINNER (p=0.0, large) → 1 hashtag (#Cubs) used, overrides brand-voice 3-hashtag rule. ALLCAPS LOSER: no ALL CAPS leads. MORNING AVOIDANCE: morning_06_12 LOSER — first post at 12:00 PM CT. EVENING PRIORITY: evening_18_24 WINNER → Stories 5 + 1B in 6:30 PM and 8:00 PM CT. TWEET LENGTH: len_bucket=260+ WINNER — all 6 tweets at 260+ chars. CONTENT DEPTH: content_type=brief LOSER — all substantive multi-paragraph tweets. has_stat WINNER — stats in all 6 tweets.
 - **Hashtag override recommendation:** 9 consecutive days of data showing hashtag_count=3 underperforming (Cliffs delta 0.786, p=0.0, n=58). Strongly recommend formally updating brand-voice.md hashtag rule from "Exactly 3" to "1 primary hashtag (#Cubs)." This is the most persistent and strongest quantitative signal in the pipeline.
 
@@ -347,7 +351,7 @@
 - **Action:** All 12 insights applied where applicable. 1-hashtag override active (9th day). All tweets 260-280 chars. No morning slots. Two evening prime slots.
 
 ## Previous Run (2026-11-18)
-- **Date:** 2026-11-18 (Wednesday — Off day. Cubs protected Wiggins + McCullough (40-man deadline Nov 17). CBA 13 days to Dec 1. Kaima Taira top target. Suzuki QO declined. Rival watch.)
+- **Date:** 2026-11-18 (Wednesday — Off day.)
 - **Stories:** 5
 - **X posts:** 5
 - **Platforms:** X/Twitter only
