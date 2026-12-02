@@ -1760,3 +1760,42 @@
 - **Key facts:** Sengun 21, Thompson 20; 76ers missing three biggest stars; 38-point win; dominant performance
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-12-02
+
+### STORY 1: Pacers 124, Cavaliers 107 — Siakam Season-High 38, Haliburton Returns
+- **Tier:** 1
+- **Category:** Indiana Pacers / Cleveland Cavaliers / Pascal Siakam / Tyrese Haliburton / Donovan Mitchell
+- **Key facts:** Siakam season-high 38 pts (17-23 FG); Haliburton returned from hamstring (out since Oct 26), 12 pts/6 ast in 15 first-half min; Mitchell 27 for Cavs; Harden (illness)/Mobley (toe) out; Pacers won Q4 31-16; came back from 13 down; 4th straight win
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Bulls 123, Knicks 117 — Fourth Straight Win, 17-Point Comeback
+- **Tier:** 1
+- **Category:** Chicago Bulls / New York Knicks / Matas Buzelis / Jalen Smith / Karl-Anthony Towns
+- **Key facts:** Smith 26, Buzelis 26, Hawkins 18 off bench; trailed by 17; Buzelis stepback 3 from 26 feet with 1:06 left; 4th straight win; Bulls 7-of-last-10; KAT franchise-record 20 straight double-doubles; Knicks 3rd straight loss, fell to 12-9; NY 0 FT attempts in 2nd half
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: NBA Cup QF Preview — Dec 4-5 on Prime Video
+- **Tier:** 1
+- **Category:** NBA Cup / quarterfinals / Dallas Mavericks / San Antonio Spurs / Atlanta Hawks / Boston Celtics / Detroit Pistons / Memphis Grizzlies / Portland Trail Blazers / Philadelphia 76ers
+- **Key facts:** Dec 4: 76ers@Hawks 7pm, Spurs@Mavs 9:30pm; Dec 5: Celtics@Pistons 7:30pm, Grizzlies@Blazers 10pm; all Prime Video; Semis Dec 8-9; Final Dec 11 Indianapolis Hinkle Fieldhouse; Mavs only 4-0 team; Celtics/Spurs wild cards
+- **Byline:** Damon Pierce
+- **Status:** FOLLOW UP
+
+### STORY 4: Wednesday NBA Slate — 11 Games
+- **Tier:** 2
+- **Category:** NBA schedule / Denver Nuggets / Philadelphia 76ers / Brooklyn Nets / Oklahoma City Thunder / New York Knicks / Boston Celtics
+- **Key facts:** 11 games Dec 2; Nuggets@76ers 7pm ET; Nets@Thunder; Knicks@Celtics 8pm NBC/Peacock; Thunder@Warriors 11pm NBC/Peacock; Grizzlies@Pistons Cup tune-up
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Myles Turner Out 6 Weeks — Right MCL Sprain
+- **Tier:** 2
+- **Category:** Milwaukee Bucks / Myles Turner / Kel'el Ware / injuries
+- **Key facts:** Turner right MCL sprain from Bucks-Thunder (Nov 29) game; out approx 6 weeks per Chris Haynes; Kel'el Ware (career-high 30/13 Nov 29) to start; Bucks 2-17
+- **Byline:** Marcus Cole
+- **Status:** NEW

@@ -1,10 +1,31 @@
 # NBA Pipeline Status — Hoop Heroes
 
 ## Current Status
-**Last Run:** 2026-12-01
+**Last Run:** 2026-12-02
 **Steps Completed:** All pipeline steps (1-14); WordPress publish blocked by proxy policy; git push via git remote
 
 ## Pipeline Run Log
+
+### 2026-12-02 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 39 claims, HIGH: 92; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 8 tweets, 0 FB posts (known parsing issue), 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (23 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: Pacers 124, Cavaliers 107 — Siakam season-high 38 (17-23 FG); Haliburton returned (12/6ast in 15 min); Mitchell 27; Q4 31-16; 4th straight win (Jake Torres)
+2. T1 NEW: Bulls 123, Knicks 117 — 17-pt comeback; Smith/Buzelis 26 each; Hawkins 18; KAT franchise-record 20 straight double-doubles; Knicks 3rd straight loss (Marcus Cole)
+3. T1 FOLLOW UP: NBA Cup QF preview — 76ers@Hawks 7pm, Spurs@Mavs 9:30pm Dec 4; Celtics@Pistons 7:30pm, Grizzlies@Blazers 10pm Dec 5; Final Dec 11 Indianapolis (Damon Pierce)
+4. T2 NEW: Wednesday Dec 2 slate — 11 games; Nuggets@76ers 7pm; Knicks@Celtics, Thunder@Warriors on NBC/Peacock (Jake Torres)
+5. T2 NEW: Myles Turner right MCL sprain out 6 weeks; Kel'el Ware to start for Bucks (Marcus Cole)
+
+---
 
 ### 2026-12-01 ✅ (Automated)
 - Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
