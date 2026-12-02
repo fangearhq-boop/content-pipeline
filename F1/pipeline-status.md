@@ -1,5 +1,32 @@
 # F1 Fanrecap — Pipeline Status
 
+## Last Run: 2026-12-02
+
+**Status:** COMPLETE (with known proxy limitations)
+
+---
+
+### 2026-12-02 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 18 claims, HIGH: 38; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 9 tweets, 0 FB posts (known parsing), 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (24 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: Vesti replaces Russell in Abu Dhabi FP1 — 4th W17 FP1 outing; FIA young driver mandate (Ryan Calloway)
+2. T1 FOLLOW UP: P3 championship math — Russell 282, Hamilton 275, Norris 274; 26 pts available; full scenario breakdown (Marcus Cole)
+3. T1 NEW: Hamilton "can't wait for season to end" — Ferrari confirms 2027 return (Vasseur: "Yes"); Pirelli post-season test duty (Elena Voss)
+4. T2 NEW: Alonso skips Abu Dhabi media day for personal reasons — 2nd media day miss; contract expires end of 2026 (Ryan Calloway)
+5. T2 NEW: What's at stake in Abu Dhabi — McLaren = Red Bull = 456 constructors P3; Racing Bulls vs Alpine P5; Haas vs Audi P7 (Marcus Cole)
+
+---
+
 ## Last Run: 2026-12-01
 
 **Status:** COMPLETE (with known proxy limitations)

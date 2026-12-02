@@ -2,6 +2,43 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-02
+
+### STORY 1: Vesti/Russell FP1 Swap
+- **Tier:** 1
+- **Category:** Fred Vesti / George Russell / Mercedes / Abu Dhabi FP1 / young driver programme
+- **Key facts:** Vesti replaces Russell in Abu Dhabi FP1 (W17); 4th FP1 outing for Vesti in 2026; FIA mandate requires teams to run young drivers in 2 FP1 sessions per season; Russell confirmed for FP2 onwards; Vesti is Mercedes junior
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: P3 Championship Math
+- **Tier:** 1
+- **Category:** George Russell / Lewis Hamilton / Lando Norris / drivers championship / P3
+- **Key facts:** Russell 282 pts (P3); Hamilton 275 pts (P4); Norris 274 pts (P5); 26 points available (25 for win + 1 fastest lap); Russell needs P2 or better to be mathematically safe; Hamilton/Norris need a win + fastest lap and Russell to finish P3 or lower
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Hamilton / Ferrari 2027
+- **Tier:** 1
+- **Category:** Lewis Hamilton / Ferrari / 2027 contract / exhaustion
+- **Key facts:** Hamilton "can't wait for it to end"; Ferrari TP Fred Vasseur confirmed Hamilton returns in 2027; Hamilton 275 pts (P4); post-race Pirelli tyre testing at Yas Marina after Abu Dhabi race; Hamilton suggests personnel changes needed to optimise teamwork
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: Alonso Absence
+- **Tier:** 2
+- **Category:** Fernando Alonso / Aston Martin / Abu Dhabi media day / contract expiry
+- **Key facts:** Alonso skips Abu Dhabi Thursday media day for "personal reasons"; 2nd consecutive media day miss in 2026 (also missed Japan in March); Japan absence tied to birth of first child with Melissa Jimenez; expected back Friday for FP1; Aston Martin contract expires end of 2026; retirement possibility noted by commentators
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: What's at Stake
+- **Tier:** 2
+- **Category:** Abu Dhabi GP / constructors championship / McLaren / Red Bull / Racing Bulls / Alpine / Haas / Audi
+- **Key facts:** McLaren = Red Bull = 456 constructors pts (P3 TBD); Racing Bulls 114 pts vs Alpine 69 pts (P5); Haas vs Audi battle for P7; race Dec 6 13:00 GMT at Yas Marina; Antonelli champion, Mercedes constructors champion
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
 ## 2026-12-01
 
 ### STORY 1: Abu Dhabi GP Race Week — Season Finale Dec. 4-6 at Yas Marina

@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-02",
+  "compiled_at": "2026-12-02T11:28:03.036270+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Mercedes Swaps Russell for Fred Vesti in Abu Dhabi FP1",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Fred Vesti is in the Mercedes for Abu Dhabi FP1 this Friday.\n\nHis fourth FP1 outing in the W17 this season — completing Mercedes' mandatory rookie requirement.\n\nRussell returns for FP2 and beyond. 🏎️ #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AbuDhabiGP"
+          ],
+          "char_count": 211
+        },
+        {
+          "label": "Post 1-2",
+          "text": "George Russell misses FP1 on Friday while Vesti drives for Mercedes.\n\nThat's a lot of setup time he won't get — and he's fighting for P3 in the championship by just 8 points over Norris.\n\nThe stakes are real. #AbuDhabiGP #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AbuDhabiGP",
+            "#F1"
+          ],
+          "char_count": 224
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-vesti-russell-mercedes-abu-dhabi-fp1.html",
+        "headline": "Mercedes Swaps Russell for Vesti in Abu Dhabi FP1 to Complete Rookie Mandate",
+        "word_count": 574
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [
+            "VESTI IN FOR RUSSELL — ABU DHABI FP1"
+          ],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [
+            "None (article hero)"
+          ],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "P3 Drivers Championship Math — Russell, Hamilton, Norris Final Scenarios",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "The P3 drivers' championship math heading into Abu Dhabi:\n\nGeorge Russell: 282 pts\nLewis Hamilton: 275 pts\nLando Norris: 274 pts\n\n8 points separate first and last. 26 available Sunday. ANYTHING can happen. #AbuDhabiGP #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AbuDhabiGP",
+            "#F1"
+          ],
+          "char_count": 221
+        },
+        {
+          "label": "Post 2-2",
+          "text": "For Norris to overtake Russell for P3 in the championship, he needs to:\n\n✅ Win the race\n✅ Grab fastest lap\n❌ Hope Russell finishes outside the top 2\n\nOne shot. No room for error. #AbuDhabiGP #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AbuDhabiGP",
+            "#F1"
+          ],
+          "char_count": 194
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-p3-championship-permutations-russell-hamilton-norris.html",
+        "headline": "F1 Abu Dhabi GP: P3 Championship Permutations — What Russell, Hamilton and Norris Need Sunday",
+        "word_count": 561
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [
+            "RUSSELL 282 | HAMILTON 275 | NORRIS 274 — ABU DHABI DECIDER"
+          ],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [
+            "None (article hero)"
+          ],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Hamilton \"Can't Wait for Season to End\" — Ferrari Confirms 2027 Return",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Lewis Hamilton on 2026: \"I just can't wait for it to end at this point.\"\n\nA season that promised so much has taken its toll.\n\nHe'll be back at Ferrari in 2027 though — Vasseur confirmed it. 🔴 #AbuDhabiGP #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AbuDhabiGP",
+            "#F1"
+          ],
+          "char_count": 207
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Hamilton's Abu Dhabi weekend doesn't end with the race.\n\nFerrari has also assigned him post-season Pirelli tyre testing at Yas Marina — extra laps to help develop next year's compounds.\n\nEven in exhaustion, he delivers. 🙏 #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 225
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-hamilton-exhausted-ferrari-confirms-2027.html",
+        "headline": "Hamilton \"Can't Wait for Season to End\" — Ferrari Confirms He'll Return in 2027",
+        "word_count": 616
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [
+            "HAMILTON: 'I JUST CAN'T WAIT FOR IT TO END' — BACK AT FERRARI IN 2027"
+          ],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [
+            "None (article hero)"
+          ],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Alonso Skips Abu Dhabi Opening Day — \"Personal Reasons\" Again",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Fernando Alonso is skipping Abu Dhabi's opening media day for \"personal reasons.\"\n\nIt's his second consecutive media day absence — he also missed Japan in March (his son was born).\n\nHe'll be back Friday. 👶 #AbuDhabiGP #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AbuDhabiGP",
+            "#F1"
+          ],
+          "char_count": 221
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-alonso-skips-abu-dhabi-media-day.html",
+        "headline": "Alonso Skips Abu Dhabi Opening Day for \"Personal Reasons\" — Second Consecutive Media Day Miss",
+        "word_count": 495
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [
+            "ALONSO SKIPS THURSDAY — 'PERSONAL REASONS'"
+          ],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "What Else is at Stake in Abu Dhabi — Midfield, Constructors P3, Ferrari P2",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5-1",
+          "text": "Abu Dhabi isn't just about P3 in the drivers' standings.\n\nMcLaren and Red Bull are TIED on 456 constructors' pts for P3.\n\nRacing Bulls vs Alpine for P5. Haas vs Audi for P7.\n\nThis whole field is fighting. #AbuDhabiGP #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AbuDhabiGP",
+            "#F1"
+          ],
+          "char_count": 220
+        },
+        {
+          "label": "Post 5-2",
+          "text": "Full standings still to be settled in Abu Dhabi Sunday:\n\n🏎️ P3 Drivers: Russell (282) vs Hamilton (275) vs Norris (274)\n🏗️ P3 Constructors: McLaren = Red Bull (456 pts EACH)\n📊 P5 Constructors: Racing Bulls vs Alpine\n\nSeason finale. #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 235
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-what-is-at-stake-abu-dhabi-finale.html",
+        "headline": "Beyond the Titles: Everything Still at Stake at the 2026 Abu Dhabi Grand Prix",
+        "word_count": 562
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [
+            "MCLAREN vs RED BULL — 456 PTS EACH — WINNER TAKES P3 CONSTRUCTORS"
+          ],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [
+            "None (article hero)"
+          ],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 9,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 9
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
