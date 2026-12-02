@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 2, 2026
+
+| 2026-12-02 | Jannik Sinner ruled out of 2027 Australian Open — knee surgery in Finland; Tennis Australia CEO Andrew Abdo confirmed withdrawal; recovery estimate four to six months; targets spring clay-court return; AO field now wide open with Alcaraz defending, Zverev at No. 1, Djokovic chasing history. Sources: ESPN, Al Jazeera, TNT Sports, Tennis Watcher, Second Serve Aces | T1 | X, FB, Article | Elena Voss; FOLLOW-UP (2026-12-01 S5: AO preview with Sinner question → confirmed out) |
+| 2026-12-02 | Six Kings Slam field update — Sinner replaced by Learner Tien; Dec 27-30 Riyadh; full field: Alcaraz, Djokovic, Zverev, Fritz, de Minaur, Tien; $6 million for the winner; no ATP points. Sources: Tennis Now, Tennis Temple | T2 | X, FB, Article | Marcus Cole; FOLLOW-UP (2026-12-01 S3: Six Kings Slam preview → Tien replaces Sinner) |
+| 2026-12-02 | Carlos Alcaraz wins ATP Finals, completes all four Grand Slams + ATP Finals — beat Zverev 6-2, 7-6(9-7) in Turin Nov 22; first Spaniard to win ATP Finals since Corretja 1998; joins Federer, Djokovic, Agassi as only men to win all four Slams + ATP Finals; age 23. Sources: Al Jazeera, ATP Tour official, Wikipedia 2026 ATP Finals | T2 | X, FB, Article | Ryan Calloway; FOLLOW-UP (prior run Alcaraz mentions → dedicated career milestone feature) |
+| 2026-12-02 | 2026 ATP Awards Week nominees — Breakthrough: Rafael Jodar, Arthur Fery (Davis Cup heroes); Edberg Sportsmanship: Monfils and Wawrinka in their final season; Coach of the Year: 3 of 6 nominees are fathers coaching sons; Tournament awards: Shanghai (Masters 1000), Doha (500), Almaty (250). Sources: Tennisnerd.net, Tennis Majors, ATP Tour official | T2 | X, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-02 | Monfils and Wawrinka farewell — final matches at "One Last Backhand" Geneva exhibition Dec 19; Federer and Murray join for doubles; both nominated for Edberg Sportsmanship Award; Monfils 13 ATP titles, Wawrinka 3 Slams (AO 2014, RG 2015, USO 2016). Sources: TennisUpToDate, SF Chronicle, Gulf News, Outlook India | T2 | X, FB, Article | Marcus Cole; FOLLOW-UP (mention of retirement → dedicated farewell feature) |
+
+---
+
 ## December 1, 2026
 
 | 2026-12-01 | Emma Raducanu confirms return at 2027 United Cup in Sydney (Jan 2-6); six months out with leg injury since Queen's Club final loss to Vekic June 2026; ranking ~106, protected ranking 38; GB Group D vs France and Australia at Ken Rosewall Arena; Arthur Fery also confirmed. Sources: Tennis Majors, Sky Sports, LTA official | T2 | X, FB, Article | Ryan Calloway; NEW STORY |

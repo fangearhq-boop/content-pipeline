@@ -1,6 +1,36 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-01
+## Current Run: 2026-12-02
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Sinner AO withdrawal (knee surgery Finland, CEO confirmed) — HIGH; Six Kings Slam Tien replaces Sinner — HIGH (Tennis Gazette named Medvedev, used Tennis Now/Temple); Alcaraz ATP Finals win + all Slams career milestone — HIGH; 2026 ATP Awards nominees (Jodar/Fery Breakthrough, Monfils/Wawrinka Edberg) — HIGH; Monfils/Wawrinka Geneva farewell Dec 19 — HIGH |
+| Story History Check | COMPLETE | S1 FOLLOW-UP (2026-12-01 S5: AO preview Sinner question → confirmed out); S2 FOLLOW-UP (2026-12-01 S3: Six Kings Slam preview → Tien replaces Sinner); S3 FOLLOW-UP (prior Alcaraz mentions → dedicated career milestone); S4 NEW STORY (ATP Awards nominees); S5 FOLLOW-UP (retirement mentions → dedicated farewell feature) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 4 T2); bylines: Elena Voss [S1, S4], Marcus Cole [S2, S5], Ryan Calloway [S3] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; all key claims verified multi-source |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, ET posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 6 posts across 5 stories (S1 has 2); all ≤280 chars; correct #### Text Post — HH:MM ET format |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 imagn concepts across 5 stories; player-name-only search terms |
+| Articles (5) | COMPLETE | article-01 Sinner AO withdrawal (Elena Voss T1 ~550w); article-02 Six Kings Slam Tien (Marcus Cole T2 ~530w); article-03 Alcaraz career milestone (Ryan Calloway T2 ~540w); article-04 ATP Awards nominees (Elena Voss T2 ~560w); article-05 Monfils/Wawrinka farewell (Marcus Cole T2 ~530w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 33 claims, 78% HIGH; tweet char fix applied (S1 post 1 was 321 chars → shortened to 255) |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 6 X posts, 5 FB posts, 5 articles, 10 images; posting window warnings (pre-existing format mismatch) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, imagn source, correct YAML frontmatter |
+| Review Dashboard | COMPLETE | review-dashboard.html — 26 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | tfr-postplanner-2026-12-02.xlsx — 6 posts; tfr-postplanner-tobi-2026-12-02.xlsx — 6 TOBI posts |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 2 section prepended to Tennis/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 4 Tier 2)
+- **Posts:** 6 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Elena Voss [S1, S4], Marcus Cole [S2, S5], Ryan Calloway [S3])
+- **Key stories:** Sinner out of 2027 AO (knee surgery, 4-6 months); Six Kings Slam field updated (Tien in for Sinner); Alcaraz completes all Slams + ATP Finals (joins Federer/Djokovic/Agassi at age 23); 2026 ATP Awards nominees; Monfils/Wawrinka Geneva farewell Dec 19 with Federer/Murray
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known)
+
+---
+
+## Previous Run: 2026-12-01
 
 | Step | Status | Notes |
 |------|--------|-------|
