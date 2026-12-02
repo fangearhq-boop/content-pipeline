@@ -179,7 +179,7 @@ What facts does this entry assert? Typically:
 - Involving specific people, teams, or organizations
 - With specific stats, scores, or outcomes
 
-<!-- d462 --> **Pending a physical (d462):** for a deal reported as agreed but pending a physical, do not hold, flag or correct wording that puts the player on the team (for example "[Player] is a [team member]" or "[Player] joins the [team]"), in any format. Do flag a long-form piece (article, Facebook long-form post, long post or recap) that omits a known pending physical, and add "pending a physical" to its body. Once the physical is passed or the club announces the deal, the qualifier is not required.
+<!-- d462 --> **Pending a physical (d462):** for a deal reported as agreed but pending a physical, do not hold, flag or correct wording that puts the player on the team (for example "[Player] is a [team member]" or "[Player] joins the [team]"), in any format. Long-form means an article, an X Article, a Facebook long-form post, or a multi-paragraph post or recap longer than 280 characters; a post of 280 characters or fewer is short-form, even in a recap slot. Read each long-form body itself for this check, not only the extracted claims in the log. Do flag a long-form piece that omits a known pending physical, and add "pending a physical" to its body. The qualifier is required until the physical is reported passed or the club announces the deal as final; a club announcement that still says the physical is pending does not count.
 
 ### Step 2: Search for verification
 

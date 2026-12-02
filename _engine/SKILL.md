@@ -226,7 +226,7 @@ each count as characters. If Step 10 reports any over 280, fix them before gener
 - Blank line before hashtags (X/Twitter — hashtags on their own line)
 - See the niche's `brand-voice.md` for examples
 
-<!-- d462 --> **Pending a physical (d462):** a short X text post may put the player on the team for an agreed deal that is pending a physical (for example "[Player] is a [team member]" or "[Player] joins the [team]"). The qualifier is optional on short posts: do not require it, and do not flag or rewrite a short post for leaving it out. Long-form content states the physical (see the Facebook long-form and Articles formats).
+<!-- d462 --> **Pending a physical (d462):** a short X text post may put the player on the team for an agreed deal that is pending a physical (for example "[Player] is a [team member]" or "[Player] joins the [team]"). The qualifier is optional on short posts: do not require it, and do not flag or rewrite a short post for leaving it out. Long-form content states the physical (see the Facebook long-form and Articles formats). A post of 280 characters or fewer counts as short-form here, even in a recap slot.
 
 ## Step 7: Facebook Posts
 
@@ -242,7 +242,7 @@ Each story gets:
 
 **SPACING (hard requirement)**: Facebook long-form posts must have a blank line between every paragraph. Short paragraphs (1-3 sentences) with breathing room perform far better than dense blocks. See the niche's `brand-voice.md` for examples.
 
-<!-- d462 --> **Pending a physical (d462):** when a signing, trade or agreement is reported as agreed but pending a physical, the body must say so (for example "agreed to a two-year deal, pending a physical"). Once the physical is passed or the club announces the deal, drop the qualifier.
+<!-- d462 --> **Pending a physical (d462):** when a signing, trade or agreement is reported as agreed but pending a physical, the body must say so (for example "agreed to a two-year deal, pending a physical"). Drop the qualifier only once the physical is reported passed or the club announces the deal as final; a club announcement that still says the physical is pending does not count.
 
 The niche's brand voice guide defines the specific tone, emoji policy, and engagement tactics.
 
@@ -324,7 +324,7 @@ Articles should be written in the niche's editorial voice (see `brand-voice.md`)
 
 Article length is defined in the niche config (typically 400-800 or 500-1000 words).
 
-<!-- d462 --> **Pending a physical (d462):** when a signing, trade or agreement is reported as agreed but pending a physical, the body must say so (for example "agreed to a two-year deal, pending a physical"). Once the physical is passed or the club announces the deal, drop the qualifier.
+<!-- d462 --> **Pending a physical (d462):** when a signing, trade or agreement is reported as agreed but pending a physical, the body must say so (for example "agreed to a two-year deal, pending a physical"). Drop the qualifier only once the physical is reported passed or the club announces the deal as final; a club announcement that still says the physical is pending does not count.
 
 ## Step 10: Fact-Check & Consistency Verification
 
@@ -362,7 +362,7 @@ Universal priorities that apply to ALL niches:
 - **HIGH (Priority 1):** Superlative/historical claims ("first to...", "only player to...",
   "franchise record...", "ties the record for..."). Verify against the actual record book or a
   second source — AI summaries commonly inflate or distort these.
-- <!-- d462 --> **Pending a physical (d462):** for a deal reported as agreed but pending a physical, do not hold, flag or correct wording that puts the player on the team (for example "[Player] is a [team member]" or "[Player] joins the [team]"), in any format. Do flag a long-form piece (article, Facebook long-form post, long post or recap) that omits a known pending physical, and add "pending a physical" to its body. Once the physical is passed or the club announces the deal, the qualifier is not required.
+- <!-- d462 --> **Pending a physical (d462):** for a deal reported as agreed but pending a physical, do not hold, flag or correct wording that puts the player on the team (for example "[Player] is a [team member]" or "[Player] joins the [team]"), in any format. Long-form means an article, an X Article, a Facebook long-form post, or a multi-paragraph post or recap longer than 280 characters; a post of 280 characters or fewer is short-form, even in a recap slot. Read each long-form body itself for this check, not only the extracted claims in the log. Do flag a long-form piece that omits a known pending physical, and add "pending a physical" to its body. The qualifier is required until the physical is reported passed or the club announces the deal as final; a club announcement that still says the physical is pending does not count.
 - Everything else is niche-specific (sports stats, event prices, study findings, etc.)
 
 ### 10c: WebFetch / AI Summary Verification (MANDATORY)

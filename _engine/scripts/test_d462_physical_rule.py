@@ -27,8 +27,9 @@ MARKER = "<!-- d462 -->"
 LONG_RULE = (
     "**Pending a physical (d462):** when a signing, trade or agreement is reported "
     "as agreed but pending a physical, the body must say so (for example \"agreed to "
-    "a two-year deal, pending a physical\"). Once the physical is passed or the club "
-    "announces the deal, drop the qualifier."
+    "a two-year deal, pending a physical\"). Drop the qualifier only once the physical "
+    "is reported passed or the club announces the deal as final; a club announcement "
+    "that still says the physical is pending does not count."
 )
 
 SHORT_RULE = (
@@ -37,17 +38,22 @@ SHORT_RULE = (
     "[team member]\" or \"[Player] joins the [team]\"). The qualifier is optional on "
     "short posts: do not require it, and do not flag or rewrite a short post for "
     "leaving it out. Long-form content states the physical (see the Facebook "
-    "long-form and Articles formats)."
+    "long-form and Articles formats). A post of 280 characters or fewer counts as "
+    "short-form here, even in a recap slot."
 )
 
 FACTCHECK_RULE = (
     "**Pending a physical (d462):** for a deal reported as agreed but pending a "
     "physical, do not hold, flag or correct wording that puts the player on the team "
     "(for example \"[Player] is a [team member]\" or \"[Player] joins the [team]\"), "
-    "in any format. Do flag a long-form piece (article, Facebook long-form post, long "
-    "post or recap) that omits a known pending physical, and add \"pending a "
-    "physical\" to its body. Once the physical is passed or the club announces the "
-    "deal, the qualifier is not required."
+    "in any format. Long-form means an article, an X Article, a Facebook long-form "
+    "post, or a multi-paragraph post or recap longer than 280 characters; a post of "
+    "280 characters or fewer is short-form, even in a recap slot. Read each long-form "
+    "body itself for this check, not only the extracted claims in the log. Do flag a "
+    "long-form piece that omits a known pending physical, and add \"pending a "
+    "physical\" to its body. The qualifier is required until the physical is reported "
+    "passed or the club announces the deal as final; a club announcement that still "
+    "says the physical is pending does not count."
 )
 
 
@@ -122,6 +128,62 @@ def test_cubs_brand_voice_examples():
     assert "The qualifier is optional on X" in section
     assert ('"Trevor Rogers agreed to a five-year, $120 million deal with the Cubs, '
             'pending a physical."') in section
+    # Operative instructions, not only the examples (D462-05 lock).
+    assert ("- X posts may say a player is a Cub once the deal is agreed, even while it "
+            "is pending a physical:") in section
+    assert ("- Long-form copy (articles, X Articles, Facebook long-form posts, and "
+            "multi-paragraph posts or recaps longer than 280 characters) says the physical "
+            "is pending in the body:") in section
+    assert ("- A recap tweet of 280 characters or fewer is an X post: the qualifier stays "
+            "optional there.") in section
+    assert ("A Cubs announcement that still says the physical is pending does not "
+            "count.") in section
+
+
+def _d462_block_lines(text):
+    """Lines inside a d462 block (from a marker line to the next blank line)."""
+    out, in_block = [], False
+    for line in text.splitlines():
+        if not line.strip():
+            in_block = False
+            continue
+        if MARKER in line:
+            in_block = True
+        if in_block:
+            out.append(line)
+    return out
+
+
+RULE_FILES = [ARTICLES, FACEBOOK, X_POSTS, ENGINE_SKILL, FACT_CHECK, BRAND_VOICE]
+
+
+# Class D462-01 (round 1): a club announcement that still says the physical is
+# pending is not clearance, at every place the qualifier may be dropped.
+@pytest.mark.parametrize("path", RULE_FILES, ids=[p.relative_to(ROOT).as_posix() for p in RULE_FILES])
+def test_conditional_announcement_is_not_clearance(path):
+    lines = _d462_block_lines(_read(path))
+    assert lines, path.name
+    for line in lines:
+        assert "or the club announces the deal," not in line, line
+        assert "or the Cubs announce the deal, drop" not in line, line
+        if "announce" in line:
+            assert "still says the physical is pending does not count" in line, line
+
+
+# Class D462-02 + C-01 (round 1): the fact check reads each long-form body, and
+# long-form is defined by format; 280 characters or fewer is short-form, even a recap.
+def test_fact_check_reads_long_form_bodies():
+    for line in _marked_lines(_read(FACT_CHECK), FACTCHECK_RULE) + _marked_lines(
+            _read(ENGINE_SKILL), FACTCHECK_RULE):
+        assert "Read each long-form body itself for this check" in line
+        assert "not only the extracted claims in the log" in line
+
+
+@pytest.mark.parametrize("path", RULE_FILES, ids=[p.relative_to(ROOT).as_posix() for p in RULE_FILES])
+def test_recap_is_long_form_only_above_280_chars(path):
+    for line in _d462_block_lines(_read(path)):
+        if "recap" in line:
+            assert "280 characters" in line, line
 
 
 # G6: class sweep. No physical guidance outside a d462 block in the prompt files.

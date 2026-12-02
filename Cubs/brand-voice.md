@@ -120,8 +120,9 @@ What's your prediction for Horton's 2026 season?
 
 <!-- d462 -->
 - X posts may say a player is a Cub once the deal is agreed, even while it is pending a physical: "Trevor Rogers is a Cub." or "Trevor Rogers joins the Cubs." The qualifier is optional on X: do not flag or rewrite a post for leaving it out.
-- Long-form copy (articles, X Articles, long posts and recaps) says the physical is pending in the body: "Trevor Rogers agreed to a five-year, $120 million deal with the Cubs, pending a physical."
-- Once he passes the physical or the Cubs announce the deal, drop the qualifier.
+- Long-form copy (articles, X Articles, Facebook long-form posts, and multi-paragraph posts or recaps longer than 280 characters) says the physical is pending in the body: "Trevor Rogers agreed to a five-year, $120 million deal with the Cubs, pending a physical."
+- A recap tweet of 280 characters or fewer is an X post: the qualifier stays optional there.
+- Keep the qualifier until he is reported to have passed the physical or the Cubs announce the deal as final. A Cubs announcement that still says the physical is pending does not count.
 
 ## Hashtag Rules
 
