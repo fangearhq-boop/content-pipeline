@@ -384,3 +384,112 @@ def exclude_hosts_from_config(config):
             if h:
                 hosts.add(h)
     return hosts
+
+
+# ---------------------------------------------------------------------------
+# Fanrecap is discovery only (Steve, d465, 2026-12-01): "Facts engine: yes,
+# Fanrecap is discovery only - every fact confirmed by another source."
+# A Fanrecap article can find a story. It never confirms a fact. This does
+# not change source listing above (a Fanrecap link may still be shown).
+# ---------------------------------------------------------------------------
+
+_FANRECAP_DOMAINS = ('fanrecap.com', 'fanbeat.win')
+# The word, not our X handle (@CubsFanRecap) and not inside another word.
+_FANRECAP_WORD_RE = re.compile(r'(?i)(?<![\w@])fan\s?recap(?:\.com)?(?!\w)')
+_HOSTLIKE_RE = re.compile(r'(?i)\b(?:https?://)?(?:[a-z0-9-]+\.)+[a-z]{2,}(?:/\S*)?')
+# Source parts that name nobody. They do not confirm next to Fanrecap.
+_UNNAMED_RE = re.compile(
+    r'(?i)\b(?:same|above|multiple|various|several|other|consistent|story history|'
+    r'search(?:es)?|snippets?|outlets|reports|sources|coverage|web)\b')
+_SOURCE_HEADER_RE = re.compile(r'(?i)source|verification|evidence')
+_VERIFIED_RE = re.compile(r'✅|\bPASS(?:ED)?\b|\bVERIFIED\b|\bCONFIRMED\b')
+_NOT_VERIFIED_RE = re.compile(r'❌|⚠️|⚠|\bFAIL(?:ED)?\b|\bUNVERIFIED\b|\bFLAGGED\b|\bUNVERIFIABLE\b')
+_PART_SPLIT_RE = re.compile(r'\s*(?:,|;|\+|\band\b|&|/(?!/))\s*')
+
+
+def is_fanrecap(text):
+    """True for a Fanrecap host (any subdomain, any scheme) or the word Fanrecap."""
+    text = str(text or '')
+    for match in _HOSTLIKE_RE.finditer(text):
+        raw = match.group(0)
+        host = host_of(raw if '://' in raw else 'https://' + raw)
+        if any(_host_matches(host, d) for d in _FANRECAP_DOMAINS):
+            return True
+    return bool(_FANRECAP_WORD_RE.search(_HOSTLIKE_RE.sub(' ', text)))
+
+
+def _independent_part(part):
+    """A named source that is not Fanrecap: a non-Fanrecap URL or an outlet name."""
+    part = _strip_md(part).strip(' .()[]')
+    if not part or is_fanrecap(part):
+        return False
+    if _HOSTLIKE_RE.search(part):
+        return True
+    if _UNNAMED_RE.search(part):
+        return False
+    return bool(re.search(r'[A-Z]', part))
+
+
+def _cells(line):
+    return [c.strip() for c in line.strip().strip('|').split('|')]
+
+
+def fanrecap_only_rows(text):
+    """Claims marked verified whose named sources are only Fanrecap.
+
+    Reads every markdown table that has a Source / Verification / Evidence
+    column. Default-deny: a part that names nobody ("multiple outlets",
+    "same sources above") does not count when Fanrecap is in the row.
+    Returns the Claim cell (or the first cell) of each flagged row, in order.
+    """
+    flagged = []
+    source_col = None
+    claim_col = 0
+    for line in str(text or '').splitlines():
+        if not line.lstrip().startswith('|'):
+            source_col = None
+            continue
+        cells = _cells(line)
+        if all(re.fullmatch(r':?-{2,}:?', c) for c in cells if c):
+            continue
+        if source_col is None:
+            source_col = next((i for i, c in enumerate(cells) if _SOURCE_HEADER_RE.search(c)), -1)
+            claim_col = next((i for i, c in enumerate(cells) if c.strip().lower() == 'claim'), 0)
+            continue
+        if source_col < 0 or source_col >= len(cells):
+            continue
+        rest = ' '.join(c for i, c in enumerate(cells) if i != source_col)
+        if not _VERIFIED_RE.search(rest) or _NOT_VERIFIED_RE.search(rest):
+            continue
+        source = cells[source_col]
+        if not is_fanrecap(source):
+            continue
+        parts = [p for p in _PART_SPLIT_RE.split(source) if p.strip()]
+        if not any(_independent_part(p) for p in parts):
+            flagged.append(cells[claim_col] if claim_col < len(cells) else cells[0])
+    return flagged
+
+
+def check_fanrecap_log(path, out=print):
+    """CLI body. 0 when no row is flagged, 2 when one is or the file is missing."""
+    try:
+        with open(path, encoding='utf-8') as fh:
+            text = fh.read()
+    except OSError as exc:
+        out(f'FANRECAP CHECK: could not read {path} ({exc}). Do not mark the fact-check PASS.')
+        return 2
+    flagged = fanrecap_only_rows(text)
+    for claim in flagged:
+        out(f'FANRECAP ONLY (d465, discovery only): "{claim}" needs a source other than Fanrecap. '
+            'Do not mark it PASS.')
+    if not flagged:
+        out('FANRECAP CHECK: every verified claim has a source other than Fanrecap.')
+    return 2 if flagged else 0
+
+
+if __name__ == '__main__':
+    import sys
+    if len(sys.argv) == 3 and sys.argv[1] == '--check-fanrecap':
+        sys.exit(check_fanrecap_log(sys.argv[2]))
+    print('usage: story_sources.py --check-fanrecap <06-fact-check-log.md>')
+    sys.exit(2)

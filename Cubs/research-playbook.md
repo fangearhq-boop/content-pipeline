@@ -205,3 +205,7 @@ Every post must be verified before publishing. Priority order:
 | Brewers | Nashville Sounds | Division threat. Always check standings gap. |
 | Reds | Louisville Bats | Competitive rebuilds create storylines. |
 | Pirates | Indianapolis Indians | Prospect-heavy; watch for callups that affect Cubs. |
+
+## Fanrecap Is Discovery Only (d465, 2026-12-01)
+
+Fanrecap Cubs stories are a good way to find what is happening, but they never confirm a fact by themselves. Every Cubs fact (signings, trades, injuries, stats, scores, standings, quotes) needs a source other than Fanrecap: MLB Stats API or MLB.com, the Cubs, ESPN, The Athletic, MLB Trade Rumors, or a named beat reporter. If Fanrecap is the only place a claim appears, leave it out of the copy or mark it UNVERIFIED. Run `story_sources.py --check-fanrecap` on the fact-check log before marking it PASS (see `_engine/skills/fact-check/SKILL.md`).
