@@ -116,6 +116,13 @@ What's your prediction for Horton's 2026 season?
 | Offseason rumors | ●●●○○ | ●●●●○ | ●●●○○ | ●●○○○ |
 | Wrigley/fan culture | ●○○○○ | ●●●○○ | ●●●●● | ●○○○○ |
 
+## Signings Pending a Physical (d462)
+
+<!-- d462 -->
+- X posts may say a player is a Cub once the deal is agreed, even while it is pending a physical: "Trevor Rogers is a Cub." or "Trevor Rogers joins the Cubs." The qualifier is optional on X: do not flag or rewrite a post for leaving it out.
+- Long-form copy (articles, X Articles, long posts and recaps) says the physical is pending in the body: "Trevor Rogers agreed to a five-year, $120 million deal with the Cubs, pending a physical."
+- Once he passes the physical or the Cubs announce the deal, drop the qualifier.
+
 ## Hashtag Rules
 
 - **Exactly 3 hashtags per tweet** (hard requirement)

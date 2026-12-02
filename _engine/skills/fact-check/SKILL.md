@@ -179,6 +179,8 @@ What facts does this entry assert? Typically:
 - Involving specific people, teams, or organizations
 - With specific stats, scores, or outcomes
 
+<!-- d462 --> **Pending a physical (d462):** for a deal reported as agreed but pending a physical, do not hold, flag or correct wording that puts the player on the team (for example "[Player] is a [team member]" or "[Player] joins the [team]"), in any format. Do flag a long-form piece (article, Facebook long-form post, long post or recap) that omits a known pending physical, and add "pending a physical" to its body. Once the physical is passed or the club announces the deal, the qualifier is not required.
+
 ### Step 2: Search for verification
 
 Use web search with targeted queries:

@@ -33,6 +33,8 @@ Repeat this block for each story (1 through N). Each story gets a long-form post
 
 **Spacing rules:** Use blank lines between every paragraph. Facebook posts are read on mobile — short paragraphs with breathing room between them. No hashtags, no emojis in long-form.
 
+<!-- d462 --> **Pending a physical (d462):** when a signing, trade or agreement is reported as agreed but pending a physical, the body must say so (for example "agreed to a two-year deal, pending a physical"). Once the physical is passed or the club announces the deal, drop the qualifier.
+
 #### Image Caption — {POSTING_WINDOW}
 
 ```
