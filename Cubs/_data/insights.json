@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T08:30:00.311163+00:00",
+  "generated_at": "2026-12-02T08:30:00.308319+00:00",
   "account": "cubs",
   "window_days": 21,
   "tweet_count": 58,
   "measured_tweet_count": 58,
-  "measured_median_impressions": 3015.5,
-  "measured_mean_impressions": 5225.83,
-  "median_impressions": 3015.5,
-  "mean_impressions": 5225.83,
+  "measured_median_impressions": 2648.0,
+  "measured_mean_impressions": 5108.74,
+  "median_impressions": 2648.0,
+  "mean_impressions": 5108.74,
   "max_impressions": 25206,
   "significant_findings": [
     {
@@ -15,12 +15,12 @@
       "kind": "category_vs_rest",
       "winner": "recap_longform",
       "loser": "not_recap_longform",
-      "median_impressions_winner": 8897,
+      "median_impressions_winner": 8712,
       "median_impressions_loser": 1960,
       "n_winner": 21,
       "n_loser": 37,
       "p_value": 0.0,
-      "effect_size_cliffs_delta": 0.799,
+      "effect_size_cliffs_delta": 0.81,
       "effect_size_label": "large"
     },
     {
@@ -28,12 +28,12 @@
       "kind": "category_vs_rest",
       "winner": "260+",
       "loser": "not_260+",
-      "median_impressions_winner": 4773.0,
+      "median_impressions_winner": 4178.0,
       "median_impressions_loser": 951.5,
       "n_winner": 42,
       "n_loser": 16,
       "p_value": 0.0001,
-      "effect_size_cliffs_delta": 0.658,
+      "effect_size_cliffs_delta": 0.664,
       "effect_size_label": "large"
     },
     {
@@ -46,7 +46,7 @@
       "n_winner": 32,
       "n_loser": 26,
       "p_value": 0.0,
-      "effect_size_cliffs_delta": 0.644,
+      "effect_size_cliffs_delta": 0.649,
       "effect_size_label": "large"
     },
     {
@@ -54,12 +54,12 @@
       "kind": "time_window_vs_rest",
       "winner": "not_morning_06_12",
       "loser": "morning_06_12",
-      "median_impressions_winner": 3979,
+      "median_impressions_winner": 3518,
       "median_impressions_loser": 1096,
       "n_winner": 49,
       "n_loser": 9,
-      "p_value": 0.0073,
-      "effect_size_cliffs_delta": 0.569,
+      "p_value": 0.0056,
+      "effect_size_cliffs_delta": 0.587,
       "effect_size_label": "large"
     },
     {
@@ -67,12 +67,12 @@
       "kind": "category_vs_rest",
       "winner": "1",
       "loser": "not_1",
-      "median_impressions_winner": 3748.5,
+      "median_impressions_winner": 3443.0,
       "median_impressions_loser": 951.5,
       "n_winner": 50,
       "n_loser": 8,
-      "p_value": 0.0135,
-      "effect_size_cliffs_delta": 0.55,
+      "p_value": 0.0127,
+      "effect_size_cliffs_delta": 0.555,
       "effect_size_label": "large"
     },
     {
@@ -80,12 +80,12 @@
       "kind": "category_vs_rest",
       "winner": "not_allcaps_lead",
       "loser": "allcaps_lead",
-      "median_impressions_winner": 4060.5,
+      "median_impressions_winner": 3748.5,
       "median_impressions_loser": 1746.0,
       "n_winner": 50,
       "n_loser": 8,
-      "p_value": 0.0174,
-      "effect_size_cliffs_delta": 0.53,
+      "p_value": 0.0153,
+      "effect_size_cliffs_delta": 0.54,
       "effect_size_label": "large"
     },
     {
@@ -93,20 +93,33 @@
       "kind": "binary",
       "winner": "True",
       "loser": "False",
-      "median_impressions_winner": 4458.0,
+      "median_impressions_winner": 4178.0,
       "median_impressions_loser": 1555.0,
       "n_winner": 42,
       "n_loser": 16,
-      "p_value": 0.0047,
-      "effect_size_cliffs_delta": 0.485,
+      "p_value": 0.0036,
+      "effect_size_cliffs_delta": 0.5,
       "effect_size_label": "large"
+    },
+    {
+      "dimension": "has_stat",
+      "kind": "binary",
+      "winner": "True",
+      "loser": "False",
+      "median_impressions_winner": 7625,
+      "median_impressions_loser": 2272,
+      "n_winner": 25,
+      "n_loser": 33,
+      "p_value": 0.0029,
+      "effect_size_cliffs_delta": 0.462,
+      "effect_size_label": "medium"
     },
     {
       "dimension": "content_type=brief",
       "kind": "category_vs_rest",
       "winner": "not_brief",
       "loser": "brief",
-      "median_impressions_winner": 7316.0,
+      "median_impressions_winner": 7031.5,
       "median_impressions_loser": 2223.0,
       "n_winner": 28,
       "n_loser": 30,
@@ -119,7 +132,7 @@
       "kind": "category_vs_rest",
       "winner": "not_140-200",
       "loser": "140-200",
-      "median_impressions_winner": 3443.0,
+      "median_impressions_winner": 3015.5,
       "median_impressions_loser": 1335.5,
       "n_winner": 50,
       "n_loser": 8,
@@ -128,42 +141,16 @@
       "effect_size_label": "medium"
     },
     {
-      "dimension": "has_stat",
-      "kind": "binary",
-      "winner": "True",
-      "loser": "False",
-      "median_impressions_winner": 7316.0,
-      "median_impressions_loser": 2137.5,
-      "n_winner": 26,
-      "n_loser": 32,
-      "p_value": 0.0041,
-      "effect_size_cliffs_delta": 0.442,
-      "effect_size_label": "medium"
-    },
-    {
       "dimension": "posting_window=midday_12_18",
       "kind": "time_window_vs_rest",
       "winner": "not_midday_12_18",
       "loser": "midday_12_18",
-      "median_impressions_winner": 4702,
+      "median_impressions_winner": 4142,
       "median_impressions_loser": 1960,
       "n_winner": 41,
       "n_loser": 17,
-      "p_value": 0.0153,
-      "effect_size_cliffs_delta": 0.409,
-      "effect_size_label": "medium"
-    },
-    {
-      "dimension": "opening=statement",
-      "kind": "category_vs_rest",
-      "winner": "statement",
-      "loser": "not_statement",
-      "median_impressions_winner": 4259.5,
-      "median_impressions_loser": 2229.0,
-      "n_winner": 42,
-      "n_loser": 16,
-      "p_value": 0.0409,
-      "effect_size_cliffs_delta": 0.351,
+      "p_value": 0.0168,
+      "effect_size_cliffs_delta": 0.403,
       "effect_size_label": "medium"
     }
   ],
@@ -172,21 +159,21 @@
     "window_days": 90,
     "sample": "brief posts with a complete impressions snapshot",
     "signals": "reach (impressions, all measured briefs) and engagement rate (engagements / impressions, briefs with above-median reach only), each hour vs the rest of the day, Mann-Whitney + Cliff's delta, Holm-corrected across all hour x signal contrasts",
-    "brief_count": 315,
+    "brief_count": 309,
     "instruction": "When assigning posting_time, prefer recommended_hours and never use avoid_hours, but keep the day's usual shape: the same number of posts, spread across the day, at least 20 minutes apart, no more than 2 posts in any one hour, and within the caps of 5 posts 6AM-noon, 4 posts noon-6PM, 3 posts 6PM-midnight CT. Hours without a verdict are neutral. If recommended_hours is empty, keep the current schedule.",
     "hours": [
       {
         "hour_ct": 7,
-        "n": 53,
-        "median_impressions": 70,
+        "n": 52,
+        "median_impressions": 70.0,
         "engagement_n": 23,
         "median_engagement_rate": 0.0032,
         "reach_verdict": null,
-        "reach_p_value": 0.18146469580835456,
-        "reach_effect_size": -0.11644822123001584,
+        "reach_p_value": 0.20785478510605504,
+        "reach_effect_size": -0.11082011373840167,
         "engagement_verdict": null,
-        "engagement_p_value": 0.886104529390729,
-        "engagement_effect_size": -0.018454801376290273
+        "engagement_p_value": 0.8315786762254389,
+        "engagement_effect_size": -0.027375201288244767
       },
       {
         "hour_ct": 8,
@@ -195,11 +182,11 @@
         "engagement_n": 20,
         "median_engagement_rate": 0.0031,
         "reach_verdict": null,
-        "reach_p_value": 0.5108541460311675,
-        "reach_effect_size": 0.06826530612244898,
+        "reach_p_value": 0.4983447861432966,
+        "reach_effect_size": 0.07038581856100104,
         "engagement_verdict": null,
-        "engagement_p_value": 0.8503640021558712,
-        "engagement_effect_size": 0.025704225352112677
+        "engagement_p_value": 0.8995605894317087,
+        "engagement_effect_size": 0.017391304347826087
       },
       {
         "hour_ct": 9,
@@ -208,11 +195,11 @@
         "engagement_n": 16,
         "median_engagement_rate": 0.0072,
         "reach_verdict": null,
-        "reach_p_value": 0.004937100765181057,
-        "reach_effect_size": -0.25491573033707865,
+        "reach_p_value": 0.005390482881753922,
+        "reach_effect_size": -0.25279374201787996,
         "engagement_verdict": null,
-        "engagement_p_value": 0.8578422169484519,
-        "engagement_effect_size": 0.02696917808219178
+        "engagement_p_value": 0.8893612034414695,
+        "engagement_effect_size": 0.02112676056338028
       },
       {
         "hour_ct": 10,
@@ -221,8 +208,8 @@
         "engagement_n": 7,
         "median_engagement_rate": 0.0072,
         "reach_verdict": null,
-        "reach_p_value": 0.026339840598984532,
-        "reach_effect_size": -0.2729095074455899,
+        "reach_p_value": 0.027932466008215417,
+        "reach_effect_size": -0.2703216374269006,
         "engagement_verdict": null,
         "engagement_p_value": null,
         "engagement_effect_size": null
@@ -242,55 +229,55 @@
       },
       {
         "hour_ct": 12,
-        "n": 52,
-        "median_impressions": 90.5,
-        "engagement_n": 31,
-        "median_engagement_rate": 0.0047,
+        "n": 51,
+        "median_impressions": 89,
+        "engagement_n": 30,
+        "median_engagement_rate": 0.0053,
         "reach_verdict": null,
-        "reach_p_value": 0.561969098054605,
-        "reach_effect_size": 0.050965194501316174,
+        "reach_p_value": 0.6249445382356773,
+        "reach_effect_size": 0.043395652834777323,
         "engagement_verdict": null,
-        "engagement_p_value": 0.36549002453730606,
-        "engagement_effect_size": -0.10194533366165968
+        "engagement_p_value": 0.4415806554166859,
+        "engagement_effect_size": -0.08828125
       },
       {
         "hour_ct": 13,
-        "n": 11,
-        "median_impressions": 114,
+        "n": 10,
+        "median_impressions": 135.0,
         "engagement_n": 8,
         "median_engagement_rate": 0.0084,
         "reach_verdict": null,
-        "reach_p_value": 0.14219901936455548,
-        "reach_effect_size": 0.2607655502392344,
+        "reach_p_value": 0.0809564564308829,
+        "reach_effect_size": 0.3247491638795987,
         "engagement_verdict": null,
-        "engagement_p_value": 0.3967955849016316,
-        "engagement_effect_size": 0.1737012987012987
+        "engagement_p_value": 0.42472631352704937,
+        "engagement_effect_size": 0.16416666666666666
       },
       {
         "hour_ct": 14,
-        "n": 32,
-        "median_impressions": 111.5,
-        "engagement_n": 22,
-        "median_engagement_rate": 0.0077,
+        "n": 31,
+        "median_impressions": 109,
+        "engagement_n": 21,
+        "median_engagement_rate": 0.0073,
         "reach_verdict": null,
-        "reach_p_value": 0.026496734631030083,
-        "reach_effect_size": 0.2393992932862191,
+        "reach_p_value": 0.03342962407422867,
+        "reach_effect_size": 0.23300069621721978,
         "engagement_verdict": null,
-        "engagement_p_value": 0.7780996669041516,
-        "engagement_effect_size": 0.03668831168831169
+        "engagement_p_value": 0.9266504040944665,
+        "engagement_effect_size": -0.01251303441084463
       },
       {
         "hour_ct": 15,
-        "n": 25,
-        "median_impressions": 60,
-        "engagement_n": 10,
-        "median_engagement_rate": 0.0054,
+        "n": 24,
+        "median_impressions": 60.0,
+        "engagement_n": 9,
+        "median_engagement_rate": 0.0071,
         "reach_verdict": null,
-        "reach_p_value": 0.23264060552716925,
-        "reach_effect_size": -0.144,
+        "reach_p_value": 0.19931960911219626,
+        "reach_effect_size": -0.15789473684210525,
         "engagement_verdict": null,
-        "engagement_p_value": 0.5355159006493508,
-        "engagement_effect_size": -0.11447368421052631
+        "engagement_p_value": 0.7462245079669887,
+        "engagement_effect_size": -0.0633855331841909
       },
       {
         "hour_ct": 16,
@@ -307,16 +294,16 @@
       },
       {
         "hour_ct": 17,
-        "n": 20,
-        "median_impressions": 78.5,
-        "engagement_n": 10,
-        "median_engagement_rate": 0.0081,
+        "n": 19,
+        "median_impressions": 76,
+        "engagement_n": 9,
+        "median_engagement_rate": 0.0082,
         "reach_verdict": null,
-        "reach_p_value": 0.7588494042557656,
-        "reach_effect_size": -0.041186440677966105,
+        "reach_p_value": 0.7484150661395619,
+        "reach_effect_size": -0.0441016333938294,
         "engagement_verdict": null,
-        "engagement_p_value": 0.5886358498741644,
-        "engagement_effect_size": 0.1
+        "engagement_p_value": 0.3612029287021894,
+        "engagement_effect_size": 0.17747949291573453
       },
       {
         "hour_ct": 18,
@@ -334,9 +321,9 @@
       {
         "hour_ct": 20,
         "n": 5,
-        "median_impressions": 2003,
+        "median_impressions": 2066,
         "engagement_n": 5,
-        "median_engagement_rate": 0.005,
+        "median_engagement_rate": 0.0048,
         "reach_verdict": null,
         "reach_p_value": null,
         "reach_effect_size": null,
@@ -376,18 +363,18 @@
   "raw_buckets": {
     "by_hour_ct": {
       "21": {
-        "n": 5,
-        "mean": 2671.2,
-        "median": 2193,
+        "n": 6,
+        "mean": 3005.67,
+        "median": 2543.0,
         "top": {
-          "impressions": 7007,
+          "impressions": 7685,
           "text": "Missed today's Cubs news? Here's everything that matters \ud83d\udc47\n\n\ud83c\uddef\ud83c\uddf5 HIROMI ITOH\n\u25b8 The Cubs reportedly agreed to a deal with right-hander Hiromi Itoh, who was posted by Nippon-Ham; terms haven't been reported\n\u25b8 Itoh, 29, won the 2025 Sawamura Awa"
         }
       },
       "20": {
-        "n": 23,
-        "mean": 9102,
-        "median": 8712,
+        "n": 22,
+        "mean": 8981.68,
+        "median": 8539.5,
         "top": {
           "impressions": 25206,
           "text": "In case you missed Cubs news today:\n\n> \u2708\ufe0f The Padres reportedly hosted Seiya Suzuki for a visit Monday and could be the favorites to sign him\n   - Signing Suzuki could let San Diego move Fernando Tatis Jr. back to the infield full-time\n   -"
@@ -404,10 +391,10 @@
       },
       "18": {
         "n": 4,
-        "mean": 6065.25,
+        "mean": 6135.25,
         "median": 4837.0,
         "top": {
-          "impressions": 12406,
+          "impressions": 12686,
           "text": "Where the Cubs 2027 rotation stands \u2014 right now, post-Itoh:\n\nLOCKED IN\n\u25b8 Rogers (5yr/$120M \u2014 official)\n\u25b8 Itoh (agreed, pending physical)\n\u25b8 Javier Assad\n\nRETURNING MID-2027\n\u25b8 Steele \u00b7 Horton \u00b7 Ben Brown\n\nThat's SIX starters. All before the l"
         }
       },
@@ -476,10 +463,19 @@
       }
     },
     "by_weekday_ct": {
+      "Tue": {
+        "n": 7,
+        "mean": 2861.57,
+        "median": 2610,
+        "top": {
+          "impressions": 6438,
+          "text": "\ud83d\udc3b Your Cubs Fan Recap for Nov 24: all the news in one spot\n\n\ud83d\udd25 TREVOR ROGERS\n\u25b8 The Cubs reportedly agreed to a five-year, $120 million deal with the free agent lefty late Monday night\n\u25b8 The deal reportedly includes deferrals and is pending a"
+        }
+      },
       "Mon": {
         "n": 10,
-        "mean": 3268.7,
-        "median": 1716.0,
+        "mean": 3435.4,
+        "median": 2116.0,
         "top": {
           "impressions": 10721,
           "text": "\ud83d\udea8 The Cubs have reportedly had extensive talks with Freddy Peralta. Here's the full day \ud83d\udc47\n\n\u26be ROTATION HUNT\n\u25b8 The Cubs have reportedly had extensive talks with free agent RHP Freddy Peralta\n\u25b8 They also reportedly have strong interest in Japa"
@@ -496,8 +492,8 @@
       },
       "Sat": {
         "n": 9,
-        "mean": 6313,
-        "median": 7007,
+        "mean": 6426.44,
+        "median": 7126,
         "top": {
           "impressions": 13010,
           "text": "In case you missed Cubs news today:\n\n> \ud83d\udd25 The Cubs are reportedly among the suitors for free agent RHP Freddy Peralta, along with the White Sox, Padres, Blue Jays and at least two other teams\n   - The Rays also remain seriously engaged on Pe"
@@ -529,22 +525,13 @@
           "impressions": 25206,
           "text": "In case you missed Cubs news today:\n\n> \u2708\ufe0f The Padres reportedly hosted Seiya Suzuki for a visit Monday and could be the favorites to sign him\n   - Signing Suzuki could let San Diego move Fernando Tatis Jr. back to the infield full-time\n   -"
         }
-      },
-      "Tue": {
-        "n": 7,
-        "mean": 4215.71,
-        "median": 2610,
-        "top": {
-          "impressions": 12094,
-          "text": "In case you missed Cubs news today:\n\n> \ud83c\udfe5 Ben Brown had neck surgery\n   - Cervical spine surgery Monday in New York\n   - He's expected to start throwing early in the new year and be game-ready in the first half of 2027\n   - 1.85 ERA over 68 "
-        }
       }
     },
     "by_content_type": {
       "recap_longform": {
         "n": 21,
-        "mean": 9816,
-        "median": 8897,
+        "mean": 9462.86,
+        "median": 8712,
         "top": {
           "impressions": 25206,
           "text": "In case you missed Cubs news today:\n\n> \u2708\ufe0f The Padres reportedly hosted Seiya Suzuki for a visit Monday and could be the favorites to sign him\n   - Signing Suzuki could let San Diego move Fernando Tatis Jr. back to the infield full-time\n   -"
@@ -552,10 +539,10 @@
       },
       "brief": {
         "n": 30,
-        "mean": 2961.37,
+        "mean": 2982.2,
         "median": 2223.0,
         "top": {
-          "impressions": 12406,
+          "impressions": 12686,
           "text": "Where the Cubs 2027 rotation stands \u2014 right now, post-Itoh:\n\nLOCKED IN\n\u25b8 Rogers (5yr/$120M \u2014 official)\n\u25b8 Itoh (agreed, pending physical)\n\u25b8 Javier Assad\n\nRETURNING MID-2027\n\u25b8 Steele \u00b7 Horton \u00b7 Ben Brown\n\nThat's SIX starters. All before the l"
         }
       },
@@ -579,22 +566,22 @@
       }
     },
     "by_opening": {
+      "statement": {
+        "n": 42,
+        "mean": 5979.93,
+        "median": 4096.5,
+        "top": {
+          "impressions": 25206,
+          "text": "In case you missed Cubs news today:\n\n> \u2708\ufe0f The Padres reportedly hosted Seiya Suzuki for a visit Monday and could be the favorites to sign him\n   - Signing Suzuki could let San Diego move Fernando Tatis Jr. back to the infield full-time\n   -"
+        }
+      },
       "emoji_lead": {
         "n": 7,
-        "mean": 4139.29,
+        "mean": 4337.14,
         "median": 3368,
         "top": {
           "impressions": 10721,
           "text": "\ud83d\udea8 The Cubs have reportedly had extensive talks with Freddy Peralta. Here's the full day \ud83d\udc47\n\n\u26be ROTATION HUNT\n\u25b8 The Cubs have reportedly had extensive talks with free agent RHP Freddy Peralta\n\u25b8 They also reportedly have strong interest in Japa"
-        }
-      },
-      "statement": {
-        "n": 42,
-        "mean": 6174.6,
-        "median": 4259.5,
-        "top": {
-          "impressions": 25206,
-          "text": "In case you missed Cubs news today:\n\n> \u2708\ufe0f The Padres reportedly hosted Seiya Suzuki for a visit Monday and could be the favorites to sign him\n   - Signing Suzuki could let San Diego move Fernando Tatis Jr. back to the infield full-time\n   -"
         }
       },
       "allcaps_lead": {
@@ -619,8 +606,8 @@
     "by_len_bucket": {
       "260+": {
         "n": 42,
-        "mean": 6573.26,
-        "median": 4773.0,
+        "mean": 6411.57,
+        "median": 4178.0,
         "top": {
           "impressions": 25206,
           "text": "In case you missed Cubs news today:\n\n> \u2708\ufe0f The Padres reportedly hosted Seiya Suzuki for a visit Monday and could be the favorites to sign him\n   - Signing Suzuki could let San Diego move Fernando Tatis Jr. back to the infield full-time\n   -"
@@ -657,8 +644,8 @@
     "by_hashtag_count": {
       "1": {
         "n": 50,
-        "mean": 5790.16,
-        "median": 3748.5,
+        "mean": 5654.34,
+        "median": 3443.0,
         "top": {
           "impressions": 25206,
           "text": "In case you missed Cubs news today:\n\n> \u2708\ufe0f The Padres reportedly hosted Seiya Suzuki for a visit Monday and could be the favorites to sign him\n   - Signing Suzuki could let San Diego move Fernando Tatis Jr. back to the infield full-time\n   -"
@@ -685,18 +672,18 @@
     },
     "by_has_score": {
       "False": {
-        "n": 51,
-        "mean": 4541.57,
-        "median": 2548,
+        "n": 52,
+        "mean": 4556.21,
+        "median": 2612.5,
         "top": {
           "impressions": 25206,
           "text": "In case you missed Cubs news today:\n\n> \u2708\ufe0f The Padres reportedly hosted Seiya Suzuki for a visit Monday and could be the favorites to sign him\n   - Signing Suzuki could let San Diego move Fernando Tatis Jr. back to the infield full-time\n   -"
         }
       },
       "True": {
-        "n": 7,
-        "mean": 10211.14,
-        "median": 10541,
+        "n": 6,
+        "mean": 9897.33,
+        "median": 9719.0,
         "top": {
           "impressions": 18319,
           "text": "In case you missed Cubs news today:\n\n> \ud83c\uddef\ud83c\uddf5 The Cubs reportedly have strong interest in Japanese RHP Kaima Taira\n   - The White Sox are interested too, and both teams plan to meet with his agent, Scott Boras, at the GM Meetings\n   - The 27-ye"
@@ -704,39 +691,39 @@
       }
     },
     "by_has_stat": {
-      "True": {
-        "n": 26,
-        "mean": 7105.54,
-        "median": 7316.0,
-        "top": {
-          "impressions": 19507,
-          "text": "In case you missed Cubs news today:\n\n> \u26be The Cubs have reportedly shown early interest in free-agent LHP Trevor Rogers\n   - Rogers, who turned 29 today, had a 4.03 ERA in 30 starts and 169 2/3 innings for the Orioles in 2026\n   - He finishe"
-        }
-      },
       "False": {
-        "n": 32,
-        "mean": 3698.56,
-        "median": 2137.5,
+        "n": 33,
+        "mean": 3676.12,
+        "median": 2272,
         "top": {
           "impressions": 25206,
           "text": "In case you missed Cubs news today:\n\n> \u2708\ufe0f The Padres reportedly hosted Seiya Suzuki for a visit Monday and could be the favorites to sign him\n   - Signing Suzuki could let San Diego move Fernando Tatis Jr. back to the infield full-time\n   -"
+        }
+      },
+      "True": {
+        "n": 25,
+        "mean": 6999.8,
+        "median": 7625,
+        "top": {
+          "impressions": 19507,
+          "text": "In case you missed Cubs news today:\n\n> \u26be The Cubs have reportedly shown early interest in free-agent LHP Trevor Rogers\n   - Rogers, who turned 29 today, had a 4.03 ERA in 30 starts and 169 2/3 innings for the Orioles in 2026\n   - He finishe"
         }
       }
     },
     "by_has_emoji_first_line": {
       "True": {
-        "n": 10,
-        "mean": 4706.4,
-        "median": 3755.0,
+        "n": 11,
+        "mean": 4703.82,
+        "median": 3368,
         "top": {
           "impressions": 10721,
           "text": "\ud83d\udea8 The Cubs have reportedly had extensive talks with Freddy Peralta. Here's the full day \ud83d\udc47\n\n\u26be ROTATION HUNT\n\u25b8 The Cubs have reportedly had extensive talks with free agent RHP Freddy Peralta\n\u25b8 They also reportedly have strong interest in Japa"
         }
       },
       "False": {
-        "n": 48,
-        "mean": 5334.04,
-        "median": 2636.5,
+        "n": 47,
+        "mean": 5203.51,
+        "median": 2610,
         "top": {
           "impressions": 25206,
           "text": "In case you missed Cubs news today:\n\n> \u2708\ufe0f The Padres reportedly hosted Seiya Suzuki for a visit Monday and could be the favorites to sign him\n   - Signing Suzuki could let San Diego move Fernando Tatis Jr. back to the infield full-time\n   -"
@@ -746,8 +733,8 @@
     "by_has_allcaps": {
       "True": {
         "n": 42,
-        "mean": 6390.38,
-        "median": 4458.0,
+        "mean": 6228.69,
+        "median": 4178.0,
         "top": {
           "impressions": 25206,
           "text": "In case you missed Cubs news today:\n\n> \u2708\ufe0f The Padres reportedly hosted Seiya Suzuki for a visit Monday and could be the favorites to sign him\n   - Signing Suzuki could let San Diego move Fernando Tatis Jr. back to the infield full-time\n   -"
@@ -767,50 +754,55 @@
   "raw_buckets_engagement_above_median": {
     "by_content_type": {
       "recap_longform": {
-        "n": 19,
-        "mean_rate": 0.0074,
-        "median_rate": 0.0067
+        "n": 18,
+        "mean_rate": 0.0073,
+        "median_rate": 0.0066
       },
       "brief": {
-        "n": 10,
+        "n": 11,
         "mean_rate": 0.0067,
-        "median_rate": 0.006
+        "median_rate": 0.0061
       }
     },
     "by_opening": {
       "statement": {
-        "n": 25,
-        "mean_rate": 0.0073,
-        "median_rate": 0.0067
+        "n": 24,
+        "mean_rate": 0.0072,
+        "median_rate": 0.0066
       },
       "emoji_lead": {
         "n": 4,
         "mean_rate": 0.0067,
         "median_rate": 0.0059
+      },
+      "allcaps_lead": {
+        "n": 1,
+        "mean_rate": 0.0068,
+        "median_rate": 0.0068
       }
     },
     "by_has_score": {
       "False": {
-        "n": 23,
-        "mean_rate": 0.0071,
-        "median_rate": 0.0065
+        "n": 24,
+        "mean_rate": 0.007,
+        "median_rate": 0.0066
       },
       "True": {
-        "n": 6,
-        "mean_rate": 0.0076,
+        "n": 5,
+        "mean_rate": 0.0074,
         "median_rate": 0.0084
       }
     },
     "by_has_stat": {
       "True": {
-        "n": 18,
-        "mean_rate": 0.0076,
+        "n": 17,
+        "mean_rate": 0.0075,
         "median_rate": 0.0067
       },
       "False": {
-        "n": 11,
+        "n": 12,
         "mean_rate": 0.0065,
-        "median_rate": 0.0058
+        "median_rate": 0.006
       }
     }
   },
