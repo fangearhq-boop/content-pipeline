@@ -2,6 +2,43 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-12-02
+
+### STORY 1: Tiger Returns at Hero World Challenge
+- **Tier:** 1
+- **Category:** Tiger Woods / Hero World Challenge / Albany Bahamas / return from injury
+- **Key facts:** First competitive start in 28+ months (last: 2024 Open Championship); Achilles surgery + lumbar disc replacement; 150/1 odds; tees off 11:57 AM Thursday alongside Justin Thomas; $5M/20-player no-cut invitational at Albany Golf Club Dec 3–6; caddie situation unresolved; PNC Championship Dec 17–20 likely if he competes here
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: McIlroy's 13-Year Australian Open Drought
+- **Tier:** 1
+- **Category:** Rory McIlroy / Australian Open / Kingston Heath / career Grand Slam / Masters invite
+- **Key facts:** Capital.com Australian Open Dec 3–6 Kingston Heath Melbourne; McIlroy last won 2013 (beat Adam Scott by 1); T14 in 2025 return; grouped with Min Woo Lee and Ryan Fox (7:05 AM AEDT off 10th tee Thursday); winner earns 2027 Masters invite; top-3 non-exempt earn St Andrews spots; Neergaard-Petersen defending
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: Scheffler's Record 3-Peat Bid
+- **Tier:** 1
+- **Category:** Scottie Scheffler / Hero World Challenge / Hideki Matsuyama / Tiger Woods / Albany
+- **Key facts:** Scheffler won HWC 2024 and 2025; no player has won 3 consecutive; Matsuyama defending; 12 of world's top 25 in field; Cameron Young world No. 3; Matt Fitzpatrick in field; debutants Si Woo Kim, Ryan Gerard, Jacob Bridgeman
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Ryan Fox at Australian Open
+- **Tier:** 2
+- **Category:** Ryan Fox / Australian Open / Kingston Heath / 2026 Open Championship / New Zealand
+- **Key facts:** Fox won 2026 Open Championship at Royal Portrush; third New Zealander to win a men's major; grouped with McIlroy and Min Woo Lee for Australian Open
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Nedbank Golf Challenge Leaderboard
+- **Tier:** 2
+- **Category:** Nedbank Golf Challenge / Kristoffer Reitan / Sun City / DP World Tour
+- **Key facts:** Reitan leads at -17 (271 total); Bradbury and Schaper at -16; Wyndham Clark in field; Gary Player Golf Club Sun City South Africa; DP World Tour Heritage Event (MEDIUM confidence — scores from source with date uncertainty)
+- **Byline:** Jake Torres
+- **Status:** NEW
+
 ## 2026-12-01
 
 ### STORY 1: Australian Open Preview — McIlroy Headlines at Kingston Heath, Dec. 3-6

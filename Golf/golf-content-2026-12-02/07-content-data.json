@@ -1,0 +1,240 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-02",
+  "compiled_at": "2026-12-02T11:34:46.615085+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Tiger Returns at Hero World Challenge",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1A",
+          "text": "**Window:** 8:00 AM ET\n**Character count:** 212\n\nTiger Woods tees it up tomorrow at the Hero World Challenge — first competitive golf in 28+ months. 150/1 odds. Lumbar surgery. Achilles surgery. Albany, Bahamas. 11:57 AM tee time alongside Justin Thomas. Let's go. 🐯",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "NEW",
+          "hashtags": [],
+          "char_count": 266
+        },
+        {
+          "label": "Post 1B",
+          "text": "**Window:** 8:15 AM ET\n**Character count:** 219\n\nTiger last played the 2024 Open Championship. Since then: Achilles surgery. Lumbar disc replacement. 867 days. He's back at the Hero World Challenge Dec 3–6 in Albany. Scheffler is the favourite. But you watch Tiger. 🐯",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "NEW",
+          "hashtags": [],
+          "char_count": 267
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-tiger-woods-hero-world-challenge-return.html",
+        "headline": "Tiger Woods Returns to Competitive Golf at Hero World Challenge After 28-Month Absence",
+        "word_count": 497
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Tiger Returns at Hero World Challenge\n\n**Concept 1 — Social (1080x1350):**\n- search_terms: \"Tiger Woods\"\n- usage: social post (X, Facebook)\n- credit: \"(USA TODAY Sports Images)\"\n\n**Concept 2 — Article Hero (1200x630):**\n- search_terms: \"Tiger Woods\"\n- usage: article hero\n- credit: \"(USA TODAY Sports Images)\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "McIlroy's 13-Year Australian Open Drought",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "10:30 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2A",
+          "text": "**Window:** 10:30 AM ET\n**Character count:** 215\n\nRory McIlroy hasn't won the Australian Open since 2013. That's 13 years. He's back at Kingston Heath as the 2026 Masters champion. Grouped with Min Woo Lee and Ryan Fox. Winner earns a 2027 Masters invite. Dec 3–6. ⛳",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "NEW",
+          "hashtags": [],
+          "char_count": 266
+        },
+        {
+          "label": "Post 2B",
+          "text": "**Window:** 10:45 AM ET\n**Character count:** 208\n\nMcIlroy on Kingston Heath: \"One of my favourites.\" He returned in 2025 for the first time since 2014 — went T14. He's back again as the career Grand Slam holder. 13-year Australian Open drought. This week matters. ⛳",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "NEW",
+          "hashtags": [],
+          "char_count": 265
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-mcilroy-australian-open-kingston-heath-2026.html",
+        "headline": "McIlroy at Kingston Heath: 13 Years, a Grand Slam, and One More Australian Open to Win",
+        "word_count": 490
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "McIlroy's 13-Year Australian Open Drought\n\n**Concept 1 — Social (1080x1350):**\n- search_terms: \"Rory McIlroy\"\n- usage: social post (X, Facebook)\n- credit: \"(USA TODAY Sports Images)\"\n\n**Concept 2 — Article Hero (1200x630):**\n- search_terms: \"Rory McIlroy\"\n- usage: article hero\n- credit: \"(USA TODAY Sports Images)\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Scheffler's Record 3-Peat Bid at Hero World Challenge",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3A",
+          "text": "**Window:** 1:00 PM ET\n**Character count:** 193\n\nScottie Scheffler won the Hero World Challenge in 2024 and 2025. No player has ever won three in a row. He goes for history Dec 3–6 at Albany, Bahamas. 12 of the world's top 25 in the field. ⛳",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "FOLLOW UP",
+          "hashtags": [],
+          "char_count": 241
+        },
+        {
+          "label": "Post 3B",
+          "text": "**Window:** 1:15 PM ET\n**Character count:** 177\n\nTiger's return. Scheffler chasing a 3-peat. Matsuyama defending. Cameron Young at world No. 3. The 2026 Hero World Challenge is loaded. Albany, Dec 3–6. Golf Channel + NBC. 🏌️",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "FOLLOW UP",
+          "hashtags": [],
+          "char_count": 224
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-scheffler-hero-world-challenge-three-peat.html",
+        "headline": "Scheffler Goes for the Three-Peat at Hero World Challenge — No One Has Ever Won Three in a Row",
+        "word_count": 518
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Scheffler's Record 3-Peat Bid\n\n**Concept 1 — Social (1080x1350):**\n- search_terms: \"Scottie Scheffler\"\n- usage: social post (X, Facebook)\n- credit: \"(USA TODAY Sports Images)\"\n\n**Concept 2 — Article Hero (1200x630):**\n- search_terms: \"Scottie Scheffler\"\n- usage: article hero\n- credit: \"(USA TODAY Sports Images)\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Ryan Fox at Australian Open — Open Champion Joins Kingston Heath Field",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "10:30 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 4A",
+          "text": "**Window:** 10:30 AM ET\n**Character count:** 203\n\nRyan Fox won the 2026 Open Championship at Royal Portrush — the third New Zealander to win a men's major. This week he's grouped with McIlroy and Min Woo Lee at Kingston Heath. Australian Open, Dec 3–6, Melbourne. ⛳",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "FOLLOW UP",
+          "hashtags": [],
+          "char_count": 265
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-04-ryan-fox-australian-open-2026.html",
+        "headline": "Ryan Fox Brings the Claret Jug to Kingston Heath — 2026 Open Champion in the Australian Open Field",
+        "word_count": 428
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Ryan Fox at Australian Open\n\n**Concept 1 — Social (1080x1350):**\n- search_terms: \"Ryan Fox golf\"\n- usage: social post (X, Facebook)\n- credit: \"(USA TODAY Sports Images)\"\n\n**Concept 2 — Article Hero (1200x630):**\n- search_terms: \"Ryan Fox golf\"\n- usage: article hero\n- credit: \"(USA TODAY Sports Images)\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Nedbank Golf Challenge — Reitan Leads at -17 in Sun City",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 5A",
+          "text": "**Window:** 8:00 AM ET\n**Character count:** 221\n\nKristoffer Reitan leads the Nedbank Golf Challenge at -17 through the final round at Gary Player Golf Club, Sun City. Bradbury and Schaper one back at -16. Wyndham Clark in contention. DP World Tour Heritage Event. ⛳",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "NEW",
+          "hashtags": [],
+          "char_count": 265
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-05-nedbank-golf-challenge-reitan-leads.html",
+        "headline": "Reitan Leads Nedbank Golf Challenge at -17 as Sun City Finale Nears",
+        "word_count": 355
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Nedbank Golf Challenge\n\n**Concept 1 — Social (1080x1350):**\n- search_terms: \"Kristoffer Reitan\"\n- usage: social post (X, Facebook)\n- credit: \"(USA TODAY Sports Images)\""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}
