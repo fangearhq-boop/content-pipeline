@@ -213,8 +213,7 @@ def parse_x_posts(content, brief_stories, post_type_diagnostics=None):
         lines = story_body.split('\n')
         title = lines[0].strip() if lines else ''
 
-        if post_type_diagnostics is not None:
-            post_type_diagnostics.extend(post_types.story_diagnostics(story_id, story_body))
+        pt_issues = post_types.story_diagnostics(story_id, story_body)
 
         # Try extracting tweets by **Post XY** labels
         tweets = _extract_by_post_labels(story_body, story_id)
@@ -226,6 +225,20 @@ def parse_x_posts(content, brief_stories, post_type_diagnostics=None):
         # Final fallback: treat entire content as one tweet
         if not tweets:
             tweets = _extract_single_tweet(story_body, story_id, title)
+
+        # post_type: only when the story has no tag problem at all, and only on
+        # the one post whose compiled text equals the typed fence's.
+        if not pt_issues:
+            for fence_body, value in post_types.typed_fences(story_body):
+                want = _make_tweet('', fence_body)['text']
+                hits = [t for t in tweets if t['text'] == want]
+                if len(hits) == 1 and 'post_type' not in hits[0]:
+                    hits[0]['post_type'] = value
+                else:
+                    pt_issues.append(f"Story {story_id}: POST_TYPE tag {post_types.show(value)} "
+                                     f"does not match exactly one post; ignored")
+        if post_type_diagnostics is not None:
+            post_type_diagnostics.extend(pt_issues)
 
         # Enrich with daily brief metadata
         brief = brief_stories.get(parent_num, {})
@@ -276,7 +289,7 @@ def _extract_by_code_blocks(body, story_id):
         if not text:
             continue
         label = f"Post {story_id}" if len(blocks) == 1 else f"Post {story_id}-{i+1}"
-        tweets.append(_make_tweet(label, text, fence_body=True))
+        tweets.append(_make_tweet(label, text))
 
     return tweets
 
@@ -327,14 +340,10 @@ def _strip_code_fence(text):
     return t.strip()
 
 
-def _make_tweet(label, text, fence_body=False):
-    """Create a tweet dict from label and raw text.
-
-    ``fence_body`` is True when ``text`` is already the inside of the post's
-    ``` fence (code-block extractor)."""
-    # Explicit [POST_TYPE: x] tag inside the post's fence only (never
-    # inferred); every tag is stripped from the text; validated in assemble_json.
-    post_type, clean = post_types.take_tag(text, fence_body)
+def _make_tweet(label, text):
+    """Create a tweet dict from label and raw text."""
+    # Every POST_TYPE tag is stripped here; parse_x_posts decides post_type.
+    clean = post_types.strip_tags(text)
     # Clean metadata tags from text
     clean = re.sub(r'\[CHARACTER COUNT:.*?\]', '', clean, flags=re.IGNORECASE)
     clean = re.sub(r'\[CHAR COUNT:.*?\]', '', clean, flags=re.IGNORECASE)
@@ -359,7 +368,7 @@ def _make_tweet(label, text, fence_body=False):
     type_m = re.search(r'\[TYPE:\s*([^\]]+)\]', text)
     tweet_type = type_m.group(1).strip() if type_m else ''
 
-    tweet = {
+    return {
         'label': label,
         'text': clean,
         'posting_time': posting_time,
@@ -367,9 +376,6 @@ def _make_tweet(label, text, fence_body=False):
         'hashtags': hashtags,
         'char_count': count_tweet_chars(clean),
     }
-    if post_type is not None:
-        tweet['post_type'] = post_type
-    return tweet
 
 
 # ---------------------------------------------------------------------------

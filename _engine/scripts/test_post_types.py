@@ -40,6 +40,9 @@ def _run(md, brief=None):
                              post_type_diagnostics=diag)
     tweets = [t for s in data['stories'] for t in s['x_posts']]
     pt_warnings = [w for w in data['validation']['warnings'] if 'post_type' in w.lower()]
+    # Class invariant (r2 B-2): a story with any placement warning carries no type.
+    if any(w.startswith('Story ') for w in diag):
+        assert all('post_type' not in t for t in tweets), (diag, tweets)
     return tweets, pt_warnings, data
 
 
@@ -140,15 +143,18 @@ def test_tweet_type_never_classified():
 
 # G8 (+ F3: conflict warning names the actual values)
 def test_case_nonstring_and_conflicting_dropped():
-    tweets, warns = _compile("[POST_TYPE: RECAP_LONGFORM]\nA.",
+    tweets, warns = _compile("[POST_TYPE: RECAP_LONGFORM]\nA.")
+    assert 'post_type' not in tweets[0]
+    assert tweets[0]['text'] == "A."
+    assert len(warns) == 1 and "'RECAP_LONGFORM'" in warns[0]
+
+    # a conflict anywhere in a story leaves every post of that story untyped
+    tweets, warns = _compile("[POST_TYPE: article]\nA.",
                              "[POST_TYPE: official_transaction]\n[POST_TYPE: hot_take]\nB.")
     assert all('post_type' not in t for t in tweets)
     assert [t['text'] for t in tweets] == ["A.", "B."]
-    assert len(warns) == 2
-    assert "'RECAP_LONGFORM'" in warns[0] or "'RECAP_LONGFORM'" in warns[1]
-    conflict = [w for w in warns if 'conflicting' in w]
-    assert len(conflict) == 1
-    assert "'hot_take'" in conflict[0] and "'official_transaction'" in conflict[0]
+    assert len(warns) == 1 and 'conflicting' in warns[0]
+    assert "'hot_take'" in warns[0] and "'official_transaction'" in warns[0]
     stories = [{'x_posts': [{'post_type': ['article']}, {'post_type': None}]}]
     assert post_types.sanitize_x_posts(stories) == ["['article']", "None"]
     assert stories[0]['x_posts'] == [{}, {}]
@@ -191,22 +197,65 @@ def test_tag_honored_inside_fence_in_every_layout():
 
 
 def test_tag_outside_fence_never_assigned():
+    # name -> (markdown, exact ordered tweet texts)
     cases = {
-        'after unlabeled fence': "### STORY 1: S\n\n```\nHello Cubs fans\n```\n[POST_TYPE: recap_longform]\n---\n",
-        'before unlabeled fence': "### STORY 1: S\n\n[POST_TYPE: recap_longform]\n```\nHello Cubs fans\n```\n---\n",
-        'between two fences': "### STORY 1: S\n\n```\nHello Cubs fans\n```\n[POST_TYPE: article]\n```\nSecond post\n```\n---\n",
-        'above each label': ("### STORY 1: S\n\n[POST_TYPE: history]\n**Post 1A**\n```\nHello Cubs fans\n```\n"
-                             "[POST_TYPE: article]\n**Post 1B**\n```\nSecond post\n```\n---\n"),
-        'unfenced single post': "### STORY 1: S\n\nHello Cubs fans\n[POST_TYPE: recap_longform]\n---\n",
-        'after the --- separator': "### STORY 1: S\n\n```\nHello Cubs fans\n```\n---\n[POST_TYPE: article]\n",
+        'after unlabeled fence': (
+            "### STORY 1: S\n\n```\nHello Cubs fans\n```\n[POST_TYPE: recap_longform]\n---\n",
+            ["Hello Cubs fans"]),
+        'before unlabeled fence': (
+            "### STORY 1: S\n\n[POST_TYPE: recap_longform]\n```\nHello Cubs fans\n```\n---\n",
+            ["Hello Cubs fans"]),
+        'between two fences': (
+            "### STORY 1: S\n\n```\nHello Cubs fans\n```\n[POST_TYPE: article]\n```\nSecond post\n```\n---\n",
+            ["Hello Cubs fans", "Second post"]),
+        'above each label': (
+            "### STORY 1: S\n\n[POST_TYPE: history]\n**Post 1A**\n```\nHello Cubs fans\n```\n"
+            "[POST_TYPE: article]\n**Post 1B**\n```\nSecond post\n```\n---\n",
+            ["Hello Cubs fans", "Second post"]),
+        'unfenced single post': (
+            "### STORY 1: S\n\nHello Cubs fans\n[POST_TYPE: recap_longform]\n---\n",
+            ["Hello Cubs fans"]),
+        'after the --- separator': (
+            "### STORY 1: S\n\n```\nHello Cubs fans\n```\n---\n[POST_TYPE: article]\n",
+            ["Hello Cubs fans"]),
     }
-    expected_texts = {'Hello Cubs fans', 'Second post'}
-    for name, md in cases.items():
+    for name, (md, texts) in cases.items():
         tweets, warns, _ = _run(md)
-        assert tweets, name
+        assert [t['text'] for t in tweets] == texts, (name, [t['text'] for t in tweets])
         assert all('post_type' not in t for t in tweets), name
-        assert all(t['text'] in expected_texts for t in tweets), (name, [t['text'] for t in tweets])
         assert warns and all('outside' in w for w in warns), (name, warns)
+
+
+def test_mixed_fence_layout_never_mis_assigns():
+    # r2 Codex trigger: ```text fence + bare fence, tag between them. The
+    # code-block extractor pairs these fences differently (pre-existing text
+    # issue, follow-up); post_type must still be assigned to nothing.
+    md = ("### STORY 1: S\n\n```text\nFirst.\n```\n[POST_TYPE: article]\nOutside note.\n"
+          "```\nSecond.\n```\n---\n")
+    tweets, warns, _ = _run(md)
+    assert all('post_type' not in t for t in tweets)
+    assert any('outside' in w for w in warns)
+    # Valid tags inside each fence of a mixed layout: assigned only where the
+    # post text is exactly that fence's text; otherwise ignored + warned.
+    md2 = ("### STORY 1: S\n\n```text\nFirst.\n[POST_TYPE: article]\n```\n"
+           "```\nSecond.\n[POST_TYPE: history]\n```\n---\n")
+    tweets, warns, _ = _run(md2)
+    for t in tweets:
+        if 'post_type' in t:
+            assert (t['text'], t['post_type']) in {("First.", "article"), ("Second.", "history")}, t
+    for v in ("'article'", "'history'"):
+        assigned = any(t.get('post_type') == v.strip("'") for t in tweets)
+        warned = any(v in w and 'does not match' in w for w in warns)
+        assert assigned or warned, (v, tweets, warns)
+
+
+def test_two_labeled_fences_each_get_their_own_tag():
+    md = ("### STORY 1: S\n\n**Post 1A**\n```\nHello Cubs fans\n[POST_TYPE: history]\n```\n"
+          "[POSTING WINDOW: 7:00 AM CT]\n\n**Post 1B**\n```\nSecond post\n[POST_TYPE: article]\n```\n---\n")
+    tweets, warns, _ = _run(md)
+    assert [(t['text'], t.get('post_type')) for t in tweets] == [
+        ("Hello Cubs fans", "history"), ("Second post", "article")]
+    assert warns == []
 
 
 # G11 (class F2: tag text never leaks into the tweet or its count)
@@ -219,10 +268,25 @@ def test_malformed_or_inline_tag_removed_whole():
     assert data['validation']['errors'] == []
     assert len(warns) == 1 and 'malformed or inline' in warns[0]
 
+    # r2 siblings: space before the outer ], and a marker with no colon
+    for marker in ('[POST_TYPE: ["article"] ]', '[POST_TYPE article]', '[post-type: article]'):
+        tweets, warns, data = _run(_x_md(f'{marker}\n{body_280}'))
+        assert tweets[0]['text'] == body_280, marker
+        assert tweets[0]['char_count'] == 280, marker
+        assert 'post_type' not in tweets[0], marker
+        assert data['validation']['errors'] == [], marker
+        assert len(warns) == 1 and 'malformed or inline' in warns[0], marker
+
     tweets, warns, _ = _run(_x_md("Go **Cubs** win [POST_TYPE: article] today"))
     assert tweets[0]['text'] == "Go **Cubs** win  today"
     assert 'post_type' not in tweets[0]
     assert len(warns) == 1
+
+    # balanced bold wrapper goes with the marker; a neighbour's bold stays
+    tweets, _, _ = _run(_x_md("Go **[POST_TYPE: article]** now"))
+    assert tweets[0]['text'] == "Go  now"
+    tweets, _, _ = _run(_x_md("**Cubs**[POST_TYPE: article] win"))
+    assert tweets[0]['text'] == "**Cubs** win"
 
     tweets, _, _ = _run(_x_md("Unclosed [POST_TYPE: article\nnext line"))
     assert tweets[0]['text'] == "Unclosed \nnext line"
@@ -236,6 +300,16 @@ def test_diagnostics_bounded():
     assert 'post_type' not in tweets[0]
     assert len(warns) == 1
     assert len(warns[0]) < 120
+    # r2 D2: many oversized conflicting values in one fence -> one bounded warning
+    tags = "\n".join(f"[POST_TYPE: {c * 5000}]" for c in "abcde")
+    tweets, warns = _compile(f"{tags}\nB.")
+    assert 'post_type' not in tweets[0]
+    assert len(warns) == 1 and '(+2 more)' in warns[0]
+    assert len(warns[0]) < 250
+    # r2 D1: distinct values sharing a long prefix are both reported
+    p = "q" * 60
+    tweets, warns = _compile(f"[POST_TYPE: {p}1]\nC.", f"[POST_TYPE: {p}2]\nD.", f"[POST_TYPE: {p}1]\nE.")
+    assert len(warns) == 2
 
 
 if __name__ == "__main__":
