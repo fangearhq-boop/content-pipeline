@@ -2,6 +2,50 @@
 
 ---
 
+## December 2, 2026
+
+### Story 1: CHE-US Magnetic Stick Figure Toy Recall (CPSC #27-096)
+- **Date:** 2026-12-02
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC #27-096, announced Nov 19, 2026; Guangzhou Shian Trading Co. (CHE-US/CHESLICR); ~101,282 units; Amazon Apr 2025–Aug 2026; $9–$18; arms/legs release high-powered magnets when pulled apart — intestinal perforation risk; no injuries; stop use, photo + email firm for full refund
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 2: D11 Bond 4A Passes — First in 20 Years
+- **Date:** 2026-12-02
+- **Tier:** T1
+- **Pillar:** Local News
+- **Key Facts:** Ballot Issue 4A, $775 million; November 2026 election; ~51% yes (Gazette: 51.31%, KKTV: 51.7%); first D11 bond to pass since 2004 (~20 years); funds school construction and renovation; total repayment ~$1.48 billion over 25-30 years
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 3: Cheyenne Mountain Zoo Electric Safari (Dec 4–Jan 1)
+- **Date:** 2026-12-02
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Dec 4, 2026–Jan 1, 2027; closed Dec 24; evening event; tickets online only at cmzoo.org; no walk-ups; starts ~$80/person; peak dates sell out; evening start ~5:30 PM
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY (annual event, 2026 edition)
+
+### Story 4: Old Colorado City Christkindlmarket
+- **Date:** 2026-12-02
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Bancroft Park, 2408 W. Colorado Ave, Old Colorado City; Dec 4–6, 9–13, 16–23; noon–8pm; FREE entry; free shuttle Dec 6, 12, 13, 19, 20 from downtown COS
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (annual event, 2026 edition)
+
+### Story 5: SHEIN Baby Rattle & Teether Recall (CPSC #27-083)
+- **Date:** 2026-12-02
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC #27-083, announced Nov 12, 2026; SHEIN Distribution Corporation; ~2,657 units; US.Shein.com Nov 2025–Jul 2026; ~$10; SKU sk25070936134444119; purple and orange knobs detach — choking hazard for children under 3; no injuries; contact SHEIN for full refund
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+---
+
 ## December 1, 2026
 
 ### Story 1: COS Festival of Lights — Family Fun Day and Parade This Saturday

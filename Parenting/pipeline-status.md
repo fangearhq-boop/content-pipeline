@@ -1,6 +1,36 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-01
+## Current Run: 2026-12-02
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | CHE-US magnetic toy recall #27-096 Nov 19, 2026: ~101,282 units Amazon Apr 2025–Aug 2026, magnet ingestion/perforation risk — HIGH (cpsc.gov); D11 Bond 4A $775M passes ~51% yes, first since 2004 — HIGH (Gazette, d11.org); Cheyenne Mountain Zoo Electric Safari Dec 4–Jan 1 (closed Dec 24), online-only tickets ~$80+ — HIGH (visitcos.com); OCC Christkindlmarket Dec 4–6, 9–13, 16–23 noon–8pm FREE Bancroft Park — HIGH (occchristkindlmarket.com); SHEIN baby rattle recall #27-083 Nov 12, 2026: ~2,657 units Shein.com Nov 2025–Jul 2026, knobs detach choking hazard — HIGH (cpsc.gov) |
+| Story History Check | COMPLETE | S1 NEW (CHE-US magnetic toy recall #27-096 — not previously covered); S2 NEW (D11 Bond 4A — distinct from prior D11 bond stories); S3 NEW (Electric Safari 2026 — annual event); S4 NEW (OCC Christkindlmarket 2026 — annual event); S5 NEW (SHEIN baby rattle recall #27-083 — distinct from Nov recalls) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (2 T1, 3 T2); bylines: Sarah Morales [S1, S3, S5], Jamie Rivera [S2, S4]; Wednesday — no Weekend Roundup needed |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; CPSC official URLs for S1 and S5; Gazette + d11.org for S2; occchristkindlmarket.com for S4 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts (2 T1 stories × 2 posts + 3 T2 × 1 post); all ≤280 chars; 4 hashtags each; correct #### Text Post — HH:MM MT format |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; contractions; engagement questions; no hashtags |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts (2 per story); clean bottom third; brand kit kAHCKfCZgk0 |
+| Articles (5) | COMPLETE | article-01 CHE-US recall (Sarah Morales T1 ~550w, quick reference table); article-02 D11 bond (Jamie Rivera T1 ~600w); article-03 Electric Safari (Sarah Morales T2 ~550w, quick reference table); article-04 Christkindlmarket (Jamie Rivera T2 ~600w, quick reference table); article-05 SHEIN recall (Sarah Morales T2 ~550w, quick reference table) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 86 claims; no char limit violations |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles; 4/5 stories with official URL; posting window warnings (pre-existing) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, gemini base_only, brand kit kAHCKfCZgk0 |
+| Review Dashboard | COMPLETE | review-dashboard.html — 22 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-12-02.xlsx — 7 posts; cosp-postplanner-tobi-2026-12-02.xlsx — 7 TOBI posts |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 2 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (2 Tier 1, 3 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Sarah Morales [S1, S3, S5], Jamie Rivera [S2, S4])
+- **Key stories:** CHE-US magnetic toy recall #27-096 (101,282 units, Amazon, magnet ingestion); D11 Bond 4A passes $775M first in 20 years (51% yes); Cheyenne Mountain Zoo Electric Safari Dec 4–Jan 1 (tickets at cmzoo.org); OCC Christkindlmarket Dec 4–23 free noon–8pm Bancroft Park; SHEIN baby rattle recall #27-083 (2,657 units, choking hazard under 3)
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known)
+
+---
+
+## Previous Run: 2026-12-01
 
 | Step | Status | Notes |
 |------|--------|-------|
