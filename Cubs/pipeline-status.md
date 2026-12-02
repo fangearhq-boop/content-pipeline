@@ -1,17 +1,40 @@
-# Cubs Pipeline Status — Updated 2026-12-01
+# Cubs Pipeline Status — Updated 2026-12-02
 
 ## Latest Run
-- **Date:** 2026-12-01 (Tuesday — Off day. CBA expires 10:59 PM CT tonight — lockout imminent. Hiromi Itoh physical still pending. Michael King OFFICIAL 4yr/$108M back to Padres — Cubs confirmed out. 2027 rotation gap: Horton + Brown both out until mid-2027. NL Central: Brewers WS champs, Cubs committed $240M+.)
-- **Stories:** 6
-- **X posts:** 6
+- **Date:** 2026-12-02 (Wednesday — Off day. MLB LOCKOUT DAY 1 — CBA expired 11:59 PM ET December 1. Hiromi Itoh OFFICIAL (1yr/$8M, physical cleared, deal announced Dec 1). 10th work stoppage in MLB history. All transactions frozen. Winter Meetings canceled. Cubs entered lockout with Rogers + Sato + Itoh locked in — $240M+ committed.)
+- **Stories:** 5
+- **X posts:** 5
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled — 6 stories, 6 X posts, all clear (validation PASS)
-- **07-content-data.json:** ✅ Valid JSON, all 6 posts with posting_time (7:00 AM / 9:30 AM / 3:45 PM / 6:30 PM / 8:00 PM / 9:30 PM CT). Char counts: 266/271/274/271/279/261. All in 260–280 range ✅
+- **Compiler:** ✅ Valid JSON compiled — 5 stories, 5 X posts, all clear (validation PASS)
+- **07-content-data.json:** ✅ Valid JSON, all 5 posts with posting_time (7:00 AM / 9:30 AM / 6:30 PM / 8:00 PM / 9:30 PM CT). Char counts: 278/279/265/274/269. All in 260–280 range ✅
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. All 6 stories PASS. One correction applied: Story 6 Itoh "done" language softened to "physical is the last piece before midnight" (physical not yet officially cleared). King 4yr/$108M HIGH confidence (ESPN Passan + MLB Trade Rumors + Bleacher Report).
-- **Note:** 12 significant insights applied. HASHTAG OVERRIDE (21st consecutive day): hashtag_count=1 WINNER (delta=0.55) → 1 hashtag (#Cubs) used. EVENING PRIORITY: 3 of 6 posts in evening window (6:30/8:00/9:30 PM CT). MORNING EXCEPTIONS: 2 morning posts (Tier 1 urgency + stat-heavy rotation analysis). MIDDAY EXCEPTION: 1 midday post (King signing news — unavoidable). TWEET LENGTH: len_260+ WINNER — all 6 tweets 260–280 chars. ALL CAPS MID-TWEET (not opener): FREEZE, WON'T, OFFICIALLY, THEIR FIRST. Opening=statement all 6. No allcaps openers.
-- **Hashtag override recommendation (21st day):** 21 consecutive days. Signal unchanged (delta=0.55, large). Recommend updating brand-voice.md from "Exactly 3 hashtags" to "1 primary hashtag (#Cubs)."
+- **Fact-check:** ✅ PASS overall. All 5 stories PASS. 22 claims checked, 0 issues found. All claims HIGH confidence. No game → no first pitch/venue claims.
+- **Note:** 11 significant findings applied. HASHTAG OVERRIDE (22nd consecutive day): hashtag_count=1 WINNER (delta=0.555) → 1 hashtag (#Cubs) used. EVENING PRIORITY: 3 of 5 posts in evening window (6:30/8:00/9:30 PM CT). MORNING EXCEPTIONS: 2 Tier 1 urgency posts (Itoh OFFICIAL overnight breaking news + Lockout Day 1). ZERO MIDDAY POSTS (midday_12_18 LOSER fully honored). TWEET LENGTH: len_260+ WINNER — all 5 tweets 260–280 chars. ALL CAPS MID-TWEET: SAWAMURA AWARD, ALL THREE, FROZEN, THREE, FREEZE, BOTH, OFFICIAL (not openers). Opening=declarative all 5. No allcaps openers. recap_longform Story 5 at 9:30 PM CT.
+- **Hashtag override recommendation (22nd day):** 22 consecutive days. Signal stable (delta=0.555, large). Recommend updating brand-voice.md from "Exactly 3 hashtags" to "1 primary hashtag (#Cubs)."
+
+## Insights Summary (2026-12-02 run — from 2026-12-02T08:30 UTC snapshot)
+- **Generated:** 2026-12-02T08:30:00Z
+- **Measured tweet count:** 58 | **Significant findings:** 11
+  1. `content_type=recap_longform` WINNER — delta=0.81 (large). Story 5 recap_longform at 9:30 PM CT. ✅
+  2. `len_bucket=260+` WINNER — delta=0.664 (large). All 5 tweets 260–280 chars (278/279/265/274/269). ✅
+  3. `posting_window=evening_18_24` WINNER — delta=0.649 (large). 3 prime posts at 6:30/8:00/9:30 PM CT. ✅
+  4. `posting_window=morning_06_12` LOSER — delta=0.587 (large). 2 morning posts (both Tier 1 urgency exceptions). ✅
+  5. `hashtag_count=1` WINNER — delta=0.555 (large). 22nd consecutive override day. ✅
+  6. `opening=allcaps_lead` LOSER — delta=0.54 (large). No tweet opens with ALL CAPS. ✅
+  7. `has_allcaps=True` WINNER — delta=0.5 (large). ALL CAPS mid-tweet in all 5 posts. ✅
+  8. `has_stat=True` WINNER — delta=0.462 (medium). Stats in every tweet. ✅
+  9. `content_type=brief` LOSER — delta=0.455 (medium). Substantive multi-paragraph posts throughout. ✅
+  10. `len_bucket=140-200` LOSER — delta=0.455 (medium). No tweets in 140-200 range. ✅
+  11. `posting_window=midday_12_18` LOSER — delta=0.403 (medium). Zero midday posts today. ✅
+
+## Pipeline Run Log
+
+### 2026-12-02 — Wednesday (Off day — MLB Lockout Day 1)
+- 5 stories | 5 X posts | JSON compiled | Fact-check PASS (22 claims, 0 issues)
+- Itoh OFFICIAL (physical cleared, 1yr/$8M) | MLB Lockout Day 1 (10th work stoppage) | Pre-lockout offseason report card | NL Central balance of power (frozen) | Nightly recap longform (Day 1 digest)
+- Insights: 22nd hashtag override, all 11 findings applied, 2 morning Tier 1 exceptions, 0 midday posts, 3 evening posts, recap_longform Story 5
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ## Insights Summary (2026-12-01 run — from 2026-12-01T08:30 UTC snapshot)
 - **Generated:** 2026-12-01T08:30:00Z

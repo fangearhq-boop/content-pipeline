@@ -5,6 +5,52 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-02 (OFF DAY — Wednesday. Offseason. MLB LOCKOUT DAY 1 — CBA expired 11:59 PM ET December 1. Hiromi Itoh: OFFICIAL (1yr/$8M, physical cleared, announced Dec 1 before lockout). MLB's 10th work stoppage. All transactions frozen. Winter Meetings (Dec. 7-9, San Diego) canceled. Cubs entered lockout with Rogers (5yr/$120M) + Sato (6yr/$120M) + Itoh (1yr/$8M) locked in — $240M+ committed. Insights: 11 findings — hashtag_count=1 WINNER (22nd consecutive override, 1 hashtag used) + len_260+ WINNER + evening_18_24 WINNER (3 of 5) + morning_06_12 LOSER (2 Tier 1 exceptions) + has_stat WINNER + has_allcaps WINNER + content_type=brief LOSER + len_140-200 LOSER + midday_12_18 LOSER minimized + opening=allcaps_lead LOSER (all declarative) + recap_longform WINNER (Story 5).)
+
+### STORY 1: Hiromi Itoh — Officially a Cub
+- **Angle:** FOLLOW UP — NEW DEVELOPMENT — physical cleared, deal officially announced Dec 1 before lockout; Sawamura Award winner (3.18 ERA, 172 IP, 159 K in 2026 for Nippon-Ham); 1yr/$8M guarantee, $11M club option for 2028; Rogers + Sato + Itoh ALL THREE locked in
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 7:00 AM CT)
+- **Follow-Up Opportunities:**
+  - Post-lockout first impressions / spring training preview
+  - Itoh vs. AL lineup comparisons
+
+### STORY 2: MLB Lockout Day 1 — Baseball Is Frozen
+- **Angle:** NEW STORY — CBA expired 11:59 PM ET December 1, lockout 12:01 AM ET December 2; 10th work stoppage in MLB history; free agency + trades + Rule 5 frozen; Winter Meetings (Dec. 7-9, San Diego) canceled; Cubs positioned well (all 3 NPB signings locked)
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 9:30 AM CT)
+- **Follow-Up Opportunities:**
+  - Lockout Day 2+ status updates
+  - New CBA deal reached → breaking post
+  - Rule 5 Draft rescheduled
+
+### STORY 3: Cubs Pre-Lockout Offseason Final Report Card
+- **Angle:** NEW SYNTHESIS — Final scorecard with freeze now in effect; THREE new starters: Sato (6yr/$120M), Rogers (5yr/$120M), Itoh (1yr/$8M); depth: Yarbrough + McDermott; $240M+ committed; holes: Horton + Brown out until mid-2027; LF/RF depth TBD post-lockout
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 6:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Post-lockout offseason additions
+  - Spring training roster finalization
+
+### STORY 4: NL Central Balance of Power — The Lockout Pauses Everything
+- **Angle:** FOLLOW UP — NEW ANGLE — Brewers 2026 WS champs frozen equally; no counterpunches possible; Cubs bet $240M on unseating them; Cardinals in full rebuild; two-team NL Central race on pause; lockout is the great equalizer
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Brewers/Cubs moves comparison
+  - Spring training division preview
+
+### STORY 5: Nightly Recap Longform — Lockout Day 1
+- **Angle:** RECAP LONGFORM — Day 1 nightly digest; Itoh OFFICIAL recap; lockout confirmed + Winter Meetings gone; THREE new starters before the freeze; Cubs bet $240M on unseating the Brewers; race on pause
+- **Tier:** 2 (recap)
+- **Content type:** recap_longform
+- **Content Produced:** X Text Post (1 post — 9:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Day 2 lockout update
+  - CBA deal reached → breaking recap
+
+---
+
 ## 2026-12-01 (OFF DAY — Tuesday. Offseason. CBA expires 10:59 PM CT tonight — lockout imminent, no deal expected. Hiromi Itoh: physical still pending (race against lockout clock). Michael King: OFFICIAL 4yr/$108M back to Padres — Cubs confirmed out. 2027 rotation gap: Horton (TJ) + Brown (cervical spine surgery Nov 9) both out until mid-2027. NL Central: Brewers 2026 WS champs, Cubs committed $240M+. Insights: 12 findings — hashtag_count=1 WINNER (21st consecutive override, 1 hashtag used) + len_260+ WINNER + evening_18_24 WINNER (3 of 6) + morning_06_12 LOSER (2 exceptions) + has_stat WINNER + has_allcaps WINNER + content_type=brief LOSER + len_140-200 LOSER + midday_12_18 LOSER minimized + opening=statement WINNER (all 6) + opening=allcaps_lead LOSER + has_score N/A (off day).)
 
 ### STORY 1: Hiromi Itoh — Race Against the Lockout Clock
