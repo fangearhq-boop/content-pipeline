@@ -393,97 +393,188 @@ def exclude_hosts_from_config(config):
 # not change source listing above (a Fanrecap link may still be shown).
 # ---------------------------------------------------------------------------
 
+
 _FANRECAP_DOMAINS = ('fanrecap.com', 'fanbeat.win')
 # The word, not our X handle (@CubsFanRecap) and not inside another word.
 _FANRECAP_WORD_RE = re.compile(r'(?i)(?<![\w@])fan\s?recap(?:\.com)?(?!\w)')
-_HOSTLIKE_RE = re.compile(r'(?i)\b(?:https?://)?(?:[a-z0-9-]+\.)+[a-z]{2,}(?:/\S*)?')
-# Source parts that name nobody. They do not confirm next to Fanrecap.
-_UNNAMED_RE = re.compile(
-    r'(?i)\b(?:same|above|multiple|various|several|other|consistent|story history|'
-    r'search(?:es)?|snippets?|outlets|reports|sources|coverage|web)\b')
-_SOURCE_HEADER_RE = re.compile(r'(?i)source|verification|evidence')
-_VERIFIED_RE = re.compile(r'✅|\bPASS(?:ED)?\b|\bVERIFIED\b|\bCONFIRMED\b')
-_NOT_VERIFIED_RE = re.compile(r'❌|⚠️|⚠|\bFAIL(?:ED)?\b|\bUNVERIFIED\b|\bFLAGGED\b|\bUNVERIFIABLE\b')
-_PART_SPLIT_RE = re.compile(r'\s*(?:,|;|\+|\band\b|&|/(?!/))\s*')
+# A full URL (scheme to the next space or closing bracket).
+_FULL_URL_RE = re.compile(r'(?i)https?://[^\s<>"\'`|\])]+')
+# A bare domain: labels ending in a letters-only TLD that is not followed by
+# a word character ("fanrecap.com7" is not fanrecap.com).
+_BARE_HOST_RE = re.compile(r'(?i)(?<![\w@.-])((?:[a-z0-9-]+\.)+[a-z]{2,})(?![\w-])(?:/[^\s|)\]]*)?')
+_QUOTED_RE = re.compile(r'"[^"]*"|“[^”]*”|‘[^’]*’')
+# A citation that was not checked does not confirm.
+_NEGATED_RE = re.compile(
+    r'(?i)\b(?:not|no|never|pending|unverified|unconfirmed|could ?n[o\']t|couldn\'t|'
+    r'cannot|can\'t|failed|to (?:check|verify|confirm)|tbd)\b')
+# Named outlets and official sources that confirm a fact (case-insensitive,
+# whole words). Fanrecap is never on this list.
+_INDEPENDENT_OUTLETS = (
+    'mlb stats api', 'stats api', 'mlb.com', 'press release', 'team pr',
+    'cubs pr', 'cubs.com', 'series-context snapshot', 'box score', 'gamelog',
+    'espn', 'the athletic', 'athletic', 'mlb trade rumors', 'mlbtr', 'trade rumors',
+    'chicago tribune', 'tribune', 'sun-times', 'sun times', 'marquee', 'associated press',
+    'ap', 'ap wire', 'reuters', 'yahoo sports', 'yahoo', 'cbs sports', 'cbs', 'fox sports',
+    'fox', 'nbc sports', 'nbc', 'usa today', 'baseball-reference', 'baseball reference',
+    'fangraphs', 'spotrac', 'cot\'s', 'bleacher nation', 'bleed cubbie blue', 'cubs insider',
+    'last word on sports', 'sports illustrated', 'si', 'on si', 'onsi', 'the score',
+    'abc news', 'cbs news', 'nbc news', 'wgn', '670 the score', 'audacy', 'ringer',
+    'bleacher report', 'the sporting news', 'sporting news', 'new york post', 'ny post',
+    'wall street journal', 'new york times', 'washington post', 'formula1.com', 'fia',
+    'autosport', 'the race', 'motorsport.com', 'pga tour', 'pgatour.com', 'golf channel',
+    'golf digest', 'atp', 'wta', 'tennis.com', 'bbc', 'sky sports', 'wikipedia',
+)
+_OUTLET_RE = re.compile(
+    r'(?i)(?<![\w.-])(?:' + '|'.join(re.escape(o) for o in sorted(_INDEPENDENT_OUTLETS, key=len, reverse=True))
+    + r')(?![\w-])')
+_CLAIM_HEADER_RE = re.compile(r'(?i)^\W*(?:claim|fact|statement|item)\b')
+_VERDICT_HEADER_RE = re.compile(r'(?i)status|result|verdict|verified|confidence|outcome')
+_NEGATIVE_VERDICT_RE = re.compile(
+    r'(?i)❌|⚠|✗|\bfail(?:ed|s)?\b|\bunverified\b|\bunverifiable\b|\bnot (?:verified|confirmed)\b|'
+    r'\bincorrect\b|\bfalse\b|\bremoved\b|\bdropped\b|\bpending\b|\bflagged\b|\bheld\b')
+_DELIM_CELL_RE = re.compile(r'^\s*:?-{2,}:?\s*$')
+# Columns that quote the copy or describe the row, never a source.
+_NOT_EVIDENCE_HEADER_RE = re.compile(r'(?i)^\W*(?:context|copy|text|excerpt|post|type|priority|#|story)\W*$')
+
+
+def _hosts_in(text):
+    """(hosts, text with every URL and bare domain removed)."""
+    hosts = []
+
+    def full(match):
+        hosts.append(host_of(match.group(0)))
+        return ' '
+    rest = _FULL_URL_RE.sub(full, str(text or ''))
+
+    def bare(match):
+        hosts.append(host_of('https://' + match.group(1)))
+        return ' '
+    rest = _BARE_HOST_RE.sub(bare, rest)
+    return [h for h in hosts if h], rest
+
+
+def _plain(text):
+    """Markdown off: links become 'label url', emphasis marks go."""
+    text = _MD_LINK_RE.sub(lambda m: f' {m.group(1)} {m.group(2)} ', str(text or ''))
+    return re.sub(r'[*_`]+', '', text)
 
 
 def is_fanrecap(text):
     """True for a Fanrecap host (any subdomain, any scheme) or the word Fanrecap."""
-    text = str(text or '')
-    for match in _HOSTLIKE_RE.finditer(text):
-        raw = match.group(0)
-        host = host_of(raw if '://' in raw else 'https://' + raw)
-        if any(_host_matches(host, d) for d in _FANRECAP_DOMAINS):
-            return True
-    return bool(_FANRECAP_WORD_RE.search(_HOSTLIKE_RE.sub(' ', text)))
-
-
-def _independent_part(part):
-    """A named source that is not Fanrecap: a non-Fanrecap URL or an outlet name."""
-    part = _strip_md(part).strip(' .()[]')
-    if not part or is_fanrecap(part):
-        return False
-    if _HOSTLIKE_RE.search(part):
+    hosts, rest = _hosts_in(_plain(text))
+    if any(_host_matches(h, d) for h in hosts for d in _FANRECAP_DOMAINS):
         return True
-    if _UNNAMED_RE.search(part):
-        return False
-    return bool(re.search(r'[A-Z]', part))
+    return bool(_FANRECAP_WORD_RE.search(rest))
 
 
-def _cells(line):
-    return [c.strip() for c in line.strip().strip('|').split('|')]
+def independent_sources(text):
+    """Named non-Fanrecap sources cited affirmatively in ``text``.
+
+    A non-Fanrecap URL or host, or a recognized outlet/official source name.
+    Quoted headlines are ignored (a title is not a source). A clause that
+    says the citation was not checked ("not verified via ESPN", "ESPN
+    lookup pending") does not count. Default-deny: unnamed text never counts.
+    """
+    found = []
+    for clause in re.split(r'[;,+&]|\band\b|\s/\s', _plain(text)):
+        if _NEGATED_RE.search(clause):
+            continue
+        hosts, rest = _hosts_in(clause)
+        found.extend(h for h in hosts
+                     if not any(_host_matches(h, d) for d in _FANRECAP_DOMAINS))
+        rest = _QUOTED_RE.sub(' ', rest)
+        rest = _FANRECAP_WORD_RE.sub(' ', rest)
+        found.extend(m.group(0).lower() for m in _OUTLET_RE.finditer(rest))
+    return found
+
+
+def _split_row(line):
+    """Cells of one markdown table row. Escaped pipes stay in the cell."""
+    line = line.strip()
+    if line.startswith('|'):
+        line = line[1:]
+    if line.endswith('|') and not line.endswith('\\|'):
+        line = line[:-1]
+    return [c.strip().replace('\\|', '|') for c in re.split(r'(?<!\\)\|', line)]
+
+
+def _tables(lines):
+    """Yield (header cells, [row cells, ...]) for each markdown table."""
+    lines = list(lines)
+    i = 0
+    while i < len(lines) - 1:
+        header, delim = lines[i], lines[i + 1]
+        if re.search(r'(?<!\\)\|', header) and re.search(r'(?<!\\)\|', delim):
+            dcells = _split_row(delim)
+            if dcells and all(_DELIM_CELL_RE.match(c) for c in dcells):
+                rows = []
+                j = i + 2
+                while j < len(lines) and lines[j].strip() and re.search(r'(?<!\\)\|', lines[j]):
+                    rows.append(_split_row(lines[j]))
+                    j += 1
+                yield _split_row(header), rows
+                i = j
+                continue
+        i += 1
+
+
+def scan_fanrecap_log(lines):
+    """``(flagged claims, tables checked, rows checked)``.
+
+    Every markdown table is read. The claim is the Claim column (else the
+    first cell). Verdict columns are Status / Result / Verdict / Verified /
+    Confidence. A row counts as passed unless a verdict cell is explicitly
+    negative (default-deny: "HIGH", "✓", "CORRECTED" all count as passed).
+    Every other cell is evidence. A passed row that cites Fanrecap and names
+    no independent source is flagged.
+    """
+    flagged, tables, rows_seen = [], 0, 0
+    for header, rows in _tables(lines):
+        tables += 1
+        claim_col = next((k for k, c in enumerate(header) if _CLAIM_HEADER_RE.match(c)), 0)
+        verdict_cols = [k for k, c in enumerate(header) if _VERDICT_HEADER_RE.search(c) and k != claim_col]
+        skip_cols = {k for k, c in enumerate(header) if _NOT_EVIDENCE_HEADER_RE.match(c)}
+        for cells in rows:
+            rows_seen += 1
+            verdicts = [cells[k] for k in verdict_cols if k < len(cells)]
+            if any(_NEGATIVE_VERDICT_RE.search(_plain(v)) for v in verdicts):
+                continue
+            if verdicts and not any(v.strip() for v in verdicts):
+                continue  # no verdict written yet: not a pass
+            evidence = [c for k, c in enumerate(cells)
+                        if k != claim_col and k not in verdict_cols and k not in skip_cols]
+            blob = ' ; '.join(evidence)
+            if not is_fanrecap(blob):
+                continue
+            if not independent_sources(blob):
+                flagged.append(cells[claim_col] if claim_col < len(cells) else cells[0])
+    return flagged, tables, rows_seen
 
 
 def fanrecap_only_rows(text):
-    """Claims marked verified whose named sources are only Fanrecap.
-
-    Reads every markdown table that has a Source / Verification / Evidence
-    column. Default-deny: a part that names nobody ("multiple outlets",
-    "same sources above") does not count when Fanrecap is in the row.
-    Returns the Claim cell (or the first cell) of each flagged row, in order.
-    """
-    flagged = []
-    source_col = None
-    claim_col = 0
-    for line in str(text or '').splitlines():
-        if not line.lstrip().startswith('|'):
-            source_col = None
-            continue
-        cells = _cells(line)
-        if all(re.fullmatch(r':?-{2,}:?', c) for c in cells if c):
-            continue
-        if source_col is None:
-            source_col = next((i for i, c in enumerate(cells) if _SOURCE_HEADER_RE.search(c)), -1)
-            claim_col = next((i for i, c in enumerate(cells) if c.strip().lower() == 'claim'), 0)
-            continue
-        if source_col < 0 or source_col >= len(cells):
-            continue
-        rest = ' '.join(c for i, c in enumerate(cells) if i != source_col)
-        if not _VERIFIED_RE.search(rest) or _NOT_VERIFIED_RE.search(rest):
-            continue
-        source = cells[source_col]
-        if not is_fanrecap(source):
-            continue
-        parts = [p for p in _PART_SPLIT_RE.split(source) if p.strip()]
-        if not any(_independent_part(p) for p in parts):
-            flagged.append(cells[claim_col] if claim_col < len(cells) else cells[0])
-    return flagged
+    """Claims marked passed whose only named source is Fanrecap."""
+    return scan_fanrecap_log(str(text or '').splitlines())[0]
 
 
 def check_fanrecap_log(path, out=print):
-    """CLI body. 0 when no row is flagged, 2 when one is or the file is missing."""
+    """CLI body. 0 when no row is flagged; 2 when one is, the file is missing,
+    or it has no table to check."""
     try:
         with open(path, encoding='utf-8') as fh:
-            text = fh.read()
+            flagged, tables, rows = scan_fanrecap_log(line.rstrip('\n') for line in fh)
     except OSError as exc:
         out(f'FANRECAP CHECK: could not read {path} ({exc}). Do not mark the fact-check PASS.')
         return 2
-    flagged = fanrecap_only_rows(text)
+    if tables == 0:
+        out(f'FANRECAP CHECK: no claim table found in {path}; nothing was checked. '
+            'Do not mark the fact-check PASS until it has one.')
+        return 2
     for claim in flagged:
         out(f'FANRECAP ONLY (d465, discovery only): "{claim}" needs a source other than Fanrecap. '
             'Do not mark it PASS.')
     if not flagged:
-        out('FANRECAP CHECK: every verified claim has a source other than Fanrecap.')
+        out(f'FANRECAP CHECK: {rows} row(s) in {tables} table(s) checked; '
+            'no passed claim relies on Fanrecap alone.')
     return 2 if flagged else 0
 
 
