@@ -5,6 +5,65 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 2, 2026
+
+### Story 1: Lockout Is Official — Baseball's Second Work Stoppage in Five Years Begins
+- **Date:** 2026-12-02
+- **Tier:** 1
+- **Classification:** FOLLOW UP (CBA expired Dec 1; lockout confirmed)
+- **Angle:** Lockout begins 12:01 AM Dec 2. All 40-man roster transactions frozen — no FA signings, trades, extensions, arbitration. MLBPA calls it "needless lockout, owners planned this for years." Manfred says committed to deal without disrupting 2027. No talks scheduled. 10th work stoppage in MLB history, 2nd in 5 years.
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - First bargaining session announcement
+  - Spring training timeline pressure (Feb 13-15 P&C report date)
+  - Any creative structuring proposals (hybrid cap/luxury tax)
+
+### Story 2: 46 Players Frozen — The Unsigned Free Agents Stuck in Limbo
+- **Date:** 2026-12-02
+- **Tier:** 1
+- **Classification:** NEW STORY (lockout freeze of unsigned FAs)
+- **Angle:** 46 of 188 free agents unsigned when lockout hit. Cannot negotiate until new CBA. Marquee names: Raisel Iglesias (sought $14-20M), Pete Fairbanks (multi-year deal). Both chose to wait rather than take below-market money. Minor league deals and NPB posting window still permitted.
+- **Content Produced:** Article (article-02, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - FA market activity when lockout resolves
+  - Compressed spring training for late signers
+  - Team roster gaps from frozen market
+
+### Story 3: MLB vs. MLBPA — The Salary Cap Fight That Shut Baseball Down
+- **Date:** 2026-12-02
+- **Tier:** 2
+- **Classification:** FOLLOW UP (ongoing CBA saga)
+- **Angle:** Cap explainer: MLB proposed $258.2M cap / $180.2M floor. Union refuses any cap citing NFL/NBA precedent of suppressed player earnings. MLB also proposed min salary $1M (from $780K), Pre-Arb Bonus Pool +30% to $65M. All 30 owners voted unanimously. MLBPA unmoved. MLB filed preemptive federal lawsuit Nov 25.
+- **Content Produced:** Article (article-03, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Federal lawsuit developments
+  - Any hybrid cap/luxury tax proposal
+  - Union response to lawsuit
+
+### Story 4: Marte Stays — D-Backs Enter Lockout With Franchise Player Intact
+- **Date:** 2026-12-02
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Marte trade deadline; multiple suitors Nov)
+- **Angle:** Ketel Marte exercised 10-and-5 rights to block trade. Blue Jays most interested but priced out ($215M+ committed to Chisholm/Taira/Morejon). Orioles/Padres/Rays couldn't structure compelling offer. Marte signed 6yr/$116.5M extension through 2031. Reports: "happy to still be with D-backs." Arizona enters lockout with franchise cornerstone intact.
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - D-backs competitive outlook for 2027
+  - Marte's role in Arizona going forward
+  - Blue Jays offseason reset after losing Marte pursuit
+
+### Story 5: The 2027 Season Math — When Does a Deal HAVE to Happen?
+- **Date:** 2026-12-02
+- **Tier:** 2
+- **Classification:** NEW STORY (season timeline analysis)
+- **Angle:** Opening Day March 25. P&C report ~Feb 13 (73 days from Dec 2). 2021 lockout lasted 99 days → Mar 11 resolution would barely save 162-game season. Unrecoverable threshold: ~April 26 (~115 days). Manfred calls losing games "disastrous outcome." Both sides have incentive to move but cap dispute has no obvious middle ground.
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Bargaining session announcements
+  - Spring training disruption updates
+  - Game loss announcements if stoppage extends
+
+---
+
 ## December 1, 2026
 
 ### Story 1: CBA Expires Tonight — The Last Day Before the Freeze

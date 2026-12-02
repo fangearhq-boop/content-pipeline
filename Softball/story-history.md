@@ -5437,3 +5437,61 @@ _This file tracks every story covered, the angle used, content produced, and fol
 - **Follow-Up Opportunities:**
   - Tennessee targeted portal addition
   - Mardjetko 2027 season preview
+
+---
+
+## 2026-12-02
+
+### Story 1: Signing Day Window Opens — Class of 2027 Written Offers Go Official
+- **Date:** 2026-12-02
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Signing Day preview Dec 1 — now live)
+- **Angle:** Second signing window for Class of 2027 opens Dec 2–4. First time signing window and transfer portal are open simultaneously. NLI eliminated Oct 2024; programs now sign athletics aid agreements. OU No. 1 D1Softball (Williams, Hilliard, Hutchens enrolled). LSU No. 1 Softball America (Gonglik, Bryant No. 22, Cooper No. 29, Seifert No. 32). Recruits weighing written offers vs. waiting for portal eligibility.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 2–4 signing announcements
+  - Class ranking updates post-signing
+  - Prospects who choose portal over signing
+
+### Story 2: Saylor Davis — Day 2 of the Portal Race
+- **Date:** 2026-12-02
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1 — now Day 2)
+- **Angle:** Davis officially in portal (3 years eligibility, left-handed power pitcher). Oklahoma State 35-20, Gajewski "major reset." Arizona frontrunner (lost Torres to TTU). Ole Miss, Auburn, Texas A&M competing. Official visit window Dec 1–7 — visits must complete before Dec 8 dead period.
+- **Content Produced:** Article (article-02, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Official visit announcements (Arizona first?)
+  - Davis commitment
+  - Dead period impact if no commitment by Dec 7
+
+### Story 3: OU's December Surge — Deepest Roster in College Softball
+- **Date:** 2026-12-02
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU portal adds ongoing — new framing of full picture)
+- **Angle:** OU already has: No. 1 D1Softball class (Williams, Hilliard, Reynolds, Hutchens enrolled), portal adds Berzon (2x NFCA All-American from LSU) + Guachino (3 years eligible, 16-11, 3.43 ERA from Ole Miss), Wells (39 HR, NFCA Freshman of Year), Kavan (2x WCWS MOP). Still actively in December portal.
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - OU December portal add announcement
+  - Final December class ranking update
+
+### Story 4: Arizona's December Checklist — Four Things Before the Dead Period
+- **Date:** 2026-12-02
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Arizona pitching crisis ongoing — new frame: 6-day checklist)
+- **Angle:** Caitlin Lowe's 4-task checklist: land Davis (or equivalent ace), add reliever depth, complete all official visits by Dec 7, protect existing roster from reverse portal. Arizona went 15-2 in fall. Big 12 DPOY Shockey back. 10 letterwinners returning. Need pitcher to become WCWS contender.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment to Arizona
+  - Arizona official visit announcements
+  - Checklist completion status by Dec 7
+
+### Story 5: LSU's Portal Paradox — Torina Rebuilds From 9 Exits
+- **Date:** 2026-12-02
+- **Tier:** 2
+- **Classification:** FOLLOW UP (LSU departures covered multiple dates — new controlled reconstruction frame)
+- **Angle:** LSU had 9 portal departures (most in program history) including Heavener (2.81 ERA, 128 K). Also holds No. 1 Softball America class (Gonglik, Bryant No. 22, Cooper No. 29, Seifert No. 32). Torina backed by AD through 2028. Actively adding in December portal. Parallel to Texas Tech June rebuild.
+- **Content Produced:** Article (article-05, Sarah Mitchell), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - LSU December portal commitments
+  - Beth Torina's rebuild vs. class synergy
+  - LSU 2027 preseason projection
