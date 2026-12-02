@@ -36,7 +36,7 @@
 
 ## Pipeline Run Log
 
-### 2026-11-30 — Monday (Off day — CBA lockout eve)
+### 2026-11-30 — Monday (Off day)
 - 5 stories | 5 X posts | JSON compiled | Fact-check PASS (all 5 stories)
 - covered: Teruaki Sato | CBA | Michael King | Ryan Yarbrough | Offseason recap longform
 - Insights: 20th hashtag override, all 12 findings applied, 0 morning posts, 3 evening posts, recap_longform Story 5

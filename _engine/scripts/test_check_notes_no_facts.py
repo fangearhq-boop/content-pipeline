@@ -18,7 +18,16 @@ _spec = importlib.util.spec_from_file_location("check_notes_no_facts", os.path.j
 guard = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(guard)
 
-HEADER = "\n".join(guard.HEADER)
+# The header, written out by hand (not taken from the guard).
+HEADER_LINES = (
+    "> NARRATIVE AND STYLE ONLY. These notes record what we covered and when, the angle, "
+    "tier, format and posting slot. They are never evidence for a fact.",
+    "> No roster, injury, IL, contract, transaction, rotation, count, record or status fact "
+    "goes here. Facts come from verified sources each run (MLB Stats API via "
+    "Cubs/mlb_roster.py and Cubs/mlb_schedule.py, or an article cited in that run).",
+    "> `python _engine/scripts/check_notes_no_facts.py` fails when a fact-shaped line is added.",
+)
+HEADER = "\n".join(HEADER_LINES)
 
 
 def _read(rel):
@@ -66,6 +75,16 @@ FACT_LINES = [
     ("TWENTY-FOUR HOURS until the lockout: 1 day left", "countdown"),
     ("Kaima Taira to Toronto Blue Jays", "team move"),
     ("PCA wins NL MVP", "result/award"),
+    # Round-1 class R2 (guard gaps), lines found in the first reduction or by reviewers.
+    ("Michael King Opt-Out Clock Is Now Running", "transaction"),
+    ("Bregman Enters June on 11-Game Hitting Streak", "stat line"),
+    ("Horton Building Toward 30+ Starts", "stat line"),
+    ("Bregman has 7 hits", "stat line"),
+    ("Cubs are 88–74", "stat line"),
+    ("The 6th starter is Wiggins", "roster/rotation"),
+    ("Cabrera penciled in as SP3", "roster/rotation"),
+    ("Imanaga back in 2027", "roster/rotation"),
+    ("Off day — CBA lockout eve", "roster/rotation"),
 ]
 
 
@@ -77,12 +96,27 @@ def test_flags_each_fact_kind(line, kind):
 # G3
 NARRATIVE_LINES = [
     "- covered 2026-11-30: Michael King | NEW DEVELOPMENT | tier 2 | X Text Post, 6:30 PM CT",
-    "- covered 2026-11-29: CBA — Lockout Eve | FOLLOW UP | tier 1 to 2 | X Text Post, 3:45 PM CT",
+    "- covered 2026-11-29: CBA | FOLLOW UP | tier 1 to 2 | X Text Post, 3:45 PM CT",
     "## 2026-11-30 (OFF DAY)",
     "- 5 stories | 5 X posts | JSON valid | Fact-check PASS (3 MEDIUM flags)",
     "- **Date:** 2026-11-30 (Monday — Off day.)",
     "- covered: Teruaki Sato | CBA | Michael King | Ryan Yarbrough | Offseason recap longform",
+    # Round-1 class R8: neutral event labels pass...
+    "- covered 2026-07-28: Trade Deadline | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT",
+    "- covered 2026-11-20: Signing preview | NEW STORY | tier 2 | X Text Post",
+    "- covered 2026-06-20: Injury coverage | FOLLOW UP | tier 2 | X Text Post",
+    "- covered 2026-07-04: Game recap: Cardinals vs Cubs | tier 1 | X Text Post, 9:30 AM CT",
 ]
+
+
+# ...but a claim next to a neutral label is still caught.
+@pytest.mark.parametrize("line,kind", [
+    ("- covered 2026-07-28: Trade Deadline — Skubal deal looming", "transaction"),
+    ("- covered 2026-11-20: Signing preview — Sato signed", "transaction"),
+    ("- covered 2026-06-20: Injury coverage — Brown out for the season", "injury/IL"),
+])
+def test_neutral_label_does_not_hide_a_claim(line, kind):
+    assert kind in guard.fact_kinds(line)
 
 
 @pytest.mark.parametrize("line", NARRATIVE_LINES)
@@ -99,10 +133,25 @@ def test_missing_header_fails(tmp_path, capsys):
 
 
 def test_header_lookalike_is_checked(tmp_path):
-    lookalike = guard.HEADER[0] + " Sato is a Cub."
+    lookalike = HEADER_LINES[0] + " Sato is a Cub."
     problems, header_ok = guard.scan_text("story-history.md", HEADER + "\n" + lookalike + "\n")
     assert header_ok is True
     assert len(problems) == 1 and problems[0][0] == 4
+
+
+# Round-1 class R9: only the exact, ordered block near the top counts as the header.
+def test_header_must_be_exact_ordered_block_near_top():
+    title = "# Chicago Cubs Fan HQ — Story History\n\n"
+    assert guard.scan_text("story-history.md", title + HEADER + "\n")[1] is True
+    reordered = "\n".join([HEADER_LINES[1], HEADER_LINES[0], HEADER_LINES[2]])
+    assert guard.scan_text("story-history.md", title + reordered + "\n")[1] is False
+    split = "\n".join([HEADER_LINES[0], "", HEADER_LINES[1], HEADER_LINES[2]])
+    assert guard.scan_text("story-history.md", title + split + "\n")[1] is False
+    displaced = title + "\n" * 10 + HEADER + "\n"
+    problems, ok = guard.scan_text("story-history.md", displaced)
+    assert ok is False
+    # Not exempt once displaced: "record" (13), "IL"/"transaction" (14), "added" (15).
+    assert [p[0] for p in problems] == [13, 14, 15]
 
 
 def test_fact_line_fails_main(tmp_path, capsys):
@@ -130,6 +179,16 @@ def test_style_loop_exempt_only_in_pipeline_status():
     assert len(problems) == 1
 
 
+# Round-1 class R7: the exemption covers GS-92 style lines only, not coverage rows
+# or run-log rows after an Insights section's next heading of any level.
+def test_style_exemption_does_not_cover_coverage_or_run_log_rows():
+    text = ("# Cubs Pipeline Status\n" + HEADER + "\n## Insights Summary (x)\n"
+            "- `hashtag_count=1` WINNER\n### 2026-11-30 run log\n- King is unsigned\n"
+            "- covered: King hook — King is unsigned | tier 2\n")
+    problems, _ = guard.scan_text("Cubs/pipeline-status.md", text)
+    assert [p[0] for p in problems] == [8, 9]
+
+
 # G6: at #28 head 2475903 the file had 1235 "### STORY" headings over 200 distinct
 # dates (git show 2475903:Cubs/story-history.md); sample dates spread across the year.
 def test_story_history_keeps_every_covered_day():
@@ -141,6 +200,10 @@ def test_story_history_keeps_every_covered_day():
         assert f"## {day}" in text and f"- covered {day}: " in text, day
     assert "### STORY" not in text
     assert "**Angle:**" not in text
+    # Round-1 class R1: topics and slots kept where the old entry had them.
+    assert "- covered 2026-11-30: Offseason Recap Longform | tier 2 | X Text Post recap_longform, 9:30 PM CT" in text
+    assert "- covered 2026-07-04: Game recap: Cardinals vs Cubs | " in text
+    assert text.count("topic withheld") <= 6
 
 
 # G7

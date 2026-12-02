@@ -91,7 +91,7 @@ python _engine/scripts/verify-facts.py --niche {NICHE} {DATE}
 - Fix ALL character count violations (>280 chars)
 - Verify HIGH priority claims for Tier 1-2 stories
 - Two secondary sites agreeing is not verification for a start time, a venue, or a game stat when an official league source exists
-- Cubs: the script above also runs inside `verify-facts.py`. Exit 2 means the fact-check failed. Fix the copy to the official Central time and `venue.name`
+- Cubs: the script above also runs inside `verify-facts.py`. Exit 2 means the fact-check failed. Fix the copy to the official Central time and `venue.name`. A "Notes-file source HOLD" means a research line's only source is story-history, pipeline-status or earlier research: add this run's source (league feed or dated article) or cut the claim; deleting the citation alone is not a fix
 - Output: `06-fact-check-log.md`
 - **GATE: Must pass before Step 13**
 

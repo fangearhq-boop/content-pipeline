@@ -47,7 +47,8 @@ FACT_PATTERNS = (
         rf"\b{_NUM}\b(?:\s+[\w'-]+){{0,3}}\s+{_ROSTER_NOUN}\b"
         r"|\b\d{1,2}\s*(?:/|of)\s*40\b|\b\d{2}-man roster\b|\bopening day (?:roster|starter)\b"
         r"|\brotation (?:is |has )?(?:empty|broken|blank|set|full|crisis|emergency)\b"
-        r"|\bblank slate\b", re.I)),
+        r"|\bblank slate\b|\b\d+(?:st|nd|rd|th)\s+(?:starter|spot|arm|SP|reliever)\b|\bSP\d\b"
+        r"|\bpenciled in\b|\bback in \d{4}\b|\blockout (?:eve|looms|begins|starts|is)\b", re.I)),
     ("injury/IL", re.compile(
         r"\bIL\b|\bTJ\b|\bMRI\b|(?i:\binjured list\b|\binjur(?:y|ies|ed)\b|\bsurger(?:y|ies)\b"
         r"|\btommy john\b|\brehab\w*|\bout (?:for|until|through|indefinitely)\b|\bout \w+ weeks\b"
@@ -61,7 +62,7 @@ FACT_PATTERNS = (
         r"|trade[sd]?|release[sd]?|DFA(?:'?d)?|designated for assignment|claimed|claims? off"
         r"|waive[sdr]?|waivers|outright(?:s|ed)?|non-tender(?:ed)?|acquir(?:e|es|ed)"
         r"|extension|extend(?:s|ed)|deal|deals|contract|QO|qualifying offer"
-        r"|opt(?:s|ed)? out|retire[sd]?|hire[sd]?|hiring|named|names|promot\w+|recall\w*"
+        r"|opt(?:s|ed)?[- ]outs?|retire[sd]?|hire[sd]?|hiring|named|names|promot\w+|recall\w*"
         r"|option(?:s|ed)|call(?:ed)?[- ]?ups?|protect(?:s|ed)?|expos(?:e|es|ed)"
         r"|declin(?:e|es|ed)|lock(?:s|ed)? up|earn(?:s|ed)?|trimmed|cuts?|benched"
         r"|demot\w+|advance[sd]?|circling|chasing|interest|target(?:s|ed)?"
@@ -88,41 +89,67 @@ FACT_PATTERNS = (
         r"|\b\d+-(?:day|hour)\b|\b(?:days?|hours?) left\b", re.I)),
     ("stat line", re.compile(
         r"(?<![\w.])\.\d{3}\b|\bERA\b|\bWAR\b|\bOPS\b"
-        r"|\b\d+(?:\.\d+)?\s*(?:HRs?|RBIs?|SBs?|Ks?|IP|BB|saves?|strikeouts?|innings"
-        r"|homers?|home runs|wins|losses|starts|appearances|games)\b"
-        r"|(?<![\w-])\d{1,3}-\d{1,3}(?![\w-])"
+        r"|\b\d+(?:\.\d+)?\+?\s*(?:HRs?|RBIs?|SBs?|Ks?|IP|BB|saves?|strikeouts?|innings"
+        r"|homers?|home runs|wins|losses|starts|appearances|games|hits|runs|doubles|triples|walks)\b"
+        r"|\b\d+-game\b|\bhitting streak\b"
+        r"|(?<![\w-])\d{1,3}\s?[-–—]\s?\d{1,3}(?![\w-])"
         r"|\b[A-Z][\w.'-]*\s\d{1,2},\s+[A-Z][\w.'-]*(?:\s[A-Z][\w.'-]*)?\s\d{1,2}\b", re.I)),
     ("record/standing", re.compile(
         r"\b(?:records?|standings?|games? (?:back|behind|ahead|out)|first place|last place"
         r"|\d+(?:st|nd|rd|th) place|magic number|clinch\w*|eliminat\w*)\b", re.I)),
 )
 
+# Neutral topic labels (events, not claims). Removed before matching so a topic
+# like "Trade deadline" or "Injury roundup" can be written; any claim next to
+# them is still matched.
+_NEUTRAL = re.compile(
+    r"\btrade deadline\b|\bfree agency\b|\binjury (?:roundup|bulletin|update|report|coverage)\b"
+    r"|\bsigning preview\b|\bgold gloves?\b|\ball-star (?:watch|game|break|voting)\b"
+    r"|\bmvp (?:race|watch|vote|voting)\b|\bgame recap\b", re.I)
+
 # pipeline-status.md: the insights/style-loop lines belong to run GS-92 and are
-# left byte-identical here. They are not checked by this guard.
+# left byte-identical here. They are not checked by this guard. Coverage rows
+# ("- covered") are always checked, and an Insights section ends at the next
+# heading of any level.
 _STYLE_LOOP = re.compile(r"WINNER|LOSER|has_allcaps|(?i:insights?\b|hashtag|\bhook)")
 _INSIGHTS_SECTION = re.compile(r"^##\s+Insights Summary\b")
-_ANY_H2 = re.compile(r"^#{1,2}\s")
+_ANY_HEADING = re.compile(r"^#{1,6}\s")
+_COVERAGE_ROW = re.compile(r"^\s*-\s+covered\b", re.I)
+HEADER_MAX_START = 4  # the header block must start within the first lines
 
 
 def fact_kinds(text):
     """Return the kinds of fact-shaped content found in text (empty = clean)."""
+    text = _NEUTRAL.sub(" ", text)
     return [kind for kind, rx in FACT_PATTERNS if rx.search(text)]
+
+
+def header_start(lines):
+    """0-based index where the exact, ordered header block starts, or None."""
+    n = len(HEADER)
+    for i in range(min(HEADER_MAX_START, len(lines))):
+        if tuple(lines[i:i + n]) == HEADER:
+            return i
+    return None
 
 
 def scan_text(name, text):
     """Return (problems, header_ok). problems = [(line_no, kinds, line)]."""
     is_status = os.path.basename(name) == "pipeline-status.md"
-    header = set(HEADER)
     lines = text.splitlines()
-    header_ok = all(h in lines for h in HEADER)
+    start = header_start(lines)
+    header_ok = start is not None
+    exempt = set(range(start, start + len(HEADER))) if header_ok else set()
     problems = []
     in_insights = False
-    for no, line in enumerate(lines, 1):
-        if is_status and _ANY_H2.match(line):
+    for idx, line in enumerate(lines):
+        no = idx + 1
+        if is_status and _ANY_HEADING.match(line):
             in_insights = bool(_INSIGHTS_SECTION.match(line))
-        if line in header:
+        if idx in exempt:
             continue
-        if is_status and (in_insights or _STYLE_LOOP.search(line)):
+        if (is_status and not _COVERAGE_ROW.match(line)
+                and (in_insights or _STYLE_LOOP.search(line))):
             continue
         kinds = fact_kinds(line)
         if kinds:

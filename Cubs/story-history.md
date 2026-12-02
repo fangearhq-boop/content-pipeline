@@ -17,7 +17,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-11-30: CBA Lockout | FOLLOW UP | tier 1 | X Text Post, 3:45 PM CT
 - covered 2026-11-30: Michael King | NEW DEVELOPMENT | tier 2 | X Text Post, 6:30 PM CT
 - covered 2026-11-30: Ryan Yarbrough | NEW STORY | tier 2 | X Text Post, 8:00 PM CT
-- covered 2026-11-30: Offseason Recap Longform | tier 2 | X Text Post recap_longform
+- covered 2026-11-30: Offseason Recap Longform | tier 2 | X Text Post recap_longform, 9:30 PM CT
 
 ---
 
@@ -27,7 +27,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-11-29: CBA | FOLLOW UP | tier 1 to 2 | X Text Post, 3:45 PM CT
 - covered 2026-11-29: Michael King | FOLLOW UP | tier 2 | X Text Post, 6:30 PM CT
 - covered 2026-11-29: NL Central Power Shift Bold Take | NEW ANGLE | tier 2 | X Text Post, 8:00 PM CT
-- covered 2026-11-29: Offseason Recap Longform | tier 2 | X Text Post recap_longform
+- covered 2026-11-29: Offseason Recap Longform | tier 2 | X Text Post recap_longform, 9:30 PM CT
 
 ---
 
@@ -93,7 +93,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-11-14 (OFF DAY)
 
-- covered 2026-11-14: (topic withheld: headline was fact-shaped) | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
+- covered 2026-11-14: Friday November 20 | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-11-14: AFL Wrap | FOLLOW UP | tier 3 | X Text Post, 2:30 PM CT
 - covered 2026-11-14: PCA Franchise Cornerstone | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-11-14: Rotation Market Reality | FOLLOW UP | tier 2 | X Text Post, 6:30 PM CT
@@ -125,7 +125,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-11-11 (OFF DAY)
 
-- covered 2026-11-11: NL | NEW | tier 2 | X Text Post, 7:00 AM CT
+- covered 2026-11-11: Misiorowski the Heavy | NEW | tier 2 | X Text Post, 7:00 AM CT
 - covered 2026-11-11: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-11-11: Ben Brown | NEW | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-11-11: Misiorowski | NEW — CONDITIONAL | tier 1 | X Text Post, 7:00 PM CT
@@ -139,7 +139,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-11-10: Cubs | NEW | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-11-10: Cubs Rotation | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-11-10: Pete Crow-Armstrong NL | FOLLOW UP | tier 1 | X Text Post, 7:00 PM CT
-- covered 2026-11-10: NL | NEW | tier 2 | X Text Post, 9:30 PM CT
+- covered 2026-11-10: Misiorowski and the Brewers Dominate the NL | NEW | tier 2 | X Text Post, 9:30 PM CT
 
 ---
 
@@ -191,7 +191,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 ## 2026-10-29 (OFF DAY)
 
 - covered 2026-10-29: Brewers | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
-- covered 2026-10-29: Michael King Opt-Out Clock Is Now Running | FOLLOW UP | tier 1 | X Text Post, 8:15 AM CT
+- covered 2026-10-29: Michael King | FOLLOW UP | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-10-29: Imanaga | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-10-29: Gold Gloves | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-10-29: Suzuki | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
@@ -202,7 +202,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 ## 2026-10-27 (OFF DAY)
 
 - covered 2026-10-27: Brewers Demolish Rays | FOLLOW UP | tier 2 | X Text Post, 7:00 AM CT
-- covered 2026-10-27: Michael King Opt-Out Clock Starts Tomorrow If Brewers | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
+- covered 2026-10-27: Michael King | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
 - covered 2026-10-27: Gold Gloves in 5 Days | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-10-27: Imanaga | FOLLOW UP | tier 1 | X Text Post, 10:45 AM CT
 - covered 2026-10-27: Seiya Suzuki | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
@@ -227,9 +227,9 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-10-25: Brewers rally | FOLLOW UP | tier 2 | X Text Post, 7:00 AM CT
 - covered 2026-10-25: PCA | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-10-25: Cubs | NEW STORY | tier 1 | X Text Post, 9:30 AM CT
-- covered 2026-10-25: Michael King opt-out clock accelerating | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-10-25: Michael King | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-10-25: Cubs farm director Jason Kanzler is a Mariners manager candidate | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
-- covered 2026-10-25: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
+- covered 2026-10-25: Gold Glove countdown | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-10-25: AFL Mesa Week 3 | FOLLOW UP | tier 3 | X Text Post, 5:00 PM CT
 
 ---
@@ -239,7 +239,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-10-24: Brewers | FOLLOW UP | tier 2 | X Text Post, 7:00 AM CT
 - covered 2026-10-24: Cubs | NEW STORY ANGLE | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-10-24: Steven Kwan | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-10-24: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
+- covered 2026-10-24: Gold Glove Countdown | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-10-24: Seiya Suzuki + Ian Happ Both | NEW STORY ANGLE | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-10-24: John Mallee Update | FOLLOW UP | tier 3 | X Text Post, 5:00 PM CT
 
@@ -249,7 +249,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-10-22: CBA expires December 1 | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-10-22: World Series Game 1 Tomorrow | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
-- covered 2026-10-22: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
+- covered 2026-10-22: PCA leads MLB with 26 OAA, winners Nov. 1 | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-10-22: John Mallee | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-10-22: George Kirby | NEW STORY | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-10-22: AFL Mesa update | FOLLOW UP | tier 3 | X Text Post, 5:00 PM CT
@@ -272,7 +272,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-10-20: Rays | FOLLOW UP | tier 2 | X Text Post, 7:00 AM CT
 - covered 2026-10-20: Cubs front office reshuffles | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-10-20: Michael King | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
-- covered 2026-10-20: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 2:30 PM CT
+- covered 2026-10-20: Suzuki and Happ decisions in 10 days | NEW STORY | tier 1 | X Text Post, 2:30 PM CT
 - covered 2026-10-20: Brewers in the World Series | BOLD TAKE | tier 2 | X Text Post, 5:00 PM CT
 
 ---
@@ -281,7 +281,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-10-19: ALCS G5 result | FOLLOW UP | tier 2 | X Text Post, 7:00 AM CT
 - covered 2026-10-19: Cade Horton second | NEW STORY | tier 1 | X Text Post, 9:30 AM CT
-- covered 2026-10-19: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
+- covered 2026-10-19: PCA, Happ, Suzuki | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-10-19: George Kirby | NEW STORY | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-10-19: NL Central hierarchy | FOLLOW UP | tier 3 | X Text Post, 5:00 PM CT
 
@@ -292,7 +292,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-10-18: ALCS tied | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-10-18: Seiya Suzuki standalone analysis | FOLLOW UP | tier 1 | X Text Post, 9:30 AM CT
 - covered 2026-10-18: Cubs | FOLLOW UP | tier 1 | X Text Post, 12:00 PM CT
-- covered 2026-10-18: (topic withheld: headline was fact-shaped) | NEW STORY | tier 2 | X Text Post, 2:30 PM CT
+- covered 2026-10-18: Boyd/Holmes/Rea/Webb | NEW STORY | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-10-18: Josiah Hartshorn Double-A follow-up | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-10-18: NL Central 2026 final | NEW STORY | tier 2 | X Text Post, 6:30 PM CT
 
@@ -301,7 +301,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 ## 2026-10-16 (OFF DAY)
 
 - covered 2026-10-16: Brewers | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
-- covered 2026-10-16: Cubs Have NL-Best 5 | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
+- covered 2026-10-16: Cubs Have NL-Best 5 Gold Glove Finalists | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-10-16: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-10-16: AFL | FOLLOW UP | tier 3 | X Text Post, 3:45 PM CT
 - covered 2026-10-16: Brewers in World Series | FOLLOW UP | tier 1 | X Text Post, 6:30 PM CT
@@ -312,7 +312,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-10-15: NLCS Game 3 Result | FOLLOW UP | tier 2 | X Text Post, 7:00 AM CT
 - covered 2026-10-15: Skubal | NEW STORY | tier 1 | X Text Post, 9:30 AM CT
-- covered 2026-10-15: (topic withheld: headline was fact-shaped) | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
+- covered 2026-10-15: Offseason Clock Tied to NLCS | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-10-15: AFL | NEW STORY | tier 3 | X Text Post, 3:45 PM CT
 - covered 2026-10-15: Four Straight Titles. One | FOLLOW UP | tier 1 | X Text Post, 6:30 PM CT
 
@@ -415,7 +415,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-09-24
 
-- covered 2026-09-24: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-09-24: Game recap: Marlins vs Cubs | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-09-24: Kevin Gausman Left | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-09-24: PCA | FOLLOW UP | tier 1 | X Text Post, 9:30 AM CT
 - covered 2026-09-24: Bregman + Steele Both Targeting Weekend | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
@@ -426,7 +426,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-09-23
 
-- covered 2026-09-23: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-09-23: Cubs | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-09-23: PCA | FOLLOW UP | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-09-23: Shota Imanaga Starts Tonight | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-09-23: Alex Bregman | NEW STORY | tier 1 | X Text Post, 10:45 AM CT
@@ -448,7 +448,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-09-21 (OFF DAY)
 
-- covered 2026-09-21: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-09-21: Playoff | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-09-21: PCA | FOLLOW UP | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-09-21: Swanson | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-09-21: Justin Steele Bullpen Decision Looms | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
@@ -517,7 +517,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-09-10
 
-- covered 2026-09-10: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-09-10: Gausman Gets Shelled in Milwaukee | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-09-10: NL Wild Card | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-09-10: PCA | FOLLOW UP | tier 1 | X Text Post, 1:15 PM CT
 - covered 2026-09-10: Wiggins + Steele | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
@@ -637,7 +637,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-08-28: Series Preview | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-08-28: Justin Steele | NEW STORY | tier 2 | X Text Post, 8:15 AM CT
-- covered 2026-08-28: Pete Crow-Armstrong | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
+- covered 2026-08-28: Pete Crow-Armstrong MVP Watch | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-08-28: Wild Card + Cardinals Rival Jab | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-08-28: Game Day Hype | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-08-28: Jaxon Wiggins September | FOLLOW UP | tier 3 | X Text Post, 3:45 PM CT
@@ -648,7 +648,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-08-27: Series Finale Recap | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-08-27: Dansby Swanson | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
-- covered 2026-08-27: Pete Crow-Armstrong | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
+- covered 2026-08-27: Pete Crow-Armstrong MVP Watch | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-08-27: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-08-27: Reds Series Preview | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-08-27: Iowa Cubs Prospect Spotlight | NEW STORY | tier 3 | X Text Post, 3:45 PM CT
@@ -659,7 +659,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-08-25: Game 1 Recap | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-08-25: Cardinals Rival Watch | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
-- covered 2026-08-25: Pete Crow-Armstrong | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
+- covered 2026-08-25: Pete Crow-Armstrong MVP Watch | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-08-25: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-08-25: Game 2 Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-08-25: Iowa Cubs Prospects Update | FOLLOW UP | tier 3 | X Text Post, 3:45 PM CT
@@ -727,8 +727,8 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-08-19: Game 2 Recap | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-08-19: Wrigley | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
-- covered 2026-08-19: Gausman | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-08-19: NL | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-08-19: Gausman Injury Update | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
+- covered 2026-08-19: Cubs WC1, Cards 13.5 Back | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-08-19: Game 3 Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-08-19: First Pitch Hype | NEW STORY | tier 1 | X Text Post, 1:15 PM CT
 
@@ -816,7 +816,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 ## 2026-08-09
 
 - covered 2026-08-09: Holmes Debut Recap | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
-- covered 2026-08-09: PCA Now Leads NL | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
+- covered 2026-08-09: PCA Now Leads NL MVP Race | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
 - covered 2026-08-09: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-08-09: Bregman Playoff Weapon | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-08-09: Boyd Series Finale Preview | FOLLOW UP | tier 1 | X Text Post, 12:00 PM CT
@@ -826,7 +826,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 ## 2026-08-08
 
 - covered 2026-08-08: Gausman Cubs Debut Recap | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
-- covered 2026-08-08: PCA | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
+- covered 2026-08-08: PCA MVP Race | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
 - covered 2026-08-08: Bregman Hot Streak | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-08-08: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-08-08: Clay Holmes Debut Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
@@ -874,7 +874,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-08-01: Yankees Shut Out | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-08-01: PCA | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
-- covered 2026-08-01: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 9:30 AM CT
+- covered 2026-08-01: Trade Deadline | FOLLOW UP | tier 1 | X Text Post, 9:30 AM CT
 - covered 2026-08-01: Palencia Nears | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-08-01: Game 2 Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-08-01: Wild Card Stakes | NEW STORY | tier 3 | X Text Post, 5:00 PM CT
@@ -885,7 +885,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-07-31: Cubs-Yankees Series Preview | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-31: Cardinals Series | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
-- covered 2026-07-31: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 9:30 AM CT
+- covered 2026-07-31: Trade Deadline | FOLLOW UP | tier 1 | X Text Post, 9:30 AM CT
 - covered 2026-07-31: Pitching Matchup Preview | NEW STORY | tier 1 | X Text Post, 10:45 AM CT
 - covered 2026-07-31: Antoine Kelly MLB Debut | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-07-31: Pete Crow-Armstrong | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
@@ -897,7 +897,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-07-28: Cubs | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-28: Cubs | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-28: PCA Historic 22/5/25 Feat | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-07-28: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-07-28: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-28: Game 2 Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-07-28: Cardinals Are Collapsing | NEW STORY | tier 2 | X Text Post, 5:00 PM CT
 
@@ -907,7 +907,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-07-27: Cubs at Cardinals | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-27: Taillon Rocked Again | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
-- covered 2026-07-27: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
+- covered 2026-07-27: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-07-27: Pete Crow-Armstrong | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-27: Tonight's Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-07-27: Bullpen Update | NEW STORY | tier 3 | X Text Post, 2:30 PM CT
@@ -917,9 +917,9 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-26
 
-- covered 2026-07-26: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-26: Game recap: Cubs vs Pirates | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-26: Pete Crow-Armstrong | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
-- covered 2026-07-26: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
+- covered 2026-07-26: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-07-26: Series Finale Preview | NEW STORY | tier 1 | X Text Post, 10:45 AM CT
 - covered 2026-07-26: Wild Card | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 
@@ -927,10 +927,10 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-25
 
-- covered 2026-07-25: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-25: Game recap: Cubs vs Pirates | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-25: Imanaga vs. Skenes Ace Duel Tonight | FOLLOW UP | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-25: Pete Crow-Armstrong | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-07-25: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-07-25: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-25: Imanaga Matchup Edge | FOLLOW UP | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-07-25: Wild Card Bold Take | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-07-25: Pre-Game Hype | FOLLOW UP | tier 1 | X Text Post, 5:00 PM CT
@@ -942,16 +942,16 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-07-24: Series Preview | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-24: Wild Card Stakes | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-24: Matthew Boyd's July Surge | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-07-24: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
-- covered 2026-07-24: Pete Crow-Armstrong | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
+- covered 2026-07-24: Trade Deadline 10 Days | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-07-24: Pete Crow-Armstrong MVP Watch | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-07-24: Pre-Game Hype | NEW STORY | tier 1 | X Text Post, 5:00 PM CT
 
 ---
 
 ## 2026-07-23
 
-- covered 2026-07-23: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
-- covered 2026-07-23: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 8:15 AM CT
+- covered 2026-07-23: Game recap: Tigers vs Cubs | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-23: Trade Deadline | FOLLOW UP | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-23: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-07-23: Pittsburgh Series Preview | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-07-23: Bullpen Health Check | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
@@ -961,10 +961,10 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-22
 
-- covered 2026-07-22: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-22: Game recap: Cubs vs Tigers | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-22: David Peterson Bounce-Back + Conforto's Pinch-Hit Streak (Bold Take) | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-22: Thornton | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-07-22: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-07-22: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-22: Game 3 Tonight | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-07-22: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 5:00 PM CT
 - covered 2026-07-22: Pre-Game Hype | NEW STORY | tier 1 | X Text Post, 6:30 PM CT
@@ -973,10 +973,10 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-21
 
-- covered 2026-07-21: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-21: Game recap: Tigers vs Cubs | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-21: Thornton Comebacker + Jansen Twist | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-21: Wild Card Watch | FOLLOW UP | tier 3 | X Text Post, 9:30 AM CT
-- covered 2026-07-21: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-07-21: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-21: Game 2 Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-07-21: Iowa Cubs Power Surge | NEW STORY | tier 3 | X Text Post, 3:45 PM CT
 
@@ -984,10 +984,10 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-20
 
-- covered 2026-07-20: Cubs Open 3-Game Home Series vs. Detroit Tigers | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-20: Cubs Open | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-20: Game Recap | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-20: Jameson Taillon | FOLLOW UP | tier 1 | X Text Post, 9:30 AM CT
-- covered 2026-07-20: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-07-20: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-20: Nico Hoerner | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-07-20: Don't Sleep on the Tigers | NEW STORY | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-07-20: Pre-Game Hype | NEW STORY | tier 1 | X Text Post, 6:30 PM CT
@@ -996,10 +996,10 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-19
 
-- covered 2026-07-19: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-19: Game recap: Cubs vs Twins | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-19: Matthew Boyd | FOLLOW UP | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-19: Taillon | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-07-19: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-07-19: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-19: Game 3 Rubber Match | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-07-19: Iowa | FOLLOW UP | tier 3 | X Text Post, 3:45 PM CT
 - covered 2026-07-19: Wild Card Watch | FOLLOW UP | tier 3 | X Text Post, 5:00 PM CT
@@ -1008,10 +1008,10 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-18
 
-- covered 2026-07-18: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-18: Game recap: Twins vs Cubs | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-18: Second-Half Stumble | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-18: Taillon | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-07-18: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-07-18: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-18: Game 2 Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-07-18: Owen Ayers | NEW STORY | tier 3 | X Text Post, 3:45 PM CT
 
@@ -1022,7 +1022,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-07-17: Series Preview | NEW STORY | tier 2 | X Text Post, 7:00 AM CT
 - covered 2026-07-17: PCA | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
 - covered 2026-07-17: Rotation Watch | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-07-17: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-07-17: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-17: NL Wild Card | FOLLOW UP | tier 3 | X Text Post, 12:00 PM CT
 - covered 2026-07-17: Prospect Pipeline | FOLLOW UP | tier 3 | X Text Post, 3:45 PM CT
 - covered 2026-07-17: First Pitch Hype | NEW | tier 3 | X Text Post, 6:30 PM CT
@@ -1041,7 +1041,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-15
 
-- covered 2026-07-15: PCA | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-15: PCA All-Star Game | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-15: Taillon | FOLLOW UP | tier 1 | X Text Post, 9:30 AM CT
 - covered 2026-07-15: Aroldis Chapman | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-07-15: Wild Card | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
@@ -1054,7 +1054,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-07-14: Pete Crow-Armstrong | FOLLOW UP — PCA | tier 1 | X Text Posts, 7:00 AM CT, 5:00 PM CT
 - covered 2026-07-14: Hoby Milner Emergency | NEW STORY | tier 1 | X Text Posts, 8:15 AM CT, 1:15 PM CT
 - covered 2026-07-14: Jameson Taillon | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-07-14: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-07-14: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-14: Wild Card No. 1 | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-07-14: Owen Ayers | NEW STORY | tier 3 | X Text Post, 3:45 PM CT
 
@@ -1062,7 +1062,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-13
 
-- covered 2026-07-13: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 12:00 PM CT
+- covered 2026-07-13: Game recap: Cubs vs Reds | FOLLOW UP | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-07-13: Pete Crow-Armstrong | FOLLOW UP | tier 1 | X Text Post, 1:15 PM CT
 - covered 2026-07-13: Cubs | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-07-13: Rotation Cavalry | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
@@ -1072,7 +1072,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-12
 
-- covered 2026-07-12: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-12: Game recap: Cubs vs Reds | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-12: Wild Card Race | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
 - covered 2026-07-12: Taillon Dominant at Iowa | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-07-12: PCA to Philadelphia | FOLLOW UP | tier 1 | X Text Post, 10:45 AM CT
@@ -1082,35 +1082,35 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-10
 
-- covered 2026-07-10: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-10: Game recap: Orioles vs Cubs | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-10: Cubs at Reds | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-07-10: PCA | FOLLOW UP | tier 1 | X Text Post, 1:15 PM CT
 - covered 2026-07-10: Wild Card | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-07-10: Reinforcements Coming | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
-- covered 2026-07-10: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 5:00 PM CT
+- covered 2026-07-10: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 5:00 PM CT
 - covered 2026-07-10: Pre-Game Hype | NEW STORY | tier 3 | X Text Post, 6:30 PM CT
 
 ---
 
 ## 2026-07-09
 
-- covered 2026-07-09: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-09: Game recap: Cubs vs Orioles | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-09: Pete Crow-Armstrong | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-09: Wild Card Check-In | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-07-09: Game 3 Preview | NEW STORY | tier 1 | X Text Post, 10:45 AM CT
-- covered 2026-07-09: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
+- covered 2026-07-09: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-07-09: Taillon | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 
 ---
 
 ## 2026-07-08
 
-- covered 2026-07-08: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-08: Game recap: Cubs vs Orioles | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-08: Cubs Rolling | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-08: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-07-08: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-07-08: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-08: Game 2 Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
-- covered 2026-07-08: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
+- covered 2026-07-08: Injury Roundup | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-07-08: Antoine Kelly | NEW STORY | tier 3 | X Text Post, 3:45 PM CT
 
 ---
@@ -1128,10 +1128,10 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-06
 
-- covered 2026-07-06: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-06: Game recap: Cubs vs Cardinals | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-06: FIFTY | NEW STORY | tier 2 | X Text Post, 8:15 AM CT
 - covered 2026-07-06: Owen Ayers | NEW STORY | tier 3 | X Text Post, 9:30 AM CT
-- covered 2026-07-06: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-07-06: Trade Deadline 25 Days | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-06: Taillon | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-07-06: Baltimore Series Preview | NEW STORY | tier 2 | X Text Post, 1:15 PM CT
 
@@ -1139,7 +1139,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-05
 
-- covered 2026-07-05: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-05: Game recap: Cardinals vs Cubs | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-05: PCA | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-05: Series Finale Preview | NEW STORY | tier 1 | X Text Post, 9:30 AM CT
 - covered 2026-07-05: Taillon Begins | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
@@ -1151,10 +1151,10 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-04
 
-- covered 2026-07-04: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-04: Game recap: Cardinals vs Cubs | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-04: PCA | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-04: The Whiplash Stat | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-07-04: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
+- covered 2026-07-04: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-07-04: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-07-04: Pre-Game | NEW STORY | tier 1 | X Text Post, 5:00 PM CT
 
@@ -1166,41 +1166,41 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-07-03: PCA | FOLLOW UP | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-03: Cardinals | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-07-03: Game Preview | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
-- covered 2026-07-03: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
+- covered 2026-07-03: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-07-03: Taillon Iowa | FOLLOW UP | tier 3 | X Text Post, 2:30 PM CT
 
 ---
 
 ## 2026-07-02
 
-- covered 2026-07-02: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-02: Game recap: Cubs vs Padres | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-02: Dansby Swanson | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
 - covered 2026-07-02: Seiya Suzuki | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-07-02: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
-- covered 2026-07-02: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
+- covered 2026-07-02: All-Star Watch | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
+- covered 2026-07-02: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-07-02: Farm System | FOLLOW UP | tier 3 | X Text Post, 3:45 PM CT
 
 ---
 
 ## 2026-07-01
 
-- covered 2026-07-01: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT, 8:15 AM CT
+- covered 2026-07-01: Game recap: Cubs vs Padres | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT, 8:15 AM CT
 - covered 2026-07-01: Game 3 Preview | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-07-01: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
-- covered 2026-07-01: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
+- covered 2026-07-01: PCA Phase 2 Shut Out, Reserve Path Only | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-07-01: Roster Moves | NEW STORY | tier 2 | X Text Post, 2:30 PM CT
-- covered 2026-07-01: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
+- covered 2026-07-01: Trade Deadline + Pipeline | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
 
 ---
 
 ## 2026-06-30
 
-- covered 2026-06-30: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-06-30: Game recap: Cubs vs Padres | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-06-30: Roster Churn | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-06-30: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-06-30: Game 2 Preview | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-06-30: PCA | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
-- covered 2026-06-30: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 5:00 PM CT
+- covered 2026-06-30: Trade Deadline + Wiggins South Bend | FOLLOW UP | tier 2 | X Text Post, 5:00 PM CT
 
 ---
 
@@ -1220,7 +1220,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-06-28: Game Recap | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-06-28: Game 3 Preview | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-06-28: Pete Crow-Armstrong | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
-- covered 2026-06-28: (topic withheld: headline was fact-shaped) | NEW STORY | tier 2 | X Text Post, 5:00 PM CT
+- covered 2026-06-28: Trade Deadline in 36 Days | NEW STORY | tier 2 | X Text Post, 5:00 PM CT
 - covered 2026-06-28: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 6:30 PM CT
 
 ---
@@ -1242,7 +1242,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-06-26: Game Recap | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-06-26: Matthew Boyd | NEW STORY | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-06-26: Tonight's Matchup | NEW STORY | tier 2 | X Text Post, 2:30 PM CT
-- covered 2026-06-26: (topic withheld: headline was fact-shaped) | NEW STORY | tier 2 | X Text Post, 3:45 PM CT
+- covered 2026-06-26: Trade Deadline | NEW STORY | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-06-26: Pre-Game Hype | NEW STORY | tier 2 | X Text Post, 5:00 PM CT
 
 ---
@@ -1251,7 +1251,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-06-25: Doubleheader | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-06-25: Cubs | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
-- covered 2026-06-25: (topic withheld: headline was fact-shaped) | NEW STORY | tier 2 | X Text Post, 1:15 PM CT
+- covered 2026-06-25: Ben Brown | NEW STORY | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-06-25: Wild Card Race | NEW STORY | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-06-25: Boyd | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-06-25: Pre-Game Hype | NEW STORY | tier 1 | X Text Post, 5:00 PM CT
@@ -1266,7 +1266,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-06-24: Edward Cabrera | NEW STORY | tier 1 | X Text Post, 9:30 AM CT
 - covered 2026-06-24: Doubleheader Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-06-24: Justin Steele | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
-- covered 2026-06-24: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
+- covered 2026-06-24: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-06-24: Dansby Swanson | NEW STORY | tier 3 | X Text Post, 3:45 PM CT
 
 ---
@@ -1277,7 +1277,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-06-21: Game 3 Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-06-21: PCA | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-06-21: Yosver Zulueta | NEW STORY | tier 2 | X Text Post, 2:30 PM CT
-- covered 2026-06-21: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
+- covered 2026-06-21: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-06-21: Ben Brown | FOLLOW UP | tier 2 | X Text Post, 5:00 PM CT
 
 ---
@@ -1288,7 +1288,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-06-20: Justin Dean | NEW STORY | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-06-20: Game 2 Preview | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-06-20: Palencia | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
-- covered 2026-06-20: (topic withheld: headline was fact-shaped) | NEW STORY | tier 2 | X Text Post, 3:45 PM CT
+- covered 2026-06-20: Trade Deadline | NEW STORY | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-06-20: Tennessee Smokies | NEW STORY | tier 3 | X Text Post, 5:00 PM CT
 
 ---
@@ -1297,7 +1297,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-06-19: Series Preview | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-06-19: Ben Brown | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
-- covered 2026-06-19: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
+- covered 2026-06-19: Steele Throwing June 22, Deadline Urgency | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-06-19: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 5:00 PM CT
 
 ---
@@ -1305,8 +1305,8 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 ## 2026-06-18
 
 - covered 2026-06-18: Game Recap | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
-- covered 2026-06-18: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
-- covered 2026-06-18: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
+- covered 2026-06-18: Injury Bulletin | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
+- covered 2026-06-18: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-06-18: Pete Crow-Armstrong | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-06-18: Blue Jays Series Preview | NEW STORY | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-06-18: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 5:00 PM CT
@@ -1317,7 +1317,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-06-17: Game Recap | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-06-17: Bullpen Crisis | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
-- covered 2026-06-17: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
+- covered 2026-06-17: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-06-17: Pete Crow-Armstrong | NEW STORY | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-06-17: Justin Steele | NEW STORY | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-06-17: Tonight's Game Preview | NEW STORY | tier 2 | X Text Post, 5:00 PM CT
@@ -1326,13 +1326,13 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-06-13
 
-- covered 2026-06-13: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-06-13: Game recap: Cubs vs Giants | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-06-13: Bold Take | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-06-13: Ben Brown | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-06-13: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-06-13: Cubs | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-06-13: Game 2 Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-06-13: Taillon | NEW STORY | tier 2 | X Text Post, 2:30 PM CT
-- covered 2026-06-13: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
+- covered 2026-06-13: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-06-13: Pre-Game Hype | NEW STORY | tier 1 | X Text Post, 5:00 PM CT
 
 ---
@@ -1340,7 +1340,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 ## 2026-06-12
 
 - covered 2026-06-12: Series Preview | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
-- covered 2026-06-12: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 9:30 AM CT
+- covered 2026-06-12: Game recap: Cubs vs Rockies | NEW STORY | tier 1 | X Text Post, 9:30 AM CT
 - covered 2026-06-12: Ben Brown | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-06-12: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-06-12: Wild Card Reality | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
@@ -1351,11 +1351,11 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-06-11
 
-- covered 2026-06-11: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-06-11: Game recap: Rockies vs Cubs | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-06-11: Series Finale Preview | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-06-11: Matthew Boyd | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-06-11: Swanson + Hoerner | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
-- covered 2026-06-11: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 3:45 PM CT
+- covered 2026-06-11: Season Collapse Narrative | FOLLOW UP | tier 1 | X Text Post, 3:45 PM CT
 - covered 2026-06-11: NL Central Watch | FOLLOW UP | tier 2 | X Text Post, 5:00 PM CT
 
 ---
@@ -1372,7 +1372,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-06-07
 
-- covered 2026-06-07: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-06-07: Game recap: Cubs vs Giants | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-06-07: Dansby Swanson | FOLLOW UP | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-06-07: Cubs | NEW STORY | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-06-07: Boyd Final | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
@@ -1384,7 +1384,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 ## 2026-06-05
 
 - covered 2026-06-05: Series Preview | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
-- covered 2026-06-05: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
+- covered 2026-06-05: Game recap: Cubs vs Athletics | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-06-05: Ben Brown | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-06-05: NL Central Update | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-06-05: Rotation | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
@@ -1394,7 +1394,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-06-03
 
-- covered 2026-06-03: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-06-03: Game recap: Athletics vs Cubs | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-06-03: Rotation Reinforcements | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-06-03: Taillon's HR Problem | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-06-03: NL Central Gap | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
@@ -1415,7 +1415,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-31
 
-- covered 2026-05-31: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-05-31: Game recap: Cubs vs Cardinals | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-05-31: Ben Brown | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-05-31: Series Finale | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-05-31: NL Central Watch | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
@@ -1426,7 +1426,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-29
 
-- covered 2026-05-29: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-05-29: Game recap: Cubs vs Pirates | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-05-29: Cardinals Series Opener | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-05-29: NL Central Watch | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-05-29: Ian Happ | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
@@ -1438,7 +1438,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-28
 
-- covered 2026-05-28: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-05-28: Game recap: Cubs vs Pirates | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-05-28: Historic Cubs Season | FOLLOW UP | tier 3 | X Text Post, 8:15 AM CT
 - covered 2026-05-28: NL Central Watch | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-05-28: Series Finale Tonight | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
@@ -1449,7 +1449,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-27
 
-- covered 2026-05-27: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-05-27: Game recap: Pirates vs Cubs | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-05-27: The Math on This Cubs Season Makes No Sense | NEW STORY | tier 2 | X Text Post, 8:15 AM CT
 - covered 2026-05-27: NL Central Freefall | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-05-27: Game Preview | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
@@ -1459,7 +1459,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-26
 
-- covered 2026-05-26: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-05-26: Game recap: Pirates vs Cubs | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-05-26: Jordan Wicks | FOLLOW UP | tier 1 | X Text Posts, 9:30 AM CT, 5:00 PM CT
 - covered 2026-05-26: NL Central Watch | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-05-26: Paul Skenes Looms Thursday | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
@@ -1469,7 +1469,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-25
 
-- covered 2026-05-25: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-05-25: Game recap: Astros vs Cubs | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-05-25: Series Preview | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-05-25: The Historic Collapse | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-05-25: Jordan Wicks | FOLLOW UP + NEW DEVELOPMENT | tier 2 | X Text Post, 10:45 AM CT
@@ -1481,7 +1481,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-24
 
-- covered 2026-05-24: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-05-24: Game recap: Astros vs Cubs | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-05-24: The Great Collapse | NEW STORY | tier 2 | X Text Post, 8:15 AM CT
 - covered 2026-05-24: Pedro Ramirez MLB Debut | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-05-24: NL Central | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
@@ -1492,7 +1492,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-23
 
-- covered 2026-05-23: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-05-23: Game recap: Astros vs Cubs | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-05-23: Cubs' RISP Woes | NEW STORY | tier 2 | X Text Post, 8:15 AM CT
 - covered 2026-05-23: Pedro Ramirez Arrives for His MLB Debut | NEW STORY | tier 1 | X Text Post, 9:30 AM CT
 - covered 2026-05-23: Jameson Taillon Leads the Majors in Home Runs Allowed | NEW STORY | tier 2 | X Text Post, 10:45 AM CT
@@ -1506,7 +1506,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-05-22: Series Preview | NEW STORY | X, 7:00 AM CT
 - covered 2026-05-22: Bold Take | NEW STORY | X, 8:15 AM CT
-- covered 2026-05-22: (topic withheld: headline was fact-shaped) | FOLLOW-UP | X, 9:30 AM CT
+- covered 2026-05-22: Cabrera TBD, Peralta Clock at 10 Days | FOLLOW-UP | X, 9:30 AM CT
 - covered 2026-05-22: Boyd Good News | FOLLOW-UP | X, 10:45 AM CT
 - covered 2026-05-22: Game Preview | NEW STORY | X, 12:00 PM CT
 - covered 2026-05-22: Iowa Cubs Prospects | NEW STORY | X, 3:45 PM CT
@@ -1526,7 +1526,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-20
 
-- covered 2026-05-20: (topic withheld: headline was fact-shaped) | NEW STORY | X, 7:00 AM CT
+- covered 2026-05-20: Game recap: Brewers vs Cubs | NEW STORY | X, 7:00 AM CT
 - covered 2026-05-20: Cubs Freefall | NEW STORY | X, 8:15 AM CT
 - covered 2026-05-20: Matt Boyd | FOLLOW-UP | X, 9:30 AM CT
 - covered 2026-05-20: Game 3 Series Finale | NEW STORY | X, 12:00 PM CT
@@ -1537,7 +1537,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-19
 
-- covered 2026-05-19: (topic withheld: headline was fact-shaped) | NEW STORY | X, 7:00 AM CT
+- covered 2026-05-19: Game recap: Brewers vs Cubs | NEW STORY | X, 7:00 AM CT
 - covered 2026-05-19: NL Central Division Alarm | NEW STORY | X, 8:15 AM CT
 - covered 2026-05-19: Game 2 Preview | FOLLOW-UP | X, 12:00 PM CT
 - covered 2026-05-19: Peralta | FOLLOW-UP | X, 2:30 PM CT
@@ -1548,7 +1548,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-18
 
-- covered 2026-05-18: White | NEW STORY | X, 7:00 AM CT
+- covered 2026-05-18: Game recap: White Sox vs Cubs | NEW STORY | X, 7:00 AM CT
 - covered 2026-05-18: Brewers Series Opener | NEW STORY | X, 8:15 AM CT
 - covered 2026-05-18: Bullpen Shuffle | NEW STORY | X, 9:30 AM CT
 - covered 2026-05-18: Ben Brown vs Misiorowski | FOLLOW-UP | X, 10:45 AM CT
@@ -1559,7 +1559,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-17
 
-- covered 2026-05-17: White | NEW STORY | X, 7:00 AM CT
+- covered 2026-05-17: Game recap: White Sox vs Cubs | NEW STORY | X, 7:00 AM CT
 - covered 2026-05-17: Five Home Runs in Five Innings | NEW STORY | X, 8:15 AM CT
 - covered 2026-05-17: Boyd Threw Off the Mound Saturday | FOLLOW-UP | X, 9:30 AM CT
 - covered 2026-05-17: NL Central Pulse | FOLLOW-UP | X, 10:45 AM CT
@@ -1570,7 +1570,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-16
 
-- covered 2026-05-16: (topic withheld: headline was fact-shaped) | NEW STORY | X, 7:00 AM CT
+- covered 2026-05-16: Game recap: Cubs vs White Sox | NEW STORY | X, 7:00 AM CT
 - covered 2026-05-16: Carson Kelly | FOLLOW-UP | X, 8:15 AM CT
 - covered 2026-05-16: Crosstown Classic Game 2 Tonight | NEW STORY | X, 12:00 PM CT
 - covered 2026-05-16: NL Central Watch | FOLLOW-UP | X, 2:30 PM CT
@@ -1581,11 +1581,11 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-15
 
-- covered 2026-05-15: (topic withheld: headline was fact-shaped) | NEW STORY | X, 7:00 AM CT
+- covered 2026-05-15: Game recap: Cubs vs Braves | NEW STORY | X, 7:00 AM CT
 - covered 2026-05-15: Palencia is BACK | FOLLOW-UP | X, 8:15 AM CT
 - covered 2026-05-15: Ben Brown's Emergence | FOLLOW-UP | X, 9:30 AM CT
 - covered 2026-05-15: Tonight | NEW STORY | X, 12:00 PM CT
-- covered 2026-05-15: SP | FOLLOW-UP | X, 2:30 PM CT
+- covered 2026-05-15: This Isn't Deadline Talk, It's Triage | FOLLOW-UP | X, 2:30 PM CT
 - covered 2026-05-15: Kevin Alcántara | FOLLOW-UP | X, 3:45 PM CT
 - covered 2026-05-15: Game Time | TODAY | X, 6:30 PM CT
 
@@ -1593,8 +1593,8 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-14
 
-- covered 2026-05-14: (topic withheld: headline was fact-shaped) | FOLLOW-UP | X, 7:00 AM CT
-- covered 2026-05-14: (topic withheld: headline was fact-shaped) | FOLLOW-UP | X, 8:15 AM CT
+- covered 2026-05-14: Game recap: Braves vs Cubs | FOLLOW-UP | X, 7:00 AM CT
+- covered 2026-05-14: Boyd | FOLLOW-UP | X, 8:15 AM CT
 - covered 2026-05-14: Cubs Must Act | FOLLOW-UP | X, 9:30 AM CT
 - covered 2026-05-14: Rival Watch | NEW STORY | X, 10:45 AM CT
 - covered 2026-05-14: Alex Ramirez Rising at Knoxville | FOLLOW-UP | X, 3:45 PM CT
@@ -1605,11 +1605,11 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-05-13
 
-- covered 2026-05-13: (topic withheld: headline was fact-shaped) | NEW STORY | X, 7:00 AM CT
+- covered 2026-05-13: Game recap: Braves vs Cubs | NEW STORY | X, 7:00 AM CT
 - covered 2026-05-13: Cubs Offense Flatlines | NEW STORY | X, 8:15 AM CT
 - covered 2026-05-13: Liam Hendriks | NEW STORY | X, 9:30 AM CT
 - covered 2026-05-13: Cubs Exploring Starting Pitcher | NEW STORY | X, 10:45 AM CT
-- covered 2026-05-13: Cubs Pitching | NEW STORY | X, 2:30 PM CT
+- covered 2026-05-13: Cubs Pitching Injury Update | NEW STORY | X, 2:30 PM CT
 - covered 2026-05-13: Prospects | NEW STORY | X, 3:45 PM CT
 - covered 2026-05-13: Tonight | TODAY | X, 5:00 PM CT
 - covered 2026-05-13: Game Time | TODAY | X, 6:30 PM CT
@@ -1618,7 +1618,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-03-30
 
-- covered 2026-03-30: (topic withheld: headline was fact-shaped) | NEW STORY | X, 7:00 AM CT
+- covered 2026-03-30: Game recap: Nationals vs Cubs | NEW STORY | X, 7:00 AM CT
 - covered 2026-03-30: Bregman 2-HR Game | NEW STORY | X, 8:30 AM CT
 - covered 2026-03-30: Imanaga | NEW STORY | X, 10:00 AM CT
 - covered 2026-03-30: Cubs vs. Angels Today | TODAY | X, 11:30 AM CT
@@ -1630,7 +1630,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-03-29
 
-- covered 2026-03-29: (topic withheld: headline was fact-shaped) | NEW STORY | X, 7:00 AM, 8:30 PM CT
+- covered 2026-03-29: Game recap: Cubs vs Nationals | NEW STORY | X, 7:00 AM, 8:30 PM CT
 - covered 2026-03-29: Horton Franchise | NEW STORY | X, 8:30 AM CT
 - covered 2026-03-29: Miguel Amaya | NEW STORY | X, 10:00 AM CT
 - covered 2026-03-29: Game 3 Today at Wrigley | TODAY | X, 11:30 AM, 7:00 PM CT
@@ -1660,17 +1660,17 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-03-26: Rizzo Throws First Pitch | NEW STORY | X
 - covered 2026-03-26: (topic withheld: headline was fact-shaped) | NEW STORY | X
 - covered 2026-03-26: 150th Season | NEW STORY | X
-- covered 2026-03-26: GAME TIME | NEW STORY | X
+- covered 2026-03-26: GAME TIME | NEW STORY | X, 1:20 PM CT
 
 ---
 
 ## 2026-03-25
 
 - covered 2026-03-25: (topic withheld: headline was fact-shaped) | FOLLOW UP | X
-- covered 2026-03-25: Opening Day TOMORROW | FOLLOW UP | X
+- covered 2026-03-25: Opening Day TOMORROW | FOLLOW UP | X, 1:20 PM CT
 - covered 2026-03-25: Ballesteros on the Roster | FOLLOW UP | X
 - covered 2026-03-25: Carlson Makes | FOLLOW UP | X
-- covered 2026-03-25: (topic withheld: headline was fact-shaped) | FOLLOW UP | X
+- covered 2026-03-25: Suzuki, Steele, Hodge, Wicks | FOLLOW UP | X
 - covered 2026-03-25: NL Central | NEW STORY | X
 - covered 2026-03-25: One More Sleep | NEW STORY | X
 
@@ -1680,10 +1680,10 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-03-24: Suzuki | FOLLOW UP | X
 - covered 2026-03-24: Ballesteros | NEW STORY | X
-- covered 2026-03-24: (topic withheld: headline was fact-shaped) | FOLLOW UP | X
+- covered 2026-03-24: Boyd vs Cavalli | FOLLOW UP | X, 1:20 PM CT
 - covered 2026-03-24: Cubs | NEW STORY | X
 - covered 2026-03-24: Roster Taking Shape | FOLLOW UP | X
-- covered 2026-03-24: Final Exhibition Today | NEW STORY | X
+- covered 2026-03-24: Final Exhibition Today | NEW STORY | X, 3:05 PM
 - covered 2026-03-24: Imanaga Spring Finale | NEW STORY | X
 
 ---
@@ -1692,7 +1692,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-03-22: Suzuki | FOLLOW UP | tier 1 | X Text Post
 - covered 2026-03-22: Conforto Makes | FOLLOW UP | tier 1 | X Text Post
-- covered 2026-03-22: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post
+- covered 2026-03-22: Boyd vs Cavalli at Wrigley | FOLLOW UP | tier 2 | X Text Post
 - covered 2026-03-22: Roster | FOLLOW UP | tier 2 | X Text Post
 - covered 2026-03-22: Cubs vs Brewers TODAY | NEW STORY | tier 2 | X Text Post
 - covered 2026-03-22: Suzuki | NEW STORY | tier 2 | X Text Post
@@ -1705,7 +1705,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-03-20: Suzuki Decision Day Tomorrow | FOLLOW UP | tier 1 | X Text Post
 - covered 2026-03-20: Palencia | FOLLOW UP | tier 1 | X Text Post
 - covered 2026-03-20: PCA & Bregman Back in Camp | FOLLOW UP | tier 2 | X Text Post
-- covered 2026-03-20: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post
+- covered 2026-03-20: Boyd Gets the Ball | FOLLOW UP | tier 2 | X Text Post
 - covered 2026-03-20: 4th OF Race Final Stretch | FOLLOW UP | tier 2 | X Text Post
 - covered 2026-03-20: Split-Squad Games Today | NEW STORY | tier 3 | X Text Post
 - covered 2026-03-20: Cabrera Shakes Off Rough Outing | FOLLOW UP | tier 2 | X Text Post
@@ -1716,8 +1716,8 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-03-19: Suzuki PCL Update | FOLLOW UP | tier 1 | X Text Post
 - covered 2026-03-19: WBC Stars Coming Home | FOLLOW UP | tier 1 | X Text Post
-- covered 2026-03-19: (topic withheld: headline was fact-shaped) | NEW STORY | tier 2 | X Text Post
-- covered 2026-03-19: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post
+- covered 2026-03-19: Game recap: D-backs vs Cubs | NEW STORY | tier 2 | X Text Post
+- covered 2026-03-19: Boyd Gets the Ball, Roster Crystallizing | FOLLOW UP | tier 2 | X Text Post
 - covered 2026-03-19: 4th Outfielder Race | NEW STORY | tier 2 | X Text Post
 - covered 2026-03-19: Spring Numbers That Matter | NEW STORY | tier 2 | X Text Post
 - covered 2026-03-19: Off Day Today | NEW STORY | tier 3 | X Text Post
@@ -1726,11 +1726,11 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-03-18
 
-- covered 2026-03-18: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post
+- covered 2026-03-18: Game recap: Venezuela vs USA | FOLLOW UP | tier 1 | X Text Post
 - covered 2026-03-18: Suzuki | FOLLOW UP | tier 1 | X Text Post
-- covered 2026-03-18: (topic withheld: headline was fact-shaped) | NEW STORY | tier 2 | X Text Post
+- covered 2026-03-18: Game recap: Cubs vs Angels | NEW STORY | tier 2 | X Text Post
 - covered 2026-03-18: Palencia Is a WBC | FOLLOW UP | tier 2 | X Text Post
-- covered 2026-03-18: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post
+- covered 2026-03-18: Suzuki Uncertainty, WBC Players | FOLLOW UP | tier 2 | X Text Post
 - covered 2026-03-18: WBC Final Drama | NEW STORY | tier 2 | X Text Post
 - covered 2026-03-18: Cubs vs Diamondbacks Today | NEW STORY | tier 3 | X Text Post
 
@@ -1740,9 +1740,9 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-03-17: WBC Final TONIGHT | FOLLOW UP | tier 1 | X Text Post
 - covered 2026-03-17: Suzuki | FOLLOW UP | tier 1 | X Text Post
-- covered 2026-03-17: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post
+- covered 2026-03-17: Game recap: Cubs vs Guardians | NEW STORY | tier 1 | X Text Post
 - covered 2026-03-17: Palencia's WBC Moment | FOLLOW UP | tier 2 | X Text Post
-- covered 2026-03-17: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post
+- covered 2026-03-17: Roster Questions Mount | FOLLOW UP | tier 2 | X Text Post
 - covered 2026-03-17: Matt Shaw | NEW STORY | tier 2 | X Text Post
 - covered 2026-03-17: Cubs vs Angels Tonight | NEW STORY | tier 3 | X Text Post
 
@@ -1750,21 +1750,21 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-03-16
 
-- covered 2026-03-16: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post
+- covered 2026-03-16: Game recap: USA vs DR | FOLLOW UP | tier 1 | X Text Post
 - covered 2026-03-16: Suzuki | NEW STORY | tier 1 | X Text Post
-- covered 2026-03-16: (topic withheld: headline was fact-shaped) | NEW STORY | tier 2 | X Text Post
+- covered 2026-03-16: Game recap: Dodgers vs Cubs | NEW STORY | tier 2 | X Text Post
 - covered 2026-03-16: Palencia Dominant for Venezuela | FOLLOW UP | tier 2 | X Text Post
-- covered 2026-03-16: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post
+- covered 2026-03-16: Boyd Prep, Roster Questions | FOLLOW UP | tier 2 | X Text Post
 - covered 2026-03-16: Ben Brown's Breakout Spring | NEW STORY | tier 2 | X Text Post
 - covered 2026-03-16: Cubs at Guardians Tonight | NEW STORY | tier 3 | X Text Post
 
 ## 2026-03-14
 
-- covered 2026-03-14: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post
+- covered 2026-03-14: Game recap: USA vs Canada | FOLLOW UP | tier 1 | X Text Post
 - covered 2026-03-14: Boyd | NEW STORY | tier 1 | X Text Post
 - covered 2026-03-14: Steele Faces Live Hitters for First Time Since | FOLLOW UP | tier 1 | X Text Post
 - covered 2026-03-14: Cubs at Rockies TODAY | NEW STORY | tier 2 | X Text Post
-- covered 2026-03-14: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post
+- covered 2026-03-14: Rotation Locked | FOLLOW UP | tier 2 | X Text Post
 - covered 2026-03-14: Cabrera Dominating Spring | FOLLOW UP | tier 2 | X Text Post
 - covered 2026-03-14: Carlson's 4th OF Push | FOLLOW UP | tier 3 | X Text Post
 
@@ -1772,12 +1772,12 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-03-13
 
-- covered 2026-03-13: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post
+- covered 2026-03-13: Game recap: Cubs vs Mariners | NEW STORY | tier 1 | X Text Post
 - covered 2026-03-13: USA vs Canada WBC Quarterfinal TONIGHT | FOLLOW UP | tier 1 | X Text Post
 - covered 2026-03-13: Cubs vs White Sox TODAY | NEW STORY | tier 1 | X Text Post
 - covered 2026-03-13: Roster | FOLLOW UP | tier 2 | X Text Post
-- covered 2026-03-13: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post
-- covered 2026-03-13: Horton Building Toward 30+ Starts | FOLLOW UP | tier 2 | X Text Post
+- covered 2026-03-13: March 26 vs Nationals at Wrigley | FOLLOW UP | tier 2 | X Text Post
+- covered 2026-03-13: Horton Building Toward | FOLLOW UP | tier 2 | X Text Post
 - covered 2026-03-13: Carlson's Cardinals Revenge Tour | NEW STORY | tier 3 | X Text Post
 
 ---
@@ -1785,7 +1785,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 ## 2026-06-02
 
 - covered 2026-06-02: Cubs vs Athletics | NEW STORY | tier 1 | X Text Post
-- covered 2026-06-02: Bregman Enters June on 11-Game Hitting Streak | NEW STORY | tier 2 | X Text Post
+- covered 2026-06-02: Bregman Enters June | NEW STORY | tier 2 | X Text Post
 - covered 2026-06-02: Ben Brown | FOLLOW UP | tier 2 | X Text Post
 - covered 2026-06-02: Cubs | FOLLOW UP | tier 3 | X Text Post
 - covered 2026-06-02: Game 1 Pre-Game Hype | NEW STORY | tier 2 | X Text Post
@@ -1807,7 +1807,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-06-06
 
-- covered 2026-06-06: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-06-06: Game recap: Giants vs Cubs | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-06-06: Ben Brown Takes the Mound | FOLLOW UP | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-06-06: Dansby Swanson Slump | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-06-06: Cavalry Coming | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
@@ -1828,8 +1828,8 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-06-10
 
-- covered 2026-06-10: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
-- covered 2026-06-10: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
+- covered 2026-06-10: Game recap: Rockies vs Cubs | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-06-10: Taillon | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-06-10: Matt Shaw | NEW STORY | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-06-10: Ben Brown | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-06-10: Pete Crow-Armstrong | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
@@ -1840,11 +1840,11 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-06-14
 
-- covered 2026-06-14: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-06-14: Game recap: Cubs vs Giants | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-06-14: Game Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-06-14: Bold Take | NEW STORY | tier 2 | X Text Post, 1:15 PM CT
-- covered 2026-06-14: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
-- covered 2026-06-14: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
+- covered 2026-06-14: Cubs | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
+- covered 2026-06-14: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-06-14: Prospect Pipeline | NEW STORY | tier 3 | X Text Post, 5:00 PM CT
 
 ---
@@ -1865,7 +1865,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-06-16: Game Recap | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-06-16: PCA Historical Feature | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-06-16: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
-- covered 2026-06-16: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
+- covered 2026-06-16: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-06-16: Prospect Pipeline | NEW STORY | tier 3 | X Text Post, 3:45 PM CT
 - covered 2026-06-16: Tonight's Game Preview | NEW STORY | tier 2 | X Text Post, 5:00 PM CT
 
@@ -1876,7 +1876,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-06-22: Series Preview | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-06-22: Senga's 9.00 | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-06-22: Justin Steele Starts Throwing Program Today | NEW STORY | tier 2 | X Text Post, 1:15 PM CT
-- covered 2026-06-22: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
+- covered 2026-06-22: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-06-22: Smokies Locked in First-Half Southern League | FOLLOW UP | tier 3 | X Text Post, 3:45 PM CT
 - covered 2026-06-22: Pre-Game Hype | NEW STORY | tier 1 | X Text Post, 5:00 PM CT
 
@@ -1889,14 +1889,14 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-06-23: Back-to-Back Rainouts | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-06-23: Bold Take | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-06-23: Steele Resumes Throwing | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
-- covered 2026-06-23: (topic withheld: headline was fact-shaped) | NEW STORY | tier 2 | X Text Post, 3:45 PM CT
+- covered 2026-06-23: Trade Deadline | NEW STORY | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-06-23: Pre-Game Hype | NEW STORY | tier 1 | X Text Post, 5:00 PM CT
 
 ---
 
 ## 2026-07-11
 
-- covered 2026-07-11: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-11: Game recap: Reds vs Cubs | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-11: Game 2 Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-07-11: Bold Take | NEW STORY | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-07-11: Wild Card | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
@@ -1907,10 +1907,10 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 ## 2026-07-20
 
-- covered 2026-07-20: Cubs Open 3-Game Home Series vs. Detroit Tigers (Mandatory Series Preview) | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
+- covered 2026-07-20: Cubs Open | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-07-20: Game Recap | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-20: Jameson Taillon | FOLLOW UP | tier 1 | X Text Post, 9:30 AM CT
-- covered 2026-07-20: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-07-20: Trade Deadline | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-20: Nico Hoerner | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-07-20: Don't Sleep on the Detroit Tigers | NEW STORY | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-07-20: Pre-Game Hype | NEW STORY | tier 1 | X Text Post, 6:30 PM CT
@@ -1920,7 +1920,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 ## 2026-07-29
 
 - covered 2026-07-29: Cubs | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
-- covered 2026-07-29: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 8:15 AM CT
+- covered 2026-07-29: Trade Deadline | FOLLOW UP | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-29: PCA | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-07-29: Cardinals Collapsing | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-29: Game 3 Preview | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
@@ -1932,7 +1932,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 ## 2026-07-30
 
 - covered 2026-07-30: Game 3 Recap | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
-- covered 2026-07-30: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 1 | X Text Post, 8:15 AM CT
+- covered 2026-07-30: Trade Deadline | FOLLOW UP | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-07-30: PCA | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-07-30: Cardinals | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-07-30: Game 4 Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
@@ -1947,7 +1947,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-08-05: Game 2 Recap | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-08-05: Series | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-08-05: Imanaga Hot Streak | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-08-05: PCA | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-08-05: PCA MVP Watch | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-08-05: Pre-Game Hype | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-08-05: Palencia | NEW STORY | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-08-05: Cardinals Free-Fall | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
@@ -1969,9 +1969,9 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 ## 2026-08-07
 
 - covered 2026-08-07: Series Preview | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
-- covered 2026-08-07: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
+- covered 2026-08-07: Bregman's 9th-Inning HR + PCA Steals Game in the 11th | NEW STORY | tier 1 | X Text Post, 8:15 AM CT
 - covered 2026-08-07: Alex Bregman Hot Streak | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-08-07: PCA | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
+- covered 2026-08-07: PCA MVP Watch | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-08-07: Gausman + Holmes | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-08-07: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-08-07: Edward Cabrera | NEW STORY | tier 2 | X Text Post, 2:30 PM CT
@@ -2019,7 +2019,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-08-29: Thornton Blowup | NEW STORY | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-08-29: Bullpen Red Flag With October Approaching | FOLLOW UP | tier 2 | X Text Post, 8:15 AM CT
-- covered 2026-08-29: PCA | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
+- covered 2026-08-29: PCA MVP Watch | FOLLOW UP | tier 2 | X Text Post, 9:30 AM CT
 - covered 2026-08-29: Wild Card Watch | FOLLOW UP | tier 2 | X Text Post, 10:45 AM CT
 - covered 2026-08-29: Game 2 Preview | NEW STORY | tier 1 | X Text Post, 12:00 PM CT
 - covered 2026-08-29: Matt Shaw | NEW STORY | tier 2 | X Text Post, 2:30 PM CT
@@ -2088,7 +2088,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 ## 2026-10-09
 
 - covered 2026-10-09: NLCS Preview | FOLLOW UP | tier 2 | X Text Post, 7:00 AM CT
-- covered 2026-10-09: (topic withheld: headline was fact-shaped) | NEW STORY | tier 1 | X Text Post, 9:30 AM CT
+- covered 2026-10-09: Cubs Could Make History | NEW STORY | tier 1 | X Text Post, 9:30 AM CT
 - covered 2026-10-09: Seiya Suzuki | NEW STORY | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-10-09: Tarik Skubal | NEW STORY | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-10-09: PCA NL | FOLLOW UP | tier 1 | X Text Post, 6:30 PM CT
@@ -2113,7 +2113,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 
 - covered 2026-10-23: World Series Game 1 Tonight | FOLLOW UP | tier 1 | X Text Post, 7:00 AM CT
 - covered 2026-10-23: Teruaki Sato | NEW STORY | tier 2 | X Text Post, 9:30 AM CT
-- covered 2026-10-23: Michael King Opt-Out Clock | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
+- covered 2026-10-23: Michael King | FOLLOW UP | tier 2 | X Text Post, 12:00 PM CT
 - covered 2026-10-23: PCA | FOLLOW UP | tier 2 | X Text Post, 2:30 PM CT
 - covered 2026-10-23: AFL Update | FOLLOW UP | tier 3 | X Text Post, 3:45 PM CT
 
@@ -2147,7 +2147,7 @@ Earlier entries were reduced to this format on 2026-12-01 (d468); the full old t
 - covered 2026-11-19: Cubs Appear | FOLLOW UP | tier 2 | X Text Post, 1:15 PM CT
 - covered 2026-11-19: Kaima Taira | FOLLOW UP | tier 2 | X Text Post, 3:45 PM CT
 - covered 2026-11-19: Arizona Fall League | NEW STORY | tier 2 | X Text Post, 5:00 PM CT
-- covered 2026-11-19: (topic withheld: headline was fact-shaped) | FOLLOW UP | tier 2 | X Text Post, 6:30 PM CT
+- covered 2026-11-19: The Blank Rotation | FOLLOW UP | tier 2 | X Text Post, 6:30 PM CT
 
 ## 2026-11-20 (OFF DAY)
 
