@@ -127,6 +127,12 @@ Read `story-history.md` in the niche's project root. For each potential story, d
 For follow-ups, note the previous date and angle so today's content adds new information
 rather than repeating what was already published.
 
+Pipeline notes files (`story-history.md`, `story-history-archive.md`, `pipeline-status.md`)
+say what we covered and when. They are never a source for a fact: no roster, injury,
+contract, transaction, count, record or status comes from them. Get each fact from this
+run's sources. A notes file with the "NARRATIVE AND STYLE ONLY" header (Cubs) must stay
+narrative and style only (Step 12).
+
 ## Step 3: Daily Brief
 
 Read `_engine/references/format-daily-brief.md` for the universal structure, then read
@@ -391,7 +397,8 @@ VERIFIED, CORRECTED, or UNVERIFIED.
 If a claim is wrong, fix it in ALL content files before proceeding.
 
 Cross-reference claims against:
-- The story history (for consistency with previous coverage)
+- The story history, only to see what we said before (never as evidence; a claim whose
+  only source is a notes file is UNVERIFIED)
 - At least one web source (for accuracy)
 - A second web source for any compound, biographical, or superlative claim
 
@@ -542,6 +549,12 @@ Append today's stories to `story-history.md` following the existing format. Each
 - Angle (NEW STORY or FOLLOW UP with reference)
 - Content Produced (list of platforms/formats)
 - Follow-Up Opportunities (3-5 bullet points for future coverage)
+
+If `story-history.md` starts with the "NARRATIVE AND STYLE ONLY" header (Cubs), write one
+line per story instead, with no fact in it:
+`- covered YYYY-MM-DD: <topic> | <angle label> | tier <n> | <format, posting slot>`
+Then run `python _engine/scripts/check_notes_no_facts.py` and rewrite any line it flags
+before committing. The same rule covers `pipeline-status.md`.
 
 ## Step 10b: Compile Content Data
 

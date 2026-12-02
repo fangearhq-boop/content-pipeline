@@ -52,7 +52,7 @@ through verification modes.
 **3. Verify before you assert.**
 Every claim must be checked against a web source (or the official league feed) before
 marking it correct or incorrect. "This looks right to me" is not verification. Search
-for it. Prior research, story-history.md, earlier briefs and memory are never a source
+for it. Prior research, story-history.md, pipeline-status.md, earlier briefs and memory are never a source
 (see principle 6).
 
 **4. Track what you checked.**
@@ -72,7 +72,9 @@ that game's box score. The Cubs brief enforces the time and the ballpark with
 **6. No unbacked roster counts.**
 Every roster, rotation, starter-count, injury or return claim must trace to the official
 league feed (MLB Stats API via Cubs/mlb_roster.py) or a cited article from this run.
-Prior research, story-history.md, earlier briefs and memory are never a source.
+Prior research, story-history.md, pipeline-status.md, earlier briefs and memory are never a source.
+For Cubs, `verify-facts.py` HOLDs (exit 2) when a line in this run's research names one of
+those notes files as its only source (`Cubs/notes_sources.py`); cite this run's source or cut it.
 
 A fact-check log line like "confirmed from previous research" or "from prior pipeline
 context" is a FAIL, not a PASS. So is "math correct" on a count whose parts were never
@@ -286,7 +288,7 @@ For daily pipeline content:
 ```
 Include the source URL where you verified or disproved each claim.
 A source is the official league feed or an article cited in this run. Prior
-research, story-history.md, earlier briefs and memory are never a source: a
+research, story-history.md, pipeline-status.md, earlier briefs and memory are never a source: a
 result like "confirmed from previous research" or "from prior pipeline
 context" is a FAIL, not a PASS. Roster, rotation, starter-count, injury and
 return claims must match Cubs/mlb_roster.py (MLB Stats API) or this run's

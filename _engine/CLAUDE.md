@@ -105,6 +105,8 @@ Each niche has `pipeline-status.md` at its root. Update after every pipeline run
 
 This is the cross-session recovery mechanism — if context runs out mid-pipeline, the next session reads this file and resumes.
 
+`pipeline-status.md` and `story-history.md` are never a source for a fact. Cubs keeps both narrative and style only (header at the top; `python _engine/scripts/check_notes_no_facts.py` must pass before commit).
+
 ### Multi-Niche Sequence
 When running multiple niches: **Softball first** (more complex — FB + images + articles), then **Cubs** (simpler — X-only).
 
@@ -141,7 +143,7 @@ Claims containing "first to...", "only player to...", "franchise record...", "ti
 When an official league source exists, two news sites or TV listings agreeing is not verification for a start time, a venue, or a game stat. Secondary pages often repeat one national listing, including an unlabeled Eastern clock. Do not relabel that clock with the home time zone. Use the official feed (for MLB: Stats API `gameDate` in UTC converted with the IANA home zone, `venue.name`, and the game box score).
 
 **5. No unbacked roster counts**
-Every roster, rotation, starter-count, injury or return claim must trace to the official league feed (MLB Stats API via Cubs/mlb_roster.py) or a cited article from this run. Prior research, story-history.md, earlier briefs and memory are never a source. A fact-check log line like "confirmed from previous research" or "from prior pipeline context" is a FAIL, not a PASS. `verify-facts.py` runs a niche's optional `mlb_roster.py` the same way it runs `mlb_schedule.py`; a HOLD there fails the fact-check (exit 2). A HOLD backed by this run's cited article clears only through a human-written `roster-clearances.json` entry (claim, cited URL, approver); the pipeline model never writes that file.
+Every roster, rotation, starter-count, injury or return claim must trace to the official league feed (MLB Stats API via Cubs/mlb_roster.py) or a cited article from this run. Prior research, story-history.md, pipeline-status.md, earlier briefs and memory are never a source. A fact-check log line like "confirmed from previous research" or "from prior pipeline context" is a FAIL, not a PASS. `verify-facts.py` runs a niche's optional `mlb_roster.py` the same way it runs `mlb_schedule.py`; a HOLD there fails the fact-check (exit 2). A HOLD backed by this run's cited article clears only through a human-written `roster-clearances.json` entry (claim, cited URL, approver); the pipeline model never writes that file.
 
 ### Confidence Tagging for Fact Sheets
 

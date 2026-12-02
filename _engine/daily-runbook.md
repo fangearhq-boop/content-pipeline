@@ -52,6 +52,7 @@ gh api repos/{ORG}/{REPO}/pages --jq '{build_type, status}'
 **Step 2 — Story History Check**
 - Read `{NICHE}/story-history.md`
 - Classify each candidate: NEW STORY | FOLLOW UP (cite prev date) | SKIP
+- Notes files (story-history, pipeline-status) are never a source for a fact. Facts come from this run's sources.
 - Drop SKIPs, keep at least 5 stories
 
 **Step 3 — Daily Brief** → `00-daily-brief.md`
@@ -106,6 +107,7 @@ python _engine/scripts/verify-facts.py --niche {NICHE} {DATE}
 **Step 12 — Story History Update**
 - Append today's stories to `{NICHE}/story-history.md`
 - Include: title, tier, angle, platforms, follow-up ideas
+- Cubs (file has the NARRATIVE AND STYLE ONLY header): one line per story, `- covered YYYY-MM-DD: <topic> | <angle label> | tier <n> | <format, posting slot>`, no facts. Run `python _engine/scripts/check_notes_no_facts.py`; fix every flagged line before committing.
 
 **Step 12b — Refresh Traffic Data (Softball only)**
 ```bash
@@ -154,6 +156,7 @@ curl -s {GITHUB_PAGES_URL}/index.html | grep {DATE}
 ### Post-Pipeline — Update Status
 - Update `{NICHE}/pipeline-status.md` with today's results
 - Note any issues encountered for future reference
+- Cubs: run status, counts and topics only (no roster, injury, contract, transaction, record or status fact). Rerun `python _engine/scripts/check_notes_no_facts.py`.
 
 ---
 

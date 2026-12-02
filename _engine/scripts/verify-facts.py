@@ -186,6 +186,15 @@ def load_official_roster_checker(niche_root):
     return _load_niche_checker(niche_root, "mlb_roster.py", "niche_mlb_roster")
 
 
+def load_notes_source_checker(niche_root):
+    """Load niche notes_sources.check_content_folder when that file exists.
+
+    The Cubs fact-check HOLDs a claim whose only cited source is a pipeline
+    notes file (story-history, pipeline-status, earlier research). d468.
+    """
+    return _load_niche_checker(niche_root, "notes_sources.py", "niche_notes_sources")
+
+
 def run_official_checker(checker, title, content_folder, date_str):
     """Run an official-feed checker. A crash or a malformed report is a HOLD,
     never a pass and never a traceback that skips writing the fact-check log."""
@@ -638,6 +647,8 @@ def main():
     schedule_blocking = False
     roster_markdown = ""
     roster_blocking = False
+    notes_markdown = ""
+    notes_blocking = False
 
     try:
         date_obj = datetime.strptime(date_str, '%Y-%m-%d')
@@ -747,8 +758,18 @@ def main():
             else:
                 print("✓ Official roster check found no count, rotation or injury mismatches")
 
+        notes_checker = load_notes_source_checker(niche_root)
+        if notes_checker:
+            report = run_official_checker(notes_checker, "Notes Files Are Not Sources", content_folder, date_str)
+            notes_markdown = report.get("markdown") or ""
+            notes_blocking = bool(report.get("blocking"))
+            if notes_blocking:
+                print("\n⚠ NOTES-FILE SOURCE HOLD:")
+                for issue in report.get("issues") or []:
+                    print(f"  - {issue}")
+
         official_markdown = "\n\n".join(
-            part for part in (schedule_markdown, roster_markdown) if part
+            part for part in (schedule_markdown, roster_markdown, notes_markdown) if part
         )
 
         # Generate the log
@@ -809,7 +830,9 @@ def main():
         print("\nOfficial schedule check FAILED. Do not mark this fact-check PASS.")
     if roster_blocking:
         print("\nOfficial roster check HOLD. Do not mark this fact-check PASS.")
-    if schedule_blocking or roster_blocking:
+    if notes_blocking:
+        print("\nNotes-file source HOLD. Do not mark this fact-check PASS.")
+    if schedule_blocking or roster_blocking or notes_blocking:
         sys.exit(2)
 
 

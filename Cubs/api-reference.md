@@ -20,7 +20,7 @@ Not a source for any of the three: CBS, Yahoo, ESPN, Fox, local TV listings, tea
 | Latest IL placement / activation | Stats API transactions for that player, newest IL line, no date window | same command (`/api/v1/transactions?playerId=...`) |
 | Established starters / starter count | 40-man pitchers with 5+ `gamesStarted` in the season and Active status (`A`); a roster fact, not health | same command |
 
-Not a source for a roster count, a rotation list, or an injury/return claim: `story-history.md`, an earlier brief, prior research, or memory. A cited article from this run can back what the feed cannot show (a return timeline, a diagnosis, health, a projection), but the HOLD clears only through a human-written `roster-clearances.json` entry. An offseason activation from the 60-day IL is routine. See the hard rule in `research-playbook.md`.
+Not a source for a roster count, a rotation list, or an injury/return claim: `story-history.md`, `pipeline-status.md`, an earlier brief, prior research, or memory. A cited article from this run can back what the feed cannot show (a return timeline, a diagnosis, health, a projection), but the HOLD clears only through a human-written `roster-clearances.json` entry. An offseason activation from the 60-day IL is routine. See the hard rule in `research-playbook.md`.
 
 ## Primary News Sources
 
