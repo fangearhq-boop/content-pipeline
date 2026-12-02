@@ -35,7 +35,7 @@
 - Exactly 3 hashtags per post
 - Primary: #Cubs (every post)
 - Secondary pool: #GoCubs #FlyTheW #CubsBaseball #WrigleyField #MLB #NorthSiders #ChicagoCubs #CubNation
-- ALL CAPS sparingly for emphasis on key stats or moments (max 1-2 words per tweet)
+- ALL CAPS sparingly (max 1-2 words per tweet) and only on claim-free words: a team name, FINAL, or a section label. Never on stats, counts, absolutes, status or deadlines (see brand-voice.md, d468)
 
 ## Photo Sourcing
 

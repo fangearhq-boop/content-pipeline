@@ -10,7 +10,7 @@
 - **07-content-data.json:** ✅ Valid JSON, all 6 posts with posting_time (7:00 AM / 9:30 AM / 3:45 PM / 6:30 PM / 8:00 PM / 9:30 PM CT). Char counts: 266/271/274/271/279/261. All in 260–280 range ✅
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
 - **Fact-check:** ✅ PASS overall. All 6 stories PASS. One correction applied: Story 6 Itoh "done" language softened to "physical is the last piece before midnight" (physical not yet officially cleared). King 4yr/$108M HIGH confidence (ESPN Passan + MLB Trade Rumors + Bleacher Report).
-- **Note:** 12 significant insights applied. HASHTAG OVERRIDE (21st consecutive day): hashtag_count=1 WINNER (delta=0.55) → 1 hashtag (#Cubs) used. EVENING PRIORITY: 3 of 6 posts in evening window (6:30/8:00/9:30 PM CT). MORNING EXCEPTIONS: 2 morning posts (Tier 1 urgency + stat-heavy rotation analysis). MIDDAY EXCEPTION: 1 midday post (King signing news — unavoidable). TWEET LENGTH: len_260+ WINNER — all 6 tweets 260–280 chars. ALL CAPS MID-TWEET (not opener): FREEZE, WON'T, OFFICIALLY, THEIR FIRST. Opening=statement all 6. No allcaps openers.
+- **Note:** 12 significant insights applied. HASHTAG OVERRIDE (21st consecutive day): hashtag_count=1 WINNER (delta=0.55) → 1 hashtag (#Cubs) used. EVENING PRIORITY: 3 of 6 posts in evening window (6:30/8:00/9:30 PM CT). MORNING EXCEPTIONS: 2 morning posts (Tier 1 urgency + stat-heavy rotation analysis). MIDDAY EXCEPTION: 1 midday post (King signing news — unavoidable). TWEET LENGTH: len_260+ WINNER — all 6 tweets 260–280 chars. `has_allcaps=True` WINNER: WITHHELD (d468) from now on; caps only on claim-free words (team name, FINAL, a section label), never on counts, absolutes, status or deadline words. Opening=statement all 6. No allcaps openers.
 - **Hashtag override recommendation (21st day):** 21 consecutive days. Signal unchanged (delta=0.55, large). Recommend updating brand-voice.md from "Exactly 3 hashtags" to "1 primary hashtag (#Cubs)."
 
 ## Insights Summary (2026-12-01 run — from 2026-12-01T08:30 UTC snapshot)
@@ -23,7 +23,7 @@
   4. `posting_window=morning_06_12` LOSER — delta=0.569 (large). 2 morning posts (Tier 1 urgency exceptions). ✅
   5. `hashtag_count=1` WINNER — delta=0.55 (large). 21st consecutive override day. ✅
   6. `opening=allcaps_lead` LOSER — delta=0.53 (large). No tweet opens with ALL CAPS. ✅
-  7. `has_allcaps=True` WINNER — delta=0.485 (large). ALL CAPS mid-tweet in all 6 posts. ✅
+  7. `has_allcaps=True` WINNER — delta=0.485 (large). WITHHELD (d468): rewards caps on claims; never applied. Caps only on claim-free words.
   8. `content_type=brief` LOSER — delta=0.455 (medium). Substantive multi-paragraph posts throughout. ✅
   9. `len_bucket=140-200` LOSER — delta=0.455 (medium). No tweets in 140-200 range. ✅
   10. `has_stat=True` WINNER — delta=0.442 (medium). Stats in every tweet. ✅
@@ -48,7 +48,7 @@
   4. `posting_window=morning_06_12` LOSER — delta=0.617 (large). 0 morning posts. ✅
   5. `has_score=True` WINNER — delta=0.604 (large). Off day — not applicable.
   6. `hashtag_count=1` WINNER — delta=0.594 (large). 20th consecutive override day. ✅
-  7. `has_allcaps=True` WINNER — delta=0.55 (large). ALL CAPS in every tweet. ✅
+  7. `has_allcaps=True` WINNER — delta=0.55 (large). WITHHELD (d468): rewards caps on claims; never applied. Caps only on claim-free words.
   8. `len_bucket=140-200` LOSER — delta=0.495 (large). No tweets in 140-200 range. ✅
   9. `has_stat=True` WINNER — delta=0.494 (large). Stats in every tweet. ✅
   10. `content_type=brief` LOSER — delta=0.449 (medium). Substantive multi-paragraph posts throughout. ✅
@@ -73,7 +73,7 @@
   4. `has_score=True` WINNER — delta=0.664 (large). Off day — not applicable.
   5. `posting_window=morning_06_12` LOSER — delta=0.641 (large). 0 morning posts. ✅
   6. `hashtag_count=1` WINNER — delta=0.615 (large). 19th consecutive override day. ✅
-  7. `has_allcaps=True` WINNER — delta=0.566 (large). ALL CAPS in tweet bodies (OFFICIAL, DAYS, MILLION, SIGNING WINDOW). ✅
+  7. `has_allcaps=True` WINNER — delta=0.566 (large). WITHHELD (d468): rewards caps on claims; never applied. Caps only on claim-free words.
   8. `has_stat=True` WINNER — delta=0.561 (large). Stats in every tweet. ✅
   9. `content_type=brief` LOSER — delta=0.5 (large). Substantive multi-paragraph posts throughout. ✅
   10. `len_bucket=140-200` LOSER — delta=0.5 (large). No tweets in 140-200 range. ✅
@@ -105,7 +105,7 @@
   7. `has_stat=True` WINNER — delta=0.535 (large). Stats in every tweet. ✅
   8. `content_type=brief` LOSER — delta=0.532 (large). Substantive multi-paragraph posts. ✅
   9. `len_bucket=140-200` LOSER — delta=0.506 (large). No tweets in 140-200 range. ✅
-  10. `has_allcaps=True` WINNER — delta=0.492 (large). ALL CAPS in tweet bodies (not openers). ✅
+  10. `has_allcaps=True` WINNER — delta=0.492 (large). WITHHELD (d468): rewards caps on claims; never applied. Caps only on claim-free words.
   11. `opening=statement` WINNER — delta=0.471 (medium). All 5 posts declarative statement openings. ✅
   12. `posting_window=midday_12_18` LOSER — delta=0.434 (medium). 2 midday slots (1:15/3:45 PM CT) unavoidable.
   - NOTE: hashtag_count NOT in this snapshot (measured_tweet_count dropped to 52). Override continued (17th day).
@@ -122,7 +122,7 @@
   6. `opening=allcaps_lead` LOSER — delta=0.580 (large). No ALL CAPS leads. ✅
   7. `hashtag_count=1` WINNER — delta=0.580 (large). 18th consecutive override day. ✅
   8. `has_stat=True` WINNER — delta=0.540 (large). Stats in every tweet. ✅
-  9. `has_allcaps=True` WINNER — delta=0.532 (large). ALL CAPS in tweet bodies (not openers). ✅
+  9. `has_allcaps=True` WINNER — delta=0.532 (large). WITHHELD (d468): rewards caps on claims; never applied. Caps only on claim-free words.
   10. `content_type=brief` LOSER — delta=0.480 (large). Substantive multi-paragraph posts. ✅
   11. `len_bucket=140-200` LOSER — delta=0.479 (large). No tweets in 140-200 range. ✅
   12. `opening=statement` WINNER — delta=0.429 (medium). All 5 posts declarative statement openings. ✅
@@ -155,7 +155,7 @@
   8. `len_bucket=140-200` LOSER — delta=0.536 (large). No tweets in 140-200 range. ✅
   9. `posting_window=midday_12_18` LOSER — delta=0.382 (medium). 2 midday posts (1:15/3:45 PM CT) — Tier 1 urgency, unavoidable.
   10. `content_type=brief` LOSER — delta=0.491 (large). Substantive multi-paragraph posts. ✅
-  11. `has_allcaps=True` WINNER — delta=0.428 (medium). ALL CAPS in tweet bodies (not openers). ✅
+  11. `has_allcaps=True` WINNER — delta=0.428 (medium). WITHHELD (d468): rewards caps on claims; never applied. Caps only on claim-free words.
   12. `opening=statement` WINNER — delta=0.423 (medium). All 5 posts declarative statement openings. ✅
   13. `hashtag_count=1` WINNER — delta=0.468 (medium). Applied: #Cubs only. ⚠️ 16th consecutive override day.
 
@@ -183,7 +183,7 @@
   10. `opening=statement` WINNER — delta=0.5 (large). All 5 posts declarative statement openings.
   11. `hashtag_count=1` WINNER — delta=0.468 (medium). Applied: #Cubs only. ⚠️ 15th consecutive override day.
   12. `posting_window=midday_12_18` LOSER — delta=0.465 (medium). 1 midday slot (1:15 PM CT) unavoidable for Tier 1 Taira development.
-  13. `has_allcaps=True` WINNER — delta=0.403 (medium). ALL CAPS in tweet bodies (not openers).
+  13. `has_allcaps=True` WINNER — delta=0.403 (medium). WITHHELD (d468): rewards caps on claims; never applied. Caps only on claim-free words.
   14. `content_type=brief` LOSER — delta=0.346 (medium). Substantive multi-paragraph posts.
 
 ## Pipeline Run Log

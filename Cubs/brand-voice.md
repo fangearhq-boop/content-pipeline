@@ -95,7 +95,7 @@ What's your prediction for Horton's 2026 season?
 - Short, punchy sentences for bold takes
 - Slightly longer (but still under 280) for informative context
 - Dashes and periods for dramatic pacing: "Three runs. Two outs. One Wrigley moment."
-- ALL CAPS for emphasis on 1-2 key words max: "SEVENTEEN strikeouts in 7 innings."
+- ALL CAPS only on claim-free words, 1-2 max: a team name, FINAL, or a section label that states no fact ("FINAL: Cubs 5, Cardinals 3"). Never on a number, count, absolute (ALL, ONLY, NEVER, EVERY, OFFICIAL, LOCKED, DONE, OUT, NO ONE), status, time or deadline word, and never a countdown hook (24 HOURS, midnight, X days, freezes at, expires). This is an accuracy rule, not a style preference: no insights finding overrides it (d468).
 - Stats always use numerals: ".312 BA", "2.85 ERA", "14 HRs"
 - Score format: Winner first — "Cubs won 5-2" not "the score was 2-5"
 - Rankings: No. + number — "No. 2 in the NL Central" (NEVER "#2" — creates a clickable hashtag)
@@ -155,6 +155,6 @@ What's your prediction for Horton's 2026 season?
 | Score format | Winner-Loser | "Cubs won 8-2" |
 | Rankings | No. + number | "No. 3 in the NL" — never "#3" |
 | Time format | 12-hour CT from `Cubs/mlb_schedule.py` | "7:05 PM CT" |
-| ALL CAPS | 1-2 words max for emphasis | "FOURTEEN strikeouts" |
+| ALL CAPS | 1-2 words max, only on claim-free words (team name, FINAL, a section label); never a number, count, absolute, status, time or deadline word (d468) | "FINAL: Cubs 5, Cardinals 3" |
 | Exclamation marks | Max 1 per tweet | "What a game!" |
 | Emoji | 1-3 per post, placed naturally | Start of line, end of line, or between sections |
