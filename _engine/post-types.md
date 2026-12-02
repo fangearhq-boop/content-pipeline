@@ -14,11 +14,16 @@ registry (`lanes.py`) and validates the value again when it reads the brief.
 transactions.
 
 ## How a value gets set
-Only from an explicit tag in `03-social-posts-x.md`, inside or next to the post:
+Only from an explicit tag on its own line INSIDE the post's own ``` fence in
+`03-social-posts-x.md` (the same place the Cubs posts keep
+`[POSTING WINDOW: ...]`):
 
-```
-[POST_TYPE: recap_longform]
-```
+    ```
+    Cubs 5, Cards 3. ...
+    [POSTING WINDOW: 9:30 PM CT]
+    [POST_TYPE: recap_longform]
+    #Cubs
+    ```
 
 The tag is removed from the tweet text and from `char_count`. Nothing is
 inferred: the free-text `tweet_type` / `**Type:**` line is never read for this,
@@ -27,10 +32,17 @@ leave the tag out.
 
 ## Drop rule
 - No tag: no `post_type` key. cubs-x-bot reads a missing field as `brief_news`.
-- Unregistered, wrong case (`RECAP_LONGFORM`), non-string, empty,
-  `official_transaction`, or two different tags on one post: the key is
-  omitted, the post is kept, and the compiler adds one
-  `validation.warnings` line per distinct bad value. The brief never fails
-  because of `post_type`.
-- `assemble_json` re-checks every tweet dict, so no path can write an
-  unregistered value.
+- A tag outside a fence (above a label, before or after a fence, after `---`),
+  a mid-line or malformed tag, or two different tags in one fence: the tag
+  text is removed, no `post_type` is set, and the compiler adds a warning.
+- Unregistered, wrong case (`RECAP_LONGFORM`), non-string, empty or
+  `official_transaction`: the key is omitted, the post is kept, and the
+  compiler adds one `validation.warnings` line per distinct bad value.
+- The brief never fails because of `post_type`. `assemble_json` re-checks
+  every tweet dict (on copies), so no path can write an unregistered value.
+
+## Known limit
+Other scripts that read the markdown directly (`verify-facts.py`,
+`validate-content.py`, the PostPlanner export, the dashboard's no-JSON
+fallback) do not strip the tag yet, so a tag inside the fence counts toward
+their character checks. Tracked as a follow-up.
