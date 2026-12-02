@@ -9,6 +9,8 @@ import copy
 import importlib.util
 import json
 import os
+import re
+import unicodedata
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _spec = importlib.util.spec_from_file_location(
@@ -40,10 +42,21 @@ def _run(md, brief=None):
                              post_type_diagnostics=diag)
     tweets = [t for s in data['stories'] for t in s['x_posts']]
     pt_warnings = [w for w in data['validation']['warnings'] if 'post_type' in w.lower()]
-    # Class invariant (r2 B-2): a story with any placement warning carries no type.
-    if any(w.startswith('Story ') for w in diag):
-        assert all('post_type' not in t for t in tweets), (diag, tweets)
+    _assert_invariants(diag, data)
     return tweets, pt_warnings, data
+
+
+def _assert_invariants(diag, data):
+    """Class invariants checked on EVERY fixture (independent of the code):
+    - a story with any POST_TYPE diagnostic carries no type (per story);
+    - no compiled tweet text contains POST_TYPE-like text."""
+    flagged = {int(re.match(r'Story (\d+)', m).group(1)) for _, m in diag}
+    for s in data['stories']:
+        if s['story_num'] in flagged:
+            assert all('post_type' not in t for t in s['x_posts']), (diag, s['x_posts'])
+        for t in s['x_posts']:
+            norm = unicodedata.normalize('NFKC', t['text']).upper()
+            assert 'POST' not in norm or 'TYPE' not in norm, t['text']
 
 
 def _compile(*posts, brief=None):
@@ -98,8 +111,8 @@ def test_recap_longform_tag_kept_and_stripped():
     tweets, warns = _compile("Cubs 5, Cards 3. Busch homered.\n[POST_TYPE: recap_longform]\n#Cubs")
     t = tweets[0]
     assert t['post_type'] == 'recap_longform'
-    assert t['text'] == "Cubs 5, Cards 3. Busch homered.\n\n#Cubs"
-    assert t['char_count'] == len("Cubs 5, Cards 3. Busch homered.\n\n#Cubs")
+    assert t['text'] == "Cubs 5, Cards 3. Busch homered.\n#Cubs"
+    assert t['char_count'] == len("Cubs 5, Cards 3. Busch homered.\n#Cubs")
     assert warns == []
 
 
@@ -229,24 +242,47 @@ def test_tag_outside_fence_never_assigned():
 def test_mixed_fence_layout_never_mis_assigns():
     # r2 Codex trigger: ```text fence + bare fence, tag between them. The
     # code-block extractor pairs these fences differently (pre-existing text
-    # issue, follow-up); post_type must still be assigned to nothing.
+    # issue X1, follow-up); post_type must still be assigned to nothing.
     md = ("### STORY 1: S\n\n```text\nFirst.\n```\n[POST_TYPE: article]\nOutside note.\n"
           "```\nSecond.\n```\n---\n")
     tweets, warns, _ = _run(md)
     assert all('post_type' not in t for t in tweets)
     assert any('outside' in w for w in warns)
-    # Valid tags inside each fence of a mixed layout: assigned only where the
-    # post text is exactly that fence's text; otherwise ignored + warned.
+    # Valid tags inside each fence, but the extractor's posts do not map 1:1
+    # onto the closed fences -> nothing typed, one warning.
     md2 = ("### STORY 1: S\n\n```text\nFirst.\n[POST_TYPE: article]\n```\n"
            "```\nSecond.\n[POST_TYPE: history]\n```\n---\n")
     tweets, warns, _ = _run(md2)
-    for t in tweets:
-        if 'post_type' in t:
-            assert (t['text'], t['post_type']) in {("First.", "article"), ("Second.", "history")}, t
-    for v in ("'article'", "'history'"):
-        assigned = any(t.get('post_type') == v.strip("'") for t in tweets)
-        warned = any(v in w and 'does not match' in w for w in warns)
-        assert assigned or warned, (v, tweets, warns)
+    assert all('post_type' not in t for t in tweets)
+    assert len(warns) == 1 and 'do not map 1:1' in warns[0]
+    # r3 Codex F1-r3a: a word-for-word copy of the typed post between mispaired
+    # fences -> nothing typed.
+    md3 = ("### STORY 1: S\n\n```text\nGo Cubs!\n[POST_TYPE: article]\n```\nGo Cubs!\n"
+           "```\nSecond.\n```\n---\n")
+    tweets, warns, _ = _run(md3)
+    assert all('post_type' not in t for t in tweets)
+    assert len(warns) == 1 and 'do not map 1:1' in warns[0]
+
+
+def test_ownership_is_positional_with_duplicate_texts():
+    # r3 Codex F1-r3b: three labeled fences, 2nd and 3rd share their text.
+    md = ("### STORY 1: S\n\n**Post 1A**\n```\nUnique.\n[POST_TYPE: article]\n```\n\n"
+          "**Post 1B**\n```\nSame.\n[POST_TYPE: history]\n```\n\n"
+          "**Post 1C**\n```\nSame.\n```\n---\n")
+    tweets, warns, _ = _run(md)
+    assert [(t['text'], t.get('post_type')) for t in tweets] == [
+        ("Unique.", "article"), ("Same.", "history"), ("Same.", None)]
+    assert warns == []
+
+
+def test_problem_in_one_story_does_not_untype_another():
+    md = ("### STORY 1: A\n\n```\nGood post.\n[POST_TYPE: recap_longform]\n```\n---\n\n"
+          "### STORY 2: B\n\n```\nOther post.\n```\n[POST_TYPE: article]\n---\n")
+    brief = {1: dict(_brief()[1]), 2: dict(_brief()[1])}
+    tweets, warns, _ = _run(md, brief)
+    assert [(t['text'], t.get('post_type')) for t in tweets] == [
+        ("Good post.", "recap_longform"), ("Other post.", None)]
+    assert len(warns) == 1 and warns[0].startswith("Story 2:")
 
 
 def test_two_labeled_fences_each_get_their_own_tag():
@@ -258,39 +294,49 @@ def test_two_labeled_fences_each_get_their_own_tag():
     assert warns == []
 
 
-# G11 (class F2: tag text never leaks into the tweet or its count)
-def test_malformed_or_inline_tag_removed_whole():
+# G11 (class F2: claim text is never altered; tag text never published).
+# Only a whole-line tag is removed. Any other POST_TYPE-like marker is never
+# repaired: that one post is withheld with a validation error.
+STRAY_MARKERS = [
+    '[POST_TYPE: ["article"]]',
+    '[POST_TYPE: ["article"] ]',
+    '[POST_TYPE article]',
+    '[post-type: article]',
+    '[POST_TYPEarticle]',
+    '[POST_TYPE_article]',
+    '[POST_TYPES: article]',
+    '［ＰＯＳＴ＿ＴＹＰＥ: article］',  # fullwidth
+    'Cubs have [POST_TYPE: article] [not yet] clinched.',
+    '[POST_TYPE: stat_fact] Suzuki is 3-for-4 [via MLB] today',
+    'Go **[POST_TYPE: article]** now',
+    '**Cubs**[POST_TYPE: article] win',
+    'Unclosed [POST_TYPE: article',
+]
+
+
+def test_stray_marker_post_withheld_never_repaired():
     body_280 = "x" * 280
-    tweets, warns, data = _run(_x_md(f'[POST_TYPE: ["article"]]\n{body_280}'))
+    for marker in STRAY_MARKERS:
+        tweets, warns, data = _run(_x_md(f"{marker}\n{body_280}", "Other post."))
+        # the marked post is withheld whole; the clean post is untouched
+        assert [t['text'] for t in tweets] == ["Other post."], marker
+        assert all('post_type' not in t for t in tweets), marker
+        errs = [e for e in data['validation']['errors'] if 'POST_TYPE' in e]
+        assert len(errs) == 1 and 'withheld' in errs[0] and 'Post 1A' in errs[0], (marker, errs)
+        assert any('not a whole-line tag' in w for w in warns), (marker, warns)
+
+
+def test_whole_line_tag_removal_changes_nothing_else():
+    body_280 = "x" * 280
+    tweets, warns, data = _run(_x_md(f"[POST_TYPE: brief_news]\n{body_280}"))
     assert tweets[0]['text'] == body_280
     assert tweets[0]['char_count'] == 280
-    assert 'post_type' not in tweets[0]
+    assert tweets[0]['post_type'] == 'brief_news'
     assert data['validation']['errors'] == []
-    assert len(warns) == 1 and 'malformed or inline' in warns[0]
-
-    # r2 siblings: space before the outer ], and a marker with no colon
-    for marker in ('[POST_TYPE: ["article"] ]', '[POST_TYPE article]', '[post-type: article]'):
-        tweets, warns, data = _run(_x_md(f'{marker}\n{body_280}'))
-        assert tweets[0]['text'] == body_280, marker
-        assert tweets[0]['char_count'] == 280, marker
-        assert 'post_type' not in tweets[0], marker
-        assert data['validation']['errors'] == [], marker
-        assert len(warns) == 1 and 'malformed or inline' in warns[0], marker
-
-    tweets, warns, _ = _run(_x_md("Go **Cubs** win [POST_TYPE: article] today"))
-    assert tweets[0]['text'] == "Go **Cubs** win  today"
-    assert 'post_type' not in tweets[0]
-    assert len(warns) == 1
-
-    # balanced bold wrapper goes with the marker; a neighbour's bold stays
-    tweets, _, _ = _run(_x_md("Go **[POST_TYPE: article]** now"))
-    assert tweets[0]['text'] == "Go  now"
-    tweets, _, _ = _run(_x_md("**Cubs**[POST_TYPE: article] win"))
-    assert tweets[0]['text'] == "**Cubs** win"
-
-    tweets, _, _ = _run(_x_md("Unclosed [POST_TYPE: article\nnext line"))
-    assert tweets[0]['text'] == "Unclosed \nnext line"
-    assert 'post_type' not in tweets[0]
+    assert warns == []
+    tweets, _, _ = _run(_x_md("Cubs have [not yet] clinched.\n  **[POST_TYPE: article]**  \n#Cubs"))
+    assert tweets[0]['text'] == "Cubs have [not yet] clinched.\n#Cubs"
+    assert tweets[0]['post_type'] == 'article'
 
 
 # G12 (F5: diagnostics are bounded)

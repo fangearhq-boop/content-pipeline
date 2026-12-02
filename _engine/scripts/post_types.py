@@ -6,14 +6,16 @@ allowed to write:
 
 * The value comes ONLY from an explicit ``[POST_TYPE: <value>]`` tag on its
   own line INSIDE the post's own ``` fence (where the Cubs posts already keep
-  ``[POSTING WINDOW: ...]``). One story-level scan with one fence rule decides
-  ownership, and the value is attached only to the post whose compiled text is
-  identical to that fence's compiled text, so ownership is never guessed.
+  ``[POSTING WINDOW: ...]``). Types are assigned only when the story's posts
+  map 1:1, in order, onto its closed fences (post i's text == fence i's
+  compiled text); otherwise nothing in that story is typed.
 * Nothing is inferred from post text or from the free-text ``tweet_type``
   (d491: no roster / injury / transaction classifier).
-* A tag anywhere else (outside a fence, mid-line, malformed) is removed from
-  the tweet text and warned; any such problem in a story leaves EVERY post of
-  that story untyped. Two different tags in one fence: warned, naming them.
+* Only whole-line tags are ever removed from text, so claim text never
+  changes. A whole-line tag outside a fence, or two different tags in one
+  fence: warned, story left untyped. Any other POST_TYPE-like marker is never
+  repaired: the post that contains it is withheld with a validation error, and
+  the story is left untyped.
 * A missing tag means no ``post_type`` key (the reader treats that as
   ``brief_news``). An unregistered, wrong-case, non-string or never-emitted
   value is dropped (key omitted, post kept) and warned once per distinct value.
@@ -23,6 +25,7 @@ See ``_engine/post-types.md``.
 """
 
 import re
+import unicodedata
 
 # Closed enum. Must match cubs-x-bot lanes.py literally; do not add values here
 # without the matching cubs-x-bot change.
@@ -44,18 +47,18 @@ POST_TYPES = frozenset({
 # official transactions; XRN Dec 1 12:19 PM MT).
 NEVER_EMIT = frozenset({'official_transaction'})
 
-# A well-formed tag: alone on its line, optionally wrapped in ** on both sides.
+# The ONLY recognised form: a whole line that is just the tag (optionally
+# **-wrapped). Removing it deletes that whole line and nothing else, so claim
+# text can never change.
 _TAG_LINE_RE = re.compile(
-    r'^[ \t]*(\*\*)?\[POST_TYPE:[ \t]*([^\[\]\n]*?)[ \t]*\](?(1)\*\*)[ \t]*$',
+    r'^[ \t]*(\*\*)?\[POST_TYPE:[ \t]*([^\[\]\n]*?)[ \t]*\](?(1)\*\*)[ \t]*(?:\n|$)',
     re.IGNORECASE | re.MULTILINE)
-# Any other POST_TYPE marker (inline, nested brackets, no colon, unterminated):
-# removed through the LAST ']' on its line (or to end of line when there is
-# none), with a ** wrapper only when it is balanced around the marker.
-_TAG_ANY_RE = re.compile(
-    r'(\*\*)?\[[ \t]*POST[ _-]?TYPE\b(?:[^\n]*\](?(1)\*\*)|[^\n\]]*$)',
-    re.IGNORECASE | re.MULTILINE)
-# Body of a CLOSED ``` fence, opener at line start. This one rule decides
-# which post a tag belongs to (see typed_fences); an unclosed fence owns nothing.
+# Anything that looks like a POST_TYPE marker (checked on NFKC text, so
+# fullwidth / no-colon / `_` / `S` / spaced variants all count). Never
+# repaired: a post that still contains one after whole-line removal is withheld.
+_MARKER_RE = re.compile(r'\[[\s*]*POST[\W_]{0,3}TYPE', re.IGNORECASE)
+# Body of a CLOSED ``` fence, opener at line start. One rule for ownership; an
+# unclosed fence owns nothing.
 _FENCE_RE = re.compile(r'^[ \t]*```[^\n]*\n(.*?)```', re.MULTILINE | re.DOTALL)
 
 _SHOW_MAX = 40
@@ -68,71 +71,51 @@ def show(value):
     return r if len(r) <= _SHOW_MAX else r[:_SHOW_MAX] + '...'
 
 
-def _scan(text):
-    """Return [(value_or_None, fence_index_or_None)] for every tag in text.
-
-    value is None for a malformed / inline tag. fence_index is None when the
-    tag is outside every fence.
-    """
-    spans = [(m.start(1), m.end(1)) for m in _FENCE_RE.finditer(text)]
-
-    def fence_of(pos):
-        for i, (s, e) in enumerate(spans):
-            if s <= pos < e:
-                return i
-        return None
-
-    hits, covered = [], []
-    for m in _TAG_LINE_RE.finditer(text):
-        hits.append((m.group(2), fence_of(m.start(2))))
-        covered.append((m.start(), m.end()))
-    for m in _TAG_ANY_RE.finditer(text):
-        if any(s <= m.start() < e for s, e in covered):
-            continue
-        hits.append((None, fence_of(m.start())))
-    return hits
-
-
 def strip_tags(text):
-    """Remove every POST_TYPE tag (well-formed lines first, then any rest)."""
-    return _TAG_ANY_RE.sub('', _TAG_LINE_RE.sub('', text or ''))
+    """Delete every whole-line tag; nothing else is ever removed."""
+    return _TAG_LINE_RE.sub('', text or '')
 
 
-def typed_fences(body):
-    """[(fence_body, raw_value)] for each closed fence in one ``### STORY``
-    body that holds exactly one distinct well-formed tag. The value is not
-    validated against the registry here (``sanitize_x_posts`` does that).
-    Callers must assign nothing for the story when ``story_diagnostics``
-    reports any problem."""
+def has_marker(text):
+    """True if POST_TYPE-like text remains (after whole-line tag removal)."""
+    return bool(_MARKER_RE.search(unicodedata.normalize('NFKC', text or '')))
+
+
+def story_tags(story_id, body):
+    """Analyse one ``### STORY`` body.
+
+    Returns (issues, fences): ``fences`` is [(fence_body, value_or_None)] for
+    every closed fence in order; ``issues`` lists every placement problem
+    (tag outside a fence, conflicting tags in one fence, any other
+    POST_TYPE-like marker). Callers must type nothing in a story with issues.
+    Values are not checked against the registry here (sanitize_x_posts does).
+    """
     body = body or ''
-    fences = [m.group(1) for m in _FENCE_RE.finditer(body)]
-    per_fence = {}
-    for value, fence in _scan(body):
-        if value is not None and fence is not None:
-            per_fence.setdefault(fence, set()).add(value)
-    return [(fences[i], next(iter(vals))) for i, vals in sorted(per_fence.items()) if len(vals) == 1]
-
-
-def story_diagnostics(story_id, body):
-    """Warnings for every tag in one ``### STORY`` body that is not honored
-    for placement reasons (outside a fence, malformed, or conflicting)."""
-    out = []
-    per_fence = {}
-    for value, fence in _scan(body or ''):
-        if value is None:
-            out.append(f"Story {story_id}: malformed or inline POST_TYPE tag removed and ignored")
-        elif fence is None:
-            out.append(f"Story {story_id}: POST_TYPE tag {show(value)} is outside the post's ``` fence; ignored")
+    matches = list(_FENCE_RE.finditer(body))
+    per_fence = [set() for _ in matches]
+    issues = []
+    for m in _TAG_LINE_RE.finditer(body):
+        pos = m.start(2)
+        idx = next((i for i, f in enumerate(matches) if f.start(1) <= pos < f.end(1)), None)
+        if idx is None:
+            issues.append(f"Story {story_id}: POST_TYPE tag {show(m.group(2))} is outside "
+                          f"the post's ``` fence; story left untyped")
         else:
-            per_fence.setdefault(fence, set()).add(value)
-    for values in per_fence.values():
+            per_fence[idx].add(m.group(2))
+    for values in per_fence:
         if len(values) > 1:
             vals = sorted(values)
             shown = ', '.join(show(v) for v in vals[:_SHOW_VALUES])
             if len(vals) > _SHOW_VALUES:
                 shown += f' (+{len(vals) - _SHOW_VALUES} more)'
-            out.append(f"Story {story_id}: conflicting POST_TYPE tags {shown} in one post; ignored")
-    return out
+            issues.append(f"Story {story_id}: conflicting POST_TYPE tags {shown} in one post; "
+                          f"story left untyped")
+    if has_marker(strip_tags(body)):
+        issues.append(f"Story {story_id}: POST_TYPE marker that is not a whole-line tag; "
+                      f"story left untyped")
+    fences = [(m.group(1), next(iter(v)) if len(v) == 1 else None)
+              for m, v in zip(matches, per_fence)]
+    return issues, fences
 
 
 def is_emittable(value):

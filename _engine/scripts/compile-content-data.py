@@ -195,7 +195,8 @@ def parse_x_posts(content, brief_stories, post_type_diagnostics=None):
     """
     Parse X/Twitter posts file into structured tweet data.
     Returns dict: story_num -> list of tweet dicts.
-    ``post_type_diagnostics`` (a list) collects ignored-POST_TYPE-tag warnings.
+    ``post_type_diagnostics`` (a list) collects ('warning'|'error', message)
+    tuples about POST_TYPE tags.
     """
     result = {}
 
@@ -213,7 +214,7 @@ def parse_x_posts(content, brief_stories, post_type_diagnostics=None):
         lines = story_body.split('\n')
         title = lines[0].strip() if lines else ''
 
-        pt_issues = post_types.story_diagnostics(story_id, story_body)
+        pt_issues, pt_fences = post_types.story_tags(story_id, story_body)
 
         # Try extracting tweets by **Post XY** labels
         tweets = _extract_by_post_labels(story_body, story_id)
@@ -226,19 +227,27 @@ def parse_x_posts(content, brief_stories, post_type_diagnostics=None):
         if not tweets:
             tweets = _extract_single_tweet(story_body, story_id, title)
 
-        # post_type: only when the story has no tag problem at all, and only on
-        # the one post whose compiled text equals the typed fence's.
-        if not pt_issues:
-            for fence_body, value in post_types.typed_fences(story_body):
-                want = _make_tweet('', fence_body)['text']
-                hits = [t for t in tweets if t['text'] == want]
-                if len(hits) == 1 and 'post_type' not in hits[0]:
-                    hits[0]['post_type'] = value
-                else:
-                    pt_issues.append(f"Story {story_id}: POST_TYPE tag {post_types.show(value)} "
-                                     f"does not match exactly one post; ignored")
+        # A post whose text still holds a POST_TYPE-like marker is never
+        # repaired: it is withheld (fail closed for that post only).
+        pt_errors = [f"Story {story_id}, {t['label']}: POST_TYPE marker left in the post "
+                     f"text; post withheld" for t in tweets if post_types.has_marker(t['text'])]
+        tweets = [t for t in tweets if not post_types.has_marker(t['text'])]
+
+        # post_type: only on an exact 1:1, in-order mapping of posts onto the
+        # story's closed fences, and only when the story has no tag problem.
+        if any(v is not None for _, v in pt_fences) and not pt_issues and not pt_errors:
+            fence_texts = [_make_tweet('', b)['text'] for b, _ in pt_fences]
+            if (len(tweets) == len(pt_fences) and all(fence_texts)
+                    and all(t['text'] == f for t, f in zip(tweets, fence_texts))):
+                for t, (_, value) in zip(tweets, pt_fences):
+                    if value is not None:
+                        t['post_type'] = value
+            else:
+                pt_issues.append(f"Story {story_id}: POST_TYPE tags ignored, posts do not map 1:1 "
+                                 f"onto ``` fences; story left untyped")
         if post_type_diagnostics is not None:
-            post_type_diagnostics.extend(pt_issues)
+            post_type_diagnostics.extend(('warning', w) for w in pt_issues)
+            post_type_diagnostics.extend(('error', e) for e in pt_errors)
 
         # Enrich with daily brief metadata
         brief = brief_stories.get(parent_num, {})
@@ -342,7 +351,8 @@ def _strip_code_fence(text):
 
 def _make_tweet(label, text):
     """Create a tweet dict from label and raw text."""
-    # Every POST_TYPE tag is stripped here; parse_x_posts decides post_type.
+    # Whole-line POST_TYPE tags are deleted here (nothing else); parse_x_posts
+    # decides post_type and withholds posts with any other marker.
     clean = post_types.strip_tags(text)
     # Clean metadata tags from text
     clean = re.sub(r'\[CHARACTER COUNT:.*?\]', '', clean, flags=re.IGNORECASE)
@@ -671,8 +681,8 @@ def assemble_json(config, date_str, brief_stories, schedule, x_posts,
 
     # post_type choke point: drop anything outside the closed registry (never
     # written through, never fails the brief), one warning per distinct value.
-    for msg in dict.fromkeys(post_type_diagnostics or []):
-        warnings.append(msg)
+    for level, msg in dict.fromkeys(post_type_diagnostics or []):
+        (errors if level == 'error' else warnings).append(msg)
     for bad in post_types.sanitize_x_posts(stories):
         warnings.append(f"post_type {bad} is not an emittable registered type; dropped")
 

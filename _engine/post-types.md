@@ -30,17 +30,22 @@ inferred: the free-text `tweet_type` / `**Type:**` line is never read for this,
 and there is no roster, injury or transaction classifier (d491). When unsure,
 leave the tag out.
 
-The value goes only to the one post whose compiled text is identical to that
-fence's compiled text. If no post (or more than one) matches, nothing is
-assigned and the compiler warns.
+Types are assigned only when the story's posts map 1:1, in order, onto its
+closed fences (post i's text equals fence i's compiled text). Otherwise nothing
+in that story is typed and the compiler warns.
 
 ## Drop rule
 - No tag: no `post_type` key. cubs-x-bot reads a missing field as `brief_news`.
-- A tag outside a closed fence (above a label, before or after a fence, after
-  `---`, in an unclosed fence), a mid-line or malformed marker (for example
-  `[POST_TYPE article]`), or two different tags in one fence: the marker text
-  is removed, the compiler adds a warning, and NO post in that story gets a
+- Only a whole line that is just the tag is ever removed, so no other text in
+  the post changes.
+- A whole-line tag outside a closed fence (above a label, before or after a
+  fence, after `---`, in an unclosed fence), or two different tags in one
+  fence: the compiler adds a warning and NO post in that story gets a
   `post_type`.
+- Any other POST_TYPE-like marker (mid-line, no colon, nested brackets,
+  fullwidth, `[POST_TYPES`, ...) is never repaired: the post that contains it
+  is withheld from `x_posts` with a `validation.errors` line, and the story is
+  left untyped. The rest of the brief compiles as normal.
 - Unregistered, wrong case (`RECAP_LONGFORM`), non-string, empty or
   `official_transaction`: the key is omitted, the post is kept, and the
   compiler adds one `validation.warnings` line per distinct bad value.
