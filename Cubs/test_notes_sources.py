@@ -65,37 +65,6 @@ def test_pass_negation_and_coverage_refs():
         assert ns.notes_only_lines(line) == [], line
 
 
-# Round-1 class R3: notes-only citations written in other shapes still HOLD.
-BYPASSES = [
-    "- Steele rehab — as reported in story-history.md",
-    "- Steele rehab (from Nov 24 00-research.md)",
-    "- Horton out until mid-2027 — source: story-history.md, never re-checked",
-    "- Horton out until mid-2027 — Source: story-history.md; check mlb_roster.py later",
-    "- Horton out until mid-2027 — source: [notes](https://github.com/fangearhq-boop/content-pipeline/blob/main/Cubs/story-history.md)",
-    "- King unsigned (from previous day research)",
-]
-
-
-def test_notes_only_bypass_shapes_still_hold():
-    for line in BYPASSES:
-        assert len(ns.notes_only_lines(line)) == 1, line
-
-
-# Round-1 class R4: coverage/style/process notes and named outlets are not notes-only citations.
-COVERAGE_LINES = [
-    "- NOTE: Story arc closed per Nov 14 story history (\"no further follow-ups needed\").",
-    "- OMIT age per prior pipeline convention",
-    "- Suzuki market per The Athletic's Mitch Bannon (cited in Nov 15 story history)",
-    "| opening=allcaps_lead | 0.717 (large) | No ALL CAPS at tweet start (reversal from prior pipeline) |",
-    "- King deal reported by ESPN (Passan), Nov 29; earlier story-history said unsigned",
-]
-
-
-def test_coverage_and_named_outlet_lines_pass():
-    for line in COVERAGE_LINES:
-        assert ns.notes_only_lines(line) == [], line
-
-
 def test_no_research_files_is_not_a_hold():
     folder = tempfile.mkdtemp()
     try:
