@@ -25,9 +25,11 @@ from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import story_sources  # noqa: E402  (sibling module; this file's name is hyphenated)
+import post_types  # noqa: E402
 
-# Fix Unicode output on Windows console
-if sys.platform == 'win32':
+# Fix Unicode output on Windows console (once: a second load of this module,
+# e.g. two test files importing it by path, must not re-wrap and close stdout)
+if sys.platform == 'win32' and (getattr(sys.stdout, 'encoding', '') or '').lower() != 'utf-8':
     import io
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
     sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8', errors='replace')
@@ -323,8 +325,9 @@ def _strip_code_fence(text):
 
 def _make_tweet(label, text):
     """Create a tweet dict from label and raw text."""
+    # Explicit [POST_TYPE: x] tag only (never inferred); validated in assemble_json.
+    post_type, clean = post_types.extract_post_type_tag(text)
     # Clean metadata tags from text
-    clean = text
     clean = re.sub(r'\[CHARACTER COUNT:.*?\]', '', clean, flags=re.IGNORECASE)
     clean = re.sub(r'\[CHAR COUNT:.*?\]', '', clean, flags=re.IGNORECASE)
     clean = re.sub(r'\[\d+/280\]', '', clean)
@@ -348,7 +351,7 @@ def _make_tweet(label, text):
     type_m = re.search(r'\[TYPE:\s*([^\]]+)\]', text)
     tweet_type = type_m.group(1).strip() if type_m else ''
 
-    return {
+    tweet = {
         'label': label,
         'text': clean,
         'posting_time': posting_time,
@@ -356,6 +359,9 @@ def _make_tweet(label, text):
         'hashtags': hashtags,
         'char_count': count_tweet_chars(clean),
     }
+    if post_type is not None:
+        tweet['post_type'] = post_type
+    return tweet
 
 
 # ---------------------------------------------------------------------------
@@ -646,6 +652,11 @@ def assemble_json(config, date_str, brief_stories, schedule, x_posts,
         for tweet in story['x_posts']:
             if tweet['char_count'] > 280:
                 errors.append(f"Story {num}, {tweet['label']}: {tweet['char_count']} chars (over 280 limit)")
+
+    # post_type choke point: drop anything outside the closed registry (never
+    # written through, never fails the brief), one warning per distinct value.
+    for bad in post_types.sanitize_x_posts(stories):
+        warnings.append(f"post_type {bad} is not an emittable registered type; dropped")
 
     # Check for X posts that don't match any daily brief story
     all_brief_nums = set(brief_stories.keys())
