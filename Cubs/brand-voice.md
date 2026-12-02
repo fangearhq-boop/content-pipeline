@@ -67,7 +67,7 @@ All social media posts must use line breaks to create visual breathing room. Wal
 
 **Good X/Twitter example:**
 ```
-Cade Horton touched 98 mph in his FIRST spring outing and wasn't even going all out. 🔥
+Cade Horton touched 98 mph in his spring debut and wasn't even going all out. 🔥
 
 This kid went 11-4 with a 2.67 ERA as a rookie — and he somehow got better. The NL isn't ready. 💪
 
@@ -76,7 +76,7 @@ This kid went 11-4 with a 2.67 ERA as a rookie — and he somehow got better. Th
 
 **Bad X/Twitter example (wall of text):**
 ```
-Cade Horton touched 98 mph in his FIRST spring outing and wasn't even going all out. This kid went 11-4 with a 2.67 ERA as a rookie — and he somehow got better. The NL isn't ready. #Cubs #GoCubs #FlyTheW
+Cade Horton touched 98 mph in his spring debut and wasn't even going all out. This kid went 11-4 with a 2.67 ERA as a rookie — and he somehow got better. The NL isn't ready. #Cubs #GoCubs #FlyTheW
 ```
 
 **Good Facebook example:**
@@ -142,7 +142,7 @@ What's your prediction for Horton's 2026 season?
 
 - **No engagement questions** — NEVER ask followers a question in an X post (e.g., "Who's your favorite Cubs player?", "What do you think about this trade?", "Will the Cubs make the playoffs?"). Questions are weak engagement on Twitter. State opinions and take stances instead.
 - **No evergreen filler questions** — No polls, no "Tell us your favorite Wrigley memory", no generic fan engagement prompts. Every tweet must be anchored to a specific news story, stat, or game.
-- **No generic countdowns without news hook** — "X days until Opening Day" is only acceptable if paired with a specific story angle (roster move, pitching matchup, etc.), not as standalone filler.
+- **No countdown or deadline hooks** — never build a post around "X days until ..." or "N hours left", even with a news angle. A date or deadline is a claim: state it once, plainly, as the source gives it ("the deadline is Dec. 16, per MLB.com"), and let the story carry the post (d468).
 
 ## Style Rules
 

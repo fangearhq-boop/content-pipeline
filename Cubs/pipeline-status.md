@@ -23,7 +23,7 @@
   4. `posting_window=morning_06_12` LOSER — delta=0.569 (large). 2 morning posts (Tier 1 urgency exceptions). ✅
   5. `hashtag_count=1` WINNER — delta=0.55 (large). 21st consecutive override day. ✅
   6. `opening=allcaps_lead` LOSER — delta=0.53 (large). No tweet opens with ALL CAPS. ✅
-  7. `has_allcaps=True` WINNER — delta=0.485 (large). WITHHELD (d468): rewards caps on claims; never applied. Caps only on claim-free words.
+  7. `has_allcaps=True` WINNER — delta=0.485 (large). Applied that day; WITHHELD (d468) from now on: rewards caps on claims. Caps only on claim-free words.
   8. `content_type=brief` LOSER — delta=0.455 (medium). Substantive multi-paragraph posts throughout. ✅
   9. `len_bucket=140-200` LOSER — delta=0.455 (medium). No tweets in 140-200 range. ✅
   10. `has_stat=True` WINNER — delta=0.442 (medium). Stats in every tweet. ✅
@@ -48,7 +48,7 @@
   4. `posting_window=morning_06_12` LOSER — delta=0.617 (large). 0 morning posts. ✅
   5. `has_score=True` WINNER — delta=0.604 (large). Off day — not applicable.
   6. `hashtag_count=1` WINNER — delta=0.594 (large). 20th consecutive override day. ✅
-  7. `has_allcaps=True` WINNER — delta=0.55 (large). WITHHELD (d468): rewards caps on claims; never applied. Caps only on claim-free words.
+  7. `has_allcaps=True` WINNER — delta=0.55 (large). Applied that day; WITHHELD (d468) from now on: rewards caps on claims. Caps only on claim-free words.
   8. `len_bucket=140-200` LOSER — delta=0.495 (large). No tweets in 140-200 range. ✅
   9. `has_stat=True` WINNER — delta=0.494 (large). Stats in every tweet. ✅
   10. `content_type=brief` LOSER — delta=0.449 (medium). Substantive multi-paragraph posts throughout. ✅
@@ -73,7 +73,7 @@
   4. `has_score=True` WINNER — delta=0.664 (large). Off day — not applicable.
   5. `posting_window=morning_06_12` LOSER — delta=0.641 (large). 0 morning posts. ✅
   6. `hashtag_count=1` WINNER — delta=0.615 (large). 19th consecutive override day. ✅
-  7. `has_allcaps=True` WINNER — delta=0.566 (large). WITHHELD (d468): rewards caps on claims; never applied. Caps only on claim-free words.
+  7. `has_allcaps=True` WINNER — delta=0.566 (large). Applied that day; WITHHELD (d468) from now on: rewards caps on claims. Caps only on claim-free words.
   8. `has_stat=True` WINNER — delta=0.561 (large). Stats in every tweet. ✅
   9. `content_type=brief` LOSER — delta=0.5 (large). Substantive multi-paragraph posts throughout. ✅
   10. `len_bucket=140-200` LOSER — delta=0.5 (large). No tweets in 140-200 range. ✅
@@ -105,7 +105,7 @@
   7. `has_stat=True` WINNER — delta=0.535 (large). Stats in every tweet. ✅
   8. `content_type=brief` LOSER — delta=0.532 (large). Substantive multi-paragraph posts. ✅
   9. `len_bucket=140-200` LOSER — delta=0.506 (large). No tweets in 140-200 range. ✅
-  10. `has_allcaps=True` WINNER — delta=0.492 (large). WITHHELD (d468): rewards caps on claims; never applied. Caps only on claim-free words.
+  10. `has_allcaps=True` WINNER — delta=0.492 (large). Applied that day; WITHHELD (d468) from now on: rewards caps on claims. Caps only on claim-free words.
   11. `opening=statement` WINNER — delta=0.471 (medium). All 5 posts declarative statement openings. ✅
   12. `posting_window=midday_12_18` LOSER — delta=0.434 (medium). 2 midday slots (1:15/3:45 PM CT) unavoidable.
   - NOTE: hashtag_count NOT in this snapshot (measured_tweet_count dropped to 52). Override continued (17th day).
@@ -122,7 +122,7 @@
   6. `opening=allcaps_lead` LOSER — delta=0.580 (large). No ALL CAPS leads. ✅
   7. `hashtag_count=1` WINNER — delta=0.580 (large). 18th consecutive override day. ✅
   8. `has_stat=True` WINNER — delta=0.540 (large). Stats in every tweet. ✅
-  9. `has_allcaps=True` WINNER — delta=0.532 (large). WITHHELD (d468): rewards caps on claims; never applied. Caps only on claim-free words.
+  9. `has_allcaps=True` WINNER — delta=0.532 (large). Applied that day; WITHHELD (d468) from now on: rewards caps on claims. Caps only on claim-free words.
   10. `content_type=brief` LOSER — delta=0.480 (large). Substantive multi-paragraph posts. ✅
   11. `len_bucket=140-200` LOSER — delta=0.479 (large). No tweets in 140-200 range. ✅
   12. `opening=statement` WINNER — delta=0.429 (medium). All 5 posts declarative statement openings. ✅
@@ -155,7 +155,7 @@
   8. `len_bucket=140-200` LOSER — delta=0.536 (large). No tweets in 140-200 range. ✅
   9. `posting_window=midday_12_18` LOSER — delta=0.382 (medium). 2 midday posts (1:15/3:45 PM CT) — Tier 1 urgency, unavoidable.
   10. `content_type=brief` LOSER — delta=0.491 (large). Substantive multi-paragraph posts. ✅
-  11. `has_allcaps=True` WINNER — delta=0.428 (medium). WITHHELD (d468): rewards caps on claims; never applied. Caps only on claim-free words.
+  11. `has_allcaps=True` WINNER — delta=0.428 (medium). Applied that day; WITHHELD (d468) from now on: rewards caps on claims. Caps only on claim-free words.
   12. `opening=statement` WINNER — delta=0.423 (medium). All 5 posts declarative statement openings. ✅
   13. `hashtag_count=1` WINNER — delta=0.468 (medium). Applied: #Cubs only. ⚠️ 16th consecutive override day.
 
@@ -183,7 +183,7 @@
   10. `opening=statement` WINNER — delta=0.5 (large). All 5 posts declarative statement openings.
   11. `hashtag_count=1` WINNER — delta=0.468 (medium). Applied: #Cubs only. ⚠️ 15th consecutive override day.
   12. `posting_window=midday_12_18` LOSER — delta=0.465 (medium). 1 midday slot (1:15 PM CT) unavoidable for Tier 1 Taira development.
-  13. `has_allcaps=True` WINNER — delta=0.403 (medium). WITHHELD (d468): rewards caps on claims; never applied. Caps only on claim-free words.
+  13. `has_allcaps=True` WINNER — delta=0.403 (medium). Applied that day; WITHHELD (d468) from now on: rewards caps on claims. Caps only on claim-free words.
   14. `content_type=brief` LOSER — delta=0.346 (medium). Substantive multi-paragraph posts.
 
 ## Pipeline Run Log
@@ -362,7 +362,7 @@
   3. `hashtag_count=3` LOSER — delta=0.786 (large). ⚠️ CONFLICT with brand-voice.md hard rule. 1 hashtag used (9th consecutive override day).
   4. `opening=statement` WINNER — delta=0.722 (large). All 6 posts use declarative statement openings.
   5. `opening=allcaps_lead` LOSER — delta=0.722 (large). No ALL CAPS leads.
-  6. `has_stat=True` WINNER — delta=0.671 (large). Stats in every tweet: 12 days/99 days/3 starters, 12-10/3.21 ERA/185 IP/$75-90M/12 days, Dec 16/45-day/99+ days, 5 starters, 5 starters/mid-2027/12 days.
+  6. `has_stat=True` WINNER — delta=0.671 (large). Stats in every tweet. (d468: day or hour counts to a deadline and roster counts are not stats; do not repeat.)
   7. `posting_window=morning_06_12` LOSER — delta=0.661 (large). No morning posts; first at 12:00 PM CT.
   8. `hashtag_count=1` WINNER — delta=0.659 (large). Applied: #Cubs only on every tweet.
   9. `len_bucket=260+` WINNER — delta=0.639 (large). All 6 tweets at 260+ chars (avg 271).
