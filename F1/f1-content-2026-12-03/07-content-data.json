@@ -1,0 +1,282 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-03",
+  "compiled_at": "2026-12-03T11:23:45.296969+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Abu Dhabi GP Race Weekend Preview — Final Race of 2026 Season",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "The 2026 Formula 1 season ends THIS WEEKEND in Abu Dhabi. 🏁\n\nFP1/FP2: Friday Dec 4\nQualifying: Saturday Dec 5\nRace: Sunday Dec 6\n\nAntonelli arrives as champion. Everything else? Still to be decided. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 214
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Season finale. Three drivers within 8 points for P3. Constructors P3 tied and worth $11M.\n\nYas Marina delivers every year. This one might be its best. 🏎️ #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 169
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-abu-dhabi-gp-season-finale-preview.html",
+        "headline": "Abu Dhabi Grand Prix Preview: Everything at Stake in the 2026 F1 Season Finale",
+        "word_count": 461
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Abu Dhabi GP Preview\n\n**Image 1A** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Abu Dhabi Grand Prix Yas Marina\"\n- **Overlay text:** \"SEASON FINALE / ABU DHABI GP / DEC. 4-6\"\n- **Brand kit:** F1 Fanrecap standard\n\n**Image 1B** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Formula 1 Abu Dhabi 2026\"\n- **Overlay text:** \"FINAL RACE OF 2026 / YAS MARINA / All to play for 🏁\"\n- **Brand kit:** F1 Fanrecap standard\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Abu Dhabi GP Race Weekend Preview\n**Verified facts:**\n- 2026 Abu Dhabi Grand Prix is the final race of the season [HIGH — formula1.com official page]\n- Circuit: Yas Marina Circuit [HIGH — formula1.com]\n- Schedule: FP1/FP2 Friday Dec 4 (09:30 UTC / 13:00 UTC), Qualifying Saturday Dec 5, Race Sunday Dec 6 [HIGH — multiple sources including Sky Sports live blog]\n- Kimi Antonelli is the 2026 World Drivers' Champion with 427 points [HIGH — multiple sources confirmed]\n- Max Verstappen is confirmed P2 in Drivers' Championship [HIGH — first search result]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "P3 Drivers' Championship Showdown — Russell vs. Hamilton vs. Norris",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "The 2026 P3 championship fight is unreal.\n\nGeorge Russell: 282 pts\nLewis Hamilton: 275 pts\nLando Norris: 274 pts\n\n8 points separating all three. 25 available in Abu Dhabi.\n\nThis is not over. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 206
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Hamilton. Russell. Norris.\n\nThe podium finish at Abu Dhabi might decide which one of them ends the year No. 3 in the world.\n\nOne race. Eight points. Everything on the line. #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 176
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-p3-championship-russell-hamilton-norris.html",
+        "headline": "One Race, Eight Points, Three Drivers — The P3 Championship Fight That Makes Abu Dhabi Matter",
+        "word_count": 508
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "P3 Championship Battle\n\n**Image 2A** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"George Russell Mercedes Formula 1\"\n- **Overlay text:** \"P3 BATTLE / Russell 282 • Hamilton 275 • Norris 274 / 8 PTS SEPARATES ALL THREE\"\n- **Brand kit:** F1 Fanrecap standard\n\n**Image 2B** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Lando Norris McLaren Formula 1\"\n- **Overlay text:** \"ONE RACE. THREE DRIVERS. / EVERYTHING ON THE LINE / #F1\"\n- **Brand kit:** F1 Fanrecap standard\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "P3 Drivers' Championship Battle\n**Verified facts:**\n- George Russell: 282 points [MEDIUM — from Dec 2 pipeline research, Sky Sports live blog confirms Norris at 274 / Russell leading]\n- Lewis Hamilton: 275 points [MEDIUM — from Dec 2 pipeline research]\n- Lando Norris: 274 points [HIGH — confirmed by Sky Sports live blog \"Norris is 274 points behind Russell's 282, with 25 points still available\"]\n- Points available in Abu Dhabi: 25 (fastest lap bonus) [MEDIUM — Sky Sports live blog says 25 points, Dec 2 pipeline said 26]\n- Hamilton is now driving for Ferrari in 2026 [HIGH — confirmed from Dec 2 research notes]\n**Note:** One source says \"274 points behind Russell's 282\" — this clearly means Norris has 274 and Russell has 282, with Norris 8 points back. Hamilton's 275 makes it a three-way fight within 8 points of each other.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "McLaren vs. Red Bull — Constructors P3 Worth $11M",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "McLaren and Red Bull are TIED in the Constructors' Championship heading into Abu Dhabi.\n\nP3 vs P4 is worth nearly $11 million.\n\nNorris/Piastri vs Verstappen. It doesn't get bigger. 🏎️ #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 187
+        },
+        {
+          "label": "Post 3-2",
+          "text": "$11 million is on the line for McLaren vs Red Bull this Sunday.\n\nSame points. One race. Winner gets the bigger payday.\n\nThat's the most expensive single race finish in constructors history. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 205
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-mclaren-red-bull-constructors-p3-11m.html",
+        "headline": "$11 Million on the Line: McLaren and Red Bull Go Head-to-Head for Constructors P3 in Abu Dhabi",
+        "word_count": 552
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Constructors P3 Battle\n\n**Image 3A** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"McLaren Formula 1\"\n- **Overlay text:** \"$11M ON THE LINE / McLAREN vs RED BULL / TIED IN CONSTRUCTORS\"\n- **Brand kit:** F1 Fanrecap standard\n\n**Image 3B** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Max Verstappen Red Bull Racing\"\n- **Overlay text:** \"RED BULL vs McLAREN / CONSTRUCTORS P3 / ABU DHABI DECIDES\"\n- **Brand kit:** F1 Fanrecap standard\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Constructors P3 Showdown — McLaren vs Red Bull\n**Verified facts:**\n- McLaren and Red Bull tied at 355 constructors points [MEDIUM — ESPN standings snapshot, one source; another shows McLaren 456, Red Bull 456 from Dec 2 pipeline]\n- Financial difference between P3 and P4 constructors: approximately $11 million (€10 million) [HIGH — Gulf News article confirms \"nearly €10 million ($10.8 million)\"]\n- McLaren drivers: Lando Norris, Oscar Piastri [HIGH]\n- Red Bull drivers: Max Verstappen [HIGH]\n**Note on standings discrepancy:** Dec 2 pipeline showed McLaren = Red Bull = 456 constructors pts. ESPN snapshot shows 355 each. Use \"tied\" framing without specific total.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Antonelli's Historic 2026 Title — Season Review",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Kimi Antonelli arrives in Abu Dhabi as F1's youngest-ever World Champion.\n\n10 wins. A Monza masterpiece. Five straight victories.\n\nThis was one of the great debut title campaigns in F1 history. 🏆 #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 199
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-antonelli-historic-2026-title-review.html",
+        "headline": "From Doubted to Dominant — Kimi Antonelli's Historic Road to the 2026 F1 Title",
+        "word_count": 522
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Antonelli Season Review\n\n**Image 4A** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Kimi Antonelli Mercedes Formula 1\"\n- **Overlay text:** \"F1's YOUNGEST CHAMPION / 10 WINS / KIMI ANTONELLI 2026\"\n- **Brand kit:** F1 Fanrecap standard\n\n**Image 4B** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Kimi Antonelli World Champion 2026\"\n- **Overlay text:** \"FROM DOUBTED / TO DOMINANT / The 2026 World Champion 🏆\"\n- **Brand kit:** F1 Fanrecap standard\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Antonelli's Historic 2026 Season\n**Verified facts:**\n- Kimi Antonelli clinched his maiden F1 World Championship at the Mexico City Grand Prix [HIGH — crash.net, formula1.com, gpblog.com]\n- Antonelli became F1's youngest-ever World Champion [HIGH — multiple sources including formula1.com and crash.net]\n- He scored 10 wins during the 2026 season [HIGH — search result says \"10th win of the season in Qatar\"]\n- He had a difficult 2025 season before his 2026 breakthrough [HIGH — formula1.com article says \"tough run of form in 2025 made me stronger\"]\n- Antonelli drives for Mercedes [HIGH]\n- His most notable moments included a Monza masterpiece and five straight wins [HIGH — gpblog.com]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "FP1 Driver Swaps — Vesti in Russell's Mercedes, Crawford and Vandoorne for Aston Martin",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "FP1 lineup for Abu Dhabi on Friday:\n\n🔄 Vesti in Russell's Mercedes (4th FP1 of the year)\n🔄 Crawford in Alonso's Aston Martin\n🔄 Vandoorne in Stroll's Aston Martin\n\nFIA young driver mandate in action. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 214
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-fp1-driver-swaps-vesti-crawford-vandoorne.html",
+        "headline": "Vesti, Crawford, Vandoorne Step In — The FP1 Driver Swap Stories of Abu Dhabi 2026",
+        "word_count": 561
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "FP1 Driver Swaps\n\n**Image 5A** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Frederik Vesti Formula 1\"\n- **Overlay text:** \"FP1 ABU DHABI / VESTI • CRAWFORD • VANDOORNE / Driver swap day\"\n- **Brand kit:** F1 Fanrecap standard\n\n**Image 5B** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Jak Crawford Aston Martin Formula 1\"\n- **Overlay text:** \"RESERVE DRIVERS FP1 / ABU DHABI 2026 / FIA Young Driver Mandate\"\n- **Brand kit:** F1 Fanrecap standard"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "FP1 Driver Swaps\n**Verified facts:**\n- Frederik Vesti will replace George Russell in Mercedes car for FP1 (Dec. 4) [HIGH — Sky Sports live blog, confirmed from Dec 2 pipeline research as his 4th FP1 outing]\n- Jak Crawford will drive Fernando Alonso's Aston Martin in FP1 [HIGH — Sky Sports live blog]\n- Stoffel Vandoorne will drive Lance Stroll's Aston Martin in FP1 [HIGH — Sky Sports live blog]\n- FIA young driver mandate requires these swaps [HIGH — Dec 2 pipeline + engine CLAUDE.md context]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

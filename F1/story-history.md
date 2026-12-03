@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-03
+
+### STORY 1: Abu Dhabi GP Race Weekend Preview — Season Finale
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / Yas Marina / 2026 Season Finale
+- **Key facts:** Final race of 2026 F1 season; FP1/FP2 Friday Dec 4 (09:30 UTC, 13:00 UTC), Qualifying Sat Dec 5, Race Sun Dec 6; Antonelli WC with 427 pts; Verstappen confirmed P2; multiple championships still to be decided
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: P3 Drivers' Championship — Russell vs Hamilton vs Norris
+- **Tier:** 1
+- **Category:** Drivers' Championship / George Russell / Lewis Hamilton / Lando Norris
+- **Key facts:** Russell 282 pts, Hamilton 275 pts, Norris 274 pts; 8-pt spread across all three; 25 pts available in Abu Dhabi; any of the three can finish P3 in the world
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: McLaren vs Red Bull — Constructors P3 Worth $11M
+- **Tier:** 1
+- **Category:** Constructors' Championship / McLaren / Red Bull Racing
+- **Key facts:** McLaren and Red Bull tied in constructors standings; P3 vs P4 worth approx $11M (nearly €10M per Gulf News); McLaren brings Norris/Piastri; Red Bull brings Verstappen
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: Antonelli's Historic 2026 Title Campaign
+- **Tier:** 2
+- **Category:** Kimi Antonelli / Mercedes / 2026 Drivers' Champion
+- **Key facts:** Clinched title at Mexico City GP; 10 wins; F1's youngest-ever WC; Monza masterpiece; five straight wins mid-season; difficult 2025 preceded breakout 2026
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: FP1 Driver Swaps — Vesti, Crawford, Vandoorne
+- **Tier:** 2
+- **Category:** FIA Young Driver Rule / Frederik Vesti / Jak Crawford / Stoffel Vandoorne
+- **Key facts:** Vesti in Russell's Mercedes (4th FP1 of season); Crawford in Alonso's Aston Martin; Vandoorne in Stroll's Aston Martin; FIA young driver mandate; all regular drivers return FP2
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+---
+
 ## 2026-12-02
 
 ### STORY 1: Vesti/Russell FP1 Swap

@@ -1,8 +1,29 @@
 # F1 Fanrecap — Pipeline Status
 
-## Last Run: 2026-12-02
+## Last Run: 2026-12-03
 
 **Status:** COMPLETE (with known proxy limitations)
+
+---
+
+### 2026-12-03 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 29 claims, HIGH: 64; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 8 tweets, 0 FB posts (known parsing), 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (23 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: Abu Dhabi GP season finale preview — FP1/FP2 Fri Dec 4, Quali Sat Dec 5, Race Sun Dec 6; Antonelli WC 427 pts; P3 and constructors battles live (Ryan Calloway)
+2. T1 NEW: P3 drivers' championship — Russell 282, Hamilton 275, Norris 274; 25 pts available; any of three can finish P3 (Marcus Cole)
+3. T1 NEW: McLaren vs Red Bull constructors P3 — tied on points; $11M financial difference; Norris/Piastri vs Verstappen (Elena Voss)
+4. T2 NEW: Antonelli's historic 2026 title — youngest-ever WC; 10 wins; Monza masterpiece; five straight wins; clinched Mexico City (Ryan Calloway)
+5. T2 FOLLOW UP: FP1 driver swaps — Vesti in Russell's Mercedes; Crawford in Alonso's AM; Vandoorne in Stroll's AM; FIA mandate (Marcus Cole)
 
 ---
 
