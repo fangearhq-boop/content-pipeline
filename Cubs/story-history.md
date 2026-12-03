@@ -10638,6 +10638,42 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-03 — Thursday, Off Day
+
+### STORY 1: Yoán Moncada — Cubs' Pre-Lockout MiLB Signing
+- **Angle:** NEW STORY — Cubs signed former No. 1-ranked prospect on a minor league deal (up to $3.2M incentives) on Dec 1, hours before the lockout. Moncada missed most of 2026 with right knee surgery (41 games). Hoerner (2B) + Bregman (3B) locked in — Moncada is depth and spring competition, not an everyday starter.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 6:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Moncada makes 40-man/Opening Day roster → depth piece
+  - Moncada injury recurrence → no follow-up needed
+
+### STORY 2: Michael King — Back to the Padres (4yr/$108M)
+- **Angle:** NEW STORY — King re-signed with Padres on 4yr/$108M (opt-out after Year 2). Cubs were among 6 finalists; also Mets. Cubs already had rotation covered: Rogers ($120M), Itoh ($8M), Assad. King to Padres doesn't hurt Cubs — the rotation was built without him.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Cubs sign another arm post-lockout → confirms King wasn't needed
+  - King injury → rival team's problem
+
+### STORY 3: Seiya Suzuki — Five Years, $110M to the Padres
+- **Angle:** NEW STORY — Suzuki signed with Padres on 5yr/$110M. The Cubs deliberately let him walk to sign Teruaki Sato ($120M) and reshape the roster. The Padres now have both Suzuki (OF) AND Michael King (SP) — two former Cubs assets in one offseason. Ian Happ still unsigned (lockout frozen).
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Happ signs post-lockout → Cubs OF depth update
+  - Suzuki at Wrigley → rival watch/nostalgic angle
+
+### STORY 4: Nightly Recap Longform — Lockout Day 2
+- **Angle:** RECAP LONGFORM — Full digest: King to Padres, Suzuki to Padres, Moncada to Cubs MiLB, Cardinals in full rebuild. Cubs' 2027 roster shape now clear: Rogers + Sato + Itoh + Assad at Opening Day. Freeze is on.
+- **Tier:** 2 (recap)
+- **Content Produced:** X Text Post (1 post — 9:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Lockout Day 3 developments → new story
+  - CBA deal reached → Tier 1 market-opens breaking post
+
+---
+
 ## 2026-11-28 — Saturday, Off Day
 
 ### STORY 1: Hiromi Itoh — Cubs Agreed Terms

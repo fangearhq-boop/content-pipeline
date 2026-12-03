@@ -1,17 +1,46 @@
-# Cubs Pipeline Status — Updated 2026-12-02
+# Cubs Pipeline Status — Updated 2026-12-03
 
 ## Latest Run
-- **Date:** 2026-12-02 (Wednesday — Off day. MLB LOCKOUT DAY 1 — CBA expired 11:59 PM ET December 1. Hiromi Itoh OFFICIAL (1yr/$8M, physical cleared, deal announced Dec 1). 10th work stoppage in MLB history. All transactions frozen. Winter Meetings canceled. Cubs entered lockout with Rogers + Sato + Itoh locked in — $240M+ committed.)
-- **Stories:** 5
-- **X posts:** 5
+- **Date:** 2026-12-03 (Thursday — Off day. MLB LOCKOUT DAY 2 — no negotiations, no timeline. King to Padres (4yr/$108M). Suzuki to Padres (5yr/$110M). Moncada to Cubs MiLB (up to $3.2M). Cardinals in full rebuild. Cubs 2027 roster shape: Rogers + Sato + Itoh + Assad.)
+- **Stories:** 4
+- **X posts:** 4
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled — 5 stories, 5 X posts, all clear (validation PASS)
-- **07-content-data.json:** ✅ Valid JSON, all 5 posts with posting_time (7:00 AM / 9:30 AM / 6:30 PM / 8:00 PM / 9:30 PM CT). Char counts: 278/279/265/274/269. All in 260–280 range ✅
+- **Compiler:** ✅ Valid JSON compiled — 4 stories, 4 X posts, all clear (validation PASS). posting_times manually corrected (compiler appended "(evening WINNER)" from brief window column; fixed to clean "H:MM AM/PM CT" format before push).
+- **07-content-data.json:** ✅ Valid JSON, all 4 posts with posting_time (6:30 PM / 7:30 PM / 8:30 PM / 9:30 PM CT). Char counts: 277/264/278/270. All in 260–280 range ✅
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. All 5 stories PASS. 22 claims checked, 0 issues found. All claims HIGH confidence. No game → no first pitch/venue claims.
-- **Note:** 11 significant findings applied. HASHTAG OVERRIDE (22nd consecutive day): hashtag_count=1 WINNER (delta=0.555) → 1 hashtag (#Cubs) used. EVENING PRIORITY: 3 of 5 posts in evening window (6:30/8:00/9:30 PM CT). MORNING EXCEPTIONS: 2 Tier 1 urgency posts (Itoh OFFICIAL overnight breaking news + Lockout Day 1). ZERO MIDDAY POSTS (midday_12_18 LOSER fully honored). TWEET LENGTH: len_260+ WINNER — all 5 tweets 260–280 chars. ALL CAPS MID-TWEET: SAWAMURA AWARD, ALL THREE, FROZEN, THREE, FREEZE, BOTH, OFFICIAL (not openers). Opening=declarative all 5. No allcaps openers. recap_longform Story 5 at 9:30 PM CT.
-- **Hashtag override recommendation (22nd day):** 22 consecutive days. Signal stable (delta=0.555, large). Recommend updating brand-voice.md from "Exactly 3 hashtags" to "1 primary hashtag (#Cubs)."
+- **Fact-check:** ✅ PASS overall. All 4 stories PASS. Key claims verified: King 4yr/$108M (3 sources), Suzuki 5yr/$110M (3 sources), Moncada MiLB up to $3.2M (3 sources), Moncada knee surgery/41 games (2 sources). No game → no first pitch/venue claims.
+- **Note:** 9 significant findings applied. hashtag_count=1 NOT present in Dec 3 snapshot (22-day override ended) → reverted to brand-voice.md 3-hashtag standard. ZERO MORNING POSTS (morning_06_12 LOSER, no Tier 1 exceptions today). ZERO MIDDAY POSTS (midday_12_18 LOSER fully honored). ALL 4 POSTS in evening window (6:30/7:30/8:30/9:30 PM CT — evening_18_24 WINNER). TWEET LENGTH: len_260+ WINNER — all 4 tweets 260–280 chars (264/277/278/270). ALL CAPS MID-TWEET: KNEE SURGERY, THREE/BEFORE, PADRES, KING (not openers). recap_longform Story 4 at 9:30 PM CT.
+- **Hashtag note (Day 1 of reversion):** hashtag_count=1 dropped from Dec 3 significant_findings for the first time in 23 days. Reverted to 3 hashtags per brand-voice.md. If signal returns next snapshot, will re-apply 1-hashtag override.
+
+## Insights Summary (2026-12-03 run — from 2026-12-03T08:30 UTC snapshot)
+- **Generated:** 2026-12-03T08:30:00Z
+- **Measured tweet count:** inferred from finding n values (significant_findings: 9)
+- **Significant findings:** 9
+  1. `content_type=recap_longform` WINNER — delta=0.782 (large). Story 4 recap_longform at 9:30 PM CT. ✅
+  2. `len_bucket=260+` WINNER — delta=0.741 (large). All 4 tweets 264–278 chars. ✅
+  3. `posting_window=evening_18_24` WINNER — delta=0.664 (large). All 4 posts at 6:30/7:30/8:30/9:30 PM CT. ✅
+  4. `posting_window=morning_06_12` LOSER — delta=0.656 (large). 0 morning posts. ✅
+  5. `opening=allcaps_lead` LOSER — delta=0.505 (large). No tweet opens with ALL CAPS. ✅
+  6. `has_allcaps=True` WINNER — delta=0.466 (medium). ALL CAPS mid-tweet in all 4 posts. ✅
+  7. `content_type=brief` LOSER — delta=0.444 (medium). All posts are analysis, bold take, or recap_longform. ✅
+  8. `has_stat=True` WINNER — delta=0.44 (medium). Stats in every tweet. ✅
+  9. `posting_window=midday_12_18` LOSER — delta=0.403 (medium). 0 midday posts. ✅
+  **Notable absence:** `hashtag_count=1` NOT in findings (was present for 22 consecutive days). Reverted to 3-hashtag standard.
+
+## Pipeline Run Log
+
+### 2026-12-03 — Thursday (Off day — MLB Lockout Day 2)
+- 4 stories | 4 X posts | JSON compiled | Fact-check PASS (all claims HIGH confidence)
+- King to Padres 4yr/$108M (Cubs finalist, don't need him) | Suzuki to Padres 5yr/$110M (Cubs let him walk for Sato) | Moncada MiLB (pre-lockout depth signing) | Nightly recap longform (Day 2 digest)
+- Insights: hashtag_count=1 reversion (reverted to 3-hashtag standard), 9 findings applied, 0 morning posts, 0 midday posts, 4 evening posts, recap_longform Story 4
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
+
+### 2026-12-02 — Wednesday (Off day — MLB Lockout Day 1)
+- 5 stories | 5 X posts | JSON compiled | Fact-check PASS (22 claims, 0 issues)
+- Itoh OFFICIAL (physical cleared, 1yr/$8M) | MLB Lockout Day 1 (10th work stoppage) | Pre-lockout offseason report card | NL Central balance of power (frozen) | Nightly recap longform (Day 1 digest)
+- Insights: 22nd hashtag override, all 11 findings applied, 2 morning Tier 1 exceptions, 0 midday posts, 3 evening posts, recap_longform Story 5
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ## Insights Summary (2026-12-02 run — from 2026-12-02T08:30 UTC snapshot)
 - **Generated:** 2026-12-02T08:30:00Z
