@@ -2,6 +2,50 @@
 
 ---
 
+## December 3, 2026
+
+### Story 1: Weekend Family Roundup — Things to Do with Kids This Weekend (December 4–6)
+- **Date:** 2026-12-03
+- **Tier:** T1
+- **Pillar:** Local Events
+- **Key Facts:** Electric Safari opens Fri Dec 4 (through Jan 1, closed Dec 24, cmzoo.org tickets only ~$80+); Christkindlmarket Bancroft Park Dec 4–6 FREE noon–8pm; Festival of Lights Family Fun Day Pioneers Museum Dec 5 10am–2pm FREE; Festival of Lights Parade Dec 5 5:50pm Tejon Street FREE; Santa at Citadel Mall Sat Dec 5; Youth Symphony Holiday Pops Pikes Peak Center Sat 7:30pm; Children's Chorale 'Tis the Season Sun Dec 6 3pm $26; Sensory-Friendly Hour Citadel Sun 9:30–10:30am; Manitou Christmas Parade Sun Dec 6 6pm FREE
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY (recurring weekly roundup)
+
+### Story 2: Qpancy Children's Pajama Sets Recall (CPSC #27-094)
+- **Date:** 2026-12-03
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC #27-094, announced Nov 19, 2026; Qpancy; ~1,309 units; Amazon Mar–Aug 2026; ~$20; sizes 4-5T, 6-7Y, 8-9Y, 10-11Y; cat/pink bow/pink-and-white striped bow designs; matching doll pajamas also recalled; fails federal flammability standard — burn hazard; no injuries; stop use, cut in half, email photo for full refund
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 3: COS Winter Break 2026-27: What Families Need to Know
+- **Date:** 2026-12-03
+- **Tier:** T2
+- **Pillar:** Local News
+- **Key Facts:** D11 winter break Dec 21–31, return ~Jan 5–6; D20 starts Dec 21, return unclear (d20.org); D49 Dec 21–31, return Jan 5 (confirmed d49.org); approximately 16–17 days off for most families; break period crosses Christmas and New Year's through early January
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 4: Holiday Toy Safety Guide 2026 (AAP)
+- **Date:** 2026-12-03
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** AAP/CPSC guidance: button batteries (CR2032) cause burns in 2h if swallowed; high-powered magnets not for under 14; age labels are safety-based; small parts threshold 1.75in diameter; 100dB+ toys damage hearing; flammability standard (Qpancy recall current example)
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (annual evergreen, 2026 edition)
+
+### Story 5: Pikes Peak Library District December Events
+- **Date:** 2026-12-03
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** PPLD branches hosting free holiday story times, craft workshops, Maker space sessions through December; East Branch, Briargate, Penrose (Carnegie) most active; most programs drop-in free; check ppld.org/events; reduced hours possible Dec 24–31
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+---
+
 ## December 2, 2026
 
 ### Story 1: CHE-US Magnetic Stick Figure Toy Recall (CPSC #27-096)

@@ -1,5 +1,35 @@
 # COS Parenting — Pipeline Status
 
+## Current Run: 2026-12-03
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Weekend events (Dec 4–6): Electric Safari opens Fri cmzoo.org ~$80+ HIGH; Christkindlmarket FREE Fri–Sun Bancroft Park HIGH; Festival of Lights Family Fun Day Dec 5 10am FREE HIGH; Festival of Lights Parade Dec 5 5:50pm FREE HIGH; Santa Citadel Mall Sat MEDIUM; Youth Symphony Holiday Pops Sat 7:30pm Pikes Peak Center MEDIUM; Children's Chorale Sun Dec 6 3pm $26 MEDIUM; Sensory-Friendly Hour Citadel Sun 9:30am MEDIUM; Manitou Christmas Parade Sun 6pm FREE HIGH. Qpancy pajama recall CPSC #27-094 Nov 19 2026 ~1,309 Amazon Mar–Aug flammability burn hazard HIGH (cpsc.gov). D11/D20/D49 winter break Dec 21 all; D49 returns Jan 5 HIGH (d49.org); D11 ~Jan 5–6 HIGH (d11.org); D20 unclear MEDIUM. AAP toy safety: button batteries HIGH, magnets HIGH, age labels HIGH (healthychildren.org) |
+| Story History Check | COMPLETE | S1 NEW (weekly roundup, new dates); S2 NEW (Qpancy #27-094 not previously covered); S3 NEW (winter break dates 2026-27); S4 NEW (annual toy safety, 2026 edition); S5 NEW (PPLD December events) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (2 T1, 3 T2); bylines: Sarah Morales [S1, S3, S5], Jamie Rivera [S2, S4]; THURSDAY — Weekend Roundup included as S1 |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; cpsc.gov URL for S2; d49.org and d11.org for S3; healthychildren.org for S4; ppld.org for S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows, ### STORY N: format |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts (2 T1 stories × 2 + 3 T2 × 1); all ≤280 chars; 4 hashtags each; fixed 6 char-limit violations on first verify-facts pass |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; contractions; engagement questions; no hashtags; max 1 exclamation mark; "kiddos" on Facebook only |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts (2 per story); clean bottom third; brand kit kAHCKfCZgk0 |
+| Articles (5) | COMPLETE | article-01 Weekend Roundup (Sarah Morales T1 ~700w, 3 springsdaily.com internal links); article-02 Qpancy recall (Jamie Rivera T1 ~600w, quick reference table); article-03 Winter Break Guide (Sarah Morales T2 ~600w, quick reference table); article-04 Toy Safety (Jamie Rivera T2 ~650w); article-05 PPLD Events (Sarah Morales T2 ~550w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 105 claims; 0 char limit violations on second pass |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles; posting window warnings (pre-existing) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, gemini base_only, brand kit kAHCKfCZgk0 |
+| Review Dashboard | COMPLETE | review-dashboard.html — 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-12-03.xlsx — 7 posts; cosp-postplanner-tobi-2026-12-03.xlsx — 7 TOBI posts |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 3 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (2 Tier 1, 3 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Sarah Morales [S1, S3, S5], Jamie Rivera [S2, S4])
+- **Key stories:** Weekend Family Roundup Dec 4–6 (Electric Safari opens, Christkindlmarket, Festival of Lights Parade); Qpancy pajama recall #27-094 (1,309 units Amazon, flammability, sizes 4-5T to 10-11Y); D11/D20/D49 winter break starts Dec 21; Holiday toy safety guide (AAP — button batteries, magnets, age labels); PPLD free December events
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); story-analysis format mismatch (fixed before verify-facts re-run); 6 tweets over 280 chars (fixed on first verify-facts pass)
+
+---
+
 ## Current Run: 2026-12-02
 
 | Step | Status | Notes |

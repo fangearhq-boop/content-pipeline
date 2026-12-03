@@ -1,0 +1,385 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-03",
+  "compiled_at": "2026-12-03T12:29:48.520633+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Weekend Family Roundup — Things to Do This Weekend (Dec 4–6)",
+      "tier": 1,
+      "status": "",
+      "angle": "REQUIRED THURSDAY ROUNDUP. Electric Safari opens Friday at Cheyenne Mountain Zoo. Christkindlmarket runs all weekend in Old Colorado City. Festival of Lights Family Fun Day and Parade on Saturday. Youth Symphony Holiday Pops Saturday night. Children's Chorale Sunday. Sensory-Friendly Hour and Santa visits at Citadel Mall.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "COS family weekend: Dec 4–6.\n\nElectric Safari opens Friday — buy tickets at cmzoo.org, no walk-ups. Christkindlmarket FREE Fri–Sun noon–8pm in Old Colorado City. Festival of Lights Parade Sat 5:50pm Tejon St.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 269
+        },
+        {
+          "label": "Post 1-2",
+          "text": "More this COS weekend (Dec 4–6):\n\nSanta at Citadel Mall — Saturday. Youth Symphony Holiday Pops — Sat 7:30pm Pikes Peak Center. Children's Chorale — Sun 3pm ($26). Manitou Christmas Parade — Sun 6pm, free.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 266
+        }
+      ],
+      "facebook": {
+        "long_form": "The weekend is packed, Colorado Springs families. Here's your rundown of what's happening Dec 4–6.\n\nThe big news: Cheyenne Mountain Zoo's Electric Safari opens FRIDAY. This is the one that sells out every year, so if you haven't grabbed tickets yet, check cmzoo.org now — walk-ups aren't available. It runs through January 1, 2027 (closed Dec 24), and it's genuinely magical at night.\n\nAlso starting Friday and running all weekend: the Old Colorado City Christkindlmarket at Bancroft Park on W. Colorado Ave. FREE to attend, noon to 8pm, German-style market with vendors, food, and that full holiday atmosphere. Free shuttle runs Sunday from downtown.\n\nSaturday is the big day: Festival of Lights Family Fun Day at Pioneers Museum (10am–2pm, free), Santa at Citadel Mall (starting at 11am), the Festival of Lights Parade on Tejon Street at 5:50pm, AND the Colorado Springs Youth Symphony Holiday Pops at Pikes Peak Center at 7:30pm.\n\nSunday, the kiddos might enjoy the Sensory-Friendly Hour at Citadel (9:30–10:30am, reduced stimulation for families who need it) and the Colorado Springs Children's Chorale 'Tis the Season at 3pm at Pikes Peak Center ($26, children 5 and under free). Manitou Springs has their Christmas Parade at 6pm Sunday night too.\n\nWhat's your family's plan this weekend? Drop it in the comments.\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-weekend-roundup-december-4-6.html",
+        "headline": "Things to Do with Kids in Colorado Springs This Weekend (December 4–6)",
+        "word_count": 705
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Weekend Family Roundup (Dec 4–6)\n\n#### Image 1 — Article Hero / X Post\n- **Prompt:** A warm, cozy Colorado evening with a family of four walking through a glowing outdoor Christmas market, string lights hanging overhead between wooden stalls, light snow dusting the ground, mountains visible in the background, warm amber and gold tones, photorealistic, clean bottom third with soft blurred light bokeh for text overlay space\n- **Mood:** Festive, warm, inviting\n- **Dimensions:** 1200x675\n\n#### Image 2 — FB Image Caption\n- **Prompt:** A joyful young child in a red winter coat looking up at colorful holiday lights at an outdoor evening event, face filled with wonder, soft focus background with green and white lights, natural candid style, clean bottom third for text overlay\n- **Mood:** Wonder, joy, family warmth\n- **Dimensions:** 1200x630\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "City of Colorado Springs events calendar",
+          "url": "https://coloradosprings.gov/parks-recreation-cultural-services/pages/events",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Cheyenne Mountain Zoo",
+          "url": "https://www.cmzoo.org/electric-safari/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Manitou Springs",
+          "url": "https://www.manitousprings.org/events/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Qpancy Children's Pajama Sets Recall (CPSC #27-094)",
+      "tier": 1,
+      "status": "",
+      "angle": "~1,309 Qpancy children's pajama sets recalled due to flammability standard violation — burn hazard. Sold on Amazon March–August 2026, sizes 4-5T through 10-11Y, ~$20. Includes matching doll pajamas. Stop use, cut in half, email photo for full refund.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "RECALL: Qpancy children's pajama sets recalled — burn hazard.\n\n~1,309 sets sold on Amazon (Mar–Aug 2026). Sizes 4-5T through 10-11Y. Fails federal flammability standard.\n\nCPSC #27-094. Stop use immediately.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#27",
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 267
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Qpancy pajama recall (CPSC #27-094):\n\n1. Stop using them now\n2. Cut them in half\n3. Email photo to Qpancy for full refund\n\nCat, pink bow, striped bow designs. Sizes 4-5T to 10-11Y. No injuries.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#27",
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 254
+        }
+      ],
+      "facebook": {
+        "long_form": "Parents — heads up before the holidays. The CPSC has recalled approximately 1,309 Qpancy children's pajama sets due to a flammability standard violation, meaning they don't meet federal requirements for children's sleepwear. The issue is a burn hazard.\n\nThese were sold on Amazon between March and August 2026, priced around $20. Sizes affected: 4-5T, 6-7Y, 8-9Y, and 10-11Y. The recalled designs have cat, pink bow, or pink-and-white striped bow patterns. Some sets included matching doll pajamas — those are also recalled.\n\nThe recall number is CPSC #27-094. No injuries have been reported, but the CPSC is asking families to stop using the pajamas right away.\n\nHere's the remedy: cut the pajamas in half and email a photo to Qpancy for a full refund. If you're not sure whether yours are affected, check the CPSC recall page (we linked it in the article) for photos.\n\nWe're sharing this now because holiday pajama sets are a really common gift — this is a good time to double-check anything you've already bought or received.\n\nWhat's your process for checking recalls before gifting? Let us know below.\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-qpancy-pajama-recall-cpsc-27-094.html",
+        "headline": "Qpancy Children's Pajama Sets Recalled Over Burn Hazard — What Parents Need to Know",
+        "word_count": 510
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Qpancy Pajama Recall (CPSC #27-094)\n\n#### Image 1 — Article Hero / X Post\n- **Prompt:** A neatly folded pair of children's pajamas on a plain white surface with a bright orange caution/warning symbol overlay concept, clean flat-lay photography style, soft natural lighting, no brand logos or text, clean bottom third for text overlay space, subtle red-orange accent color palette\n- **Mood:** Alert, informational, clear\n- **Dimensions:** 1200x675\n\n#### Image 2 — FB Image Caption\n- **Prompt:** Close-up of children's sleepwear folded on a wooden surface, warm neutral tones, cozy but with a subtle sense of caution, clean minimalist composition, clean bottom third for text overlay, soft natural lighting\n- **Mood:** Alert, parental concern\n- **Dimensions:** 1200x630\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "CPSC",
+          "url": "https://www.cpsc.gov/Recalls/2027/Qpancy-Recalls-Childrens-Pajama-Sets-Due-to-Burn-Hazard",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "- CPSC",
+          "url": "https://www.cpsc.gov/Recalls",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ],
+          "publisher": "| LOW | Organization | cpsc | alled Sources"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "COS Winter Break 2026-27: What Families Need to Know",
+      "tier": 2,
+      "status": "",
+      "angle": "D11, D20, and D49 all start winter break Dec 21. Return dates vary: D49 returns Jan 5, D11 around Jan 5–6, D20 details unclear. That's nearly three weeks off — planning tips for local families.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Winter break is 18 days away for Colorado Springs families.\n\nD11, D20, and D49 all start Dec 21. D49 returns Jan 5. That's nearly 3 weeks off.\n\nDistrict-by-district breakdown at the link.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 248
+        }
+      ],
+      "facebook": {
+        "long_form": "Three weeks. That's approximately how long Colorado Springs families are looking at for winter break this year — and December 21 will be here before you know it.\n\nHere's the quick breakdown by district: D11 (Colorado Springs School District 11) starts winter break December 21 and returns around January 5–6. D49 (Falcon School District 49) is out December 21–31 and students return January 5. D20 (Academy School District 20) also starts December 21; return dates vary, so check d20.org for the specific calendar.\n\nWhat does that mean practically? Nearly three weeks of juggling childcare, managing energy, and hopefully finding some genuine downtime together as a family. We've put together a guide that covers the district dates, what's open (and free) locally during the break, and a few low-stress ideas for filling the days without overspending.\n\nAre you ready for three weeks of winter break? What's your strategy? Share below.\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-cos-winter-break-2026-27-guide.html",
+        "headline": "D11, D20, and D49 Winter Break Starts December 21 — Here's What Colorado Springs Families Need to Know",
+        "word_count": 622
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "COS Winter Break 2026-27 Guide\n\n#### Image 1 — Article Hero / X Post\n- **Prompt:** A Colorado family of four sitting together by a Christmas tree in a cozy living room, natural warm indoor lighting, soft teal and gold holiday decor, children in pajamas, parents with mugs, relaxed atmosphere, photorealistic, clean bottom third with softly blurred background for text overlay\n- **Mood:** Cozy, family, holiday\n- **Dimensions:** 1200x675\n\n#### Image 2 — FB Image Caption\n- **Prompt:** A calendar page showing December with certain dates circled in warm marker ink, holiday decorations nearby, clean flat-lay on a white wood surface, clean bottom third for text overlay, warm festive color palette\n- **Mood:** Planning, organized, helpful\n- **Dimensions:** 1200x630\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "D49 calendar",
+          "url": "https://www.d49.org/page/calendars",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "D11 calendar",
+          "url": "https://www.d11.org/Page/4197",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "| MEDIUM | School District | d11 | e/calendars - D11 calendar",
+          "url": "https://www.d11.org/Page/41",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "D20 calendar",
+          "url": "https://www.d20.org/page/calendar",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Holiday Toy Safety Guide 2026 (AAP)",
+      "tier": 2,
+      "status": "",
+      "angle": "AAP and CPSC guidance for safe holiday gift-buying: button battery hazards, high-powered magnets (ties to recent CHE-US recall), choking hazards for children under 3, age labels, flammability standards (ties to Qpancy recall).",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Holiday toy safety checklist (AAP):\n\nButton batteries — ER if swallowed. High-powered magnets — not for kids under 14. Age labels are safety-based. Electronic toy sound levels matter.\n\nFull guide at link. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 264
+        }
+      ],
+      "facebook": {
+        "long_form": "We're in the middle of holiday shopping season, and before you finalize that cart, it's worth a quick safety check. The American Academy of Pediatrics (AAP) and CPSC put out annual guidance, and this year it feels especially relevant given two recalls we've covered this week.\n\nThe biggest one right now: button batteries. The coin-sized cells (CR2032 is the common one) are in a lot of holiday toys, remote controls, and gadgets. If a young child swallows one, it can cause severe internal burns within two hours. Check every battery compartment and make sure it has a secure screw-top cover.\n\nHigh-powered magnets are the other major one. The CHE-US magnetic stick figure recall we covered Tuesday is a perfect example — small magnets that come loose and can cause intestinal injuries if two are swallowed. These types of sets aren't appropriate for children under 14.\n\nThe other basics: follow age labels (they're based on safety testing, not just developmental levels), watch for small parts with kids under 3, and check sound levels on electronic toys — anything over 100 decibels can damage hearing over time.\n\nWe've got a fuller checklist in the article. Worth a few minutes before you wrap anything.\n\nWhat's the toy safety tip that most parents don't know about? Add it in the comments.\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-holiday-toy-safety-guide-2026.html",
+        "headline": "The Parent's Holiday Toy Safety Checklist: Button Batteries, Magnets, Age Labels, and More",
+        "word_count": 747
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Holiday Toy Safety Guide (AAP)\n\n#### Image 1 — Article Hero / X Post\n- **Prompt:** A colorful assortment of children's toys spread on a light wooden surface — building blocks, a stuffed animal, a toy car — with a few coins showing scale for size reference, clean flat-lay composition, bright but not harsh lighting, clean bottom third for text overlay, no brand logos\n- **Mood:** Safety-focused, informative, parental\n- **Dimensions:** 1200x675\n\n#### Image 2 — FB Image Caption\n- **Prompt:** A parent's hands examining a small toy, close-up, warm natural lighting, soft background with wrapped gifts slightly out of focus, thoughtful parental inspection moment, clean bottom third for text overlay\n- **Mood:** Careful, protective, helpful\n- **Dimensions:** 1200x630\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "AAP HealthyChildren.org",
+          "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Toy-Safety.aspx",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "CPSC toy safety page",
+          "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Toy-Safety",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "| LOW | Organization | cpsc | spx - CPSC toy safety page",
+          "url": "https://www.cpsc.gov/Safety",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Free Holiday Events at Pikes Peak Library District This December",
+      "tier": 2,
+      "status": "",
+      "angle": "Pikes Peak Library District branches hosting free family programming through December — holiday story times, craft workshops, Maker space sessions, and special events. Good alternative to paid holiday activities.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Free holiday events for families all December at Pikes Peak Library District.\n\nStory times, craft workshops, Maker space — multiple COS branches. No cost.\n\nFull schedule at ppld.org/events. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 249
+        }
+      ],
+      "facebook": {
+        "long_form": "If you're looking for free holiday activities this month in Colorado Springs, the Pikes Peak Library District is worth bookmarking. PPLD branches are running holiday-themed story times, craft workshops, and Maker space drop-in sessions at multiple locations through December.\n\nIt's one of those things that's genuinely free — no catch, no membership required for most programs. Good for all ages depending on the branch and program. The East Branch, Briargate Branch, and Penrose (Carnegie) Branch tend to have the most robust family programming, but most branches have something going.\n\nWe've got a roundup of the December programs in the article, and the full schedule is always at ppld.org/events where you can filter by branch and age range.\n\nWhat's your family's go-to free activity in Colorado Springs? Tell us below.\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-ppld-december-holiday-events.html",
+        "headline": "Pikes Peak Library District December Events: Free Story Times, Crafts, and Holiday Fun for Kids",
+        "word_count": 596
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Pikes Peak Library District December Events\n\n#### Image 1 — Article Hero / X Post\n- **Prompt:** A bright, welcoming public library children's section decorated for the holidays with a small Christmas tree and colorful book displays, two young children sitting on a colorful rug looking at picture books, warm natural lighting, clean bottom third for text overlay, teal and warm wood color palette\n- **Mood:** Welcoming, free, family-friendly\n- **Dimensions:** 1200x675\n\n#### Image 2 — FB Image Caption\n- **Prompt:** A group of young children in a library craft session, working on holiday paper crafts at a round table, smiling and engaged, colorful craft materials visible, warm bright lighting, clean bottom third for text overlay, no logos or brand names visible\n- **Mood:** Fun, free, community\n- **Dimensions:** 1200x630"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "PPLD events",
+          "url": "https://ppld.org/events",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
