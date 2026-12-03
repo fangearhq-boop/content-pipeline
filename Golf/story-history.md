@@ -2,6 +2,43 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-12-03
+
+### STORY 1: Tiger Woods Tees Off at Hero World Challenge
+- **Tier:** 1
+- **Category:** Tiger Woods / Hero World Challenge / Albany Bahamas / return from injury
+- **Key facts:** First competitive round in 28+ months; tees off 11:57 AM ET with Justin Thomas; Albany Golf Club New Providence Bahamas Dec 3-6; $5M purse 20-player field; listed at 150/1 odds; two surgeries (Achilles + lumbar)
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: McIlroy Opens Australian Open — Chasing 13-Year Drought
+- **Tier:** 1
+- **Category:** Rory McIlroy / Australian Open / Kingston Heath / career drought
+- **Key facts:** 2026 Masters champion; last won Australian Open in 2013 (13-year gap); grouped with Ryan Fox and Min Woo Lee; Kingston Heath Melbourne Dec 3-6; Adam Scott also in field
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: Scheffler Goes for Historic Third Straight HWC Title
+- **Tier:** 1
+- **Category:** Scottie Scheffler / Hero World Challenge / Albany / consecutive titles
+- **Key facts:** Two-time defending HWC champion; tees off 12:08 PM ET Thursday; seeking unprecedented third consecutive title; Tiger's return provides compelling backdrop; 20-player elite field
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Nedbank Golf Challenge Opens at Sun City — DeChambeau vs Reitan
+- **Tier:** 2
+- **Category:** Nedbank Golf Challenge / Bryson DeChambeau / Kristoffer Reitan / Sun City / DP World Tour
+- **Key facts:** DeChambeau's first DP World Tour start; Reitan defending (-17 in 2025); Schaper runner-up last year (-16); Burmester and Bezuidenhout in field; Gary Player CC Sun City Dec 3-6; Heritage Event status; first SA win at Nedbank since Branden Grace 2017
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: Ryan Fox Enters Australian Open as the 2026 Open Champion
+- **Tier:** 2
+- **Category:** Ryan Fox / Australian Open / Kingston Heath / 2026 Open Championship / New Zealand
+- **Key facts:** 2026 Open champion (third New Zealander to win a major); grouped with McIlroy and Min Woo Lee; Kingston Heath Melbourne Dec 3-6; historic 2026 season including Race to Dubai
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
 ## 2026-12-02
 
 ### STORY 1: Tiger Returns at Hero World Challenge

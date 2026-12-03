@@ -1,5 +1,33 @@
 # Golf Fanrecap — Pipeline Status
 
+## Last Run: 2026-12-03
+
+**Status:** COMPLETE (with known proxy limitations)
+**Niche:** Golf Fanrecap
+
+---
+
+### 2026-12-03 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 32 claims, HIGH: 69; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 8 tweets, 0 FB posts, 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (23 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: Tiger Woods tees off at Hero World Challenge — first competitive round in 28+ months; with Justin Thomas at 11:57 AM ET; Albany Dec 3-6 $5M purse (Ryan Calloway)
+2. T1 NEW: McIlroy Australian Open — 2026 Masters champion chasing 13-year drought since 2013; Kingston Heath Melbourne; grouped with Fox and Min Woo Lee (Jake Torres)
+3. T1 FOLLOW UP: Scheffler chasing historic 3rd consecutive HWC title — two-time defending champion; tees off 12:08 PM ET; Tiger's return backdrop (Marcus Cole)
+4. T2 NEW: Nedbank Golf Challenge — DeChambeau's first DP World Tour start; Reitan defends; Gary Player CC Sun City Dec 3-6 (Ryan Calloway)
+5. T2 FOLLOW UP: Ryan Fox at Australian Open — 2026 Open champion (3rd NZ major winner); grouped with McIlroy/Min Woo Lee; Kingston Heath (Jake Torres)
+
+---
+
 ## Last Run: 2026-12-02
 
 **Status:** COMPLETE (with known proxy limitations)
