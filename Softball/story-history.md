@@ -5495,3 +5495,60 @@ _This file tracks every story covered, the angle used, content produced, and fol
   - LSU December portal commitments
   - Beth Torina's rebuild vs. class synergy
   - LSU 2027 preseason projection
+
+---
+
+## Pipeline Run: 2026-12-03
+
+### Story 1: Arizona Lands Ryley Harrison — Portal Checklist Begins
+- **Date:** 2026-12-03
+- **Tier:** 1
+- **Classification:** NEW STORY (first confirmed Arizona December portal add)
+- **Angle:** Ryley Harrison (South Alabama, 2.41 ERA, 204 K, senior) commits to Arizona. Kaylan Yoder (Liberty LHP) also adds. Caitlin Lowe checking off December checklist after Torres departed in June. Arizona 15-2 fall, Shockey DPOY returning. First major pitcher add of the December window.
+- **Content Produced:** Article (article-01, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Saylor Davis commitment to Arizona
+  - Additional portal adds before Dec 8 dead period
+  - Arizona WCWS contender projection
+
+### Story 2: Saylor Davis — Day 3 of the Portal Race, No Decision Yet
+- **Date:** 2026-12-03
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1 — now Day 3)
+- **Angle:** Davis still uncommitted on Day 3. Arizona frontrunner; Ole Miss, Auburn, Texas A&M competing. Official visits must conclude by Dec 7. Left-handed, 3 years eligibility. Most watched portal recruit in college softball.
+- **Content Produced:** Article (article-02, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement
+  - Visit schedule reveals
+  - Dead period impact if no commitment by Dec 7
+
+### Story 3: December Window Mid-Point — The Portal Races That Will Define 2027 Rosters
+- **Date:** 2026-12-03
+- **Tier:** 2
+- **Classification:** NEW STORY (big-picture December portal update at midpoint)
+- **Angle:** Arizona (2 pitchers), Tennessee (kept Mardjetko), OU (deep roster, needs pitcher), LSU (adding pieces after 9 departures), Florida (No. 2 class), Texas Tech (Torres). Dead period Dec 8 freeze imminent.
+- **Content Produced:** Article (article-03, Sarah Mitchell), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 8 dead period roster freeze snapshot
+  - Portal window closing update (Dec 15)
+
+### Story 4: Tennessee's Mardjetko Returns — Lady Vols Lock Up Their Ace
+- **Date:** 2026-12-03
+- **Tier:** 2
+- **Classification:** NEW STORY (Mardjetko return confirmation)
+- **Angle:** Sage Mardjetko (16-3, 1.26 ERA, 171 K, NFCA First Team AA) returns for senior season. 9 starters returning. Karley Shelton portal add. Weekly extended 2030. Tennessee built through retention not portal.
+- **Content Produced:** Article (article-04, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Tennessee 2027 preseason ranking
+  - SEC pitching comparison (Mardjetko vs. field)
+
+### Story 5: Beth Torina's Blueprint — LSU Adds Pickens Twins and Winchell in Rebuild
+- **Date:** 2026-12-03
+- **Tier:** 2
+- **Classification:** FOLLOW UP (LSU departures covered; first December portal adds confirmed)
+- **Angle:** Pickens twins (Madison and Mackenzie) + Mickey Winchell (Notre Dame) added. No pitching answer yet for Heavener (Texas Tech). No. 1 SA class. Torina backed through 2028. Texas Tech June model as blueprint.
+- **Content Produced:** Article (article-05, Jordan Reeves), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - LSU pitcher commitment
+  - Torina rebuild vs. class synergy analysis
+  - LSU 2027 preseason projection
