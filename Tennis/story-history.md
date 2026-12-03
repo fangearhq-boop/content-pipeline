@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 3, 2026
+
+| 2026-12-03 | Rafael Jodar's historic rise — climbed 155 spots from No. 165 to No. 10, biggest year-end Top 10 rise in ATP Rankings history; broke Agassi's 1998 record (104 spots); 45 wins, Grand Prix Hassan II title, Roland Garros QF, Shanghai Masters 1000 final; first debut-year ATP Finals qualifier; Breakthrough of the Year frontrunner. Sources: ATP Tour official, Tennis Now, TennisUptoDate | T1 | X, FB, Article | Marcus Cole; NEW ANGLE (2026-12-02 S4: ATP Awards nominees → dedicated Jodar profile) |
+| 2026-12-03 | Sinner names Magnus Norman as new coach — Cahill ends after 5 Slams together (partnership since June 2022); Norman (former world No. 2, Wawrinka's 3-Slam coach) joins alongside Vagnozzi; starts December; Sinner out of AO 2027 (knee surgery); targets spring clay return. Sources: Tennis Majors, Yahoo Sports, Punto de Break, Tennis UpToDate | T1 | X, FB, Article | Elena Voss; NEW STORY (coaching change announced Nov 6 — first dedicated coverage) |
+| 2026-12-03 | Mirra Andreeva 2026 season review — 4 titles (Adelaide, Linz, Roland Garros, WTA Finals); 55 wins (most on tour); youngest WTA Finals champion since Sharapova 2004; first no-dropped-set WTA Finals since Swiatek 2023; year-end No. 2 (7,806 pts), age 19. Sources: WTA Tennis official, Wikipedia, Tennis Watcher | T2 | X, FB, Article | Ryan Calloway; NEW ANGLE (Nov 24 WTA Finals result → full season narrative) |
+| 2026-12-03 | World Tennis League Bengaluru preview — Dec 17-20, SM Krishna Tennis Stadium; teams Eagles/Falcons/Hawks/Kites; Kyrgios vs Bublik opposing sides Dec 18; Svitolina vs Bencic; Badosa, Plíšková, Nagal, Bhosale also competing; championship final Dec 20. Sources: ANI News, India Sports Hub, TennisUptoDate | T2 | X, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-03 | Arthur Fery 2026 season review — rose from No. 185 to No. 34; Wimbledon semifinal; beat year-end No. 1 Zverev at Davis Cup Finals QF at age 20; ATP Breakthrough of the Year nominee; most complete GB men's season in a generation. Sources: TennisUptoDate (Breakthrough nominees), TennisTemple | T2 | X, FB, Article | Elena Voss; NEW ANGLE (prior coverage event-specific → full season retrospective) |
+
+---
+
 ## December 2, 2026
 
 | 2026-12-02 | Jannik Sinner ruled out of 2027 Australian Open — knee surgery in Finland; Tennis Australia CEO Andrew Abdo confirmed withdrawal; recovery estimate four to six months; targets spring clay-court return; AO field now wide open with Alcaraz defending, Zverev at No. 1, Djokovic chasing history. Sources: ESPN, Al Jazeera, TNT Sports, Tennis Watcher, Second Serve Aces | T1 | X, FB, Article | Elena Voss; FOLLOW-UP (2026-12-01 S5: AO preview with Sinner question → confirmed out) |

@@ -1,5 +1,35 @@
 # Tennis Fanrecap — Pipeline Status
 
+## Current Run: 2026-12-03
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Italy won Davis Cup Finals 4th consecutive title Nov 29 — HIGH; Jodar record (155 spots, beats Agassi 1998) — HIGH (ATP Tour official); Sinner/Norman coaching transition — HIGH (Tennis Majors, Yahoo Sports); Andreeva 2026 season stats (4 titles, 55 wins, No. 2) — HIGH (WTA official); WTL Bengaluru Dec 17-20 (Kyrgios, Bublik, Svitolina) — HIGH; Fery 2026 rise (No. 185 to 34, Wimbledon semi) — MEDIUM/HIGH |
+| Story History Check | COMPLETE | S1 NEW ANGLE (Dec 2 ATP nominees → dedicated Jodar profile); S2 NEW STORY (Nov 6 coaching change, first dedicated coverage); S3 NEW ANGLE (Nov 24 WTA Finals result → full season narrative); S4 NEW STORY; S5 NEW ANGLE (event-specific coverage → full season retrospective) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (2 T1, 3 T2); bylines: Marcus Cole [S1,S4], Elena Voss [S2,S5], Ryan Calloway [S3] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; ATP Tour URLs for S1-S2; WTA official for S3; multiple sources for S4-S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, ET posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (2 each for S1+S2, 1 each for S3-S5); all ≤280 chars (tweet S1#2 fixed from 286 → 274 chars); correct #### Text Post — TIME format |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; engagement questions; correct format |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 imagn concepts across 5 stories; player-name-only search terms |
+| Articles (5) | COMPLETE | article-01 Jodar record (Marcus Cole T1 ~600w); article-02 Sinner/Norman (Elena Voss T1 ~550w); article-03 Andreeva review (Ryan Calloway T2 ~530w); article-04 WTL Bengaluru (Marcus Cole T2 ~510w); article-05 Fery review (Elena Voss T2 ~600w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 41 claims, 84% HIGH; tweet char fix applied before final run; all stories present in all files |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles, 5 images; posting window warnings (pre-existing format mismatch) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, imagn source |
+| Review Dashboard | COMPLETE | review-dashboard.html — 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | tfr-postplanner-2026-12-03.xlsx (7 posts); tfr-postplanner-tobi-2026-12-03.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 3 section prepended to Tennis/story-history.md |
+
+- **Stories:** 5 stories (2 Tier 1, 3 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Marcus Cole [S1,S4], Elena Voss [S2,S5], Ryan Calloway [S3])
+- **Key stories:** Jodar breaks Agassi's 1998 record (155-spot rise); Sinner names Norman as new coach; Andreeva 2026 season review (4 titles, 55 wins); WTL Bengaluru preview (Dec 17-20, Kyrgios/Svitolina/Bublik); Arthur Fery 2026 breakout (No. 185 → 34, Wimbledon semi, beat Zverev at Davis Cup)
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); posting window format mismatch (pre-existing)
+
+---
+
 ## Current Run: 2026-12-02
 
 | Step | Status | Notes |
