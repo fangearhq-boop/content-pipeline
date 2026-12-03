@@ -5,6 +5,65 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 3, 2026
+
+### Story 1: MLB Lockout Day 2: No Talks Scheduled, Market Frozen, Season in Question
+- **Date:** 2026-12-03
+- **Tier:** 1
+- **Classification:** FOLLOW UP (lockout enters Day 2, still no movement)
+- **Angle:** Lockout 24 hours old, no talks scheduled, all 40-man transactions frozen. Owners' cap proposal: $258.2M ceiling, $180.2M floor starting 2028. MLBPA calls it nonstarter. 80+ free agents unsigned with no path to sign. Manfred says lockout will "create urgency." OD 2027 March 24-25; 2021 precedent = 99-day lockout.
+- **Content Produced:** Article (article-01, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - First bargaining session announcement
+  - Spring training timeline pressure (P&C Feb 13)
+  - Any movement on cap structure
+
+### Story 2: Carroll Calls Negotiations 'A Sham': Players Unite as Lockout Begins
+- **Date:** 2026-12-03
+- **Tier:** 1
+- **Classification:** NEW STORY (player public reaction)
+- **Angle:** Corbin Carroll apologized to fans and called the negotiation process "almost been a sham" — owners had 6 months, introduced hard cap in final hours. MLBPA presser: Bruce Meyer flanked by Paul Skenes and 30+ players. "Players will not be bullied into a salary cap." Players framing the lockout as an owner-manufactured crisis.
+- **Content Produced:** Article (article-02, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - More player voices entering public narrative
+  - Owner response (or continued silence)
+  - Antitrust lawsuit (MLB v MLBPA executive subcommittee)
+
+### Story 3: 80+ Free Agents Frozen — Arozarena, Lowe, Happ in Lockout Limbo
+- **Date:** 2026-12-03
+- **Tier:** 2
+- **Classification:** NEW STORY (FA freeze impact, specific names)
+- **Angle:** 80+ free agents cannot negotiate under lockout. Randy Arozarena (declined Mariners QO, 6 straight 20-20 seasons, projected 5yr/$115-130M) and Brandon Lowe (Pirates, 35 HR/.824 OPS, projected 3yr/$54-66M) among most exposed. $2.1 billion already committed pre-lockout. Players who waited for best deal are now frozen.
+- **Content Produced:** Article (article-03, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - FA signings when lockout resolves
+  - Compressed market dynamics in late spring
+  - Below-market deals for impatient FAs
+
+### Story 4: Oracle Park Workers and Businesses Face the Real Cost of the Lockout
+- **Date:** 2026-12-03
+- **Tier:** 2
+- **Classification:** NEW STORY (economic impact on workers/local businesses)
+- **Angle:** Local 2 union representing ~800 Oracle Park workers (concessions, janitors, ushers, security, groundskeepers) watching lockout with anxiety. No guaranteed pay. Same pattern at Minute Maid Park and all MLB cities. Restaurants/bars near ballparks built models around 81 home games. 2021 lockout cost stadium workers weeks of wages.
+- **Content Produced:** Article (article-04, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Labor organizations adding public pressure
+  - January pressure point as spring prep begins
+  - Worker income loss if season delayed
+
+### Story 5: The 2027 Clock — How Long Can Baseball Wait?
+- **Date:** 2026-12-03
+- **Tier:** 3
+- **Classification:** ANALYSIS (deadline math)
+- **Angle:** Timeline analysis: P&C report ~Feb 13 (73 days), OD March 24-25, unrecoverable threshold ~April 26 (115 days). 2021 lockout = 99 days (ended March 10). If 2026 mirrors 2021, resolution March 11 — compressed spring but no lost games. Posturing phase now; escalation phase expected days 30-60.
+- **Content Produced:** Article (article-05, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - First bargaining session (key signal)
+  - February pressure point (spring prep begins)
+  - Any lost regular-season games
+
+---
+
 ## December 2, 2026
 
 ### Story 1: Lockout Is Official — Baseball's Second Work Stoppage in Five Years Begins
