@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-03
+
+### STORY 1: 76ers 119, Nuggets 103 — Maxey and Edgecombe Each Drop 26
+- **Tier:** 1
+- **Category:** Philadelphia 76ers / Denver Nuggets / Tyrese Maxey / VJ Edgecombe / Game Recap
+- **Key facts:** Final: 76ers 119, Nuggets 103 (Dec. 2); Maxey 26 pts/11 reb/7 ast; Edgecombe 26 pts; Philly pulled away in 2nd half; Nuggets loss complicates standings; 76ers face Hawks in Cup QF Dec. 4 (7 PM ET)
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Magic 104, Mavericks 96 — Wagner 26/12, da Silva 23, 17-Point Comeback
+- **Tier:** 1
+- **Category:** Orlando Magic / Dallas Mavericks / Franz Wagner / Tristan da Silva / Game Recap
+- **Key facts:** Final: Magic 104, Mavericks 96 (Dec. 2); Wagner 26 pts/12 reb; da Silva 23 off bench; Orlando rallied from 17-point deficit; Dallas faces Spurs in Cup QF Dec. 4 (9:30 PM ET)
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Nets 119, Thunder 111 — Porter Jr. 35 Points, Brooklyn Upsets OKC
+- **Tier:** 1
+- **Category:** Brooklyn Nets / Oklahoma City Thunder / Michael Porter Jr. / Game Recap
+- **Key facts:** Final: Nets 119, Thunder 111 (Dec. 2); Porter Jr. 35 pts leading scorer; Brooklyn upset win over OKC [CBS Sports schedule table, single source]
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: NBA Cup Quarterfinals Preview — Dec. 4-5 Bracket
+- **Tier:** 2
+- **Category:** NBA Cup / 76ers / Hawks / Spurs / Mavericks / Pistons / Celtics / Grizzlies / Trail Blazers
+- **Key facts:** QF: 76ers@Hawks 7pm ET Dec 4; Spurs@Mavs 9:30pm ET Dec 4; No. 1 Pistons@Celtics 7:30pm Dec 5 (Little Caesars Arena); Grizzlies@Blazers 10pm Dec 5; Semis Dec 8-9; Final Dec 11 Hinkle Fieldhouse Indianapolis
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 5: Warriors Injuries — Curry and Moody Out Until Dec. 7
+- **Tier:** 2
+- **Category:** Golden State Warriors / Stephen Curry / Moses Moody / Injuries
+- **Key facts:** Curry (abdomen) out until at least Dec. 7; Moody (knee) out same window; Warriors short-handed; also noted Cunningham (Pistons, knee) health question for Cup QF; Duren (Pistons) out until Dec. 13
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
 ## 2026-12-01
 
 ### STORY 1: Rockets 110, Lakers 105 — Sengun 27, Breaks Harden Franchise Record
