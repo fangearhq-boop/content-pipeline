@@ -5552,3 +5552,57 @@ _This file tracks every story covered, the angle used, content produced, and fol
   - LSU pitcher commitment
   - Torina rebuild vs. class synergy analysis
   - LSU 2027 preseason projection
+
+---
+
+## 2026-12-04
+
+### Story 1: Signing Day Closes — Class of 2027 Final Scoreboard
+- **Date:** 2026-12-04
+- **Tier:** 1
+- **Classification:** NEW STORY (Signing Day final-day recap; December 2–4 window ended)
+- **Angle:** Oklahoma (No. 1 D1Softball: Williams/Hilliard/Reynolds/Hutchens/Berzon/Guachino) vs. LSU (No. 1 SA class). Florida No. 2. Texas Tech (Torres). NLI-free era's first December window recap. OU still needs pitcher.
+- **Content Produced:** Article (article-01, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - January 2027 preseason rankings
+  - Second signing period Feb 3, 2027
+  - OU pitcher portal add
+
+### Story 2: Saylor Davis — Day 4, Decision Still Pending
+- **Date:** 2026-12-04
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1 — now Day 4; Dec 2–3 covered)
+- **Angle:** Still uncommitted Day 4. Arizona frontrunner; Ole Miss, Auburn, Texas A&M competing. Visits must wrap by Dec 7. 72 hours remain. Left-handed, 3yr eligibility, most watched recruit in portal.
+- **Content Produced:** Article (article-02, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected before Dec 10)
+  - Dead period roster snapshots Dec 8
+
+### Story 3: Vivian Knott — The No. 7 Recruit Who Didn't Sign
+- **Date:** 2026-12-04
+- **Tier:** 2
+- **Classification:** NEW STORY (Knott profile on Signing Day close)
+- **Angle:** No. 7 overall recruit, 281 K, 0.29 ERA. Stanford-committed but no formal signing. Visited OU, UCLA, Northwestern. Post-NLI landscape makes this more fluid.
+- **Content Produced:** Article (article-03, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Knott formal signing or portal entry announcement
+
+### Story 4: Dead Period Is Four Days Away — Portal Decisions That Can't Wait
+- **Date:** 2026-12-04
+- **Tier:** 2
+- **Classification:** NEW STORY (dead period countdown; Dec 8 freeze)
+- **Angle:** Four days until Dec 8 dead period freezes visits. Davis (Arizona frontrunner), OU (pitcher need), LSU (pitching depth) all have unfinished business. Portal window open through Dec 15.
+- **Content Produced:** Article (article-04, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 8 roster freeze snapshot
+  - Dec 13 contact resumes flurry
+
+### Story 5: How Tennessee Built for 2027 Without the Portal
+- **Date:** 2026-12-04
+- **Tier:** 2
+- **Classification:** NEW STORY (retention-first model vs portal; Tennessee standalone)
+- **Angle:** Mardjetko (16-3, 1.26 ERA, 171 K) returns senior season. Nine starters back. Josh Weekly through 2030. One portal add (Shelton). Contrast with Arizona/LSU rebuilds.
+- **Content Produced:** Article (article-05, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Tennessee 2027 preseason ranking
+  - SEC pitching comparison (Mardjetko vs. field)
