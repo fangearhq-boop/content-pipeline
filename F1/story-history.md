@@ -2,6 +2,43 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-04
+
+### STORY 1: Verstappen Tops Abu Dhabi FP1 (1:26.381) from Leclerc and Hamilton
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / Max Verstappen / Charles Leclerc / Lewis Hamilton / Free Practice
+- **Key facts:** FP1 Dec 4; Verstappen 1:26.381 (mediums), Leclerc P2 -0.254s (softs), Hamilton P3 -0.292s, Piastri P4 -0.326s; Norris P8 (lap deleted, track limits); Race Sun Dec 6
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: P3 Driver Battle — Russell 282, Hamilton 275, Norris 274 — 8 Points Between All Three
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / George Russell / Lewis Hamilton / Lando Norris / Drivers Championship
+- **Key facts:** Russell 282, Hamilton 275, Norris 274; all three can finish P3; Russell best path is P1 or P2 regardless of rivals; Hamilton needs win with Russell outside top 2; ties broken by wins count
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: McLaren vs Red Bull Constructors — TIED at 456 Pts, $11M at Stake
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / McLaren / Red Bull / Constructors Championship
+- **Key facts:** McLaren 456 pts, Red Bull 456 pts — perfectly tied; $11M prize difference; Mercedes P1 (709), Ferrari P2 (531); Racing Bulls 116, Alpine 87, Haas 31, Audi 29
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+### STORY 4: Stroll Misses FP1 with Back Pain — Race in Doubt
+- **Tier:** 2
+- **Category:** Abu Dhabi Grand Prix / Lance Stroll / Aston Martin / Jak Crawford
+- **Key facts:** Stroll retired Qatar GP with back pain; missed FP1 Abu Dhabi; Crawford substituted; Stroll described pain as "bothering me a lot"; race participation uncertain; fitness assessment Saturday
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Antonelli's Historic 2026 Season — Youngest F1 Champion Ever
+- **Tier:** 2
+- **Category:** Kimi Antonelli / Mercedes / 2026 F1 Season / World Championship
+- **Key facts:** Antonelli 427 pts, 10 wins, youngest WC in F1 history; clinched Mexico City; Monza masterpiece; five consecutive wins; Verstappen P2 (316 pts), 111 pts behind
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
 ## 2026-12-03
 
 ### STORY 1: Abu Dhabi GP Race Weekend Preview — Season Finale
