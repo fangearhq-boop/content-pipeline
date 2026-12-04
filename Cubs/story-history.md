@@ -5,6 +5,48 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-04 (OFF DAY — Friday. Offseason. MLB LOCKOUT DAY 3 — No meetings scheduled, zero movement on salary cap. Rule 5 Draft postponed indefinitely (was set for Dec 9). Cubs Convention 2027 canceled (second time in six years). Brewers pre-lockout haul: Soroka $16.5M, Duran trade, Mason Miller extension, Walker trade. Cubs committed $240M+. Insights: 9 findings — hashtag_count=1 NOT present (3-hashtag reversion Day 2) + len_260+ WINNER + evening_18_24 WINNER (all 5 posts) + morning_06_12 LOSER (0 morning) + has_stat WINNER + has_allcaps WINNER + content_type=brief LOSER + midday_12_18 LOSER + recap_longform WINNER (Story 5) + opening=allcaps_lead LOSER (all declarative).)
+
+### STORY 1: MLB Lockout Day 3 — No Negotiations, No Timeline
+- **Angle:** FOLLOW UP — Day 3: no meetings scheduled, ZERO movement on salary cap. Courts, politicians, private equity now circling. ESPN's Passan: sides not "speaking the same language." 2021-22 lockout lasted 99 days; 2027 season at risk.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Lockout Day 4 → continue series
+  - Talks resume → new story, breaking angle
+
+### STORY 2: Rule 5 Draft Postponed Indefinitely
+- **Angle:** NEW STORY — Major-league Rule 5 Draft postponed indefinitely (was set for Dec 9 at canceled Winter Meetings). Minor-league phase still online Dec 9. Cubs protected Wiggins + McCullough on 40-man pre-lockout — smart timing.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT)
+- **Follow-Up Opportunities:**
+  - CBA deal reached → Rule 5 rescheduled, new post
+
+### STORY 3: Cubs Convention 2027 Canceled
+- **Angle:** NEW STORY — Cubs officially canceled the 2027 Convention (annual January gathering at Sheraton Grand Chicago). No timeline on rescheduling because no timeline on a CBA deal. Second time in six years — also canceled in 2022 lockout.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Convention rescheduled post-deal → new post
+
+### STORY 4: Brewers Pre-Lockout Rival Watch
+- **Angle:** NEW STORY — Reigning WS champ Brewers pre-lockout haul: Soroka (1yr/$16.5M), Duran trade from Boston, Mason Miller extension, Walker trade from Giants. Cubs committed $240M+. NL Central two-team race taking shape.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Brewers add more post-lockout → updated rival watch
+  - NL Central preview → spring 2027
+
+### STORY 5: Nightly Recap Longform — Lockout Day 3 Digest
+- **Angle:** RECAP LONGFORM — Day 3 full digest: lockout stalemate, Rule 5 Draft frozen, Cubs Convention canceled, Brewers built well. Cubs' frozen holes: LF (Shaw/Ramírez), Arozarena frozen, Horton out until July, Brown out for Opening Day. The Cubs bet everything on 2027 — baseball just made it harder.
+- **Tier:** 2 (recap)
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Lockout Day 4 → continue series
+  - CBA deal reached → "It's over" breaking post
+
+---
+
 ## 2026-12-02 (OFF DAY — Wednesday. Offseason. MLB LOCKOUT DAY 1 — CBA expired 11:59 PM ET December 1. Hiromi Itoh: OFFICIAL (1yr/$8M, physical cleared, announced Dec 1 before lockout). MLB's 10th work stoppage. All transactions frozen. Winter Meetings (Dec. 7-9, San Diego) canceled. Cubs entered lockout with Rogers (5yr/$120M) + Sato (6yr/$120M) + Itoh (1yr/$8M) locked in — $240M+ committed. Insights: 11 findings — hashtag_count=1 WINNER (22nd consecutive override, 1 hashtag used) + len_260+ WINNER + evening_18_24 WINNER (3 of 5) + morning_06_12 LOSER (2 Tier 1 exceptions) + has_stat WINNER + has_allcaps WINNER + content_type=brief LOSER + len_140-200 LOSER + midday_12_18 LOSER minimized + opening=allcaps_lead LOSER (all declarative) + recap_longform WINNER (Story 5).)
 
 ### STORY 1: Hiromi Itoh — Officially a Cub

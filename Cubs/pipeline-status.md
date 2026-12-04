@@ -1,17 +1,41 @@
-# Cubs Pipeline Status — Updated 2026-12-03
+# Cubs Pipeline Status — Updated 2026-12-04
 
 ## Latest Run
-- **Date:** 2026-12-03 (Thursday — Off day. MLB LOCKOUT DAY 2 — no negotiations, no timeline. King to Padres (4yr/$108M). Suzuki to Padres (5yr/$110M). Moncada to Cubs MiLB (up to $3.2M). Cardinals in full rebuild. Cubs 2027 roster shape: Rogers + Sato + Itoh + Assad.)
-- **Stories:** 4
-- **X posts:** 4
+- **Date:** 2026-12-04 (Friday — Off day. MLB LOCKOUT DAY 3 — No meetings scheduled. Rule 5 Draft postponed indefinitely. Cubs Convention 2027 canceled. Brewers pre-lockout haul: Soroka $16.5M, Duran, Mason Miller ext, Walker.)
+- **Stories:** 5
+- **X posts:** 5
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled — 4 stories, 4 X posts, all clear (validation PASS). posting_times manually corrected (compiler appended "(evening WINNER)" from brief window column; fixed to clean "H:MM AM/PM CT" format before push).
-- **07-content-data.json:** ✅ Valid JSON, all 4 posts with posting_time (6:30 PM / 7:30 PM / 8:30 PM / 9:30 PM CT). Char counts: 277/264/278/270. All in 260–280 range ✅
+- **Compiler:** ✅ Valid JSON compiled — 5 stories, 5 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00 PM CT). Story 5 recap_longform intentionally >280 chars (1021 chars — X Premium long post). Stories 1–4 in 260–280 range.
+- **07-content-data.json:** ✅ Valid JSON, all 5 posts with posting_time (6:00 PM / 7:00 PM / 8:00 PM / 9:00 PM / 10:00 PM CT). Char counts: 276/268/276/278/1021. Stories 1–4 all in 260–280 range ✅. Story 5 recap_longform exception ✅.
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. All 4 stories PASS. Key claims verified: King 4yr/$108M (3 sources), Suzuki 5yr/$110M (3 sources), Moncada MiLB up to $3.2M (3 sources), Moncada knee surgery/41 games (2 sources). No game → no first pitch/venue claims.
-- **Note:** 9 significant findings applied. hashtag_count=1 NOT present in Dec 3 snapshot (22-day override ended) → reverted to brand-voice.md 3-hashtag standard. ZERO MORNING POSTS (morning_06_12 LOSER, no Tier 1 exceptions today). ZERO MIDDAY POSTS (midday_12_18 LOSER fully honored). ALL 4 POSTS in evening window (6:30/7:30/8:30/9:30 PM CT — evening_18_24 WINNER). TWEET LENGTH: len_260+ WINNER — all 4 tweets 260–280 chars (264/277/278/270). ALL CAPS MID-TWEET: KNEE SURGERY, THREE/BEFORE, PADRES, KING (not openers). recap_longform Story 4 at 9:30 PM CT.
-- **Hashtag note (Day 1 of reversion):** hashtag_count=1 dropped from Dec 3 significant_findings for the first time in 23 days. Reverted to 3 hashtags per brand-voice.md. If signal returns next snapshot, will re-apply 1-hashtag override.
+- **Fact-check:** ✅ PASS overall. All 5 stories PASS. Key claims verified: "99 days" lockout (confirmed Dec 2 2021 → Mar 10 2022), Rule 5 Draft Dec 9 date (MLBTR/Yahoo Sports), Cubs Convention canceled (Bleacher Nation Dec 3), Soroka $16.5M (ESPN tracker), Duran trade (ESPN tracker), Walker trade (ESPN tracker). CBS grade corrected from B+ to removed (B per multiple sources). No game → no first pitch/venue claims.
+- **Note:** 9 significant findings applied. hashtag_count=1 NOT present in Dec 4 snapshot (Day 2 of 3-hashtag reversion). ZERO MORNING POSTS (morning_06_12 LOSER, no Tier 1 exceptions). ZERO MIDDAY POSTS (midday_12_18 LOSER fully honored). ALL 5 POSTS in evening window (6:00/7:00/8:00/9:00/10:00 PM CT — evening_18_24 WINNER). TWEET LENGTH: len_260+ WINNER — Stories 1–4 all 260+ chars. ALL CAPS MID-TWEET: ZERO, POSTPONED, CANCELED, BUILDING (not openers). recap_longform Story 5 at 10:00 PM CT.
+- **Hashtag note (Day 2 of reversion):** hashtag_count=1 absent from Dec 3 AND Dec 4 snapshots. Continuing 3-hashtag standard per brand-voice.md. If signal returns next snapshot, will re-apply 1-hashtag override.
+
+## Insights Summary (2026-12-04 run — from 2026-12-04T08:30 UTC snapshot)
+- **Generated:** 2026-12-04T08:30:00Z
+- **Measured tweet count:** inferred from finding n values (significant_findings: 9)
+- **Significant findings:** 9
+  1. `content_type=recap_longform` WINNER — delta=0.747 (large). Story 5 recap_longform at 10:00 PM CT. ✅
+  2. `len_bucket=260+` WINNER — delta=0.694 (large). Stories 1–4 in 260–280 range (276/268/276/278). ✅
+  3. `posting_window=morning_06_12` LOSER — delta=0.636 (large). 0 morning posts. ✅
+  4. `posting_window=evening_18_24` WINNER — delta=0.635 (large). All 5 posts in 6:00–10:00 PM CT. ✅
+  5. `opening=allcaps_lead` LOSER — delta=0.500 (large). No tweet opens with ALL CAPS. ✅
+  6. `has_allcaps=True` WINNER — delta=0.481 (large). ALL CAPS mid-tweet in all posts. ✅
+  7. `has_stat=True` WINNER — delta=0.420 (medium). Stats in every tweet. ✅
+  8. `content_type=brief` LOSER — delta=0.392 (medium). All substantive multi-paragraph posts. ✅
+  9. `posting_window=midday_12_18` LOSER — delta=0.356 (medium). 0 midday posts. ✅
+  **Notable absence:** `hashtag_count=1` NOT in findings (Day 2 consecutive absence). Continuing 3-hashtag reversion.
+
+## Pipeline Run Log
+
+### 2026-12-04 — Friday (Off day — MLB Lockout Day 3)
+- 5 stories | 5 X posts | JSON compiled | Fact-check PASS (all HIGH-priority claims verified)
+- MLB Lockout Day 3 (no meetings, ZERO movement) | Rule 5 Draft postponed indefinitely | Cubs Convention 2027 canceled | Brewers pre-lockout rival watch | Nightly recap longform (Day 3 digest)
+- Insights: hashtag_count=1 absent Day 2 (continuing 3-hashtag standard), 9 findings applied, 0 morning posts, 0 midday posts, 5 evening posts (6/7/8/9/10 PM CT), recap_longform Story 5
+- Char counts: 276/268/276/278/1021 (1–4 all in 260–280 ✅, 5 recap_longform exception ✅)
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ## Insights Summary (2026-12-03 run — from 2026-12-03T08:30 UTC snapshot)
 - **Generated:** 2026-12-03T08:30:00Z

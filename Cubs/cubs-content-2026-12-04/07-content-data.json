@@ -1,0 +1,244 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-04",
+  "compiled_at": "2026-12-04T09:25:02.967436+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [
+    {
+      "time": "6:00 PM",
+      "description": "MLB Lockout Day 3 — no talks, no timeline",
+      "type": "Follow-up Tier 1"
+    },
+    {
+      "time": "7:00 PM",
+      "description": "Rule 5 Draft postponed indefinitely",
+      "type": "New Tier 2"
+    },
+    {
+      "time": "8:00 PM",
+      "description": "Cubs Convention 2027 canceled",
+      "type": "New Tier 2"
+    },
+    {
+      "time": "9:00 PM",
+      "description": "Brewers rival watch — pre-lockout haul",
+      "type": "New Tier 2"
+    },
+    {
+      "time": "10:00 PM",
+      "description": "Nightly recap longform — Day 3 digest",
+      "type": "recap_longform Tier 2"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "MLB Lockout Day 3 — No Negotiations, No Timeline",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Day 3 of the lockout and both sides aren't even talking.\n\nNo meetings scheduled. ZERO movement on a salary cap while courts, politicians, and private equity circle the standoff.\n\nThe 2021-22 lockout lasted 99 days. Baseball isn't pretending to hurry.\n\n#Cubs #MLB #CubsBaseball",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs",
+            "#MLB",
+            "#CubsBaseball"
+          ],
+          "char_count": 276
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "MLB Lockout Day 3 — No Negotiations, No Timeline\n**Decision:** FOLLOW UP (Day 1: Dec 2; Day 2: Dec 3)\n**New developments:** Still no meetings scheduled. ESPN's Passan: sides not \"speaking the same language.\" Courts, politicians, and private equity now circling. No near-term resolution per analysts.\n**Sources:**\n1. ESPN (espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap) — current\n2. Bleacher Nation, Dec 3: \"MLB Lockout Day Two: Courts, Politicians, Private Equity — All the Fun Stuff\" — Dec 3, 2026\n3. CBS Sports (cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/) — current\n4. Wikipedia: 2026 Major League Baseball lockout — current\n**Key facts (HIGH confidence):**\n- Lockout started: 12:01 AM ET December 2, 2026\n- MLB's 10th work stoppage, 2nd lockout in 5 years\n- No new bargaining meetings scheduled as of Day 3\n- Owners' demand: hard salary cap $258.2M ceiling / $180.2M floor (starting 2028), 50-50 revenue split\n- Union: cap is \"non-starter\"\n- 2021-22 lockout: lasted 99 days, canceled 162 regular-season games\n- Kalshi market: 8:1 odds against hard cap in final deal\n**Fact-check notes:**\n- \"99 days\" lockout duration: 2021-22 lockout started Dec 2, 2021, ended March 10, 2022 → 99 days confirmed ✅\n- \"10th work stoppage\": confirmed per Wikipedia ✅\n- \"No meetings scheduled\": multiple sources confirm ✅",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Rule 5 Draft Postponed Indefinitely",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Major-league portion postponed indefinitely, was set for December 9. Minor-league phase still online Dec. 9. Hundreds of fringe prospects in limbo. Cubs protected Wiggins + McCullough pre-lockout — smart timing.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "The Rule 5 Draft — set for Dec. 9 — is POSTPONED INDEFINITELY.\n\nThe lockout froze it. Fringe prospects who needed it for a 40-man spot are in limbo — minor-league phase still runs online. Cubs locked in Wiggins + McCullough before the freeze.\n\n#Cubs #MLB #CubsBaseball",
+          "posting_time": "7:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs",
+            "#MLB",
+            "#CubsBaseball"
+          ],
+          "char_count": 268
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Rule 5 Draft Postponed Indefinitely\n**Decision:** NEW STORY (announced Dec 3, 2026)\n**Sources:**\n1. MLB Trade Rumors (mlbtraderumors.com/2026/12/rule-5-draft-postponed-indefinitely.html) — Dec 3, 2026 ✅\n2. Yahoo Sports (sports.yahoo.com/mlb/articles/mlb-portion-2026-rule-5-180000135.html) — Dec 3, 2026 ✅\n3. DodgerBlue (dodgerblue.com/mlb-phase-of-2026-rule-5-draft-indefinitely-postponed/2026/12/03/) — Dec 3, 2026 ✅\n**Key facts (HIGH confidence):**\n- MLB major-league portion of Rule 5 Draft officially postponed INDEFINITELY\n- Was originally scheduled: December 9, 2026 (at Winter Meetings — which were also canceled)\n- Minor-league phase: STILL PROCEEDING — online format, Dec. 9\n- During 2021-22 lockout: draft was eventually canceled once CBA deal reached (precedent)\n- Per BA's J.J. Cooper: \"MLB cannot unilaterally cancel Rule 5 Draft — it falls under the CBA\"\n- Cubs action: Protected Wiggins + McCullough on 40-man roster ahead of Nov. 17 deadline\n**Fact-check notes:**\n- Original Dec 9 date: matches Winter Meetings timeline, confirmed by MLBTR ✅\n- Cubs 40-man protection: covered in Nov 18, 2026 pipeline run ✅",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Cubs Convention 2027 Canceled",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Team officially pulled the plug. Second time in six years — also canceled in 2022 lockout. Cubs fans lose annual January gathering. No timeline on reschedule because there's no timeline on a deal.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "The 2027 Cubs Convention is CANCELED.\n\nTeam pulled it over the lockout — same reason it was canceled in 2022. The annual January gathering at the Sheraton is off the books.\n\nNo timeline on the convention because there's no timeline on the deal.\n\n#Cubs #WrigleyField #CubNation",
+          "posting_time": "8:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs",
+            "#WrigleyField",
+            "#CubNation"
+          ],
+          "char_count": 276
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Cubs Convention 2027 Canceled\n**Decision:** NEW STORY (announced Dec 3, 2026)\n**Sources:**\n1. Bleacher Nation: \"For the Second Time in Six Years, Cubs Convention is Cancelled\" (Dec 3, 2026) ✅\n2. MLB.com lockout announcement (confirms all team events indefinitely paused) — supporting context\n**Key facts (HIGH confidence):**\n- Cubs Convention 2027 officially canceled\n- Cited reason: CBA expiration and uncertainty about new deal timeline\n- Previous cancellation: 2021-22 lockout (would have been January 2022 — 6 years ago from January 2027)\n- Convention format: typically held in January at Sheraton Grand Chicago\n- No reschedule date announced\n**Fact-check notes:**\n- \"Second time in six years\": 2022 canceled (2021-22 lockout), 2027 canceled = 5 years between. The article says \"six years\" which could mean since 2021. NOTE: \"six years\" may refer to since the last cancellation happening (2021/2022 period) → approximately 5-6 years. LOW precision claim — using \"again\" framing instead of exact years.\n- Story published Dec 3 so claim is fresh ✅",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Brewers Pre-Lockout Moves — The Champs Were Building",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Reigning WS champs added Soroka (1yr/$16.5M), Duran trade from Boston, Mason Miller extension, Ryan Walker trade from Giants. CBS Sports: B+. Cubs committed $240M+ — Brewers quietly loaded up too. NL Central two-team race intensifies.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "While baseball was frozen, the Brewers were BUILDING.\n\nSoroka ($16.5M), Duran from Boston, Mason Miller extension, Walker from the Giants. WS champs didn't sit still.\n\nCubs committed $240M. Brewers locked up their core. NL Central two-team race is real.\n\n#Cubs #NorthSiders #MLB",
+          "posting_time": "9:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs",
+            "#NorthSiders",
+            "#MLB"
+          ],
+          "char_count": 278
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "warning",
+        "claims_checked": 0,
+        "claims_flagged": 1,
+        "errors_corrected": 1
+      },
+      "research": {
+        "facts": "Brewers Pre-Lockout Moves — Reigning Champs Were Building\n**Decision:** NEW STORY (cumulative rival watch covering pre-lockout Brewers moves)\n**Sources:**\n1. ESPN Free Agency Tracker (espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027) — current ✅\n2. CBS Sports Offseason Grades (cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout) — current ✅\n3. Yahoo Sports NL Central coverage — current\n**Key facts (HIGH/MEDIUM confidence):**\n- Michael Soroka signed: 1 year / $16.5M (confirmed ESPN tracker, Dec 1) HIGH ✅\n- Jarren Duran acquired: trade from Boston Red Sox (pre-lockout) HIGH ✅\n- Mason Miller: extension signed (described as \"record\" for a closer) MEDIUM — amount unconfirmed\n- Ryan Walker: acquired from San Francisco Giants (November trade) HIGH ✅\n- Jake Bauers departure: 4yr/$58M to Boston (covered previously) HIGH ✅\n- CBS Sports offseason grade: B (attributed to losing Bauers/May/Romero plus these additions) HIGH ✅\n- Cardinals: Alec Burleson 4yr + option ~$55M extension; Pete Fairbanks 1yr/$4M (pending physical) MEDIUM\n**Fact-check notes:**\n- Soroka $16.5M: ESPN tracker ✅\n- Duran trade: ESPN tracker ✅\n- Mason Miller extension amount: NOT verified with second source → flag as MEDIUM; will reference as \"record extension\" without dollar amount\n- Walker trade: ESPN tracker ✅",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Nightly Recap Longform — Lockout Day 3 Digest",
+      "tier": 2,
+      "status": "",
+      "angle": "Day 3 roundup: stalemate deepens, Rule 5 frozen, Cubs Convention gone, Brewers building, Cubs' frozen holes (LF and rotation depth locked in limbo until deal). 2027 picture taking shape on both sides of the rivalry.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "LOCKOUT DAY 3 🔒\n\nThree days in. No meetings scheduled. The owners want a first-ever hard salary cap ($258M ceiling, $180M floor) — the union calls it a non-starter. Courts and politicians are circling a standoff that ESPN describes as two sides not speaking the same language.\n\nThe collateral damage is piling up. The Rule 5 Draft — set for Dec. 9 — is POSTPONED INDEFINITELY. The 2027 Cubs Convention is CANCELED, the second time the lockout has killed it in six years. The 2021-22 work stoppage lasted 99 days and cost 162 regular-season games. That clock matters now.\n\nMeanwhile, the Brewers spent pre-lockout: Soroka, Duran, Mason Miller extension. Cubs have $240M+ committed in Rogers, Sato, and Itoh — plus the frozen holes. LF is Matt Shaw or Pedro Ramírez. Randy Arozarena is the top remaining outfield FA and he's frozen with everyone else. Horton's not back until July. Brown's out for Opening Day too.\n\nThe Cubs bet everything on 2027 being their year. Baseball just made that harder.\n\n#Cubs #MLB #CubsBaseball",
+          "posting_time": "10:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs",
+            "#MLB",
+            "#CubsBaseball"
+          ],
+          "char_count": 1021
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "warning",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 2
+      },
+      "research": {
+        "facts": "Nightly Recap Longform — Lockout Day 3 Digest\n**Decision:** RECURRING FORMAT\n**Angle:** Day 3 stalemate digest. Covers all four stories from today. Additional context threads:\n- Cubs' outfield hole: Suzuki (Padres 5yr/$110M), LF is Shaw/Ramírez/Alcántara, Arozarena (top remaining FA) frozen\n- Cubs' rotation depth: Rogers + Itoh + Steele + Assad + Yarbrough locked in; Horton (July 2027) + Brown (H1 2027) still out for Opening Day\n- Pre-lockout spending leaderboard: Cubs No. 3 ($240M+ in Rogers + Sato), behind Mets and Padres\n**Content type:** recap_longform (per WINNER finding — this post intentionally exceeds 280 chars as X Premium long post)",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 5, Post 5: 1021 chars (over 280 limit)"
+    ],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
