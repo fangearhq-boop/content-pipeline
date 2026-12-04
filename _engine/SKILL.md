@@ -397,6 +397,8 @@ Cross-reference claims against:
 
 **If a claim cannot be verified, mark it UNVERIFIED — never guess.**
 
+**Fanrecap is discovery only (d465).** A Fanrecap story can find a claim but never confirms it. A claim whose only source is Fanrecap is UNVERIFIED. Before marking the log PASS, run `python _engine/scripts/story_sources.py --check-fanrecap {content-folder}/06-fact-check-log.md`. Exit 2 names each verified claim whose only source is Fanrecap; fix or drop it first.
+
 ### 10d: Official schedule (when the niche provides one)
 
 Start times, venues, and game stats are not verified by two secondary outlets agreeing. National listings often share one unlabeled Eastern clock. If the niche has `mlb_schedule.py`, this script's fact-check mode runs `check_content_folder` and writes an **Official MLB Schedule** section into `06-fact-check-log.md`. A mismatch exits 2. Do not mark that fact-check PASS, and do not replace the official clock with the listing that failed.

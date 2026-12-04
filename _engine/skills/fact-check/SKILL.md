@@ -331,3 +331,15 @@ complementary — claim-patterns finds the needles, this skill checks if they're
 - `references/apply-corrections.md` — Standard script for applying corrections to datasets
 - `references/correction-examples.md` — Real examples of good and bad corrections from production
 - `references/error-taxonomy.md` — Common error types by content category with search strategies
+
+---
+
+## Fanrecap Is Discovery Only (d465, 2026-12-01)
+
+Steve: "Facts engine: yes, Fanrecap is discovery only - every fact confirmed by another source."
+
+- A Fanrecap article (fanrecap.com, the Fanrecap feeds, Fanrecap research) can find a story or tell you to recheck one. It never confirms a fact.
+- A claim whose only source is Fanrecap is **UNVERIFIED**. Find the fact somewhere else (the league feed, the team, ESPN, MLB.com, The Athletic, a named reporter) or drop the claim from the copy. Never mark it PASS.
+- In the log, list Fanrecap if it is where you found the story, but always name the independent source in the same Source cell. "Multiple outlets" or "same sources above" next to Fanrecap does not count.
+- Before marking the log PASS, run `python _engine/scripts/story_sources.py --check-fanrecap <content-folder>/06-fact-check-log.md`. Exit 2 names each verified claim whose only source is Fanrecap. Fix or drop those claims first.
+- Linking to a Fanrecap story in a post is still fine. This rule is about what confirms a fact, not about links.

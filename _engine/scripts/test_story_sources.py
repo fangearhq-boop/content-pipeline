@@ -254,5 +254,225 @@ class ConfigTests(unittest.TestCase):
             self.assertEqual(len(re.findall(r"https://", part)), 1, (n, part))
 
 
+# ---------------------------------------------------------------------------
+# d465 (Steve, 2026-12-01): "Facts engine: yes, Fanrecap is discovery only -
+# every fact confirmed by another source." Spec G1..G6 on content-pipeline
+# PR #31. Expected values are literals.
+# ---------------------------------------------------------------------------
+
+class FanrecapClassifierTests(unittest.TestCase):
+    def test_literals(self):
+        cases = [
+            ("https://fanrecap.com/chicago-cubs/a--b", True),
+            ("http://FANRECAP.COM/x", True),
+            ("https://cubs.fanrecap.com/x", True),
+            ("Fanrecap.com", True),
+            ("https://files.fanbeat.win/art/x.avif", True),
+            ("Fanrecap", True),
+            ("FanRecap", True),
+            ("Fan Recap", True),
+            ("ESPN", False),
+            ("https://www.mlb.com/news/x", False),
+            ("https://fanrecap.com.evil.example/x", False),
+            ("@CubsFanRecap", False),
+            ("", False),
+            (None, False),
+        ]
+        for text, expected in cases:
+            self.assertIs(ss.is_fanrecap(text), expected, text)
+
+
+LOG_SOURCE = """# Fact-Check Log
+
+| Claim | Source | Verified? | Notes |
+|-------|--------|-----------|-------|
+| Cubs added a lefty reliever | Fanrecap.com | ✅ HIGH | one article |
+| Boyd is a free agent | Fanrecap, MLB.com | ✅ HIGH | two |
+| Game 1 is Monday | Series-context snapshot | ✅ HIGH | snapshot |
+"""
+
+LOG_VERIFICATION = """| Claim | Confidence | Verification | Status |
+|-------|-----------|-------------|--------|
+| Sato signed 6-year, $120M deal | HIGH | ESPN + ABC News/AP Wire (Nov 27, 2026) | ✅ PASS |
+| Sato hit 39 HR | HIGH | FanRecap + multiple outlets | ✅ PASS |
+| Sato is a Triple Crown winner | HIGH | Same sources above; Fanrecap | ✅ PASS |
+| Sato projection | MEDIUM | Fanrecap | ⚠️ FLAGGED MEDIUM |
+"""
+
+LOG_GENERATED = """| Priority | Type | Claim | Context | Source | Result | Notes |
+|---|---|---|---|---|---|---|
+| 1 | stat | Busch hit 34 HR | Story 2 | https://fanrecap.com/chicago-cubs/busch--b | ✅ VERIFIED | |
+| 1 | stat | PCA has 45 HR | Story 3 | https://fanrecap.com/chicago-cubs/pca--p, https://www.mlb.com/player/691718 | ✅ VERIFIED | |
+| 2 | date | Opening day is March 26 | Story 4 | Fanrecap | ❌ INCORRECT | fixed |
+"""
+
+
+class FanrecapOnlyRowsTests(unittest.TestCase):
+    def test_fanrecap_only_verified_row_is_flagged(self):
+        self.assertEqual(ss.fanrecap_only_rows(LOG_SOURCE), ["Cubs added a lefty reliever"])
+        self.assertEqual(ss.fanrecap_only_rows(LOG_GENERATED), ["Busch hit 34 HR"])
+
+    def test_fanrecap_plus_independent_is_not_flagged(self):
+        text = (
+            "| Claim | Sources | Status |\n|---|---|---|\n"
+            "| Boyd signed | Fanrecap, ESPN | ✅ PASS |\n"
+            "| PCA 45 HR | https://fanrecap.com/x; https://www.mlb.com/y | ✅ PASS |\n"
+        )
+        self.assertEqual(ss.fanrecap_only_rows(text), [])
+
+    def test_unnamed_parts_do_not_confirm_next_to_fanrecap(self):
+        self.assertEqual(
+            ss.fanrecap_only_rows(LOG_VERIFICATION),
+            ["Sato hit 39 HR", "Sato is a Triple Crown winner"],
+        )
+        no_fanrecap = "| Claim | Source | Status |\n|---|---|---|\n| X | multiple outlets | ✅ PASS |\n"
+        self.assertEqual(ss.fanrecap_only_rows(no_fanrecap), [])
+
+    def test_unverified_rows_are_not_flagged(self):
+        text = (
+            "| Claim | Source | Result |\n|---|---|---|\n"
+            "| A | Fanrecap | ⚠️ UNVERIFIED |\n"
+            "| B | Fanrecap | ❌ FAIL |\n"
+            "| C | Fanrecap | pending |\n"
+        )
+        self.assertEqual(ss.fanrecap_only_rows(text), [])
+
+    # Round-1 review classes (R1-01..R1-07): one invariant table per class.
+
+    def test_every_evidence_column_is_read(self):
+        """R1-01: Source 1/Source 2, Primary Source/Cross-Ref, Verification beside Source."""
+        text = (
+            "| Claim | Source 1 | Source 2 | Confidence |\n|---|---|---|---|\n"
+            "| A | Search result (Bleed Cubbie Blue) | Fanrecap.com | HIGH |\n"
+            "| B | — | Fanrecap | HIGH |\n"
+            "| C | Fanrecap | ESPN | HIGH |\n"
+            "\n| Claim | Primary Source | Cross-Ref | Status |\n|---|---|---|---|\n"
+            "| D | Fanrecap | MLB.com | ✓ PASS |\n"
+            "| E | Fanrecap | — | ✓ PASS |\n"
+            "\n| Claim | Source | Verification | Verification Status |\n|---|---|---|---|\n"
+            "| F | ESPN | Fanrecap | PASS |\n"
+            "| G | Fanrecap | checked again | PASS |\n"
+        )
+        self.assertEqual(ss.fanrecap_only_rows(text), ["B", "E", "G"])
+
+    def test_verdict_words(self):
+        """R1-02: passed unless the verdict column is explicitly negative; notes do not decide."""
+        text = (
+            "| Claim | Source | Status | Notes |\n|---|---|---|---|\n"
+            "| A | Fanrecap | ✅ PASS | FAIL in previous draft |\n"
+            "| B | Fanrecap | PENDING | Prior draft PASS |\n"
+            "| C | Fanrecap | NOT VERIFIED | |\n"
+            "| D | Fanrecap | NOT CONFIRMED | |\n"
+            "| E | Fanrecap | ✓ HIGH CONFIDENCE | |\n"
+            "| F | Fanrecap | CORRECTED | |\n"
+            "| G | Fanrecap | Verified | |\n"
+            "| H | Fanrecap | HIGH | |\n"
+            "| I | Fanrecap | ❌ INCORRECT | |\n"
+        )
+        self.assertEqual(ss.fanrecap_only_rows(text), ["A", "E", "F", "G", "H"])
+
+    def test_citation_tokens_and_hosts(self):
+        """R1-03: links, query strings, formatting, quoted headlines, host identity."""
+        self.assertTrue(ss.is_fanrecap("[Fanrecap](https://fanrecap.com/chicago-cubs/Article-A)"))
+        self.assertTrue(ss.is_fanrecap("Fan**recap**"))
+        self.assertFalse(ss.is_fanrecap("https://www.fanrecap.com7/story"))
+        self.assertFalse(ss.is_fanrecap("https://www.espn.com/x?ref=fanrecap.com"))
+        self.assertEqual(ss.independent_sources("https://www.espn.com/x?ref=fanrecap.com"), ["espn.com"])
+        rows = [
+            ("[Fanrecap](https://fanrecap.com/chicago-cubs/Article-A)", True),
+            ("https://fanrecap.com/chicago-cubs/only?s=bleedcubbieblue.com", True),
+            ('FanRecap: "Cubs, Rogers & Boyd Agree To Terms"', True),
+            ("Fan**recap**", True),
+            ("Fanrecap.com/ESPN", True),
+            ("Fanrecap.com / ESPN", False),
+            ("Fanrecap; https://www.mlb.com/news/x", False),
+        ]
+        for source, flagged in rows:
+            text = f"| Claim | Source | Status |\n|---|---|---|\n| X | {source} | PASS |\n"
+            self.assertEqual(ss.fanrecap_only_rows(text), ["X"] if flagged else [], source)
+
+    def test_independent_attribution(self):
+        """R1-04: placeholders, data, dates and unchecked citations never confirm."""
+        rows = [
+            ("Fanrecap; AI summary", True),
+            ("Fanrecap; See Nov 27", True),
+            ("Fanrecap, Nov 27", True),
+            ("Fanrecap; 1.81 ERA", True),
+            ("Fanrecap; ESPN lookup pending", True),
+            ("Fanrecap; not verified via ESPN", True),
+            ("Fanrecap; Search result (ESPN)", False),
+            ("Fanrecap; Other reporting (ESPN)", False),
+            ("Fanrecap, espn", False),
+            ("Fanrecap; MLB Stats API lookup", False),
+        ]
+        for source, flagged in rows:
+            text = f"| Claim | Source | Status |\n|---|---|---|\n| X | {source} | PASS |\n"
+            self.assertEqual(ss.fanrecap_only_rows(text), ["X"] if flagged else [], source)
+
+    def test_unfilled_rows_and_copy_columns_are_not_evidence(self):
+        """Extractor rows (empty Result) and the quoted copy in Context are not passes or sources."""
+        text = (
+            "| Priority | Type | Claim | Context | Source | Result | Notes |\n"
+            "|---|---|---|---|---|---|---|\n"
+            "| HIGH | Date | May 28 | per F1 Fanrecap May 28 pipeline | | | |\n"
+            "| HIGH | Stat | 9th | #F1Fanrecap copy | Fanrecap | ✅ VERIFIED | |\n"
+            "| HIGH | Stat | 10th | F1 Fanrecap copy | Formula1.com | ✅ VERIFIED | |\n"
+        )
+        self.assertEqual(ss.fanrecap_only_rows(text), ["9th"])
+
+    def test_table_boundaries(self):
+        """R1-05: escaped pipes, no outer pipes, empty cells keep column positions."""
+        piped = "| Claim | Source | Status |\n|---|---|---|\n| A \\| B | Fanrecap | PASS |\n"
+        bare = "Claim | Source | Status\n---|---|---\nA \\| B | Fanrecap | PASS\n"
+        empty = "| Claim | Note | Source | Status |\n|---|---|---|---|\n| A | | Fanrecap | PASS |\n"
+        self.assertEqual(ss.fanrecap_only_rows(piped), ["A | B"])
+        self.assertEqual(ss.fanrecap_only_rows(bare), ["A | B"])
+        self.assertEqual(ss.fanrecap_only_rows(empty), ["A"])
+
+    def test_cli_script_entry_point(self):
+        """R1-06/R1-07: the real script, its exit codes, and coverage messages."""
+        import subprocess
+        script = os.path.join(_HERE, "story_sources.py")
+        tmp = tempfile.mkdtemp(prefix="fanrecap-cli-")
+        try:
+            cases = {
+                "bad.md": (LOG_SOURCE, 2, '"Cubs added a lefty reliever"'),
+                "good.md": ("| Claim | Source | Status |\n|---|---|---|\n| X | ESPN | PASS |\n",
+                            0, "1 row(s) in 1 table(s) checked"),
+                "empty.md": ("No tables here.\n", 2, "no claim table found"),
+            }
+            for name, (body, code, needle) in cases.items():
+                path = os.path.join(tmp, name)
+                with open(path, "w", encoding="utf-8") as fh:
+                    fh.write(body)
+                run = subprocess.run([sys.executable, script, "--check-fanrecap", path],
+                                     capture_output=True, text=True, encoding="utf-8")
+                self.assertEqual(run.returncode, code, (name, run.stdout))
+                self.assertIn(needle, run.stdout, name)
+            missing = subprocess.run([sys.executable, script, "--check-fanrecap",
+                                      os.path.join(tmp, "missing.md")],
+                                     capture_output=True, text=True, encoding="utf-8")
+            self.assertEqual(missing.returncode, 2)
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+
+    def test_cli_exit_codes(self):
+        tmp = tempfile.mkdtemp(prefix="fanrecap-check-")
+        try:
+            bad = os.path.join(tmp, "bad.md")
+            good = os.path.join(tmp, "good.md")
+            with open(bad, "w", encoding="utf-8") as fh:
+                fh.write(LOG_SOURCE)
+            with open(good, "w", encoding="utf-8") as fh:
+                fh.write("| Claim | Source | Status |\n|---|---|---|\n| X | ESPN | ✅ PASS |\n")
+            lines = []
+            self.assertEqual(ss.check_fanrecap_log(bad, out=lines.append), 2)
+            self.assertIn('"Cubs added a lefty reliever"', lines[0])
+            self.assertEqual(ss.check_fanrecap_log(good, out=lines.append), 0)
+            self.assertEqual(ss.check_fanrecap_log(os.path.join(tmp, "missing.md"), out=lines.append), 2)
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
