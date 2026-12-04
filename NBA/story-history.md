@@ -2,6 +2,43 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-04
+
+### STORY 1: Heat 125, Wizards 121 — Giannis 29/13, Miami Rallies from 16 Down
+- **Tier:** 1
+- **Category:** Miami Heat / Washington Wizards / Giannis Antetokounmpo / Bam Adebayo / Game Recap
+- **Key facts:** Final: Heat 125, Wizards 121 (Dec. 3); Giannis 29 pts/13 reb; Bam Adebayo near triple-double; Klay Thompson 18 pts; Miami erased 16-pt deficit via 27-9 run; Kyshawn George 28 / AJ Dybantsa 25/14reb for Washington
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Cavaliers 116, Bulls 104 — Allen/Mitchell 22 Each; Harden Hits 9,001 Career Assists
+- **Tier:** 1
+- **Category:** Cleveland Cavaliers / Chicago Bulls / James Harden / Jarrett Allen / Donovan Mitchell / Game Recap
+- **Key facts:** Final: Cavaliers 116, Bulls 104 (Dec. 3); Allen 22 pts/12 reb; Mitchell 22 pts; Harden 19 pts/9 ast/9,001 career assists; Buddy Hield 17 (5-6 from 3) for Chicago; Cleveland snapped 4-game losing streak
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Trail Blazers 118, Jazz 109 — Avdija 27/10ast/8reb, Henderson 26, 18-Point Comeback
+- **Tier:** 1
+- **Category:** Portland Trail Blazers / Utah Jazz / Deni Avdija / Scoot Henderson / Game Recap
+- **Key facts:** Final: Blazers 118, Jazz 109 (Dec. 3); Avdija 27 pts/10 ast/8 reb; Henderson 26 pts; Portland rallied from 18-pt deficit; Blazers 15-7, Jazz 5-18; Blazers host Grizzlies in Cup QF Dec. 5 (10 PM ET)
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: NBA Cup QF Tonight — 76ers at Hawks, Spurs at Mavericks (Wembanyama vs. Flagg)
+- **Tier:** 2
+- **Category:** NBA Cup / 76ers / Hawks / Spurs / Mavericks / Victor Wembanyama / Cooper Flagg
+- **Key facts:** Dec. 4 Cup QF: 76ers (18-5) at Hawks (13-8) 7 PM ET Prime Video; Spurs (18-5) at Mavs (12-9) 9:30 PM ET; 76ers 1.5-pt favorites; Spurs beat Dallas twice regular season; Dallas 4-0 in Cup group play
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Saturday NBA Cup QF — No. 1 Pistons vs. Celtics 7:30 PM; Grizzlies vs. Blazers 10 PM
+- **Tier:** 2
+- **Category:** NBA Cup / Detroit Pistons / Boston Celtics / Memphis Grizzlies / Portland Trail Blazers
+- **Key facts:** Dec. 5 Cup QF: Celtics at No. 1 Pistons 7:30 PM ET; Grizzlies at Blazers 10 PM ET; Cup Final Dec. 11 Hinkle Fieldhouse Indianapolis
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
 ## 2026-12-03
 
 ### STORY 1: 76ers 119, Nuggets 103 — Maxey and Edgecombe Each Drop 26

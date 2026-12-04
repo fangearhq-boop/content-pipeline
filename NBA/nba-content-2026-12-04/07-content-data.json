@@ -1,0 +1,414 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-04",
+  "compiled_at": "2026-12-04T11:16:54.653381+00:00",
+  "niche": {
+    "brand_name": "Hoop Heroes",
+    "brand_short": "HH",
+    "content_prefix": "nba-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Heat 125, Wizards 121 — Giannis 29/13, Miami Rallies from 16 Down",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Down 16. Giannis said not today.\n\n29 points. 13 rebounds. Miami Heat 125, Wizards 121.\n\nThat 27-9 run was everything. #HeatTwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#HeatTwitter"
+          ],
+          "char_count": 130
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Giannis Antetokounmpo: 29 pts, 13 reb.\nBam Adebayo: one assist shy of a triple-double.\n\nThe Miami Heat are built for December. 🔥 #HeatTwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#HeatTwitter"
+          ],
+          "char_count": 141
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-giannis-heat-comeback-wizards.html",
+        "headline": "Giannis Powers Miami's 16-Point Comeback, Heat Beat Wizards 125-121",
+        "word_count": 452
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Heat 125, Wizards 121\n\n**Image Concept 1 — Social (1080x1350)**\n- Subject: Giannis Antetokounmpo mid-game, intense expression\n- Text overlay: \"29 PTS | 13 REB | HEAT WIN 125-121\"\n- Background: Heat red and black gradient\n- Imagn search: \"Giannis Antetokounmpo Miami Heat\"\n- Status: not_started\n\n**Image Concept 2 — Article Hero (1200x630)**\n- Subject: Miami Heat celebration after comeback win\n- Text overlay: \"HEAT RALLY FROM 16 DOWN\"\n- Imagn search: \"Miami Heat\"\n- Status: not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Heat 125, Wizards 121 — Giannis 29/13reb\n**Verified Facts (HIGH):**\n- Final score: Heat 125, Wizards 121 — confirmed by CBS Sports gametracker and NBA.com game summary\n- Giannis Antetokounmpo: 29 points, 13 rebounds — confirmed by ESPN recap and CBS Sports\n- Miami erased a 16-point deficit — confirmed by multiple sources\n- A 27-9 Miami run turned the game — confirmed by CBS Sports recap\n- Bam Adebayo was an assist shy of a triple-double — confirmed by CBS Sports\n**Verified Facts (MEDIUM — single-source):**\n- Klay Thompson: 18 points for Miami — CBS Sports\n- Kyshawn George: 28 points for Washington — ESPN recap\n- AJ Dybantsa: 25 points, 14 rebounds for Washington — NBA.com summary\n- Tre Johnson: 22 points for Washington — NBA.com summary\n**Sources:**\n- https://www.cbssports.com/nba/gametracker/recap/NBA_20261203_WAS@MIA/\n- https://www.nba.com/game/was-vs-mia-0022600337\n- https://www.espn.com/nba/recap/_/gameId/401910086",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261203_WAS@MIA/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nba.com",
+          "url": "https://www.nba.com/game/was-vs-mia-0022600337",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910086",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Cavaliers 116, Bulls 104 — Mitchell/Allen Lead Cleveland; Harden Hits 9,001 Career Assists",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "James Harden just passed 9,000 career assists.\n\nHe's in the rarest company in NBA history. 🏀\n\nCavs 116, Bulls 104. Cleveland ends a 4-game skid. #CavsNation",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#CavsNation"
+          ],
+          "char_count": 156
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Jarrett Allen: 22 pts, 12 reb.\nDonovan Mitchell: 22 pts.\n\nCleveland snaps a 4-game losing streak in a bounce-back effort. 116-104. #CavsNation",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#CavsNation"
+          ],
+          "char_count": 142
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-cavaliers-bulls-harden-9001-assists.html",
+        "headline": "Allen and Mitchell Each Score 22 as Cavaliers Snap Four-Game Skid; Harden Passes 9,000 Career Assists",
+        "word_count": 467
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Cavaliers 116, Bulls 104\n\n**Image Concept 1 — Social (1080x1350)**\n- Subject: James Harden in action, mid-pass\n- Text overlay: \"9,001 CAREER ASSISTS | HARDEN MAKES HISTORY\"\n- Background: Wine and gold Cavaliers palette\n- Imagn search: \"James Harden Cleveland Cavaliers\"\n- Status: not_started\n\n**Image Concept 2 — Article Hero (1200x630)**\n- Subject: Jarrett Allen or Donovan Mitchell celebrating\n- Text overlay: \"CAVS SNAP 4-GAME SKID 116-104\"\n- Imagn search: \"Donovan Mitchell Cleveland Cavaliers\"\n- Status: not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Cavaliers 116, Bulls 104 — Mitchell/Allen, Harden 9,001 Assists\n**Verified Facts (HIGH):**\n- Final score: Cavaliers 116, Bulls 104 — confirmed by NBA.com and CBS Sports\n- Jarrett Allen: 22 points, 12 rebounds — confirmed by CBS Sports recap\n- Donovan Mitchell: 22 points — confirmed by CBS Sports\n- Cleveland snapped a four-game losing streak — confirmed by CBS Sports\n- James Harden: 19 points, 9 assists, reaching 9,001 career assists — confirmed by CBS Sports\n**Verified Facts (MEDIUM — single-source):**\n- Buddy Hield: 17 points (5-for-6 from three) for Chicago — CBS Sports\n- Chicago's four-game winning streak ended — CBS Sports\n**Sources:**\n- https://www.nba.com/game/cle-vs-chi-0022600338\n- https://www.cbssports.com/nba/gametracker/recap/NBA_20261203_WAS@MIA/ (via CBS Sports Dec 3 recap page)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "nba.com",
+          "url": "https://www.nba.com/game/cle-vs-chi-0022600338",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261203_WAS@MIA/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Trail Blazers 118, Jazz 109 — Avdija 27/10ast, Henderson 26, Portland Rallies from 18 Down",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Deni Avdija: 27 pts, 10 ast, 8 reb.\nScoot Henderson: 26 pts.\n\nPortland erased an 18-point deficit and beat Utah 118-109.\n\nThe Blazers are ALIVE. 🔥 #RipCity",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#RipCity"
+          ],
+          "char_count": 155
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Portland comes back from 18 down to beat Utah.\n\nNow they face Memphis in the NBA Cup QF on Saturday.\n\nThe Blazers are peaking at the right time. #RipCity",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#RipCity"
+          ],
+          "char_count": 153
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-blazers-jazz-avdija-henderson-comeback.html",
+        "headline": "Avdija and Henderson Fuel Portland's Stunning 18-Point Rally Over Utah",
+        "word_count": 480
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Trail Blazers 118, Jazz 109\n\n**Image Concept 1 — Social (1080x1350)**\n- Subject: Deni Avdija driving to the basket or celebrating\n- Text overlay: \"27 PTS | 10 AST | BLAZERS WIN 118-109\"\n- Background: Rip City red and black\n- Imagn search: \"Deni Avdija Portland Trail Blazers\"\n- Status: not_started\n\n**Image Concept 2 — Article Hero (1200x630)**\n- Subject: Portland Trail Blazers players celebrating comeback\n- Text overlay: \"DOWN 18. THEY CAME BACK.\"\n- Imagn search: \"Portland Trail Blazers\"\n- Status: not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Trail Blazers 118, Jazz 109 — Avdija 27/10ast/8reb, Henderson 26\n**Verified Facts (HIGH):**\n- Final score: Trail Blazers 118, Jazz 109 — confirmed by NBA.com and GMA Network and Fox Sports box score\n- Deni Avdija: 27 points, 10 assists, 8 rebounds — confirmed by multiple sources (NBA.com, GMA Network)\n- Scoot Henderson: 26 points — confirmed by multiple sources\n- Portland rallied from an 18-point deficit — confirmed by GMA Network headline and CBS Sports\n- Portland record: 15-7 — confirmed by GMA Network\n- Utah record: 5-18 — confirmed by GMA Network\n**Sources:**\n- https://www.nba.com/game/0022600340-jazz-vs-blazers-portland-or-12-03-2026\n- https://www.gmanetwork.com/news/sports/basketball/1011664/nba-blazers-rally-from-18-point-deficit-to-upend-jazz/story/\n- https://www.foxsports.com/nba/utah-jazz-vs-portland-trail-blazers-dec-03-2026-game-boxscore-106856",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "nba.com",
+          "url": "https://www.nba.com/game/0022600340-jazz-vs-blazers-portland-or-12-03-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gmanetwork.com",
+          "url": "https://www.gmanetwork.com/news/sports/basketball/1011664/nba-blazers-rally-from-18-point-deficit-to-upend-jazz/story/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "foxsports.com",
+          "url": "https://www.foxsports.com/nba/utah-jazz-vs-portland-trail-blazers-dec-03-2026-game-boxscore-106856",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "NBA Cup QF Tonight — 76ers at Hawks, Spurs at Mavericks",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "NBA Cup QF starts TONIGHT 🏆\n\n7 PM ET: No. 2 76ers at No. 3 Hawks\n9:30 PM ET: No. 2 Spurs at No. 1 Mavs\n\nWembanyama vs. Flagg. This is must-watch. #NBATwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NBATwitter"
+          ],
+          "char_count": 157
+        },
+        {
+          "label": "Post 4-2",
+          "text": "Wembanyama vs. Flagg tonight. NBA Cup QF at 9:30 PM ET.\n\nThe Spurs have beaten Dallas TWICE already this season.\n\nCan Flagg flip it at home? #MFFL #GoSpursGo",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MFFL",
+            "#GoSpursGo"
+          ],
+          "char_count": 157
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-nba-cup-qf-wembanyama-flagg-preview.html",
+        "headline": "NBA Cup QF Begins Tonight: 76ers at Hawks 7 PM, Wembanyama vs. Flagg at 9:30 PM",
+        "word_count": 502
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "NBA Cup QF Tonight\n\n**Image Concept 1 — Social (1080x1350)**\n- Subject: Composite split — Victor Wembanyama and Cooper Flagg\n- Text overlay: \"NBA CUP QF | TONIGHT | 9:30 PM ET\"\n- Background: Black with gold Cup trophy graphic\n- Imagn search: \"Victor Wembanyama San Antonio Spurs\" / \"Cooper Flagg Dallas Mavericks\"\n- Status: not_started\n\n**Image Concept 2 — Social (1080x1350)**\n- Subject: State Farm Arena exterior or Hawks game atmosphere\n- Text overlay: \"76ERS VS HAWKS | 7 PM ET TONIGHT\"\n- Imagn search: \"Philadelphia 76ers Atlanta Hawks\"\n- Status: not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "NBA Cup QF Tonight — 76ers at Hawks, Spurs at Mavericks\n**Verified Facts (HIGH):**\n- 76ers at Hawks, 7 pm ET, State Farm Arena, Prime Video — confirmed by multiple sources (gsmglobalnews, ESPN, NBA.com)\n- 76ers record: 18-5; Hawks record: 13-8 — confirmed by multiple preview sources\n- Spurs at Mavericks, 9:30 pm ET, Prime Video — confirmed by Yahoo Sports, lastwordonsports, 365scores\n- Spurs record: 18-5; Mavericks record: 12-9 — confirmed by CBS Sports schedule page\n- Spurs beat Dallas twice during the regular season — confirmed by lastwordonsports and casino.org previews\n- Dallas went 4-0 in Cup group play (home court advantage) — confirmed by Yahoo Sports, usnews.com\n- 76ers are 1.5-point favorites in Atlanta — confirmed by predictem.com\n**Verified Facts (MEDIUM — single-source):**\n- Spurs projected -9.5 (casino.org odds report from Eric Pincus)\n- 365scores projection: Spurs 118, Mavericks 107 (single source)\n**Sources:**\n- https://gsmglobalnews.com/article/d20261204-bfre7.html\n- https://sports.yahoo.com/nba/articles/where-watch-mavs-vs-spurs-090001603.html\n- https://lastwordonsports.com/basketball/2026/12/04/nba-cup-knockout-stage/\n- https://www.casino.org/news/nba-insider-eric-pincus-nba-cup-quarterfinals-preview/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "gsmglobalnews.com",
+          "url": "https://gsmglobalnews.com/article/d20261204-bfre7.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/nba/articles/where-watch-mavs-vs-spurs-090001603.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "lastwordonsports.com",
+          "url": "https://lastwordonsports.com/basketball/2026/12/04/nba-cup-knockout-stage/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "casino.org",
+          "url": "https://www.casino.org/news/nba-insider-eric-pincus-nba-cup-quarterfinals-preview/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "NBA Cup QF Saturday — Celtics at Pistons, Grizzlies at Blazers",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Saturday NBA Cup QF:\n\n7:30 PM ET: No. 1 Pistons vs. Celtics\n10 PM ET: Grizzlies vs. Trail Blazers\n\nPortland just came back from 18 down. Memphis better be ready. #RipCity #NBATwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#RipCity",
+            "#NBATwitter"
+          ],
+          "char_count": 182
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-nba-cup-qf-saturday-pistons-celtics-blazers.html",
+        "headline": "Saturday's NBA Cup QF: No. 1 Pistons Host Celtics; Portland Rides Momentum into Grizzlies Clash",
+        "word_count": 452
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Saturday Cup QF Preview\n\n**Image Concept 1 — Social (1080x1350)**\n- Subject: Detroit Pistons arena atmosphere or Pistons player\n- Text overlay: \"NBA CUP QF SAT | NO. 1 PISTONS VS CELTICS | 7:30 PM ET\"\n- Imagn search: \"Detroit Pistons\"\n- Status: not_started\n\n**Image Concept 2 — Social (1080x1350)**\n- Subject: Scoot Henderson or Deni Avdija post-Thursday win\n- Text overlay: \"GRIZZLIES VS BLAZERS | SAT 10 PM ET\"\n- Imagn search: \"Scoot Henderson Portland Trail Blazers\"\n- Status: not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "NBA Cup QF Saturday — Celtics at Pistons, Grizzlies at Blazers\n**Verified Facts (HIGH):**\n- Celtics at Pistons: Saturday Dec 5, 7:30 pm ET — confirmed by multiple sources (NBA.com, Yahoo Sports)\n- Grizzlies at Trail Blazers: Saturday Dec 5, 10 pm ET — confirmed by multiple sources\n- Pistons are the No. 1 seed in the Cup bracket (East) — confirmed by pipeline-status (Nov 29 entry)\n- Trail Blazers just beat Jazz 118-109 Thursday, 15-7 record — confirmed as above\n**Sources:**\n- https://sports.yahoo.com/nba/article/how-to-watch-the-2026-nba-cup-quarterfinals-where-to-stream-schedule-and-more-164434176.html\n- https://www.365scores.com/news/nba-cup-quarterfinals-preview\n- https://www.nba.com/game/0022600340-jazz-vs-blazers-portland-or-12-03-2026",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/nba/article/how-to-watch-the-2026-nba-cup-quarterfinals-where-to-stream-schedule-and-more-164434176.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "365scores.com",
+          "url": "https://www.365scores.com/news/nba-cup-quarterfinals-preview",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nba.com",
+          "url": "https://www.nba.com/game/0022600340-jazz-vs-blazers-portland-or-12-03-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 9,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

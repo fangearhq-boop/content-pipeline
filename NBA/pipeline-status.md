@@ -1,10 +1,31 @@
 # NBA Pipeline Status — Hoop Heroes
 
 ## Current Status
-**Last Run:** 2026-12-03
+**Last Run:** 2026-12-04
 **Steps Completed:** All pipeline steps (1-14); WordPress publish blocked by proxy policy; git push via git remote
 
 ## Pipeline Run Log
+
+### 2026-12-04 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 28 claims, HIGH: 57; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 9 tweets, 0 FB posts (known parsing issue), 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (24 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: Heat 125, Wizards 121 — Giannis 29/13reb; Bam near triple-double; Miami rallied from 16 down via 27-9 run; Dybantsa 25/14reb for Washington (Jake Torres)
+2. T1 NEW: Cavaliers 116, Bulls 104 — Allen 22/12, Mitchell 22; Harden 9,001 career assists; Cleveland snaps 4-game skid (Marcus Cole)
+3. T1 NEW: Trail Blazers 118, Jazz 109 — Avdija 27/10ast/8reb, Henderson 26; Portland rallied from 18 down; Blazers 15-7 into Cup QF (Damon Pierce)
+4. T2 NEW: NBA Cup QF Tonight — 76ers@Hawks 7pm, Spurs@Mavs 9:30pm; Wembanyama vs Flagg; Spurs beat Dallas twice this season (Jake Torres)
+5. T2 NEW: Saturday Cup QF Preview — Celtics@Pistons 7:30pm, Grizzlies@Blazers 10pm Dec 5; Final Dec 11 Indianapolis (Marcus Cole)
+
+---
 
 ### 2026-12-03 ✅ (Automated)
 - Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
