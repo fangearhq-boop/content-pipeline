@@ -1,5 +1,32 @@
 # Golf Fanrecap — Pipeline Status
 
+## Last Run: 2026-12-04
+
+**Status:** COMPLETE (with known proxy limitations)
+**Niche:** Golf Fanrecap
+
+---
+
+### 2026-12-04 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 4 articles + 1 social-only, image manifest)
+- Step 10: verify-facts.py — 5 stories, 12 claims, HIGH: 35; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 8 tweets, 0 FB posts, 4 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (17 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation; fanrumor.com:443 403 Forbidden)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 FOLLOW UP: Hero World Challenge R1 — Fitzpatrick -7 (65) leads; Schauffele -6; Scheffler/Burns -5; Tiger Woods 77 (+5) last in field (Ryan Calloway)
+2. T1 NEW: LIV Golf shuts down — attorneys confirm winding down in NJ Bankruptcy Court; Saudi PIF out April 2026; BC Partners pulled $300M; bankruptcy September 2026 (Jake Torres)
+3. T1 NEW: Former LIV players' futures — DeChambeau joins DP World Tour 2027 via US Open exemption; Rahm/Garcia already back; Johnson/Smith/Leishman event-by-event; no PGA Tour Returning Member Program (Marcus Cole)
+4. T2 FOLLOW UP: Tiger at Hero World R1 — 77 (+5), last in 20-man field, R2 with Thomas 10:46 AM ET — social only (Ryan Calloway)
+5. T2 NEW: LPGA 2026 record season — 6 players cleared $3M earnings; antitrust expert + F1 veteran joining board (Jake Torres)
+
+---
+
 ## Last Run: 2026-12-03
 
 **Status:** COMPLETE (with known proxy limitations)

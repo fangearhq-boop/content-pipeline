@@ -2,6 +2,45 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-12-04
+
+### STORY 1: Hero World Challenge R1 — Fitzpatrick Leads, Tiger 77
+- **Tier:** 1
+- **Category:** Hero World Challenge / Matt Fitzpatrick / Xander Schauffele / Scottie Scheffler / Tiger Woods / Albany Bahamas
+- **Key facts:** Fitzpatrick -7 (65) sole leader; Schauffele -6 (66); Scheffler/Burns -5 (67) tied 3rd; Tiger Woods 77 (+5) last in 20-man field; R2 pairings: Fitzpatrick/Scheffler/Burns 12:14 PM ET; Tiger/Thomas 10:46 AM ET
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: LIV Golf Officially Shuts Down in Bankruptcy Court
+- **Tier:** 1
+- **Category:** LIV Golf / bankruptcy / Saudi PIF / BC Partners / New Jersey Bankruptcy Court / shutdown
+- **Key facts:** Attorneys confirmed winding down in NJ Bankruptcy Court; Saudi PIF withdrew April 2026; BC Partners pulled $300M commitment; LIV filed bankruptcy September 2026; league never completed PGA Tour merger
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: Former LIV Players' Futures — DeChambeau, Rahm, Johnson
+- **Tier:** 1
+- **Category:** LIV Golf players / Bryson DeChambeau / DP World Tour / PGA Tour / Jon Rahm / Dustin Johnson / Cam Smith
+- **Key facts:** DeChambeau joins DP World Tour 2027 via 2024 US Open exemption; Rahm/Garcia already rejoined DP World Tour; Johnson/Smith/Leishman invited to specific events only; PGA Tour CEO confirms no Returning Member Program
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: Tiger Woods at Hero World R1 — 77 (+5), Last in Field
+- **Tier:** 2
+- **Category:** Tiger Woods / Hero World Challenge / Round 1 / Albany Bahamas
+- **Key facts:** Tiger shot 77 (+5) Round 1; last in 20-man field; 12 shots behind Fitzpatrick; R2 with Justin Thomas at 10:46 AM ET; social-only story (no article)
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP (social only)
+
+### STORY 5: LPGA 2026 Record Season and Governance Overhaul
+- **Tier:** 2
+- **Category:** LPGA Tour / 2026 season / earnings record / governance / board restructuring
+- **Key facts:** 6 players surpassed $3M in earnings in 2026; antitrust expert and F1 veteran joining LPGA board; governance overhaul announced post-season
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+---
+
 ## 2026-12-03
 
 ### STORY 1: Tiger Woods Tees Off at Hero World Challenge

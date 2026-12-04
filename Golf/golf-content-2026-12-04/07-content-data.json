@@ -1,0 +1,235 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-04",
+  "compiled_at": "2026-12-04T11:31:44.300455+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Hero World Challenge R1 — Fitzpatrick Leads, Tiger Struggles",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Matt Fitzpatrick fires 65 (-7) to lead the Hero World Challenge after Round 1.\n\nSchauffele: -6. Scheffler/Burns: -5.\n\nTiger Woods: 77 (+5) — last in the field. #HeroWorldChallenge",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#HeroWorldChallenge"
+          ],
+          "char_count": 179
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Tiger Woods opens Hero World with a 77 (+5).\n\n12 shots behind Fitzpatrick. Last in the 20-man field.\n\nHe tees off Round 2 with Justin Thomas at 10:46 AM ET. #TigerWoods",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TigerWoods"
+          ],
+          "char_count": 168
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-fitzpatrick-leads-hero-world-r1.html",
+        "headline": "Matt Fitzpatrick Sets the Pace at Hero World Challenge as Tiger Woods Opens with 77",
+        "word_count": 544
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "LIV Golf Officially Shuts Down in Bankruptcy Court",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "LIV Golf is officially done.\n\nAttorneys confirmed in New Jersey Bankruptcy Court the league is winding down.\n\nSaudi PIF pulled funding in April. BC Partners withdrew $300M. The experiment is over. #LIVGolf",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#LIVGolf"
+          ],
+          "char_count": 205
+        },
+        {
+          "label": "Post 2-2",
+          "text": "LIV Golf's collapse timeline:\n\nApril 2026: Saudi PIF withdraws\nThen: BC Partners pulls $300M\nSept 2026: Bankruptcy filed\nNow: Attorneys confirm winding down\n\nThe merger that never happened, the tour that's gone. #LIVGolf",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#LIVGolf"
+          ],
+          "char_count": 220
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-liv-golf-shutdown-bankruptcy.html",
+        "headline": "LIV Golf Is Done: Attorneys Confirm Winding Down in New Jersey Bankruptcy Court",
+        "word_count": 505
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Former LIV Players Face Uncertain Futures",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Bryson DeChambeau joins the DP World Tour in 2027 via his 2024 US Open exemption.\n\nFor some ex-LIV players, re-entry has a clear path. For others — it's a lot more complicated. #BrysonDeChambeau #LIVGolf",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#BrysonDeChambeau",
+            "#LIVGolf"
+          ],
+          "char_count": 203
+        },
+        {
+          "label": "Post 3-2",
+          "text": "PGA Tour CEO confirms: no Returning Member Program for former LIV Golf players.\n\nSome will get event invitations. Others will wait.\n\nThe road back is not the same for everyone. #PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour"
+          ],
+          "char_count": 185
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-liv-players-futures-dechambeau-rahm.html",
+        "headline": "After LIV: What Happens Next for DeChambeau, Rahm, Johnson, and the Rest",
+        "word_count": 515
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Tiger Woods at Hero World — The Comeback Narrative",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Tiger Woods at the Hero World Challenge: 77 (+5) in Round 1.\n\nLast in the field. 12 shots back.\n\nThe host tees off again at 10:46 AM ET with Justin Thomas. #TigerWoods #HeroWorldChallenge",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TigerWoods",
+            "#HeroWorldChallenge"
+          ],
+          "char_count": 187
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "LPGA 2026 — A Record Season and a New Governance Era",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The LPGA's 2026 season: six players cleared $3 million in earnings.\n\nNow the tour is adding an antitrust expert and F1 veteran to its board.\n\nWomen's golf is building — with intent. #LPGA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#LPGA"
+          ],
+          "char_count": 187
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-lpga-2026-record-season.html",
+        "headline": "LPGA's 2026 Season Breaks Earnings Records and Begins a Governance Overhaul",
+        "word_count": 558
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 4,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
