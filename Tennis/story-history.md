@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 4, 2026
+
+| 2026-12-04 | WTA 2026 Player Awards nominees — Player of Year shortlist: Rybakina, Andreeva, Sabalenka, Svitolina, Noskova; Rybakina favourite (AO + US Open, year-end No. 1); Andreeva (Roland Garros + WTA Finals, 55 wins, age 19) has strong case; Eala Most Improved (No. 15, up from 50); Bejlek Newcomer; Zheng + Andreescu Comeback; Siniaková doubles No. 1 record 6th time; winners Dec. 14. Sources: WTA official, tennis365, tennisuptodate | T1 | X, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-04 | United Cup 2027 draw — Great Britain Group D Sydney vs. France + Australia; Raducanu (comeback from June leg injury) + Fery (No. 185 → No. 34) lead squad; Ken Rosewall Arena Jan. 2-6; 18 nations, 6 groups; Gauff/Shelton USA Perth; Rune Denmark Perth; Noskova Czechia Sydney; Świątek not competing (chose Brisbane). Sources: LTA official, WTA draws, tennisuptodate | T2 | X, FB, Article | Marcus Cole; FOLLOW-UP (Dec 1 Raducanu United Cup mention → dedicated draw feature) |
+| 2026-12-04 | Alcaraz December schedule — São Paulo exhibition vs. Fonseca Dec. 12 at Allianz Parque (Palmeiras stadium); rematch of 2025 Miami exhibition (Alcaraz won); Six Kings Slam Dec. 27-30 Riyadh (Djokovic, Zverev, Fritz, de Minaur, Tien); then AO defence Jan. 17. Sources: tennisuptodate, tenniswatcher, tennis365, puntodebreak | T2 | X, FB, Article | Ryan Calloway; NEW ANGLE (Dec 2 Six Kings field → full December schedule) |
+| 2026-12-04 | Next Gen ATP Finals preview — Dec. 9-13 PalaCalafiore Reggio Calabria; 8 players: Landaluce (ESP), Blanch (USA), Kouamé (FRA — youngest qualifier ever), Sakamoto (JPN), Cina (ITA), Kumstat (GER), Schwärzler (AUT), Basile (ITA wildcard); defending champion Tien age-ineligible; no-ad scoring format. Sources: ATP Tour official, Wikipedia 2026 Next Gen ATP Finals | T2 | X, FB, Article | Elena Voss; FOLLOW-UP (Dec 1 field set → event 5 days away preview) |
+| 2026-12-04 | WTA 2026 year-end rankings wrap — Rybakina No. 1 (first time, AO + US Open); Andreeva No. 2 (7,806 pts, Roland Garros + WTA Finals); Sabalenka No. 3 (6,685 pts); Świątek No. 9 (worst year-end since 2020); Siniaková doubles No. 1 record 6th time; Eala career-high No. 15; season ended Nov. 22. Sources: WTA official year-end rankings wrap, Wikipedia 2026 WTA Tour, tennis365 | T2 | X, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
 ## December 3, 2026
 
 | 2026-12-03 | Rafael Jodar's historic rise — climbed 155 spots from No. 165 to No. 10, biggest year-end Top 10 rise in ATP Rankings history; broke Agassi's 1998 record (104 spots); 45 wins, Grand Prix Hassan II title, Roland Garros QF, Shanghai Masters 1000 final; first debut-year ATP Finals qualifier; Breakthrough of the Year frontrunner. Sources: ATP Tour official, Tennis Now, TennisUptoDate | T1 | X, FB, Article | Marcus Cole; NEW ANGLE (2026-12-02 S4: ATP Awards nominees → dedicated Jodar profile) |
