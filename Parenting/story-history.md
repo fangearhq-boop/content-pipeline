@@ -2,6 +2,50 @@
 
 ---
 
+## December 4, 2026
+
+### Story 1: Arlopu Slide Playset Recall (CPSC #27-066)
+- **Date:** 2026-12-04
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC #27-066; ~10,318 units; models KT-CS17 and LY-31; Amazon + Walmart Apr 2023–Aug 2026; $90–$130; head/neck entrapment hazard (both models); KT-CS17 basketball net also strangulation risk; 1 injury (neck abrasions); free repair kit remedy; arlopu_support@163.com; 800-657-9218
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 2: Skate in the Park Returns to Acacia Park
+- **Date:** 2026-12-04
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Acacia Park (115 E. Platte Ave), downtown COS; 2026-27 season opened November 2026; $15 includes skates; military/first responders discounted; young kids free with paying adult; on-site tickets only; season ~through Jan 31; check DowntownCS.com/Skate or 719-385-6521
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (annual event, 2026-27 season)
+
+### Story 3: What the AAP's 2026 Screen Time Update Means for Winter Break
+- **Date:** 2026-12-04
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** AAP updated digital media guidelines Feb 2026; dropped 2-hour daily limit; new focus on quality, context, conversations; Family Media Plan tool at healthychildren.org; under 18 months avoid screens except video chat; winter break framing; practical tips for school breaks
+- **Byline:** Jamie Rivera
+- **Status:** NEW ANGLE (Dec 3 covered toy physical safety; this covers digital/screen guidance)
+
+### Story 4: Kidsview Infant Bouncer Recall
+- **Date:** 2026-12-04
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC recall Nov 19, 2026; ~412 Kidsview infant bouncers; collapse while in use — impact injury risk to infants; remedy: full refund; cpsc.gov/Recalls/2027/Kidsview-Recalls-Infant-Bouncers-Due-to-Risk-of-Collapse-and-Impact-Injury-to-Infants
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 5: Holiday Giving with Kids in Colorado Springs
+- **Date:** 2026-12-04
+- **Tier:** T2
+- **Pillar:** Evergreen
+- **Key Facts:** Care and Share Food Bank (careandshare.org); Christmas Unlimited (COS-based holiday gifts/food boxes); Toys for Tots / CSPD partnership; Feed Colorado (Volunteers of America, 25th year, statewide 2026, feedcolorado.org); age-appropriate family participation guidance
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (seasonal evergreen, 2026 edition)
+
+---
+
 ## December 3, 2026
 
 ### Story 1: Weekend Family Roundup — Things to Do with Kids This Weekend (December 4–6)
