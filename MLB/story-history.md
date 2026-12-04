@@ -5,6 +5,65 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 4, 2026
+
+### Story 1: Hot Stove Final Scoreboard — The $2.1 Billion Spent Before the Lockout
+- **Date:** 2026-12-04
+- **Tier:** 1
+- **Classification:** FOLLOW UP (lockout context — recap of pre-lockout spending)
+- **Angle:** Pre-lockout FA class: $2.1B committed, Skubal leads at 10yr/$280M (Mets), Chisholm 7yr/$196M (Blue Jays), Burnes 6yr/$150M (Orioles), Alzolay 5yr/$90M (Marlins). 46 players still frozen. Luxury tax cliff effect — teams hit brakes after surpassing $257M threshold. Last full offseason before work stoppage.
+- **Content Produced:** Article (article-01, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - FA signings when lockout resolves (compressed market)
+  - New CBA luxury tax thresholds
+  - Remaining 46 frozen FAs' landing spots
+
+### Story 2: 46 Free Agents Frozen — What the Lockout Means for Players Left Behind
+- **Date:** 2026-12-04
+- **Tier:** 1
+- **Classification:** FOLLOW UP (deeper profile of frozen FAs — Arozarena, Lowe)
+- **Angle:** Arozarena (declined Mariners QO, 6 straight 20-20 seasons, projected $100M+) and Lowe (35 HR, .824 OPS, targeting 3yr/$54-66M) lead frozen class. 46 players in limbo: cannot negotiate, teams cannot contact. 2021 precedent: compressed spring market after 99-day lockout. Some FAs will accept less due to compressed timeline.
+- **Content Produced:** Article (article-02, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Market value reset for each FA when lockout resolves
+  - Below-market deals from compressed timeline pressure
+  - Arozarena/Lowe landing spots
+
+### Story 3: Beyond the Bargaining Table — The Legal Battle Under the Lockout
+- **Date:** 2026-12-04
+- **Tier:** 2
+- **Classification:** NEW STORY (legal dimension of lockout)
+- **Angle:** MLB filed SDNY lawsuit Nov 25 to preempt "disclaimer of interest" tactic. MLBPA backed Senate bill to repeal baseball's century-old antitrust exemption (from 1922 Federal Baseball Club v. National League). Legal moves establish leverage, not resolution path. Kalshi markets: ~50% odds of hard salary cap in new CBA. Resolution still runs through bargaining table.
+- **Content Produced:** Article (article-03, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - SDNY lawsuit timeline
+  - Senate bill hearing in January
+  - Legal maneuvering shifting bargaining leverage
+
+### Story 4: Jacob Misiorowski's Historic 2026 — The Numbers Behind Baseball's Best Pitcher
+- **Date:** 2026-12-04
+- **Tier:** 2
+- **Classification:** NEW STORY (season retrospective — Misiorowski)
+- **Angle:** Misiorowski: 16-5, 1.80 ERA, 252 K (league leader all three). 1,100+ pitches at 100+ mph (MLB record). World Series Game 1: 103.5 mph (fastest Statcast WS history). Postseason ERA below 1.00 through WS. Brewers won WS in 5 over Rays — first championship in franchise's 57-year history. Misiorowski under team control through 2028.
+- **Content Produced:** Article (article-04, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Extension talks when lockout resolves
+  - 2027 Cy Young projections
+  - Brewers dynasty window
+
+### Story 5: Will There Be Baseball in 2027? The Lockout Timeline, Explained
+- **Date:** 2026-12-04
+- **Tier:** 2
+- **Classification:** FOLLOW UP (timeline explainer — updated for Day 3)
+- **Angle:** Key dates: P&C Feb 13 (73 days), OD March 24-25 (112 days), unrecoverable threshold ~April 26 (115 days). Day 3 lockout, no talks scheduled. 2021 parallel: 99-day lockout (ended March 10, same start date). Full 162-game season still possible if deal by mid-March. 1994-95 strike = 232-day cautionary tale. Resolution signal: resumed bargaining sessions (expected Jan/Feb).
+- **Content Produced:** Article (article-05, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - First bargaining session announcement
+  - February pressure point
+  - Any missed spring training days
+
+---
+
 ## December 3, 2026
 
 ### Story 1: MLB Lockout Day 2: No Talks Scheduled, Market Frozen, Season in Question

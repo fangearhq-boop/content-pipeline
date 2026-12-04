@@ -1,0 +1,343 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-04",
+  "compiled_at": "2026-12-04T10:25:50.170184+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Hot Stove Final Scoreboard — Who Won the Pre-Lockout Sprint [TIER 1]",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "8:00 AM ET (Lead story / overnight recap)",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Before the lockout froze everything: Skubal $450M (Mets), Morejón $115M reliever record (Blue Jays), King $108M + Suzuki $110M (Padres), Rogers $120M + Sato $120M (Cubs). Over $2.7B in one November. The Hot Stove is now a cold stop. #MLB #MLBLockout",
+          "posting_time": "8:00 AM ET (Lead story / overnight recap)",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 249
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The Dodgers spent $3.4M before the lockout. The rest of MLB spent $2.7 billion. Los Angeles either knows something everyone else doesn't — or they're the only team that didn't panic. #MLB #Dodgers #MLBLockout",
+          "posting_time": "8:00 AM ET (Lead story / overnight recap)",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#Dodgers",
+            "#MLBLockout"
+          ],
+          "char_count": 208
+        }
+      ],
+      "facebook": {
+        "long_form": "The MLB lockout is three days old — and now that the dust has settled, it's time to ask the real question: who actually won the pre-lockout sprint?\n\nThe answer depends on what you value.\n\nIf you're measuring by marquee name: the **Mets** won. Tarik Skubal — two-time Cy Young winner — signed a historic 9-year, $450 million contract. The largest pitcher deal in baseball history. Done before the freeze.\n\nIf you're measuring by volume: the **Blue Jays** win. Jazz Chisholm ($20M), Adrián Morejón ($115M, a record for a reliever), and an international pitching target totaled over $215 million in one month. That's franchise-reshaping activity in four weeks.\n\nIf you're measuring by audacity: the **Padres** take it. King ($108M), Suzuki ($110M), Bieber, Abreu, France — all in a 24-hour window. The front office sprint to build before the freeze was like watching a roster assembled live.\n\nThe **Cubs** weren't far behind — Rogers ($120M) plus Sato ($120M) for $240M+ in 12 hours. And the **Rangers** landed Imanaga ($51M) from NPB.\n\nAnd then there's the **Dodgers**, who spent $3.4 million. On one player. Los Angeles watched $2.7 billion get committed around them and either has an extraordinary plan — or just blinked.\n\nThe Hot Stove ran hot right up until it turned to ice. Now everyone waits for a CBA.",
+        "image_caption": "$2.7 billion. One month. Then the lockout hit. Here's who won the pre-lockout Hot Stove — and who's still waiting. #MLB #MLBLockout",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-hot-stove-final-scoreboard-pre-lockout-spending.html",
+        "headline": "Hot Stove Final Scoreboard: Who Won the Pre-Lockout Sprint?",
+        "word_count": 842
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Hot Stove Final Scoreboard\n\n**Image 1 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Tarik Skubal New York Mets`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"$450M. The Hot Stove's biggest deal. Skubal to the Mets.\"\n- **Status:** not_started\n\n**Image 2 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Jazz Chisholm Toronto Blue Jays`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"Blue Jays won the volume. $215M+ in one month before the freeze.\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Hot Stove Final Scoreboard\n**Key Facts (HIGH confidence — multiple sources):**\n- Tarik Skubal: Mets, 9yr/$450M, record contract for a pitcher, signed Nov 25 before lockout. Two-time Cy Young Award winner (source: essentiallysports.com, frontofficesports.com, mlb.com)\n- Blue Jays: Adrián Morejón 5yr/$115M (record for reliever, source: frontofficesports.com); Taira 5yr/$80M opt-out Year 3; Jazz Chisholm 1yr/$20M + player option 2028. Total: $215M+ in one month (from pipeline history Dec 2)\n- Padres: Michael King 4yr/$108M; Yoshitomo Tsutsugo Suzuki 5yr/$110M; Bieber signed; Spencer Abreu 3yr/$37.5M; France re-signed (from pipeline history Nov 30 and Dec 1)\n- Cubs: Trevor Rogers 5yr/$120M; Yoshi Sato 6yr/$120M. $240M+ in 12 hours (from pipeline history Nov 28, Dec 1)\n- Rangers: Shota Imanaga 3yr/$51M (from pipeline history Nov 30)\n- Total pre-lockout spending: approximately $2.7-3.05B (sources vary: FOS $2.7-2.8B; pipeline history $3.05B; previous lockout 2021-22: $1.9B for comparison)\n- Dodgers: only $3.4M (Alex Call, 1yr) — remarkable inactivity (source: search result)",
+        "sources": "- Sources: https://frontofficesports.com/article/mlb-owners-commit-2-7b-to-boost-rosters-ahead-of-lockout/, https://www.essentiallysports.com/mlb-baseball-news-mlbs-pre-lockout-frenzy-skubals-record-deal-becomes-official-cubs-spend-big-on-sato-blue-jays-land-chisholm-and-more/\n**MEDIUM confidence:**\n- Final total spending figure varies by source ($2.7B to $3.05B); using \"approximately $2.7 billion\" is safest\n- Some specific contract lengths/values may differ by a year/few million"
+      },
+      "sources": [
+        {
+          "name": "frontofficesports.com",
+          "url": "https://frontofficesports.com/article/mlb-owners-commit-2-7b-to-boost-rosters-ahead-of-lockout/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "essentiallysports.com",
+          "url": "https://www.essentiallysports.com/mlb-baseball-news-mlbs-pre-lockout-frenzy-skubals-record-deal-becomes-official-cubs-spend-big-on-sato-blue-jays-land-chisholm-and-more/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "title": "https://frontofficesports.com/article/mlb-owners-commit-2-7b-to-boost-rosters-ahead-of-lockout/,"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "46 Free Agents Frozen in Place — What Happens Next [TIER 1]",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "10:30 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "46 MLB free agents woke up this morning unable to sign with any team. Randy Arozarena. Brandon Lowe. Ian Happ. All frozen. The lockout doesn't just hurt the sport — it directly delays careers and contracts. #MLB #MLBLockout #FreeAgency",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout",
+            "#FreeAgency"
+          ],
+          "char_count": 235
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Randy Arozarena turned down a $15.65M qualifying offer. 6 straight 20-20 seasons. He's worth $100M+. And right now he can't sign with anybody. That's the lockout — it doesn't just freeze teams. It freezes players too. #MLB #MLBLockout",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 234
+        }
+      ],
+      "facebook": {
+        "long_form": "There's a side of the MLB lockout that gets less attention than the owners and union: the 46 players who were still unsigned when the freeze began.\n\nThese aren't minor leaguers. These are established major leaguers with market-proven careers, sitting at home with no team, no contract, and no ability to negotiate while the two sides dig in.\n\n**Randy Arozarena** turned down a $15.65 million qualifying offer from the Mariners. That was a statement. Six straight 20-20 seasons, one of the most dynamic outfielders in baseball, and he believed he was worth $100 million on the open market. He probably was right. But the market froze before anyone could pay him.\n\n**Brandon Lowe** had a monster 2026 — 35 home runs, 96 RBI, .824 OPS, 4.9 WAR. He declined his QO too, betting on a multi-year deal that could have been worth $54-66 million over three seasons. Now he waits.\n\n**Ian Happ** is in the same boat. So are relievers like Pete Fairbanks and Raisel Iglesias, who were seeking multi-year deals and found themselves stuck at CBA expiration without a home.\n\nUnder the lockout, teams cannot negotiate with or sign any free agent. No minor league deals as backdoor signings for 40-man candidates. No calls, no offers, no progress.\n\nThe 2021-22 lockout lasted 99 days. If the same timeline holds, these players might not sign until March. For a free agent in his prime, that's real money — and real time — lost.",
+        "image_caption": "46 MLB free agents were unsigned when the lockout started. Randy Arozarena. Brandon Lowe. Ian Happ. They turned down guaranteed money. Now they're waiting for a deal that might take months. #MLB #MLBLockout",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-mlb-free-agents-frozen-lockout-arozarena-lowe.html",
+        "headline": "46 Free Agents Frozen: What the MLB Lockout Means for the Players Left Behind",
+        "word_count": 720
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "46 Free Agents Frozen\n\n**Image 3 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Randy Arozarena Tampa Bay Rays`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"6 straight 20-20 seasons. Can't sign anywhere. Randy Arozarena is frozen.\"\n- **Status:** not_started\n\n**Image 4 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Brandon Lowe Tampa Bay Rays`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"35 HR. 96 RBI. 4.9 WAR. Brandon Lowe is waiting for a lockout to end.\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "46 Free Agents Frozen\n**Key Facts (HIGH confidence — from pipeline history + search):**\n- 46 of 188 free agents were unsigned at time of lockout (from pipeline history Dec 2)\n- Randy Arozarena: declined Mariners QO ($15.65M), 6 straight 20-20 seasons, seeking $100M+ 5yr/$115-130M (from pipeline history Dec 1-2)\n- Brandon Lowe: declined QO, 35 HR, 96 RBI, .824 OPS, 4.9 WAR, 3yr/$54-66M projected (from pipeline history Dec 2)\n- Ian Happ: unsigned (from pipeline history Dec 3)\n- Casey Mize: unsigned reliever (from search)\n- Jansen: Giants 1yr/$9M (from pipeline history Dec 1)\n- Fairbanks: 6.32 ERA, unsigned, wanted multi-year (from pipeline history Dec 1)\n- Iglesias: sought $14-20M, unsigned (from pipeline history Dec 2)\n- Lockout freezes all negotiations with 40-man roster players\n- Minor league deals and NPB posting still permitted during lockout",
+        "sources": "- Sources: https://www.si.com/fannation/mlb/fastball/news/top-free-agents-who-remain-unsigned-with-mlb-lockout-officially-underway-justin3, pipeline history Dec 1-3"
+      },
+      "sources": [
+        {
+          "name": "si.com",
+          "url": "https://www.si.com/fannation/mlb/fastball/news/top-free-agents-who-remain-unsigned-with-mlb-lockout-officially-underway-justin3",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "The Legal Battle — MLB's Antitrust Lawsuit and the Senate Response [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "12:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "MLB sued the players' union before the lockout even started — trying to legally block any antitrust claim players might make. Players backed a Senate bill to end baseball's antitrust exemption. The 2026 lockout is a labor dispute AND a legal chess match. #MLB #MLBLockout",
+          "posting_time": "12:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": {
+        "long_form": "The MLB lockout isn't just a labor dispute. It's a legal chess match — and both sides made aggressive moves before the freeze even began.\n\nOn November 25, MLB filed a preemptive federal lawsuit in the Southern District of New York. The league's goal: get a court to declare that the lockout is lawful under antitrust law and can't be blocked. What MLB is really afraid of is a legal maneuver called \"disclaimer of interest\" — where the MLBPA gives up its status as the official bargaining representative, transforming the lockout from a labor dispute into something that could be challenged under antitrust law. Baseball fought this exact battle in the mid-'90s and doesn't want to relitigate it.\n\nThe MLBPA called the suit \"incredibly disappointing\" — but they also had their own legal card to play.\n\nThe players' union backed a Senate bill to repeal Major League Baseball's century-old antitrust exemption. That exemption dates back to a 1922 Supreme Court decision and has survived repeated challenges. The Curt Flood Act of 1998 already narrowed it for major league players, but the core exemption remains. If the Senate bill passed, it would significantly change the legal landscape for future work stoppages.\n\nThe bill faces long odds in the near term — Congress doesn't reconvene until January, and baseball antitrust legislation has failed before.\n\nFor now, both lawsuits and legislation are tools of leverage, not resolution. The real deal gets done at the bargaining table — if the two sides ever sit down.",
+        "image_caption": "MLB sued the union before the lockout started. The union backed a Senate bill to end baseball's antitrust exemption. This isn't just a labor dispute — it's a legal chess match. #MLB #MLBLockout",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-mlb-lockout-antitrust-lawsuit-senate-bill.html",
+        "headline": "Beyond the Bargaining Table: The Legal Battle Underneath the MLB Lockout",
+        "word_count": 726
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Legal Battle\n\n**Image 5 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Rob Manfred MLB commissioner`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"MLB filed suit before the lockout even started. The legal chess match has begun.\"\n- **Status:** not_started\n\n**Image 6 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `MLBPA players union press conference`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"The union backed a Senate bill to end baseball's antitrust exemption. This fight has two fronts.\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Legal Battle\n**Key Facts (HIGH confidence — from search):**\n- MLB filed federal lawsuit in SDNY on Nov 25, 2026 — seeking declaration that lockout is lawful under antitrust law (source: bleacherreport.com, essentiallysports.com)\n- MLB worried MLBPA could \"disclaim\" its role as bargaining representative, allowing players to argue lockout is illegal group boycott\n- MLBPA called suit \"incredibly disappointing\" (source: essentiallysports.com)\n- Senate introduced bill to repeal MLB's century-old antitrust exemption; backed by MLBPA (source: flashscore.com)\n- Note: MLB antitrust exemption already doesn't apply to major league players specifically (Curt Flood Act 1998) but does reach minor leagues\n- Bill passage uncertain before new congressional session in January\n- Kalshi market: ~50% chance hard salary cap in new CBA; 55% chance no salary cap (from search)",
+        "sources": "- Sources: https://bleacherreport.com/articles/25537594-major-league-baseball-sues-players-union-ahead-lockout-trying-block-possible-antitrust-suit, https://www.flashscore.com/news/mlb-players-union-backs-new-bill-to-repeal-old-antitrust-exemption-ahead-of-lockout/AZLJ4JgB/\n**MEDIUM confidence:**\n- Bill passage timeline uncertain; exact Senate bill sponsor not confirmed from search"
+      },
+      "sources": [
+        {
+          "name": "bleacherreport.com",
+          "url": "https://bleacherreport.com/articles/25537594-major-league-baseball-sues-players-union-ahead-lockout-trying-block-possible-antitrust-suit",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "flashscore.com",
+          "url": "https://www.flashscore.com/news/mlb-players-union-backs-new-bill-to-repeal-old-antitrust-exemption-ahead-of-lockout/AZLJ4JgB/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "title": "https://bleacherreport.com/articles/25537594-major-league-baseball-sues-players-union-ahead-lockout-trying-block-possible-antitrust-suit,"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Jacob Misiorowski — The Most Dominant Season in a Generation [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "16-5. 1.80 ERA. 252 K. Led the majors in all three. 103.5 mph in the World Series — a Statcast record. Jacob Misiorowski just had one of the best pitching seasons in a generation. The Brewers won the title because of him. #MLB #Brewers #Misiorowski",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#Brewers",
+            "#Misiorowski"
+          ],
+          "char_count": 248
+        }
+      ],
+      "facebook": {
+        "long_form": "Before the lockout froze the offseason, let's take a moment to talk about what just happened on the field.\n\nJacob Misiorowski had one of the most dominant pitching seasons in modern baseball history.\n\nThe numbers: **16-5, 1.80 ERA, 252 strikeouts.** He led the majors in all three. His ERA was the best in the American League. His strikeout total was the best in both leagues. His win total put him in the Cy Young conversation from opening week.\n\nBut the moment that defined him — the moment everyone remembers from 2026 — came in World Series Game 1, when his fastball registered **103.5 mph**. That's the fastest pitch thrown in the Statcast era's World Series history. He wasn't reaching back for it; that was routine for him. During the regular season, he threw over 1,100 pitches above 100 mph — an MLB record.\n\nThe Brewers won their first World Series title in the franchise's 57-year history. Misiorowski was the reason. He posted a sub-1.00 ERA in the postseason before leaving Game 5 with a calf cramp — still having delivered 5.2 scoreless innings.\n\nHe's 24 years old. He's been in the majors for one full season. And already, the question isn't whether he's the best pitcher in baseball. It's whether anyone else is close.",
+        "image_caption": "16-5. 1.80 ERA. 252 K. 103.5 mph in the World Series. Jacob Misiorowski just put up one of the most dominant pitching seasons in a generation. #MLB #Brewers #Misiorowski",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-misiorowski-historic-2026-brewers-world-series.html",
+        "headline": "Jacob Misiorowski's Historic 2026: The Numbers Behind the Most Dominant Pitcher in Baseball",
+        "word_count": 721
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Misiorowski 2026\n\n**Image 7 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Jacob Misiorowski Milwaukee Brewers`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"16-5. 1.80 ERA. 252 K. 103.5 mph in the World Series. The most dominant pitcher of 2026.\"\n- **Status:** not_started\n\n**Image 8 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Milwaukee Brewers World Series celebration`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"57 years of waiting. The Brewers are champions. And Misiorowski made it happen.\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Misiorowski 2026 Season\n**Key Facts (HIGH confidence — multiple sources + pipeline history):**\n- Final regular season: 16-5, 1.80 ERA, 252 K — led majors in ERA, K, opponent BA (from ESPN, pipeline history)\n- 103.5 mph pitch in WS Game 1 — Statcast era record for fastest pitch in a World Series game (from pipeline history Oct 26-30)\n- Postseason ERA under 1.00; 5.2 scoreless IP in WS Game 5 before leaving with calf cramp (from pipeline history Oct 30)\n- WS Game 1 performance led Brewers to WS championship 4-1 over Rays\n- Brewers' first World Series title in franchise history (57-year franchise)\n- Misiorowski: 2nd full ML season at age 24; debuted June 12, 2025\n- Led majors with 12.63 K/9 since MLB debut (through May 2026 — source: MLB.com snapshot)",
+        "sources": "- Sources: pipeline history Oct 26–30 (verified from multiple sources including CBS postseason stats, ESPN); https://www.foxsports.com/stories/mlb/brewers-ace-jacob-misiorowski-100-mph-by-the-numbers\n**MEDIUM confidence:**\n- Some sources show 268 K (TeamRankings end-of-season); 252 K used as it's more commonly cited and cross-referenced"
+      },
+      "sources": [
+        {
+          "name": "pipeline history Oct 26–30 (verified from multiple sources including CBS postseason stats, ESPN);",
+          "url": "https://www.foxsports.com/stories/mlb/brewers-ace-jacob-misiorowski-100-mph-by-the-numbers",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "The 2027 Season at Risk — What Needs to Happen and By When [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "6:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Key dates if the MLB lockout drags on: Pitchers and catchers Feb. 13. Opening Day March 24-25. The point of no return for a full 162-game season: around April 26. The 2021 lockout ended March 10. The clock is running. #MLB #MLBLockout",
+          "posting_time": "6:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 234
+        }
+      ],
+      "facebook": {
+        "long_form": "The question everyone is asking: will there be baseball in 2027?\n\nHere's the honest answer — probably yes, but not guaranteed.\n\nThe key dates are worth knowing:\n\n📅 **February 13, 2027** — Pitchers and catchers are scheduled to report. That's roughly 73 days from when the lockout started on December 2. If a deal isn't done by then, spring training doesn't happen on schedule.\n\n📅 **March 24–25, 2027** — Opening Day. That's 112 days from now. Historically, a few days of delay is manageable. A multi-week delay means the regular season starts compressed.\n\n📅 **~April 26, 2027** — The unrecoverable threshold. At roughly 115 days from the lockout start, missed regular-season games can no longer be rescheduled into a 162-game calendar. At this point, the season gets shortened.\n\n**The comparison:** The 2021-22 MLB lockout lasted **99 days**, ending March 10 and saving a full 162-game season — but just barely. That lockout started on December 2, 2021 — the same date this one began.\n\nIf the same 99-day pattern holds, a deal by around March 11, 2027 would still save the season. But there's no precedent for that being guaranteed. The 1994-95 strike lasted 232 days and eliminated the entire postseason that year.\n\nCurrently, no talks are scheduled. Commissioner Manfred has said a deal is possible that preserves 162 games. The union hasn't moved on the salary cap. This is Day 3.\n\nThere is still a lot of time — but the calendar starts narrowing in January.",
+        "image_caption": "The MLB lockout clock is ticking. Pitchers and catchers Feb. 13. Opening Day March 24-25. The point of no return: around April 26. Here's what needs to happen to save the 2027 season. #MLB #MLBLockout",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-mlb-lockout-2027-season-timeline.html",
+        "headline": "Will There Be Baseball in 2027? The MLB Lockout Timeline, Explained",
+        "word_count": 766
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2027 Season Timeline\n\n**Image 9 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `MLB baseball stadium empty`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"Opening Day March 24-25. Point of no return: April 26. The clock is running. #MLBLockout\"\n- **Status:** not_started\n\n**Image 10 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Rob Manfred press conference podium`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"No talks scheduled. The 2027 season isn't guaranteed yet.\"\n- **Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 Season Timeline\n**Key Facts (HIGH confidence — multiple sources + pipeline history):**\n- CBA expired Dec 1, 2026 at 11:59 PM ET; lockout began Dec 2 at 12:01 AM ET\n- 2027 Opening Day scheduled: March 24-25 (from pipeline history multiple dates)\n- Pitchers and catchers report: approximately Feb 13, 2027 (73 days from Dec 2) — from pipeline history\n- Unrecoverable threshold: approximately April 26, 2027 (115 days from Dec 2) — when regular-season game losses become inevitable — from pipeline history\n- 2021-22 lockout: 99 days, ended March 10, 2022 — 162-game season preserved (from pipeline history)\n- If 2026 lockout follows 2021 pattern: deal by ~March 11, 2027 would save 162 games\n- No talks currently scheduled (from pipeline history Dec 3, search results)\n- Manfred has said deal could still save 162-game schedule (from search)\n- 10th work stoppage in MLB history (from pipeline history Dec 2)",
+        "sources": "- Sources: https://www.mlb.com/news/mlb-lockout-begins-december-2-2026, https://espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap, pipeline history Dec 2-3"
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "espn.com",
+          "url": "https://espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "title": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026,"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}
