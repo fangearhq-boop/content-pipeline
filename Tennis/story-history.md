@@ -3,6 +3,17 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 5, 2026
+
+| 2026-12-05 | 2027 AO wildcards — Tennis Australia confirms first six main-draw wildcards (Nov. 29): Emerson Jones (18, AUS) + Dane Sweeny (AUS) win domestic Pro Tour points race; Basavareddy (USA) + Shimabukuro (JPN) win Asia-Pacific Play-off; Brantmeier (USA) first AO main draw; Shi Han (CHN). Sources: ausopen.com official, tennis365, tennisuptodate | T2 | X, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-05 | 2027 ATP coaching carousel — Shelton adds Ferrero (Nov. 2, alongside father Bryan); Ruud hires Ferrer (Nov. 7, first coach outside father Christian); FAA teams with Ljubičić. Sources: ny1.com (Shelton), tennisuptodate, tennis365 | T2 | X, FB, Article | Elena Voss; FOLLOW-UP (Dec 3 Sinner/Norman → broader carousel roundup) |
+| 2026-12-05 | ATP Coach of Year nominees controversy — 3 of 6 nominees are father-son pairs (Cobolli Sr./Flavio, Bryan Shelton/Ben, Zverev Sr./Alexander); coach behind Jodar's historic 155-spot jump to No. 10 not nominated; coaches vote; ceremony Dec. 14. Sources: atptour.com official, tennisuptodate, profootballnetwork | T2 | X, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-05 | Next Gen ATP Finals 4 days out — Dec. 9-13 PalaCalafiore Reggio Calabria; format explainer (no-ad scoring, shot clock, service let played); seedings: Landaluce No. 1 (ESP), Blanch (USA), Kouamé (FRA — youngest qualifier ever), Sakamoto (JPN), Cina, Kumstat, Schwärzler, Basile (wildcard); Tien ineligible; final Dec. 13. Sources: ATP Tour official, Wikipedia | T2 | X, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 1 field, Dec 4 preview → format/seedings explainer) |
+| 2026-12-05 | Pegula/Andreeva hot-mic arc — WTA Finals practice (Nov. ~5) Pegula caught calling Andreeva "a diva" + questioning Martinez coaching (also called her "wonderful" and "smart"); WTA chair Camillo apologised, footage removed; Pegula contacted Andreeva; Andreeva posted joint photo "DIVAS"; Pegula replied "Divas in Chanel." Sources: Al Jazeera, gulfnews, tennisuptodate, tennismajors | T2 | X, FB, Article | Elena Voss; NEW STORY |
+
+---
+
+
 ## December 4, 2026
 
 | 2026-12-04 | WTA 2026 Player Awards nominees — Player of Year shortlist: Rybakina, Andreeva, Sabalenka, Svitolina, Noskova; Rybakina favourite (AO + US Open, year-end No. 1); Andreeva (Roland Garros + WTA Finals, 55 wins, age 19) has strong case; Eala Most Improved (No. 15, up from 50); Bejlek Newcomer; Zheng + Andreescu Comeback; Siniaková doubles No. 1 record 6th time; winners Dec. 14. Sources: WTA official, tennis365, tennisuptodate | T1 | X, FB, Article | Elena Voss; NEW STORY |
