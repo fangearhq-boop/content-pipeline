@@ -1,0 +1,264 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-05",
+  "compiled_at": "2026-12-05T10:15:18.495902+00:00",
+  "niche": {
+    "brand_name": "I Love Softball",
+    "brand_short": "ILS",
+    "content_prefix": "softball-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Softball America's Way-Too-Early 2027 Top 25 — Texas Tops the List [TIER 1]",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "9:00 AM ET (Lead story / breaking news)",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Texas is No. 1 in Softball America's way-too-early 2027 top 25. Back-to-back WCWS champions. Alabama No. 2. Texas Tech No. 3. Florida No. 4. Oklahoma No. 5. Official preseason poll drops Jan. 19. The race is on. #Softball",
+          "posting_time": "9:00 AM ET (Lead story / breaking news)",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 221
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Softball America's way-too-early 2027 rankings are out. Oklahoma lands at No. 5 — below three SEC schools. FSU checks in at No. 10. The debate over who's really No. 1 starts now. Official poll: Jan. 19. #Softball #OUSoftball",
+          "posting_time": "9:00 AM ET (Lead story / breaking news)",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball",
+            "#OUSoftball"
+          ],
+          "char_count": 224
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "9:00 AM ET (Lead story / breaking news)"
+      },
+      "article": {
+        "filename": "article-01-softball-america-way-too-early-2027-rankings.html",
+        "headline": "Softball America's Way-Too-Early 2027 Top 25: Texas Claims No. 1 After Back-to-Back Titles",
+        "word_count": 701
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Softball America Way-Too-Early 2027 Rankings\n\n#### Image 1 — Social (1080x1350)\n- **Purpose:** X/Twitter + Facebook\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Bold ranking graphic on a dark navy background. Centered headline text: \"WAY TOO EARLY 2027 TOP 5.\" Below the headline, five stacked rows with number and team name: \"1 TEXAS,\" \"2 ALABAMA,\" \"3 TEXAS TECH,\" \"4 FLORIDA,\" \"5 OKLAHOMA.\" Each row has a subtle horizontal divider. Bottom text: \"Softball America Rankings.\" Clean, sports-broadcast-style design. White and gold text, modern sans-serif font.\n\n#### Image 2 — Article Hero (1200x630)\n- **Purpose:** Featured image for article\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Wide banner graphic showing a softball stadium at night, lights blazing, crowd in the stands. Text overlay at top: \"SOFTBALL AMERICA 2027 TOP 25.\" Bottom left: \"TEXAS No. 1\" in bold white type. Modern sports editorial layout. Cinematic stadium atmosphere, warm light glow.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Softball America Way-Too-Early 2027 Top 25\n**Sources found:**\n- SI.com/OnSI Softball: \"Softball America Announces Preseason Top 25 Rankings\" (way-too-early edition post-signing day)\n- Yahoo Sports: \"Where FSU softball ranks in Softball America's way-too-early top 25?\"\n- USA Softball page: Official 2027 Top 25 Preseason Poll to be released January 19, 2027\n**Key Facts (HIGH confidence — multiple sources):**\n- Texas at No. 1 — back-to-back WCWS champion (2025, 2026) — beat Texas Tech 4-1 both finals\n- Alabama at No. 2\n- Texas Tech at No. 3 — added Jaysoni Beachum (3B, from FSU via portal)\n- Florida at No. 4\n- Oklahoma at No. 5\n- FSU at No. 10\n- Returners for Texas: Teagan Kavan (Sr), Katie Stewart (Sr), Kayden Henry (OF, back), Isa Torres (SS, top portal add from FSU)\n- Official USA Softball/ESPN preseason poll: January 19, 2027\n- Texas is fifth program in history to win back-to-back WCWS titles\n**Confidence:** HIGH (multiple independent sources confirm rankings and Texas back-to-back titles)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Saylor Davis — Day 5, Visits Close Sunday [TIER 1]",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Day 5 in the portal. Saylor Davis is still uncommitted. Official visits close Sunday before the Dec. 8 dead period. Arizona remains the frontrunner. Ole Miss, Auburn, Texas A&M still competing. The clock is ticking. #Softball",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 225
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Saylor Davis — LHP, 3 years of eligibility, most-wanted arm in the December portal. Arizona wants her badly. So do three other programs. She holds all the leverage. Decision expected by Sunday. #Softball #ArizonaSoftball",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball",
+            "#ArizonaSoftball"
+          ],
+          "char_count": 220
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-saylor-davis-day-5-visits-close-sunday.html",
+        "headline": "Saylor Davis Portal Day 5: Official Visits Close Sunday, Decision Expected Before Dead Period",
+        "word_count": 626
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Saylor Davis Day 5\n\n#### Image 3 — Social (1080x1350)\n- **Purpose:** X/Twitter + Facebook\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Countdown-style graphic on deep red background. Top text: \"DAY 5\" in large white numbers. Center headline: \"SAYLOR DAVIS\" in bold yellow. Below: \"STILL UNCOMMITTED\" in white. Bottom: \"OFFICIAL VISITS CLOSE SUNDAY\" in smaller white text. A subtle clock or timer icon in the corner. High-urgency sports announcement style. Clean, bold typography.\n\n#### Image 4 — Article Hero (1200x630)\n- **Purpose:** Featured image for article\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Wide banner graphic showing a softball pitcher in mid-windup motion, blurred background of stadium lights. Left overlay: \"SAYLOR DAVIS\" in large bold white text. Below: \"DAY 5 | PORTAL DECISION PENDING.\" Dark navy background with orange accent stripe. Sports editorial style.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Saylor Davis Portal Day 5\n**Sources found:**\n- SI.com/OnSI Softball: \"Oklahoma State Softball Pitcher Enters Transfer Portal\"\n- Pipeline-status history (Dec 1–4 coverage, internally verified)\n- NCAA calendar sources: Dead period Dec 8–12 (confirmed multiple sources: NCSA, ReadTheField, NextCommit)\n**Key Facts (HIGH confidence):**\n- Saylor Davis: OSU pitcher, LHP, 3 years of eligibility remaining\n- Entered portal December 1 (Day 1 of December window)\n- As of Day 4 (Dec 4): no commitment announced\n- Arizona frontrunner; competing programs: Ole Miss, Auburn, Texas A&M\n- Official campus visits must conclude by Dec 7 (Sunday) before dead period\n- NCAA dead period: December 8–12 (confirmed by NCSA 2026-27 calendar, ReadTheField)\n- Portal window closes December 15 — but in-person contact stops Dec 8\n- Did not appear in games during 2024 freshman season at OSU\n**Confidence:** HIGH for portal entry/dates/dead period. MEDIUM for \"Arizona frontrunner\" (from prior reporting, no Dec 5 confirmation)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "December Portal at Midpoint — Who's Winning the Winter Recruiting Sprint? [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Day 5 of 15 in the December portal window. Quick report card: Tennessee A. OU A-. LSU A-. Texas Tech A. Arizona B+ (Davis chase ongoing). Dead period in 3 days changes everything. #Softball",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 189
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-december-portal-midpoint-report-card.html",
+        "headline": "December Portal Midpoint: Who's Winning the Winter Recruiting Sprint?",
+        "word_count": 753
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "December Portal Midpoint\n\n#### Image 5 — Social (1080x1350)\n- **Purpose:** X/Twitter + Facebook\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Report card graphic on dark green background. Header: \"DECEMBER PORTAL MIDPOINT.\" Five rows with program name and grade: \"TENNESSEE  A,\" \"OKLAHOMA  A-,\" \"LSU  A-,\" \"TEXAS TECH  A,\" \"ARIZONA  B+.\" Each grade in bold gold or colored text. Clean sports-report-card design with horizontal dividers. Modern sans-serif font, white and gold palette.\n\n#### Image 6 — Article Hero (1200x630)\n- **Purpose:** Featured image for article\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Wide banner showing a softball player celebrating with a helmet on, stadium background blurred. Text overlay: \"DECEMBER PORTAL REPORT CARD.\" Subtitle: \"DAY 5 OF 15.\" Dark navy background, gold accent. Sports editorial style.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "December Portal Midpoint Report Card\n**Sources found:**\n- Pipeline-status history (previous pipeline runs)\n- on3.com: 2026-27 Softball Transfer Portal (147 players tracked: 142 committed, 4 still uncommitted, 1 withdrawn)\n- Previous pipeline key facts: OU has Berzon + Guachino; LSU added Pickens twins + Winchell; Arizona added Harrison + Conley in June\n**Key Facts (HIGH confidence):**\n- December portal window: Dec 1–15, 2026\n- Portal tracker: 147 players total; 142 committed, 4 still uncommitted, 1 withdrawn\n- OU: Has Berzon (2x NFCA All-American, from LSU June portal), Guachino (from Ole Miss, 16-11, 3.43 ERA, 3yr eligible), still active in portal\n- Arizona: Added Ryley Harrison (South Alabama, 2.41 ERA, 204K) and Madison Conley (North Texas) in June; still needs top-tier ace; pursuing Davis\n- LSU: 9 departures in June; added Pickens twins + Michey Winchell (Notre Dame, OF); No. 1 SA class\n- Tennessee: Mardjetko (16-3, 1.26 ERA, 171K Sr) + 9 starters returning; added Karley Shelton (South Carolina); largely not dependent on portal\n- Texas Tech No. 1 in way-too-early rankings (No. 3) with Beachum add\n**Confidence:** HIGH for most facts from established pipeline history. MEDIUM for Dec 5-specific portal tracker status.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "The 72-Hour Window — Last Campus Visits Before the Dead Period [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "72 hours left for campus visits before the NCAA dead period (Dec. 8–12) shuts in-person recruiting down. Arizona still needs Davis on campus. The portal stays open until Dec. 15. But the visit? That closes Sunday. #Softball",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 223
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-72-hour-window-last-campus-visits-dead-period.html",
+        "headline": "72-Hour Window: Programs Making Last Campus Visits Before the NCAA Dead Period",
+        "word_count": 629
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "72-Hour Window\n\n#### Image 7 — Social (1080x1350)\n- **Purpose:** X/Twitter + Facebook\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Bold countdown graphic on dark charcoal background. Giant \"72\" in white at center, below it \"HOURS REMAINING\" in red. Top text: \"LAST CAMPUS VISITS.\" Bottom: \"DEAD PERIOD STARTS DEC. 8\" in bold white. Minimal design, high contrast, timer/urgency aesthetic.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "72-Hour Window Before Dead Period\n**Sources found:**\n- NCAA 2026-27 recruiting calendar: dead period Dec 8–12 (NCSA, ReadTheField, NextCommit, OrielAdmissions all confirm)\n- Some sources say Dec 9–12; dominant sourcing says Dec 8–12\n- Pipeline-status Dec 4: \"Dead Period Is Four Days Away\" covered in brief\n- Today (Dec 5): 3 days until Dec 8 = 72 hours from morning post\n**Key Facts (HIGH confidence):**\n- NCAA dead period: December 8–12, 2026 (in-person contact restricted)\n- Portal window: December 1–15, 2026 (stays open during/after dead period)\n- After dead period (Dec 13–15): contact resumes, portal closes Dec 15\n- Programs with most urgency for in-person visits: Arizona (needs Davis visit), OU (any additional pitching), LSU (depth)\n- After Dec 8: no campus visits, no on-site meetings\n**Confidence:** HIGH for dead period dates (multiple calendar sources). Note: some sources list Dec 9–12; using Dec 8–12 per NCSA/ReadTheField.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "LSU's Portal Additions Are Already Changing the 2027 Ceiling [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "8:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "9 players out. Most in LSU history. Beth Torina's response: No. 1 Softball America class + Pickens twins + Notre Dame's Michey Winchell + AD backing through 2028. The rebuild is real. The ceiling is rising. #LSUSoftball #Softball",
+          "posting_time": "8:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#LSUSoftball",
+            "#Softball"
+          ],
+          "char_count": 229
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-lsu-softball-rebuild-torina-2027-ceiling.html",
+        "headline": "LSU Softball's December Additions Are Already Changing the 2027 Ceiling",
+        "word_count": 631
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "LSU Rebuild\n\n#### Image 8 — Social (1080x1350)\n- **Purpose:** X/Twitter + Facebook\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Bold graphic on purple and gold background (LSU colors). Top text: \"9 OUT. 2027 IN.\" Center headline: \"LSU'S REBUILD IS REAL\" in large gold lettering. Below: \"No. 1 Softball America Class\" in white. Bottom: \"Beth Torina — Backed Through 2028.\" Confident, forward-looking design. Clean typography, gold accent lines.\n\n#### Image 9 — Article Hero (1200x630)\n- **Purpose:** Featured image for article\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Wide banner with LSU-inspired purple and gold gradient. Text overlay: \"LSU SOFTBALL 2027 REBUILD.\" Left side: bold headline \"FROM 9 DEPARTURES TO NO. 1 CLASS.\" Right side: subtle silhouette of a softball field. Modern sports editorial style."
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "LSU Portal Additions and 2027 Ceiling\n**Sources found:**\n- LSU Reveille: \"LSU softball has had 8 players enter the transfer portal\"\n- Pipeline-status history: LSU departures = 9 (most in program history), including Heavener (2.81 ERA, 128K → Texas Tech)\n- Pipeline-status (Dec 3): \"LSU adds Pickens twins+Winchell Notre Dame/9 departures most in history/Heavener Texas Tech/No.1 SA class/Torina backed 2028\"\n- Pipeline-status (Nov 15): \"LSU No.1 class Softball America first in program history Nov11/six signees Gonglik five-star+Bryant No.22+Cooper No.29+Seifert No.32+Gaudio+Wimmer\"\n- Beth Torina backed by AD Verge Ausberry through 2028\n**Key Facts (HIGH confidence — from established pipeline history and search):**\n- LSU had 9 portal departures after 2026 season — most in program history\n- Key departure: Jayden Heavener (2.81 ERA, 128K) → Texas Tech\n- Incoming class: No. 1 Softball America — first time in program history\n- Signed: Sydney Gonglik (five-star utility No. 1 SA), Macie Bryant (No. 22), Jewel Cooper (No. 29), Bryli Seifert (No. 32)\n- Portal adds: Mackenzie + Madison Pickens (twins), Notre Dame OF Michey Winchell (Sr)\n- Beth Torina backed by AD Ausberry through 2028\n- LSU 2026 record: 40-19; missed WCWS\n**Confidence:** HIGH for class rankings and signees, Torina backing. HIGH for Pickens twins, Winchell. MEDIUM for December portal additions beyond what's already confirmed.",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

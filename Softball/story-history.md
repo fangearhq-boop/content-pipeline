@@ -3,6 +3,61 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2026-12-05
+
+### Story 1: Softball America's Way-Too-Early 2027 Rankings — Texas Claims No. 1
+- **Date:** 2026-12-05
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Softball America's way-too-early 2027 top 25 drops post-signing day. Texas at No. 1 (back-to-back WCWS champion). Alabama No. 2. Texas Tech No. 3 (added Beachum). Florida No. 4. Oklahoma No. 5. FSU No. 10. Official USA Softball/ESPN preseason poll drops January 19, 2027.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - January 19 official preseason poll
+  - December portal moves that shift rankings
+  - Texas three-peat storyline
+
+### Story 2: Saylor Davis — Day 5, Visits Close Sunday
+- **Date:** 2026-12-05
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–4 covered Dec 1–4)
+- **Angle:** Day 5, still uncommitted. Arizona frontrunner. Ole Miss, Auburn, Texas A&M competing. Official visits must conclude by Sunday Dec 7. Dead period Dec 8–12 freezes campus visits. Portal closes Dec 15.
+- **Content Produced:** Article (article-02, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected before Dec 8)
+  - Arizona response post-commitment
+
+### Story 3: December Portal at Midpoint — Who's Winning the Winter Sprint?
+- **Date:** 2026-12-05
+- **Tier:** 2
+- **Classification:** NEW STORY (Day 5 midpoint synthesis)
+- **Angle:** Report card on five programs. Tennessee A (didn't need portal). OU A- (Berzon + Guachino already in). LSU A- (No. 1 SA class + Pickens + Winchell). Texas Tech A (No. 3 rankings, Beachum). Arizona B+ (Davis chase ongoing).
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 15 portal close — final report card
+  - January rankings
+
+### Story 4: 72-Hour Window — Last Campus Visits Before Dead Period
+- **Date:** 2026-12-05
+- **Tier:** 2
+- **Classification:** FOLLOW UP (countdown; Dec 4 was 4 days, today is 72 hours)
+- **Angle:** 72 hours until dead period (Dec 8–12) ends in-person contact. Arizona/Davis, OU, LSU all have reasons for last visits. Portal stays open Dec 15 but visits close Sunday.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 8 dead period day 1 recap
+  - Programs that made last-minute visits
+
+### Story 5: LSU's December Additions Are Already Changing the 2027 Ceiling
+- **Date:** 2026-12-05
+- **Tier:** 2
+- **Classification:** FOLLOW UP (LSU portal departures covered extensively; December additions picture now clear)
+- **Angle:** Nine departures (most in program history). Torina responded: No. 1 SA class, Pickens twins, Winchell, AD backed through 2028. Pitching depth from December portal additions is the remaining variable.
+- **Content Produced:** Article (article-05, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - LSU December portal final adds
+  - January preseason rankings
+
+---
+
 ## Pipeline Run: 2026-11-30
 
 ### Story 1: Blackout Ends, Portal Eve — The Phone Lines Open Today
