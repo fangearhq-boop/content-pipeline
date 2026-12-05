@@ -1,0 +1,263 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-05",
+  "compiled_at": "2026-12-05T11:32:27.500623+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Hero World Challenge R2 Leaderboard — Scheffler Leads at -10",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Scheffler -10. Schauffele -9. Spaun -8.\n\nScottie leads the Hero World after two rounds of 67. Xander one back. R3 today in the Bahamas.\n\n📍 Albany | #HeroWorldChallenge",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#HeroWorldChallenge"
+          ],
+          "char_count": 167
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Matt Fitzpatrick led after R1. Shot even-par 72 in R2 and fell to -7.\n\nScheffler now three clear. Fitzpatrick needs a big Saturday to get back in it.\n\n#HeroWorldChallenge",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#HeroWorldChallenge"
+          ],
+          "char_count": 170
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-hero-world-r2-scheffler-leads-fitzpatrick-stumbles.html",
+        "headline": "Scheffler -10 Leads Hero World Challenge After R2 as Fitzpatrick Stumbles",
+        "word_count": 451
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Hero World Challenge R2\n\n**image_1a**\n- type: article_hero\n- dimensions: 1200x630\n- search_term: Scottie Scheffler\n- description: Scheffler iron shot or putting, action shot showing focus and form\n- status: not_started\n\n**image_1b**\n- type: social\n- dimensions: 1080x1350\n- search_term: Scottie Scheffler\n- description: Scheffler celebrating or fist pump moment\n- caption_overlay: SCHEFFLER -10. LEADS HERO WORLD. R3 TODAY.\n- status: not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Australian Open R3 — Niemann -13, Smylie Shoots Course Record 64",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Joaquin Niemann is -13 and in control at the Australian Open heading into Sunday.\n\nElvis Smylie shot a course-record 64 to get to -9. McIlroy is -4, nine back.\n\n📍 Kingston Heath | #AustralianOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AustralianOpen"
+          ],
+          "char_count": 195
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Elvis Smylie shot a course-record 64 at Kingston Heath on Saturday.\n\nHe's -9, tied second at the Australian Open heading into the final round Sunday.\n\n#AustralianOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AustralianOpen"
+          ],
+          "char_count": 166
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-australian-open-r3-niemann-leads-smylie-course-record.html",
+        "headline": "Niemann -13, Smylie Shoots Course-Record 64 as Australian Open Heads Into Final Round",
+        "word_count": 494
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Australian Open R3\n\n**image_2a**\n- type: article_hero\n- dimensions: 1200x630\n- search_term: Joaquin Niemann\n- description: Niemann in action, iron shot or celebration\n- status: not_started\n\n**image_2b**\n- type: social\n- dimensions: 1080x1350\n- search_term: Rory McIlroy\n- description: McIlroy in action, determined expression\n- caption_overlay: NIEMANN -13. SMYLIE 64. MCILROY 9 BACK.\n- status: not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Tiger Woods at Hero World — +8, Last Place, But \"Going in Right Direction\"",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Tiger Woods is last in the field at +8 through two rounds at the Hero World.\n\nAfter R2 he said he's \"going in the right direction.\"\n\nFirst competitive golf in 28+ months. #HeroWorldChallenge",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#HeroWorldChallenge"
+          ],
+          "char_count": 190
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Tiger Woods is +8 and in last place at the Hero World Challenge.\n\nHe also hasn't played competitive golf in 28 months. He's on the course. That's the story this week.\n\n#TigerWoods",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TigerWoods"
+          ],
+          "char_count": 179
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-tiger-woods-hero-world-last-place-going-right-direction.html",
+        "headline": "Tiger Woods Is Last at Hero World, Says He's \"Going in the Right Direction\"",
+        "word_count": 494
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Tiger Woods at Hero World\n\n**image_3a**\n- type: article_hero\n- dimensions: 1200x630\n- search_term: Tiger Woods\n- description: Tiger Woods in action, full swing or on course\n- status: not_started\n\n**image_3b**\n- type: social\n- dimensions: 1080x1350\n- search_term: Tiger Woods\n- description: Tiger looking focused, walking fairway or pre-shot\n- caption_overlay: TIGER IS BACK. +8 AND \"GOING IN THE RIGHT DIRECTION.\"\n- status: not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Jay Monahan Stepping Down as PGA Tour Commissioner at End of 2026",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Jay Monahan is stepping down as PGA Tour Commissioner at the end of 2026.\n\nBrian Rolapp — coming from the NFL — will take over. End of a defining chapter for the tour.\n\n#PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour"
+          ],
+          "char_count": 177
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-jay-monahan-stepping-down-pga-tour-rolapp-successor.html",
+        "headline": "Jay Monahan Stepping Down as PGA Tour Commissioner; Brian Rolapp to Take Over",
+        "word_count": 550
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Jay Monahan PGA Tour\n\n**image_4a**\n- type: article_hero\n- dimensions: 1200x630\n- search_term: Jay Monahan PGA Tour\n- description: Monahan at podium or press conference, official setting\n- status: not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "PGA Tour Q-School 2nd Stage Concludes — Final Stage Dec 10-13 at TPC Sawgrass",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "PGA Tour Q-School 2nd Stage is done.\n\nFinal Stage: December 10-13 at TPC Sawgrass. 2027 PGA Tour cards on the line. The last ladder on the way up.\n\n#PGATour #QSchool",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour",
+            "#QSchool"
+          ],
+          "char_count": 165
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-pga-tour-q-school-final-stage-tpc-sawgrass-2027-cards.html",
+        "headline": "PGA Tour Q-School Final Stage Set for Dec. 10-13 at TPC Sawgrass — 2027 Cards on the Line",
+        "word_count": 507
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "PGA Tour Q-School\n\n**image_5a**\n- type: article_hero\n- dimensions: 1200x630\n- search_term: TPC Sawgrass\n- description: TPC Sawgrass island green or aerial view, iconic landmark\n- status: not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

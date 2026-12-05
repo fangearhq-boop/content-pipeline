@@ -2,6 +2,45 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-12-05
+
+### STORY 1: Hero World Challenge R2 — Scheffler -10 Leads, Fitzpatrick Stumbles
+- **Tier:** 1
+- **Category:** Hero World Challenge / Scottie Scheffler / Xander Schauffele / Matt Fitzpatrick / J.J. Spaun / Albany Bahamas
+- **Key facts:** Scheffler -10 (two 67s) leads; Schauffele -9 (2nd); Spaun -8 (3rd); Fitzpatrick -7 (even-par 72 in R2, dropped from R1 lead); Tiger Woods +8 (last); R3 Saturday; $5M purse
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Australian Open R3 — Niemann -13 Leads, Smylie Course Record 64
+- **Tier:** 1
+- **Category:** Australian Open / Joaquin Niemann / Elvis Smylie / Rory McIlroy / Kingston Heath / Melbourne
+- **Key facts:** Niemann -13 leads; Smylie fired course-record 64 to -9 (tied 2nd with An and Leishman); McIlroy -4, 9 shots back; final round Sunday December 6; Kingston Heath Melbourne
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: Tiger Woods at Hero World — +8, Last Place, "Going in Right Direction"
+- **Tier:** 1
+- **Category:** Tiger Woods / Hero World Challenge / return / comeback / Albany Bahamas
+- **Key facts:** Tiger +8 (20th/last in 20-man field); 28+ month layoff (longest career); post-R2 quote: "going in the right direction"; TGR Foundation hosts event
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Jay Monahan Stepping Down as PGA Tour Commissioner
+- **Tier:** 2
+- **Category:** PGA Tour / Jay Monahan / Brian Rolapp / commissioner / leadership transition
+- **Key facts:** Monahan stepping down end of 2026 (planned departure); Brian Rolapp (NFL background) succeeding; Monahan tenure covered LIV Golf battle and framework deal negotiations
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: PGA Tour Q-School Final Stage — Dec 10-13 at TPC Sawgrass
+- **Tier:** 2
+- **Category:** PGA Tour / Q-School / TPC Sawgrass / 2027 Tour cards / player development
+- **Key facts:** 2nd Stage concluded December 4; Final Stage December 10-13 at TPC Sawgrass; 2027 PGA Tour cards on the line
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+---
+
 ## 2026-12-04
 
 ### STORY 1: Hero World Challenge R1 — Fitzpatrick Leads, Tiger 77

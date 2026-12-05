@@ -1,5 +1,33 @@
 # Golf Fanrecap — Pipeline Status
 
+## Last Run: 2026-12-05
+
+**Status:** COMPLETE (with known proxy limitations)
+**Niche:** Golf Fanrecap
+
+---
+
+### 2026-12-05 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 22 claims, HIGH: 34; image manifest 10/10 not_started (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 8 tweets, 0 FB posts, 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (23 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 15a: publish-unified-dashboard.py — BLOCKED (content-dashboards repo not in session scope; known limitation)
+- Step 15b: publish-to-wordpress.py — BLOCKED (WP credentials not configured in environment; fanrumor.com:443 proxy policy)
+- Git commit + push: completed
+
+**Stories covered:**
+1. T1 FOLLOW UP: Hero World Challenge R2 — Scheffler -10 (two 67s) leads; Schauffele -9; Spaun -8; Fitzpatrick -7 (dropped from R1 lead after even-par 72) (Ryan Calloway)
+2. T1 FOLLOW UP: Australian Open R3 — Niemann -13 leads; Smylie course-record 64 to -9 (tied 2nd with An and Leishman); McIlroy -4, 9 back heading into Sunday final round (Jake Torres)
+3. T1 FOLLOW UP: Tiger Woods at Hero World — +8, last in 20-man field; "going in right direction"; 28+ month layoff return (Marcus Cole)
+4. T2 NEW: Jay Monahan stepping down end of 2026; Brian Rolapp (NFL background) succeeding (Ryan Calloway)
+5. T2 NEW: PGA Tour Q-School Final Stage Dec 10-13 at TPC Sawgrass; 2027 PGA Tour cards on the line (Jake Torres)
+
+---
+
 ## Last Run: 2026-12-04
 
 **Status:** COMPLETE (with known proxy limitations)
