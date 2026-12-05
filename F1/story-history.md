@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-05
+
+### STORY 1: Abu Dhabi Qualifying Day — Norris P1 FP2 (1:25.178), Verstappen P2, Russell P3
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / Lando Norris / Max Verstappen / George Russell / Qualifying / Season Finale
+- **Key facts:** FP2: Norris 1:25.178, Verstappen +0.141s, Russell P3 (+0.592s), Leclerc P4; FP1: Verstappen fastest; Russell: "I don't think we'll be in running" for pole; last 11 Abu Dhabi GP won from pole; Quali Dec 5; Race Dec 6
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: P3 Drivers Championship — Russell 282, Hamilton 275, Norris 274
+- **Tier:** 1
+- **Category:** Drivers Championship / George Russell / Lewis Hamilton / Lando Norris / Abu Dhabi Grand Prix
+- **Key facts:** Russell leads P3 by 7 over Hamilton and 8 over Norris; 25 pts available; all three can still finish P3; Antonelli WC, Verstappen P2 secured
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: McLaren vs Red Bull Constructors P3 — Tied at 456 Pts, $11M on Line
+- **Tier:** 1
+- **Category:** McLaren / Red Bull / Constructors Championship / Abu Dhabi Grand Prix
+- **Key facts:** McLaren 456 pts = Red Bull 456 pts; $11M prize difference; Ferrari P2 locked; Norris FP2 fastest gives McLaren edge; Piastri also factors in
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+### STORY 4: Stroll Abu Dhabi Doubt — Back Pain, 14 DNFs, Crawford Standby
+- **Tier:** 2
+- **Category:** Lance Stroll / Jak Crawford / Aston Martin / Abu Dhabi Grand Prix / Injuries
+- **Key facts:** Stroll retired Qatar GP with back pain; 14th DNF (record-equaling); Crawford replacement if needed; Crawford 8 FP sessions; Krack "no concerns"; Aston "not relaxed"
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Antonelli Historic 2026 Season — Youngest WC, 10 Wins, First Italian Since Ascari 1953
+- **Tier:** 2
+- **Category:** Kimi Antonelli / Mercedes / World Championship / Season Review
+- **Key facts:** Youngest F1 champion ever; 10 wins; clinched Mexico City; 10th win Qatar GP; first Italian champion since Alberto Ascari 1953; second F1 season
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+---
+
 ## 2026-12-04
 
 ### STORY 1: Verstappen Tops Abu Dhabi FP1 (1:26.381) from Leclerc and Hamilton
