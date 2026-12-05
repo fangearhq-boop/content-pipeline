@@ -1,6 +1,36 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-04
+## Current Run: 2026-12-05
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | CHE-US magnetic robot recall (CPSC #27-089, ~8,200 units, Nov 2026) — HIGH; COS winter break dates (D11/D49 confirmed, D20 estimated) — HIGH/MEDIUM; Electric Safari CMZoo Dec 2–Jan 1 — MEDIUM (third-party source, official cmzoo.org); Festival of Lights TODAY at Pioneers Museum — HIGH (Axios local report, cspm.org); Winter virus vaccines — HIGH (AAP, CDC, healthychildren.org) |
+| Story History Check | COMPLETE | S1 NEW STORY (CHE-US magnetic robots not prev. covered); S2 NEW STORY (annual, 2026-27 dates); S3 NEW STORY (annual Electric Safari, 2026-27 season); S4 NEW STORY (annual day event); S5 NEW ANGLE (vaccines/virus season, different from Dec 4 screen time angle) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 4 T2); bylines: Jamie Rivera [S1,S4], Sarah Morales [S2,S3,S5] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; CPSC official URL for S1; aggregator URLs for S2; cmzoo.org for S3; Axios + cspm.org for S4; healthychildren.org + CDC for S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×1, S3×1, S4×2, S5×1); all ≤280 chars; 4 hashtags each |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; no hashtags; engagement questions; 2-4 emoji natural placement |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts across 5 stories; clean bottom third; no celebrity likenesses |
+| Articles (5) | COMPLETE | article-01 CHE-US recall (Jamie Rivera T1 ~620w); article-02 winter break dates (Sarah Morales T2 ~580w); article-03 Electric Safari (Sarah Morales T2 ~560w); article-04 Festival of Lights (Jamie Rivera T2 ~500w); article-05 winter virus vaccines (Sarah Morales T2 ~680w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 91 claims, 148 HIGH, 65 MEDIUM, 48 LOW |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles, 5 images; posting window format warnings (pre-existing) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, gemini base_only, model gemini-2.5-flash-image |
+| Review Dashboard | COMPLETE | review-dashboard.html — 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-12-05.xlsx (7 posts); cosp-postplanner-tobi-2026-12-05.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 5 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 4 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Jamie Rivera [S1,S4], Sarah Morales [S2,S3,S5])
+- **Key stories:** CHE-US magnetic robot toys recall 8,200 units ingestion hazard (CPSC #27-089); COS winter break dates D11/D49/D20 (D20 unconfirmed — verify at d20.org); Electric Safari CMZoo Dec 2–Jan 1 family lights event; Festival of Lights Family Fun Day TODAY Pioneers Museum free; winter virus vaccines flu/RSV/COVID updated AAP guidance
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); posting window format mismatch (pre-existing)
+
+---
+
+## Previous Run: 2026-12-04
 
 | Step | Status | Notes |
 |------|--------|-------|

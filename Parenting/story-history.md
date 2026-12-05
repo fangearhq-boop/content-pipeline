@@ -2,6 +2,50 @@
 
 ---
 
+## December 5, 2026
+
+### Story 1: CHE-US Magnetic Robot Toys Recall
+- **Date:** 2026-12-05
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CHE-US brand; ~8,200 units; stick-figure magnetic robot toys; sold online Jan 2024–Oct 2026; $18–$45; small magnets detach, ingestion hazard; CPSC recall #27-089; remedy: stop use, return for refund
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 2: COS Schools Winter Break Dates 2026-27
+- **Date:** 2026-12-05
+- **Tier:** T2
+- **Pillar:** Local News
+- **Key Facts:** D11: Dec 21–31, students return Jan 6; D49: Dec 21–31, students return Jan 2; D20: estimated Dec 22–Jan 2, unconfirmed — verify at d20.org; 16 days off; childcare planning guidance; COS Rec + PPLD programs
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY (annual, 2026-27 dates)
+
+### Story 3: Electric Safari at CMZoo December 2026
+- **Date:** 2026-12-05
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Dec 2–Jan 1 (closed Dec 24); 25+ nights of lights; Sky Ride operates; nightly Santa at Safari Lodge; non-refundable all-weather tickets; free for CMZoo members; cmzoo.org for tickets
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY (annual event, 2026-27 season)
+
+### Story 4: Festival of Lights Family Fun Day at Pioneers Museum TODAY
+- **Date:** 2026-12-05
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** TODAY Dec 5, 10 AM–2 PM; 215 S. Tejon St; free, no tickets; crafts, face painting, live music; museum admission always free; cspm.org
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (annual day event)
+
+### Story 5: Winter Respiratory Virus Season — Flu, RSV, COVID Vaccines for Kids
+- **Date:** 2026-12-05
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** 2026-27 flu vaccine updated for H3N2 K subclade; 190+ pediatric flu deaths last season; under-9 first-timers need 2 doses 4 weeks apart; AAP Nov RSV guidance: nirsevimab + palivizumab options; COVID vaccine for 6-23 months; conflicting CDC/AAP guidance note; elpasocountyhealth.org, comaskvax.com, healthychildren.org
+- **Byline:** Sarah Morales
+- **Status:** NEW ANGLE (Dec 4 covered screen time; this covers vaccine/virus season)
+
+---
+
 ## December 4, 2026
 
 ### Story 1: Arlopu Slide Playset Recall (CPSC #27-066)
