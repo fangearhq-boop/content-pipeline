@@ -5,6 +5,63 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 5, 2026
+
+### Story 1: MLB Lockout Day 4 — MLBPA Approves $225K Stipend, Trump Offers to Intervene
+- **Date:** 2026-12-05
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Day 4 developments; yesterday covered Day 3 overview)
+- **Angle:** MLBPA approved $225K per-player emergency stipend (~60 days coverage). Trump offered to mediate. No talks scheduled. Cap proposal: $258.2M ceiling / $180.2M floor. 60-game TV deal extension trigger. Unrecoverable threshold ~April 26.
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Any scheduled talks announcement
+  - Trump mediation acceptance/rejection
+  - Stipend usage and financial planning
+
+### Story 2: Randy Arozarena, Brandon Lowe and Baseball's Frozen $500M Market
+- **Date:** 2026-12-05
+- **Tier:** 1
+- **Classification:** FOLLOW UP (deeper player profiles; yesterday was broad list of 46)
+- **Angle:** Arozarena: 26 HR, 79 RBI, AL-leading 113 runs, 6 consecutive 20-20 seasons, declined $15.65M QO, worth $100M+. Lowe: 35 HR, 96 RBI, 4.9 WAR, worth $54–66M. Both frozen. Happ/Springer/Ray/Iglesias frozen. Combined class $500M+.
+- **Content Produced:** Article (article-02, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - FA signings when CBA is reached
+  - QO compensation structure changes in new CBA
+  - Arozarena/Lowe landing spots
+
+### Story 3: ABS System's First Postseason — William Contreras and the Strike Zone Revolution
+- **Date:** 2026-12-05
+- **Tier:** 2
+- **Classification:** NEW STORY (ABS challenge stats not covered in any prior Dec run)
+- **Angle:** Contreras: 21/31 ABS challenges (67.8%), highest in 2026 WS. WS MVP, .381 average. Brewers won 21/31 challenges as team. 14% of called pitches overturned Games 3–5. First championship decided under full ABS system.
+- **Content Produced:** Article (article-03, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - MLB ABS implementation review for 2027
+  - ABS language in new CBA
+  - Contreras as face of ABS-era catching
+
+### Story 4: The $225,000 Question — How MLB Players Are Preparing for a Long Lockout
+- **Date:** 2026-12-05
+- **Tier:** 2
+- **Classification:** NEW STORY (player financial planning angle; stipend approved today)
+- **Angle:** Stipend math: $225K ≈ 24 days at median $1.65M/year. League minimum players proportionally better covered. Union advises 6+ months reserves. Stipend signals preparation for extended stoppage, not prediction.
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Additional financial measures if lockout extends past 60 days
+  - Player financial stories if stoppage extends
+
+### Story 5: The Hot Stove Is Cold — What Baseball Fans Lose When the Market Freezes
+- **Date:** 2026-12-05
+- **Tier:** 2
+- **Classification:** NEW STORY (fan-perspective angle; first consumer/fan POV in Dec pipeline)
+- **Angle:** Lockout kills Hot Stove news cycle: no trades/signings/rumors. Sport that generated $2.7B in Nov transactions is completely silent. Fantasy baseball impact. 2021: 99-day lockout cost fans 3+ months of transaction buzz.
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Market resumption once CBA signed (first 48-hour rush)
+  - Fan engagement metrics if available
+
+---
+
 ## December 4, 2026
 
 ### Story 1: Hot Stove Final Scoreboard — The $2.1 Billion Spent Before the Lockout
