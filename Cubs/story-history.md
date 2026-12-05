@@ -5,6 +5,52 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-05 (OFF DAY — Saturday. Offseason. MLB LOCKOUT DAY 4 — Trump promises involvement "if it helps." MLBPA $519M war chest + $225K/month stipends approved. ZERO movement on salary cap after ~3 hours of bargaining. 2027 Opening Day ~110 days away. Cubs rotation analysis. Cardinals 77-85 rebuild. Insights: 6 findings — morning_06_12 LOSER + recap_longform WINNER + evening_18_24 WINNER (all 5 posts) + len_260+ WINNER + has_allcaps WINNER + has_stat WINNER. hashtag_count=1 absent Day 3.)
+
+### STORY 1: MLB Lockout Day 4 — Trump Promises to Get Involved
+- **Angle:** FOLLOW UP — Day 4 of the MLB lockout brings presidential wild card. Trump said Friday he'll get involved "if it helps." Three hours of recent bargaining: ZERO movement on the salary cap. The 2022 lockout ran 99 days. 2027 Opening Day approximately 110 days away.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, ~273 chars)
+- **Follow-Up Opportunities:**
+  - Trump actually intervenes → Tier 1 follow-up
+  - New bargaining session announced → Lockout Day 5 update
+  - Deal reached → Breaking news
+
+### STORY 2: MLBPA's $519M War Chest — Union Built to Outlast
+- **Angle:** NEW STORY — MLBPA approved $225,000/month per-player stipends drawn from $519M lockout fund; can sustain payments through 2028. Owners have $2.25B in reserves. BOTH sides financially dug in. This is a siege, not a sprint.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, ~276 chars)
+- **Follow-Up Opportunities:**
+  - Fund depletion rate analysis (if lockout extends to 2027)
+  - Player solidarity angle — smaller stars vs. franchise players
+
+### STORY 3: Cubs 2027 Rotation: What Hoyer Built Before the Freeze
+- **Angle:** FOLLOW UP/NEW ANALYSIS — Full rotation mapping: Rogers leads (5yr/$120M), Steele back by May, Brown (neck surgery) first half, Horton (second TJ) by July. Cabrera and Assad hold April. SIX legitimate arms when healthy — deepest Cubs rotation in years.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, ~274 chars)
+- **Follow-Up Opportunities:**
+  - Opening Day rotation announcement (post-lockout)
+  - Horton spring timeline update
+  - Brown spring timeline update
+
+### STORY 4: Cardinals 77-85 — NL Central Two-Team Race Is Real
+- **Angle:** FOLLOW UP new angle — Cardinals finished 77-85 in 2026, trading away assets, locked in full rebuild. Brewers won the World Series. Cubs committed $240M+ to unseat them. NL Central two-team race takes shape.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, ~272 chars)
+- **Follow-Up Opportunities:**
+  - Cardinals trade another asset → rebuild confirmation
+  - Brewers add key piece → rival watch update
+
+### STORY 5: Nightly Recap Longform — Lockout Day 4 Digest
+- **Angle:** RECAP LONGFORM — Full Day 4 digest: Trump angle, MLBPA war chest, Cubs rotation outlook, Cardinals collapse, what happens next. X Premium long post (~1,589 chars).
+- **Tier:** 2 (recap)
+- **Content Type:** recap_longform (X Premium long post)
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap series through lockout (Day 5+)
+
+---
+
 ## 2026-12-04 (OFF DAY — Friday. Offseason. MLB LOCKOUT DAY 3 — No meetings scheduled, zero movement on salary cap. Rule 5 Draft postponed indefinitely (was set for Dec 9). Cubs Convention 2027 canceled (second time in six years). Brewers pre-lockout haul: Soroka $16.5M, Duran trade, Mason Miller extension, Walker trade. Cubs committed $240M+. Insights: 9 findings — hashtag_count=1 NOT present (3-hashtag reversion Day 2) + len_260+ WINNER + evening_18_24 WINNER (all 5 posts) + morning_06_12 LOSER (0 morning) + has_stat WINNER + has_allcaps WINNER + content_type=brief LOSER + midday_12_18 LOSER + recap_longform WINNER (Story 5) + opening=allcaps_lead LOSER (all declarative).)
 
 ### STORY 1: MLB Lockout Day 3 — No Negotiations, No Timeline

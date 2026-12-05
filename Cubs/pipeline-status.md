@@ -1,6 +1,39 @@
-# Cubs Pipeline Status — Updated 2026-12-04
+# Cubs Pipeline Status — Updated 2026-12-05
 
 ## Latest Run
+- **Date:** 2026-12-05 (Saturday — Off day. MLB LOCKOUT DAY 4 — Trump promises involvement "if it helps." MLBPA $519M war chest approved. ZERO movement on salary cap. Cubs rotation analysis (Rogers leads, Steele/Brown mid-spring, Horton July). Cardinals 77-85 rebuild confirmed.)
+- **Stories:** 5
+- **X posts:** 5
+- **Platforms:** X/Twitter only
+- **Status:** ✅ Complete
+- **Compiler:** ✅ Valid JSON compiled — 5 stories, 5 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00 PM CT). Story 5 recap_longform intentionally >280 chars (1589 chars — X Premium long post). Stories 1–4 in 260–280 range.
+- **07-content-data.json:** ✅ Valid JSON, all 5 posts with posting_time (6:00 PM / 7:00 PM / 8:00 PM / 9:00 PM / 10:00 PM CT). Char counts: 272/276/274/272/1589. Stories 1–4 all in 260–280 range ✅. Story 5 recap_longform exception ✅.
+- **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
+- **Fact-check:** ✅ PASS overall. HIGH confidence: Trump quote (3+ sources), 99-day 2022 lockout, all three Cubs signings (Rogers/Sato/Itoh), Horton second TJ timeline, Brown neck surgery. MEDIUM confidence (flagged): MLBPA financial figures ($225K stipend, $519M fund, $2.25B reserves, through 2028), Cardinals 77-85 record. No game → no first pitch/venue claims.
+- **Note:** 6 significant findings applied. hashtag_count=1 absent Day 3 consecutive (continuing 3-hashtag standard per brand-voice.md). ZERO MORNING POSTS (morning_06_12 LOSER). ALL 5 POSTS in evening window (6/7/8/9/10 PM CT — evening_18_24 WINNER). TWEET LENGTH: len_260+ WINNER — Stories 1–4 all 260+ chars. ALL CAPS MID-TWEET: TRUMP, ZERO, PREPARED, DEEPER, REBUILDING (not openers). recap_longform Story 5 at 10:00 PM CT.
+- **Hashtag note (Day 3 of reversion):** hashtag_count=1 absent from Dec 3, 4, AND 5 snapshots. Continuing 3-hashtag standard per brand-voice.md. If signal returns next snapshot, will re-apply 1-hashtag override.
+
+## Insights Summary (2026-12-05 run — from 2026-12-05T08:30 UTC snapshot)
+- **Generated:** 2026-12-05T08:30:00Z
+- **Significant findings:** 6
+  1. `posting_window=morning_06_12` LOSER — delta=0.700 (large). 0 morning posts. ✅
+  2. `content_type=recap_longform` WINNER — delta=0.674 (large). Story 5 recap_longform at 10:00 PM CT. ✅
+  3. `posting_window=evening_18_24` WINNER — delta=0.627 (large). All 5 posts in 6:00–10:00 PM CT. ✅
+  4. `len_bucket=260+` WINNER — delta=0.611 (large). Stories 1–4 in 260–280 range (272/276/274/272). ✅
+  5. `has_allcaps=True` WINNER — delta=0.504 (large). ALL CAPS mid-tweet in all posts. ✅
+  6. `has_stat=True` WINNER — delta=0.426 (medium). Stats in every tweet. ✅
+  **Notable absence:** `hashtag_count=1` NOT in findings (Day 3 consecutive absence). Continuing 3-hashtag reversion.
+
+## Pipeline Run Log
+
+### 2026-12-05 — Saturday (Off day — MLB Lockout Day 4)
+- 5 stories | 5 X posts | JSON compiled | Fact-check PASS (HIGH claims verified, MEDIUM flags on MLBPA financials + Cardinals record)
+- MLB Lockout Day 4 (Trump promises involvement) | MLBPA $519M war chest / $225K stipends | Cubs 2027 rotation analysis (6 arms when healthy) | Cardinals 77-85 NL Central rebuild | Nightly recap longform (Day 4 digest)
+- Insights: hashtag_count=1 absent Day 3 (continuing 3-hashtag standard), 6 findings applied, 0 morning posts, 0 midday posts, 5 evening posts (6/7/8/9/10 PM CT), recap_longform Story 5
+- Char counts: 272/276/274/272/1589 (1–4 all in 260–280 ✅, 5 recap_longform exception ✅)
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
+
+## Insights Summary (2026-12-04 run — from 2026-12-04T08:30 UTC snapshot)
 - **Date:** 2026-12-04 (Friday — Off day. MLB LOCKOUT DAY 3 — No meetings scheduled. Rule 5 Draft postponed indefinitely. Cubs Convention 2027 canceled. Brewers pre-lockout haul: Soroka $16.5M, Duran, Mason Miller ext, Walker.)
 - **Stories:** 5
 - **X posts:** 5
