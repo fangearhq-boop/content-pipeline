@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-05
+
+### STORY 1: Spurs 129, Mavericks 122 — Wembanyama 40, Harper 31, Fox Triple-Double; San Antonio Advances to Cup Semis
+- **Tier:** 1
+- **Category:** San Antonio Spurs / Dallas Mavericks / Victor Wembanyama / Dylan Harper / De'Aaron Fox / Cooper Flagg / NBA Cup
+- **Key facts:** Wembanyama 40 pts (13-21 FG), 6 reb, 2 blk; Harper 31 pts; Fox triple-double (19pts/13ast/10reb); Flagg 38 for Mavs; Spurs trailed then went on 17-4 Q4 run capped by Wemby 3; Dallas tied it in Q4 before Spurs pulled away; Spurs 19-5 leading West
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Hawks 107, 76ers 98 — LeBron Season-High 28 Not Enough; Philly Collapses
+- **Tier:** 1
+- **Category:** Atlanta Hawks / Philadelphia 76ers / LeBron James / Jalen Johnson / Aaron Wiggins / NBA Cup
+- **Key facts:** LeBron season-high 28 pts; Jalen Johnson 23/9reb/6ast; Wiggins 18 pts Q4; Philly led 59-51 at half; 76ers outscored 56-39 in second half; 16 pts Q4; Hawks advance to Cup Semis (second straight year); Lu Dort left shoulder contusion Q1
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: NBA Cup QF Tonight — Celtics@Pistons 7:30pm ET, Grizzlies@Blazers 10pm ET
+- **Tier:** 1
+- **Category:** Boston Celtics / Detroit Pistons / Memphis Grizzlies / Portland Trail Blazers / Ja Morant / NBA Cup
+- **Key facts:** Cade Cunningham out (knee) for Pistons; Ja Morant faces former team (traded June 29 2026 for Jerami Grant + Kris Murray); Portland won West Group C (3-1); Memphis won West Group B (3-1); both on Prime Video
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: NBA Cup Semifinals Preview — Hawks, Spurs Await Tonight's Winners; Final Dec 11 Indianapolis
+- **Tier:** 2
+- **Category:** NBA Cup / Atlanta Hawks / San Antonio Spurs / Boston Celtics / Detroit Pistons / Memphis Grizzlies / Portland Trail Blazers
+- **Key facts:** Hawks await Celtics/Pistons winner; Spurs await Grizzlies/Blazers winner; Semis Dec 8-9; Final Dec 11 Hinkle Fieldhouse Indianapolis
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Ja Morant vs. Memphis — The Narrative Behind Tonight's Portland-Memphis Cup QF
+- **Tier:** 2
+- **Category:** Ja Morant / Portland Trail Blazers / Memphis Grizzlies / NBA Cup
+- **Key facts:** Morant traded to Portland June 29 2026 for Jerami Grant + Kris Murray; 7 seasons in Memphis; 2025-26 stats: 19.5 PPG/8.1 APG (20 games); Portland roster includes Avdija, Henderson; first high-stakes meeting with former team
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
 ## 2026-12-04
 
 ### STORY 1: Heat 125, Wizards 121 — Giannis 29/13, Miami Rallies from 16 Down

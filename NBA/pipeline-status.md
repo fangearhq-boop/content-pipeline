@@ -1,8 +1,31 @@
 # NBA Pipeline Status — Hoop Heroes
 
 ## Current Status
-**Last Run:** 2026-12-04
+**Last Run:** 2026-12-05
 **Steps Completed:** All pipeline steps (1-14); WordPress publish blocked by proxy policy; git push via git remote
+
+## Pipeline Run Log
+
+### 2026-12-05 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 28 claims, HIGH: 60; image manifest warning (expected; created after script ran)
+- Step 10b: compile-content-data.py — 5 stories, 8 tweets, 0 FB posts (known parsing issue), 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (23 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: Spurs 129, Mavericks 122 — Wembanyama 40/6reb/2blk; Harper 31; Fox triple-double; Flagg 38 for Mavs; Spurs survive Q4 rally to reach Cup Semis (Jake Torres)
+2. T1 NEW: Hawks 107, 76ers 98 — LeBron season-high 28 not enough; Wiggins 18 Q4; Philly collapses (16 Q4 pts); Jalen Johnson 23/9/6 leads Atlanta (Marcus Cole)
+3. T1 NEW: Tonight's Cup QF — Celtics@Pistons 7:30pm (Cade out), Grizzlies@Blazers 10pm (Ja vs former team); both Prime Video (Damon Pierce)
+4. T2 NEW: NBA Cup Semifinals Preview — Hawks await Celtics/Pistons winner; Spurs await Grizzlies/Blazers winner; Final Dec 11 Indianapolis (Jake Torres)
+5. T2 NEW: Ja Morant vs. Memphis narrative — Feature on Morant's first high-stakes game vs. former team; traded June 2026 for Grant+Murray (Marcus Cole)
+
+---
 
 ## Pipeline Run Log
 
