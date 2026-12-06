@@ -5,6 +5,61 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 6, 2026
+
+### Story 1: MLB Lockout Day 5 — Winter Meetings Canceled, Rule 5 Draft Postponed
+- **Date:** 2026-12-06
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Day 5 developments; yesterday covered Day 4 stipend/Trump)
+- **Angle:** Winter Meetings (Dec 7-9 San Diego) officially canceled — first cancellation since 1994. Rule 5 Draft postponed indefinitely. No talks scheduled. Hot Stove completely dark. Day 5 of lockout.
+- **Content Produced:** Article (article-01, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Any scheduled CBA talks announcement
+  - Rule 5 Draft rescheduling if/when CBA reached
+  - Impact on December transaction calendar
+
+### Story 2: MLB Owners' Five-Year Contract Cap Proposal
+- **Date:** 2026-12-06
+- **Tier:** 2
+- **Classification:** ANALYSIS (deeper dive on five-year maximum proposal)
+- **Angle:** Buried in MLB's CBA proposal: five-year maximum on all free-agent contracts. Salary cap: $258.2M ceiling, $180.2M floor. Five-year max would cost Arozarena $20-30M+ total contract value. MLBPA calls it a nonstarter alongside the salary cap.
+- **Content Produced:** Article (article-02, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - MLBPA counterproposal on contract length
+  - Impact projections on specific FA classes
+
+### Story 3: 46 Frozen Free Agents — The $500M+ Class of 2026
+- **Date:** 2026-12-06
+- **Tier:** 2
+- **Classification:** FOLLOW UP (player profiles; yesterday covered market overview)
+- **Angle:** Arozarena: 26 HR, 79 RBI, AL-leading 113 runs, 6 consecutive 20-20 seasons, declined $15.65M QO, $100M+ projected. Lowe: 35 HR, 96 RBI, 4.9 WAR, $54-66M projected. Happ, Fairbanks frozen. Combined $500M+ class locked out.
+- **Content Produced:** Article (article-03, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - FA signings when CBA is reached
+  - Compressed market negotiations post-lockout
+
+### Story 4: 2026 Season's Wildest Stats — Misiorowski, Alonso, Crow-Armstrong
+- **Date:** 2026-12-06
+- **Tier:** 2
+- **Classification:** EVERGREEN (season retrospective stats roundup)
+- **Angle:** Misiorowski: 1,115 pitches at 100+ mph (MLB record), 16-5, 1.80 ERA, 252 K, unanimous NL Cy Young. Alonso: first player to lead RBI title in both leagues (2022 NL, 2026 AL). Crow-Armstrong: 45 HR tied for MLB lead, 30+ SB, NL MVP at 24.
+- **Content Produced:** Article (article-04, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - 2027 stat projections for all three
+  - Historical context on Alonso's both-leagues RBI feat
+
+### Story 5: The Stat That Defined the Brewers' Championship — 13 Games, Never 5+ Runs
+- **Date:** 2026-12-06
+- **Tier:** 2
+- **Classification:** EVERGREEN (championship retrospective)
+- **Angle:** Milwaukee's 13 postseason games, zero with 5+ runs allowed. 103 wins (franchise record). First consecutive-season MLB winning percentage leader since 2010-11 Phillies. Contreras WS MVP: .381, 21-of-31 ABS challenges (67.8%), first catcher WS MVP since Perez 2015. Franchise's first title in 57-year history.
+- **Content Produced:** Article (article-05, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Brewers roster retention during lockout
+  - Repeat window analysis when CBA reached
+
+---
+
 ## December 5, 2026
 
 ### Story 1: MLB Lockout Day 4 — MLBPA Approves $225K Stipend, Trump Offers to Intervene
