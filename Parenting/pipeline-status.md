@@ -1,6 +1,36 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-05
+## Current Run: 2026-12-06
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Harppa high chair recall expansion (CPSC Dec 3, 13,299 units) — HIGH (CPSC official); Christkindlmarket second weekend Dec 9–13 (Bancroft Park, free) — MEDIUM (visitcos.com/AOL-Gazette); AAP guidance children/divorce (Dec 2026 Pediatrics) — HIGH (aap.org/healthychildren.org); CPSC warnings three infant support cushions (Pishuw/Baby Bliss/RestNest, Dec 3) — HIGH (CPSC official); Christmas at Flying W Ranch Dec 3–23 — MEDIUM (visitcos.com) |
+| Story History Check | COMPLETE | S1 NEW STORY (Harppa recall not prev. covered); S2 NEW STORY (Christkindlmarket 2026 second weekend); S3 NEW STORY (AAP divorce guidance not prev. covered); S4 NEW STORY (three CPSC infant cushion warnings new); S5 NEW STORY (Flying W Ranch 2026 season) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (2 T1, 3 T2); bylines: Sarah Morales [S1,S4], Jamie Rivera [S2,S3,S5] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; CPSC official URL for S1; visitcos.com for S2; aap.org/healthychildren.org for S3; CPSC official URLs (3) for S4; visitcos.com for S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×1, S3×1, S4×2, S5×1); all ≤280 chars; 4 hashtags each |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; no hashtags; engagement questions; 2-4 emoji natural placement |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts across 5 stories; clean bottom third; no celebrity likenesses |
+| Articles (5) | COMPLETE | article-01 Harppa recall (Sarah Morales T1 ~540w); article-02 Christkindlmarket (Jamie Rivera T2 ~540w); article-03 AAP divorce guidance (Jamie Rivera T2 ~600w); article-04 CPSC cushion warnings (Sarah Morales T1 ~560w); article-05 Flying W Ranch (Jamie Rivera T2 ~500w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 41 claims, 85% HIGH; flagged: Christkindlmarket 2026 dates/hours MEDIUM (visitcos.com/AOL-Gazette, not organizer); Flying W Ranch showtimes MEDIUM (visitcos.com); articles direct readers to verify |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles, 5 images; posting window format warnings (pre-existing) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, gemini base_only, model gemini-2.5-flash-image |
+| Review Dashboard | COMPLETE | review-dashboard.html — 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-12-06.xlsx (7 posts); cosp-postplanner-tobi-2026-12-06.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 6 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (2 Tier 1, 3 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Sarah Morales [S1,S4], Jamie Rivera [S2,S3,S5])
+- **Key stories:** Harppa high chair recall 13,299 units (missing restraint + entrapment gap, CPSC Dec 3); Christkindlmarket second weekend Dec 9–13 Bancroft Park free; AAP updated divorce guidance (75% of kids not at long-term risk); CPSC warnings three infant loungers (Pishuw/Baby Bliss/RestNest, suffocation risk); Christmas at Flying W Ranch through Dec 23
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); posting window format mismatch (pre-existing)
+
+---
+
+## Previous Run: 2026-12-05
 
 | Step | Status | Notes |
 |------|--------|-------|

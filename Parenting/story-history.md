@@ -2,6 +2,50 @@
 
 ---
 
+## December 6, 2026
+
+### Story 1: Harppa High Chair Recall Expansion
+- **Date:** 2026-12-06
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** Harppa Model BHC001 4-in-1 Convertible High Chair; 13,299 units; sold Amazon Nov 2023–Mar 2025; $67–$110; missing restraint system + head entrapment gap between seat/tray; CPSC Dec 3 recall; no injuries; remedy: stop use, call (844) 796-8168 for free replacement
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 2: Christkindlmarket Dec 9–13 at Bancroft Park
+- **Date:** 2026-12-06
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Bancroft Park, 2408 W. Colorado Ave, Old Colorado City; Dec 9–13, noon–8pm; free admission; expanded 2026 edition; bratwurst/currywurst/goulash; final weekend Dec 16–23
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (2026 season, second weekend preview)
+
+### Story 3: AAP Guidance — Children and Divorce
+- **Date:** 2026-12-06
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** December 2026 Pediatrics; 75% of children NOT at long-term elevated risk after divorce; parental conflict is strongest predictor, not divorce itself; >20% of children will experience divorce before age 9; keep routines, keep kids out of adult disputes
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 4: CPSC Warnings — Three Infant Support Cushions
+- **Date:** 2026-12-06
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC Dec 3, 2026; Pishuw DreamCradle (27-114, $76–$117, pishuw.com); Baby Bliss Nest (27-118, $70–$116, baabybliss.com); The Original RestNest by Keesley (27-119, $70–$140, keesley.com, 10-degree incline, 1 incident no injury); all: suffocation hazard; stop use, cut up, dispose
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 5: Christmas at Flying W Ranch
+- **Date:** 2026-12-06
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** 3330 Chuckwagon Road, Colorado Springs; Dec 3–23, 2026; shows at 3:00, 6:00, 6:30, 7:00 PM; western-themed holiday dinner show; COS tradition
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (2026 season)
+
+---
+
 ## December 5, 2026
 
 ### Story 1: CHE-US Magnetic Robot Toys Recall
