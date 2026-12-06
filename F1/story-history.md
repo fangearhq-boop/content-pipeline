@@ -1520,3 +1520,42 @@
 - **Key facts:** 6 Q1 eliminations; Perez has struggled all season; mandatory 2-stop offers strategy opportunity from back
 - **Byline:** Marcus Cole
 - **Status:** FOLLOW UP
+
+---
+
+## 2026-12-06
+
+### STORY 1: Hadjar Storms to Maiden Pole for Abu Dhabi GP Season Finale
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / qualifying / Isack Hadjar / Red Bull / Kimi Antonelli
+- **Key facts:** Hadjar P1 1:23.956 (first F1 pole); Antonelli P2 1:24.073; Russell P3; Verstappen P4; first non-Verstappen Red Bull pole since 2023
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Kimi Antonelli — The Youngest World Champion in F1 History
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / 2026 Drivers' Championship / youngest champion
+- **Key facts:** Clinched at Mexico City Nov 1; 20 years old; broke Vettel's record; first Italian champion in 73 years
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Abu Dhabi GP Race-Day Preview
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / race preview / Red Bull / McLaren / Constructors' Championship
+- **Key facts:** Race Sunday Dec 7 ~1:00 PM ET; Hadjar on pole for first win; Red Bull-McLaren level in Constructors'; P3/P4/P5 Drivers' battle (Russell, Hamilton, Norris) going to wire
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: P3 Drivers' Battle — Russell, Hamilton, Norris to the Wire
+- **Tier:** 2
+- **Category:** George Russell / Lewis Hamilton / Lando Norris / Drivers' Championship P3 / Abu Dhabi
+- **Key facts:** Russell P3, Hamilton P4, Norris P5 in standings; separated by few points; also Bortoleto one pt ahead of Hülkenberg (Audi)
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: 2027 F1 Grid — All 22 Drivers Confirmed
+- **Tier:** 2
+- **Category:** 2027 F1 season / driver lineup / Haas / Cadillac
+- **Key facts:** All 11 teams/22 drivers confirmed; Câmara replaces Ocon at Haas alongside Bearman; Cadillac: Pérez + Bottas; top 5 teams unchanged
+- **Byline:** Marcus Cole
+- **Status:** NEW

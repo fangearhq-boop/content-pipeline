@@ -1,5 +1,32 @@
 # F1 Fanrecap — Pipeline Status
 
+## Last Run: 2026-12-06
+
+**Status:** COMPLETE (with known proxy limitations)
+
+## Pipeline Run Log
+
+### 2026-12-06 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 22 claims, HIGH: 56; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 10 tweets, 5 FB posts, 5 articles, 10 images; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (30 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: Hadjar maiden pole for Abu Dhabi season finale — 1:23.956; Antonelli P2; Verstappen P4 (Ryan Calloway)
+2. T1 FOLLOW UP: Kimi Antonelli youngest F1 champion feature — clinched Mexico City Nov 1; 20yo; broke Vettel record; Italy 73yr wait (Marcus Cole)
+3. T1 NEW: Abu Dhabi GP race preview — Hadjar first win, Red Bull-McLaren Constructors' level, P3/P4/P5 three-way (Elena Voss)
+4. T2 FOLLOW UP: P3 Drivers' battle — Russell, Hamilton, Norris separated by few points; Bortoleto 1pt ahead of Hülkenberg (Ryan Calloway)
+5. T2 NEW: 2027 F1 grid confirmed — all 22 drivers; Câmara joins Bearman at Haas; top 5 teams unchanged (Marcus Cole)
+
+---
+
 ## Last Run: 2026-12-05
 
 **Status:** COMPLETE (with known proxy limitations)
