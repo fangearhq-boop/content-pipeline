@@ -1914,3 +1914,42 @@
 - **Key facts:** Turner right MCL sprain from Bucks-Thunder (Nov 29) game; out approx 6 weeks per Chris Haynes; Kel'el Ware (career-high 30/13 Nov 29) to start; Bucks 2-17
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-12-06
+
+### STORY 1: Celtics 117, Pistons 103 — Boston Advances to NBA Cup Semifinals
+- **Tier:** 1
+- **Category:** Boston Celtics / Detroit Pistons / NBA Cup / Jayson Tatum / Peyton Pritchard
+- **Key facts:** Tatum 27 pts; Pritchard 23 pts; erased 8-pt halftime deficit; Cunningham (knee) out; Boston's first Cup SF appearance
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Grizzlies 102, Trail Blazers 88 — Ja Morant Leads Memphis to Cup Semis
+- **Tier:** 1
+- **Category:** Memphis Grizzlies / Portland Trail Blazers / NBA Cup / Ja Morant / Cam Spencer
+- **Key facts:** Morant 26 pts vs. former team; Spencer 24 pts/5 threes; Avdija 23 for Portland; Lillard ruled out; Memphis advances to face Spurs
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: NBA Cup Semifinals Set — Celtics vs. Hawks, Grizzlies vs. Spurs
+- **Tier:** 1
+- **Category:** NBA Cup / Boston Celtics / Atlanta Hawks / Memphis Grizzlies / San Antonio Spurs
+- **Key facts:** Eastern SF: Celtics vs. Hawks, State Farm Arena, 7 PM ET Dec 8; Western SF: Grizzlies vs. Spurs, FedExForum, 9:30 PM ET Dec 8; Final Dec 11 Hinkle Fieldhouse Indianapolis; all Prime Video
+- **Byline:** Damon Pierce
+- **Status:** FOLLOW UP
+
+### STORY 4: Suns Land Dejounte Murray — Jalen Green, Picks to New Orleans
+- **Tier:** 2
+- **Category:** Phoenix Suns / New Orleans Pelicans / Dejounte Murray / Jalen Green / trades
+- **Key facts:** Green + 2 second-round picks (2032, 2033) + $3M cash to NOLA; Murray owed $32.8M in 2026-27; Green averaged 13.1 PPG in 20 Phoenix starts
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Sunday NBA Slate — Lakers at Thunder, Dončić 36.3 PPG
+- **Tier:** 2
+- **Category:** NBA schedule / Los Angeles Lakers / Oklahoma City Thunder / Luka Dončić
+- **Key facts:** Lakers at Thunder 7 PM ET; Dončić leads NBA at 36.3 PPG; 7 games total; Kings fired Christie Dec 3
+- **Byline:** Marcus Cole
+- **Status:** NEW
