@@ -1,5 +1,32 @@
 # Golf Fanrecap — Pipeline Status
 
+## Last Run: 2026-12-06
+
+**Status:** COMPLETE (with known proxy limitations)
+
+## Pipeline Run Log
+
+### 2026-12-06 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 33 claims, HIGH: 71; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 10 tweets, 5 FB posts, 5 articles, 10 images; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (30 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: Hero World Challenge final round — Scheffler and Burns co-lead at -14; five players within one shot; Scheffler chasing third Hero title (Ryan Calloway)
+2. T1 FOLLOW UP: LIV Golf bankruptcy — creditors reject $2M offer, threaten Chapter 7; Rahm owed $7.47M, DeChambeau $5.76M; Saudi PIF $49.6M DIP (Jake Torres)
+3. T2 NEW: Grant Thornton Invitational preview — Korda + Finau; Dec 11-13 Naples FL; $4.1M purse (Marcus Cole)
+4. T2 NEW: LPGA 2026 season wrap — Korda CME Globe, Thitikul season finale, Duncan ANNIKA (Ryan Calloway)
+5. T2 NEW: Koepka PGA Tour return retrospective — $5M fine, equity forfeiture, Returning Member Program; LIV in bankruptcy context (Jake Torres)
+
+---
+
 ## Last Run: 2026-12-05
 
 **Status:** COMPLETE (with known proxy limitations)

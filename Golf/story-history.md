@@ -1344,3 +1344,42 @@ Tracking published stories to avoid repeats and maintain coverage breadth.
 - **Key facts:** Season closed with RSM Classic; Scheffler won FedExCup/Tour Championship; Penge RSM winner; Blades Brown youngest winner in 95 yrs; LIV Golf collapse backdrop
 - **Byline:** Ryan Calloway
 - **Status:** NEW
+
+---
+
+## 2026-12-06
+
+### STORY 1: Hero World Challenge Final Round — Scheffler and Burns Co-Lead at -14
+- **Tier:** 1
+- **Category:** Hero World Challenge / Scottie Scheffler / Sam Burns / Albany Golf Club / Bahamas
+- **Key facts:** Scheffler -14 co-leader; Burns -14 co-leader; Young/Fitzpatrick/Schauffele -13; Tiger 77-75-73; Scheffler chasing third Hero title; $5M purse $1M winner; Burns/Scheffler tee off 12:30 PM ET
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: LIV Golf Bankruptcy — Creditors Threaten Chapter 7
+- **Tier:** 1
+- **Category:** LIV Golf / bankruptcy / Jon Rahm / Bryson DeChambeau / Saudi PIF
+- **Key facts:** Creditors rejected $2M offer; threatened Chapter 7; Rahm owed $7.47M; DeChambeau owed $5.76M; Saudi PIF $49.6M DIP financing; LIV CEO restart plan with BC Partners
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: Korda + Finau Team Up for Grant Thornton Invitational
+- **Tier:** 2
+- **Category:** Grant Thornton Invitational / Nelly Korda / Tony Finau / mixed team / LPGA / PGA Tour
+- **Key facts:** Dec 11-13 Tiburón Golf Club Naples FL; $4.1M purse $1M winners; Korda CME Globe champ; 16 teams; Novak/Coughlin defending champs (28-under 188 record)
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: LPGA 2026 Season Wrap — Korda CME Globe, Thitikul Season Finale
+- **Tier:** 2
+- **Category:** LPGA Tour 2026 / Nelly Korda / Jeeno Thitikul / Lindy Duncan
+- **Key facts:** Season ran Jan 29 – Nov 22; Korda won CME Globe (points title); Thitikul won CME Group Tour Championship; Duncan won ANNIKA at Pelican
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: Brooks Koepka's 2026 PGA Tour Return — Retrospective with LIV in Bankruptcy
+- **Tier:** 2
+- **Category:** Brooks Koepka / PGA Tour / LIV Golf / Returning Member Program
+- **Key facts:** Returned at Farmers Insurance Open Jan 29; $5M fine; forfeited equity 5 years; ineligible $100M FedEx Cup bonus; first to use Returning Member Program; LIV now in bankruptcy
+- **Byline:** Jake Torres
+- **Status:** NEW
