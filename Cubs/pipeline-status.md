@@ -1,30 +1,37 @@
-# Cubs Pipeline Status — Updated 2026-12-05
+# Cubs Pipeline Status — Updated 2026-12-06
 
 ## Latest Run
-- **Date:** 2026-12-05 (Saturday — Off day. MLB LOCKOUT DAY 4 — Trump promises involvement "if it helps." MLBPA $519M war chest approved. ZERO movement on salary cap. Cubs rotation analysis (Rogers leads, Steele/Brown mid-spring, Horton July). Cardinals 77-85 rebuild confirmed.)
+- **Date:** 2026-12-06 (Sunday — Off day. MLB LOCKOUT DAY 5 — Winter Meetings canceled (San Diego, Dec. 7-9). Reports: Dec. 7 CBA session possible (5 days vs. 2021's 6-week gap). Cubs outfield problem: Happ unsigned, Sato + internal options. Yarbrough/Webb pre-lockout depth signings.)
 - **Stories:** 5
 - **X posts:** 5
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled — 5 stories, 5 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00 PM CT). Story 5 recap_longform intentionally >280 chars (1589 chars — X Premium long post). Stories 1–4 in 260–280 range.
-- **07-content-data.json:** ✅ Valid JSON, all 5 posts with posting_time (6:00 PM / 7:00 PM / 8:00 PM / 9:00 PM / 10:00 PM CT). Char counts: 272/276/274/272/1589. Stories 1–4 all in 260–280 range ✅. Story 5 recap_longform exception ✅.
+- **Compiler:** ✅ Valid JSON compiled — 5 stories, 5 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00 PM CT). Story 5 recap_longform intentionally >280 chars (1,092 chars — X Premium long post). Stories 1–4 in 260–280 range.
+- **07-content-data.json:** ✅ Valid JSON, all 5 posts with posting_time (6:00 PM / 7:00 PM / 8:00 PM / 9:00 PM / 10:00 PM CT). Char counts: 271/272/278/267/1092. Stories 1–4 all in 260–280 range ✅. Story 5 recap_longform exception ✅.
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. HIGH confidence: Trump quote (3+ sources), 99-day 2022 lockout, all three Cubs signings (Rogers/Sato/Itoh), Horton second TJ timeline, Brown neck surgery. MEDIUM confidence (flagged): MLBPA financial figures ($225K stipend, $519M fund, $2.25B reserves, through 2028), Cardinals 77-85 record. No game → no first pitch/venue claims.
-- **Note:** 6 significant findings applied. hashtag_count=1 absent Day 3 consecutive (continuing 3-hashtag standard per brand-voice.md). ZERO MORNING POSTS (morning_06_12 LOSER). ALL 5 POSTS in evening window (6/7/8/9/10 PM CT — evening_18_24 WINNER). TWEET LENGTH: len_260+ WINNER — Stories 1–4 all 260+ chars. ALL CAPS MID-TWEET: TRUMP, ZERO, PREPARED, DEEPER, REBUILDING (not openers). recap_longform Story 5 at 10:00 PM CT.
-- **Hashtag note (Day 3 of reversion):** hashtag_count=1 absent from Dec 3, 4, AND 5 snapshots. Continuing 3-hashtag standard per brand-voice.md. If signal returns next snapshot, will re-apply 1-hashtag override.
+- **Fact-check:** ✅ PASS overall. HIGH confidence: Winter Meetings canceled (Nightengale + ESPN + CBS Sports), 2021 6-week comparison (verified prior runs), Suzuki Padres $110M (pipeline Dec 3), Rogers/Itoh/Yarbrough contracts (prior pipelines + NBC Sports). MEDIUM confidence (flagged): Happ 24 HRs / 4 Gold Gloves (consistent 2 sources, need Baseball Reference upgrade), Webb $2M (Yardbarker single source), Dec. 7 possible meeting (conditional language preserved in tweet). No game → no first pitch/venue claims.
+- **Note:** 6 significant findings applied. hashtag_count=1 absent Day 4 consecutive (continuing 3-hashtag standard per brand-voice.md). ZERO MORNING POSTS (morning_06_12 LOSER). ALL 5 POSTS in evening window (6/7/8/9/10 PM CT — evening_18_24 WINNER). TWEET LENGTH: len_260+ WINNER — Stories 1–4 in 267–278 range. ALL CAPS MID-TWEET: TOMORROW/CANCELED/WEEKS (S1), NONE (S2), FOUR (S3), DAYS/SIX WEEKS (S4). recap_longform Story 5 at 10:00 PM CT.
+- **Hashtag note (Day 4 of reversion):** hashtag_count=1 absent from Dec 3, 4, 5, AND 6 snapshots. Continuing 3-hashtag standard per brand-voice.md. If signal returns next snapshot, will re-apply 1-hashtag override.
 
-## Insights Summary (2026-12-05 run — from 2026-12-05T08:30 UTC snapshot)
-- **Generated:** 2026-12-05T08:30:00Z
+## Insights Summary (2026-12-06 run — from 2026-12-06T08:30 UTC snapshot)
+- **Generated:** 2026-12-06T08:30:00Z
 - **Significant findings:** 6
-  1. `posting_window=morning_06_12` LOSER — delta=0.700 (large). 0 morning posts. ✅
-  2. `content_type=recap_longform` WINNER — delta=0.674 (large). Story 5 recap_longform at 10:00 PM CT. ✅
-  3. `posting_window=evening_18_24` WINNER — delta=0.627 (large). All 5 posts in 6:00–10:00 PM CT. ✅
-  4. `len_bucket=260+` WINNER — delta=0.611 (large). Stories 1–4 in 260–280 range (272/276/274/272). ✅
-  5. `has_allcaps=True` WINNER — delta=0.504 (large). ALL CAPS mid-tweet in all posts. ✅
-  6. `has_stat=True` WINNER — delta=0.426 (medium). Stats in every tweet. ✅
-  **Notable absence:** `hashtag_count=1` NOT in findings (Day 3 consecutive absence). Continuing 3-hashtag reversion.
+  1. `posting_window=morning_06_12` LOSER — delta=0.705 (large). 0 morning posts. ✅
+  2. `content_type=recap_longform` WINNER — delta=0.637 (large). Story 5 recap_longform at 10:00 PM CT. ✅
+  3. `posting_window=evening_18_24` WINNER — delta=0.582 (large). All 5 posts in 6:00–10:00 PM CT. ✅
+  4. `len_bucket=260+` WINNER — delta=0.552 (large). Stories 1–4 in 267–278 range. ✅
+  5. `has_allcaps=True` WINNER — delta=0.510 (large). ALL CAPS mid-tweet in all posts. ✅
+  6. `has_stat=True` WINNER — delta=0.341 (medium). Stats in every tweet. ✅
+  **Notable absence:** `hashtag_count=1` NOT in findings (Day 4 consecutive absence). Continuing 3-hashtag reversion.
 
 ## Pipeline Run Log
+
+### 2026-12-06 — Sunday (Off day — MLB Lockout Day 5)
+- 5 stories | 5 X posts | JSON compiled | Fact-check PASS (HIGH claims verified, MEDIUM flags on Happ stats + Webb contract + Dec. 7 talks)
+- Winter Meetings canceled (San Diego Dec 7-9) | Cubs outfield problem (Happ unsigned, Suzuki gone) | Yarbrough/Webb pre-lockout depth | Dec. 7 CBA talks possible (5 days vs. 2021's 6-week gap) | Nightly recap longform (Day 5 digest)
+- Insights: hashtag_count=1 absent Day 4 (continuing 3-hashtag standard), 6 findings applied, 0 morning posts, 0 midday posts, 5 evening posts (6/7/8/9/10 PM CT), recap_longform Story 5
+- Char counts: 271/272/278/267/1092 (1–4 all in 260–280 ✅, 5 recap_longform exception ✅)
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ### 2026-12-05 — Saturday (Off day — MLB Lockout Day 4)
 - 5 stories | 5 X posts | JSON compiled | Fact-check PASS (HIGH claims verified, MEDIUM flags on MLBPA financials + Cardinals record)

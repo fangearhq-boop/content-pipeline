@@ -10803,3 +10803,47 @@ Each day's stories are appended at the top (newest first).
 - **Content Produced:** X Text Post (1 post — 9:30 PM CT)
 - **Follow-Up Opportunities:**
   - Continue nightly recap series through lockout
+
+---
+
+## 2026-12-06 — Sunday, Off Day
+
+### STORY 1: Winter Meetings Canceled — San Diego Went Dark
+- **Angle:** NEW STORY — Winter Meetings were set for Dec. 7-9 in San Diego; officially canceled after MLB lockout. Rule 5 Draft frozen. Nightengale confirmed. Reports: Dec. 7 possible CBA session — only 5 days vs. 2021's 6-week gap.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Dec. 7 talks confirmed → Tier 2 development post
+  - Dec. 7 talks postponed → Tier 2 "no movement" post
+
+### STORY 2: Cubs 2027 Outfield Problem — The Last Hole in Hoyer's Plan
+- **Angle:** NEW STORY — Suzuki gone (Padres $110M), Happ (24 HRs, 4 Gold Gloves) still unsigned. Sato fills one corner; Shaw/Alcántara/Ramírez on the other. NONE resolved until CBA deal.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Happ signs post-lockout → Tier 1 OF completion
+  - Shaw/Alcántara breakout in spring → update angle
+
+### STORY 3: Yarbrough + Webb — Pre-Lockout Depth Signings
+- **Angle:** NEW STORY — Cubs signed Yarbrough (1yr/$2.5M) and Webb (1yr/$2M) before the Dec 1 deadline. Combined $4.5M. Yarbrough = LHP swingman/5th starter depth; Webb = bullpen bridge re-sign. FOUR rotation arms locked in (Rogers, Itoh, Assad, Yarbrough).
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Yarbrough earns rotation spot in spring → depth becomes value
+  - Webb struggles → bullpen still needs upgrade
+
+### STORY 4: First CBA Talks Since Lockout — Why Dec. 7 Matters
+- **Angle:** NEW STORY — Reports say MLB/MLBPA could meet Dec. 7 (Day 6). Bold take: 5 days vs. 2021's 6-week gap is a completely different posture. Doesn't mean deal is imminent, but someone blinked.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Dec. 7 talks confirm → update on what was discussed
+  - Dec. 7 talks confirm deal progress → Tier 1 reaction
+
+### STORY 5: Nightly Recap Longform — Lockout Day 5
+- **Angle:** RECAP LONGFORM — Full digest: Winter Meetings canceled, Dec. 7 talks possible, Cubs' outfield question still frozen, Yarbrough/Webb depth noted. 1,092 chars. X Premium long post.
+- **Tier:** 1 (recap)
+- **Content Type:** recap_longform (X Premium long post, 1,092 chars)
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap series through lockout
