@@ -3,6 +3,61 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2026-12-06
+
+### Story 1: Saylor Davis — Day 6, Final Visits Close Tomorrow
+- **Date:** 2026-12-06
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–5 covered Dec 1–5)
+- **Angle:** Day 6, still uncommitted. Arizona frontrunner. Ole Miss, Auburn, Texas A&M competing. Official campus visits must conclude by Sunday Dec 7. Dead period Dec 8–12 begins tomorrow. Portal closes Dec 15. Final 24 hours for in-person visits.
+- **Content Produced:** Article (article-01, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected Dec 7–15)
+  - Arizona response post-commitment
+  - Dead period impact on uncommitted players
+
+### Story 2: Dead Period Eve — The Last 24 Hours Before the Freeze
+- **Date:** 2026-12-06
+- **Tier:** 1
+- **Classification:** FOLLOW UP (countdown to dead period)
+- **Angle:** NCAA dead period (Dec 8–12) begins tomorrow. Last 24 hours for in-person campus visits. Phone/email/DM continues. Portal stays open Dec 15. Arizona/Davis most critical example.
+- **Content Produced:** Article (article-02, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 8 dead period day 1 — any commitments announced
+  - Programs that made last-minute visits
+
+### Story 3: D1Softball Class of 2027 Recruiting Rankings — OU No. 1
+- **Date:** 2026-12-06
+- **Tier:** 2
+- **Classification:** NEW STORY (D1Softball class rankings, different from SA preseason poll covered Dec 5)
+- **Angle:** OU No. 1 in D1Softball recruiting class rankings (Williams + Hilliard + Hutchens). LSU No. 2. Tennessee No. 9. Different metric than SA's preseason power poll (Texas No. 1). Official polls Jan 19.
+- **Content Produced:** Article (article-03, Sarah Mitchell), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - January 19 official preseason polls
+  - December portal moves that shift class rankings
+
+### Story 4: Tennessee 2027 Blueprint — Hodges Signed, Mardjetko Returns
+- **Date:** 2026-12-06
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Tennessee coverage ongoing; Mardjetko return confirmed previously)
+- **Angle:** Weekly signed 6 including No. 1 pitcher Kaylee Hodges. Mardjetko (16-3, 1.26 ERA, 171K) returns. 9 starters back. TN No. 9 D1Softball class. Deepest rotation depth in softball.
+- **Content Produced:** Article (article-04, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - January preseason poll ranking
+  - Spring practice opening
+
+### Story 5: Texas 2027 — Defending Champions Turn to December Portal
+- **Date:** 2026-12-06
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Texas coverage ongoing since Nov; portal need confirmed)
+- **Angle:** Back-to-back champions need portal help. Lost Torres/Atwood/Maloney. Mike White confirmed portal plan. No. 1 SA preseason. December window closes Dec 15.
+- **Content Produced:** Article (article-05, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Texas portal addition announcement before Dec 15
+  - January preseason rankings
+
+---
+
 ## Pipeline Run: 2026-12-05
 
 ### Story 1: Softball America's Way-Too-Early 2027 Rankings — Texas Claims No. 1

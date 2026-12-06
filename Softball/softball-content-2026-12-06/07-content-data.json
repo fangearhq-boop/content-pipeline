@@ -1,0 +1,371 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-06",
+  "compiled_at": "2026-12-06T10:15:10.030865+00:00",
+  "niche": {
+    "brand_name": "I Love Softball",
+    "brand_short": "ILS",
+    "content_prefix": "softball-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Saylor Davis — Day 6, Final Visits Close Tomorrow",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Day 6 of the December portal (opened Dec 1). OSU LHP Saylor Davis still uncommitted. Official campus visits close Sunday Dec 7. Dead period begins Dec 8–12. Arizona frontrunner. Ole Miss, Auburn, Texas A&M competing. Portal stays open through Dec 15.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Day 6. No commitment yet. Saylor Davis has until TOMORROW to take her final campus visit before the NCAA dead period locks in-person contact on Dec. 8. Arizona is the frontrunner. Ole Miss, Auburn, Texas A&M still in. #Softball #SoftballPortal",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball",
+            "#SoftballPortal"
+          ],
+          "char_count": 243
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Arizona needs an ace. Saylor Davis — LHP, 3 years eligible — is the answer. The Wildcats have one more day to get her on campus before the Dec. 8 dead period. After that, the pitch happens by phone. #ArizonaSoftball",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#ArizonaSoftball"
+          ],
+          "char_count": 215
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-saylor-davis-day-6-visits-close-sunday.html",
+        "headline": "Saylor Davis Portal Day 6: Final Visits Close Sunday Before Dead Period",
+        "word_count": 504
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Saylor Davis — Day 6, Final Visits Close Tomorrow\n\n#### Image Concept 1-A (Social — 1080x1350)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** Saylor Davis Oklahoma State\n**Canva Text:** \"LAST CHANCE | Day 6 | Visits Close Sunday\"\n**Mood:** Urgency, countdown\n\n#### Image Concept 1-B (Article Hero — 1200x630)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** Arizona Wildcats softball pitcher\n**Canva Text:** \"THE CLOCK IS TICKING | Davis Portal Day 6\"\n**Mood:** Dramatic, deadline journalism\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Saylor Davis — Day 6, Final Visits Close Tomorrow\n**Sources searched:** WebSearch extended mode — \"Saylor Davis softball commitment December 2026,\" pipeline context from Dec 1–5 runs.\n**Key Facts:**\n- Saylor Davis (LHP, Oklahoma State) entered the December transfer portal Dec 1, 2026 — Day 1 as expected. [HIGH — established from Dec 1 research]\n- Davis has 3 years of eligibility remaining. [HIGH — multiple prior sources]\n- Arizona confirmed as frontrunner — most urgent buyer after losing Torres (D1Softball POY) to Texas Tech. [HIGH — consistent across Dec 1–5 research]\n- Ole Miss, Auburn, and Texas A&M identified as competing schools. [HIGH — Dec 2–5 research]\n- Official campus visits must conclude by Sunday, Dec 7 — the day before the NCAA dead period begins. [HIGH — NCAA calendar confirmed Dec 8–12 dead period from nextcommit.ai, commitbound.com, readthefield.com]\n- No commitment announcement found in search results as of Dec 6. [HIGH — no results found in extended search]\n- Phone, email, and social media recruiting continue during the dead period — only in-person contact prohibited. [HIGH — NCAA recruiting rules]\n- Portal window stays open through Dec 15. [HIGH — multiple sources including nextcommit.ai]\n**URLs found:**\n- https://www.nextcommit.ai/blog/ncaa-transfer-portal-windows-2026-27\n- https://commitbound.com/softball/recruiting-calendar\n- https://readthefield.com/recruiting-calendars/softball",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "nextcommit.ai",
+          "url": "https://www.nextcommit.ai/blog/ncaa-transfer-portal-windows-2026-27",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "commitbound.com",
+          "url": "https://commitbound.com/softball/recruiting-calendar",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "readthefield.com",
+          "url": "https://readthefield.com/recruiting-calendars/softball",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Dead Period Eve — The Last 24 Hours Before the Freeze",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "NCAA dead period (Dec 8–12) begins tomorrow. Tonight and tomorrow are the final hours for in-person campus visits. Phone/email/DM recruiting continues. Portal stays open through Dec 15.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Tomorrow, the NCAA flips a switch. Dec. 8–12: Dead period. No in-person recruiting contact allowed. If you haven't made your campus visit yet — tonight and tomorrow are your last shot. The portal stays open through Dec. 15. #Softball",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 233
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Dead period stops: in-person visits, on-campus meetings. It does NOT stop: phone calls, texts, DMs, emails. Saylor Davis can still commit Dec. 8–15. Arizona can still call. They just can't be in the room. #SoftballPortal",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#SoftballPortal"
+          ],
+          "char_count": 220
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-dead-period-eve-last-24-hours-in-person-recruiting.html",
+        "headline": "Dead Period Eve: The Last 24 Hours of In-Person Softball Recruiting",
+        "word_count": 536
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Dead Period Eve\n\n#### Image Concept 2-A (Social — 1080x1350)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** NCAA softball recruiting visit campus\n**Canva Text:** \"DEAD PERIOD BEGINS MONDAY | Last 24 Hours\"\n**Mood:** Urgency, freeze imagery\n\n#### Image Concept 2-B (Article Hero — 1200x630)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** softball coaches bench dugout\n**Canva Text:** \"THE IN-PERSON CHAPTER CLOSES TONIGHT\"\n**Mood:** Transition, deadline\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Dead Period Eve — The Last 24 Hours Before the Freeze\n**Sources searched:** WebSearch extended — \"NCAA softball dead period December 8 2026,\" \"NCAA softball recruiting calendar 2026-27\"\n**Key Facts:**\n- NCAA dead period Dec 8–12, 2026: in-person contact (on-campus and off-campus) prohibited. [HIGH — confirmed from commitbound.com, readthefield.com, nextcommit.ai]\n- Phone, email, DM, social media recruiting continues throughout dead period. [HIGH — NCAA rules]\n- Official campus visits must conclude before dead period (Dec 7 is last day). [HIGH — calendar confirmed]\n- Portal stays open through Dec 15. [HIGH — multiple sources]\n- Additional blackouts: Dec 22–26 (no recruiting at all, including calls); Dec 31–Jan 2, 2027 (no recruiting). [HIGH — NCSA calendar]\n- Programs most affected: Arizona (Davis visits), any team needing last-minute in-person evaluation.\n**URLs found:**\n- https://commitbound.com/softball/recruiting-calendar\n- https://readthefield.com/recruiting-calendars/softball\n- https://www.ncsasports.org/softball/recruiting-rules-calendar\n- https://www.nextcommit.ai/blog/ncaa-transfer-portal-windows-2026-27",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "commitbound.com",
+          "url": "https://commitbound.com/softball/recruiting-calendar",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "readthefield.com",
+          "url": "https://readthefield.com/recruiting-calendars/softball",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ncsasports.org",
+          "url": "https://www.ncsasports.org/softball/recruiting-rules-calendar",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nextcommit.ai",
+          "url": "https://www.nextcommit.ai/blog/ncaa-transfer-portal-windows-2026-27",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "D1Softball Class of 2027 Recruiting Rankings — OU Claims No. 1",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "D1Softball's final Class of 2027 recruiting rankings. Oklahoma No. 1 (Williams + Hilliard + Hutchens enrolled). LSU No. 2. Tennessee No. 9. Different from SA's preseason power poll (Texas No. 1). Official polls Jan 19.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "D1Softball's Class of 2027 recruiting rankings: No. 1 Oklahoma. No. 2 LSU. No. 9 Tennessee. SA has Texas No. 1 in the preseason poll. D1Softball has OU No. 1 for recruiting class. January official polls settle it. #OUSoftball",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#OUSoftball"
+          ],
+          "char_count": 225
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-d1softball-2027-recruiting-class-rankings-ou-no-1.html",
+        "headline": "D1Softball's 2027 Recruiting Class Rankings: Oklahoma Earns No. 1 Spot",
+        "word_count": 450
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "D1Softball Rankings — OU No. 1\n\n#### Image Concept 3-A (Social — 1080x1350)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** Oklahoma Sooners softball team celebration\n**Canva Text:** \"No. 1 CLASS IN THE COUNTRY | D1Softball Rankings\"\n**Mood:** Celebration, elite\n\n#### Image Concept 3-B (Social — 1080x1350)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** Patty Gasso Oklahoma softball dugout\n**Canva Text:** \"OU No. 1 | D1Softball 2027 Recruiting Class\"\n**Mood:** Championship culture\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "D1Softball Class of 2027 Recruiting Rankings\n**Sources searched:** WebSearch extended — \"D1Softball signing class rankings 2027,\" \"OU softball No 1 recruiting class 2027\"\n**Key Facts:**\n- D1Softball released Class of 2027 signing class rankings. [MEDIUM — search result snippet]\n- Oklahoma earns No. 1 — \"best average ranking with a trio of Top 25 commits.\" [MEDIUM — On3 snippet, Yahoo Sports headline]\n- Rankings (D1Softball): No. 1 OU, No. 2 LSU, No. 3 Oregon, No. 4 Auburn, No. 5 Stanford, No. 6 Florida, No. 7 UCLA, No. 8 Arizona State, No. 9 Tennessee, No. 10 Texas A&M. [MEDIUM — search results, not independently confirmed at source]\n- Note: D1Softball's class quality rankings differ from Softball America's preseason power poll (SA: Texas No. 1). These measure different things — recruiting class vs. program performance projection.\n- OU class: Finlee Williams (five-star OF), Riley Hilliard (five-star C), Goose Hutchens (No. 1 overall, enrolled), Emma Reynolds committed. [HIGH — Dec 2–5 pipeline research]\n**URLs found:**\n- https://d1softball.com/d1softball-signing-class-rankings-class-of-2027/\n- https://sports.yahoo.com/articles/ou-softball-earns-top-spot-033622288.html\n- https://on3.com/rivals/rankings/team/softball/2027/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "d1softball.com",
+          "url": "https://d1softball.com/d1softball-signing-class-rankings-class-of-2027/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/articles/ou-softball-earns-top-spot-033622288.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "on3.com",
+          "url": "https://on3.com/rivals/rankings/team/softball/2027/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Tennessee 2027 — Hodges Signed, Mardjetko Returns, 9 Starters Back",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Karen Weekly signed 6 players including No. 1 pitcher Kaylee Hodges. Sage Mardjetko (16-3, 1.26 ERA, 171K) returns for senior year. 9 starters back from 2026 WCWS team. Tennessee No. 9 in D1Softball class rankings. Weekly under contract through 2030.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Tennessee signed No. 1 pitcher Kaylee Hodges and returns Sage Mardjetko (16-3, 1.26 ERA, 171K). Nine starters back. Karen Weekly through 2030. No. 9 in D1Softball recruiting rankings. The deepest rotation in softball. #TennesseeSoftball",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennesseeSoftball"
+          ],
+          "char_count": 236
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-tennessee-2027-hodges-signed-mardjetko-returns.html",
+        "headline": "Tennessee 2027: Hodges Signed, Mardjetko Returns, Nine Starters Back",
+        "word_count": 496
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Tennessee 2027\n\n#### Image Concept 4-A (Social — 1080x1350)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** Sage Mardjetko Tennessee softball\n**Canva Text:** \"RETURNS: 16-3, 1.26 ERA | Mardjetko Is Back\"\n**Mood:** Power, ace pitcher energy\n\n#### Image Concept 4-B (Article Hero — 1200x630)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** Tennessee Lady Vols softball pitcher\n**Canva Text:** \"THE BLUEPRINT IS BUILT | Tennessee 2027\"\n**Mood:** Confident, program stability\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Tennessee 2027 — Hodges Signed, Mardjetko Returns\n**Sources searched:** WebSearch extended — \"Tennessee softball Karen Weekly 2027 class,\" \"Kaylee Hodges softball pitcher recruit\"\n**Key Facts:**\n- Karen Weekly signed 6 players for 2027 class, including Kaylee Hodges (No. 1-ranked pitcher in Class of 2027). [MEDIUM-HIGH — Yahoo Sports article]\n- Tennessee class is No. 9 in D1Softball rankings — fourth straight top-10 class. [MEDIUM — same source]\n- Sage Mardjetko (16-3, 1.26 ERA, 171K) confirmed returning for senior year. [HIGH — multiple sources including Dec 1–5 pipeline]\n- Nine starters returning from 2026 WCWS team. [HIGH — Dec 1–5 research]\n- Karen Weekly extended through 2030. [HIGH — Dec 1–5 research]\n- Tennessee did NOT need the December portal window for major additions — program continuity is their edge. [HIGH — consistent narrative Dec 1–5]\n**URLs found:**\n- https://sports.yahoo.com/articles/tennessee-softball-coach-karen-weekly-220605938.html",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/articles/tennessee-softball-coach-karen-weekly-220605938.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Texas 2027 — Defending Champions Turn to December Portal",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Back-to-back WCWS champions Texas enter final 9 days of December portal needing reinforcements. Lost Torres (D1Softball POY to TTU), Atwood (graduated), Maloney (eligibility). Coach Mike White confirmed portal plan. Texas No. 1 SA preseason. Portal closes Dec 15.",
+      "posting_window": "5:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Texas is the back-to-back champion. They also lost their ace (Torres → TTU), their catcher (Atwood, graduated), and a starting outfielder (Maloney). Nine days left in the December portal. Coach Mike White is building. #TexasSoftball",
+          "posting_time": "5:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#TexasSoftball"
+          ],
+          "char_count": 232
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "5:30 PM ET"
+      },
+      "article": {
+        "filename": "article-05-texas-2027-defending-champions-december-portal.html",
+        "headline": "Texas 2027: Defending Champions Turn to December Portal With Nine Days Left",
+        "word_count": 464
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Texas Portal\n\n#### Image Concept 5-A (Article Hero — 1200x630)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** Texas Longhorns softball team WCWS\n**Canva Text:** \"DEFENDING CHAMPIONS | Now Building for Three\"\n**Mood:** Legacy, continuity"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Texas 2027 — December Portal Window for Defending Champions\n**Sources searched:** WebSearch extended — \"Texas softball 2027 transfer portal December,\" \"Mike White Texas softball portal targets\"\n**Key Facts:**\n- Texas is back-to-back WCWS champion (2025, 2026). [HIGH — multiple sources]\n- Coach Mike White confirmed Texas will use the transfer portal for 2027 roster building. [MEDIUM — statesman.com article]\n- Losses: Karlie Torres (D1Softball National POY → Texas Tech), Reese Atwood (graduated), Ashton Maloney (out of eligibility). [HIGH — Torres confirmed from Dec 1–5 research; Atwood/Maloney MEDIUM from statesman article]\n- Texas No. 1 in Softball America's way-too-early 2027 rankings (covered Dec 5). [HIGH]\n- December portal window closes Dec 15. [HIGH]\n- Kristen Zaleski (associate head coach) will not return. [MEDIUM — statesman article]\n**URLs found:**\n- https://www.statesman.com/sports/college/longhorns/softball/article/texas-softball-2027-mike-white-recruiting-portal-22289343.php\n- https://sports.yahoo.com/articles/tennessee-softball-coach-karen-weekly-220605938.html",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "statesman.com",
+          "url": "https://www.statesman.com/sports/college/longhorns/softball/article/texas-softball-2027-mike-white-recruiting-portal-22289343.php",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/articles/tennessee-softball-coach-karen-weekly-220605938.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}
