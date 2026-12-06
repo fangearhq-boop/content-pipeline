@@ -3,6 +3,17 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 6, 2026
+
+| 2026-12-06 | Sorana Cirstea reverses retirement — Instagram post Dec 4: "So see you a bit more on the court in 2027!" after career-best 2026 season (first WTA top 20, WTA 1000 SF loss to Gauff, year-end No. 16). Sources: WTA Tennis official (wtatennis.com), tennisuptodate | T2 | X, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-06 | Brisbane International 2027 field — Rybakina (No. 1) leads women's draw; Swiatek makes Brisbane debut (chose over United Cup); Osaka returns (5th appearance, first since 2024); men's: Zverev (No. 1), Medvedev (defending champ), de Minaur. Jan. 3–10 Queensland Tennis Centre. Sources: WTA Tennis official, tennistourtalk, essentiallysports | T2 | X, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-06 | Six Kings Slam update — Medvedev (not Tien) confirmed as Sinner replacement for rescheduled Dec. 27–30 Riyadh event; full field: Alcaraz, Djokovic, Zverev, Fritz, de Minaur, Medvedev; Netflix exclusive; Sinner targeting spring clay. Sources: puntodebreak.com, tennisuptodate.com (Nov 29) | T2 | X, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 2 Tien replaces Sinner for original Oct date → Dec event has Medvedev) |
+| 2026-12-06 | Alex Eala WTA court time record — 117h10m on WTA Tour courts in 2026 (OptaAce), more than any other player; career-high No. 15 (started at No. 53); DC Open title; Wimbledon 4R (career-best Slam); first Philippine player in WTA top 100 since records began 1975. Sources: tennis365.com (OptaAce), heavy.com, WTA official | T2 | X, FB, Article | Elena Voss; NEW ANGLE (Dec 4 year-end wrap mentioned No. 15 → dedicated court-time record profile) |
+| 2026-12-06 | Next Gen ATP Finals draw day preview — draw ceremony Dec. 7 at PalaCalafiore, Reggio Calabria; event Dec. 9–13; matchup angles: Landaluce (No. 1 seed) vs. Blanch (USA), youngest qualifier ever Kouamé (FRA, 18), wildcard Basile (ITA) on home soil; sessions Dec 9 at 14:00+19:30 CET; final Dec. 13. Sources: ATP Tour official, tennistemple.com | T2 | X, FB, Article | Marcus Cole; FOLLOW-UP (Dec 1 field, Dec 4 preview, Dec 5 format/seedings → draw day preview) |
+
+---
+
+
 ## December 5, 2026
 
 | 2026-12-05 | 2027 AO wildcards — Tennis Australia confirms first six main-draw wildcards (Nov. 29): Emerson Jones (18, AUS) + Dane Sweeny (AUS) win domestic Pro Tour points race; Basavareddy (USA) + Shimabukuro (JPN) win Asia-Pacific Play-off; Brantmeier (USA) first AO main draw; Shi Han (CHN). Sources: ausopen.com official, tennis365, tennisuptodate | T2 | X, FB, Article | Ryan Calloway; NEW STORY |

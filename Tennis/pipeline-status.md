@@ -1,6 +1,36 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-05
+## Current Run: 2026-12-06
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Cirstea reversal (wtatennis.com official Dec 4); Brisbane 2027 field (WTA official); Six Kings Slam Medvedev update (puntodebreak/tennisuptodate Nov 29); Eala 117h record (tennis365 OptaAce); NGAF draw day (ATP Tour official) |
+| Story History Check | COMPLETE | S1 NEW STORY (Cirstea not prev. covered); S2 NEW STORY (Brisbane 2027 field not prev. covered); S3 FOLLOW-UP (Dec 2 Tien/Sinner → Dec event has Medvedev); S4 NEW ANGLE (Dec 4 year-end wrap mentioned No. 15 → dedicated record profile); S5 FOLLOW-UP (Dec 1,4,5 → draw day preview) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (0 T1, 5 T2); bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; WTA official for S1,S2; puntodebreak/tennisuptodate for S3; OptaAce via tennis365 for S4; ATP Tour official for S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, ET posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×1, S3×1, S4×1, S5×2); all ≤280 chars; correct #### Text Post — TIME ET format with backticks |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; engagement questions; correct format |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 imagn concepts across 5 stories; player-name-only search terms |
+| Articles (5) | COMPLETE | article-01 Cirstea reversal (Elena Voss T2 ~550w); article-02 Brisbane field (Marcus Cole T2 ~600w); article-03 Six Kings Medvedev (Ryan Calloway T2 ~550w); article-04 Eala record (Elena Voss T2 ~560w); article-05 NGAF draw (Marcus Cole T2 ~550w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 44 claims, 86% HIGH; 4 flagged (Cirstea age MEDIUM; Medvedev field no ATP official; Eala win-loss discrepancy; session times single-source); articles written conservatively on flagged claims |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles, 5 images; posting window warnings (pre-existing format mismatch) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, imagn source |
+| Review Dashboard | COMPLETE | review-dashboard.html — 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | tfr-postplanner-2026-12-06.xlsx (7 posts); tfr-postplanner-tobi-2026-12-06.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 6 section prepended to Tennis/story-history.md |
+
+- **Stories:** 5 stories (0 Tier 1, 5 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3])
+- **Key stories:** Cirstea reverses 2027 retirement (WTA official); Brisbane 2027 field confirmed (Swiatek debut/Rybakina/Osaka); Six Kings Slam Medvedev replaces Sinner for Dec event; Eala 117h WTA court time record (OptaAce); NGAF draw day preview
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); posting window format mismatch (pre-existing)
+
+---
+
+## Previous Run: 2026-12-05
 
 | Step | Status | Notes |
 |------|--------|-------|
