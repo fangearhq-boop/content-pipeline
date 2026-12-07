@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 7, 2026
+
+| 2026-12-07 | ATP year-end No. 1 — Alexander Zverev claims first career year-end No. 1; full top 10: Zverev, Sinner, Alcaraz, Shelton, Medvedev, Fils, Cobolli, Tiafoe, Fritz, Jodar; three first-timers (Fils, Cobolli, Jodar). Sources: atptour.com official, Yahoo Sports, tennishead.net | T2 | X, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-07 | WTA year-end rankings — Rybakina No. 1 (8,099 pts), Andreeva career-high No. 2 after WTA Finals win, Sabalenka No. 3, Swiatek drops to No. 9 from No. 2 at 2025 year-end (42-16 record, one title: Toronto); Andreescu resurgence noted. Sources: wtatennis.com official, tennisuptodate.com, khelnow.com | T2 | X, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-07 | Next Gen ATP Finals draw confirmed — draw done Dec. 7; Landaluce (No. 1, ESP) Group A; Kouamé (No. 2, FRA, 18 — youngest qualifier ever) Group B; Blanch (No. 5, USA); Basile (ITA wildcard); event Dec. 9–13 PalaCalafiore Reggio Calabria; Sakamoto (JPN) also in field. Sources: 2026 NGAF Wikipedia, atptour.com, Sky Sport Italia | T2 | X, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 5 field, Dec 6 draw day preview → draw confirmed) |
+| 2026-12-07 | Wawrinka retirement reflections — Stan Wawrinka (Oct 27 final match, Basel vs. Lehecka) describes "three days alone in a hotel" as the moment he knew; 3 Slams (AO 2014, RG 2015, USO 2016), 590 wins, career-high No. 3, 24-year career, retired at 41. Sources: atptour.com retirement announcement, atptour.com Basel farewell, Sky Sports, flashscore | T2 | X, FB, Article | Elena Voss; NEW STORY (follow-up to Oct retirement; Dec reflection interview) |
+| 2026-12-07 | 2027 Australian Open preview — Rybakina defends AO title + 2,000 pts (largest Jan defense on tour); Andreeva (No. 2) seeks first Slam; Swiatek (No. 9) needs restart; Zverev enters as ATP No. 1 hunting first AO title; Sinner (No. 2), Alcaraz (No. 3) top men's field; wildcards (Jones, Sweeny etc.) from Dec 5 coverage. Sources: khelnow.com, atptour.com, wtatennis.com | T2 | X, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
 ## December 6, 2026
 
 | 2026-12-06 | Sorana Cirstea reverses retirement — Instagram post Dec 4: "So see you a bit more on the court in 2027!" after career-best 2026 season (first WTA top 20, WTA 1000 SF loss to Gauff, year-end No. 16). Sources: WTA Tennis official (wtatennis.com), tennisuptodate | T2 | X, FB, Article | Elena Voss; NEW STORY |
