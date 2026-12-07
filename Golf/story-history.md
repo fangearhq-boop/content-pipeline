@@ -2,6 +2,45 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-12-07
+
+### STORY 1: Hero World Challenge — Scheffler Wins Third Title; 22-Under 266, Beats Young by 2
+- **Tier:** 1
+- **Category:** Scottie Scheffler / Hero World Challenge / Cameron Young / Albany Golf Club / Bahamas
+- **Key facts:** Final score: 22-under 266; final round 64; beats Young by 2; third Hero title in four years; fourth win of 2026 season; $1M prize
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Tiger Woods Finishes Last at Hero World Challenge — Emotional Return
+- **Tier:** 1
+- **Category:** Tiger Woods / Hero World Challenge / Comeback / Albany Golf Club
+- **Key facts:** Woods finishes last of 19 players; 12-over par; final round 75; emotional return to competitive golf; reflects on comeback
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: LIV Golf Aftermath — PGA Tour No Returns; Rahm Rejects LIV 2.0; Q-School Results
+- **Tier:** 1
+- **Category:** LIV Golf / PGA Tour / Jon Rahm / Tiger Woods / Q-School / Brian Rolapp
+- **Key facts:** PGA Tour Commissioner Rolapp: "no plans" for returning member program; Tiger: Tour "in best position ever"; Rahm rejects LIV 2.0, contract termination talks; Q-School: Kozuma qualified, Jang/Morgan missed
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Grant Thornton Invitational Preview — Korda, Finau; Dec. 11-13, Naples, $4.1M
+- **Tier:** 2
+- **Category:** Grant Thornton Invitational / Nelly Korda / Tony Finau / LPGA / PGA Tour
+- **Key facts:** Dec 11-13, Tiburon Golf Club Naples FL; $4.1M purse; PGA+LPGA team format; Korda-Finau headline pairing; wins don't count toward official records
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: PGA Tour 2026 Season Wrapped — RSM Classic Final Event; Q-School; 2027 Outlook
+- **Tier:** 2
+- **Category:** PGA Tour / RSM Classic / Q-School / 2027 Season
+- **Key facts:** RSM Classic last PGA Tour event 2026; LIV Golf gone; Scheffler world No. 1 with 4 wins; Q-School finalizing 2027 field; Woods comeback narrative
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+---
+
 ## 2026-12-05
 
 ### STORY 1: Hero World Challenge R2 — Scheffler -10 Leads, Fitzpatrick Stumbles
