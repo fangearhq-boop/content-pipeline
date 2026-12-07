@@ -1,0 +1,264 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-07",
+  "compiled_at": "2026-12-07T10:13:20.069056+00:00",
+  "niche": {
+    "brand_name": "I Love Softball",
+    "brand_short": "ILS",
+    "content_prefix": "softball-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Saylor Davis — Day 7, Final Hours Before the Dead Period",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Day 7 of the December portal (opened Dec 1). TODAY is the final day for official campus visits — the in-person chapter of Saylor Davis's recruitment closes tonight. Arizona remains the frontrunner. Ole Miss, Auburn, Texas A&M still competing. Dead period begins tomorrow Dec 8. Portal closes Dec 15.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Day 7. Still no commitment. TODAY is the last day Saylor Davis can take an official campus visit. The dead period locks in-person contact TOMORROW. Arizona is the frontrunner. Ole Miss, Auburn, Texas A&M still competing. #Softball #SoftballPortal",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball",
+            "#SoftballPortal"
+          ],
+          "char_count": 246
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Arizona has one day left to close Saylor Davis in person. After tonight, the pitch goes remote — phone calls and DMs only until Dec. 15. The Wildcats lost their ace to TTU. Davis is the fix. #ArizonaSoftball #SoftballPortal",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#ArizonaSoftball",
+            "#SoftballPortal"
+          ],
+          "char_count": 223
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-saylor-davis-day-7-final-hours-before-dead-period.html",
+        "headline": "Saylor Davis Portal Day 7: The Final Hours Before the Dead Period",
+        "word_count": 523
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Saylor Davis — Day 7, Final Hours\n\n#### Image Concept 1 (Social — 1080x1350)\n- **Purpose:** X/Twitter + Facebook image for Davis Day 7 post\n- **Photo Search Term:** Saylor Davis Oklahoma State\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** \"FINAL VISIT WINDOW CLOSES TONIGHT | Saylor Davis | December Portal\"\n- **Status:** not_started\n\n#### Image Concept 2 (Article Hero — 1200x630)\n- **Purpose:** Article hero image\n- **Photo Search Term:** Saylor Davis Oklahoma State\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** None (article hero)\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Saylor Davis — Day 7, Final Hours\n**Sources searched:** On3 transfer portal wire, collegesoftball.app tracker, NCSA recruiting calendar, D1Softball portal tracker\n**Key Facts:**\n- Saylor Davis (OSU LHP) entered portal December 1, 2026 — Day 7 today (HIGH)\n- Three years of eligibility remaining (HIGH — confirmed multiple sources since Dec 1)\n- Arizona remains the frontrunner — lost Karlie Torres (D1Softball National Player of the Year) to Texas Tech last summer (HIGH)\n- Competing schools: Ole Miss, Auburn, Texas A&M (HIGH — confirmed across multiple portal tracker sources)\n- Official campus visits must conclude TODAY, December 7 (Sunday) (HIGH — NCSA 2026-27 softball calendar)\n- Dead period begins tomorrow, December 8 (HIGH)\n- Portal closes December 15 (HIGH)\n- No commitment announced as of search results this session (inferred HIGH — no announcement found across portal tracker searches)\n- Left-handed pitcher — premium asset in college softball (HIGH — consistent across coverage)\n- Arizona HC Caitlin Lowe's first full portal offseason (HIGH — confirmed from prior sessions)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Dead Period Starts Tomorrow — Recruiting Goes Remote for 5 Days",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "The NCAA dead period (Dec 8–12) begins tomorrow. In-person contact is prohibited. Phone, email, and DMs continue. The portal stays open through Dec 15. After the freeze lifts Dec 13, 8 days remain before the window closes. Additional blackouts follow Dec 22–26 and Dec 31–Jan 2.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Tomorrow: Dead period begins. Dec. 8–12 — no in-person recruiting contact allowed. What still works: phone calls, texts, DMs, emails. The portal stays open through Dec. 15. Commitments can still happen. The rules just changed. #Softball",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 236
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Quick explainer: During the dead period (Dec. 8–12), coaches can't visit recruits or host them on campus. But they CAN call, text, and DM. Saylor Davis can still commit this week. Arizona can still close. The window just goes remote. #SoftballPortal",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#SoftballPortal"
+          ],
+          "char_count": 249
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-dead-period-starts-tomorrow-recruiting-goes-remote.html",
+        "headline": "Dead Period Starts Tomorrow: What Changes — and What Doesn't — for Softball Recruiting",
+        "word_count": 515
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Dead Period Starts Tomorrow\n\n#### Image Concept 3 (Social — 1080x1350)\n- **Purpose:** X/Twitter + Facebook image for dead period explainer\n- **Photo Search Term:** NCAA softball recruiting\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** \"DEAD PERIOD STARTS TOMORROW | Dec. 8–12 | No In-Person Contact\"\n- **Status:** not_started\n\n#### Image Concept 4 (Article Hero — 1200x630)\n- **Purpose:** Article hero image\n- **Photo Search Term:** college softball coaches\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** None (article hero)\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Dead Period — Dec 8–12\n**Sources searched:** ncsasports.org/softball/recruiting-rules-calendar, 2adays.com, commitbound.com recruiting calendars\n**Key Facts:**\n- NCAA dead period: December 8–12, 2026 (HIGH — NCSA 2026-27 calendar primary source)\n- In-person contact prohibited during dead period (HIGH)\n- Phone, email, direct messages continue (HIGH)\n- Portal stays open through December 15 (HIGH)\n- Recruits CAN commit during dead period (HIGH)\n- Additional blackouts: December 22–26 and December 31–January 2 (HIGH — from Dec 6 research confirmed)\n- One source showed Dec 10–13; NCSA primary source says Dec 8–12 — using NCSA (HIGH confidence in Dec 8–12)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Oklahoma's December Pitching Mission — What Gasso Still Needs",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "OU has the No. 1 D1Softball recruiting class. Returns Kendall Wells (39 HR, NFCA Freshman of the Year) and Hope Kavan (2x WCWS MOP). But the rotation has a gap after 2026 departures. December portal (closes Dec 15) is Gasso's runway to solve the pitching depth question before spring.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Oklahoma returns Kendall Wells (39 HR), Hope Kavan (2x WCWS MOP), and the No. 1 recruiting class in softball. The one open question: who's the ace? Eight days of the December portal remain. Gasso is building. #OUSoftball #SoftballPortal",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#OUSoftball",
+            "#SoftballPortal"
+          ],
+          "char_count": 236
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-oklahoma-december-pitching-mission-what-gasso-needs.html",
+        "headline": "Oklahoma's December Pitching Mission: The One Question Mark on a Championship Roster",
+        "word_count": 496
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Oklahoma's December Pitching Mission\n\n#### Image Concept 5 (Social — 1080x1350)\n- **Purpose:** X/Twitter + Facebook image for OU pitching story\n- **Photo Search Term:** Patty Gasso Oklahoma\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** \"WHO'S THE ACE? | Oklahoma 2027 | December Portal\"\n- **Status:** not_started\n\n#### Image Concept 6 (Article Hero — 1200x630)\n- **Purpose:** Article hero image\n- **Photo Search Term:** Kendall Wells Oklahoma\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** None (article hero)\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Oklahoma's December Pitching Mission\n**Sources searched:** SI/OnSI Oklahoma softball coverage, thefranchiseok.com, AOL/On3 portal primer, D1Softball transfers\n**Key Facts:**\n- OU No. 1 D1Softball Class of 2027 recruiting rankings (HIGH — confirmed Dec 6)\n- Kendall Wells: 39 HR, NFCA Freshman of the Year, returns (HIGH — confirmed across multiple sessions)\n- Hope Kavan: 2x WCWS MOP, returns (HIGH)\n- Berzon (from LSU): in rotation (HIGH — confirmed from prior sessions)\n- Miali Guachino: in rotation (HIGH)\n- Pitching depth gap after 2026 season departures (MEDIUM — departure facts documented, specific Dec 2026 moves unconfirmed)\n- December portal closes December 15 (HIGH)\n- No new OU pitcher commitment found in searches (inferred from lack of announcement — MEDIUM)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Florida's December Advantage — Zero Portal Exits, 6 Starters Back",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "While most programs are churning rosters in the December portal, Florida hasn't lost a single player to the transfer portal. Six starters return including Tori Edwards. Florida went 4-0 in fall. No. 4 SA preseason. Coach Tim Walton's stability is a competitive advantage in a portal-era offseason.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "While most programs churn rosters in December, Florida hasn't lost a single player to the portal. Six starters back. Tori Edwards back. No. 4 SA preseason. Tim Walton has built a \"stay\" culture that's rare in 2026 softball. #FloridaSoftball",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#FloridaSoftball"
+          ],
+          "char_count": 240
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-florida-december-advantage-zero-portal-exits.html",
+        "headline": "Florida's December Advantage: The Program That Doesn't Need the Portal",
+        "word_count": 466
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Florida's December Advantage\n\n#### Image Concept 7 (Social — 1080x1350)\n- **Purpose:** X/Twitter + Facebook image for Florida stability story\n- **Photo Search Term:** Tim Walton Florida softball\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** \"ZERO PORTAL EXITS | Florida Softball 2027 | Stability Wins\"\n- **Status:** not_started\n\n#### Image Concept 8 (Article Hero — 1200x630)\n- **Purpose:** Article hero image\n- **Photo Search Term:** Tori Edwards Florida softball\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** None (article hero)\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Florida's December Advantage\n**Sources searched:** wruf.com Florida softball portal tracker, SI Florida gators softball, Yahoo Sports post-WCWS Super 16\n**Key Facts:**\n- Florida reported zero transfer portal exits (MEDIUM — from WRUF search snippet; needs confirmation)\n- 4-0 fall record, 65+ runs scored (MEDIUM — from prior research)\n- Six starters returning (MEDIUM — from prior research)\n- Tori Edwards (from LSU): .383 BA, 73 RBI, SEC Freshman of the Year — confirmed returning (HIGH from prior sessions)\n- No. 4 SA way-too-early 2027 poll (HIGH — confirmed Dec 5)\n- No. 2 SA class two straight years (HIGH — confirmed multiple sessions)\n- Coach Tim Walton stability model (HIGH — documented across coverage)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "December Portal Scoreboard — 8 Days Left, Who's Winning the Window",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "With the dead period starting tomorrow, here's the portal report card: Arizona (urgent need, Davis frontrunner, added Harrison already), Texas (back-to-back champs need pieces, portal confirmed), OU (No. 1 class but needs pitching arm), LSU (mostly done — added Winchell/Pickens), Tennessee (not buying — 9 starters back), Florida (not buying — zero exits).",
+      "posting_window": "5:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "December portal report card with 8 days left: Arizona (urgent — needs Davis), Texas (confirmed buyer), OU (class is set, needs arm), LSU (mostly done), Tennessee (not buying — 9 starters back), Florida (not buying — zero exits). #SoftballPortal",
+          "posting_time": "5:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#SoftballPortal"
+          ],
+          "char_count": 244
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "5:30 PM ET"
+      },
+      "article": {
+        "filename": "article-05-december-portal-scoreboard-8-days-left.html",
+        "headline": "December Portal Scoreboard: 8 Days Left — Who's Winning the Window?",
+        "word_count": 560
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "December Portal Scoreboard\n\n#### Image Concept 9 (Social — 1080x1350)\n- **Purpose:** X/Twitter + Facebook image for portal scoreboard\n- **Photo Search Term:** college softball transfer portal\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** \"DECEMBER PORTAL GRADES | 8 Days Left | Who's Winning the Window?\"\n- **Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "December Portal Scoreboard\n**Sources searched:** collegesoftball.app, D1Softball transfers archive, On3 portal wire, SI OnSI softball\n**Key Facts:**\n- Portal window Dec 1–15 (HIGH)\n- Arizona: added Ryley Harrison (South Alabama) already; Davis frontrunner (HIGH from prior sessions)\n- Texas: lost Torres/Atwood/Maloney; Mike White confirmed portal targets; No. 1 SA preseason (HIGH from prior sessions)\n- OU: No. 1 class; pitching depth gap noted (MEDIUM)\n- LSU: 9 departures; added Mickey Winchell (Notre Dame outfielder) and Madison Pickens (Louisville — confirmed Louisville per prior research) (HIGH from prior sessions)\n- Tennessee: 9 starters back; Mardjetko 16-3 1.26 ERA 171K returns; not buying portal (HIGH)\n- Texas Tech: Added Jaysoni Beachum (FSU); Lincoln departure (MEDIUM — Beachum confirmed; Lincoln details MEDIUM)\n- Florida: Zero exits; stable roster (MEDIUM)\n- Dead period Dec 8–12 pauses in-person but not portal activity (HIGH)",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

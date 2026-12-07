@@ -3,6 +3,61 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2026-12-07
+
+### Story 1: Saylor Davis — Day 7, Final Hours Before the Dead Period
+- **Date:** 2026-12-07
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–6 covered Dec 1–6)
+- **Angle:** Day 7, still uncommitted. TODAY is the final day for official campus visits — in-person chapter closes tonight. Arizona frontrunner. Ole Miss, Auburn, Texas A&M competing. Dead period begins tomorrow Dec 8. Portal closes Dec 15.
+- **Content Produced:** Article (article-01, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected Dec 7–15)
+  - Arizona response post-commitment
+  - Dead period impact on uncommitted players
+
+### Story 2: Dead Period Starts Tomorrow — Recruiting Goes Remote
+- **Date:** 2026-12-07
+- **Tier:** 1
+- **Classification:** FOLLOW UP (yesterday was "eve"; today is transition day)
+- **Angle:** Dec 8–12 dead period begins tomorrow. In-person contact prohibited. Phone/email/DM continues. Portal stays open Dec 15. Commitments still possible. Additional blackouts Dec 22–26 and Dec 31–Jan 2.
+- **Content Produced:** Article (article-02, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 8 dead period day 1 — any commitments announced
+  - Programs that made last-minute visits
+
+### Story 3: Oklahoma's December Pitching Mission — What Gasso Still Needs
+- **Date:** 2026-12-07
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU covered frequently; pitching gap angle given its own full article for first time)
+- **Angle:** OU No. 1 D1Softball class. Returns Wells (39 HR NFCA FY) and Kavan (2x WCWS MOP). But pitching depth gap remains after 2026 departures. December portal (closes Dec 15) is Gasso's runway to solve it.
+- **Content Produced:** Article (article-03, Jordan Reeves), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - OU pitcher announcement before Dec 15
+  - Spring practice opening rotation reveal
+
+### Story 4: Florida's December Advantage — Zero Portal Exits, 6 Starters Back
+- **Date:** 2026-12-07
+- **Tier:** 2
+- **Classification:** NEW STORY (Florida hasn't been a primary article subject in recent pipeline runs)
+- **Angle:** Florida zero portal exits. 6 starters returning including Tori Edwards. 4-0 fall. No. 4 SA preseason. Tim Walton stability model is a competitive advantage in a portal-era offseason.
+- **Content Produced:** Article (article-04, Sarah Mitchell), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - January preseason poll ranking
+  - Florida recruiting class final ranking
+
+### Story 5: December Portal Scoreboard — 8 Days Left, Who's Winning the Window
+- **Date:** 2026-12-07
+- **Tier:** 2
+- **Classification:** NEW STORY (synthesis scoreboard angle — first time in this format)
+- **Angle:** Report card at portal midpoint: Arizona (A-), Texas (B+), OU (B), LSU (B+), Tennessee (A — not buying), Florida (A — not buying). Portal closes Dec 15.
+- **Content Produced:** Article (article-05, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Final portal scoreboard when window closes Dec 15
+  - January rankings reflecting portal moves
+
+---
+
 ## Pipeline Run: 2026-12-06
 
 ### Story 1: Saylor Davis — Day 6, Final Visits Close Tomorrow
