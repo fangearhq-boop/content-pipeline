@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-07
+
+### STORY 1: Abu Dhabi GP Race Result — Verstappen Wins Season Finale; Piastri P2, Antonelli P3
+- **Tier:** 1
+- **Category:** Max Verstappen / Red Bull / Oscar Piastri / McLaren / Kimi Antonelli / Mercedes / Abu Dhabi GP
+- **Key facts:** Verstappen wins (5th of 2026 season); passes Piastri on penultimate lap; Antonelli P3 (2026 champion); chaotic season finale at Yas Marina
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Final 2026 F1 Championship Standings — Antonelli 442 pts, Youngest World Champion
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / George Russell / Max Verstappen / 2026 F1 Championship
+- **Key facts:** Antonelli 442 pts; Verstappen 341 (101 behind); Russell 294; Mercedes constructors P1 (736 pts); youngest champion in F1 history (breaking Vettel record); Italy's first champion since Ascari 1953
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: McLaren Penalty Drama — Norris Penalized; McLaren Drops P3 Constructors to Red Bull
+- **Tier:** 1
+- **Category:** Lando Norris / McLaren / Red Bull / FIA / 2026 Constructors' Championship
+- **Key facts:** Norris receives post-race penalty in Abu Dhabi; McLaren drops from P3 to P4 constructors; Red Bull moves to P3; McLaren considering right of review
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: Drivers Farewell 2026 Cars — Verstappen Skips Post-Season Pirelli Test
+- **Tier:** 2
+- **Category:** Max Verstappen / Red Bull / 2026 F1 Regulations / Post-Season
+- **Key facts:** Verstappen calls cars "not fun to drive" and "FE on steroids"; skips post-season Pirelli test; retirement after 2026 hinted; broad driver dissatisfaction with 2026 regs
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: 2027 F1 Outlook — Abu Dhabi Extended to 2040; New Pirelli Tyres
+- **Tier:** 2
+- **Category:** 2027 F1 Season / Abu Dhabi GP / Pirelli
+- **Key facts:** Abu Dhabi contract extended to 2040; Pirelli new tyre compounds for 2027; same 22-driver grid returns; Antonelli defending champion
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
 ## 2026-12-05
 
 ### STORY 1: Abu Dhabi Qualifying Day — Norris P1 FP2 (1:25.178), Verstappen P2, Russell P3

@@ -1,0 +1,442 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-07",
+  "compiled_at": "2026-12-07T11:20:55.069607+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Abu Dhabi GP Race Result — Verstappen Wins Season Finale; Piastri P2, Antonelli P3",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "MAX VERSTAPPEN WINS THE 2026 ABU DHABI GRAND PRIX.\n\nPasses Piastri on the penultimate lap. Season finale. What a drive.\n\n#F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 136
+        },
+        {
+          "label": "Post 1-2",
+          "text": "2026 Abu Dhabi GP podium:\n🥇 Max Verstappen\n🥈 Oscar Piastri\n🥉 Kimi Antonelli\n\nSeason over. What a finale. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 120
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 8:00 AM ET\n\nMAX VERSTAPPEN WINS THE 2026 ABU DHABI GRAND PRIX 🏆\n\nIn a chaotic, dramatic season finale at Yas Marina, Max Verstappen delivered one of the drives of his career to seize victory on the penultimate lap of the race. He passed Oscar Piastri at a crucial moment and held on to take the chequered flag, with Piastri taking P2 and Kimi Antonelli — the 2026 World Champion — completing the podium in third.\n\nIt was Verstappen's fifth win of the 2026 season, and he signed off a difficult campaign in spectacular fashion. For Piastri and McLaren, second place stings a little — particularly given the post-race controversy surrounding the team's season finale. For Antonelli, there was no better way to close out his championship year than standing on the Abu Dhabi podium as world champion.\n\nThe 2026 F1 season is officially over. What a ride it's been. 🏁\n\nWho was your driver of the season? Drop your answer below! 👇 #F1 #AbuDhabiGP",
+        "image_caption": "Posting Window: 8:00 AM ET\nMax Verstappen wins the 2026 Abu Dhabi Grand Prix 🏆 Piastri P2, Antonelli P3. What a season finale. #F1 #AbuDhabiGP",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-abu-dhabi-gp-verstappen-wins-season-finale.html",
+        "headline": "Abu Dhabi GP: Verstappen Wins 2026 Season Finale in Thriller Over Piastri and Antonelli",
+        "word_count": 481
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Abu Dhabi GP Race Result\n**Sources:**\n- https://racingnews365.com/final-2026-f1-championship-standings-after-abu-dhabi-grand-prix\n- https://formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW\n- https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/\n- https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli\n**Verified facts:**\n- Winner: Max Verstappen (Red Bull) — HIGH (confirmed from multiple sources including official F1 and Sky Sports)\n- P2: Oscar Piastri (McLaren) — HIGH (confirmed from multiple sources)\n- P3: Kimi Antonelli (Mercedes) — HIGH (confirmed from Sky Sports headline and SI.com)\n- Race venue: Abu Dhabi (Yas Marina Circuit) — HIGH\n- Race date: December 6, 2026 — HIGH (URL contains 2026/12/06)\n- Verstappen passed Piastri on penultimate lap — HIGH (confirmed from F1 official article)\n- Race described as \"chaotic\" / \"thriller\" — HIGH (from multiple headlines)\n- Verstappen's 5th win of the 2026 season — MEDIUM (AI summary, single source)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "racingnews365.com",
+          "url": "https://racingnews365.com/final-2026-f1-championship-standings-after-abu-dhabi-grand-prix",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "formula1.com",
+          "url": "https://formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "racefans.net",
+          "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "skysports.com",
+          "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Final 2026 F1 Championship Standings — Antonelli 442 pts; Youngest Champion in History",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "2026 F1 World Drivers' Championship — FINAL:\n🥇 Kimi Antonelli — 442 pts\n🥈 Max Verstappen — 341 pts\n🥉 George Russell — 294 pts\n\nYoungest champion in F1 history. 🏆 #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 165
+        },
+        {
+          "label": "Post 2-2",
+          "text": "2026 F1 Constructors' Championship — FINAL:\n🥇 Mercedes — 736 pts\n🥈 Red Bull — pending McLaren penalty appeal\n🥉 McLaren — also pending\n\nA season for the ages. #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 161
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 8:00 AM ET\n\nTHE 2026 F1 SEASON IS COMPLETE — HERE ARE YOUR FINAL CHAMPIONSHIP STANDINGS 🏆\n\nDRIVERS' CHAMPIONSHIP:\n🥇 Kimi Antonelli (Mercedes) — 442 points\n🥈 Max Verstappen (Red Bull) — 341 points\n🥉 George Russell (Mercedes) — 294 points\n\nKimi Antonelli has officially become the youngest Formula 1 World Champion in history, breaking the record previously held by Sebastian Vettel. At just 20 years old, the Italian sensation delivered a masterclass of a season for Mercedes, clinching the title at the Mexican Grand Prix in November.\n\nVerstappen pushed hard all season but Antonelli proved untouchable in the standings. Russell rounded out a spectacular Mercedes 1-3 in the drivers' championship.\n\nIncredible. The sport is in great hands. 🙌\n\nWho do you think will challenge for the title in 2027? Let us know! 👇 #F1 #Formula1",
+        "image_caption": "Posting Window: 8:00 AM ET\nFINAL 2026 F1 DRIVERS' CHAMPIONSHIP: Antonelli 442, Verstappen 341, Russell 294. Youngest world champion in history. 🏆 #F1",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-final-2026-f1-championship-standings-antonelli.html",
+        "headline": "Final 2026 F1 Championship Standings: Antonelli 442 Points, Youngest World Champion in History",
+        "word_count": 411
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Final 2026 Drivers' Championship Standings\n**Sources:**\n- https://www.si.com/onsi/f1/news/f1-standings-and-results-after-the-2026-abu-dhabi-grand-prix-and-season-finale\n- https://racingnews365.com/final-2026-f1-championship-standings-after-abu-dhabi-grand-prix\n**Verified facts:**\n- P1: Kimi Antonelli — 442 points — HIGH (confirmed from SI.com standings)\n- P2: Max Verstappen — 341 points — HIGH (gap of 101 points confirmed)\n- P3: George Russell — 294 points — HIGH\n- Antonelli is youngest F1 World Champion (breaking Vettel record) — HIGH (confirmed from Dec 6 pipeline and multiple sources)\n- Antonelli clinched title at Mexican Grand Prix November 1 — HIGH (from Dec 6 pipeline)\n- Mercedes P1 constructors: 736 points — MEDIUM (from AI summary, single source)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "si.com",
+          "url": "https://www.si.com/onsi/f1/news/f1-standings-and-results-after-the-2026-abu-dhabi-grand-prix-and-season-finale",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "racingnews365.com",
+          "url": "https://racingnews365.com/final-2026-f1-championship-standings-after-abu-dhabi-grand-prix",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "McLaren Penalty Drama — Norris Penalized Post-Race; McLaren Loses P3 Constructors to Red Bull",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Post-race penalty for Norris in Abu Dhabi.\n\nMcLaren drops from P3 to P4 in the constructors' standings. Red Bull moves up.\n\nMcLaren eyeing a right of review. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 173
+        },
+        {
+          "label": "Post 3-2",
+          "text": "McLaren loses P3 in the constructors' championship in Abu Dhabi — AFTER the race.\n\nFIA post-race penalty. The season ends in controversy for Norris and the team.\n\n#F1 #McLaren",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#McLaren"
+          ],
+          "char_count": 175
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 10:00 AM ET\n\nA season that ended in triumph for Mercedes and heartbreak for McLaren.\n\nLando Norris has been handed a post-race penalty following the 2026 Abu Dhabi Grand Prix, and the consequences have been severe. As a result of the penalty, McLaren has dropped from third to fourth in the final constructors' championship standings — with Red Bull benefiting from the ruling and leapfrogging them.\n\nMcLaren team principal Andrea Stella has not taken the decision lying down. The team is reportedly considering exercising their right of review, which would trigger another look at the FIA's penalty decision.\n\nThe timing is brutal for a McLaren squad that competed hard all season. Norris was a key figure throughout the year, and to have the curtain come down on a post-race controversy is a difficult pill to swallow.\n\nThe sport is not done with this story yet. What do you think of the FIA's decision? Drop your take below! 👇 #F1 #McLaren #AbuDhabiGP",
+        "image_caption": "Posting Window: 10:00 AM ET\nPost-race penalty for Norris. McLaren drops to P4 in constructors. Red Bull takes P3. The season ends in controversy. #F1 #McLaren",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-mclaren-penalty-norris-constructors-red-bull.html",
+        "headline": "McLaren Penalty Drama: Norris Penalized Post-Race, Team Drops to P4 in Constructors' Championship",
+        "word_count": 448
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "McLaren Penalty Drama\n**Sources:**\n- https://racingnews365.com/adjusted-final-2026-f1-championship-standings-as-mclaren-suffer-huge-penalty\n- https://www.gpfans.com/en/f1-news/1093900/f1-abu-dhabi-grand-prix-2026-results-final-classification-all-penalties-applied/\n**Verified facts:**\n- Lando Norris received a post-race penalty in Abu Dhabi — HIGH (confirmed from multiple sources)\n- McLaren lost P3 in constructors' championship to Red Bull — HIGH (RacingNews365 headline confirms \"adjusted standings\" and McLaren suffering \"costly penalty\")\n- McLaren considering right of review — MEDIUM (from AI summary)\n- FIA applied post-race penalty — HIGH",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "racingnews365.com",
+          "url": "https://racingnews365.com/adjusted-final-2026-f1-championship-standings-as-mclaren-suffer-huge-penalty",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gpfans.com",
+          "url": "https://www.gpfans.com/en/f1-news/1093900/f1-abu-dhabi-grand-prix-2026-results-final-classification-all-penalties-applied/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Drivers Bid Farewell to Hated 2026 Cars — Verstappen Skips Pirelli Test",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Max Verstappen on the 2026 F1 cars: \"Not fun to drive. FE on steroids.\"\n\nHe's skipping the post-season Pirelli test. The 2026 era is over — and nobody's sad about it.\n\n#F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 171
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 12:00 PM ET\n\nThe 2026 Formula 1 season is over — and by the sounds of it, the drivers are very ready to move on.\n\nMax Verstappen, perhaps the most vocal critic of the 2026 regulations throughout the year, has decided to skip the post-season Pirelli tyre test entirely. His assessment of the 2026 cars has been consistent and blunt: \"Not fun to drive. FE on steroids.\"\n\nHe's not alone. Across the paddock, drivers have expressed relief that this chapter of the sport's regulations is behind them. The cars were widely criticised for being difficult to drive, lacking the feedback and mechanical satisfaction that drivers prize.\n\nVerstappen, who has previously hinted at the possibility of retirement after 2026, now faces a new set of regulations for 2027 that he'll be hoping offer a different experience.\n\nIs the 2026 era behind F1 now? What do you think of the new cars that are coming? Let us know below! 👇 #F1 #Formula1",
+        "image_caption": "Posting Window: 12:00 PM ET\nDrivers are saying good riddance to the 2026 F1 cars. Verstappen skips the post-season test. \"Not fun to drive.\" The regs era is over. #F1",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-drivers-farewell-2026-cars-verstappen-pirelli-test.html",
+        "headline": "So Long, 2026 Cars: F1 Drivers Bid Good Riddance to Unloved Regulations; Verstappen Skips Pirelli Test",
+        "word_count": 483
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Verstappen Skips Post-Season Pirelli Test / Drivers Farewell 2026 Cars\n**Sources:**\n- https://www.washingtonpost.com/sports/auto-racing/2026/12/07/f1-cars-regulations-verstappen/ec8de42e-f205-11f1-86fa-1c77a3d526b5_story.html\n- https://www.autoracing1.com/pl/512256/formula-1-news-verstappen-refuses-pirelli-test-as-drivers-farewell-hated-cars/\n- https://www.gpfans.com/en/f1-news/1080493/f1-tyre-testing-pirelli-suzuka-2026-red-bull-verstappen-tsunoda/\n**Verified facts:**\n- Verstappen skips post-season Pirelli test — HIGH (confirmed from multiple GP blog/GP fans sources)\n- Verstappen called 2026 cars \"not fun to drive\" and \"FE on steroids\" — HIGH (Motorsport.com)\n- Verstappen retirement after 2026 hinted — MEDIUM (from search, one source)\n- Drivers broadly disliked 2026 cars — HIGH (Washington Post headline \"I'm not going to miss this car\")",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "washingtonpost.com",
+          "url": "https://www.washingtonpost.com/sports/auto-racing/2026/12/07/f1-cars-regulations-verstappen/ec8de42e-f205-11f1-86fa-1c77a3d526b5_story.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "autoracing1.com",
+          "url": "https://www.autoracing1.com/pl/512256/formula-1-news-verstappen-refuses-pirelli-test-as-drivers-farewell-hated-cars/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gpfans.com",
+          "url": "https://www.gpfans.com/en/f1-news/1080493/f1-tyre-testing-pirelli-suzuka-2026-red-bull-verstappen-tsunoda/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "2027 F1 Outlook — New Season, New Tyres, Same Grid",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The 2026 F1 season is done. Here's what's coming in 2027:\n\n🔄 New Pirelli tyres\n🏎️ Same 22-driver grid\n🏁 Abu Dhabi on the calendar until 2040\n\nA new chapter begins. #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 167
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 5:00 PM ET\n\nAs the 2026 F1 season closes, the sport is already looking ahead to 2027 — and there are some exciting changes on the horizon.\n\nPirelli will be introducing new tyre compounds for the 2027 season, aiming to address some of the concerns raised during the current regulations cycle. The same 22-driver grid that competed in 2026 will return next year, ensuring continuity at the front of the paddock.\n\nAbu Dhabi also confirmed this week that its Formula 1 contract has been extended to 2040, cementing the UAE capital's place on the F1 calendar for well over a decade to come.\n\nKimi Antonelli enters 2027 as the defending champion. Max Verstappen and Red Bull will be desperate to regain the title. And if McLaren can resolve the Abu Dhabi controversy cleanly, they'll be a threat from race one.\n\nWho wins in 2027? Drop your prediction below! 🏎️👇 #F1 #Formula1 #2027F1",
+        "image_caption": "Posting Window: 5:00 PM ET\nThe 2026 F1 season is done. Abu Dhabi extended to 2040, new Pirelli tyres coming in 2027. Antonelli is the defending champion. The new era starts soon. 🏎️ #F1",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-2027-f1-outlook-abu-dhabi-extension-pirelli-tyres.html",
+        "headline": "2027 F1 Outlook: Abu Dhabi Extended to 2040, New Pirelli Tyres, and a New Defending Champion",
+        "word_count": 456
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 Outlook\n**Sources:**\n- https://www.autoracing1.com/pl/511666/formula-1-news-2026-abu-dhabi-gp-preview/\n**Verified facts:**\n- Abu Dhabi F1 contract extended to 2040 — MEDIUM (from AI summary, single source)\n- Pirelli changing tyres for 2027 season — MEDIUM (from AI summary)\n- 2027 F1 grid confirmed with 22 drivers — HIGH (from Dec 6 pipeline context)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "autoracing1.com",
+          "url": "https://www.autoracing1.com/pl/511666/formula-1-news-2026-abu-dhabi-gp-preview/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 10
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

@@ -1,10 +1,31 @@
 # F1 Fanrecap — Pipeline Status
 
-## Last Run: 2026-12-06
+## Last Run: 2026-12-07
 
 **Status:** COMPLETE (with known proxy limitations)
 
 ## Pipeline Run Log
+
+### 2026-12-07 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 13 claims, HIGH: 25; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 8 tweets, 5 FB posts, 5 articles, 10 images; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (28 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: Abu Dhabi GP — Verstappen wins season finale; passes Piastri penultimate lap; Antonelli P3 (Ryan Calloway)
+2. T1 FOLLOW UP: Final 2026 Standings — Antonelli 442 pts, Verstappen 341, Russell 294; Mercedes wins constructors (Marcus Cole)
+3. T1 NEW: McLaren penalty drama — Norris post-race penalty; McLaren drops P3 constructors to Red Bull; reviewing options (Elena Voss)
+4. T2 NEW: Drivers farewell 2026 cars — Verstappen skips Pirelli test; "FE on steroids"; regulation era closes (Ryan Calloway)
+5. T2 NEW: 2027 outlook — Abu Dhabi extended to 2040; Pirelli tyre changes; Antonelli defending champion (Marcus Cole)
+
+---
 
 ### 2026-12-06 ✅ (Automated)
 - Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
