@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-07
+
+### STORY 1: Lakers 117, Thunder 113 — Dončić 36 Points; L.A. Wins Western Showdown
+- **Tier:** 1
+- **Category:** Los Angeles Lakers / Oklahoma City Thunder / Luka Dončić / Austin Reaves / Game Recap
+- **Key facts:** Final: Lakers 117, Thunder 113 (Dec. 6); Dončić 36 pts leads NBA at 36.3 PPG; Austin Reaves key contributor; L.A. wins road game against top Western team
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Wizards 115, Knicks 112 — Davis 37/16, Dybantsa Shines at MSG
+- **Tier:** 1
+- **Category:** Washington Wizards / New York Knicks / Anthony Davis / AJ Dybantsa / Game Recap
+- **Key facts:** Final: Washington 115, Knicks 112 (Dec. 6, MSG); Davis 37 pts/16 reb; Dybantsa key late contributions; Wizards road win at MSG
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Magic 118, Cavaliers 105 — Wagner 37 Points; Orlando Rolls in Cleveland
+- **Tier:** 1
+- **Category:** Orlando Magic / Cleveland Cavaliers / Franz Wagner / Game Recap
+- **Key facts:** Final: Orlando 118, Cleveland 105 (Dec. 6); Wagner 37 pts; dominant road win; Magic cementing Eastern contender status
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Timberwolves 105, Clippers 104 — Kuminga Dunk With 6 Seconds Seals Win
+- **Tier:** 2
+- **Category:** Minnesota Timberwolves / LA Clippers / Jonathan Kuminga / Brandon Ingram / Game Recap
+- **Key facts:** Final: Minnesota 105, Clippers 104 (Dec. 6); Kuminga go-ahead dunk with 6 seconds left; Ingram 35 for Clippers (not enough); second Wolves-Clippers meeting in a week (Wolves won both)
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: NBA Cup Semis Preview — Celtics vs. Hawks, Grizzlies vs. Spurs Dec. 8
+- **Tier:** 2
+- **Category:** NBA Cup / Boston Celtics / Atlanta Hawks / Memphis Grizzlies / San Antonio Spurs
+- **Key facts:** Celtics vs. Hawks 7pm ET; Grizzlies vs. Spurs 9:30pm ET; both Dec. 8 on Prime Video; Final Dec. 11 Hinkle Fieldhouse Indianapolis
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+---
+
 ## 2026-12-05
 
 ### STORY 1: Spurs 129, Mavericks 122 — Wembanyama 40, Harper 31, Fox Triple-Double; San Antonio Advances to Cup Semis

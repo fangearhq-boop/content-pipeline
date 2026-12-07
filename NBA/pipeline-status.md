@@ -1,10 +1,31 @@
 # NBA Pipeline Status — Hoop Heroes
 
 ## Current Status
-**Last Run:** 2026-12-06
+**Last Run:** 2026-12-07
 **Steps Completed:** All pipeline steps (1-14); WordPress publish blocked by proxy policy; git push via git remote
 
 ## Pipeline Run Log
+
+### 2026-12-07 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 28 claims, HIGH: 45; image manifest warnings (expected; created after script ran)
+- Step 10b: compile-content-data.py — 5 stories, 9 tweets, 5 FB posts, 5 articles, 10 images; posting window warnings (non-blocking); fact-check "no log found" (non-blocking known issue)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (29 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: Lakers 117, Thunder 113 — Dončić 36; Austin Reaves key; L.A. wins road Western showdown (Jake Torres)
+2. T1 NEW: Wizards 115, Knicks 112 — Davis 37/16 at MSG; Dybantsa shines; Washington road win (Marcus Cole)
+3. T1 NEW: Magic 118, Cavaliers 105 — Wagner 37; Orlando rolls in Cleveland; Eastern contender statement (Damon Pierce)
+4. T2 NEW: Timberwolves 105, Clippers 104 — Kuminga go-ahead dunk 6 sec left; Ingram 35 not enough (Jake Torres)
+5. T2 FOLLOW UP: NBA Cup Semis Preview — Celtics-Hawks 7pm ET, Grizzlies-Spurs 9:30pm ET, Dec 8 Prime Video (Marcus Cole)
+
+---
 
 ### 2026-12-06 ✅ (Automated)
 - Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
