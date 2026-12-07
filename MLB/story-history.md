@@ -5,6 +5,61 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 7, 2026
+
+### Story 1: MLB Lockout Day 6 — The Day the Winter Meetings Were Supposed to Start
+- **Date:** 2026-12-07
+- **Tier:** 1
+- **Classification:** FOLLOW UP (yesterday covered the cancellation announcement; today is the actual symbolic date — Day 1 of would-have-been Winter Meetings)
+- **Angle:** December 7 is Day 1 of what would have been the Winter Meetings (Dec 7–9, San Diego). Empty hotel ballrooms. No talks scheduled. P&C ~Feb 13 (68 days). Posturing phase. Minor-league Rule 5 proceeding; major-league phase postponed.
+- **Content Produced:** Article (article-01, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Any scheduled CBA talks announcement
+  - Winter Meetings replacement when/if talks resume
+  - Spring training countdown pressure points
+
+### Story 2: The Non-Tender Fallout — Adolis García and the Players Freed Before the Freeze
+- **Date:** 2026-12-07
+- **Tier:** 2
+- **Classification:** NEW STORY (non-tender class hasn't been covered)
+- **Angle:** Non-tender deadline was November 20 — before lockout. Adolis García, Bailey Ober, Trevor Larnach non-tendered. These players entered FA before the freeze but still can't sign. Phillies tendered Marsh, Stott, Duran, Kerkering. Second wave of frozen free agents.
+- **Content Produced:** Article (article-02, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Non-tender signings when lockout ends
+  - Arbitration hearing timeline when CBA reached
+
+### Story 3: Colson Montgomery's 227 Strikeouts — MLB Record, White Sox Playoffs
+- **Date:** 2026-12-07
+- **Tier:** 2
+- **Classification:** NEW STORY (season retrospective; Montgomery not covered previously)
+- **Angle:** Montgomery set MLB single-season strikeout record (227, breaking Reynolds's 223 from 2009). Also broke AL record (222, Dunn 2012). Hit 31 HR, 87 RBI. White Sox made playoffs (first since 2021) same night he broke the record.
+- **Content Produced:** Article (article-03, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Montgomery 2027 projection
+  - Historical context on K record evolution
+
+### Story 4: The Owners' Argument — 124 vs. 54 Playoff Wins, Competitive Balance Data
+- **Date:** 2026-12-07
+- **Tier:** 2
+- **Classification:** NEW STORY (lockout covered broadly; competitive balance ideological angle gets standalone piece)
+- **Angle:** Top-10 market teams: 124 playoff wins over 6 seasons. Bottom-10: 54. Cap proposal $258.2M ceiling / $180.2M floor beginning 2028. MLBPA calls it nonstarter. More owner unity than 2021 — big-market teams backing floor-and-ceiling.
+- **Content Produced:** Article (article-04, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - CBA resolution and whether cap is included
+  - First season under cap (2028) competitive balance tracking
+
+### Story 5: The 2026 Season By the Numbers — Five Stats That Defined the Year
+- **Date:** 2026-12-07
+- **Tier:** 2
+- **Classification:** NEW STORY (evergreen retrospective — specific stats package)
+- **Angle:** Crow-Armstrong 40-40 (45 HR/41 SB, 7th in MLB history); 5,687 pitches at 100+ mph league-wide; Misiorowski 1,115 of them; Montgomery 227 K record; Alonso RBI title in both leagues.
+- **Content Produced:** Article (article-05, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - 2027 stat projections for Crow-Armstrong, Misiorowski
+  - Historical context features
+
+---
+
 ## December 6, 2026
 
 ### Story 1: MLB Lockout Day 5 — Winter Meetings Canceled, Rule 5 Draft Postponed

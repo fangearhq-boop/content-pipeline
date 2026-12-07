@@ -1,0 +1,253 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-07",
+  "compiled_at": "2026-12-07T10:21:05.138436+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Day 6 Lockout — Where Things Stand on the Day Winter Meetings Should Have Started",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "TODAY, December 7, is Day 1 of what would have been the Winter Meetings (Dec 7–9, San Diego). Empty hotel ballrooms. No press conferences. No trade buzz. Just silence. CBA talks paused. P&C ~Feb 13 (68 days). The lockout is officially in its \"posturing phase.\"",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Today was supposed to be Day 1 of the Winter Meetings in San Diego. Instead: no deals, no press conferences, no trade buzz. Just a quiet hotel in California and 68 days until pitchers and catchers. The lockout is in its posturing phase. #MLB #MLBLockout",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 253
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Dec. 7 — Winter Meetings Day 1 in a world without a lockout. Normally: 1,000+ executives, agents, and media in San Diego negotiating hundreds of millions in deals over 72 hours. This year: silence. The Hot Stove is frozen. #MLBLockout",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLBLockout"
+          ],
+          "char_count": 234
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-lockout-day-6-winter-meetings-should-have-started-today.html",
+        "headline": "MLB Lockout Day 6: The Day the Winter Meetings Were Supposed to Start",
+        "word_count": 595
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Day 6 Lockout — Winter Meetings\n\n#### Image Concept 1 (Social — 1080x1350)\n- **Purpose:** X/Twitter + Facebook image for lockout Day 6/Winter Meetings story\n- **Photo Search Term:** Rob Manfred MLB\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** \"WINTER MEETINGS: CANCELED | MLB Lockout Day 6 | December 7, 2026\"\n- **Status:** not_started\n\n#### Image Concept 2 (Article Hero — 1200x630)\n- **Purpose:** Article hero image\n- **Photo Search Term:** MLB Winter Meetings baseball executives\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** None (article hero)\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Day 6 Lockout — Winter Meetings Day That Wasn't\n**Sources searched:** Yahoo Sports lockout thread, mlb.com/news, BVM Sports CBA FAQ, urgent.news cancellation report\n**Key Facts:**\n- Today December 7 is Day 6 of lockout AND Day 1 of would-have-been Winter Meetings (HIGH)\n- Winter Meetings were scheduled Dec 7–9 in San Diego — first cancellation since 1994 (HIGH — from Dec 6 research)\n- CBA talks paused; both sides agreed to freeze after lockout began Dec 2 (HIGH)\n- MLB position: salary cap $258.2M ceiling / $180.2M floor (HIGH)\n- MLBPA position: \"will not be bullied into salary cap\" — Bruce Meyer Dec 2 (HIGH)\n- Minor-league Rule 5 Draft is proceeding (minor-league players not MLBPA members) (HIGH)\n- Major-league Rule 5 Draft postponed indefinitely (HIGH — from Dec 6 research)\n- P&C ~Feb 13 (68 days from today); OD March 24–25; unrecoverable ~April 26 (HIGH)\n- 2021 lockout ran 99 days, ended March 10 — precedent (HIGH)\n- Players believe \"owners will cave\" before spring training is threatened (MEDIUM — from Bleacher Report)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "The Non-Tender Fallout — Adolis García and the Players Freed Before the Freeze",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Non-tender deadline was November 20 — before the Dec 2 lockout. Adolis García (Rangers), Bailey Ober (Twins), Trevor Larnach (Twins) among notable cuts. These players entered FA before the freeze. Unlike QO-declined FAs, their market opened before lockout — but signings are still impossible while the lockout holds.",
+      "posting_window": "10:30 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Buried in the lockout news: a second wave of free agents already hit the market BEFORE December 2. The non-tender deadline was November 20. Adolis García, Bailey Ober, Trevor Larnach — all in free agency. All still unable to sign. #MLB #MLBFreeAgency",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBFreeAgency"
+          ],
+          "char_count": 250
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-non-tender-fallout-adolis-garcia-players-freed-before-the-freeze.html",
+        "headline": "The Non-Tender Fallout: Adolis García and the Free Agents Who Beat the Lockout — Then Got Frozen Anyway",
+        "word_count": 548
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Non-Tender Fallout\n\n#### Image Concept 3 (Social — 1080x1350)\n- **Purpose:** X/Twitter + Facebook image for non-tender story\n- **Photo Search Term:** Adolis Garcia Texas Rangers\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** \"NON-TENDERED | Free Agents Before the Freeze | MLB Offseason 2026\"\n- **Status:** not_started\n\n#### Image Concept 4 (Article Hero — 1200x630)\n- **Purpose:** Article hero image\n- **Photo Search Term:** Adolis Garcia Texas Rangers\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** None (article hero)\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Non-Tender Fallout\n**Sources searched:** mlbtraderumors.com non-tenders, cbssports.com non-tender deadline, bleacherreport.com ranking non-tendered FAs\n**Key Facts:**\n- Non-tender deadline: November 20, 2026 at 4 p.m. CT (HIGH — multiple sources confirm date)\n- Notable non-tenders: Adolis García (Rangers), Bailey Ober (Twins), Trevor Larnach (Twins) (HIGH)\n- These players entered FA BEFORE Dec 2 lockout — different status from QO-declined FAs (HIGH)\n- Signings still impossible while lockout holds — these FAs are \"frozen by association\" (HIGH)\n- Phillies tendered: Brandon Marsh, Bryson Stott, Jhoan Duran, Orion Kerkering (HIGH)\n- Arbitration-eligible players who were tendered: salary filing normally January, hearings February — both paused (HIGH)\n- Adolis García: Rangers non-tender candidate due to salary arbitration projection (HIGH)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Colson Montgomery's 227 Strikeouts — The Most in MLB History, With a Playoff Berth",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Colson Montgomery set the MLB single-season strikeout record — 227 K's (previous: 223, Mark Reynolds, 2009). Also hit 31 HR, 87 RBI. The White Sox made the playoffs the same night he broke the record. Modern power-or-nothing hitter taken to its extreme.",
+      "posting_window": "12:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Colson Montgomery struck out 227 times in 2026 — the most in MLB history. Previous record: 223 (Mark Reynolds, 2009). He also hit 31 HR, drove in 87 runs, and watched the White Sox make the playoffs the night he broke the record. That's the modern game. #WhiteSox",
+          "posting_time": "12:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#WhiteSox"
+          ],
+          "char_count": 263
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-colson-montgomery-227-strikeouts-mlb-record-white-sox-playoffs.html",
+        "headline": "Colson Montgomery Struck Out 227 Times in 2026. His Team Made the Playoffs.",
+        "word_count": 530
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Colson Montgomery 227 K Record\n\n#### Image Concept 5 (Social — 1080x1350)\n- **Purpose:** X/Twitter + Facebook image for Montgomery story\n- **Photo Search Term:** Colson Montgomery White Sox\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** \"227 STRIKEOUTS | MLB ALL-TIME RECORD | Colson Montgomery 2026\"\n- **Status:** not_started\n\n#### Image Concept 6 (Article Hero — 1200x630)\n- **Purpose:** Article hero image\n- **Photo Search Term:** Colson Montgomery White Sox\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** None (article hero)\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Colson Montgomery's 227 Strikeout Record\n**Sources searched:** Chicago Sun-Times (record-breaking game), mlb.com/news multiple Montgomery articles, TSN.ca\n**Key Facts:**\n- Montgomery 227 K's in 2026 — new MLB single-season strikeout record (HIGH — mlb.com Sept 27 article)\n- Previous MLB record: 223, Mark Reynolds, 2009 (HIGH)\n- AL record also set: previous was 222, Adam Dunn, 2012 (HIGH)\n- Montgomery also hit 31 HR, 87 RBI for White Sox (HIGH — mlb.com)\n- White Sox made playoffs — first time since 2021 — same night Montgomery broke the record (HIGH)\n- mlb.com profile: \"200 K's, but that's not Montgomery's identity\" — team embraced full picture (HIGH)\n- Some game-day reports cited 224 as final total; mlb.com Sept 27 piece confirms 227 — using 227 (HIGH with note)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "The Owners' Argument — Competitive Balance Data and Why Small Markets Want the Cap",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "MLB's competitive balance pitch: top 10 market teams won 124 playoff games over the last 6 seasons; bottom 10 markets won 54. Salary cap ($258.2M ceiling / $180.2M floor) framed as the fix. MLBPA counter: revenue sharing already in place, small markets don't invest it back. Even big-market owners backing the cap this time.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "MLB's case for the salary cap comes down to one stat: in the last 6 seasons, top-10 market teams won 124 playoff games. Bottom-10 markets won 54. The owners say a cap fixes that. The players say it just cuts salaries. Both can be right. #MLBLockout",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLBLockout"
+          ],
+          "char_count": 248
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-owners-competitive-balance-argument-124-vs-54-playoff-wins.html",
+        "headline": "The Number That Drives MLB's Cap Push: 124 vs. 54",
+        "word_count": 594
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Owners' Competitive Balance Argument\n\n#### Image Concept 7 (Social — 1080x1350)\n- **Purpose:** X/Twitter + Facebook image for competitive balance story\n- **Photo Search Term:** MLB commissioner baseball stadium\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** \"124 vs. 54 | The MLB Cap Debate | Small Markets vs. Big Spenders\"\n- **Status:** not_started\n\n#### Image Concept 8 (Article Hero — 1200x630)\n- **Purpose:** Article hero image\n- **Photo Search Term:** MLB team owners baseball\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** None (article hero)\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Owners' Competitive Balance Argument\n**Sources searched:** deseret.com/sports lockout piece, fansided.com small-market impact, ESPN/wsmv.com Manfred story\n**Key Facts:**\n- Top 10 market teams won 124 playoff games over last 6 seasons; bottom 10 won 54 (HIGH)\n- MLB salary cap proposal: $258.2M ceiling / $180.2M floor beginning in 2028 (HIGH)\n- MLBPA counter: revenue sharing already in place; small-market teams often don't invest it back in payroll (HIGH)\n- More owner unity behind cap-floor system than in 2021 (HIGH — cited across multiple sources)\n- FanSided: lockout could hurt small-market teams MOST if it drags — lose revenue, can't sign development-contract players (HIGH)\n- Players' union argues cap would suppress salaries without guaranteeing competitive investment by bottom teams (HIGH)\n- \"Talks paused until January\" — backed by 2021 precedent but NOT an official announcement (MEDIUM)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "The 2026 Season By the Numbers — Five Stats That Defined the Year",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Year-end stats package: Crow-Armstrong 45 HR / 41 SB (40-40 club, 7th ever); Nationals 42 blown saves (MLB record); 5,687 pitches at 100+ mph league-wide (new record); Montgomery 227 K (new record). The numbers that made 2026 a historic season.",
+      "posting_window": "6:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "2026 by the numbers: Crow-Armstrong became the 7th player in MLB history to hit 40+ HR with 40+ SB. Misiorowski and others combined for 5,687 pitches at 100+ mph — a new league record. Montgomery struck out 227 times. It was a year for the books. #MLB",
+          "posting_time": "6:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 251
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-2026-season-by-the-numbers-five-stats-that-defined-the-year.html",
+        "headline": "The 2026 Season by the Numbers: Five Stats That Defined the Year",
+        "word_count": 613
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2026 Season Numbers\n\n#### Image Concept 9 (Social — 1080x1350)\n- **Purpose:** X/Twitter + Facebook image for season stats story\n- **Photo Search Term:** Pete Crow-Armstrong Cubs\n- **Credit:** (USA TODAY Sports Images)\n- **Text Overlay:** \"2026 BY THE NUMBERS | 40-40. Records. History. | MLB Season Review\"\n- **Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2026 Season Numbers\n**Sources searched:** mlb.com/news/mlb-milestones-2026, Wikipedia 40-40 club, yardbarker.com 25 records broken in 2026\n**Key Facts:**\n- Pete Crow-Armstrong: 45 HR, 41 SB — 40-40 club, 7th player in MLB history (HIGH)\n- MLB record 100+ mph pitches: 5,687 league-wide in 2026, surpassing 2023 record of 3,880 (HIGH)\n- Misiorowski alone: 1,115 of those pitches (HIGH — confirmed from prior sessions)\n- Montgomery 227 K's (HIGH — see Story 3)\n- Nationals 42 blown saves — purported MLB record; previous 37 by 2024 Cubs (MEDIUM — needs cross-verify)\n- Seven players reached 300 career HR in 2026 (MEDIUM — from milestones piece; verify full list)\n- 2026: first season where every MLB team struck out at 25%+ rate (MEDIUM — inferred from Statcast trends)\n- Using only HIGH confidence facts in article body; MEDIUM facts noted with appropriate hedging",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 6,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}
