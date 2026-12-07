@@ -5,6 +5,52 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-07 (OFF DAY — Monday. Offseason. MLB LOCKOUT DAY 6 — Winter Meetings supposed to open in San Diego today (Dec. 7–9): CANCELED. No CBA meetings, no movement. Trump on sidelines. Players believe owners will cave (Bleacher Report). Owners' proposal: $258.2M cap / $180.2M floor. MLBPA $519M war chest. Minor league Rule 5 Draft Tuesday. Cubs corner OF frozen: Happ FA, Suzuki gone. Rotation: Rogers + Itoh locked, Assad bridge, Horton July 2027. Insights: 7 findings — hashtag_count=1 WINNER returns (override re-applied) + hashtag_count=0 LOSER + morning_06_12 LOSER + content_type=recap_longform WINNER + evening_18_24 WINNER (all 5 posts) + has_allcaps WINNER + has_stat WINNER.)
+
+### STORY 1: MLB Lockout Day 6 — San Diego Went Dark
+- **Angle:** FOLLOW UP — Day 6 of the lockout. The Winter Meetings (Dec. 7–9) were supposed to open in San Diego today — the busiest deal-making week of the offseason. Instead: canceled, empty hotel ballrooms, zero movement. Owners want $258.2M cap / $180.2M floor. MLBPA has $519M war chest + union chief vows no salary cap. Bleacher Report: players believe owners will eventually cave. Trump still on sidelines. No meetings scheduled.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, ~271 chars)
+- **Follow-Up Opportunities:**
+  - CBA talks resume → breaking news
+  - Trump formally intervenes → new angle
+  - New proposal from either side → update
+
+### STORY 2: Minor League Rule 5 Draft — Tuesday Online
+- **Angle:** NEW STORY — MLB major league phase of Rule 5 Draft: indefinitely postponed. Minor league phase runs online this Tuesday, Dec. 9 — minor leaguers aren't MLBPA members. Cubs already protected Jaxon Wiggins + Brody McCullough pre-lockout. Farm system stays intact for now.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, ~275 chars)
+- **Follow-Up Opportunities:**
+  - Minor league phase results → coverage if Cubs lose/gain players
+  - MLB phase rescheduled post-CBA → new post
+
+### STORY 3: Cubs Corner Outfield — Frozen
+- **Angle:** ANALYSIS — Sato (.306/.383/.609, 39 HRs) locked for one corner. Suzuki gone (Padres). Happ (24 HRs, 4 Gold Gloves) frozen in free agency by lockout. Shaw + Ramírez are the internal plan. Neither proven as corner-OF regular at MLB level. Question frozen until lockout ends.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, ~271 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Cubs sign Happ or other corner OF
+  - Shaw/Ramirez spring performance → position battle coverage
+
+### STORY 4: Cubs Rotation Reality — Five Arms, Two in the ICU
+- **Angle:** ANALYSIS — Rogers (5yr/$120M) leads. Itoh (3.18 ERA, 159 K in 172.2 IP) is a legit No. 2. Assad is the ONLY healthy returning starter. Horton out until July–August 2027 (2nd Tommy John). Brown out for Opening Day (cervical spine surgery Nov. 9). Full healthy rotation = elite contender unit. The bridge is Assad carrying the load through the first half.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, ~279 chars)
+- **Follow-Up Opportunities:**
+  - Horton spring/summer timeline update
+  - Brown spring training return confirmation
+  - Opening Day rotation announcement
+
+### STORY 5: Nightly Recap Longform — Lockout Day 6 Digest
+- **Angle:** RECAP LONGFORM — Full Day 6 digest: empty San Diego ballrooms, minor league Rule 5 Tuesday, corner OF puzzle, rotation math. The 2027 Cubs are good on paper — the lockout is making sure nobody finds out until it ends.
+- **Tier:** 2 (recap)
+- **Content Type:** recap_longform (X Premium long post)
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, ~1,599 chars)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap series through lockout (Day 7+)
+
+---
+
 ## 2026-12-05 (OFF DAY — Saturday. Offseason. MLB LOCKOUT DAY 4 — Trump promises involvement "if it helps." MLBPA $519M war chest + $225K/month stipends approved. ZERO movement on salary cap after ~3 hours of bargaining. 2027 Opening Day ~110 days away. Cubs rotation analysis. Cardinals 77-85 rebuild. Insights: 6 findings — morning_06_12 LOSER + recap_longform WINNER + evening_18_24 WINNER (all 5 posts) + len_260+ WINNER + has_allcaps WINNER + has_stat WINNER. hashtag_count=1 absent Day 3.)
 
 ### STORY 1: MLB Lockout Day 4 — Trump Promises to Get Involved
