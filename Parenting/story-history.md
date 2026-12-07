@@ -2,6 +2,50 @@
 
 ---
 
+## December 7, 2026
+
+### Story 1: Colorado UPK Registration 2027-28 Opens Dec 8
+- **Date:** 2026-12-07
+- **Tier:** T1
+- **Pillar:** Local News
+- **Key Facts:** General registration opens Dec 8, 2026 at UPK.Colorado.gov; 15 free hrs/week for 4-year-olds in year before kindergarten; pre-registration for returning families opened Dec 1; apply early — popular COS providers fill fast
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 2: LeMieux Junior Vector Balance Stirrups Recall CPSC #27-115
+- **Date:** 2026-12-07
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC recall #27-115, Dec 3, 2026; 752 units; sold Feb 2025–Nov 2026; ~$240; stirrups fail to release foot during fall even after release arm opens; 13 reports; no serious injuries confirmed; stop use, register at lemieux.com for full refund or gift voucher; deadline Nov 10, 2027; contact productrecall@lemieux.com
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 3: COS Family Events Dec 11–13
+- **Date:** 2026-12-07
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** USAFA Movie Night Nat'l Lampoon's Fri Dec 11 6pm; PPLD Storytime Library 21c Fri Dec 11 10:30am; PPLD Sensory Storytime Library 21c Sat Dec 12 10:30am; PPLD Toddler Time OCC Sat Dec 12 10:30am; LEGO Build Ute Pass Fri Dec 11 3:30pm; Winter Wonderland Deerfield Hills Sat Dec 12 11am; Flying W Ranch through Dec 23; Christkindlmarket through Dec 13
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 4: AAP Medical Neglect Clinical Report Dec 2026
+- **Date:** 2026-12-07
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** "Recognizing and Responding to Medical Neglect" in Dec 2026 Pediatrics (online Nov 16); first AAP guidance on this topic in several years; medical neglect = willful failure with knowledge and means; medical nonadherence = barriers/misunderstanding/different values; distinction matters for how pediatricians document and respond
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 5: 5 Free Holiday Traditions for COS Families
+- **Date:** 2026-12-07
+- **Tier:** T2
+- **Pillar:** Evergreen
+- **Key Facts:** Christkindlmarket Bancroft Park free admission Dec 9–13; PPLD holiday storytimes free all December; Acacia Park skating $15 w/ rentals ages 4 and under free; Pikes Peak drive; baking night at home
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY (evergreen holiday traditions piece)
+
+---
+
 ## December 6, 2026
 
 ### Story 1: Harppa High Chair Recall Expansion

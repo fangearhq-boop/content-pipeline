@@ -1,6 +1,36 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-06
+## Current Run: 2026-12-07
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | UPK general registration opens Dec 8 — HIGH (cdec.colorado.gov, denver7.com); LeMieux Junior Vector Balance Stirrups recall CPSC #27-115, 752 units, Dec 3 — HIGH (cpsc.gov, kutv.com, nbcmontana.com); COS family events Dec 11–13 (USAFA, PPLD, Flying W, Christkindlmarket) — MEDIUM (ppld.librarymarket.com, springseventhub.com, visitcos.com); AAP medical neglect clinical report Dec 2026 Pediatrics — HIGH (aap.org, publications.aap.org); 5 free holiday traditions COS families — MEDIUM/editorial |
+| Story History Check | COMPLETE | S1 NEW STORY (UPK 2027-28 registration not prev. covered); S2 NEW STORY (LeMieux stirrups recall #27-115 new); S3 NEW STORY (Dec 11–13 weekend events distinct from prior weekends); S4 NEW STORY (AAP medical neglect report distinct from Dec 6 divorce guidance); S5 NEW STORY (holiday traditions evergreen, distinct from Dec 1 event calendar) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (2 T1, 3 T2); bylines: Sarah Morales [S1,S3,S5], Jamie Rivera [S2,S4] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; cdec.colorado.gov + denver7.com for S1; cpsc.gov + kutv.com + nbcmontana.com for S2; ppld + visitcos for S3; aap.org + publications.aap.org for S4; editorial/visitcos for S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×2, S3×1, S4×1, S5×1); all ≤280 chars (char violations fixed on 2nd pass); 4 hashtags each |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; no hashtags; engagement questions; contractions; max 1 exclamation mark |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts across 5 stories; clean bottom third; no celebrity likenesses |
+| Articles (5) | COMPLETE | article-01 UPK registration (Sarah Morales T1 ~700w); article-02 LeMieux recall (Jamie Rivera T1 ~650w); article-03 Dec 11–13 events (Sarah Morales T2 ~590w); article-04 AAP medical neglect (Jamie Rivera T2 ~650w); article-05 holiday traditions (Sarah Morales T2 ~570w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 82 claims; image manifest warnings (informational only, images not yet produced) |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles, 5 images; posting window warnings (pre-existing) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, gemini base_only, model gemini-2.5-flash-image |
+| Review Dashboard | COMPLETE | review-dashboard.html — 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-12-07.xlsx (7 posts); cosp-postplanner-tobi-2026-12-07.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 7 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (2 Tier 1, 3 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Sarah Morales [S1,S3,S5], Jamie Rivera [S2,S4])
+- **Key stories:** UPK 2027-28 registration opens Dec 8 at UPK.Colorado.gov (action today); LeMieux Junior Vector Balance Stirrups recall #27-115 (752 units, fail to release foot in fall, 13 reports, full refund at lemieux.com); COS family weekend Dec 11–13; AAP medical neglect vs. nonadherence clinical report Dec 2026; 5 free holiday traditions COS families
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); posting window format mismatch (pre-existing); X post char violations on first pass (all fixed on 2nd verify-facts run)
+
+---
+
+## Previous Run: 2026-12-06
 
 | Step | Status | Notes |
 |------|--------|-------|
