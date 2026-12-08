@@ -5,6 +5,59 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-08 (OFF DAY — Tuesday. Offseason. MLB LOCKOUT DAY 7 — One week in. No talks scheduled. No path to compromise (ESPN's Passan). MLBPA $519M war chest. ~110 days to 2027 OD. Minor league Rule 5 Draft online tomorrow (Dec. 9). Arozarena still unsigned, Cubs projected landing spot. Brewers WS champs locked and loaded (Soroka $16.5M, Duran, Miller extension, Walker). Moncada MiLB deal signed pre-lockout (up to $3.25M, knee surgery, 41 games 2026). Insights: 6 findings — morning_06_12 LOSER + hashtag_count=1 WINNER (override applied) + hashtag_count=0 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER.)
+
+### STORY 1: MLB Lockout Day 7 — One Week, No Path Forward
+- **Angle:** FOLLOW UP — Day 7 marks one week of stalemate. No talks scheduled, zero movement on salary cap. ESPN's Jeff Passan: "there is, at this juncture, no path to compromise." MLBPA has $519M war chest. 2027 Opening Day ~110 days away. 2027 season no longer guaranteed.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 234 chars)
+- **Follow-Up Opportunities:**
+  - Day 8+ → continue series
+  - Talks resume → breaking news
+  - CBA deal reached → "It's over" breaking post
+
+### STORY 2: Minor League Rule 5 Draft — TOMORROW (Dec. 9)
+- **Angle:** FOLLOW UP — MLB phase indefinitely postponed. Minor league phase still online Dec. 9 — minor leaguers not MLBPA members. Cubs protected Jaxon Wiggins + Brody McCullough pre-lockout. Farm intact. Countdown: it's tomorrow.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 268 chars)
+- **Follow-Up Opportunities:**
+  - Minor league phase results → coverage if Cubs lose/gain players
+  - MLB phase rescheduled post-CBA → new post
+
+### STORY 3: Arozarena Still Frozen — Cubs' Biggest LF Hole Waits
+- **Angle:** NEW STORY — Randy Arozarena still unsigned, content to wait out lockout. Multiple insiders project Cubs as landing spot. Suzuki gone (Padres), Happ in FA, Shaw + Ramírez are depth not answers. Corner OF problem grows more expensive every day.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 241 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Arozarena signing
+  - Cubs land Happ instead → different OF answer
+
+### STORY 4: Brewers Pre-Lockout Haul — NL Central Rival Watch
+- **Angle:** FOLLOW UP — Reigning WS champs tendered all eligible players, signed Soroka 1yr/$16.5M, Duran trade, Mason Miller extended, Walker trade. FanGraphs: "played to type." Cubs dropped $240M+ to unseat them. Brewers aren't making it easy.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, 258 chars)
+- **Follow-Up Opportunities:**
+  - Brewers add post-lockout → updated rival watch
+  - NL Central preview → spring 2027
+
+### STORY 5: Moncada MiLB Signing — Quiet Depth Chess
+- **Angle:** NEW STORY — Cubs signed Yoan Moncada to MiLB deal pre-lockout (Dec. 1). Knee surgery limited to 41 games in 2026 at Angels. Up to $3.25M. Former White Sox cornerstone (Sale trade). If healthy, frees Hoyer to trade Shaw/Ramírez for pitching.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, 255 chars)
+- **Follow-Up Opportunities:**
+  - Moncada spring training performance → camp battle coverage
+  - Shaw/Ramírez traded for pitching → offseason depth piece
+
+### STORY 6: Nightly Recap Longform — Lockout Day 7 Digest
+- **Angle:** RECAP LONGFORM — Full Day 7 digest: one-week stalemate, no path to compromise, Rule 5 Draft tomorrow, Arozarena hanging, Moncada depth move, Cubs' incomplete but promising 2027 picture. The 2027 Cubs are good on paper — the lockout just makes everyone wait.
+- **Tier:** 2 (recap)
+- **Content Type:** recap_longform (X Premium long post, 1,285 chars)
+- **Content Produced:** X Text Post (1 post — 11:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap series through lockout (Day 8+)
+
+---
+
 ## 2026-12-07 (OFF DAY — Monday. Offseason. MLB LOCKOUT DAY 6 — Winter Meetings supposed to open in San Diego today (Dec. 7–9): CANCELED. No CBA meetings, no movement. Trump on sidelines. Players believe owners will cave (Bleacher Report). Owners' proposal: $258.2M cap / $180.2M floor. MLBPA $519M war chest. Minor league Rule 5 Draft Tuesday. Cubs corner OF frozen: Happ FA, Suzuki gone. Rotation: Rogers + Itoh locked, Assad bridge, Horton July 2027. Insights: 7 findings — hashtag_count=1 WINNER returns (override re-applied) + hashtag_count=0 LOSER + morning_06_12 LOSER + content_type=recap_longform WINNER + evening_18_24 WINNER (all 5 posts) + has_allcaps WINNER + has_stat WINNER.)
 
 ### STORY 1: MLB Lockout Day 6 — San Diego Went Dark

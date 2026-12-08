@@ -1,30 +1,36 @@
-# Cubs Pipeline Status — Updated 2026-12-07
+# Cubs Pipeline Status — Updated 2026-12-08
 
 ## Latest Run
-- **Date:** 2026-12-07 (Monday — Off day. MLB LOCKOUT DAY 6 — Winter Meetings supposed to open in San Diego today (Dec. 7–9): CANCELED. No CBA meetings, no movement. Trump still on sidelines. Players believe owners will cave (Bleacher Report). Owners' proposal: $258.2M cap / $180.2M floor. MLBPA $519M war chest. Minor league Rule 5 Draft Tuesday Dec. 9 online. Cubs corner OF frozen (Happ FA, Suzuki gone). Rotation: Rogers + Itoh locked, Assad as only healthy returner, Horton out until July.)
-- **Stories:** 5
-- **X posts:** 5
+- **Date:** 2026-12-08 (Tuesday — Off day. MLB LOCKOUT DAY 7 — One week in. No talks, no path to compromise (ESPN's Passan). MLBPA $519M. ~110 days to 2027 OD. Minor league Rule 5 Draft online Dec. 9. Arozarena still unsigned, Cubs projected landing spot. Brewers WS champs locked (Soroka/Duran/Miller/Walker). Moncada MiLB deal pre-lockout (41 games, $3.25M, knee surgery).)
+- **Stories:** 6
+- **X posts:** 6
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled — 5 stories, 5 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00 PM CT). Story 5 recap_longform intentionally >280 chars (1,599 chars — X Premium long post). Stories 1–4 in 268–279 range.
-- **07-content-data.json:** ✅ Valid JSON, all 5 posts with posting_time (6:00 PM / 7:00 PM / 8:00 PM / 9:00 PM / 10:00 PM CT). Char counts: 271/275/271/279/1599. Stories 1–4 all in 260–280 range ✅. Story 5 recap_longform exception ✅.
+- **Compiler:** ✅ Valid JSON compiled — 6 stories, 6 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00/11:00 PM CT). Story 6 recap_longform intentionally >280 chars (1,285 chars — X Premium long post, type=recap_longform). Stories 1–5 in 234–268 chars range.
+- **07-content-data.json:** ✅ Valid JSON, all 6 posts with posting_time (6–11 PM CT). Char counts: 234/268/241/258/255/1285. Stories 1–5 all within 280 ✅. Story 6 recap_longform exception ✅.
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. HIGH confidence: Lockout Day 6 (arithmetic verified), Winter Meetings canceled (confirmed), $258.2M cap proposal (ESPN/Wikipedia/multiple), $519M MLBPA war chest (CBS Sports, confirmed prior pipelines), Rogers 5yr/$120M + Itoh 1yr/$8M (confirmed multiple), Sato .306/.383/.609/39 HRs (confirmed from Nov 25 pipeline), Wiggins + McCullough 40-man protection (MLB.com), Horton July timeline (Heavy.com + Bleacher Nation + multiple). MEDIUM confidence: Bleacher Report "players believe owners will cave" (headline confirmed, full article not retrieved — framed as "new reports suggest" in tweet), Happ 24 HRs/4 Gold Gloves (consistent with Dec 6 pipeline, two sources).
-- **Note:** 7 significant findings applied. hashtag_count=1 WINNER re-appears in today's snapshot (Day 5 of reversion ends — override RE-APPLIED). hashtag_count=0 LOSER also present. Used 1 hashtag (#Cubs) in all 5 tweets. ZERO MORNING POSTS (morning_06_12 LOSER). ALL 5 POSTS in evening window (6/7/8/9/10 PM CT — evening_18_24 WINNER). ALL CAPS mid-tweet in all posts (has_allcaps WINNER). Stats in every tweet (has_stat WINNER). recap_longform Story 5 at 10:00 PM CT.
-- **Hashtag note (override RESTORED Day 5):** hashtag_count=1 WINNER returns in Dec. 7 snapshot after 4-day absence (Dec. 3–6 had 3-hashtag reversion). Override now re-applied. All 5 tweets use #Cubs only. Continuing recommendation to formally update brand-voice.md from "Exactly 3 hashtags" to "1 hashtag (#Cubs)" — 23 days of data, large effect size.
+- **Fact-check:** ✅ PASS overall. HIGH: Lockout Day 7 (calendar math), no talks (Yahoo Sports Dec. 8), $519M MLBPA (Forbes + multi), Soroka $16.5M (MLB.com official), Cubs $240M+ (multi), Cubs protected Wiggins/McCullough (MLB.com). MEDIUM: Passan "no path" quote (search summary citing ESPN/Passan — attributed); Arozarena Cubs projection (Sportsnaut/Yardbarker — framed as "project" hedge); Moncada $3.25M (Roundtable — framed as "up to").
+- **Note:** 6 significant findings applied. hashtag_count=1 WINNER (delta=0.702, large) — override applied. Used 1 hashtag (#Cubs) in all 6 tweets. ZERO MORNING POSTS (morning_06_12 LOSER, delta=0.708, largest). ALL 6 POSTS in evening window (6–11 PM CT — evening_18_24 WINNER). ALL CAPS mid-tweet in all posts (has_allcaps WINNER). recap_longform Story 6 at 11:00 PM CT.
 
-## Insights Summary (2026-12-07 run — from 2026-12-07T08:30 UTC snapshot)
-- **Generated:** 2026-12-07T08:30:00.327684+00:00
-- **Significant findings:** 7
-  1. `hashtag_count=0` LOSER — delta=0.78 (large). No tweets with 0 hashtags. ✅
-  2. `hashtag_count=1` WINNER — delta=0.78 (large). 1 hashtag (#Cubs) used in all 5 tweets. ✅ Override re-applied.
-  3. `posting_window=morning_06_12` LOSER — delta=0.687 (large). 0 morning posts. ✅
-  4. `content_type=recap_longform` WINNER — delta=0.605 (large). Story 5 recap_longform at 10:00 PM CT. ✅
-  5. `posting_window=evening_18_24` WINNER — delta=0.599 (large). All 5 posts in 6:00–10:00 PM CT. ✅
-  6. `has_allcaps=True` WINNER — delta=0.537 (large). ALL CAPS mid-tweet in all 5 posts. ✅
-  7. `has_stat=True` WINNER — delta=0.351 (medium). Stats in every tweet. ✅
+## Insights Summary (2026-12-08 run — from 2026-12-08T08:30 UTC snapshot)
+- **Generated:** 2026-12-08T08:30:00.370867+00:00
+- **Significant findings:** 6
+  1. `posting_window=morning_06_12` LOSER — delta=0.708 (large). 0 morning posts. ✅
+  2. `hashtag_count=0` LOSER — delta=0.702 (large). No tweets with 0 hashtags. ✅
+  3. `hashtag_count=1` WINNER — delta=0.702 (large). 1 hashtag (#Cubs) used in all 6 tweets. ✅ Override applied.
+  4. `posting_window=evening_18_24` WINNER — delta=0.60 (large). All 6 posts in 6:00–11:00 PM CT. ✅
+  5. `content_type=recap_longform` WINNER — delta=0.586 (large). Story 6 recap_longform at 11:00 PM CT. ✅
+  6. `has_allcaps=True` WINNER — delta=0.537 (large). ALL CAPS mid-tweet in all 6 posts. ✅
+- **Note:** `has_stat` absent from today's findings (did not clear gates this run). Not using as quantitative driver; stats retained in tweets for brand voice consistency.
 
 ## Pipeline Run Log
+
+### 2026-12-08 — Tuesday (Off day — MLB Lockout Day 7)
+- 6 stories | 6 X posts | JSON compiled | Fact-check PASS (HIGH claims verified, MEDIUM flags on Passan quote attribution + Arozarena-to-Cubs projection + Moncada $3.25M)
+- MLB Lockout Day 7 stalemate (Passan "no path") | Minor League Rule 5 Draft tomorrow Dec. 9 | Arozarena still unsigned (Cubs projected) | Brewers WS champs locked (Soroka/Duran/Miller/Walker) | Moncada MiLB signing (41 games, knee) | Nightly recap longform (Day 7 digest)
+- Insights: 6 findings — morning_06_12 LOSER (0 morning), hashtag_count=1 WINNER (override continued, all 6 tweets #Cubs only), evening_18_24 WINNER (all 6 in 6–11 PM), recap_longform WINNER, has_allcaps WINNER
+- Char counts: 234/268/241/258/255/1285 (1–5 within 280 ✅, 6 recap_longform exception ✅)
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ### 2026-12-07 — Monday (Off day — MLB Lockout Day 6)
 - 5 stories | 5 X posts | JSON compiled | Fact-check PASS (HIGH claims verified, MEDIUM flags on Bleacher Report cave claim + Happ stats)

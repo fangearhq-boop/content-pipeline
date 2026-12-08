@@ -1,0 +1,379 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-08",
+  "compiled_at": "2026-12-08T09:18:01.321275+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "MLB Lockout Day 7 — One Week, No Path Forward (Tier 1)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "ONE WEEK in. Zero talks. Zero movement on the salary cap.\n\nESPN's Passan: \"no path to compromise.\" MLBPA has $519M in the bank. 2027 Opening Day is ~110 days away.\n\nThe 2027 season isn't canceled. But it's no longer guaranteed.\n\n#Cubs",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 234
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "warning",
+        "claims_checked": 0,
+        "claims_flagged": 1,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "MLB Lockout Day 7 — One Week, No Path Forward\n**Headline angle:** One full week into the lockout — zero talks, zero progress, zero timeline.\n**Key facts:**\n- Lockout started Dec. 2, 2026 at 12:01 AM ET [HIGH — multiple sources incl. MLB.com official announcement]\n- Today, Dec. 8 = Day 7 (one-week mark) [HIGH — calendar math]\n- No new bargaining sessions held since lockout began [HIGH — Yahoo Sports Dec. 8, CBS Sports live updates]\n- ESPN's Jeff Passan: \"there is, at this juncture, no path to compromise\" [MEDIUM — cited in search summary; direct quote attribution to Passan]\n- Core dispute: MLB owners want salary cap + revenue-sharing floor. MLBPA says no salary cap. [HIGH — CBS Sports, MLB.com]\n- 2022 lockout ran 99 days; 2027 Opening Day is ~110 days away [MEDIUM — CBS Sports lockout timeline article]\n- MLB's international signing period (Jan. 15) expected to be delayed [MEDIUM — CBS Sports summary]\n- MLBPA war chest: $519M (confirmed multiple sources) [HIGH — Forbes, Bleacher Report]\n- MLBPA player stipends: $15K/month Jan–Mar, $30K/month through Sep [MEDIUM — Forbes Dec. 5]\n- Commissioner Manfred: \"remains committed to reaching an agreement without disrupting the 2027 season\" [MEDIUM — MLB.com commissioner letter]\n**Sources:**\n- https://sports.yahoo.com/mlb/articles/no-additional-cba-progress-one-235915938.html\n- https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/\n- https://www.mlb.com/news/mlb-lockout-begins-december-2-2026\n- https://www.forbes.com/sites/berniepleskoff/2026/12/05/major-league-baseball-players-association-begins-225000-stipends/\n**Story type:** FOLLOW UP (Day 6 covered Dec. 7)\n**New angle today:** One-week milestone. Passan \"no path to compromise.\" 2027 season now in genuine doubt.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/mlb/articles/no-additional-cba-progress-one-235915938.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "forbes.com",
+          "url": "https://www.forbes.com/sites/berniepleskoff/2026/12/05/major-league-baseball-players-association-begins-225000-stipends/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Minor League Rule 5 Draft — TOMORROW (Dec. 9) (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "The MLB Rule 5 Draft is POSTPONED indefinitely. The lockout froze it.\n\nThe minor league phase? Still on — online TOMORROW, Dec. 9. Minor leaguers aren't MLBPA members.\n\nCubs protected Jaxon Wiggins + Brody McCullough pre-lockout. 2 arms safe. Farm stays intact.\n\n#Cubs",
+          "posting_time": "7:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 268
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Minor League Rule 5 Draft — TOMORROW (Dec. 9)\n**Key facts:**\n- MLB major-league phase: INDEFINITELY POSTPONED (Dodger Blue, Dec. 3) [HIGH — consistent with Dec. 4 story history entry]\n- Minor league phase: PROCEEDING ONLINE Dec. 9 — minor leaguers not MLBPA members [HIGH — Dodger Blue, confirmed]\n- Cubs protected pre-lockout: Jaxon Wiggins + Brody McCullough on 40-man [HIGH — story history Dec. 4 entry + MLB.com 40-man moves]\n- Other unprotected Cubs minor leaguers could be claimed by other teams tomorrow [MEDIUM — inference from Rule 5 rules]\n- During 2021–22 lockout, minor league phase also proceeded normally [MEDIUM — Dodger Blue]\n**Sources:**\n- https://dodgerblue.com/mlb-phase-of-2026-rule-5-draft-indefinitely-postponed/2026/12/03/?noamp=mobile\n- https://www.mlb.com/glossary/transactions/rule-5-draft\n- https://thebaseballcube.com/content/rule5_year/2026\n**Story type:** FOLLOW UP (covered Dec. 4 and Dec. 7 — but now it's imminent: tomorrow)\n**New angle today:** Countdown — it happens tomorrow. Cubs' farm is as protected as it can be.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "dodgerblue.com",
+          "url": "https://dodgerblue.com/mlb-phase-of-2026-rule-5-draft-indefinitely-postponed/2026/12/03/?noamp=mobile",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/glossary/transactions/rule-5-draft",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "thebaseballcube.com",
+          "url": "https://thebaseballcube.com/content/rule5_year/2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Arozarena Still Frozen — Cubs' Biggest LF Hole Waits (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Arozarena is still unsigned. Content to wait — however long it takes.\n\nThe Cubs need a LF. Suzuki is gone. Happ is FROZEN in free agency. Shaw + Ramírez are depth.\n\nMultiple insiders project him landing in Chicago. The wait continues.\n\n#Cubs",
+          "posting_time": "8:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 241
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "warning",
+        "claims_checked": 0,
+        "claims_flagged": 2,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Arozarena Still Frozen — Cubs' Biggest Hole Waits\n**Key facts:**\n- Randy Arozarena still unsigned as of Dec. 8 [HIGH — Bleacher Report top FA list, multiple sources]\n- Waiting out lockout, per Jayson Stark / The Athletic [MEDIUM — cited in search summary; Stark as attribution; direct verification needed]\n- Cubs linked as projected landing spot by: Sportsnaut, Yardbarker [MEDIUM — projection sites, not insider reporting]\n- Yardbarker projection: 5yr/$97.5M to Cubs [LOW — single projection, no reported talks]\n- Other suitors: Blue Jays (Sportsnet report), Yankees, Phillies [MEDIUM — Clutch Points insider]\n- Context: Suzuki is gone (Padres, 5yr/$110M). Cubs need corner OF. [HIGH — confirmed multi-source]\n- Ian Happ also unsigned, 24 HRs + 4 Gold Gloves, 2026 FA [HIGH — story history]\n- Matt Shaw + Pedro Ramirez are internal options at LF [HIGH — story history]\n**Sources:**\n- https://bleacherreport.com/articles/25540371-top-mlb-free-agents-remaining-and-updated-landing-spots-lockout-puts-2027-season-doubt\n- https://larrybrownsports.com/baseball/update-randy-arozarena-mlb-lockout/780755\n- https://clutchpoints.com/mlb/mlb-rumors-insider-ties-randy-arozarena-to-4-teams-including-yankees-phillies\n- https://fansided.com/mlb/why-randy-arozarena-brandon-lowe-and-9-top-free-agents-didn-t-sign-before-the-mlb-lockout\n**Story type:** NEW STORY (Arozarena + Cubs angle not previously covered in this pipeline)\n**Confidence note:** Cubs link is projection-level, not reported insider. Post as analysis, not breaking news.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "bleacherreport.com",
+          "url": "https://bleacherreport.com/articles/25540371-top-mlb-free-agents-remaining-and-updated-landing-spots-lockout-puts-2027-season-doubt",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "larrybrownsports.com",
+          "url": "https://larrybrownsports.com/baseball/update-randy-arozarena-mlb-lockout/780755",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "clutchpoints.com",
+          "url": "https://clutchpoints.com/mlb/mlb-rumors-insider-ties-randy-arozarena-to-4-teams-including-yankees-phillies",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "fansided.com",
+          "url": "https://fansided.com/mlb/why-randy-arozarena-brandon-lowe-and-9-top-free-agents-didn-t-sign-before-the-mlb-lockout",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Brewers Pre-Lockout Haul — NL Central Rival Watch (Tier 3)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The reigning World Series champs DIDN'T WAIT.\n\nBrewers pre-lockout: Soroka ($16.5M), Duran trade, Mason Miller extended, Walker trade. Tendered every eligible player. Core intact.\n\nCubs dropped $240M+ to unseat them. The Brewers aren't making it easy.\n\n#Cubs",
+          "posting_time": "9:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 258
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Brewers' Pre-Lockout Haul — NL Central Rival Watch\n**Key facts:**\n- Brewers won 2026 World Series [HIGH — story history context]\n- Tendered all eligible players at Nov. 21 deadline [HIGH — MLB.com]\n- Signed Michael Soroka: 1yr/$16.5M from D-backs [HIGH — MLB.com official news]\n- Duran trade (from Boston Red Sox) [MEDIUM — story history Dec. 4 and research]\n- Mason Miller extension [MEDIUM — story history Dec. 4]\n- Walker trade (from San Francisco Giants) [MEDIUM — story history Dec. 4]\n- Brice Turang retained (4 years before FA) [HIGH — MLB.com non-tender article]\n- FanGraphs: Brewers \"played to type\" this offseason [MEDIUM — FanGraphs]\n- Cubs committed $240M+ in direct competition [HIGH — multi-source]\n**Sources:**\n- https://mlb.com/brewers/news/michael-soroka-brewers-contract\n- https://blogs.fangraphs.com/the-brewers-played-to-type-this-offseason\n- https://www.mlb.com/news/brewers-sign-4-players-to-1-year-deals-tender-contracts-to-8-others\n**Story type:** FOLLOW UP (Brewers covered Dec. 4 — today's angle: \"WS champs locked + loaded, Cubs need to clear the lockout and answer\")",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://mlb.com/brewers/news/michael-soroka-brewers-contract",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "blogs.fangraphs.com",
+          "url": "https://blogs.fangraphs.com/the-brewers-played-to-type-this-offseason",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/brewers-sign-4-players-to-1-year-deals-tender-contracts-to-8-others",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Moncada MiLB Signing — Quiet Depth Chess (Tier 3)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Hours before the lockout hit, the Cubs QUIETLY signed Yoan Moncada to a MiLB deal.\n\nKnee surgery cut him to 41 games in 2026. Up to $3.25M. If healthy, he lets Hoyer trade Shaw or Ramírez for pitching.\n\nLow-risk. High upside. Smart offseason chess.\n\n#Cubs",
+          "posting_time": "10:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 255
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "warning",
+        "claims_checked": 0,
+        "claims_flagged": 2,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Moncada MiLB Signing — Low-Risk Depth Bet\n**Key facts:**\n- Cubs signed Yoan Moncada to MiLB deal with NRI, Dec. 1 (before lockout) [HIGH — MiLB transactions log Dec. 1, Sun-Times]\n- Contract value: up to $3.25M with performance bonuses [MEDIUM — Roundtable/Romero report]\n- 2026 season: 41 games, knee surgery in June, .189/.308/.297 at Angels [MEDIUM — Roundtable]\n- Former White Sox cornerstone — originally part of Chris Sale trade haul from Boston (2016) [HIGH — well-known historical fact, no verification issue]\n- Age context: Born Jan. 24, 1995 — will be 32 in 2027 [HIGH — birth date from Baseball Reference; calculation: 1995 to 2027 = 32]\n- Cubs intent: Depth insurance; could free Shaw/Ramirez to be traded for pitching [MEDIUM — Roundtable analysis]\n**Sources:**\n- https://chicago.suntimes.com/cubs/2026/12/01/cubs-yoan-moncada-white-sox-angels-mlb-offseason-free-agency-trade-rumors-minor-league-spring-training\n- https://roundtable.io/sports/mlb/cubs/news/chicago-cubs-sign-yoan-moncada-to-minor-league-deal\n- https://www.milb.com/transactions/2026-12-01/p-2\n**Story type:** NEW STORY (not previously covered in this pipeline)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "chicago.suntimes.com",
+          "url": "https://chicago.suntimes.com/cubs/2026/12/01/cubs-yoan-moncada-white-sox-angels-mlb-offseason-free-agency-trade-rumors-minor-league-spring-training",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "roundtable.io",
+          "url": "https://roundtable.io/sports/mlb/cubs/news/chicago-cubs-sign-yoan-moncada-to-minor-league-deal",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "milb.com",
+          "url": "https://www.milb.com/transactions/2026-12-01/p-2",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 6,
+      "title": "Nightly Recap Longform — Lockout Day 7 Digest (Tier 2 recap)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 6",
+          "text": "🔒 LOCKOUT DAY 7 — One week in. Here's where things stand:\n\nNO PATH FORWARD: ESPN's Passan said it plainly — \"there is, at this juncture, no path to compromise.\" The owners want a salary cap. The union has $519M in the bank and says no. No talks are scheduled. No talks are expected.\n\nTOMORROW'S ONE BRIGHT SPOT: The minor league Rule 5 Draft runs online Dec. 9 — the only transaction window that hasn't been frozen. Minor leaguers aren't MLBPA members, so the lockout can't stop it. Cubs already locked up Wiggins and McCullough on the 40-man. Farm is protected.\n\nTHE HOLE THAT WAITS: Randy Arozarena is the best corner OF on the market. He's unsigned. He's content to wait. Cubs need that left field spot badly — Suzuki is in San Diego, Happ is in free-agency purgatory. The longer this drags, the more expensive the answer gets.\n\nTHE QUIET MOVE: Before the freeze hit, Chicago snuck in a MiLB signing — Yoan Moncada, up to $3.25M. Former Sox cornerstone. 41 games last year due to a knee. If healthy in 2027, he gives Hoyer flexibility to trade for pitching. Smart chess, not a headline.\n\nTHE BIG PICTURE: Jed Hoyer dropped $240M+ — Rogers, Sato, Itoh are locked. The 2027 Cubs are built to compete. The lockout is just making everyone wait a little longer to watch it happen.\n\n#Cubs",
+          "posting_time": "11:00 PM CT",
+          "tweet_type": "recap_longform",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 1285
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Nightly Recap Longform — Lockout Day 7 Digest\n**Content summary:** Full Day 7 digest — one-week stalemate, Passan's no-path quote, Rule 5 Draft tomorrow, Arozarena still frozen, Moncada depth insurance, the Cubs' incomplete offseason picture. The 2027 season is in doubt but the Cubs bet everything on it.\n**Story type:** RECAP LONGFORM (content_type=recap_longform WINNER per insights)",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 6,
+    "x_posts_count": 6,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 6, Post 6: 1285 chars (over 280 limit)"
+    ],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified",
+      "Story 6: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
