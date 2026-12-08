@@ -1,0 +1,464 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-08",
+  "compiled_at": "2026-12-08T11:23:26.657880+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "8:00 AM",
+      "description": "Story 1 — Abu Dhabi GP result",
+      "type": "X + FB"
+    },
+    {
+      "time": "10:00 AM",
+      "description": "Story 2 — Antonelli champion",
+      "type": "X + FB"
+    },
+    {
+      "time": "12:00 PM",
+      "description": "Story 3 — Post-season testing",
+      "type": "X + FB"
+    },
+    {
+      "time": "2:00 PM",
+      "description": "Story 4 — Farewell to 2026 cars",
+      "type": "X + FB"
+    },
+    {
+      "time": "5:00 PM",
+      "description": "Story 5 — 2027 rule changes",
+      "type": "X + FB"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Verstappen Wins Abu Dhabi GP — Season Finale at Yas Marina",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Max Verstappen. Abu Dhabi. Season finale.\n\nHe passed Piastri on the penultimate lap and held on for his 5th win of 2026.\n\nThe 2026 F1 season is officially over. What a year.\n\n#F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 190
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Verstappen wins Abu Dhabi. Piastri 2nd. Antonelli 3rd.\n\nNorris dropped from 4th to 5th after a 5-second penalty for leaving the track.\n\nThe drama never stops in F1.\n\n#F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 181
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-verstappen-wins-abu-dhabi-gp-2026-finale.html",
+        "headline": "Verstappen Storms to Abu Dhabi Win as 2026 F1 Season Ends in Drama",
+        "word_count": 530
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Abu Dhabi Grand Prix — Verstappen Wins\n\n**Image 1-A** | Social (1080x1350) | X/FB\n- **Search term:** Max Verstappen Red Bull Racing\n- **Text overlay:** \"VERSTAPPEN WINS / 5TH WIN OF 2026 / ABU DHABI SEASON FINALE\"\n- **Style:** Verstappen in cockpit or celebrating; Red Bull livery; dramatic lighting at Yas Marina\n\n**Image 1-B** | Article Hero (1200x630)\n- **Search term:** Max Verstappen Red Bull Racing\n- **Text overlay:** \"VERSTAPPEN STORMS TO ABU DHABI WIN — 2026 SEASON FINALE\"\n- **Style:** Landscape crop; victory moment or car on track\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Abu Dhabi Grand Prix — Verstappen Wins\n**Sources:**\n- https://formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW\n- https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli\n- https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/\n- https://legionreport.com/abu-dhabi-grand-prix-2026-results-december-6/\n- https://www.autohebdof1.com/news/f1/The-final-standings-of-the-2026-Dabou-Dhabi-F1-Grand-Prix-after-Lando-Norris'-penalty.html\n**Verified facts:**\n- Verstappen won the 2026 Abu Dhabi Grand Prix — HIGH (confirmed by Formula1.com, Sky Sports, multiple outlets)\n- Verstappen's pass came at Turn 9 on the penultimate lap — HIGH (Formula1.com official race report)\n- Race was 58 laps at Yas Marina — HIGH (Formula1.com results)\n- Podium: 1st Verstappen, 2nd Piastri, 3rd Antonelli — HIGH (Formula1.com official results)\n- Lando Norris received a 5-second post-race penalty — HIGH (multiple sources; Formula1.com, autohebdof1)\n- Norris's penalty was for leaving the track and gaining an advantage — HIGH (confirmed multiple sources)\n- After penalty, Norris dropped from 4th to 5th — HIGH (Formula1.com results list)\n- George Russell finished 4th — HIGH (Formula1.com results, sources differ slightly: some say Russell 5th, treating penalty differently, but Formula1.com shows Russell 4th after Norris penalty)\n- This was Verstappen's 5th win of the 2026 season — HIGH (from championship standings summary)\n- Race was the 2026 season finale — HIGH (confirmed across all sources)\n- Abu Dhabi was the first season under F1's new technical regulations — HIGH (confirmed by F1 official, multiple outlets)\n**Unknown/unverified:**\n- Race-day weather conditions — LOW\n- Verstappen's full race stats (fastest lap etc.) — MEDIUM",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "formula1.com",
+          "url": "https://formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "skysports.com",
+          "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "racefans.net",
+          "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "legionreport.com",
+          "url": "https://legionreport.com/abu-dhabi-grand-prix-2026-results-december-6/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "autohebdof1.com",
+          "url": "https://www.autohebdof1.com/news/f1/The-final-standings-of-the-2026-Dabou-Dhabi-F1-Grand-Prix-after-Lando-Norris",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Kimi Antonelli Crowned 2026 World Champion — History Made",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Kimi Antonelli. 20 years old. 10 wins. 2026 F1 World Champion.\n\nThe youngest world champion in F1 history. Italy's first champion in 73 years.\n\nThis is a generational talent.\n\n#F1 #Antonelli",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#Antonelli"
+          ],
+          "char_count": 190
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Antonelli: 442 points. Verstappen: 341. Russell: 292.\n\nHe finished 101 points ahead of a 4-time world champion.\n\nThat is not a coincidence. That is dominance.\n\n#F1 #Antonelli",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#Antonelli"
+          ],
+          "char_count": 174
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-antonelli-2026-world-champion-youngest-ever.html",
+        "headline": "Kimi Antonelli Is the 2026 F1 World Champion — Youngest in History at 20",
+        "word_count": 542
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Kimi Antonelli 2026 World Champion\n\n**Image 2-A** | Social (1080x1350) | X/FB\n- **Search term:** Kimi Antonelli Mercedes\n- **Text overlay:** \"2026 WORLD CHAMPION / KIMI ANTONELLI / 20 YEARS OLD / YOUNGEST EVER\"\n- **Style:** Antonelli celebrating; Mercedes silver/teal; \"HISTORY MADE\" banner\n\n**Image 2-B** | Article Hero (1200x630)\n- **Search term:** Kimi Antonelli Mercedes\n- **Text overlay:** \"YOUNGEST WORLD CHAMPION IN F1 HISTORY\"\n- **Style:** Antonelli with trophy; championship celebration moment\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Kimi Antonelli 2026 World Champion\n**Sources:**\n- https://www.nbcnews.com/sports/formula-1/kimi-antonelli-becomes-youngest-formula-1-champion-ever-20-years-old-rcna606726\n- https://www.espn.com/f1/story/_/id/50250037/kimi-antonelli-youngest-f1-world-champion-2026-mexico-city-grand-prix\n- https://www.crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings\n- https://www.planetf1.com/news/kimi-antonelli-f1-2026-world-championship-reaction\n**Verified facts:**\n- Kimi Antonelli won the 2026 F1 Drivers Championship for Mercedes — HIGH (confirmed across all sources)\n- Antonelli clinched the title at the Mexico City Grand Prix — HIGH (ESPN, NBC News)\n- Antonelli was 20 years old when he won — HIGH (NBC News)\n- He became the youngest F1 world champion ever — HIGH (NBC News, ESPN, multiple sources)\n- Previous youngest champion record was Sebastian Vettel, who was 23 in 2010 — HIGH (NBC News)\n- This ended Italy's 73-year wait for a third F1 world champion — HIGH (confirmed sources)\n- Antonelli scored 10 wins in the season — HIGH (Crash.net final standings)\n- Final standings: Antonelli 442 pts, Verstappen 341 pts, Russell 292-294 pts, Norris 284 pts, Hamilton 283 pts, Leclerc 262 pts — HIGH (Crash.net, racefans.net)\n- Antonelli first took the championship lead at the Japanese Grand Prix — HIGH (confirmed)\n- Russell won the 2026 Australian GP season opener — HIGH (from Russell season research)\n- Antonelli drove for Mercedes — HIGH (all sources)\n**Unknown/unverified:**\n- Specific race victories list — MEDIUM\n- Number of pole positions — MEDIUM",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "nbcnews.com",
+          "url": "https://www.nbcnews.com/sports/formula-1/kimi-antonelli-becomes-youngest-formula-1-champion-ever-20-years-old-rcna606726",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/f1/story/_/id/50250037/kimi-antonelli-youngest-f1-world-champion-2026-mexico-city-grand-prix",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "crash.net",
+          "url": "https://www.crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "planetf1.com",
+          "url": "https://www.planetf1.com/news/kimi-antonelli-f1-2026-world-championship-reaction",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "F1 Post-Season Testing — Piastri Leads Yas Marina Morning Session",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "F1 post-season testing is underway at Yas Marina.\n\nPiastri leads the morning session for McLaren: 1:25.568.\n\nTeams focusing on 2027 Pirelli tyre development. Verstappen is a no-show.\n\n#F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 187
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-f1-post-season-testing-piastri-leads-abu-dhabi.html",
+        "headline": "Piastri Leads Abu Dhabi Post-Season Test as F1 Begins 2027 Groundwork",
+        "word_count": 480
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Post-Season Testing\n\n**Image 3-A** | Social (1080x1350) | X/FB\n- **Search term:** Oscar Piastri McLaren\n- **Text overlay:** \"POST-SEASON TESTING / PIASTRI LEADS / BUILDING TOWARD 2027\"\n- **Style:** Piastri in McLaren livery; Yas Marina backdrop\n\n**Image 3-B** | Article Hero (1200x630)\n- **Search term:** McLaren Formula 1 Abu Dhabi\n- **Text overlay:** \"F1 POST-SEASON TEST — PIASTRI LEADS MORNING SESSION\"\n- **Style:** Pit lane or car action; technical feel\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "F1 Post-Season Testing\n**Sources:**\n- https://www.planetf1.com/news/f1-results-abu-dhabi-test-2026-morning\n- https://www.formula1.com/en/latest/article/all-the-drivers-taking-part-in-the-2026-post-season-test-in-abu-dhabi.6UMWwkeE1G8BsX8eXEfWz1\n- https://grandepremio.com/en/f1/piastri-leads-first-part-of-abu-dhabi-post-season-test-as-leclerc-recovers-from-early-trouble/\n**Verified facts:**\n- Post-season test at Yas Marina on December 8, 2026 — HIGH (multiple sources)\n- Piastri (McLaren) led morning session with best time 1:25.568 — HIGH (planetf1.com, grandepremio.com)\n- Leclerc was 0.912s back in 2nd — HIGH (grandepremio.com)\n- Leonardo Fornaroli 3rd — HIGH (grandepremio.com)\n- Franco Colapinto 4th for Alpine — HIGH (grandepremio.com)\n- Carlos Sainz 6th with 63 laps for Williams tyre programme — HIGH (grandepremio.com)\n- Verstappen absent — HIGH (formula1.com, f1ingenerale.com)\n- Teams split tyre duties and young driver running — HIGH (formula1.com)\n- Ferrari: Leclerc + Hamilton on tyres; Dino Beganovic in young driver car — HIGH (confirmed)\n- McLaren: Norris + Piastri on tyres — HIGH (confirmed)\n- Isack Hadjar in Red Bull tyre car; Ayumu Iwasa in young driver car — HIGH (confirmed)\n- Test is for 2027 Pirelli tyre development programme — HIGH (multiple sources)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "planetf1.com",
+          "url": "https://www.planetf1.com/news/f1-results-abu-dhabi-test-2026-morning",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/all-the-drivers-taking-part-in-the-2026-post-season-test-in-abu-dhabi.6UMWwkeE1G8BsX8eXEfWz1",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "grandepremio.com",
+          "url": "https://grandepremio.com/en/f1/piastri-leads-first-part-of-abu-dhabi-post-season-test-as-leclerc-recovers-from-early-trouble/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Drivers Bid Farewell to Unloved 2026 Cars",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "Verstappen called them \"anti-racing.\"\nNorris called them \"the worst.\"\nDrivers called them a \"science project.\"\n\nThe 2026 F1 cars were controversial from day one.\n\nThe season is over. And a historic champion has been crowned anyway.\n\n#F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 236
+        },
+        {
+          "label": "Post 4-2",
+          "text": "One year. New regulations. A 20-year-old world champion.\n\nWhatever you thought of the 2026 F1 cars, the season delivered something special.\n\nGoodbye, 2026. Hello, 2027.\n\n#F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 173
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-drivers-farewell-unloved-2026-f1-cars.html",
+        "headline": "F1 Drivers Bid Farewell to Unloved 2026 Cars: 'I'm Not Going to Miss This Car'",
+        "word_count": 542
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Drivers Farewell to 2026 Cars\n\n**Image 4-A** | Social (1080x1350) | X/FB\n- **Search term:** Max Verstappen Formula 1\n- **Text overlay:** \"THE END OF AN ERA / 'I'M NOT GOING TO MISS THIS CAR' / 2026 F1 REGULATIONS\"\n- **Style:** Car in motion; melancholic or dramatic tone; end-of-era feel\n\n**Image 4-B** | Article Hero (1200x630)\n- **Search term:** Formula 1 car racing circuit\n- **Text overlay:** \"GOODBYE, 2026 CARS — DRIVERS REFLECT ON A POLARIZING ERA\"\n- **Style:** Wide shot of car at Yas Marina; sunset feel\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Drivers Farewell to 2026 Cars\n**Sources:**\n- https://www.washingtonpost.com/sports/auto-racing/2026/12/07/f1-cars-regulations-verstappen/ec8de42e-f205-11f1-86fa-1c77a3d526b5_story.html\n- https://www.si.com/onsi/f1/news/formula-one-stars-reveal-their-honest-thoughts-on-the-outgoing-generation-of-f1-cars\n- https://www.motorsportmagazine.com/articles/single-seaters/f1/mph-doubts-over-science-project-2026-f1-cars-are-not-going-away\n**Verified facts:**\n- Multiple drivers criticized the 2026 technical regulations during the season — HIGH (multiple outlets)\n- Verstappen called the cars \"anti-racing\" — HIGH (Motorsport Magazine)\n- Norris called the cars \"the worst\" — HIGH (confirmed reporting)\n- Cars featured a near-equal split between engine and electrical power — HIGH (official regulations)\n- Washington Post article Dec 7: \"I'm not going to miss this car\" — HIGH (search result snippet confirms article exists and quote is included)\n- The cars were sometimes called a \"science project\" in F1 circles — HIGH (Motorsport Magazine)\n- The 2026 regulations were the first major overhaul since the 2022 ground-effect era — HIGH (confirmed multiple sources)\n- Some drivers, notably Russell, were more positive about the changes — HIGH (confirmed reporting)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "washingtonpost.com",
+          "url": "https://www.washingtonpost.com/sports/auto-racing/2026/12/07/f1-cars-regulations-verstappen/ec8de42e-f205-11f1-86fa-1c77a3d526b5_story.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "si.com",
+          "url": "https://www.si.com/onsi/f1/news/formula-one-stars-reveal-their-honest-thoughts-on-the-outgoing-generation-of-f1-cars",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "motorsportmagazine.com",
+          "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/mph-doubts-over-science-project-2026-f1-cars-are-not-going-away",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "2027 F1 Rules Preview — Engine Shift, 10 Sprints, Shorter Races",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "F1 2027 changes:\n\n🔧 Engine gets more power (58/42 ICE/electric split)\n🏎️ Races shortened from 305km to 290km\n🏁 10 sprint weekends (up from 6)\n🧪 4 days pre-season testing (up from 3)\n\nThe drivers complained. The FIA listened. #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 228
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-f1-2027-rule-changes-engine-sprints-race-distance.html",
+        "headline": "F1 2027 Rule Changes Explained: More Engine, 10 Sprints, Shorter Races",
+        "word_count": 510
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2027 Rule Changes\n\n**Image 5-A** | Social (1080x1350) | X/FB\n- **Search term:** Formula 1 FIA regulations\n- **Text overlay:** \"F1 2027 / MORE ENGINE / 10 SPRINTS / SHORTER RACES / BIG CHANGES COMING\"\n- **Style:** Abstract technical/graphic; forward-looking; bold typography\n\n**Image 5-B** | Article Hero (1200x630)\n- **Search term:** Formula 1 car future technology\n- **Text overlay:** \"F1 2027 RULE CHANGES EXPLAINED\"\n- **Style:** Clean, modern design; infographic feel"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 F1 Rule Changes\n**Sources:**\n- https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-2027-engine-regulations-how-and-why-the-power-unit-rules-are-changing/\n- https://www.unchainedmediainc.com/f1-news/f1-2027-regulations-10-sprints-shorter-gps\n- https://www.formula1.com/en/latest/article/regulatory-changes-for-2026-and-2027-agreed-at-latest-f1-commission-meeting.2wFfaMinLUT40dRVw3FeCC\n- https://www.motorsportweek.com/2026/09/21/f1-fia-2027-regulation-changes/\n**Verified facts:**\n- Race distance reduced from 305km to 290km — HIGH (approved, confirmed multiple sources)\n- Sprint weekends expand from 6 to 10 — HIGH (confirmed)\n- ICE/electric split moves from 50/50 to 58/42 in favour of ICE — HIGH (Motorsport Magazine, FIA confirmation)\n- Max ICE output increases from 400kW to 420kW — HIGH (Motorsport Magazine)\n- Electrical deployment drops from 350kW to 300kW — HIGH (Motorsport Magazine)\n- Pre-season testing expands from 3 to 4 days — HIGH (confirmed)\n- Gearbox homologation removed for 2027 — HIGH (confirmed F1 Commission)\n- New floor, wing, and aerodynamic components introduced — HIGH (confirmed)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "motorsportmagazine.com",
+          "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-2027-engine-regulations-how-and-why-the-power-unit-rules-are-changing/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "unchainedmediainc.com",
+          "url": "https://www.unchainedmediainc.com/f1-news/f1-2027-regulations-10-sprints-shorter-gps",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/regulatory-changes-for-2026-and-2027-agreed-at-latest-f1-commission-meeting.2wFfaMinLUT40dRVw3FeCC",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "motorsportweek.com",
+          "url": "https://www.motorsportweek.com/2026/09/21/f1-fia-2027-regulation-changes/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

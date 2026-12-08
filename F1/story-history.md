@@ -1598,3 +1598,42 @@
 - **Key facts:** All 11 teams/22 drivers confirmed; Câmara replaces Ocon at Haas alongside Bearman; Cadillac: Pérez + Bottas; top 5 teams unchanged
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-12-08
+
+### STORY 1: Abu Dhabi Grand Prix — Verstappen Wins Season Finale
+- **Tier:** 1
+- **Category:** Max Verstappen / Red Bull Racing / Abu Dhabi Grand Prix / Season Finale
+- **Key facts:** Verstappen passed Piastri at Turn 9 on penultimate lap; 5th win of 2026; 58 laps Yas Marina; Podium: Verstappen, Piastri, Antonelli; Norris penalized 5s (track limits), dropped to 5th
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Kimi Antonelli 2026 World Champion — Youngest in History
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / 2026 F1 Drivers Championship
+- **Key facts:** Antonelli 20 years old, youngest F1 champion ever (beat Vettel's 23); Italy's first champion in 73 years; 10 wins; 442 pts; clinched at Mexico City; led after Japanese GP; Russell won Australian GP opener; Final: Antonelli 442, Verstappen 341, Russell 292-294, Norris 284, Hamilton 283, Leclerc 262
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: F1 Post-Season Testing — Piastri Leads Yas Marina Morning
+- **Tier:** 2
+- **Category:** F1 Testing / Oscar Piastri / McLaren / Abu Dhabi / 2027 Tyre Development
+- **Key facts:** Piastri 1:25.568 morning best; Leclerc 2nd (-0.912s); Fornaroli 3rd; Colapinto 4th Alpine; Sainz 6th (63 laps, Williams); Verstappen absent; teams split 2027 tyre dev + young drivers
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: Drivers Bid Farewell to Unloved 2026 Cars
+- **Tier:** 2
+- **Category:** F1 Regulations / Driver Opinions / 2026 Technical Rules
+- **Key facts:** Verstappen "anti-racing"; Norris "the worst"; "science project" label; Washington Post Dec 7 article confirmed; near-equal ICE/electric split criticized; Russell more positive; season still produced historic champion
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: 2027 F1 Rule Changes — Engine Shift, 10 Sprints, Shorter Races
+- **Tier:** 2
+- **Category:** F1 2027 Regulations / FIA / Rule Changes
+- **Key facts:** ICE/electric split 58/42 (up from 50/50); max ICE output 400kW→420kW; electrical deployment 350kW→300kW; race distance 305km→290km; sprints 6→10; pre-season testing 3→4 days; gearbox homologation removed; new aero package
+- **Byline:** Elena Voss
+- **Status:** NEW
