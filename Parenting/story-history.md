@@ -2,6 +2,50 @@
 
 ---
 
+## December 8, 2026
+
+### Story 1: Qpancy Children's Pajamas Recalled — Burn Hazard (CPSC #27-094)
+- **Date:** 2026-12-08
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC recall #27-094; ~1,309 units; sold Amazon March–August 2026; ~$20; multicolored cat, pink bow, pink-and-white striped bow; sizes 4-5T through 10-11Y; fail federal flammability standards; burn hazard; no injuries; stop use, cut in half, email photo to qpancyrecall@outlook.com for full refund; CPSC hotline 800-638-2772
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 2: COS Family Events Dec 8–14
+- **Date:** 2026-12-08
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** COS Conservatory Holiday Extravaganza Thu Dec 11 7pm 420 N. Nevada Ave. $20; Skate in the Park Acacia Park through Jan 31 (downtowncs.com/skate); CMZoo Electric Safari through Jan 1 closed Dec 24; North Pole west of COS through Dec 24; Santa Express Train Cripple Creek select dates through Dec 27 $0–30; Christkindlmarket Bancroft Park through Dec 13 noon–8pm free
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 3: AAP Report — 1 in 4 Kids Live With a Parent With a Substance Use Disorder
+- **Date:** 2026-12-08
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** December 2026 Pediatrics; lead author Davida Schiff; ~1 in 4 U.S. children live with an adult who has a substance use disorder; nonjudgmental family-centered approach; positive drug test alone doesn't prove inability to parent; naloxone training for caregivers urged; equity lens — families of color disproportionately affected; updates 2016 guidance
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 4: PPLD December Programs for Young Kids
+- **Date:** 2026-12-08
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Sensory Storytime Sat Dec 12 10:30–11am Library 21c ages 0–5 (Sensory Accommodations Kit); Toddler Time Sat Dec 12 10:30–11:30am OCC ages 0–5; Movie Matinee Mon Dec 14 9:30–10:15am Library 21c ages 0–5; all free; full schedule ppld.org/events
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 5: Before You Buy — 5 Toy Safety Checks for Holiday Shoppers
+- **Date:** 2026-12-08
+- **Tier:** T2
+- **Pillar:** Evergreen
+- **Key Facts:** Check cpsc.gov/recalls; verify age labels (ASTM F963); check flammability label on sleepwear; no high-powered magnets under 14; look for ASTM F963 toy safety certification; CPSC hotline 800-638-2772; timely given multiple Dec 2026 Amazon children's product recalls
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (timely evergreen — Dec 2026 Amazon recall wave context)
+
+---
+
 ## December 7, 2026
 
 ### Story 1: Colorado UPK Registration 2027-28 Opens Dec 8

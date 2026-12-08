@@ -1,5 +1,35 @@
 # COS Parenting — Pipeline Status
 
+## Current Run: 2026-12-08
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Qpancy pajama recall #27-094 (1,309 units, burn hazard) — HIGH (cpsc.gov); COS events Dec 8–14 (Conservatory, CMZoo, Acacia Park, North Pole, Santa Express Train) — MEDIUM (axios.com, visitcos.com); AAP parental substance use Dec 2026 Pediatrics (~1 in 4 kids) — HIGH (aap.org, healthychildren.org); PPLD December programs (Sensory Storytime, Toddler Time, Movie Matinee) — HIGH (ppld.librarymarket.com); Holiday toy safety guide (CPSC multi-recall context) — HIGH (cpsc.gov) |
+| Story History Check | COMPLETE | S1 NEW STORY (Qpancy recall #27-094 not prev. covered); S2 NEW STORY (Dec 8–14 events distinct from Dec 7 weekend events); S3 NEW STORY (AAP substance use — divorce/neglect reports covered Dec 6–7, this is different); S4 NEW STORY (PPLD Dec programs distinct from prior event listings); S5 NEW STORY (toy safety evergreen, timely for Dec Amazon recall wave) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 4 T2); bylines: Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; cpsc.gov official URL for S1; axios.com + visitcos.com for S2; aap.org + healthychildren.org for S3; ppld.librarymarket.com for S4; cpsc.gov for S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 6 posts across 5 stories (S1×2, S2×1, S3×1, S4×1, S5×1); all ≤280 chars (char violation fixed on 2nd pass); 4 hashtags each |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; no hashtags; engagement questions; contractions; max 1 exclamation mark |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts across 5 stories; clean bottom third; no celebrity likenesses |
+| Articles (5) | COMPLETE | article-01 Qpancy recall (Jamie Rivera T1 ~600w); article-02 COS events Dec 8–14 (Sarah Morales T2 ~580w); article-03 AAP substance use (Jamie Rivera T2 ~650w); article-04 PPLD December programs (Sarah Morales T2 ~530w); article-05 toy safety guide (Jamie Rivera T2 ~620w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 92 claims; image manifest warnings (informational only, images not yet produced, pre-existing format mismatch) |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 6 X posts, 5 FB posts, 5 articles, 5 images; posting window warnings (pre-existing) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, gemini base_only, model gemini-2.5-flash-image |
+| Review Dashboard | COMPLETE | review-dashboard.html — 26 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-12-08.xlsx (6 posts); cosp-postplanner-tobi-2026-12-08.xlsx (6 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 8 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 4 Tier 2)
+- **Posts:** 6 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4])
+- **Key stories:** Qpancy pajama recall #27-094 (1,309 Amazon sets, burn hazard, full refund at qpancyrecall@outlook.com); COS events Dec 8–14 (Conservatory, CMZoo, Skate in the Park, North Pole, Santa Express); AAP Dec 2026 — 1 in 4 kids live with parent with substance use disorder; PPLD free programs Dec 12–14; holiday toy safety checklist (ASTM F963, flammability labels, CPSC hotline 800-638-2772)
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); posting window format mismatch (pre-existing)
+
+---
+
 ## Current Run: 2026-12-07
 
 | Step | Status | Notes |
