@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 8, 2026
+
+| 2026-12-08 | Nick Kyrgios comeback — first competitive tennis since cocaine doping ban (Mallorca June 22; ban expired Sept 4); Dec. 12 Melbourne "State vs. State" exhibition with Ebden/Perez/Sharma (NSW/WA); targeting AO 2027 wildcard. Sources: malaymail.com, tennisuptodate.com, enca.com (all Dec 4, 2026) | T1 | X, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-08 | Musetti Davis Cup redemption — Italy beats Spain 2-1 in Bologna final Nov. 29; Musetti 5-0 (3 singles, 2 doubles); beats Jodar 6-7(4) 6-2 6-1; clinches with Vavassori over Alcaraz/Granollers 6-2 7-5; quote "After the injury in Australia, I was almost depressed"; Italy 4th consecutive title (first since USA 1968-72); Musetti ranking slipped to No. 27. Sources: aljazeera.com, atptour.com, tennisuptodate.com, flashscore.com | T2 | X, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-08 | Next Gen ATP Finals Day 1 preview — event opens Dec. 9 PalaCalafiore Reggio Calabria; Day 1 sessions 14:00 + 19:30 CET; Landaluce No. 1 seed, Kouamé (18, youngest qualifier), Blanch USA, Basile home wildcard; format: no-ad, shot clock, let played; Final Dec. 13. Sources: atptour.com, Wikipedia NGAF 2026 | T2 | X, FB, Article | Marcus Cole; FOLLOW-UP (Dec 1→5→6→7 coverage → Day 1 preview) |
+| 2026-12-08 | Diana Shnaider Evans exhibition + Alcaraz/Sinner challenge — Nov. 27 St. Petersburg modified-rules exhibition (Shnaider: doubles tramlines; Evans: singles only + 1 serve); Shnaider wins; says "any ATP top-500 player could beat WTA No. 1"; challenges Alcaraz/Sinner to same format; Oliynykova criticized Gazprom-linked event. Sources: tennisuptodate.com, tennis365.com, essentiallysports.com | T2 | X, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-08 | Djokovic confirms 2027 AO — plans to play Australian Open hunting Grand Slam No. 25; 2026 season 21-10 record, AO final, Wimbledon SF; ranked No. 12; Six Kings Slam Dec. 27-30 Riyadh warm-up; targeting 2028 LA Olympics. Sources: tennis365.com, newsbytesapp.com (Dec 5, 2026), bleacherreport.com | T2 | X, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
 ## December 7, 2026
 
 | 2026-12-07 | ATP year-end No. 1 — Alexander Zverev claims first career year-end No. 1; full top 10: Zverev, Sinner, Alcaraz, Shelton, Medvedev, Fils, Cobolli, Tiafoe, Fritz, Jodar; three first-timers (Fils, Cobolli, Jodar). Sources: atptour.com official, Yahoo Sports, tennishead.net | T2 | X, FB, Article | Elena Voss; NEW STORY |

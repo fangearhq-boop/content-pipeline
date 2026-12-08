@@ -1,5 +1,35 @@
 # Tennis Fanrecap — Pipeline Status
 
+## Current Run: 2026-12-08
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Kyrgios comeback Dec 12 (malaymail/enca/tennisuptodate Dec 4); Musetti Davis Cup hero + "almost depressed" quote (aljazeera/atptour Nov 30); NGAF Day 1 preview (draw confirmed Dec 7); Shnaider Evans exhibition + Alcaraz/Sinner challenge (tennisuptodate/tennis365); Djokovic AO 2027 confirmed + 25th Slam (tennis365/newsbytesapp Dec 5) |
+| Story History Check | COMPLETE | S1 NEW STORY (Kyrgios doping ban comeback not prev. covered); S2 NEW STORY (Musetti Davis Cup / near-depression not prev. covered); S3 FOLLOW-UP (Dec 1→5→6→7 NGAF coverage → Day 1 preview); S4 NEW STORY (Shnaider/Evans not prev. covered); S5 NEW STORY (Djokovic AO 2027 plans not prev. covered) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 4 T2); bylines: Ryan Calloway [S1], Elena Voss [S2,S4], Marcus Cole [S3,S5] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; multiple Dec 3-4 sources for S1; aljazeera/atptour/flashscore for S2; atptour/Wikipedia for S3; tennisuptodate/tennis365 for S4; tennis365/newsbytesapp for S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, ET posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×2, S3×1, S4×1, S5×1); all ≤280 chars |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; engagement questions; posting windows |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 imagn concepts across 5 stories; player-name-only search terms |
+| Articles (5) | COMPLETE | article-01 Kyrgios comeback (Ryan Calloway T1 ~550w); article-02 Musetti Davis Cup (Elena Voss T2 ~600w); article-03 NGAF Day 1 (Marcus Cole T2 ~550w); article-04 Shnaider Evans (Elena Voss T2 ~560w); article-05 Djokovic AO 2027 (Marcus Cole T2 ~580w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 45 claims; image manifest issues (10 not_started, pre-existing format mismatch) |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles, 5 images; posting window warnings (pre-existing) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, imagn source |
+| Review Dashboard | COMPLETE | review-dashboard.html — 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | tfr-postplanner-2026-12-08.xlsx (7 posts); tfr-postplanner-tobi-2026-12-08.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 8 section prepended to Tennis/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 4 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Ryan Calloway [S1], Elena Voss [S2,S4], Marcus Cole [S3,S5])
+- **Key stories:** Kyrgios comeback Dec 12 after cocaine doping ban; Musetti Italy Davis Cup 4th straight + "almost depressed" quote; NGAF Day 1 preview (Kouamé youngest qualifier, Blanch, Basile); Shnaider Evans special-rules exhibition + Alcaraz/Sinner challenge; Djokovic confirms 2027 AO + 25th Slam hunt
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); posting window format mismatch (pre-existing)
+
+---
+
 ## Current Run: 2026-12-07
 
 | Step | Status | Notes |
