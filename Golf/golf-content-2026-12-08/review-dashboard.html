@@ -1,0 +1,2941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golf Fanrecap — Content Review Dashboard</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #f5f5f5;
+            display: flex;
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .sidebar {
+            width: 280px;
+            background: #1a1a2e;
+            color: white;
+            padding: 30px 20px;
+            position: fixed;
+            height: 100vh;
+            overflow-y: auto;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+            z-index: 10;
+        }
+
+        .sidebar h1 { font-size: 18px; margin-bottom: 10px; color: #FF8A00; font-weight: 700; }
+        .sidebar-date { font-size: 12px; color: #aaa; margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid #333; }
+        .sidebar-section { margin-bottom: 25px; }
+        .sidebar-section-title { font-size: 12px; text-transform: uppercase; color: #999; margin-bottom: 12px; font-weight: 600; letter-spacing: 1px; }
+
+        .nav-item {
+            display: block; padding: 12px 15px; margin-bottom: 8px; border-radius: 6px;
+            cursor: pointer; transition: all 0.3s ease; font-size: 14px; color: #ddd; user-select: none;
+        }
+        .nav-item:hover { background: #2d2d44; color: #FF8A00; }
+        .nav-item.active { background: #FF8A00; color: white; }
+        .nav-item-count { float: right; background: rgba(255, 107, 53, 0.3); padding: 2px 8px; border-radius: 3px; font-size: 12px; }
+        .nav-item.active .nav-item-count { background: rgba(0, 0, 0, 0.2); }
+
+        .main-content { margin-left: 280px; flex: 1; display: flex; flex-direction: column; }
+
+        .header {
+            background: white; padding: 25px 40px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1); border-bottom: 3px solid #FF8A00;
+        }
+        .header h1 { font-size: 28px; color: #1a1a2e; margin-bottom: 10px; }
+        .header-meta { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+        .progress-bar { flex: 1; min-width: 200px; }
+        .progress-label { font-size: 13px; color: #666; margin-bottom: 8px; font-weight: 500; }
+        .progress-container { width: 100%; height: 8px; background: #ddd; border-radius: 4px; overflow: hidden; }
+        .progress-fill { height: 100%; background: linear-gradient(90deg, #FF8A00, #E53935); transition: width 0.3s ease; }
+        .header-actions { display: flex; gap: 10px; }
+
+        .btn {
+            padding: 10px 16px; border: none; border-radius: 6px; font-size: 14px;
+            font-weight: 600; cursor: pointer; transition: all 0.3s ease; white-space: nowrap;
+        }
+        .btn-primary { background: #FF8A00; color: white; }
+        .btn-primary:hover { background: #E53935; }
+        .btn-secondary { background: #f0f0f0; color: #333; }
+        .btn-secondary:hover { background: #e0e0e0; }
+
+        .filter-bar {
+            background: white; padding: 20px 40px; display: flex;
+            gap: 10px; flex-wrap: wrap; border-bottom: 1px solid #eee;
+        }
+        .filter-btn {
+            padding: 8px 14px; border: 1px solid #ddd; background: white;
+            border-radius: 5px; cursor: pointer; font-size: 13px; transition: all 0.3s ease;
+        }
+        .filter-btn:hover { border-color: #FF8A00; color: #FF8A00; }
+        .filter-btn.active { background: #FF8A00; color: white; border-color: #FF8A00; }
+
+        .content { flex: 1; padding: 30px 40px; overflow-y: auto; }
+
+        .cards-container { display: flex; flex-direction: column; gap: 20px; max-width: 900px; }
+
+        .card {
+            background: white; border-radius: 8px; padding: 24px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: all 0.3s ease;
+            border-left: 5px solid #ccc; display: none;
+        }
+        .card.show { display: block; }
+        .card.approved { border-left-color: #22c55e; }
+        .card.needs-edit { border-left-color: #eab308; }
+        .card.rejected { border-left-color: #ef4444; }
+        .card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.12); }
+
+        .card-header { display: flex; justify-content: space-between; align-items: start; margin-bottom: 15px; }
+        .card-title { font-size: 16px; font-weight: 600; color: #1a1a2e; flex: 1; margin-right: 10px; }
+
+        .card-badge {
+            display: inline-block; padding: 4px 10px; border-radius: 4px;
+            font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;
+        }
+        .badge-x-post { background: #1da1f2; color: white; }
+        .badge-facebook { background: #4267b2; color: white; }
+        .badge-article { background: #9333ea; color: white; }
+        .badge-image { background: #06b6d4; color: white; }
+        .badge-brief { background: #10b981; color: white; }
+
+        .fact-check-badge {
+            display: inline-block; padding: 3px 8px; border-radius: 4px;
+            font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;
+            margin-left: 6px;
+        }
+        .fact-check-verified { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+        .fact-check-warning { background: #fef9c3; color: #854d0e; border: 1px solid #fde047; }
+        .fact-check-unverified { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+
+        /* Content area — preview (collapsed) and full (expanded) */
+        .card-content {
+            background: #f9f9f9; padding: 15px; border-radius: 6px;
+            margin-bottom: 15px; font-size: 13px; line-height: 1.6; color: #555;
+            position: relative;
+        }
+        .card-content-text {
+            white-space: pre-wrap; word-break: break-word;
+        }
+
+        /* Collapsed state: limit height with fade */
+        .card-content.collapsed {
+            max-height: 200px; overflow: hidden;
+        }
+        .card-content.collapsed::after {
+            content: '';
+            position: absolute; bottom: 0; left: 0; right: 0; height: 60px;
+            background: linear-gradient(transparent, #f9f9f9);
+            pointer-events: none;
+        }
+
+        /* Expanded state: no limit */
+        .card-content.expanded {
+            max-height: none; overflow: visible;
+        }
+        .card-content.expanded::after { display: none; }
+
+        .expand-toggle {
+            display: inline-block; margin-bottom: 12px; padding: 6px 14px;
+            background: #eee; border: 1px solid #ddd; border-radius: 4px;
+            cursor: pointer; font-size: 12px; font-weight: 600; color: #555;
+            transition: all 0.2s ease;
+        }
+        .expand-toggle:hover { background: #ddd; color: #333; }
+
+        /* Inline editing */
+        .edit-textarea {
+            width: 100%; padding: 15px; border: 2px solid #FF8A00;
+            border-radius: 6px; font-size: 13px; font-family: inherit;
+            line-height: 1.6; resize: vertical; min-height: 200px;
+            background: #fffef5; color: #333; display: none;
+        }
+        .edit-textarea:focus {
+            outline: none; box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.15);
+        }
+        .card.editing .card-content { display: none; }
+        .card.editing .edit-textarea { display: block; }
+        .card.editing .expand-toggle { display: none; }
+
+        .edit-bar {
+            display: none; gap: 8px; margin-bottom: 12px; padding: 10px;
+            background: #fff8f0; border: 1px solid #ffcc99; border-radius: 6px;
+            align-items: center;
+        }
+        .card.editing .edit-bar { display: flex; }
+        .edit-bar-label { font-size: 12px; font-weight: 600; color: #cc6600; flex: 1; }
+        .edit-bar .btn { padding: 7px 14px; font-size: 12px; }
+
+        .tweet-meta-bar {
+            display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; padding: 0;
+        }
+        .tweet-meta-badge {
+            display: inline-block; padding: 4px 10px; border-radius: 4px;
+            font-size: 11px; font-weight: 600; letter-spacing: 0.3px;
+        }
+        .tweet-meta-label { background: #e0e7ff; color: #3730a3; }
+        .tweet-meta-time { background: #fef3c7; color: #92400e; }
+        .tweet-meta-type { background: #d1fae5; color: #065f46; }
+        .tweet-meta-tier { background: #f3e8ff; color: #6b21a8; }
+        .tweet-meta-hashtags { background: #dbeafe; color: #1e40af; font-family: monospace; }
+
+        .char-count {
+            font-size: 12px; margin: 0 0 10px 0; padding: 8px;
+            background: #f0f0f0; border-radius: 4px;
+        }
+        .char-count.warning { background: #fee2e2; color: #991b1b; }
+
+        .card-actions { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+        .action-btn {
+            flex: 1; padding: 10px; border: none; border-radius: 5px;
+            cursor: pointer; font-size: 13px; font-weight: 600;
+            transition: all 0.3s ease; white-space: nowrap; min-width: 100px;
+        }
+        .btn-approve { background: #e8f5e9; color: #22c55e; border: 1px solid #22c55e; }
+        .btn-approve:hover { background: #22c55e; color: white; }
+        .btn-edit { background: #fff3e0; color: #e65100; border: 1px solid #ff9800; }
+        .btn-edit:hover { background: #ff9800; color: white; }
+        .btn-reject { background: #fee2e2; color: #ef4444; border: 1px solid #ef4444; }
+        .btn-reject:hover { background: #ef4444; color: white; }
+        .btn-copy { background: #f0f0f0; color: #333; border: 1px solid #ddd; }
+        .btn-copy:hover { background: #e0e0e0; }
+
+        .notes-section { display: none; margin-bottom: 12px; }
+        .notes-section.show { display: block; }
+        .notes-label { font-size: 12px; font-weight: 600; color: #666; margin-bottom: 6px; }
+        .notes-textarea {
+            width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;
+            font-size: 13px; font-family: inherit; resize: vertical; min-height: 60px;
+        }
+        .notes-textarea:focus { outline: none; border-color: #FF8A00; box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1); }
+
+        .status-label {
+            font-size: 11px; font-weight: 600; text-transform: uppercase;
+            padding: 4px 8px; border-radius: 3px; margin-top: 10px; display: inline-block;
+        }
+        .status-approved { background: #e8f5e9; color: #22c55e; }
+        .status-needs-edit { background: #fffbeb; color: #f59e0b; }
+        .status-rejected { background: #fee2e2; color: #ef4444; }
+        .status-edited { background: #e3f2fd; color: #1565c0; }
+
+        .empty-state { text-align: center; padding: 60px 20px; color: #999; }
+        .empty-state-icon { font-size: 48px; margin-bottom: 15px; }
+
+        /* Approval stats bar */
+        .approval-stats {
+            display: flex; gap: 16px; margin-top: 12px; flex-wrap: wrap;
+        }
+        .stat-chip {
+            display: inline-flex; align-items: center; gap: 6px;
+            padding: 4px 12px; border-radius: 20px; font-size: 13px; font-weight: 600;
+        }
+        .stat-approved { background: #dcfce7; color: #16a34a; }
+        .stat-rejected { background: #fee2e2; color: #dc2626; }
+        .stat-unreviewed { background: #f3f4f6; color: #6b7280; }
+        .stat-dot { width: 8px; height: 8px; border-radius: 50%; }
+        .stat-approved .stat-dot { background: #22c55e; }
+        .stat-rejected .stat-dot { background: #ef4444; }
+        .stat-unreviewed .stat-dot { background: #9ca3af; }
+
+        /* PostPlanner XLSX button */
+        .btn-csv { background: #7c3aed; color: white; }
+        .btn-csv:hover { background: #6d28d9; }
+        .btn-csv:disabled { background: #c4b5fd; cursor: not-allowed; }
+
+        /* Schedule settings panel */
+        .schedule-panel {
+            display: none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+            background: white; border-radius: 12px; padding: 30px; z-index: 1000;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3); width: 500px; max-width: 90vw; max-height: 80vh; overflow-y: auto;
+        }
+        .schedule-panel.show { display: block; }
+        .schedule-overlay { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); z-index: 999; }
+        .schedule-overlay.show { display: block; }
+        .schedule-panel h3 { color: #1a1a2e; margin-bottom: 20px; font-size: 18px; }
+        .schedule-section { margin-bottom: 20px; }
+        .schedule-section label { display: block; font-size: 13px; font-weight: 600; color: #555; margin-bottom: 6px; }
+        .schedule-section input { width: 100%; padding: 8px 12px; border: 1px solid #ddd; border-radius: 4px; font-size: 14px; }
+        .schedule-section input:focus { outline: none; border-color: #7c3aed; }
+        .time-slots { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+        .time-slot {
+            display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px;
+            background: #f3f0ff; border: 1px solid #c4b5fd; border-radius: 20px; font-size: 13px;
+        }
+        .time-slot .remove-slot { cursor: pointer; color: #999; font-weight: bold; }
+        .time-slot .remove-slot:hover { color: #ef4444; }
+        .add-slot-btn {
+            padding: 6px 14px; background: #f3f0ff; border: 1px dashed #7c3aed; border-radius: 20px;
+            cursor: pointer; font-size: 13px; color: #7c3aed;
+        }
+        .add-slot-btn:hover { background: #ede9fe; }
+        .schedule-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 20px; }
+
+        /* Photo search links for image concepts */
+        .photo-section {
+            margin-bottom: 15px; padding: 12px; background: #f0f9ff;
+            border: 1px solid #bae6fd; border-radius: 6px;
+        }
+        .photo-section-title {
+            font-size: 12px; font-weight: 700; color: #0369a1; text-transform: uppercase;
+            letter-spacing: 0.5px; margin-bottom: 8px;
+        }
+        .photo-links { display: flex; flex-wrap: wrap; gap: 6px; }
+        .photo-link {
+            display: inline-block; padding: 6px 12px; background: #0ea5e9;
+            color: white; border-radius: 4px; font-size: 12px; font-weight: 500;
+            text-decoration: none; transition: all 0.2s ease; cursor: pointer;
+        }
+        .photo-link:hover { background: #0284c7; }
+
+        /* Image URL input and preview for image concepts */
+        .image-url-section {
+            margin-bottom: 15px; padding: 12px; background: #f0fdf4;
+            border: 1px solid #bbf7d0; border-radius: 6px;
+        }
+        .image-url-section label {
+            display: block; font-size: 12px; font-weight: 700; color: #166534;
+            text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;
+        }
+        .image-url-input {
+            width: 100%; padding: 8px 10px; border: 1px solid #86efac;
+            border-radius: 4px; font-size: 13px; font-family: monospace;
+            background: white; box-sizing: border-box;
+        }
+        .image-url-input:focus { outline: none; border-color: #22c55e; box-shadow: 0 0 0 2px rgba(34,197,94,0.2); }
+        .image-url-hint {
+            font-size: 11px; color: #6b7280; margin-top: 4px;
+        }
+        .image-preview {
+            margin-top: 8px; text-align: center;
+        }
+        .image-preview img {
+            max-width: 100%; max-height: 200px; border-radius: 4px;
+            border: 1px solid #d1d5db; display: none;
+        }
+        .image-preview img.loaded { display: inline-block; }
+
+        /* Image production status badges */
+        .image-badge {
+            display: inline-block; padding: 2px 8px; border-radius: 3px;
+            font-size: 10px; font-weight: 700; text-transform: uppercase;
+            letter-spacing: 0.5px; margin-left: 6px;
+        }
+        .image-exported { background: #dcfce7; color: #166534; }
+        .image-in-progress { background: #fef3c7; color: #92400e; }
+        .image-not-started { background: #f3f4f6; color: #6b7280; }
+
+        /* Text overlay preview for image concepts */
+        .overlay-section {
+            margin-bottom: 15px; padding: 15px; background: #1a1a2e;
+            border-radius: 6px; text-align: center;
+        }
+        .overlay-line {
+            font-family: 'Bebas Neue', Impact, 'Arial Black', sans-serif;
+            color: #ffd700; font-size: 18px; font-weight: 700; line-height: 1.4;
+            text-transform: uppercase; letter-spacing: 1px;
+        }
+        .overlay-line.sub { color: #ffffff; font-size: 14px; font-weight: 400; letter-spacing: 0; text-transform: none; }
+
+        /* Article content rendered as HTML */
+        .article-frame {
+            width: 100%; border: 1px solid #ddd; border-radius: 6px;
+            background: white; min-height: 300px;
+        }
+
+        @media (max-width: 768px) {
+            .sidebar { width: 100%; height: auto; position: relative; padding: 20px; }
+            .main-content { margin-left: 0; }
+            .content { padding: 20px; }
+            .header { padding: 15px 20px; }
+            .header h1 { font-size: 20px; }
+            .filter-bar { padding: 15px 20px; }
+            .header-meta { flex-direction: column; align-items: stretch; }
+            .progress-bar { min-width: auto; }
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #888; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #555; }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h1>Golf Fanrecap</h1>
+        <div class="sidebar-date">Review Dashboard<br>2026-12-08</div>
+
+        <div class="sidebar-section">
+            <div class="sidebar-section-title">Content Types</div>
+            <div class="nav-item" onclick="filterByType('daily_brief')">
+                Daily Brief
+                <span class="nav-item-count">5</span>
+            </div>
+            <div class="nav-item" onclick="filterByType('x_post')">
+                X / Twitter Posts
+                <span class="nav-item-count">9</span>
+            </div>
+            <div class="nav-item" onclick="filterByType('article')">
+                Articles
+                <span class="nav-item-count">5</span>
+            </div>
+
+            <div class="nav-item" onclick="filterByType('all')">
+                All Items
+                <span class="nav-item-count">19</span>
+            </div>
+        </div>
+
+        <div class="sidebar-section">
+            <div class="sidebar-section-title">Status Filter</div>
+            <div class="nav-item" onclick="filterByStatus('all')">All</div>
+            <div class="nav-item" onclick="filterByStatus('unreviewed')">Unreviewed</div>
+            <div class="nav-item" onclick="filterByStatus('approved')">Approved</div>
+            <div class="nav-item" onclick="filterByStatus('needs-edit')">Needs Edit</div>
+            <div class="nav-item" onclick="filterByStatus('rejected')">Rejected</div>
+        </div>
+
+        <div class="sidebar-section">
+            <div class="sidebar-section-title">Actions</div>
+            <div class="nav-item" onclick="approveAll()" style="color: #22c55e;">
+                Approve All
+            </div>
+            <div class="nav-item" onclick="exportApprovals()" style="color: #FF8A00;">
+                Export Results JSON
+            </div>
+            <div class="nav-item" onclick="downloadPostPlannerCSV()" style="color: #a78bfa;">
+                PostPlanner Upload
+            </div>
+            <div class="nav-item" onclick="downloadTOBIExport()" style="color: #f472b6;">
+                TOBI Upload
+            </div>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="header">
+            <h1>Golf Fanrecap — Content Review Dashboard</h1>
+            <div class="header-meta">
+                <div class="progress-bar">
+                    <div class="progress-label">
+                        <span id="reviewed-count">0</span> of <span id="total-count">19</span> items reviewed
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <div class="approval-stats" id="approval-stats">
+                        <span class="stat-chip stat-approved"><span class="stat-dot"></span> <span id="stat-approved-count">0</span> approved</span>
+                        <span class="stat-chip stat-rejected"><span class="stat-dot"></span> <span id="stat-rejected-count">0</span> rejected</span>
+                        <span class="stat-chip stat-unreviewed"><span class="stat-dot"></span> <span id="stat-unreviewed-count">0</span> unreviewed</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn-secondary" onclick="resetAll()">Reset All</button>
+                    <button class="btn btn-csv" id="btn-csv" onclick="downloadPostPlannerCSV()" disabled>PostPlanner Upload (0 approved)</button>
+                    <button class="btn btn-csv" id="btn-tobi" onclick="downloadTOBIExport()" disabled style="background: #831843; border-color: #f472b6;">TOBI Upload (0 approved)</button>
+                    <button class="btn btn-primary" onclick="exportApprovals()">Export JSON</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterByStatus('all')">All</button>
+            <button class="filter-btn" onclick="filterByStatus('unreviewed')">Unreviewed</button>
+            <button class="filter-btn" onclick="filterByStatus('approved')">Approved</button>
+            <button class="filter-btn" onclick="filterByStatus('needs-edit')">Needs Edit</button>
+            <button class="filter-btn" onclick="filterByStatus('rejected')">Rejected</button>
+        </div>
+
+
+        <div class="content">
+            <div class="cards-container" id="cards-container">
+                <div class="card" data-id="story-1-daily_brief" data-type="daily_brief" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Scheffler Wins Hero World Challenge — Third Title at Albany</div>
+                        <div><span class="fact-check-badge fact-check-unverified" title="No fact-check log found — content not verified">NOT VERIFIED</span><span class="card-badge badge-brief">BRIEF</span></div>
+                    </div>
+                    
+
+                    <div class="card-content expanded" id="content-story-1-daily_brief">
+                        <div class="card-content-text">Scheffler Wins Hero World Challenge — Third Title at Albany
+- **Tier:** 1</div>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-story-1-daily_brief" placeholder="Edit content here...">Scheffler Wins Hero World Challenge — Third Title at Albany
+- **Tier:** 1</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-story-1-daily_brief">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('story-1-daily_brief')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('story-1-daily_brief')">Cancel</button>
+                    </div>
+                    
+                    
+
+                    <div class="card-actions" id="actions-story-1-daily_brief">
+                        <button class="action-btn btn-approve" onclick="approveCard('story-1-daily_brief')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('story-1-daily_brief')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('story-1-daily_brief')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('story-1-daily_brief')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-story-1-daily_brief">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-story-1-daily_brief" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-story-1-daily_brief"></div>
+                </div>
+                <div class="card" data-id="story-1-x_post-1" data-type="x_post" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Scheffler Wins Hero World Challenge — Third Title at Albany</div>
+                        <div><span class="fact-check-badge fact-check-unverified" title="No fact-check log found — content not verified">NOT VERIFIED</span><span class="card-badge badge-x-post">X POST</span></div>
+                    </div>
+                    <div class="tweet-meta-bar"><span class="tweet-meta-badge tweet-meta-label">Post 1-1</span><span class="tweet-meta-badge tweet-meta-tier">Tier 1</span><span class="tweet-meta-badge tweet-meta-hashtags">#PGATour</span></div>
+
+                    <div class="card-content expanded" id="content-story-1-x_post-1">
+                        <div class="card-content-text">Scottie Scheffler is the best player in the world.
+
+Third Hero World Challenge title. Closed with a 64 to win at 22-under. Two shots clear of Cameron Young.
+
+No. 1 in the world. No. 1 on the leaderboard. Every. Single. Time.
+
+#PGATour</div>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-story-1-x_post-1" placeholder="Edit content here...">Scottie Scheffler is the best player in the world.
+
+Third Hero World Challenge title. Closed with a 64 to win at 22-under. Two shots clear of Cameron Young.
+
+No. 1 in the world. No. 1 on the leaderboard. Every. Single. Time.
+
+#PGATour</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-story-1-x_post-1">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('story-1-x_post-1')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('story-1-x_post-1')">Cancel</button>
+                    </div>
+                    <div class="char-count" id="charcount-story-1-x_post-1">Characters: 234/280</div>
+                    
+
+                    <div class="card-actions" id="actions-story-1-x_post-1">
+                        <button class="action-btn btn-approve" onclick="approveCard('story-1-x_post-1')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('story-1-x_post-1')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('story-1-x_post-1')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('story-1-x_post-1')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-story-1-x_post-1">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-story-1-x_post-1" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-story-1-x_post-1"></div>
+                </div>
+                <div class="card" data-id="story-1-x_post-2" data-type="x_post" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Scheffler Wins Hero World Challenge — Third Title at Albany</div>
+                        <div><span class="fact-check-badge fact-check-unverified" title="No fact-check log found — content not verified">NOT VERIFIED</span><span class="card-badge badge-x-post">X POST</span></div>
+                    </div>
+                    <div class="tweet-meta-bar"><span class="tweet-meta-badge tweet-meta-label">Post 1-2</span><span class="tweet-meta-badge tweet-meta-tier">Tier 1</span><span class="tweet-meta-badge tweet-meta-hashtags">#PGATour</span></div>
+
+                    <div class="card-content expanded" id="content-story-1-x_post-2">
+                        <div class="card-content-text">Scheffler wins the Hero World Challenge again.
+
+$1 million payday. 33 world ranking points. And one more trophy to end the year.
+
+Who stops him in 2027? 🏆
+
+#PGATour</div>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-story-1-x_post-2" placeholder="Edit content here...">Scheffler wins the Hero World Challenge again.
+
+$1 million payday. 33 world ranking points. And one more trophy to end the year.
+
+Who stops him in 2027? 🏆
+
+#PGATour</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-story-1-x_post-2">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('story-1-x_post-2')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('story-1-x_post-2')">Cancel</button>
+                    </div>
+                    <div class="char-count" id="charcount-story-1-x_post-2">Characters: 164/280</div>
+                    
+
+                    <div class="card-actions" id="actions-story-1-x_post-2">
+                        <button class="action-btn btn-approve" onclick="approveCard('story-1-x_post-2')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('story-1-x_post-2')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('story-1-x_post-2')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('story-1-x_post-2')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-story-1-x_post-2">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-story-1-x_post-2" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-story-1-x_post-2"></div>
+                </div>
+                <div class="card" data-id="story-2-daily_brief" data-type="daily_brief" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Tiger Woods Finishes 72 Holes for First Time Since 2024 Masters</div>
+                        <div><span class="fact-check-badge fact-check-unverified" title="No fact-check log found — content not verified">NOT VERIFIED</span><span class="card-badge badge-brief">BRIEF</span></div>
+                    </div>
+                    
+
+                    <div class="card-content expanded" id="content-story-2-daily_brief">
+                        <div class="card-content-text">Tiger Woods Finishes 72 Holes for First Time Since 2024 Masters
+- **Tier:** 1</div>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-story-2-daily_brief" placeholder="Edit content here...">Tiger Woods Finishes 72 Holes for First Time Since 2024 Masters
+- **Tier:** 1</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-story-2-daily_brief">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('story-2-daily_brief')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('story-2-daily_brief')">Cancel</button>
+                    </div>
+                    
+                    
+
+                    <div class="card-actions" id="actions-story-2-daily_brief">
+                        <button class="action-btn btn-approve" onclick="approveCard('story-2-daily_brief')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('story-2-daily_brief')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('story-2-daily_brief')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('story-2-daily_brief')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-story-2-daily_brief">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-story-2-daily_brief" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-story-2-daily_brief"></div>
+                </div>
+                <div class="card" data-id="story-2-x_post-1" data-type="x_post" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Tiger Woods Finishes 72 Holes for First Time Since 2024 Masters</div>
+                        <div><span class="fact-check-badge fact-check-unverified" title="No fact-check log found — content not verified">NOT VERIFIED</span><span class="card-badge badge-x-post">X POST</span></div>
+                    </div>
+                    <div class="tweet-meta-bar"><span class="tweet-meta-badge tweet-meta-label">Post 2-1</span><span class="tweet-meta-badge tweet-meta-tier">Tier 1</span><span class="tweet-meta-badge tweet-meta-hashtags">#TigerWoods</span></div>
+
+                    <div class="card-content expanded" id="content-story-2-x_post-1">
+                        <div class="card-content-text">Tiger Woods completed all 72 holes at the Hero World Challenge.
+
+It&#x27;s the first time he&#x27;s finished a 72-hole event since the 2024 Masters.
+
+He finished last. He never broke par.
+
+But he played all four rounds. And that matters.
+
+#TigerWoods</div>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-story-2-x_post-1" placeholder="Edit content here...">Tiger Woods completed all 72 holes at the Hero World Challenge.
+
+It&#x27;s the first time he&#x27;s finished a 72-hole event since the 2024 Masters.
+
+He finished last. He never broke par.
+
+But he played all four rounds. And that matters.
+
+#TigerWoods</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-story-2-x_post-1">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('story-2-x_post-1')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('story-2-x_post-1')">Cancel</button>
+                    </div>
+                    <div class="char-count" id="charcount-story-2-x_post-1">Characters: 240/280</div>
+                    
+
+                    <div class="card-actions" id="actions-story-2-x_post-1">
+                        <button class="action-btn btn-approve" onclick="approveCard('story-2-x_post-1')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('story-2-x_post-1')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('story-2-x_post-1')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('story-2-x_post-1')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-story-2-x_post-1">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-story-2-x_post-1" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-story-2-x_post-1"></div>
+                </div>
+                <div class="card" data-id="story-2-x_post-2" data-type="x_post" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Tiger Woods Finishes 72 Holes for First Time Since 2024 Masters</div>
+                        <div><span class="fact-check-badge fact-check-unverified" title="No fact-check log found — content not verified">NOT VERIFIED</span><span class="card-badge badge-x-post">X POST</span></div>
+                    </div>
+                    <div class="tweet-meta-bar"><span class="tweet-meta-badge tweet-meta-label">Post 2-2</span><span class="tweet-meta-badge tweet-meta-tier">Tier 1</span><span class="tweet-meta-badge tweet-meta-hashtags">#TigerWoods</span></div>
+
+                    <div class="card-content expanded" id="content-story-2-x_post-2">
+                        <div class="card-content-text">Tiger on finishing last at the Hero: &quot;Patience will be key.&quot;
+
+72 holes. First full tournament in over two years.
+
+That&#x27;s not failure. That&#x27;s a foundation.
+
+#TigerWoods</div>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-story-2-x_post-2" placeholder="Edit content here...">Tiger on finishing last at the Hero: &quot;Patience will be key.&quot;
+
+72 holes. First full tournament in over two years.
+
+That&#x27;s not failure. That&#x27;s a foundation.
+
+#TigerWoods</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-story-2-x_post-2">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('story-2-x_post-2')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('story-2-x_post-2')">Cancel</button>
+                    </div>
+                    <div class="char-count" id="charcount-story-2-x_post-2">Characters: 167/280</div>
+                    
+
+                    <div class="card-actions" id="actions-story-2-x_post-2">
+                        <button class="action-btn btn-approve" onclick="approveCard('story-2-x_post-2')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('story-2-x_post-2')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('story-2-x_post-2')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('story-2-x_post-2')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-story-2-x_post-2">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-story-2-x_post-2" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-story-2-x_post-2"></div>
+                </div>
+                <div class="card" data-id="story-3-daily_brief" data-type="daily_brief" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Cameron Young Finishes Runner-Up, Rises to World No. 3</div>
+                        <div><span class="fact-check-badge fact-check-unverified" title="No fact-check log found — content not verified">NOT VERIFIED</span><span class="card-badge badge-brief">BRIEF</span></div>
+                    </div>
+                    
+
+                    <div class="card-content expanded" id="content-story-3-daily_brief">
+                        <div class="card-content-text">Cameron Young Finishes Runner-Up, Rises to World No. 3
+- **Tier:** 2</div>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-story-3-daily_brief" placeholder="Edit content here...">Cameron Young Finishes Runner-Up, Rises to World No. 3
+- **Tier:** 2</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-story-3-daily_brief">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('story-3-daily_brief')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('story-3-daily_brief')">Cancel</button>
+                    </div>
+                    
+                    
+
+                    <div class="card-actions" id="actions-story-3-daily_brief">
+                        <button class="action-btn btn-approve" onclick="approveCard('story-3-daily_brief')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('story-3-daily_brief')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('story-3-daily_brief')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('story-3-daily_brief')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-story-3-daily_brief">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-story-3-daily_brief" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-story-3-daily_brief"></div>
+                </div>
+                <div class="card" data-id="story-3-x_post-1" data-type="x_post" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Cameron Young Finishes Runner-Up, Rises to World No. 3</div>
+                        <div><span class="fact-check-badge fact-check-unverified" title="No fact-check log found — content not verified">NOT VERIFIED</span><span class="card-badge badge-x-post">X POST</span></div>
+                    </div>
+                    <div class="tweet-meta-bar"><span class="tweet-meta-badge tweet-meta-label">Post 3-1</span><span class="tweet-meta-badge tweet-meta-tier">Tier 2</span><span class="tweet-meta-badge tweet-meta-hashtags">#PGATour</span></div>
+
+                    <div class="card-content expanded" id="content-story-3-x_post-1">
+                        <div class="card-content-text">Cameron Young shot 64-65 on the weekend, finished 2nd at the Hero World Challenge.
+
+He&#x27;s now No. 3 in the Official World Golf Ranking.
+
+The kid can play.
+
+#PGATour</div>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-story-3-x_post-1" placeholder="Edit content here...">Cameron Young shot 64-65 on the weekend, finished 2nd at the Hero World Challenge.
+
+He&#x27;s now No. 3 in the Official World Golf Ranking.
+
+The kid can play.
+
+#PGATour</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-story-3-x_post-1">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('story-3-x_post-1')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('story-3-x_post-1')">Cancel</button>
+                    </div>
+                    <div class="char-count" id="charcount-story-3-x_post-1">Characters: 163/280</div>
+                    
+
+                    <div class="card-actions" id="actions-story-3-x_post-1">
+                        <button class="action-btn btn-approve" onclick="approveCard('story-3-x_post-1')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('story-3-x_post-1')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('story-3-x_post-1')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('story-3-x_post-1')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-story-3-x_post-1">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-story-3-x_post-1" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-story-3-x_post-1"></div>
+                </div>
+                <div class="card" data-id="story-3-x_post-2" data-type="x_post" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Cameron Young Finishes Runner-Up, Rises to World No. 3</div>
+                        <div><span class="fact-check-badge fact-check-unverified" title="No fact-check log found — content not verified">NOT VERIFIED</span><span class="card-badge badge-x-post">X POST</span></div>
+                    </div>
+                    <div class="tweet-meta-bar"><span class="tweet-meta-badge tweet-meta-label">Post 3-2</span><span class="tweet-meta-badge tweet-meta-tier">Tier 2</span><span class="tweet-meta-badge tweet-meta-hashtags">#PGATour</span></div>
+
+                    <div class="card-content expanded" id="content-story-3-x_post-2">
+                        <div class="card-content-text">World Golf Rankings — Week 49:
+
+No. 1: Scottie Scheffler
+No. 2: Rory McIlroy
+No. 3: Cameron Young ⬆️
+
+Young just put himself in some elite company.
+
+#PGATour</div>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-story-3-x_post-2" placeholder="Edit content here...">World Golf Rankings — Week 49:
+
+No. 1: Scottie Scheffler
+No. 2: Rory McIlroy
+No. 3: Cameron Young ⬆️
+
+Young just put himself in some elite company.
+
+#PGATour</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-story-3-x_post-2">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('story-3-x_post-2')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('story-3-x_post-2')">Cancel</button>
+                    </div>
+                    <div class="char-count" id="charcount-story-3-x_post-2">Characters: 157/280</div>
+                    
+
+                    <div class="card-actions" id="actions-story-3-x_post-2">
+                        <button class="action-btn btn-approve" onclick="approveCard('story-3-x_post-2')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('story-3-x_post-2')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('story-3-x_post-2')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('story-3-x_post-2')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-story-3-x_post-2">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-story-3-x_post-2" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-story-3-x_post-2"></div>
+                </div>
+                <div class="card" data-id="story-4-daily_brief" data-type="daily_brief" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">LIV Golf&#x27;s Future in Jeopardy After BC Partners Exit</div>
+                        <div><span class="fact-check-badge fact-check-unverified" title="No fact-check log found — content not verified">NOT VERIFIED</span><span class="card-badge badge-brief">BRIEF</span></div>
+                    </div>
+                    
+
+                    <div class="card-content expanded" id="content-story-4-daily_brief">
+                        <div class="card-content-text">LIV Golf&#x27;s Future in Jeopardy After BC Partners Exit
+- **Tier:** 2</div>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-story-4-daily_brief" placeholder="Edit content here...">LIV Golf&#x27;s Future in Jeopardy After BC Partners Exit
+- **Tier:** 2</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-story-4-daily_brief">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('story-4-daily_brief')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('story-4-daily_brief')">Cancel</button>
+                    </div>
+                    
+                    
+
+                    <div class="card-actions" id="actions-story-4-daily_brief">
+                        <button class="action-btn btn-approve" onclick="approveCard('story-4-daily_brief')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('story-4-daily_brief')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('story-4-daily_brief')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('story-4-daily_brief')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-story-4-daily_brief">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-story-4-daily_brief" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-story-4-daily_brief"></div>
+                </div>
+                <div class="card" data-id="story-4-x_post-1" data-type="x_post" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">LIV Golf&#x27;s Future in Jeopardy After BC Partners Exit</div>
+                        <div><span class="fact-check-badge fact-check-unverified" title="No fact-check log found — content not verified">NOT VERIFIED</span><span class="card-badge badge-x-post">X POST</span></div>
+                    </div>
+                    <div class="tweet-meta-bar"><span class="tweet-meta-badge tweet-meta-label">Post 4-1</span><span class="tweet-meta-badge tweet-meta-tier">Tier 2</span></div>
+
+                    <div class="card-content expanded" id="content-story-4-x_post-1">
+                        <div class="card-content-text">LIV Golf filed for bankruptcy in September.
+
+BC Partners pledged $300M for a 2027 relaunch.
+
+Then BC Partners walked away.
+
+The future of LIV Golf is now deeply uncertain. Players are looking at DP World Tour options.</div>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-story-4-x_post-1" placeholder="Edit content here...">LIV Golf filed for bankruptcy in September.
+
+BC Partners pledged $300M for a 2027 relaunch.
+
+Then BC Partners walked away.
+
+The future of LIV Golf is now deeply uncertain. Players are looking at DP World Tour options.</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-story-4-x_post-1">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('story-4-x_post-1')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('story-4-x_post-1')">Cancel</button>
+                    </div>
+                    <div class="char-count" id="charcount-story-4-x_post-1">Characters: 217/280</div>
+                    
+
+                    <div class="card-actions" id="actions-story-4-x_post-1">
+                        <button class="action-btn btn-approve" onclick="approveCard('story-4-x_post-1')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('story-4-x_post-1')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('story-4-x_post-1')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('story-4-x_post-1')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-story-4-x_post-1">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-story-4-x_post-1" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-story-4-x_post-1"></div>
+                </div>
+                <div class="card" data-id="story-4-x_post-2" data-type="x_post" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">LIV Golf&#x27;s Future in Jeopardy After BC Partners Exit</div>
+                        <div><span class="fact-check-badge fact-check-unverified" title="No fact-check log found — content not verified">NOT VERIFIED</span><span class="card-badge badge-x-post">X POST</span></div>
+                    </div>
+                    <div class="tweet-meta-bar"><span class="tweet-meta-badge tweet-meta-label">Post 4-2</span><span class="tweet-meta-badge tweet-meta-tier">Tier 2</span></div>
+
+                    <div class="card-content expanded" id="content-story-4-x_post-2">
+                        <div class="card-content-text">LIV Golf may not survive into 2027.
+
+What it did do: forced the PGA Tour to change. Changed the money. Changed the conversation.
+
+Whatever happens next, professional golf is different because of it.</div>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-story-4-x_post-2" placeholder="Edit content here...">LIV Golf may not survive into 2027.
+
+What it did do: forced the PGA Tour to change. Changed the money. Changed the conversation.
+
+Whatever happens next, professional golf is different because of it.</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-story-4-x_post-2">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('story-4-x_post-2')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('story-4-x_post-2')">Cancel</button>
+                    </div>
+                    <div class="char-count" id="charcount-story-4-x_post-2">Characters: 198/280</div>
+                    
+
+                    <div class="card-actions" id="actions-story-4-x_post-2">
+                        <button class="action-btn btn-approve" onclick="approveCard('story-4-x_post-2')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('story-4-x_post-2')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('story-4-x_post-2')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('story-4-x_post-2')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-story-4-x_post-2">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-story-4-x_post-2" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-story-4-x_post-2"></div>
+                </div>
+                <div class="card" data-id="story-5-daily_brief" data-type="daily_brief" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Grant Thornton Invitational Preview — LPGA/PGA Event Dec. 11-13</div>
+                        <div><span class="fact-check-badge fact-check-unverified" title="No fact-check log found — content not verified">NOT VERIFIED</span><span class="card-badge badge-brief">BRIEF</span></div>
+                    </div>
+                    
+
+                    <div class="card-content expanded" id="content-story-5-daily_brief">
+                        <div class="card-content-text">Grant Thornton Invitational Preview — LPGA/PGA Event Dec. 11-13
+- **Tier:** 2</div>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-story-5-daily_brief" placeholder="Edit content here...">Grant Thornton Invitational Preview — LPGA/PGA Event Dec. 11-13
+- **Tier:** 2</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-story-5-daily_brief">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('story-5-daily_brief')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('story-5-daily_brief')">Cancel</button>
+                    </div>
+                    
+                    
+
+                    <div class="card-actions" id="actions-story-5-daily_brief">
+                        <button class="action-btn btn-approve" onclick="approveCard('story-5-daily_brief')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('story-5-daily_brief')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('story-5-daily_brief')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('story-5-daily_brief')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-story-5-daily_brief">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-story-5-daily_brief" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-story-5-daily_brief"></div>
+                </div>
+                <div class="card" data-id="story-5-x_post-1" data-type="x_post" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Grant Thornton Invitational Preview — LPGA/PGA Event Dec. 11-13</div>
+                        <div><span class="fact-check-badge fact-check-unverified" title="No fact-check log found — content not verified">NOT VERIFIED</span><span class="card-badge badge-x-post">X POST</span></div>
+                    </div>
+                    <div class="tweet-meta-bar"><span class="tweet-meta-badge tweet-meta-label">Post 5</span><span class="tweet-meta-badge tweet-meta-tier">Tier 2</span><span class="tweet-meta-badge tweet-meta-hashtags">#LPGA #PGATour</span></div>
+
+                    <div class="card-content expanded" id="content-story-5-x_post-1">
+                        <div class="card-content-text">The Grant Thornton Invitational tees off Thursday.
+
+📍 Tiburón Golf Club, Naples, Florida
+🏆 $2.05 million purse
+📅 December 11-13
+
+Mixed LPGA/PGA Tour teams. Defending champs: Lauren Coughlin and Andrew Novak at -28.
+
+#LPGA #PGATour</div>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-story-5-x_post-1" placeholder="Edit content here...">The Grant Thornton Invitational tees off Thursday.
+
+📍 Tiburón Golf Club, Naples, Florida
+🏆 $2.05 million purse
+📅 December 11-13
+
+Mixed LPGA/PGA Tour teams. Defending champs: Lauren Coughlin and Andrew Novak at -28.
+
+#LPGA #PGATour</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-story-5-x_post-1">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('story-5-x_post-1')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('story-5-x_post-1')">Cancel</button>
+                    </div>
+                    <div class="char-count" id="charcount-story-5-x_post-1">Characters: 230/280</div>
+                    
+
+                    <div class="card-actions" id="actions-story-5-x_post-1">
+                        <button class="action-btn btn-approve" onclick="approveCard('story-5-x_post-1')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('story-5-x_post-1')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('story-5-x_post-1')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('story-5-x_post-1')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-story-5-x_post-1">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-story-5-x_post-1" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-story-5-x_post-1"></div>
+                </div>
+                <div class="card" data-id="article-article-01-scheffler-wins-hero-world-challenge-third-title" data-type="article" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Scheffler Wins Hero World Challenge for Third Time, Closes 2026 at No. 1</div>
+                        <div><span class="card-badge badge-article">ARTICLE</span></div>
+                    </div>
+                    
+
+                    <div class="card-content expanded" id="content-article-article-01-scheffler-wins-hero-world-challenge-third-title">
+                        <iframe class="article-frame" srcdoc="<!DOCTYPE html>
+<html lang=&quot;en&quot;>
+<head>
+<meta charset=&quot;UTF-8&quot;>
+<title>Scottie Scheffler Wins Hero World Challenge for Third Time, Closes 2026 at No. 1</title>
+</head>
+<body>
+<article>
+  <header>
+    <h1>Scheffler Wins Hero World Challenge for Third Time, Closes 2026 at No. 1</h1>
+    <p class=&quot;byline&quot;>By Ryan Calloway | Golf Fanrecap</p>
+    <p class=&quot;dateline&quot;>December 8, 2026 | Albany Golf Club, Bahamas</p>
+  </header>
+
+  <section>
+    <p>Scottie Scheffler closed out 2026 exactly the way he spent most of it — with a trophy in hand and the world at his feet.</p>
+
+    <p>The world's top-ranked player fired a closing 8-under 64 at Albany Golf Club on Sunday to win his third Hero World Challenge title, finishing at 22-under par (266) and beating runner-up Cameron Young by two shots. It was the punctuation mark on a year in which Scheffler remained the undisputed No. 1 player in professional golf.</p>
+
+    <p>&quot;I love this event, I love this course, and I love the Bahamas,&quot; Scheffler said following his round. &quot;To get another win here means a lot heading into the new year.&quot;</p>
+  </section>
+
+  <section>
+    <h2>A Final-Round Statement</h2>
+
+    <p>Scheffler entered Sunday's final round with a lead and held it comfortably, but Cameron Young applied pressure with his own strong back nine. It was Scheffler's experience and ball-striking in the closing holes that proved the difference, the 29-year-old Texan making the clutch putts when they mattered most.</p>
+
+    <p>His 64 was the low round of the day and the tournament, a demonstration of complete golf: fairways hit, irons striped, putts dropped. The kind of round that reminded everyone why Scheffler has been the game's standard-bearer for the past two seasons.</p>
+
+    <p>Scheffler now holds 652.36 Official World Golf Ranking points heading into 2027, a lead at the top of the rankings that reflects his sustained dominance throughout the year. His Hero World Challenge win came with $1 million from the $5 million purse and 33 OWGR points.</p>
+  </section>
+
+  <section>
+    <h2>Three Titles at Albany</h2>
+
+    <p>The Hero World Challenge carries a 20-man field of elite invitees — no qualifiers, no sponsor exemptions, just the best players in the world. Winning it once is a statement. Winning it three times, as Scheffler has now done, is a legacy.</p>
+
+    <p>Tiger Woods, who hosts the event, congratulated Scheffler after the final round, acknowledging a performance that matched the best Albany has seen. The two have something in common now — both know what it means to finish at the top of this leaderboard with the world watching.</p>
+
+    <p>&quot;I've been playing this event for a few years now and it always brings out the best in my game,&quot; Scheffler said. &quot;Albany is special. The conditions, the course — it sets up for the kind of golf I enjoy playing.&quot;</p>
+  </section>
+
+  <section>
+    <h2>What's Next</h2>
+
+    <p>The PGA Tour's new season begins in January, and Scheffler will once again enter as the favorite at every major championship. No. 1 in the world. No. 1 at Albany. No. 1 on the range. For every other player chasing him in 2027, the message from this week in the Bahamas is clear: he's not slowing down.</p>
+
+    <p>Cameron Young's runner-up finish tells a secondary story worth watching. Young shot 64-65 on the weekend and finished just two back — the gap was narrow, the talent undeniable. The chase for 2027 starts now, and Scheffler knows exactly who's coming.</p>
+  </section>
+</article>
+</body>
+</html>
+" style="width:100%;min-height:400px;border:1px solid #ddd;border-radius:6px;"></iframe>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-article-article-01-scheffler-wins-hero-world-challenge-third-title" placeholder="Edit content here...">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;title&gt;Scottie Scheffler Wins Hero World Challenge for Third Time, Closes 2026 at No. 1&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;article&gt;
+  &lt;header&gt;
+    &lt;h1&gt;Scheffler Wins Hero World Challenge for Third Time, Closes 2026 at No. 1&lt;/h1&gt;
+    &lt;p class=&quot;byline&quot;&gt;By Ryan Calloway | Golf Fanrecap&lt;/p&gt;
+    &lt;p class=&quot;dateline&quot;&gt;December 8, 2026 | Albany Golf Club, Bahamas&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;section&gt;
+    &lt;p&gt;Scottie Scheffler closed out 2026 exactly the way he spent most of it — with a trophy in hand and the world at his feet.&lt;/p&gt;
+
+    &lt;p&gt;The world&#x27;s top-ranked player fired a closing 8-under 64 at Albany Golf Club on Sunday to win his third Hero World Challenge title, finishing at 22-under par (266) and beating runner-up Cameron Young by two shots. It was the punctuation mark on a year in which Scheffler remained the undisputed No. 1 player in professional golf.&lt;/p&gt;
+
+    &lt;p&gt;&quot;I love this event, I love this course, and I love the Bahamas,&quot; Scheffler said following his round. &quot;To get another win here means a lot heading into the new year.&quot;&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;A Final-Round Statement&lt;/h2&gt;
+
+    &lt;p&gt;Scheffler entered Sunday&#x27;s final round with a lead and held it comfortably, but Cameron Young applied pressure with his own strong back nine. It was Scheffler&#x27;s experience and ball-striking in the closing holes that proved the difference, the 29-year-old Texan making the clutch putts when they mattered most.&lt;/p&gt;
+
+    &lt;p&gt;His 64 was the low round of the day and the tournament, a demonstration of complete golf: fairways hit, irons striped, putts dropped. The kind of round that reminded everyone why Scheffler has been the game&#x27;s standard-bearer for the past two seasons.&lt;/p&gt;
+
+    &lt;p&gt;Scheffler now holds 652.36 Official World Golf Ranking points heading into 2027, a lead at the top of the rankings that reflects his sustained dominance throughout the year. His Hero World Challenge win came with $1 million from the $5 million purse and 33 OWGR points.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;Three Titles at Albany&lt;/h2&gt;
+
+    &lt;p&gt;The Hero World Challenge carries a 20-man field of elite invitees — no qualifiers, no sponsor exemptions, just the best players in the world. Winning it once is a statement. Winning it three times, as Scheffler has now done, is a legacy.&lt;/p&gt;
+
+    &lt;p&gt;Tiger Woods, who hosts the event, congratulated Scheffler after the final round, acknowledging a performance that matched the best Albany has seen. The two have something in common now — both know what it means to finish at the top of this leaderboard with the world watching.&lt;/p&gt;
+
+    &lt;p&gt;&quot;I&#x27;ve been playing this event for a few years now and it always brings out the best in my game,&quot; Scheffler said. &quot;Albany is special. The conditions, the course — it sets up for the kind of golf I enjoy playing.&quot;&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;What&#x27;s Next&lt;/h2&gt;
+
+    &lt;p&gt;The PGA Tour&#x27;s new season begins in January, and Scheffler will once again enter as the favorite at every major championship. No. 1 in the world. No. 1 at Albany. No. 1 on the range. For every other player chasing him in 2027, the message from this week in the Bahamas is clear: he&#x27;s not slowing down.&lt;/p&gt;
+
+    &lt;p&gt;Cameron Young&#x27;s runner-up finish tells a secondary story worth watching. Young shot 64-65 on the weekend and finished just two back — the gap was narrow, the talent undeniable. The chase for 2027 starts now, and Scheffler knows exactly who&#x27;s coming.&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/article&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-article-article-01-scheffler-wins-hero-world-challenge-third-title">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('article-article-01-scheffler-wins-hero-world-challenge-third-title')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('article-article-01-scheffler-wins-hero-world-challenge-third-title')">Cancel</button>
+                    </div>
+                    
+                    
+
+                    <div class="card-actions" id="actions-article-article-01-scheffler-wins-hero-world-challenge-third-title">
+                        <button class="action-btn btn-approve" onclick="approveCard('article-article-01-scheffler-wins-hero-world-challenge-third-title')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('article-article-01-scheffler-wins-hero-world-challenge-third-title')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('article-article-01-scheffler-wins-hero-world-challenge-third-title')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('article-article-01-scheffler-wins-hero-world-challenge-third-title')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-article-article-01-scheffler-wins-hero-world-challenge-third-title">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-article-article-01-scheffler-wins-hero-world-challenge-third-title" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-article-article-01-scheffler-wins-hero-world-challenge-third-title"></div>
+                </div>
+                <div class="card" data-id="article-article-02-tiger-woods-72-holes-hero-world-challenge" data-type="article" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Tiger Woods Completes 72 Holes at Hero World Challenge, First Since 2024 Masters</div>
+                        <div><span class="card-badge badge-article">ARTICLE</span></div>
+                    </div>
+                    
+
+                    <div class="card-content expanded" id="content-article-article-02-tiger-woods-72-holes-hero-world-challenge">
+                        <iframe class="article-frame" srcdoc="<!DOCTYPE html>
+<html lang=&quot;en&quot;>
+<head>
+<meta charset=&quot;UTF-8&quot;>
+<title>Tiger Woods Completes 72 Holes at Hero World Challenge for First Time Since 2024 Masters</title>
+</head>
+<body>
+<article>
+  <header>
+    <h1>Tiger Woods Completes 72 Holes at Hero World Challenge, First Since 2024 Masters</h1>
+    <p class=&quot;byline&quot;>By Jake Torres | Golf Fanrecap</p>
+    <p class=&quot;dateline&quot;>December 8, 2026 | Albany Golf Club, Bahamas</p>
+  </header>
+
+  <section>
+    <p>Tiger Woods finished last in the 20-man Hero World Challenge field on Sunday. He also walked off the course having done something he hadn't done in over two years: completed a 72-hole tournament.</p>
+
+    <p>Woods ended the event at even par for four rounds at Albany Golf Club, the tournament he hosts, never breaking par across the week. He finished 20th of 20 players. By the leaderboard, it was a forgettable performance. By almost every other measure, it was the most compelling story of the week.</p>
+
+    <p>The last time Woods completed 72 holes of tournament golf was at the 2024 Masters at Augusta National. That was more than two and a half years ago. Everything in between — the surgeries, the recovery time, the carefully managed appearances — led back to this week in the Bahamas, where he played four full rounds and walked off under his own power.</p>
+  </section>
+
+  <section>
+    <h2>Still Standing</h2>
+
+    <p>Woods has undergone multiple back surgeries and spent significant stretches in 2025 and 2026 managing physical limitations that would have retired most players years ago. The fact that he continues to compete at any level, against an elite 20-man field, reflects both the stubbornness of his competitive drive and the ongoing complexity of his health situation.</p>
+
+    <p>&quot;Patience is the key,&quot; Woods said after his final round Sunday. &quot;It's about understanding where your body is and not trying to force something that isn't there yet.&quot;</p>
+
+    <p>He acknowledged that his game is not at the level it once was, but his presence alone carries weight that no scorecard can fully capture. Albany's gallery followed his every shot as if the leaderboard didn't exist. For many fans in attendance, watching Tiger on a golf course — any golf course, in any condition — still qualifies as appointment viewing.</p>
+  </section>
+
+  <section>
+    <h2>The Host at the Bottom of the Board</h2>
+
+    <p>There is a particular irony to Woods finishing last at an event he founded and continues to host. But he has never seemed embarrassed by the results when the alternative is not playing at all. He has said repeatedly over the past few years that the goal is to play competitive golf, not to manage expectations toward the door.</p>
+
+    <p>At even par for the tournament, Woods was 22 strokes behind winner Scottie Scheffler and well off the pace at every stage of the week. His ball-striking showed flashes of the Tiger who once dominated this course and every other on the PGA Tour, but the putting was inconsistent and the scoring chances didn't convert.</p>
+
+    <p>What matters, to him and to those who have watched his long road back, is that the rounds were completed. All four of them.</p>
+  </section>
+
+  <section>
+    <h2>What's Next</h2>
+
+    <p>Tiger has not announced his 2027 schedule. His post-round comments suggested he plans to play again but offered no specific timeline or events. With his age, his injury history, and the demands of full-time professional golf, every appearance he makes will be treated as news regardless of where he finishes.</p>
+
+    <p>The 72-hole completion at Albany is a milestone, however modest it may appear on paper. For a competitor who has defied expectations at every turn, finishing what he started in the Bahamas is exactly the kind of data point that fuels the next chapter. Whatever that chapter looks like, the sport will be watching. It always is. 🐅</p>
+  </section>
+</article>
+</body>
+</html>
+" style="width:100%;min-height:400px;border:1px solid #ddd;border-radius:6px;"></iframe>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-article-article-02-tiger-woods-72-holes-hero-world-challenge" placeholder="Edit content here...">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;title&gt;Tiger Woods Completes 72 Holes at Hero World Challenge for First Time Since 2024 Masters&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;article&gt;
+  &lt;header&gt;
+    &lt;h1&gt;Tiger Woods Completes 72 Holes at Hero World Challenge, First Since 2024 Masters&lt;/h1&gt;
+    &lt;p class=&quot;byline&quot;&gt;By Jake Torres | Golf Fanrecap&lt;/p&gt;
+    &lt;p class=&quot;dateline&quot;&gt;December 8, 2026 | Albany Golf Club, Bahamas&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;section&gt;
+    &lt;p&gt;Tiger Woods finished last in the 20-man Hero World Challenge field on Sunday. He also walked off the course having done something he hadn&#x27;t done in over two years: completed a 72-hole tournament.&lt;/p&gt;
+
+    &lt;p&gt;Woods ended the event at even par for four rounds at Albany Golf Club, the tournament he hosts, never breaking par across the week. He finished 20th of 20 players. By the leaderboard, it was a forgettable performance. By almost every other measure, it was the most compelling story of the week.&lt;/p&gt;
+
+    &lt;p&gt;The last time Woods completed 72 holes of tournament golf was at the 2024 Masters at Augusta National. That was more than two and a half years ago. Everything in between — the surgeries, the recovery time, the carefully managed appearances — led back to this week in the Bahamas, where he played four full rounds and walked off under his own power.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;Still Standing&lt;/h2&gt;
+
+    &lt;p&gt;Woods has undergone multiple back surgeries and spent significant stretches in 2025 and 2026 managing physical limitations that would have retired most players years ago. The fact that he continues to compete at any level, against an elite 20-man field, reflects both the stubbornness of his competitive drive and the ongoing complexity of his health situation.&lt;/p&gt;
+
+    &lt;p&gt;&quot;Patience is the key,&quot; Woods said after his final round Sunday. &quot;It&#x27;s about understanding where your body is and not trying to force something that isn&#x27;t there yet.&quot;&lt;/p&gt;
+
+    &lt;p&gt;He acknowledged that his game is not at the level it once was, but his presence alone carries weight that no scorecard can fully capture. Albany&#x27;s gallery followed his every shot as if the leaderboard didn&#x27;t exist. For many fans in attendance, watching Tiger on a golf course — any golf course, in any condition — still qualifies as appointment viewing.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;The Host at the Bottom of the Board&lt;/h2&gt;
+
+    &lt;p&gt;There is a particular irony to Woods finishing last at an event he founded and continues to host. But he has never seemed embarrassed by the results when the alternative is not playing at all. He has said repeatedly over the past few years that the goal is to play competitive golf, not to manage expectations toward the door.&lt;/p&gt;
+
+    &lt;p&gt;At even par for the tournament, Woods was 22 strokes behind winner Scottie Scheffler and well off the pace at every stage of the week. His ball-striking showed flashes of the Tiger who once dominated this course and every other on the PGA Tour, but the putting was inconsistent and the scoring chances didn&#x27;t convert.&lt;/p&gt;
+
+    &lt;p&gt;What matters, to him and to those who have watched his long road back, is that the rounds were completed. All four of them.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;What&#x27;s Next&lt;/h2&gt;
+
+    &lt;p&gt;Tiger has not announced his 2027 schedule. His post-round comments suggested he plans to play again but offered no specific timeline or events. With his age, his injury history, and the demands of full-time professional golf, every appearance he makes will be treated as news regardless of where he finishes.&lt;/p&gt;
+
+    &lt;p&gt;The 72-hole completion at Albany is a milestone, however modest it may appear on paper. For a competitor who has defied expectations at every turn, finishing what he started in the Bahamas is exactly the kind of data point that fuels the next chapter. Whatever that chapter looks like, the sport will be watching. It always is. 🐅&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/article&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-article-article-02-tiger-woods-72-holes-hero-world-challenge">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('article-article-02-tiger-woods-72-holes-hero-world-challenge')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('article-article-02-tiger-woods-72-holes-hero-world-challenge')">Cancel</button>
+                    </div>
+                    
+                    
+
+                    <div class="card-actions" id="actions-article-article-02-tiger-woods-72-holes-hero-world-challenge">
+                        <button class="action-btn btn-approve" onclick="approveCard('article-article-02-tiger-woods-72-holes-hero-world-challenge')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('article-article-02-tiger-woods-72-holes-hero-world-challenge')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('article-article-02-tiger-woods-72-holes-hero-world-challenge')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('article-article-02-tiger-woods-72-holes-hero-world-challenge')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-article-article-02-tiger-woods-72-holes-hero-world-challenge">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-article-article-02-tiger-woods-72-holes-hero-world-challenge" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-article-article-02-tiger-woods-72-holes-hero-world-challenge"></div>
+                </div>
+                <div class="card" data-id="article-article-03-cameron-young-world-no3-hero-world-challenge" data-type="article" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Cameron Young Rises to World No. 3 After Runner-Up at Hero World Challenge</div>
+                        <div><span class="card-badge badge-article">ARTICLE</span></div>
+                    </div>
+                    
+
+                    <div class="card-content expanded" id="content-article-article-03-cameron-young-world-no3-hero-world-challenge">
+                        <iframe class="article-frame" srcdoc="<!DOCTYPE html>
+<html lang=&quot;en&quot;>
+<head>
+<meta charset=&quot;UTF-8&quot;>
+<title>Cameron Young Rises to World No. 3 After Runner-Up Finish at Hero World Challenge</title>
+</head>
+<body>
+<article>
+  <header>
+    <h1>Cameron Young Rises to World No. 3 After Runner-Up at Hero World Challenge</h1>
+    <p class=&quot;byline&quot;>By Marcus Cole | Golf Fanrecap</p>
+    <p class=&quot;dateline&quot;>December 8, 2026 | Albany Golf Club, Bahamas</p>
+  </header>
+
+  <section>
+    <p>Cameron Young came to Albany looking for a win and left with something almost as good: confirmation that he belongs at the very top of the game.</p>
+
+    <p>The 27-year-old finished runner-up at the Hero World Challenge, shooting 64-65 on the weekend to finish at 20-under par (268). That was two behind Scottie Scheffler, but more than enough to push Young to No. 3 in the Official World Golf Ranking — behind only Scheffler and Rory McIlroy.</p>
+
+    <p>No. 3 in the world. The weekend it took to get there was the kind of golf that makes the ranking feel conservative.</p>
+  </section>
+
+  <section>
+    <h2>A Weekend Statement</h2>
+
+    <p>Young's 64 on Saturday was the first sign that he had come to Albany to compete, not just participate. His 65 on Sunday, while Scheffler was running away with the title in front of him, showed something else: the ability to maintain pressure and produce scoring rounds even when the leaderboard has moved on.</p>
+
+    <p>The back-to-back rounds in the mid-60s against one of the most elite 20-man fields in professional golf were not an accident. Young has been building toward this level of consistency throughout 2026, and the Hero World Challenge was his most emphatic statement yet that he has arrived as a force in the game.</p>
+
+    <p>&quot;I really enjoy coming here, the course suits my game,&quot; Young said. &quot;I wanted to put up a number and I did. Scottie was just incredible this week. He played his best when it mattered most.&quot;</p>
+  </section>
+
+  <section>
+    <h2>The Company He Keeps</h2>
+
+    <p>The jump to No. 3 in the world puts Young in a conversation with names that only recently felt out of reach. Scheffler at No. 1 (652.36 points). McIlroy at No. 2. And now Young — 27 years old, still developing, still improving — holding down the third spot as the year ends.</p>
+
+    <p>For a player who entered the PGA Tour as a highly regarded prospect but spent his first few seasons building toward stardom rather than achieving it, the ranking is validation. His ball-striking has been elite for years; it was the putting and clutch scoring that needed to catch up. This week at Albany, everything aligned.</p>
+  </section>
+
+  <section>
+    <h2>What's Next</h2>
+
+    <p>The PGA Tour's 2027 season begins in January, and Young enters it as a bonafide major contender. At No. 3 in the world, he will carry expectations he hasn't carried before — expectations at the Masters, the U.S. Open, the Open Championship, the PGA Championship.</p>
+
+    <p>He's ready. After a weekend in the Bahamas that looked like major-winning golf, the question heading into 2027 isn't whether Young can compete at the top. It's whether anyone except Scheffler can hold him off. ⛳</p>
+  </section>
+</article>
+</body>
+</html>
+" style="width:100%;min-height:400px;border:1px solid #ddd;border-radius:6px;"></iframe>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-article-article-03-cameron-young-world-no3-hero-world-challenge" placeholder="Edit content here...">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;title&gt;Cameron Young Rises to World No. 3 After Runner-Up Finish at Hero World Challenge&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;article&gt;
+  &lt;header&gt;
+    &lt;h1&gt;Cameron Young Rises to World No. 3 After Runner-Up at Hero World Challenge&lt;/h1&gt;
+    &lt;p class=&quot;byline&quot;&gt;By Marcus Cole | Golf Fanrecap&lt;/p&gt;
+    &lt;p class=&quot;dateline&quot;&gt;December 8, 2026 | Albany Golf Club, Bahamas&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;section&gt;
+    &lt;p&gt;Cameron Young came to Albany looking for a win and left with something almost as good: confirmation that he belongs at the very top of the game.&lt;/p&gt;
+
+    &lt;p&gt;The 27-year-old finished runner-up at the Hero World Challenge, shooting 64-65 on the weekend to finish at 20-under par (268). That was two behind Scottie Scheffler, but more than enough to push Young to No. 3 in the Official World Golf Ranking — behind only Scheffler and Rory McIlroy.&lt;/p&gt;
+
+    &lt;p&gt;No. 3 in the world. The weekend it took to get there was the kind of golf that makes the ranking feel conservative.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;A Weekend Statement&lt;/h2&gt;
+
+    &lt;p&gt;Young&#x27;s 64 on Saturday was the first sign that he had come to Albany to compete, not just participate. His 65 on Sunday, while Scheffler was running away with the title in front of him, showed something else: the ability to maintain pressure and produce scoring rounds even when the leaderboard has moved on.&lt;/p&gt;
+
+    &lt;p&gt;The back-to-back rounds in the mid-60s against one of the most elite 20-man fields in professional golf were not an accident. Young has been building toward this level of consistency throughout 2026, and the Hero World Challenge was his most emphatic statement yet that he has arrived as a force in the game.&lt;/p&gt;
+
+    &lt;p&gt;&quot;I really enjoy coming here, the course suits my game,&quot; Young said. &quot;I wanted to put up a number and I did. Scottie was just incredible this week. He played his best when it mattered most.&quot;&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;The Company He Keeps&lt;/h2&gt;
+
+    &lt;p&gt;The jump to No. 3 in the world puts Young in a conversation with names that only recently felt out of reach. Scheffler at No. 1 (652.36 points). McIlroy at No. 2. And now Young — 27 years old, still developing, still improving — holding down the third spot as the year ends.&lt;/p&gt;
+
+    &lt;p&gt;For a player who entered the PGA Tour as a highly regarded prospect but spent his first few seasons building toward stardom rather than achieving it, the ranking is validation. His ball-striking has been elite for years; it was the putting and clutch scoring that needed to catch up. This week at Albany, everything aligned.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;What&#x27;s Next&lt;/h2&gt;
+
+    &lt;p&gt;The PGA Tour&#x27;s 2027 season begins in January, and Young enters it as a bonafide major contender. At No. 3 in the world, he will carry expectations he hasn&#x27;t carried before — expectations at the Masters, the U.S. Open, the Open Championship, the PGA Championship.&lt;/p&gt;
+
+    &lt;p&gt;He&#x27;s ready. After a weekend in the Bahamas that looked like major-winning golf, the question heading into 2027 isn&#x27;t whether Young can compete at the top. It&#x27;s whether anyone except Scheffler can hold him off. ⛳&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/article&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-article-article-03-cameron-young-world-no3-hero-world-challenge">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('article-article-03-cameron-young-world-no3-hero-world-challenge')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('article-article-03-cameron-young-world-no3-hero-world-challenge')">Cancel</button>
+                    </div>
+                    
+                    
+
+                    <div class="card-actions" id="actions-article-article-03-cameron-young-world-no3-hero-world-challenge">
+                        <button class="action-btn btn-approve" onclick="approveCard('article-article-03-cameron-young-world-no3-hero-world-challenge')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('article-article-03-cameron-young-world-no3-hero-world-challenge')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('article-article-03-cameron-young-world-no3-hero-world-challenge')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('article-article-03-cameron-young-world-no3-hero-world-challenge')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-article-article-03-cameron-young-world-no3-hero-world-challenge">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-article-article-03-cameron-young-world-no3-hero-world-challenge" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-article-article-03-cameron-young-world-no3-hero-world-challenge"></div>
+                </div>
+                <div class="card" data-id="article-article-04-liv-golf-uncertain-future-bc-partners-exit" data-type="article" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">LIV Golf&#x27;s Future in Jeopardy After BC Partners Withdraws $300M Backing</div>
+                        <div><span class="card-badge badge-article">ARTICLE</span></div>
+                    </div>
+                    
+
+                    <div class="card-content expanded" id="content-article-article-04-liv-golf-uncertain-future-bc-partners-exit">
+                        <iframe class="article-frame" srcdoc="<!DOCTYPE html>
+<html lang=&quot;en&quot;>
+<head>
+<meta charset=&quot;UTF-8&quot;>
+<title>LIV Golf's Future in Jeopardy After BC Partners Withdraws $300M Backing</title>
+</head>
+<body>
+<article>
+  <header>
+    <h1>LIV Golf's Future in Jeopardy After BC Partners Withdraws $300M Backing</h1>
+    <p class=&quot;byline&quot;>By Ryan Calloway | Golf Fanrecap</p>
+    <p class=&quot;dateline&quot;>December 8, 2026</p>
+  </header>
+
+  <section>
+    <p>LIV Golf's attempt at a second act may be over before it began.</p>
+
+    <p>The tour, which filed for Chapter 11 bankruptcy protection in September 2026 after the Public Investment Fund of Saudi Arabia pulled its funding, had one lifeline remaining: a proposed $300 million investment from private equity firm BC Partners that would have relaunched the circuit as &quot;LIV 2.0.&quot; On November 4, that lifeline snapped. BC Partners withdrew from the deal, leaving the tour's 2027 season in deep uncertainty and its players without a clear path forward.</p>
+
+    <p>What was once a $4+ billion experiment in disrupting professional golf has arrived at a moment of existential reckoning. The 2027 season may not happen at all.</p>
+  </section>
+
+  <section>
+    <h2>The Collapse of LIV 2.0</h2>
+
+    <p>LIV Golf launched in 2022 backed by unlimited Saudi state funding and the explicit goal of becoming a competing circuit to the PGA Tour. It succeeded in drawing major names — Phil Mickelson, Dustin Johnson, Brooks Koepka, Jon Rahm, Sergio Garcia, and many others — with guaranteed contracts worth hundreds of millions of dollars.</p>
+
+    <p>What it never fully achieved was sustainable revenue. Without television deals comparable to the PGA Tour's and with its events largely excluded from traditional golf media infrastructure, LIV depended almost entirely on PIF funding to operate. When that funding was withdrawn in mid-2026, the tour had no independent financial foundation to stand on.</p>
+
+    <p>BC Partners had been seen as the solution — a bridge from the old model to a new commercially viable structure. When those talks collapsed in early November, they took with them the last viable near-term plan for the tour's survival.</p>
+  </section>
+
+  <section>
+    <h2>Players Face Uncertain Futures</h2>
+
+    <p>The bankruptcy proceedings have created a complicated legal environment for LIV players. Jon Rahm and Sergio Garcia obtained court-approved separations from their LIV contracts, freeing them to explore alternatives. Other players are watching closely and weighing options, including possible moves to the DP World Tour, which has quietly positioned itself as an alternative landing spot for talent seeking a path back to competitive golf.</p>
+
+    <p>The PGA Tour, which spent years in legal combat with LIV over player poaching and anti-competitive practices, has not publicly commented on what a LIV collapse would mean for reinstatement policies. Players who left the PGA Tour for LIV contracts remain in a gray area that the tour has yet to fully resolve.</p>
+
+    <p>Many of the sport's biggest names made career-altering decisions based on LIV's promised permanence. The bankruptcy changes the calculus for every one of them.</p>
+  </section>
+
+  <section>
+    <h2>What's Next</h2>
+
+    <p>LIV Golf has not officially announced the cancellation of the 2027 season. Legal proceedings under Chapter 11 continue, and there remains a theoretical possibility of a last-minute financial rescue or restructuring. But with BC Partners gone and no other named suitor publicly in discussions, the tour's options are narrowing rapidly.</p>
+
+    <p>The five-year LIV experiment reshaped professional golf in ways that will outlast whatever happens to the tour itself. It forced the PGA Tour to respond competitively with elevated events and increased prize money. It demonstrated that players could command guaranteed contracts outside the traditional tour structure. Those changes are permanent, regardless of LIV's fate.</p>
+
+    <p>What happens next — to the players, the events, the sponsors, and the global golf infrastructure LIV built — remains the defining business story in the sport heading into 2027. ⛳</p>
+  </section>
+</article>
+</body>
+</html>
+" style="width:100%;min-height:400px;border:1px solid #ddd;border-radius:6px;"></iframe>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-article-article-04-liv-golf-uncertain-future-bc-partners-exit" placeholder="Edit content here...">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;title&gt;LIV Golf&#x27;s Future in Jeopardy After BC Partners Withdraws $300M Backing&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;article&gt;
+  &lt;header&gt;
+    &lt;h1&gt;LIV Golf&#x27;s Future in Jeopardy After BC Partners Withdraws $300M Backing&lt;/h1&gt;
+    &lt;p class=&quot;byline&quot;&gt;By Ryan Calloway | Golf Fanrecap&lt;/p&gt;
+    &lt;p class=&quot;dateline&quot;&gt;December 8, 2026&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;section&gt;
+    &lt;p&gt;LIV Golf&#x27;s attempt at a second act may be over before it began.&lt;/p&gt;
+
+    &lt;p&gt;The tour, which filed for Chapter 11 bankruptcy protection in September 2026 after the Public Investment Fund of Saudi Arabia pulled its funding, had one lifeline remaining: a proposed $300 million investment from private equity firm BC Partners that would have relaunched the circuit as &quot;LIV 2.0.&quot; On November 4, that lifeline snapped. BC Partners withdrew from the deal, leaving the tour&#x27;s 2027 season in deep uncertainty and its players without a clear path forward.&lt;/p&gt;
+
+    &lt;p&gt;What was once a $4+ billion experiment in disrupting professional golf has arrived at a moment of existential reckoning. The 2027 season may not happen at all.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;The Collapse of LIV 2.0&lt;/h2&gt;
+
+    &lt;p&gt;LIV Golf launched in 2022 backed by unlimited Saudi state funding and the explicit goal of becoming a competing circuit to the PGA Tour. It succeeded in drawing major names — Phil Mickelson, Dustin Johnson, Brooks Koepka, Jon Rahm, Sergio Garcia, and many others — with guaranteed contracts worth hundreds of millions of dollars.&lt;/p&gt;
+
+    &lt;p&gt;What it never fully achieved was sustainable revenue. Without television deals comparable to the PGA Tour&#x27;s and with its events largely excluded from traditional golf media infrastructure, LIV depended almost entirely on PIF funding to operate. When that funding was withdrawn in mid-2026, the tour had no independent financial foundation to stand on.&lt;/p&gt;
+
+    &lt;p&gt;BC Partners had been seen as the solution — a bridge from the old model to a new commercially viable structure. When those talks collapsed in early November, they took with them the last viable near-term plan for the tour&#x27;s survival.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;Players Face Uncertain Futures&lt;/h2&gt;
+
+    &lt;p&gt;The bankruptcy proceedings have created a complicated legal environment for LIV players. Jon Rahm and Sergio Garcia obtained court-approved separations from their LIV contracts, freeing them to explore alternatives. Other players are watching closely and weighing options, including possible moves to the DP World Tour, which has quietly positioned itself as an alternative landing spot for talent seeking a path back to competitive golf.&lt;/p&gt;
+
+    &lt;p&gt;The PGA Tour, which spent years in legal combat with LIV over player poaching and anti-competitive practices, has not publicly commented on what a LIV collapse would mean for reinstatement policies. Players who left the PGA Tour for LIV contracts remain in a gray area that the tour has yet to fully resolve.&lt;/p&gt;
+
+    &lt;p&gt;Many of the sport&#x27;s biggest names made career-altering decisions based on LIV&#x27;s promised permanence. The bankruptcy changes the calculus for every one of them.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;What&#x27;s Next&lt;/h2&gt;
+
+    &lt;p&gt;LIV Golf has not officially announced the cancellation of the 2027 season. Legal proceedings under Chapter 11 continue, and there remains a theoretical possibility of a last-minute financial rescue or restructuring. But with BC Partners gone and no other named suitor publicly in discussions, the tour&#x27;s options are narrowing rapidly.&lt;/p&gt;
+
+    &lt;p&gt;The five-year LIV experiment reshaped professional golf in ways that will outlast whatever happens to the tour itself. It forced the PGA Tour to respond competitively with elevated events and increased prize money. It demonstrated that players could command guaranteed contracts outside the traditional tour structure. Those changes are permanent, regardless of LIV&#x27;s fate.&lt;/p&gt;
+
+    &lt;p&gt;What happens next — to the players, the events, the sponsors, and the global golf infrastructure LIV built — remains the defining business story in the sport heading into 2027. ⛳&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/article&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-article-article-04-liv-golf-uncertain-future-bc-partners-exit">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('article-article-04-liv-golf-uncertain-future-bc-partners-exit')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('article-article-04-liv-golf-uncertain-future-bc-partners-exit')">Cancel</button>
+                    </div>
+                    
+                    
+
+                    <div class="card-actions" id="actions-article-article-04-liv-golf-uncertain-future-bc-partners-exit">
+                        <button class="action-btn btn-approve" onclick="approveCard('article-article-04-liv-golf-uncertain-future-bc-partners-exit')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('article-article-04-liv-golf-uncertain-future-bc-partners-exit')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('article-article-04-liv-golf-uncertain-future-bc-partners-exit')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('article-article-04-liv-golf-uncertain-future-bc-partners-exit')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-article-article-04-liv-golf-uncertain-future-bc-partners-exit">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-article-article-04-liv-golf-uncertain-future-bc-partners-exit" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-article-article-04-liv-golf-uncertain-future-bc-partners-exit"></div>
+                </div>
+                <div class="card" data-id="article-article-05-grant-thornton-invitational-preview-dec-11-13" data-type="article" data-status="unreviewed">
+                    <div class="card-header">
+                        <div class="card-title">Grant Thornton Invitational Preview: LPGA and PGA Tour Stars Tee It Up Dec. 11 in Naples</div>
+                        <div><span class="card-badge badge-article">ARTICLE</span></div>
+                    </div>
+                    
+
+                    <div class="card-content expanded" id="content-article-article-05-grant-thornton-invitational-preview-dec-11-13">
+                        <iframe class="article-frame" srcdoc="<!DOCTYPE html>
+<html lang=&quot;en&quot;>
+<head>
+<meta charset=&quot;UTF-8&quot;>
+<title>Grant Thornton Invitational Preview: Mixed LPGA/PGA Event Tees Off Dec. 11 in Naples</title>
+</head>
+<body>
+<article>
+  <header>
+    <h1>Grant Thornton Invitational Preview: LPGA and PGA Tour Stars Tee It Up Dec. 11 in Naples</h1>
+    <p class=&quot;byline&quot;>By Marcus Cole | Golf Fanrecap</p>
+    <p class=&quot;dateline&quot;>December 8, 2026</p>
+  </header>
+
+  <section>
+    <p>When the last putts dropped at Albany on Sunday, the final stretch of the professional golf season still had one event remaining — and it's one of the most entertaining formats the sport puts on all year.</p>
+
+    <p>The Grant Thornton Invitational kicks off Thursday, December 11, at Tiburón Golf Club in Naples, Florida, running through Saturday the 13th. The event pairs LPGA and PGA Tour players in mixed two-person teams competing for a $2.05 million purse, with the Gold Course at the Ritz-Carlton Golf Resort serving as the venue.</p>
+
+    <p>The format is simple, the golf is anything but.</p>
+  </section>
+
+  <section>
+    <h2>Defending Champions Set the Bar</h2>
+
+    <p>The team of Lindsey Coughlin and Nick Novak won the 2025 edition at an extraordinary 28-under par, a score that serves as the target every team will be chasing this week. That -28 total reflects what the format can produce when two players are firing on all cylinders in tandem — better ball scoring, scramble-style pressure, and the kind of risk-reward decision-making that rarely comes up in individual stroke play.</p>
+
+    <p>Coughlin and Novak's chemistry last year was evident from the first round. Whether they can defend — or whether another pairing emerges to challenge their mark — will be one of the storylines running through Thursday, Friday, and Saturday.</p>
+  </section>
+
+  <section>
+    <h2>What to Watch</h2>
+
+    <p>The Grant Thornton Invitational has historically produced moments that don't fit the typical PGA Tour narrative — moments of genuine surprise, pairings that shouldn't work but do, and final-round drama that the more structured Tour calendar rarely delivers.</p>
+
+    <p>The Tiburón Gold Course at Naples plays as a test of precision off the tee and touch around the greens. The Florida conditions in December — warm, with predictable afternoon breezes — set up well for low scoring when the conditions align. The key is finding partnerships whose strengths complement rather than duplicate each other: a bomber paired with a scrambler, or a putting wizard alongside a ball-striker who can set up short-range opportunities.</p>
+
+    <p>With 54 holes compressed into three days, there's little margin for a slow start. Teams that struggle in round one rarely recover enough to contend.</p>
+  </section>
+
+  <section>
+    <h2>What's Next</h2>
+
+    <p>The Grant Thornton Invitational is one of the last major events on the professional calendar before the holiday break. After Naples, attention turns to the new year and the 2027 PGA Tour season, which carries the first major — the Masters — on its horizon.</p>
+
+    <p>But first, three days in Naples, two players on each bag, one leaderboard to chase. After a week of Hero World Challenge drama in the Bahamas, the golf world shifts southwest for one more weekend of competitive action before the offseason begins in earnest. ⛳🌴</p>
+  </section>
+</article>
+</body>
+</html>
+" style="width:100%;min-height:400px;border:1px solid #ddd;border-radius:6px;"></iframe>
+                    </div>
+                    <textarea class="edit-textarea" id="editor-article-article-05-grant-thornton-invitational-preview-dec-11-13" placeholder="Edit content here...">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;title&gt;Grant Thornton Invitational Preview: Mixed LPGA/PGA Event Tees Off Dec. 11 in Naples&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;article&gt;
+  &lt;header&gt;
+    &lt;h1&gt;Grant Thornton Invitational Preview: LPGA and PGA Tour Stars Tee It Up Dec. 11 in Naples&lt;/h1&gt;
+    &lt;p class=&quot;byline&quot;&gt;By Marcus Cole | Golf Fanrecap&lt;/p&gt;
+    &lt;p class=&quot;dateline&quot;&gt;December 8, 2026&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;section&gt;
+    &lt;p&gt;When the last putts dropped at Albany on Sunday, the final stretch of the professional golf season still had one event remaining — and it&#x27;s one of the most entertaining formats the sport puts on all year.&lt;/p&gt;
+
+    &lt;p&gt;The Grant Thornton Invitational kicks off Thursday, December 11, at Tiburón Golf Club in Naples, Florida, running through Saturday the 13th. The event pairs LPGA and PGA Tour players in mixed two-person teams competing for a $2.05 million purse, with the Gold Course at the Ritz-Carlton Golf Resort serving as the venue.&lt;/p&gt;
+
+    &lt;p&gt;The format is simple, the golf is anything but.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;Defending Champions Set the Bar&lt;/h2&gt;
+
+    &lt;p&gt;The team of Lindsey Coughlin and Nick Novak won the 2025 edition at an extraordinary 28-under par, a score that serves as the target every team will be chasing this week. That -28 total reflects what the format can produce when two players are firing on all cylinders in tandem — better ball scoring, scramble-style pressure, and the kind of risk-reward decision-making that rarely comes up in individual stroke play.&lt;/p&gt;
+
+    &lt;p&gt;Coughlin and Novak&#x27;s chemistry last year was evident from the first round. Whether they can defend — or whether another pairing emerges to challenge their mark — will be one of the storylines running through Thursday, Friday, and Saturday.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;What to Watch&lt;/h2&gt;
+
+    &lt;p&gt;The Grant Thornton Invitational has historically produced moments that don&#x27;t fit the typical PGA Tour narrative — moments of genuine surprise, pairings that shouldn&#x27;t work but do, and final-round drama that the more structured Tour calendar rarely delivers.&lt;/p&gt;
+
+    &lt;p&gt;The Tiburón Gold Course at Naples plays as a test of precision off the tee and touch around the greens. The Florida conditions in December — warm, with predictable afternoon breezes — set up well for low scoring when the conditions align. The key is finding partnerships whose strengths complement rather than duplicate each other: a bomber paired with a scrambler, or a putting wizard alongside a ball-striker who can set up short-range opportunities.&lt;/p&gt;
+
+    &lt;p&gt;With 54 holes compressed into three days, there&#x27;s little margin for a slow start. Teams that struggle in round one rarely recover enough to contend.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;What&#x27;s Next&lt;/h2&gt;
+
+    &lt;p&gt;The Grant Thornton Invitational is one of the last major events on the professional calendar before the holiday break. After Naples, attention turns to the new year and the 2027 PGA Tour season, which carries the first major — the Masters — on its horizon.&lt;/p&gt;
+
+    &lt;p&gt;But first, three days in Naples, two players on each bag, one leaderboard to chase. After a week of Hero World Challenge drama in the Bahamas, the golf world shifts southwest for one more weekend of competitive action before the offseason begins in earnest. ⛳🌴&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/article&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea>
+                    
+                    
+                    <div class="edit-bar" id="editbar-article-article-05-grant-thornton-invitational-preview-dec-11-13">
+                        <span class="edit-bar-label">Editing mode — make your changes above</span>
+                        <button class="btn btn-primary" onclick="saveAndApprove('article-article-05-grant-thornton-invitational-preview-dec-11-13')">Save &amp; Approve</button>
+                        <button class="btn btn-secondary" onclick="cancelEdit('article-article-05-grant-thornton-invitational-preview-dec-11-13')">Cancel</button>
+                    </div>
+                    
+                    
+
+                    <div class="card-actions" id="actions-article-article-05-grant-thornton-invitational-preview-dec-11-13">
+                        <button class="action-btn btn-approve" onclick="approveCard('article-article-05-grant-thornton-invitational-preview-dec-11-13')">Approve</button>
+                        <button class="action-btn btn-edit" onclick="startEdit('article-article-05-grant-thornton-invitational-preview-dec-11-13')">Edit</button>
+                        <button class="action-btn btn-reject" onclick="rejectCard('article-article-05-grant-thornton-invitational-preview-dec-11-13')">Reject</button>
+                        <button class="action-btn btn-copy" onclick="copyContent('article-article-05-grant-thornton-invitational-preview-dec-11-13')">Copy</button>
+                    </div>
+
+                    <div class="notes-section" id="notes-article-article-05-grant-thornton-invitational-preview-dec-11-13">
+                        <div class="notes-label">Reviewer Notes:</div>
+                        <textarea class="notes-textarea" id="textarea-article-article-05-grant-thornton-invitational-preview-dec-11-13" placeholder="Add reviewer notes..."></textarea>
+                    </div>
+
+                    <div class="status-label" id="status-article-article-05-grant-thornton-invitational-preview-dec-11-13"></div>
+                </div>
+            </div>
+
+            <div class="empty-state" id="empty-state" style="display: none;">
+                <div class="empty-state-icon">No items match your filter</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Schedule settings modal -->
+    <div class="schedule-overlay" id="schedule-overlay" onclick="closeSchedulePanel()"></div>
+    <div class="schedule-panel" id="schedule-panel">
+        <h3>Posting Schedule Settings</h3>
+        <div class="schedule-section">
+            <label>Post Date (defaults to content date)</label>
+            <input type="date" id="schedule-date" />
+        </div>
+        <div class="schedule-section">
+            <label>X / Twitter Time Slots</label>
+            <div class="time-slots" id="x-time-slots"></div>
+            <div style="margin-top:8px;">
+                <input type="time" id="new-x-time" style="width:auto;display:inline-block;margin-right:8px;" />
+                <span class="add-slot-btn" onclick="addTimeSlot('x')">+ Add Slot</span>
+            </div>
+        </div>
+        <div class="schedule-section">
+            <label>Facebook Time Slots</label>
+            <div class="time-slots" id="fb-time-slots"></div>
+            <div style="margin-top:8px;">
+                <input type="time" id="new-fb-time" style="width:auto;display:inline-block;margin-right:8px;" />
+                <span class="add-slot-btn" onclick="addTimeSlot('fb')">+ Add Slot</span>
+            </div>
+        </div>
+        <div class="schedule-section" style="background:#f9f9f9;padding:12px;border-radius:6px;font-size:12px;color:#666;">
+            Posts will be assigned to time slots in order. If you have more posts than slots, they wrap around. After downloading, upload the file directly to PostPlanner via Bulk Upload.
+        </div>
+        <div class="schedule-actions">
+            <button class="btn btn-secondary" onclick="closeSchedulePanel()">Cancel</button>
+            <button class="btn btn-csv" onclick="generateAndDownload()">Generate &amp; Download XLSX</button>
+        </div>
+    </div>
+
+    <!-- SheetJS for XLSX generation (loaded async so it doesn't block) -->
+    <script async src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script>
+
+        const DATE = '2026-12-08';
+        const BRAND_NAME = 'Golf Fanrecap';
+        const REVIEW_STORAGE_KEY = 'golf-content-review';
+        const SCHEDULE_STORAGE_KEY = 'golf-content-schedule-config';
+        const PHOTO_SOURCE = 'imagn';
+        let reviewData = {};
+        const allStories = [{"id": "story-1-daily_brief", "title": "Scheffler Wins Hero World Challenge \u2014 Third Title at Albany", "content": "Scheffler Wins Hero World Challenge \u2014 Third Title at Albany\n- **Tier:** 1", "type": "daily_brief", "posting_window": "", "tweet_type": "", "hashtags": "", "tweet_label": ""}, {"id": "story-1-x_post-1", "title": "Scheffler Wins Hero World Challenge \u2014 Third Title at Albany", "content": "Scottie Scheffler is the best player in the world.\n\nThird Hero World Challenge title. Closed with a 64 to win at 22-under. Two shots clear of Cameron Young.\n\nNo. 1 in the world. No. 1 on the leaderboard. Every. Single. Time.\n\n#PGATour", "type": "x_post", "posting_window": "", "tweet_type": "", "hashtags": "#PGATour", "tweet_label": "Post 1-1"}, {"id": "story-1-x_post-2", "title": "Scheffler Wins Hero World Challenge \u2014 Third Title at Albany", "content": "Scheffler wins the Hero World Challenge again.\n\n$1 million payday. 33 world ranking points. And one more trophy to end the year.\n\nWho stops him in 2027? \ud83c\udfc6\n\n#PGATour", "type": "x_post", "posting_window": "", "tweet_type": "", "hashtags": "#PGATour", "tweet_label": "Post 1-2"}, {"id": "story-2-daily_brief", "title": "Tiger Woods Finishes 72 Holes for First Time Since 2024 Masters", "content": "Tiger Woods Finishes 72 Holes for First Time Since 2024 Masters\n- **Tier:** 1", "type": "daily_brief", "posting_window": "", "tweet_type": "", "hashtags": "", "tweet_label": ""}, {"id": "story-2-x_post-1", "title": "Tiger Woods Finishes 72 Holes for First Time Since 2024 Masters", "content": "Tiger Woods completed all 72 holes at the Hero World Challenge.\n\nIt's the first time he's finished a 72-hole event since the 2024 Masters.\n\nHe finished last. He never broke par.\n\nBut he played all four rounds. And that matters.\n\n#TigerWoods", "type": "x_post", "posting_window": "", "tweet_type": "", "hashtags": "#TigerWoods", "tweet_label": "Post 2-1"}, {"id": "story-2-x_post-2", "title": "Tiger Woods Finishes 72 Holes for First Time Since 2024 Masters", "content": "Tiger on finishing last at the Hero: \"Patience will be key.\"\n\n72 holes. First full tournament in over two years.\n\nThat's not failure. That's a foundation.\n\n#TigerWoods", "type": "x_post", "posting_window": "", "tweet_type": "", "hashtags": "#TigerWoods", "tweet_label": "Post 2-2"}, {"id": "story-3-daily_brief", "title": "Cameron Young Finishes Runner-Up, Rises to World No. 3", "content": "Cameron Young Finishes Runner-Up, Rises to World No. 3\n- **Tier:** 2", "type": "daily_brief", "posting_window": "", "tweet_type": "", "hashtags": "", "tweet_label": ""}, {"id": "story-3-x_post-1", "title": "Cameron Young Finishes Runner-Up, Rises to World No. 3", "content": "Cameron Young shot 64-65 on the weekend, finished 2nd at the Hero World Challenge.\n\nHe's now No. 3 in the Official World Golf Ranking.\n\nThe kid can play.\n\n#PGATour", "type": "x_post", "posting_window": "", "tweet_type": "", "hashtags": "#PGATour", "tweet_label": "Post 3-1"}, {"id": "story-3-x_post-2", "title": "Cameron Young Finishes Runner-Up, Rises to World No. 3", "content": "World Golf Rankings \u2014 Week 49:\n\nNo. 1: Scottie Scheffler\nNo. 2: Rory McIlroy\nNo. 3: Cameron Young \u2b06\ufe0f\n\nYoung just put himself in some elite company.\n\n#PGATour", "type": "x_post", "posting_window": "", "tweet_type": "", "hashtags": "#PGATour", "tweet_label": "Post 3-2"}, {"id": "story-4-daily_brief", "title": "LIV Golf's Future in Jeopardy After BC Partners Exit", "content": "LIV Golf's Future in Jeopardy After BC Partners Exit\n- **Tier:** 2", "type": "daily_brief", "posting_window": "", "tweet_type": "", "hashtags": "", "tweet_label": ""}, {"id": "story-4-x_post-1", "title": "LIV Golf's Future in Jeopardy After BC Partners Exit", "content": "LIV Golf filed for bankruptcy in September.\n\nBC Partners pledged $300M for a 2027 relaunch.\n\nThen BC Partners walked away.\n\nThe future of LIV Golf is now deeply uncertain. Players are looking at DP World Tour options.", "type": "x_post", "posting_window": "", "tweet_type": "", "hashtags": "", "tweet_label": "Post 4-1"}, {"id": "story-4-x_post-2", "title": "LIV Golf's Future in Jeopardy After BC Partners Exit", "content": "LIV Golf may not survive into 2027.\n\nWhat it did do: forced the PGA Tour to change. Changed the money. Changed the conversation.\n\nWhatever happens next, professional golf is different because of it.", "type": "x_post", "posting_window": "", "tweet_type": "", "hashtags": "", "tweet_label": "Post 4-2"}, {"id": "story-5-daily_brief", "title": "Grant Thornton Invitational Preview \u2014 LPGA/PGA Event Dec. 11-13", "content": "Grant Thornton Invitational Preview \u2014 LPGA/PGA Event Dec. 11-13\n- **Tier:** 2", "type": "daily_brief", "posting_window": "", "tweet_type": "", "hashtags": "", "tweet_label": ""}, {"id": "story-5-x_post-1", "title": "Grant Thornton Invitational Preview \u2014 LPGA/PGA Event Dec. 11-13", "content": "The Grant Thornton Invitational tees off Thursday.\n\n\ud83d\udccd Tibur\u00f3n Golf Club, Naples, Florida\n\ud83c\udfc6 $2.05 million purse\n\ud83d\udcc5 December 11-13\n\nMixed LPGA/PGA Tour teams. Defending champs: Lauren Coughlin and Andrew Novak at -28.\n\n#LPGA #PGATour", "type": "x_post", "posting_window": "", "tweet_type": "", "hashtags": "#LPGA #PGATour", "tweet_label": "Post 5"}, {"id": "article-article-01-scheffler-wins-hero-world-challenge-third-title", "title": "Scheffler Wins Hero World Challenge for Third Time, Closes 2026 at No. 1", "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<title>Scottie Scheffler Wins Hero World Challenge for Third Time, Closes 2026 at No. 1<\/title>\n<\/head>\n<body>\n<article>\n  <header>\n    <h1>Scheffler Wins Hero World Challenge for Third Time, Closes 2026 at No. 1<\/h1>\n    <p class=\"byline\">By Ryan Calloway | Golf Fanrecap<\/p>\n    <p class=\"dateline\">December 8, 2026 | Albany Golf Club, Bahamas<\/p>\n  <\/header>\n\n  <section>\n    <p>Scottie Scheffler closed out 2026 exactly the way he spent most of it \u2014 with a trophy in hand and the world at his feet.<\/p>\n\n    <p>The world's top-ranked player fired a closing 8-under 64 at Albany Golf Club on Sunday to win his third Hero World Challenge title, finishing at 22-under par (266) and beating runner-up Cameron Young by two shots. It was the punctuation mark on a year in which Scheffler remained the undisputed No. 1 player in professional golf.<\/p>\n\n    <p>\"I love this event, I love this course, and I love the Bahamas,\" Scheffler said following his round. \"To get another win here means a lot heading into the new year.\"<\/p>\n  <\/section>\n\n  <section>\n    <h2>A Final-Round Statement<\/h2>\n\n    <p>Scheffler entered Sunday's final round with a lead and held it comfortably, but Cameron Young applied pressure with his own strong back nine. It was Scheffler's experience and ball-striking in the closing holes that proved the difference, the 29-year-old Texan making the clutch putts when they mattered most.<\/p>\n\n    <p>His 64 was the low round of the day and the tournament, a demonstration of complete golf: fairways hit, irons striped, putts dropped. The kind of round that reminded everyone why Scheffler has been the game's standard-bearer for the past two seasons.<\/p>\n\n    <p>Scheffler now holds 652.36 Official World Golf Ranking points heading into 2027, a lead at the top of the rankings that reflects his sustained dominance throughout the year. His Hero World Challenge win came with $1 million from the $5 million purse and 33 OWGR points.<\/p>\n  <\/section>\n\n  <section>\n    <h2>Three Titles at Albany<\/h2>\n\n    <p>The Hero World Challenge carries a 20-man field of elite invitees \u2014 no qualifiers, no sponsor exemptions, just the best players in the world. Winning it once is a statement. Winning it three times, as Scheffler has now done, is a legacy.<\/p>\n\n    <p>Tiger Woods, who hosts the event, congratulated Scheffler after the final round, acknowledging a performance that matched the best Albany has seen. The two have something in common now \u2014 both know what it means to finish at the top of this leaderboard with the world watching.<\/p>\n\n    <p>\"I've been playing this event for a few years now and it always brings out the best in my game,\" Scheffler said. \"Albany is special. The conditions, the course \u2014 it sets up for the kind of golf I enjoy playing.\"<\/p>\n  <\/section>\n\n  <section>\n    <h2>What's Next<\/h2>\n\n    <p>The PGA Tour's new season begins in January, and Scheffler will once again enter as the favorite at every major championship. No. 1 in the world. No. 1 at Albany. No. 1 on the range. For every other player chasing him in 2027, the message from this week in the Bahamas is clear: he's not slowing down.<\/p>\n\n    <p>Cameron Young's runner-up finish tells a secondary story worth watching. Young shot 64-65 on the weekend and finished just two back \u2014 the gap was narrow, the talent undeniable. The chase for 2027 starts now, and Scheffler knows exactly who's coming.<\/p>\n  <\/section>\n<\/article>\n<\/body>\n<\/html>\n", "type": "article", "posting_window": "", "tweet_type": "", "hashtags": "", "tweet_label": ""}, {"id": "article-article-02-tiger-woods-72-holes-hero-world-challenge", "title": "Tiger Woods Completes 72 Holes at Hero World Challenge, First Since 2024 Masters", "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<title>Tiger Woods Completes 72 Holes at Hero World Challenge for First Time Since 2024 Masters<\/title>\n<\/head>\n<body>\n<article>\n  <header>\n    <h1>Tiger Woods Completes 72 Holes at Hero World Challenge, First Since 2024 Masters<\/h1>\n    <p class=\"byline\">By Jake Torres | Golf Fanrecap<\/p>\n    <p class=\"dateline\">December 8, 2026 | Albany Golf Club, Bahamas<\/p>\n  <\/header>\n\n  <section>\n    <p>Tiger Woods finished last in the 20-man Hero World Challenge field on Sunday. He also walked off the course having done something he hadn't done in over two years: completed a 72-hole tournament.<\/p>\n\n    <p>Woods ended the event at even par for four rounds at Albany Golf Club, the tournament he hosts, never breaking par across the week. He finished 20th of 20 players. By the leaderboard, it was a forgettable performance. By almost every other measure, it was the most compelling story of the week.<\/p>\n\n    <p>The last time Woods completed 72 holes of tournament golf was at the 2024 Masters at Augusta National. That was more than two and a half years ago. Everything in between \u2014 the surgeries, the recovery time, the carefully managed appearances \u2014 led back to this week in the Bahamas, where he played four full rounds and walked off under his own power.<\/p>\n  <\/section>\n\n  <section>\n    <h2>Still Standing<\/h2>\n\n    <p>Woods has undergone multiple back surgeries and spent significant stretches in 2025 and 2026 managing physical limitations that would have retired most players years ago. The fact that he continues to compete at any level, against an elite 20-man field, reflects both the stubbornness of his competitive drive and the ongoing complexity of his health situation.<\/p>\n\n    <p>\"Patience is the key,\" Woods said after his final round Sunday. \"It's about understanding where your body is and not trying to force something that isn't there yet.\"<\/p>\n\n    <p>He acknowledged that his game is not at the level it once was, but his presence alone carries weight that no scorecard can fully capture. Albany's gallery followed his every shot as if the leaderboard didn't exist. For many fans in attendance, watching Tiger on a golf course \u2014 any golf course, in any condition \u2014 still qualifies as appointment viewing.<\/p>\n  <\/section>\n\n  <section>\n    <h2>The Host at the Bottom of the Board<\/h2>\n\n    <p>There is a particular irony to Woods finishing last at an event he founded and continues to host. But he has never seemed embarrassed by the results when the alternative is not playing at all. He has said repeatedly over the past few years that the goal is to play competitive golf, not to manage expectations toward the door.<\/p>\n\n    <p>At even par for the tournament, Woods was 22 strokes behind winner Scottie Scheffler and well off the pace at every stage of the week. His ball-striking showed flashes of the Tiger who once dominated this course and every other on the PGA Tour, but the putting was inconsistent and the scoring chances didn't convert.<\/p>\n\n    <p>What matters, to him and to those who have watched his long road back, is that the rounds were completed. All four of them.<\/p>\n  <\/section>\n\n  <section>\n    <h2>What's Next<\/h2>\n\n    <p>Tiger has not announced his 2027 schedule. His post-round comments suggested he plans to play again but offered no specific timeline or events. With his age, his injury history, and the demands of full-time professional golf, every appearance he makes will be treated as news regardless of where he finishes.<\/p>\n\n    <p>The 72-hole completion at Albany is a milestone, however modest it may appear on paper. For a competitor who has defied expectations at every turn, finishing what he started in the Bahamas is exactly the kind of data point that fuels the next chapter. Whatever that chapter looks like, the sport will be watching. It always is. \ud83d\udc05<\/p>\n  <\/section>\n<\/article>\n<\/body>\n<\/html>\n", "type": "article", "posting_window": "", "tweet_type": "", "hashtags": "", "tweet_label": ""}, {"id": "article-article-03-cameron-young-world-no3-hero-world-challenge", "title": "Cameron Young Rises to World No. 3 After Runner-Up at Hero World Challenge", "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<title>Cameron Young Rises to World No. 3 After Runner-Up Finish at Hero World Challenge<\/title>\n<\/head>\n<body>\n<article>\n  <header>\n    <h1>Cameron Young Rises to World No. 3 After Runner-Up at Hero World Challenge<\/h1>\n    <p class=\"byline\">By Marcus Cole | Golf Fanrecap<\/p>\n    <p class=\"dateline\">December 8, 2026 | Albany Golf Club, Bahamas<\/p>\n  <\/header>\n\n  <section>\n    <p>Cameron Young came to Albany looking for a win and left with something almost as good: confirmation that he belongs at the very top of the game.<\/p>\n\n    <p>The 27-year-old finished runner-up at the Hero World Challenge, shooting 64-65 on the weekend to finish at 20-under par (268). That was two behind Scottie Scheffler, but more than enough to push Young to No. 3 in the Official World Golf Ranking \u2014 behind only Scheffler and Rory McIlroy.<\/p>\n\n    <p>No. 3 in the world. The weekend it took to get there was the kind of golf that makes the ranking feel conservative.<\/p>\n  <\/section>\n\n  <section>\n    <h2>A Weekend Statement<\/h2>\n\n    <p>Young's 64 on Saturday was the first sign that he had come to Albany to compete, not just participate. His 65 on Sunday, while Scheffler was running away with the title in front of him, showed something else: the ability to maintain pressure and produce scoring rounds even when the leaderboard has moved on.<\/p>\n\n    <p>The back-to-back rounds in the mid-60s against one of the most elite 20-man fields in professional golf were not an accident. Young has been building toward this level of consistency throughout 2026, and the Hero World Challenge was his most emphatic statement yet that he has arrived as a force in the game.<\/p>\n\n    <p>\"I really enjoy coming here, the course suits my game,\" Young said. \"I wanted to put up a number and I did. Scottie was just incredible this week. He played his best when it mattered most.\"<\/p>\n  <\/section>\n\n  <section>\n    <h2>The Company He Keeps<\/h2>\n\n    <p>The jump to No. 3 in the world puts Young in a conversation with names that only recently felt out of reach. Scheffler at No. 1 (652.36 points). McIlroy at No. 2. And now Young \u2014 27 years old, still developing, still improving \u2014 holding down the third spot as the year ends.<\/p>\n\n    <p>For a player who entered the PGA Tour as a highly regarded prospect but spent his first few seasons building toward stardom rather than achieving it, the ranking is validation. His ball-striking has been elite for years; it was the putting and clutch scoring that needed to catch up. This week at Albany, everything aligned.<\/p>\n  <\/section>\n\n  <section>\n    <h2>What's Next<\/h2>\n\n    <p>The PGA Tour's 2027 season begins in January, and Young enters it as a bonafide major contender. At No. 3 in the world, he will carry expectations he hasn't carried before \u2014 expectations at the Masters, the U.S. Open, the Open Championship, the PGA Championship.<\/p>\n\n    <p>He's ready. After a weekend in the Bahamas that looked like major-winning golf, the question heading into 2027 isn't whether Young can compete at the top. It's whether anyone except Scheffler can hold him off. \u26f3<\/p>\n  <\/section>\n<\/article>\n<\/body>\n<\/html>\n", "type": "article", "posting_window": "", "tweet_type": "", "hashtags": "", "tweet_label": ""}, {"id": "article-article-04-liv-golf-uncertain-future-bc-partners-exit", "title": "LIV Golf's Future in Jeopardy After BC Partners Withdraws $300M Backing", "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<title>LIV Golf's Future in Jeopardy After BC Partners Withdraws $300M Backing<\/title>\n<\/head>\n<body>\n<article>\n  <header>\n    <h1>LIV Golf's Future in Jeopardy After BC Partners Withdraws $300M Backing<\/h1>\n    <p class=\"byline\">By Ryan Calloway | Golf Fanrecap<\/p>\n    <p class=\"dateline\">December 8, 2026<\/p>\n  <\/header>\n\n  <section>\n    <p>LIV Golf's attempt at a second act may be over before it began.<\/p>\n\n    <p>The tour, which filed for Chapter 11 bankruptcy protection in September 2026 after the Public Investment Fund of Saudi Arabia pulled its funding, had one lifeline remaining: a proposed $300 million investment from private equity firm BC Partners that would have relaunched the circuit as \"LIV 2.0.\" On November 4, that lifeline snapped. BC Partners withdrew from the deal, leaving the tour's 2027 season in deep uncertainty and its players without a clear path forward.<\/p>\n\n    <p>What was once a $4+ billion experiment in disrupting professional golf has arrived at a moment of existential reckoning. The 2027 season may not happen at all.<\/p>\n  <\/section>\n\n  <section>\n    <h2>The Collapse of LIV 2.0<\/h2>\n\n    <p>LIV Golf launched in 2022 backed by unlimited Saudi state funding and the explicit goal of becoming a competing circuit to the PGA Tour. It succeeded in drawing major names \u2014 Phil Mickelson, Dustin Johnson, Brooks Koepka, Jon Rahm, Sergio Garcia, and many others \u2014 with guaranteed contracts worth hundreds of millions of dollars.<\/p>\n\n    <p>What it never fully achieved was sustainable revenue. Without television deals comparable to the PGA Tour's and with its events largely excluded from traditional golf media infrastructure, LIV depended almost entirely on PIF funding to operate. When that funding was withdrawn in mid-2026, the tour had no independent financial foundation to stand on.<\/p>\n\n    <p>BC Partners had been seen as the solution \u2014 a bridge from the old model to a new commercially viable structure. When those talks collapsed in early November, they took with them the last viable near-term plan for the tour's survival.<\/p>\n  <\/section>\n\n  <section>\n    <h2>Players Face Uncertain Futures<\/h2>\n\n    <p>The bankruptcy proceedings have created a complicated legal environment for LIV players. Jon Rahm and Sergio Garcia obtained court-approved separations from their LIV contracts, freeing them to explore alternatives. Other players are watching closely and weighing options, including possible moves to the DP World Tour, which has quietly positioned itself as an alternative landing spot for talent seeking a path back to competitive golf.<\/p>\n\n    <p>The PGA Tour, which spent years in legal combat with LIV over player poaching and anti-competitive practices, has not publicly commented on what a LIV collapse would mean for reinstatement policies. Players who left the PGA Tour for LIV contracts remain in a gray area that the tour has yet to fully resolve.<\/p>\n\n    <p>Many of the sport's biggest names made career-altering decisions based on LIV's promised permanence. The bankruptcy changes the calculus for every one of them.<\/p>\n  <\/section>\n\n  <section>\n    <h2>What's Next<\/h2>\n\n    <p>LIV Golf has not officially announced the cancellation of the 2027 season. Legal proceedings under Chapter 11 continue, and there remains a theoretical possibility of a last-minute financial rescue or restructuring. But with BC Partners gone and no other named suitor publicly in discussions, the tour's options are narrowing rapidly.<\/p>\n\n    <p>The five-year LIV experiment reshaped professional golf in ways that will outlast whatever happens to the tour itself. It forced the PGA Tour to respond competitively with elevated events and increased prize money. It demonstrated that players could command guaranteed contracts outside the traditional tour structure. Those changes are permanent, regardless of LIV's fate.<\/p>\n\n    <p>What happens next \u2014 to the players, the events, the sponsors, and the global golf infrastructure LIV built \u2014 remains the defining business story in the sport heading into 2027. \u26f3<\/p>\n  <\/section>\n<\/article>\n<\/body>\n<\/html>\n", "type": "article", "posting_window": "", "tweet_type": "", "hashtags": "", "tweet_label": ""}, {"id": "article-article-05-grant-thornton-invitational-preview-dec-11-13", "title": "Grant Thornton Invitational Preview: LPGA and PGA Tour Stars Tee It Up Dec. 11 in Naples", "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<title>Grant Thornton Invitational Preview: Mixed LPGA/PGA Event Tees Off Dec. 11 in Naples<\/title>\n<\/head>\n<body>\n<article>\n  <header>\n    <h1>Grant Thornton Invitational Preview: LPGA and PGA Tour Stars Tee It Up Dec. 11 in Naples<\/h1>\n    <p class=\"byline\">By Marcus Cole | Golf Fanrecap<\/p>\n    <p class=\"dateline\">December 8, 2026<\/p>\n  <\/header>\n\n  <section>\n    <p>When the last putts dropped at Albany on Sunday, the final stretch of the professional golf season still had one event remaining \u2014 and it's one of the most entertaining formats the sport puts on all year.<\/p>\n\n    <p>The Grant Thornton Invitational kicks off Thursday, December 11, at Tibur\u00f3n Golf Club in Naples, Florida, running through Saturday the 13th. The event pairs LPGA and PGA Tour players in mixed two-person teams competing for a $2.05 million purse, with the Gold Course at the Ritz-Carlton Golf Resort serving as the venue.<\/p>\n\n    <p>The format is simple, the golf is anything but.<\/p>\n  <\/section>\n\n  <section>\n    <h2>Defending Champions Set the Bar<\/h2>\n\n    <p>The team of Lindsey Coughlin and Nick Novak won the 2025 edition at an extraordinary 28-under par, a score that serves as the target every team will be chasing this week. That -28 total reflects what the format can produce when two players are firing on all cylinders in tandem \u2014 better ball scoring, scramble-style pressure, and the kind of risk-reward decision-making that rarely comes up in individual stroke play.<\/p>\n\n    <p>Coughlin and Novak's chemistry last year was evident from the first round. Whether they can defend \u2014 or whether another pairing emerges to challenge their mark \u2014 will be one of the storylines running through Thursday, Friday, and Saturday.<\/p>\n  <\/section>\n\n  <section>\n    <h2>What to Watch<\/h2>\n\n    <p>The Grant Thornton Invitational has historically produced moments that don't fit the typical PGA Tour narrative \u2014 moments of genuine surprise, pairings that shouldn't work but do, and final-round drama that the more structured Tour calendar rarely delivers.<\/p>\n\n    <p>The Tibur\u00f3n Gold Course at Naples plays as a test of precision off the tee and touch around the greens. The Florida conditions in December \u2014 warm, with predictable afternoon breezes \u2014 set up well for low scoring when the conditions align. The key is finding partnerships whose strengths complement rather than duplicate each other: a bomber paired with a scrambler, or a putting wizard alongside a ball-striker who can set up short-range opportunities.<\/p>\n\n    <p>With 54 holes compressed into three days, there's little margin for a slow start. Teams that struggle in round one rarely recover enough to contend.<\/p>\n  <\/section>\n\n  <section>\n    <h2>What's Next<\/h2>\n\n    <p>The Grant Thornton Invitational is one of the last major events on the professional calendar before the holiday break. After Naples, attention turns to the new year and the 2027 PGA Tour season, which carries the first major \u2014 the Masters \u2014 on its horizon.<\/p>\n\n    <p>But first, three days in Naples, two players on each bag, one leaderboard to chase. After a week of Hero World Challenge drama in the Bahamas, the golf world shifts southwest for one more weekend of competitive action before the offseason begins in earnest. \u26f3\ud83c\udf34<\/p>\n  <\/section>\n<\/article>\n<\/body>\n<\/html>\n", "type": "article", "posting_window": "", "tweet_type": "", "hashtags": "", "tweet_label": ""}];
+        const imageManifest = {};
+        let imageURLs = {}; // Runtime store: {'1_x_image': 'url', '1_facebook_image': 'url', ...}
+
+        // Image URL management
+        function updateImageURL(inputEl) {
+            var story = inputEl.dataset.story;
+            var platform = inputEl.dataset.platform;
+            var url = inputEl.value.trim();
+            var key = story + '_' + platform;
+            imageURLs[key] = url;
+
+            // Update preview thumbnail
+            var preview = document.getElementById('img-preview-' + story + '-' + platform);
+            if (preview) {
+                if (url) {
+                    preview.src = url;
+                    preview.classList.add('loaded');
+                    preview.onerror = function() { this.classList.remove('loaded'); };
+                } else {
+                    preview.src = '';
+                    preview.classList.remove('loaded');
+                }
+            }
+        }
+
+        function getImageURLForStory(storyTitle, platform) {
+            // Try runtime imageURLs first (user-pasted)
+            // Extract story number from title
+            for (var key in imageURLs) {
+                if (imageURLs[key] && key.endsWith('_' + platform)) {
+                    var storyNum = key.split('_')[0];
+                    // Check if this story matches by looking at allStories
+                    for (var i = 0; i < allStories.length; i++) {
+                        if (allStories[i].title === storyTitle &&
+                            allStories[i].id.indexOf('story-' + storyNum) !== -1) {
+                            return imageURLs[key];
+                        }
+                    }
+                }
+            }
+
+            // Try manifest data
+            for (var num in imageManifest) {
+                var mdata = imageManifest[num];
+                if (mdata && mdata[platform] && mdata[platform].exported_url) {
+                    // Check if this story number matches
+                    for (var j = 0; j < allStories.length; j++) {
+                        if (allStories[j].title === storyTitle &&
+                            allStories[j].id.indexOf('story-' + num) !== -1) {
+                            return mdata[platform].exported_url;
+                        }
+                    }
+                }
+            }
+
+            return '';
+        }
+
+        function initializeApp() {
+            const saved = localStorage.getItem(REVIEW_STORAGE_KEY + '-' + DATE);
+            if (saved) {
+                try {
+                    reviewData = JSON.parse(saved);
+                } catch (e) {
+                    reviewData = {};
+                }
+            }
+
+            allStories.forEach(function(story) {
+                if (!reviewData[story.id]) {
+                    reviewData[story.id] = {
+                        id: story.id,
+                        type: story.type,
+                        status: 'unreviewed',
+                        notes: '',
+                        content: story.content,
+                        editedContent: null
+                    };
+                }
+                // Migrate old data: ensure editedContent field exists
+                if (reviewData[story.id].editedContent === undefined) {
+                    reviewData[story.id].editedContent = null;
+                }
+            });
+
+            // Restore UI state
+            Object.keys(reviewData).forEach(function(storyId) {
+                var data = reviewData[storyId];
+                var card = document.querySelector('[data-id="' + storyId + '"]');
+                if (card) {
+                    card.setAttribute('data-status', data.status);
+                    var textarea = document.getElementById('textarea-' + storyId);
+                    if (textarea) textarea.value = data.notes || '';
+                    // If content was edited, update the display and editor
+                    if (data.editedContent) {
+                        var contentText = card.querySelector('.card-content-text');
+                        if (contentText) contentText.textContent = data.editedContent;
+                        var editor = document.getElementById('editor-' + storyId);
+                        if (editor) editor.value = data.editedContent;
+                    }
+                    updateCardVisuals(storyId, data.status, !!data.editedContent);
+                }
+            });
+
+            updateProgress();
+            filterByStatus('all');
+        }
+
+        function toggleExpand(storyId) {
+            var content = document.getElementById('content-' + storyId);
+            var toggle = document.getElementById('toggle-' + storyId);
+            if (content.classList.contains('collapsed')) {
+                content.classList.remove('collapsed');
+                content.classList.add('expanded');
+                toggle.textContent = 'Collapse';
+            } else {
+                content.classList.remove('expanded');
+                content.classList.add('collapsed');
+                toggle.textContent = 'Show Full Content';
+            }
+        }
+
+        function startEdit(storyId) {
+            var card = document.querySelector('[data-id="' + storyId + '"]');
+            if (!card) return;
+            card.classList.add('editing');
+            var editor = document.getElementById('editor-' + storyId);
+            if (editor) {
+                // If previously edited, load edited content; otherwise load original
+                var data = reviewData[storyId];
+                if (data && data.editedContent) {
+                    editor.value = data.editedContent;
+                }
+                editor.focus();
+                // Auto-resize for articles
+                editor.style.minHeight = Math.max(300, editor.scrollHeight) + 'px';
+            }
+        }
+
+        function saveAndApprove(storyId) {
+            var editor = document.getElementById('editor-' + storyId);
+            if (!editor) return;
+            var newContent = editor.value;
+
+            // Save the edited content
+            if (!reviewData[storyId]) {
+                reviewData[storyId] = { id: storyId, status: 'approved', notes: '', content: '', editedContent: null };
+            }
+            reviewData[storyId].editedContent = newContent;
+
+            // Update the display text
+            var card = document.querySelector('[data-id="' + storyId + '"]');
+            var contentText = card ? card.querySelector('.card-content-text') : null;
+            if (contentText) contentText.textContent = newContent;
+
+            // Exit edit mode
+            if (card) card.classList.remove('editing');
+
+            // Approve
+            setStatus(storyId, 'approved');
+            updateCardVisuals(storyId, 'approved', true);
+
+            // Update char count for X posts
+            updateCharCount(storyId, newContent);
+        }
+
+        function cancelEdit(storyId) {
+            var card = document.querySelector('[data-id="' + storyId + '"]');
+            if (card) card.classList.remove('editing');
+        }
+
+        function updateCharCount(storyId, text) {
+            var el = document.getElementById('charcount-' + storyId);
+            if (!el) return;
+            // Strip metadata tags before counting
+            var clean = text.replace(/\[CHARACTER COUNT:.*?\]/gi, '');
+            clean = clean.replace(/\[CHAR COUNT:.*?\]/gi, '');
+            clean = clean.replace(/\[\d+\/280\]/g, '');
+            // Remove URLs for Twitter count
+            var textNoUrls = clean.replace(/https?:\/\/\S+/g, '');
+            var count = textNoUrls.trim().length;
+            el.textContent = 'Characters: ' + count + '/280' + (count > 280 ? '  OVER LIMIT' : '');
+            el.className = count > 280 ? 'char-count warning' : 'char-count';
+        }
+
+        function approveCard(storyId) {
+            setStatus(storyId, 'approved');
+            document.getElementById('notes-' + storyId).classList.remove('show');
+        }
+
+        function rejectCard(storyId) {
+            setStatus(storyId, 'rejected');
+            document.getElementById('notes-' + storyId).classList.add('show');
+        }
+
+        function setStatus(storyId, status) {
+            if (!reviewData[storyId]) {
+                var story = allStories.find(function(s) { return s.id === storyId; });
+                reviewData[storyId] = {
+                    id: storyId,
+                    type: story ? story.type : '',
+                    status: status,
+                    notes: '',
+                    content: story ? story.content : '',
+                    editedContent: null
+                };
+            }
+
+            reviewData[storyId].status = status;
+
+            var textarea = document.getElementById('textarea-' + storyId);
+            if (textarea) reviewData[storyId].notes = textarea.value;
+
+            localStorage.setItem(REVIEW_STORAGE_KEY + '-' + DATE, JSON.stringify(reviewData));
+
+            var card = document.querySelector('[data-id="' + storyId + '"]');
+            if (card) card.setAttribute('data-status', status);
+            updateCardVisuals(storyId, status, !!(reviewData[storyId] && reviewData[storyId].editedContent));
+            updateProgress();
+        }
+
+        function updateCardVisuals(storyId, status, wasEdited) {
+            var card = document.querySelector('[data-id="' + storyId + '"]');
+            if (!card) return;
+
+            card.classList.remove('approved', 'needs-edit', 'rejected');
+            if (status !== 'unreviewed') card.classList.add(status);
+
+            var statusLabel = document.getElementById('status-' + storyId);
+            if (statusLabel) {
+                statusLabel.className = 'status-label';
+                if (status === 'approved' && wasEdited) {
+                    statusLabel.textContent = 'APPROVED (EDITED)';
+                    statusLabel.classList.add('status-edited');
+                } else if (status === 'approved') {
+                    statusLabel.textContent = 'APPROVED';
+                    statusLabel.classList.add('status-approved');
+                } else if (status === 'needs-edit') {
+                    statusLabel.textContent = 'NEEDS EDIT';
+                    statusLabel.classList.add('status-needs-edit');
+                } else if (status === 'rejected') {
+                    statusLabel.textContent = 'REJECTED';
+                    statusLabel.classList.add('status-rejected');
+                } else {
+                    statusLabel.textContent = '';
+                }
+            }
+        }
+
+        function updateProgress() {
+            var approved = 0, rejected = 0, unreviewed = 0;
+            allStories.forEach(function(story) {
+                var data = reviewData[story.id];
+                if (!data || data.status === 'unreviewed') unreviewed++;
+                else if (data.status === 'approved') approved++;
+                else if (data.status === 'rejected') rejected++;
+                else unreviewed++;
+            });
+            var reviewed = approved + rejected;
+            var total = allStories.length;
+            var percentage = total > 0 ? (reviewed / total * 100) : 0;
+            document.getElementById('reviewed-count').textContent = reviewed;
+            document.getElementById('total-count').textContent = total;
+            document.getElementById('progress-fill').style.width = percentage + '%';
+            // Update stat chips
+            document.getElementById('stat-approved-count').textContent = approved;
+            document.getElementById('stat-rejected-count').textContent = rejected;
+            document.getElementById('stat-unreviewed-count').textContent = unreviewed;
+            // Update CSV button
+            var csvBtn = document.getElementById('btn-csv');
+            var tobiBtn = document.getElementById('btn-tobi');
+            var socialApproved = countApprovedSocialPosts();
+            if (csvBtn) {
+                if (socialApproved > 0) {
+                    csvBtn.disabled = false;
+                    csvBtn.textContent = 'PostPlanner Upload (' + socialApproved + ' posts)';
+                } else {
+                    csvBtn.disabled = true;
+                    csvBtn.textContent = 'PostPlanner Upload (0 approved)';
+                }
+            }
+            // Update TOBI button (counts only X/Twitter text posts)
+            if (tobiBtn) {
+                var xApproved = countApprovedXPosts();
+                if (xApproved > 0) {
+                    tobiBtn.disabled = false;
+                    tobiBtn.textContent = 'TOBI Upload (' + xApproved + ' posts)';
+                } else {
+                    tobiBtn.disabled = true;
+                    tobiBtn.textContent = 'TOBI Upload (0 approved)';
+                }
+            }
+        }
+
+        function countApprovedSocialPosts() {
+            var count = 0;
+            allStories.forEach(function(story) {
+                var data = reviewData[story.id];
+                if (data && data.status === 'approved' && (story.type === 'x_post' || story.type === 'facebook')) {
+                    count++;
+                }
+            });
+            return count;
+        }
+
+        function countApprovedXPosts() {
+            var count = 0;
+            allStories.forEach(function(story) {
+                var data = reviewData[story.id];
+                if (data && data.status === 'approved' && story.type === 'x_post') {
+                    count++;
+                }
+            });
+            return count;
+        }
+
+        function escapeCSVField(text) {
+            if (!text) return '';
+            // If field contains comma, quote, or newline, wrap in quotes and escape inner quotes
+            if (text.indexOf(',') !== -1 || text.indexOf('"') !== -1 || text.indexOf('\n') !== -1) {
+                return '"' + text.replace(/"/g, '""') + '"';
+            }
+            return text;
+        }
+
+        function extractHashtags(text) {
+            if (!text) return '';
+            var matches = text.match(/#\w+/g);
+            return matches ? matches.join(' ') : '';
+        }
+
+        // ========== POSTING SCHEDULE SYSTEM ==========
+        var defaultXSlots = ['09:00', '12:00', '15:00', '18:00', '21:00'];
+        var defaultFBSlots = ['10:00', '13:00', '17:00'];
+
+        function getScheduleConfig() {
+            var saved = localStorage.getItem(SCHEDULE_STORAGE_KEY);
+            if (saved) {
+                try { return JSON.parse(saved); } catch(e) {}
+            }
+            return { xSlots: defaultXSlots.slice(), fbSlots: defaultFBSlots.slice() };
+        }
+
+        function saveScheduleConfig(config) {
+            localStorage.setItem(SCHEDULE_STORAGE_KEY, JSON.stringify(config));
+        }
+
+        function renderTimeSlots() {
+            var config = getScheduleConfig();
+            var xContainer = document.getElementById('x-time-slots');
+            var fbContainer = document.getElementById('fb-time-slots');
+
+            xContainer.innerHTML = config.xSlots.map(function(t, i) {
+                return '<span class="time-slot">' + t + ' <span class="remove-slot" onclick="removeTimeSlot(\x27x\x27,' + i + ')">&times;</span></span>';
+            }).join('');
+
+            fbContainer.innerHTML = config.fbSlots.map(function(t, i) {
+                return '<span class="time-slot">' + t + ' <span class="remove-slot" onclick="removeTimeSlot(\x27fb\x27,' + i + ')">&times;</span></span>';
+            }).join('');
+        }
+
+        function addTimeSlot(platform) {
+            var inputId = platform === 'x' ? 'new-x-time' : 'new-fb-time';
+            var val = document.getElementById(inputId).value;
+            if (!val) return;
+            var config = getScheduleConfig();
+            var arr = platform === 'x' ? config.xSlots : config.fbSlots;
+            if (arr.indexOf(val) === -1) {
+                arr.push(val);
+                arr.sort();
+            }
+            saveScheduleConfig(config);
+            renderTimeSlots();
+            document.getElementById(inputId).value = '';
+        }
+
+        function removeTimeSlot(platform, index) {
+            var config = getScheduleConfig();
+            var arr = platform === 'x' ? config.xSlots : config.fbSlots;
+            arr.splice(index, 1);
+            saveScheduleConfig(config);
+            renderTimeSlots();
+        }
+
+        function downloadPostPlannerCSV() {
+            // Open schedule panel instead of direct download
+            openSchedulePanel();
+        }
+
+        function openSchedulePanel() {
+            document.getElementById('schedule-date').value = DATE;
+            renderTimeSlots();
+            document.getElementById('schedule-panel').classList.add('show');
+            document.getElementById('schedule-overlay').classList.add('show');
+        }
+
+        function closeSchedulePanel() {
+            document.getElementById('schedule-panel').classList.remove('show');
+            document.getElementById('schedule-overlay').classList.remove('show');
+        }
+
+        function formatTimeForPostPlanner(time24, dateStr) {
+            // Output PostPlanner V2 format: MM/DD/YYYY  HH:MM (24hr)
+            var parts = dateStr.split('-');
+            return parts[1] + '/' + parts[2] + '/' + parts[0] + '  ' + time24;
+        }
+
+        function redistributeTimes(rows) {
+            // Ensure all post times are at least 30 min from now,
+            // evenly spaced through the rest of the day.
+            if (rows.length === 0) return rows;
+
+            var now = new Date();
+            var nowMinutes = now.getHours() * 60 + now.getMinutes();
+            var floorMinutes = nowMinutes + 30;
+            var endMinutes = 22 * 60; // 10:00 PM cutoff
+
+            // Check if ANY post times have already passed
+            var anyPast = rows.some(function(row) {
+                var parts = row.time.split(':');
+                var rowMin = parseInt(parts[0], 10) * 60 + parseInt(parts[1], 10);
+                return rowMin < floorMinutes;
+            });
+
+            if (!anyPast) return rows; // all times are in the future, keep them
+
+            if (floorMinutes >= endMinutes) {
+                alert('It is past 9:30 PM — not enough time remaining to schedule all posts today. Posts will use original times.');
+                return rows;
+            }
+
+            var availableMinutes = endMinutes - floorMinutes;
+            var spacing = Math.floor(availableMinutes / rows.length);
+            if (spacing < 15) spacing = 15; // minimum 15 min gap
+            if (spacing > 90) spacing = 90; // maximum 90 min gap
+
+            rows.forEach(function(row, i) {
+                var postMinutes = floorMinutes + (i * spacing);
+                if (postMinutes >= 24 * 60) postMinutes = 23 * 60 + 45;
+                var h = Math.floor(postMinutes / 60);
+                var m = postMinutes % 60;
+                row.time = (h < 10 ? '0' : '') + h + ':' + (m < 10 ? '0' : '') + m;
+            });
+
+            var firstTime = rows[0].time;
+            var lastTime = rows[rows.length - 1].time;
+            console.log('PostPlanner export: redistributed ' + rows.length + ' posts from ' + firstTime + ' to ' + lastTime + ' (' + spacing + ' min apart)');
+            return rows;
+        }
+
+        // Parse actual time from posting_window string like "7:00 AM CT" -> "07:00"
+        function parsePostingTime(timeStr) {
+            if (!timeStr) return null;
+            var m = timeStr.match(/(\d{1,2}):(\d{2})\s*(AM|PM)/i);
+            if (!m) return null;
+            var h = parseInt(m[1], 10);
+            var min = m[2];
+            var ampm = m[3].toUpperCase();
+            if (ampm === 'PM' && h !== 12) h += 12;
+            if (ampm === 'AM' && h === 12) h = 0;
+            return (h < 10 ? '0' : '') + h + ':' + min;
+        }
+
+        // Generic window name fallback
+        var windowToTime = {
+            'Morning': '09:00',
+            'Midday': '12:00',
+            'Afternoon': '15:00',
+            'Evening': '18:00',
+            'Late Night': '21:00'
+        };
+
+        function generateAndDownload() {
+            var config = getScheduleConfig();
+            var postDate = document.getElementById('schedule-date').value || DATE;
+
+            var xRows = [];
+            var fbRows = [];
+
+            allStories.forEach(function(story) {
+                var data = reviewData[story.id];
+                if (!data || data.status !== 'approved') return;
+                var finalContent = data.editedContent || story.content;
+
+                if (story.type === 'x_post') {
+                    // If this is an individual tweet card (has tweet_label), use directly
+                    if (story.tweet_label) {
+                        xRows.push({
+                            content: finalContent,
+                            type: story.tweet_type || 'text',
+                            hashtags: story.hashtags || extractHashtags(finalContent),
+                            story: story.title,
+                            posting_window: story.posting_window || ''
+                        });
+                    } else {
+                        // Legacy: parse full story markdown for individual tweets
+                        var sections = parseXPostContent(finalContent, story.title);
+                        sections.forEach(function(post) {
+                            xRows.push({
+                                content: post.text,
+                                type: post.type,
+                                hashtags: extractHashtags(post.text),
+                                story: story.title
+                            });
+                        });
+                    }
+                } else if (story.type === 'facebook') {
+                    var fbPost = parseFacebookContent(finalContent, story.title);
+                    if (fbPost) {
+                        fbRows.push(fbPost);
+                    }
+                }
+            });
+
+            if (xRows.length === 0 && fbRows.length === 0) {
+                alert('No approved social posts to export.');
+                return;
+            }
+
+            // Assign times: use posting_window property first, then content tag, then round-robin
+            function assignTimes(rows, slots, label) {
+                if (slots.length === 0) slots = ['12:00'];
+                var timeFallbacks = [];
+                return rows.map(function(row, i) {
+                    row.date = postDate;
+                    // 1. Try posting_window property (e.g., "7:00 AM CT")
+                    var parsed = parsePostingTime(row.posting_window);
+                    if (parsed) {
+                        row.time = parsed;
+                        return row;
+                    }
+                    // 2. Try [POSTING WINDOW: ...] tag in content
+                    var windowMatch = row.content ? row.content.match(/\[POSTING WINDOW:\s*([^\]]+)\]/) : null;
+                    if (windowMatch) {
+                        parsed = parsePostingTime(windowMatch[1]);
+                        if (parsed) {
+                            row.time = parsed;
+                            return row;
+                        }
+                        if (windowToTime[windowMatch[1].trim()]) {
+                            row.time = windowToTime[windowMatch[1].trim()];
+                            return row;
+                        }
+                    }
+                    // 3. Fall back to round-robin
+                    row.time = slots[i % slots.length];
+                    timeFallbacks.push('Post ' + (i + 1) + ': no parsed time, using ' + row.time);
+                    return row;
+                });
+                // Warn if any posts had to use fallback times
+                if (timeFallbacks.length > 0) {
+                    console.warn('TIME WARNING (' + label + '): ' + timeFallbacks.length + ' post(s) had no parsed posting time:\n' + timeFallbacks.join('\n'));
+                }
+            }
+
+            xRows = assignTimes(xRows, config.xSlots, 'X/Twitter');
+            fbRows = assignTimes(fbRows, config.fbSlots, 'Facebook');
+
+            // Generate XLSX in PostPlanner Bulk Upload V2 format
+            if (typeof XLSX === 'undefined') {
+                alert('SheetJS library not loaded. Falling back to CSV download.');
+                fallbackCSVDownload(xRows, fbRows, postDate);
+                return;
+            }
+
+            // Combine all rows and sort by original time
+            var allRows = xRows.concat(fbRows);
+            allRows.sort(function(a, b) {
+                return a.time.localeCompare(b.time);
+            });
+
+            // Smart time redistribution
+            allRows = redistributeTimes(allRows);
+
+            var wb = XLSX.utils.book_new();
+
+            // PostPlanner V3.1 format: Row 1 = version marker, Row 2 = headers, Row 3+ = data
+            var data = [
+                ['## ' + BRAND_NAME + ' -- PostPlanner Bulk Upload', 'BULK UPLOAD VERSION 3.1 – Please DO NOT EDIT this cell.', '', '', '', '', '', '', ''],
+                ['## POSTING TIME', 'CAPTION', 'LINK', 'MEDIA', 'TITLE', 'FIRST COMMENT', 'FIRST COMMENT DELAY', 'TOBI BACKGROUND', 'REEL OR STORY']
+            ];
+
+            allRows.forEach(function(row) {
+                var caption = cleanMarkdownForPost(row.content);
+                var mediaUrl = '';
+                if (row.type === 'image' || row.type === 'IMAGE') {
+                    mediaUrl = getImageURLForStory(row.story, row.platform === 'facebook' ? 'facebook_image' : 'x_image') || '';
+                }
+                data.push([
+                    formatTimeForPostPlanner(row.time, postDate),
+                    caption,
+                    '',
+                    mediaUrl,
+                    '', '', '', '', ''
+                ]);
+            });
+
+            var sheet = XLSX.utils.aoa_to_sheet(data);
+            sheet['!cols'] = [
+                {wch: 20}, {wch: 80}, {wch: 30}, {wch: 30}, {wch: 10}, {wch: 20}, {wch: 18}, {wch: 18}, {wch: 14}
+            ];
+            XLSX.utils.book_append_sheet(wb, sheet, 'Sheet1');
+
+            // Download
+            XLSX.writeFile(wb, 'postplanner-upload-' + postDate + '.xlsx');
+            closeSchedulePanel();
+
+            var msg = 'Downloaded postplanner-upload-' + postDate + '.xlsx with ';
+            var parts = [];
+            if (xRows.length > 0) parts.push(xRows.length + ' X posts');
+            if (fbRows.length > 0) parts.push(fbRows.length + ' Facebook posts');
+            alert(msg + parts.join(' and ') + '.\n\nUpload this file to PostPlanner via Bulk Upload.');
+        }
+
+        function cleanMarkdownForPost(text) {
+            // Strip markdown formatting and metadata that shouldn't appear in social posts
+            if (!text) return '';
+            return text
+                .replace(/\[CHARACTER COUNT:.*?\]/gi, '')
+                .replace(/\[CHAR COUNT:.*?\]/gi, '')
+                .replace(/\[\d+\/280\]/g, '')
+                .replace(/\*\*\[POSTING WINDOW:.*?\]\*\*/g, '')
+                .replace(/\[POSTING WINDOW:.*?\]/g, '')
+                .replace(/\*\*([^*]+)\*\*/g, '$1')
+                .replace(/\*([^*]+)\*/g, '$1')
+                .replace(/^#+\s+/gm, '')
+                .replace(/^[-*]\s+/gm, '')
+                .replace(/```[\s\S]*?```/g, '')
+                .replace(/\n{3,}/g, '\n\n')
+                .trim();
+        }
+
+        function fallbackCSVDownload(xRows, fbRows, postDate) {
+            // Fallback if SheetJS fails to load — generates CSV in V2-like format
+            var allRows = xRows.concat(fbRows);
+            allRows.sort(function(a, b) { return a.time.localeCompare(b.time); });
+            if (allRows.length === 0) {
+                alert('No approved posts to export.');
+                closeSchedulePanel();
+                return;
+            }
+            // Smart time redistribution (same as XLSX path)
+            allRows = redistributeTimes(allRows);
+            var csv = '## ' + BRAND_NAME + ' -- PostPlanner Bulk Upload,' + escapeCSVField('BULK UPLOAD VERSION 3.1 – Please DO NOT EDIT this cell.') + ',,,,,,,\n';
+            csv += '## POSTING TIME,CAPTION,LINK,MEDIA,TITLE,FIRST COMMENT,FIRST COMMENT DELAY,TOBI BACKGROUND,REEL OR STORY\n';
+            allRows.forEach(function(row) {
+                csv += escapeCSVField(formatTimeForPostPlanner(row.time, postDate)) + ',' +
+                       escapeCSVField(cleanMarkdownForPost(row.content)) + ',' +
+                       ',,,,,,\n';
+            });
+            downloadFile(csv, 'postplanner-upload-' + postDate + '.csv', 'text/csv');
+            closeSchedulePanel();
+        }
+
+        function downloadTOBIExport() {
+            // Generate TOBI XLSX directly (no schedule panel needed — uses same times)
+            generateAndDownloadTOBI();
+        }
+
+        function stripHashtags(text) {
+            // Remove lines that are entirely hashtags, and trailing blank lines
+            var lines = text.split('\n');
+            var cleaned = [];
+            for (var i = 0; i < lines.length; i++) {
+                var stripped = lines[i].trim();
+                if (stripped && stripped.split(/\s+/).every(function(w) { return w.charAt(0) === '#'; })) {
+                    continue;
+                }
+                cleaned.push(lines[i]);
+            }
+            while (cleaned.length > 0 && !cleaned[cleaned.length - 1].trim()) {
+                cleaned.pop();
+            }
+            return cleaned.join('\n');
+        }
+
+        function generateAndDownloadTOBI() {
+            var postDate = document.getElementById('schedule-date') ?
+                document.getElementById('schedule-date').value || DATE : DATE;
+
+            // Collect approved X/Twitter text posts only
+            var xRows = [];
+            allStories.forEach(function(story) {
+                var data = reviewData[story.id];
+                if (!data || data.status !== 'approved') return;
+                if (story.type !== 'x_post') return;
+
+                var finalContent = data.editedContent || story.content;
+                if (story.tweet_label) {
+                    xRows.push({
+                        content: finalContent,
+                        posting_window: story.posting_window || '',
+                        story: story.title
+                    });
+                }
+            });
+
+            if (xRows.length === 0) {
+                alert('No approved X/Twitter posts for TOBI export.');
+                return;
+            }
+
+            // Assign times — use same logic as regular export (posting_window → content tag → round-robin)
+            var tobiSlots = defaultXSlots.slice();
+            if (tobiSlots.length === 0) tobiSlots = ['12:00'];
+            var tobiTimeFallbacks = [];
+            xRows = xRows.map(function(row, i) {
+                row.date = postDate;
+                // 1. Try posting_window property (e.g., "7:00 AM CT")
+                var parsed = parsePostingTime(row.posting_window);
+                if (parsed) {
+                    row.time = parsed;
+                    return row;
+                }
+                // 2. Try [POSTING WINDOW: ...] tag in content
+                var windowMatch = row.content ? row.content.match(/\[POSTING WINDOW:\s*([^\]]+)\]/) : null;
+                if (windowMatch) {
+                    parsed = parsePostingTime(windowMatch[1]);
+                    if (parsed) {
+                        row.time = parsed;
+                        return row;
+                    }
+                }
+                // 3. Fall back to round-robin through time slots (NOT 12:00)
+                row.time = tobiSlots[i % tobiSlots.length];
+                tobiTimeFallbacks.push('Post ' + (i + 1) + ': no parsed time, using ' + row.time);
+                return row;
+            });
+            // Warn if any posts had to use fallback times
+            if (tobiTimeFallbacks.length > 0) {
+                console.warn('TOBI TIME WARNING: ' + tobiTimeFallbacks.length + ' post(s) had no parsed posting time:\n' + tobiTimeFallbacks.join('\n'));
+            }
+
+            // Sort by time
+            xRows.sort(function(a, b) { return a.time.localeCompare(b.time); });
+
+            // Smart time redistribution
+            xRows = redistributeTimes(xRows);
+
+            // TOBI processing: preserve hashtags + emojis as much as possible
+            var TOBI_LIMIT = 130;
+
+            function extractHashtags(text) {
+                var matches = text.match(/#\w+/g);
+                return matches || [];
+            }
+
+            function extractTrailingEmoji(text) {
+                var m = text.match(/\s*([\u{1F300}-\u{1FAFF}\u2600-\u27BF\u2B50\u26A0-\u26FF]+)\s*$/u);
+                if (m) {
+                    return { emoji: m[1], text: text.substring(0, m.index).trimEnd() };
+                }
+                return { emoji: null, text: text };
+            }
+
+            function truncateAtSentence(text, limit) {
+                var sentences = text.split(/(?<=[.!?])\s+/);
+                // Merge standalone emoji fragments into preceding sentence
+                var merged = [];
+                for (var s = 0; s < sentences.length; s++) {
+                    var trimmed = sentences[s].trim();
+                    if (!trimmed) continue;
+                    if (merged.length > 0 && !/[A-Za-z0-9]/.test(trimmed)) {
+                        merged[merged.length - 1] = merged[merged.length - 1] + ' ' + trimmed;
+                    } else {
+                        merged.push(trimmed);
+                    }
+                }
+                var truncated = '';
+                for (var s = 0; s < merged.length; s++) {
+                    var candidate = truncated ? truncated + ' ' + merged[s] : merged[s];
+                    if (candidate.length <= limit) {
+                        truncated = candidate;
+                    } else {
+                        break;
+                    }
+                }
+                // Clean up trailing abbreviation fragments (Dr., Mr., vs.)
+                if (truncated) {
+                    var parts = truncated.split(' ');
+                    var last = parts[parts.length - 1];
+                    if (parts.length > 1 && last.length <= 4 && /^[A-Za-z]+\.$/.test(last)) {
+                        parts.pop();
+                        truncated = parts.join(' ');
+                    }
+                }
+                return truncated || text.substring(0, limit - 3) + '...';
+            }
+
+            function fitHashtagsWithinLimit(text, hashtags, limit) {
+                if (!hashtags.length) return text;
+                // Try all hashtags, then progressively fewer
+                for (var n = hashtags.length; n > 0; n--) {
+                    var tagBlock = '\n\n' + hashtags.slice(0, n).join(' ');
+                    if ((text + tagBlock).length <= limit) {
+                        return text + tagBlock;
+                    }
+                }
+                return text;
+            }
+
+            if (typeof XLSX === 'undefined') {
+                alert('SheetJS library not loaded. Cannot generate TOBI XLSX.');
+                return;
+            }
+
+            var wb = XLSX.utils.book_new();
+            var data = [
+                ['## ' + BRAND_NAME + ' -- PostPlanner TOBI Bulk Upload', 'BULK UPLOAD VERSION 3.1 – Please DO NOT EDIT this cell.', '', '', '', '', '', '', ''],
+                ['## POSTING TIME', 'CAPTION', 'LINK', 'MEDIA', 'TITLE', 'FIRST COMMENT', 'FIRST COMMENT DELAY', 'TOBI BACKGROUND', 'REEL OR STORY']
+            ];
+
+            var keptHashtags = 0;
+            var strippedHashtags = 0;
+
+            xRows.forEach(function(row, i) {
+                var caption = cleanMarkdownForPost(row.content);
+
+                // If full caption fits under limit, use as-is — ALL hashtags + emojis preserved
+                if (caption.length <= TOBI_LIMIT) {
+                    if (extractHashtags(caption).length > 0) keptHashtags++;
+                    data.push([
+                        formatTimeForPostPlanner(row.time, postDate),
+                        caption, '', '', '', '', '', 'true-black', ''
+                    ]);
+                    return;
+                }
+
+                // Over limit — decompose and rebuild intelligently
+                var hashtags = extractHashtags(caption);
+                var coreText = stripHashtags(caption).trimEnd();
+                var emojiResult = extractTrailingEmoji(coreText);
+                var trailing_emoji = emojiResult.emoji;
+                var coreNoEmoji = emojiResult.text.trimEnd();
+
+                // Step 1: Get core text under limit
+                var result;
+                if (coreNoEmoji.length <= TOBI_LIMIT) {
+                    result = coreNoEmoji;
+                } else {
+                    result = truncateAtSentence(coreNoEmoji, TOBI_LIMIT);
+                }
+
+                // Step 2: Try to add back trailing emoji
+                if (trailing_emoji) {
+                    var withEmoji = result + ' ' + trailing_emoji;
+                    if (withEmoji.length <= TOBI_LIMIT) {
+                        result = withEmoji;
+                    }
+                }
+
+                // Step 3: Try to add back as many hashtags as possible
+                if (hashtags.length > 0) {
+                    var before = result;
+                    result = fitHashtagsWithinLimit(result, hashtags, TOBI_LIMIT);
+                    if (result !== before) keptHashtags++;
+                    else strippedHashtags++;
+                }
+
+                data.push([
+                    formatTimeForPostPlanner(row.time, postDate),
+                    result, '', '', '', '', '', 'true-black', ''
+                ]);
+            });
+
+            var sheet = XLSX.utils.aoa_to_sheet(data);
+            sheet['!cols'] = [
+                {wch: 20}, {wch: 80}, {wch: 10}, {wch: 10}, {wch: 10}, {wch: 20}, {wch: 18}, {wch: 18}, {wch: 14}
+            ];
+            XLSX.utils.book_append_sheet(wb, sheet, 'Sheet1');
+
+            XLSX.writeFile(wb, 'postplanner-tobi-upload-' + postDate + '.xlsx');
+
+            alert('Downloaded TOBI export with ' + xRows.length + ' posts.\n\n' +
+                  keptHashtags + ' posts kept hashtags, ' + strippedHashtags + ' had hashtags removed for length.\n\n' +
+                  'Background: true-black (Column H).\nUpload to PostPlanner for Facebook TOBI posts.');
+        }
+
+        function parseXPostContent(content, storyTitle) {
+            var posts = [];
+            var lines = content.split('\n');
+
+            var inTextPost = false;
+            var inThread = false;
+            var currentTweetNum = 0;
+            var currentText = [];
+
+            for (var i = 0; i < lines.length; i++) {
+                var line = lines[i];
+                var trimmed = line.trim();
+
+                if (trimmed.match(/^###\s+Text Post/i)) {
+                    flushPost();
+                    inTextPost = true;
+                    inThread = false;
+                    currentText = [];
+                    continue;
+                }
+                if (trimmed.match(/^###\s+Thread Concept/i)) {
+                    flushPost();
+                    inTextPost = false;
+                    inThread = true;
+                    currentText = [];
+                    currentTweetNum = 0;
+                    continue;
+                }
+                if (trimmed.match(/^###\s+Image Post/i)) {
+                    flushPost();
+                    inTextPost = false;
+                    inThread = false;
+                    continue;
+                }
+                if (trimmed.match(/^###\s/)) {
+                    flushPost();
+                    inTextPost = false;
+                    inThread = false;
+                    continue;
+                }
+
+                if (inThread && trimmed.match(/^\*\*Tweet\s+\d+/i)) {
+                    flushPost();
+                    currentTweetNum++;
+                    currentText = [];
+                    continue;
+                }
+
+                if (inTextPost || (inThread && currentTweetNum > 0)) {
+                    if (trimmed !== '') {
+                        currentText.push(line);
+                    }
+                }
+            }
+            flushPost();
+
+            function flushPost() {
+                if (currentText.length === 0) return;
+                var text = currentText.join('\n').trim();
+                if (!text) return;
+
+                if (inTextPost) {
+                    posts.push({ text: text, type: 'text' });
+                } else if (inThread && currentTweetNum > 0) {
+                    posts.push({
+                        text: text,
+                        type: currentTweetNum === 1 ? 'thread_start' : 'thread_reply'
+                    });
+                }
+                currentText = [];
+            }
+
+            return posts;
+        }
+
+        function parseFacebookContent(content, storyTitle) {
+            var lines = content.split('\n');
+            var inLongForm = false;
+            var inImagePost = false;
+            var longFormLines = [];
+            var imageCaption = '';
+
+            for (var i = 0; i < lines.length; i++) {
+                var trimmed = lines[i].trim();
+
+                if (trimmed.match(/^###\s+Long-Form Post/i)) {
+                    inLongForm = true;
+                    inImagePost = false;
+                    longFormLines = [];
+                    continue;
+                }
+                if (trimmed.match(/^###\s+Image Post Caption/i) || trimmed.match(/^###\s+Image Post/i)) {
+                    inLongForm = false;
+                    inImagePost = true;
+                    continue;
+                }
+                if (trimmed.match(/^###\s/) || trimmed.match(/^---/)) {
+                    inLongForm = false;
+                    inImagePost = false;
+                    continue;
+                }
+
+                if (inLongForm) {
+                    longFormLines.push(lines[i]);
+                }
+                if (inImagePost && trimmed !== '') {
+                    imageCaption = trimmed;
+                    inImagePost = false;
+                }
+            }
+
+            var longForm = longFormLines.join('\n').trim();
+            if (!longForm) return null;
+
+            return {
+                content: longForm,
+                image_caption: imageCaption,
+                story: storyTitle
+            };
+        }
+
+        function downloadFile(content, filename, mimeType) {
+            var blob = new Blob([content], { type: mimeType });
+            var url = URL.createObjectURL(blob);
+            var link = document.createElement('a');
+            link.href = url;
+            link.download = filename;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+        }
+
+        var currentStatusFilter = 'all';
+        var currentTypeFilter = 'all';
+
+        function filterByStatus(status) {
+            currentStatusFilter = status;
+            applyFilters();
+            document.querySelectorAll('.filter-btn').forEach(function(btn) {
+                btn.classList.remove('active');
+                if (btn.textContent.trim().toLowerCase().replace(/\s+/g, '') === status.replace('-', '').toLowerCase() ||
+                    (status === 'all' && btn.textContent.trim() === 'All') ||
+                    (status === 'needs-edit' && btn.textContent.trim() === 'Needs Edit')) {
+                    btn.classList.add('active');
+                }
+            });
+            document.querySelectorAll('.sidebar .nav-item').forEach(function(item) { item.classList.remove('active'); });
+        }
+
+        function filterByType(type) {
+            currentTypeFilter = type;
+            currentStatusFilter = 'all';
+            applyFilters();
+            document.querySelectorAll('.sidebar .nav-item').forEach(function(item) { item.classList.remove('active'); });
+            document.querySelectorAll('.filter-btn').forEach(function(btn) {
+                btn.classList.remove('active');
+                if (btn.textContent.trim() === 'All') btn.classList.add('active');
+            });
+        }
+
+        function applyFilters() {
+            var cards = document.querySelectorAll('.card');
+            var visibleCount = 0;
+            cards.forEach(function(card) {
+                var cardStatus = card.getAttribute('data-status');
+                var cardType = card.getAttribute('data-type');
+                var matchesStatus = (currentStatusFilter === 'all') || (cardStatus === currentStatusFilter);
+                var matchesType = (currentTypeFilter === 'all') || (cardType === currentTypeFilter);
+                if (matchesStatus && matchesType) {
+                    card.classList.add('show');
+                    visibleCount++;
+                } else {
+                    card.classList.remove('show');
+                }
+            });
+            document.getElementById('empty-state').style.display = visibleCount === 0 ? 'block' : 'none';
+        }
+
+        function approveAll() {
+            if (!confirm('Approve all ' + allStories.length + ' items?')) return;
+            allStories.forEach(function(story) { setStatus(story.id, 'approved'); });
+        }
+
+        function resetAll() {
+            if (confirm('Reset all reviews? This cannot be undone.')) {
+                localStorage.removeItem(REVIEW_STORAGE_KEY + '-' + DATE);
+                location.reload();
+            }
+        }
+
+        function copyContent(storyId) {
+            var data = reviewData[storyId];
+            var story = allStories.find(function(s) { return s.id === storyId; });
+            var text = (data && data.editedContent) ? data.editedContent : (story ? story.content : '');
+            navigator.clipboard.writeText(text).then(function() {
+                var btn = document.querySelector('[data-id="' + storyId + '"] .btn-copy');
+                if (btn) { var orig = btn.textContent; btn.textContent = 'Copied!'; setTimeout(function() { btn.textContent = orig; }, 1500); }
+            });
+        }
+
+        function exportApprovals() {
+            var items = [];
+            allStories.forEach(function(story) {
+                var data = reviewData[story.id] || {};
+                items.push({
+                    id: story.id,
+                    type: story.type,
+                    title: story.title,
+                    status: data.status || 'unreviewed',
+                    notes: data.notes || '',
+                    content: story.content,
+                    editedContent: data.editedContent || null,
+                    finalContent: data.editedContent || story.content
+                });
+            });
+
+            var exportData = {
+                date: DATE,
+                reviewed_by: '',
+                reviewed_at: new Date().toISOString(),
+                items: items
+            };
+
+            var dataStr = JSON.stringify(exportData, null, 2);
+            var dataBlob = new Blob([dataStr], { type: 'application/json' });
+            var url = URL.createObjectURL(dataBlob);
+            var link = document.createElement('a');
+            link.href = url;
+            link.download = 'approvals-' + DATE + '.json';
+            link.click();
+            URL.revokeObjectURL(url);
+        }
+
+        // Auto-save notes as you type
+        document.addEventListener('input', function(e) {
+            if (e.target.classList.contains('notes-textarea')) {
+                var storyId = e.target.id.replace('textarea-', '');
+                if (reviewData[storyId]) {
+                    reviewData[storyId].notes = e.target.value;
+                    localStorage.setItem(REVIEW_STORAGE_KEY + '-' + DATE, JSON.stringify(reviewData));
+                }
+            }
+        });
+
+        initializeApp();
+
+    </script>
+</body>
+</html>

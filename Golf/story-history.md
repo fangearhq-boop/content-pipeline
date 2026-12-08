@@ -2,6 +2,45 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-12-08
+
+### STORY 1: Scheffler Wins Hero World Challenge — Third Title, Closing 64, 22-Under
+- **Tier:** 1
+- **Category:** Scottie Scheffler / Hero World Challenge / Albany Golf Club / Bahamas
+- **Key facts:** Closed with 8-under 64; 22-under par (266); beat Young by 2; third HWC title; still No. 1 OWGR (652.36 pts); $1M from $5M purse
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Tiger Woods Completes 72 Holes — First Since 2024 Masters
+- **Tier:** 1
+- **Category:** Tiger Woods / Hero World Challenge / Comeback / Albany Golf Club
+- **Key facts:** Finished last (20th/20); even par for 72 holes; never broke par; first 72-hole completion since 2024 Masters; Tiger is event host
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: Cameron Young Rises to World No. 3 After Runner-Up at HWC
+- **Tier:** 2
+- **Category:** Cameron Young / Hero World Challenge / OWGR / PGA Tour
+- **Key facts:** Shot 64-65 on weekend; 20-under (268); 2nd at HWC; now No. 3 OWGR behind Scheffler and McIlroy
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: LIV Golf Future in Jeopardy — BC Partners Withdraws $300M
+- **Tier:** 2
+- **Category:** LIV Golf / Bankruptcy / BC Partners / PIF / 2027 Season
+- **Key facts:** Filed Ch.11 Sept 2026; PIF pulled funding; BC Partners withdrew Nov 4; Rahm/Garcia had court-approved separations; 2027 season in doubt
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Grant Thornton Invitational Preview — Dec 11-13, Naples FL, $2.05M
+- **Tier:** 2
+- **Category:** Grant Thornton Invitational / LPGA / PGA Tour / Tiburón Golf Club / Naples Florida
+- **Key facts:** Dec 11-13; Tiburón Golf Club; $2.05M purse; mixed LPGA/PGA teams; 2025 champs Coughlin+Novak at -28
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
 ## 2026-12-07
 
 ### STORY 1: Hero World Challenge — Scheffler Wins Third Title; 22-Under 266, Beats Young by 2
