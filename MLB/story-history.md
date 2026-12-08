@@ -5,6 +5,58 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 8, 2026
+
+### Story 1: Baker and Bochy Elected to Hall of Fame — Unanimous Vote
+- **Date:** 2026-12-08
+- **Tier:** 1
+- **Classification:** NEW STORY (Contemporary Era Committee announced Dec 6, 2026)
+- **Angle:** Both elected unanimously (16-of-16). Baker becomes first Black manager in HOF. Bochy won 3 WS with SF. Baker 1 with Houston. Induction July 25, 2027 at Cooperstown. BBWAA results Jan 19.
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - BBWAA voting results January 19, 2027
+  - Induction ceremony July 25, 2027
+
+### Story 2: Lockout Day 7 — One Week, Zero Progress
+- **Date:** 2026-12-08
+- **Tier:** 1
+- **Classification:** FOLLOW UP (lockout started Dec 2; one-week milestone is peg)
+- **Angle:** Seven days in, no talks, no meetings scheduled, no plan to meet until 2027. Core dispute: cap vs. no cap. P&C Feb 13 (67 days). OD March 24 (106 days). 2021 ran 99 days. Winter Meetings canceled (first since 1994). Rule 5 postponed.
+- **Content Produced:** Article (article-02, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Any CBA talks resuming
+  - P&C cancellation risk if no deal by mid-February
+
+### Story 3: Frozen FA Class — Arozarena and Lowe in Lockout Limbo
+- **Date:** 2026-12-08
+- **Tier:** 2
+- **Classification:** FOLLOW UP (FA class frozen since Dec 2 lockout)
+- **Angle:** Arozarena (26 HR, 79 RBI, 113 runs AL-leading, 5.7 WAR, 6-consecutive 20-20, declined $15.65M QO) and Lowe (35 HR, 4.9 WAR, Pittsburgh, declined QO) frozen alongside Happ, Springer, Flaherty, Mize, Ray, Suarez. Only minor-league deals allowed until new CBA.
+- **Content Produced:** Article (article-03, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - First FA signings when lockout ends
+  - Market reset — how the freeze affects contract values
+
+### Story 4: Skubal's $450M Mets Deal — Richest Pitcher Contract Ever
+- **Date:** 2026-12-08
+- **Tier:** 2
+- **Classification:** FOLLOW UP (deal signed pre-lockout; analysis angle of what it means)
+- **Angle:** 9 years/$450M ($50M AAV), richest pitcher contract in history. Previous record: Yamamoto $325M/12yr. $40M signing bonus, no-trade, no opt-outs. $30M deferred (2038–2046). Pre-lockout spending topped $3B. 71 FAs signed before lockout. Skubal's deal is the last major number.
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Pitching market comps once lockout ends (Flaherty, Mize, Ray)
+  - Mets rotation reveal for 2027
+
+### Story 5: MLBPA Stipend — Players Bracing for Long Fight
+- **Date:** 2026-12-08
+- **Tier:** 2
+- **Classification:** FOLLOW UP (stipend approved before lockout; now activated)
+- **Angle:** $225K per 40-man player ($15K/mo Jan-Mar, $30K/mo Apr-Sep). Union holds $519M ($415M cash). Owners hold $2.25-2.5B reserves. No talks until 2027. Industry expects no movement until mid-February.
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - First CBA talks announced
+  - Any player or team breaking from their side's position
+
 ## December 7, 2026
 
 ### Story 1: MLB Lockout Day 6 — The Day the Winter Meetings Were Supposed to Start
