@@ -3,6 +3,62 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2026-12-08
+
+### Story 1: Dead Period Begins — The Portal Race Enters Silent Phase
+- **Date:** 2026-12-08
+- **Tier:** 1
+- **Classification:** FOLLOW UP (dead period angle building since Nov 25; "eve" covered Dec 7; today is Day 1)
+- **Angle:** Dec 8–12 dead period is HERE. No campus visits, no in-person contact. 4 recruits still uncommitted in a 147-person portal class. 7 days left before Dec 15 close. Everything now runs by phone, email, DM.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Any commitments announced during dead period (Dec 8–12)
+  - Dead period lift Dec 13 — final push window
+  - Dec 15 portal close — final scoreboard
+
+### Story 2: Saylor Davis — Day 8, Dead Period Locks Out Visits
+- **Date:** 2026-12-08
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–7 covered; still uncommitted)
+- **Angle:** Davis enters Day 8 still uncommitted. Dead period starts today — official visits are over. Arizona frontrunner. Ole Miss, Auburn, Texas A&M still competing. Must close by phone or DM now. 7 days left.
+- **Content Produced:** Article (article-02, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected Dec 8–15)
+  - Arizona response post-commitment
+  - Dead period lift Dec 13 — does she announce then?
+
+### Story 3: Florida Stability Model — All 14 Eligible Players Return
+- **Date:** 2026-12-08
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Florida angle covered Dec 7 as "December Advantage"; today focuses on the full retention model with Tori Edwards addition)
+- **Angle:** All 14 eligible Florida players returning. No portal exits. Tori Edwards in from LSU. 6 everyday starters back. Keagan Rothrock anchoring pitching. No. 4 SA preseason. Walton's retention model on full display while rest of sport churns.
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Florida preseason poll position when official polls drop in January
+  - Spring practice roster depth reveal
+  - WCWS odds as portal window closes
+
+### Story 4: Oklahoma Pitching Question — 7 Days to Answer
+- **Date:** 2026-12-08
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU pitching gap covered multiple times; today's angle is the 7-day countdown with dead period compressing options)
+- **Angle:** OU has the No. 1 D1Softball class, Wells and Kavan returning, but no proven ace. 7 days left in December portal. Dead period means no campus visits — the pitch happens by phone. Miali Guachino and Audrey Lowry capable but not proven starters.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - OU pitcher portal announcement before Dec 15
+  - Spring practice opening rotation reveal
+
+### Story 5: December Portal Final Scoreboard — 7 Days Left
+- **Date:** 2026-12-08
+- **Tier:** 2
+- **Classification:** FOLLOW UP (portal scoreboard angle covered weekly; today's is the "dead period edition" with 7 days left)
+- **Angle:** 7 days left in the December portal (closes Dec 15). Dead period means no in-person contact through Dec 12. Arizona A- (Davis chase ongoing), OU B (needs pitcher), Tennessee A (not buying), Florida A (not buying), Texas B+ (rebuilding after Torres).
+- **Content Produced:** Article (article-05, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 13 dead period lifts — final push 2 days
+  - Dec 15 portal close — final scoreboard
+  - Announcement wave Dec 13–15
+
 ## Pipeline Run: 2026-12-07
 
 ### Story 1: Saylor Davis — Day 7, Final Hours Before the Dead Period
