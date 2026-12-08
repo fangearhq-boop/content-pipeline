@@ -1992,3 +1992,42 @@
 - **Key facts:** Lakers at Thunder 7 PM ET; Dončić leads NBA at 36.3 PPG; 7 games total; Kings fired Christie Dec 3
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-12-08
+
+### STORY 1: Warriors 120, Pelicans 119 — Curry 47 Points in Return
+- **Tier:** 1
+- **Category:** Golden State Warriors / New Orleans Pelicans / Stephen Curry / Zion Williamson / Game Recap
+- **Key facts:** Curry 47 pts (14-21 FG, 9 threes), 9-game oblique absence ended, Warriors snapped 6-game road losing streak, Zion 29 pts, Bassey game-winning layup 30.1s left
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Raptors 117, Hornets 111 — Scottie Barnes Career-High 54
+- **Tier:** 1
+- **Category:** Toronto Raptors / Charlotte Hornets / Scottie Barnes / Game Recap
+- **Key facts:** Barnes 54 pts (franchise record tie with VanVleet 2021), 23 FGM franchise record, 7 reb 7 ast, highest NBA scoring game this season, Kawhi Leonard out since October (left knee), Toronto 9-13
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Pacers 138, Heat 110 — Haliburton 33 on Return
+- **Tier:** 1
+- **Category:** Indiana Pacers / Miami Heat / Tyrese Haliburton / Game Recap
+- **Key facts:** Haliburton 33 pts in 21 min (11-15 FG, 6-8 3PT), missed 17 of last 18 games (hamstring), first home game since opener, Siakam 22 Adebayo 20 for Heat, Giannis out (toe), Indiana 9-14 Miami 14-8
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: NBA Cup Semifinals — Celtics vs. Hawks, Spurs vs. Grizzlies
+- **Tier:** 2
+- **Category:** NBA Cup / Boston Celtics / Atlanta Hawks / San Antonio Spurs / Memphis Grizzlies
+- **Key facts:** East SF: Celtics@Hawks 7PM ET State Farm Arena; West SF: Spurs@Grizzlies 9:30PM ET FedExForum; both Prime Video; Final Dec 11 Hinkle Fieldhouse Indianapolis; Spurs 19-5 (best record), Hawks had 87-86 Cup group win over Celtics in November
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 5: Nets 118, Bulls 91 — Danny Wolf 22/10
+- **Tier:** 2
+- **Category:** Brooklyn Nets / Chicago Bulls / Danny Wolf / Game Recap
+- **Key facts:** Wolf 22 pts 10 reb (2nd season starter); Brooklyn dominant win at home
+- **Byline:** Marcus Cole
+- **Status:** NEW
