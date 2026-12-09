@@ -1,18 +1,18 @@
 # F1 Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-08 ✅ (Automated)
+## Current Run: 2026-12-09 ✅ (Automated)
 
-**Last run date:** 2026-12-08
+**Last run date:** 2026-12-09
 **Steps completed:** 1-13 (all content steps), WordPress BLOCKED (proxy policy)
 **Deploy info:** content-dashboards push blocked (proxy policy; not in session scope)
 
 ### Steps Status
 - Steps 1-9: ✅ Research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest
-- Step 10: ✅ verify-facts.py — 5 stories, 19 claims, HIGH: 30; image manifest warnings (expected; imagn sourcing)
-- Step 10b: ✅ compile-content-data.py — 5 stories, 8 tweets, 0 FB posts (known parsing issue), 5 articles
+- Step 10: ✅ verify-facts.py — 5 stories, 16 claims, HIGH: 23; image manifest warnings (expected; imagn sourcing)
+- Step 10b: ✅ compile-content-data.py — 5 stories, 7 tweets, 0 FB posts (known parsing issue), 5 articles
 - Step 11: ✅ Image manifest created (not_started — imagn sourcing requires manual step)
 - Step 12: ✅ Story history updated
-- Step 13: ✅ generate-review-dashboard.py — 23 items
+- Step 13: ✅ generate-review-dashboard.py — 22 items
 - Step 14b: ✅ generate-postplanner-export.py — 0 posts (known parsing issue)
 - Step 14c: ✅ generate-postplanner-export.py --tobi — 0 posts (known parsing issue)
 - Step 14d: ⚠️ publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
@@ -20,25 +20,32 @@
 - Git commit + push: ✅ via git remote with PAT
 
 **Stories covered:**
-1. T1 NEW: Abu Dhabi GP — Verstappen wins season finale (5th win); Piastri 2nd, Antonelli 3rd; Norris penalized (Ryan Calloway)
-2. T1 NEW: Kimi Antonelli 2026 World Champion — youngest ever at 20; Italy's 1st champion in 73 years; 10 wins, 442 pts (Marcus Cole)
-3. T2 NEW: F1 post-season testing — Piastri leads morning 1:25.568; Verstappen absent; 2027 tyre dev underway (Elena Voss)
-4. T2 NEW: Drivers say farewell to unloved 2026 cars — Verstappen "anti-racing," Norris "the worst" (Ryan Calloway)
-5. T2 NEW: 2027 F1 rule changes — 58/42 ICE/electric, 10 sprints, shorter races, more testing (Elena Voss)
+1. T1 FOLLOW UP: Post-season test — Hadjar fastest (1:24.870, 113 laps), Ferrari PU failures (Hamilton 20 laps, Leclerc 11th) (Ryan Calloway)
+2. T1 FOLLOW UP: Verstappen skips test, says farewell to unloved RB22; won Abu Dhabi finale from P4 (Elena Voss)
+3. T2 NEW: Liam Lawson career-best 2026 season at Racing Bulls; retained for 2027 (Marcus Cole)
+4. T2 NEW: McLaren 2027 reset — dropping short wheelbase, switching to Mercedes PU (Ryan Calloway)
+5. T2 NEW: F1 2026 driver ratings — Antonelli top, Stroll's 14-DNF record, Hamilton 6th (Elena Voss)
 
 ---
 
 ## Pipeline Run Log
 
-### 2026-12-08 ✅ (Automated)
+### 2026-12-09 ✅ (Automated)
 - Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
-- Step 10: verify-facts.py — 5 stories, 19 claims, HIGH: 30; image manifest warnings (expected; imagn sourcing)
-- Step 10b: compile-content-data.py — 5 stories, 8 tweets, 0 FB posts (known parsing issue), 5 articles
-- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 10: verify-facts.py — 16 claims, HIGH: 23
+- Step 10b: compile-content-data.py — 5 stories, 7 tweets, 0 FB posts, 5 articles
+- Step 11: Image manifest (imagn sourcing, not_started expected)
 - Step 12: Story history updated
-- Step 13: generate-review-dashboard.py — dashboard generated (23 items)
+- Step 13: generate-review-dashboard.py — 22 items
 - Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
-- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
-- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy)
 - Git commit + push: via git remote with PAT
 
+### 2026-12-08 ✅ (Automated)
+- Steps 1-9: Complete
+- Step 10: verify-facts.py — 5 stories, 19 claims, HIGH: 30
+- Step 10b: compile-content-data.py — 5 stories, 8 tweets, 0 FB posts, 5 articles
+- Step 13: generate-review-dashboard.py — 23 items
+- WP/deploy: BLOCKED (proxy policy)
+- Git commit + push: via git remote with PAT

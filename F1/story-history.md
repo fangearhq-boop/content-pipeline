@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-09
+
+### STORY 1: Post-Season Test — Hadjar Tops, Ferrari Power Unit Nightmare
+- **Tier:** 1
+- **Category:** F1 Testing / Isack Hadjar / Red Bull / Ferrari / Lewis Hamilton / Charles Leclerc
+- **Key facts:** Hadjar fastest 1:24.870 (C5, 113 laps); Norris 2nd (-0.582s); Vesti 3rd; Ferrari PU failures: Hamilton 20 laps (27th), Leclerc 11th
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Verstappen Skips Post-Season Test, Bids Farewell to RB22
+- **Tier:** 1
+- **Category:** Max Verstappen / Red Bull / Abu Dhabi / 2026 Season Finale
+- **Key facts:** Verstappen excused from test at own request; won Abu Dhabi GP from P4 (5th win of season); "not going to miss this car"; 341 pts, 2nd in championship
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+### STORY 3: Liam Lawson — Career-Best 2026 Season at Racing Bulls
+- **Tier:** 2
+- **Category:** Liam Lawson / Racing Bulls / 2026 Season Review
+- **Key facts:** Autosport called it strongest F1 season to date; Racing Bulls toward best-ever team result; Lawson retained for 2027; 9th in standings
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: McLaren 2027 Reset — Longer Wheelbase, Mercedes Power Unit
+- **Tier:** 2
+- **Category:** McLaren / Oscar Piastri / 2027 technical development
+- **Key facts:** Dropping short wheelbase (confirmed by Neil Houldey); acknowledged it hampered Piastri in 2026; switching to Mercedes PU; both changes for 2027
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: F1 2026 Driver Season Ratings
+- **Tier:** 2
+- **Category:** F1 Season Review / Driver Ratings / 2026 season
+- **Key facts:** Antonelli: 10 wins, 442 pts, youngest champion; Stroll: 14 DNFs (joint F1 record); Hamilton 6th (283 pts); Russell 3rd (3 wins); Norris 5th (after Abu Dhabi penalty)
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+---
+
 ## 2026-12-07
 
 ### STORY 1: Abu Dhabi GP Race Result — Verstappen Wins Season Finale; Piastri P2, Antonelli P3
