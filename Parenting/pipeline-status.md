@@ -1,5 +1,35 @@
 # COS Parenting — Pipeline Status
 
+## Current Run: 2026-12-09
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | FMVSS 213a car seat standard (effective Dec 5, side-impact testing) — HIGH (babysensemonitors.com, carseatsite.com, thecarseatpros.com); D11 $775M bond oversight committee — HIGH (gazette.com, govly.com); COS holiday events Dec 10–15 (Flying W, Great Wolf, Dec 12 free fest, USAFA Dec 15) — MEDIUM (showpass.com, flyingw.com, visitcos.com); Colorado first child flu death 2026-27 season — HIGH (9news.com, cbsnews.com/colorado, koaa.com, cdphe.colorado.gov); PIRG Trouble in Toyland 2026 AI toys — HIGH (pirg.org, kron4.com, kyma.com) |
+| Story History Check | COMPLETE | S1 NEW STORY (FMVSS 213a not prev. covered); S2 NEW STORY (D11 bond oversight distinct from prior coverage); S3 NEW STORY (Dec 10–15 events distinct from Dec 8–14); S4 NEW STORY (first pediatric flu death 2026-27 season, new development); S5 NEW STORY (2026 annual Trouble in Toyland report, new edition) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (2 T1, 3 T2); bylines: Sarah Morales [S1,S3,S5], Jamie Rivera [S2,S4] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; full source URLs for all stories per Parenting CLAUDE.md; cdphe.colorado.gov official URL for S4 flu story |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×1, S3×1, S4×2, S5×1); all ≤280 chars; 4 required hashtags each |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; no hashtags; engagement questions; contractions; 0 exclamation marks |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts across 5 stories; clean bottom third; no celebrity likenesses |
+| Articles (5) | COMPLETE | article-01 FMVSS 213a car seats (Sarah Morales T1 ~600w); article-02 D11 bond oversight (Jamie Rivera T2 ~560w); article-03 COS holiday events Dec 10–15 (Sarah Morales T2 ~580w); article-04 Colorado flu child death (Jamie Rivera T1 ~700w); article-05 PIRG Trouble in Toyland 2026 (Sarah Morales T2 ~650w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 73 claims; image manifest warnings (informational only, images not yet produced, pre-existing format mismatch) |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles; posting window warnings (pre-existing capital W vs lowercase w format mismatch) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, gemini base_only, model gemini-2.5-flash-image |
+| Review Dashboard | COMPLETE | review-dashboard.html — 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-12-09.xlsx (7 posts); cosp-postplanner-tobi-2026-12-09.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 9 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (2 Tier 1, 3 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Sarah Morales [S1,S3,S5], Jamie Rivera [S2,S4])
+- **Key stories:** FMVSS 213a car seat standard (effective Dec 5, side-impact testing for new seats, existing seats fine); D11 $775M bond oversight committee forming; COS holiday events Dec 10–15 (Flying W, Great Wolf, free Dec 12 fest, USAFA Dec 15); Colorado first pediatric flu death 2026-27 season (early season, CDPHE ~600 free vaccine locations); PIRG 2026 Trouble in Toyland (AI toys sexual content, Alilo Smart AI Bunny, squishies, button batteries)
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); posting window format mismatch (pre-existing)
+
+---
+
 ## Current Run: 2026-12-08
 
 | Step | Status | Notes |

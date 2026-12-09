@@ -2,6 +2,50 @@
 
 ---
 
+## December 9, 2026
+
+### Story 1: New Federal Car Seat Safety Standard FMVSS 213a Takes Effect
+- **Date:** 2026-12-09
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** FMVSS 213a effective Dec 5, 2026; side-impact testing required for new seats; covers seats rated to 40 lbs / 43.3 in; booster seats not covered; existing seats remain legal; no need to replace current seats; manufacturers must comply on all new production
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 2: D11's $775 Million Bond Passed — Now What?
+- **Date:** 2026-12-09
+- **Tier:** T2
+- **Pillar:** Local News
+- **Key Facts:** $775M bond approved Nov 2026 with 51.68% yes; first D11 bond in ~20 years; $800M in deferred maintenance; $49.8M/year cap on annual tax increase; citizens' oversight committee to be formed; projects to include school repairs, safety upgrades, technology
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 3: Holiday Events for COS Families: December 10–15
+- **Date:** 2026-12-09
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Flying W Ranch Christmas through Dec 23; Great Wolf Lodge Snowland; Dec 12 free community festival; USAFA holiday concert Dec 15; multiple free and low-cost options across COS
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 4: Colorado's Flu Season Is Running Early — First Child Death Confirmed
+- **Date:** 2026-12-09
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** Colorado confirmed first pediatric flu death of 2026-27 season (Oct 2026); early and active season; 2025-26 was record season; CDPHE ~600 free vaccine locations; Medicaid/CHP+ covers flu shots at no cost; CDPHE urges vaccination for all ages 6 months+
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 5: PIRG's 2026 Trouble in Toyland — AI Toys Raise New Safety Concerns
+- **Date:** 2026-12-09
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** PIRG annual Trouble in Toyland report 2026; AI-powered toys flagged (sexual content, Alilo Smart AI Bunny); squishies, water beads, magnets, button batteries flagged; eBay/Amazon response noted; checklist: choking hazards, magnets, button batteries, sharp edges, loud noise
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+---
+
 ## December 8, 2026
 
 ### Story 1: Qpancy Children's Pajamas Recalled — Burn Hazard (CPSC #27-094)
