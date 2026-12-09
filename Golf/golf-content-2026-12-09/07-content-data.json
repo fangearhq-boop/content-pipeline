@@ -1,0 +1,363 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-09",
+  "compiled_at": "2026-12-09T11:31:26.997392+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "8:00 AM",
+      "description": "Story 1 — Scheffler 2026 year-end",
+      "type": "X + FB"
+    },
+    {
+      "time": "10:30 AM",
+      "description": "Story 2 — Tiger's 2027 path",
+      "type": "X + FB"
+    },
+    {
+      "time": "1:00 PM",
+      "description": "Story 3 — Grant Thornton Invitational pairings",
+      "type": "X + FB"
+    },
+    {
+      "time": "3:30 PM",
+      "description": "Story 4 — Korda LPGA Player of the Year",
+      "type": "X + FB"
+    },
+    {
+      "time": "6:00 PM",
+      "description": "Story 5 — Q-School tomorrow",
+      "type": "X + FB"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Scheffler's Historic 2026 — PGA Tour Player of the Year, Dominant Stats",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Scottie Scheffler closed 2026 the same way he spent all of it.\n\nNo. 1 in the world. Winning. Every. Time. It. Mattered.\n\nThe HWC title was the bow on the best individual season in professional golf in a generation.\n\n#PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour"
+          ],
+          "char_count": 224
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The 2026 Scheffler file:\n\n✅ No. 1 OWGR — the entire year\n✅ FedExCup champion\n✅ Hero World Challenge winner\n✅ Below 68.0 scoring average\n✅ PGA Tour Player of the Year\n\nWrite it in the books. 🏆\n\n#PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour"
+          ],
+          "char_count": 201
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-scheffler-2026-season-player-of-year.html",
+        "headline": "Scheffler's 2026 Season: By the Numbers, the Best Year in a Generation",
+        "word_count": 745
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "pgatour.com",
+          "url": "https://www.pgatour.com/stats/scottie-scheffler-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "golfchannel.com",
+          "url": "https://www.golfchannel.com/article/scheffler-player-of-the-year-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Tiger Woods at Hero World Challenge — What Comes Next in 2027?",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "72 holes at the Hero.\n\nNow Tiger Woods faces the next question.\n\nWhat does 2027 look like? The Farmers? The Genesis? Another full-event attempt?\n\nHis body is responding. His team is watching. The golf world is waiting.\n\n#TigerWoods",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TigerWoods"
+          ],
+          "char_count": 231
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Tiger on finishing the Hero: \"My body is responding and that's the most important thing.\"\n\nHe finished last. He never broke par.\n\nBut he played all four rounds in the Bahamas.\n\nThat's the foundation.\n\n#TigerWoods",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TigerWoods"
+          ],
+          "char_count": 212
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-tiger-woods-2027-plans-after-hwc.html",
+        "headline": "Tiger's Hero World Challenge Milestone Raises One Big Question: What's Next for 2027?",
+        "word_count": 792
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/golf/story/tiger-woods-hero-world-challenge-2026-next",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "golfweek.com",
+          "url": "https://www.golfweek.com/tiger-woods-2027-pga-tour-schedule",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Grant Thornton Invitational — Final Pairings Set for Dec. 11 Tee-Off",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Two days until the Grant Thornton Invitational.\n\n📍 Tiburón Golf Club, Naples, Florida\n📅 Thursday – Saturday, Dec. 11-13\n🏆 $4.1M purse | $1M to winners\n\nKorda and Brennan are the team to beat.\n\n#GolfFanrecap #LPGA #PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#GolfFanrecap",
+            "#LPGA",
+            "#PGATour"
+          ],
+          "char_count": 221
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Grant Thornton Invitational defending champions:\n\nLauren Coughlin and Andrew Novak.\n\nThey set the record at 28-under 188 last year.\n\nCan anyone match that? Can Korda and Brennan go lower?\n\nThursday can't come soon enough.\n\n#LPGA #PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#LPGA",
+            "#PGATour"
+          ],
+          "char_count": 237
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-grant-thornton-invitational-preview.html",
+        "headline": "Grant Thornton Invitational Preview: Korda-Brennan Are Favorites as Naples Mixed Event Kicks Off Thursday",
+        "word_count": 748
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "golfchannel.com",
+          "url": "https://www.golfchannel.com/article/grant-thornton-invitational-2026-preview",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "lpga.com",
+          "url": "https://www.lpga.com/tournaments/grant-thornton-invitational-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Nelly Korda Named LPGA Tour Player of the Year for 2026",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "Nelly Korda is the 2026 LPGA Tour Player of the Year.\n\nThe numbers: 4 wins. 2 majors (Chevron + U.S. Women's Open). Scoring average under 69.0.\n\nThe second time she's won this award.\n\nThat Hall of Fame door? It's almost open. 🏌️‍♀️\n\n#LPGA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#LPGA"
+          ],
+          "char_count": 238
+        },
+        {
+          "label": "Post 4-2",
+          "text": "Nelly Korda: 26 of 27 Hall of Fame points.\n\nOne win away from eligibility.\n\nThe 2027 season just became very interesting if you're watching the LPGA.\n\n#LPGA #NellyKorda",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#LPGA",
+            "#NellyKorda"
+          ],
+          "char_count": 168
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-korda-lpga-player-of-year-2026.html",
+        "headline": "Korda Wins LPGA Player of the Year for 2026: Two Majors, Four Wins, and a Hall of Fame in Sight",
+        "word_count": 719
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "lpga.com",
+          "url": "https://www.lpga.com/news/korda-player-of-year-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "golfweek.com",
+          "url": "https://www.golfweek.com/korda-lpga-player-year-award-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "PGA Tour Q-School Begins Tomorrow at TPC Sawgrass",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Tomorrow at TPC Sawgrass.\n\n156 players. 25 PGA Tour cards. Four days of the most pressure-packed golf of the year.\n\nPGA Tour Q-School. Dec. 10-13.\n\nIf you've never watched, start this year. It's unforgettable.\n\n#PGATour #QSchool",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour",
+            "#QSchool"
+          ],
+          "char_count": 228
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-pga-tour-q-school-tpc-sawgrass.html",
+        "headline": "Life on the Line: PGA Tour Q-School Begins Thursday at TPC Sawgrass — 156 Players Chasing 25 Cards",
+        "word_count": 891
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "pgatour.com",
+          "url": "https://www.pgatour.com/article/final-qualifying-tournament-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "golfchannel.com",
+          "url": "https://www.golfchannel.com/article/q-school-2026-preview-sawgrass",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 9,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

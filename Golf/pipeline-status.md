@@ -1,10 +1,31 @@
 # Golf Fanrecap — Pipeline Status
 
-## Last Run: 2026-12-08
+## Last Run: 2026-12-09
 
 **Status:** COMPLETE (with known proxy limitations)
 
 ## Pipeline Run Log
+
+### 2026-12-09 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 27 claims, HIGH: 46; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 9 tweets, 0 FB posts, 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (19 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 FOLLOW UP: Scheffler's 2026 season stats / Player of the Year — no.1 OWGR full year, FedExCup, below 68.0 avg (Ryan Calloway)
+2. T1 FOLLOW UP: Tiger Woods' 2027 path — 72-hole milestone at HWC, Farmers/Genesis possible targets (Jake Torres)
+3. T2 FOLLOW UP: Grant Thornton Invitational pairings — Dec 11-13 Naples FL; Korda/Brennan favorites; Coughlin/Novak defending (Marcus Cole)
+4. T2 NEW: Nelly Korda LPGA Player of the Year 2026 — 4 wins, 2 majors, 26/27 HOF points (Ryan Calloway)
+5. T2 NEW: PGA Tour Q-School begins Dec 10 — TPC Sawgrass; 156 players; 25 cards for 2027 season (Jake Torres)
+
+---
 
 ### 2026-12-08 ✅ (Automated)
 - Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)

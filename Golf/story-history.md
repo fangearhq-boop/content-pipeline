@@ -2,6 +2,45 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-12-09
+
+### STORY 1: Scheffler's Historic 2026 Season — Player of the Year, Stats Breakdown
+- **Tier:** 1
+- **Category:** Scottie Scheffler / PGA Tour Player of the Year / 2026 Season / World No. 1 / FedExCup
+- **Key facts:** No. 1 OWGR entire calendar year (652.36 pts); FedExCup champion; scoring avg below 68.0; HWC win caps dominant campaign; PGA Tour Player of the Year; historical comparison to Tiger 2000, Rory 2014
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Tiger Woods at Hero World Challenge — 2027 Path Forward
+- **Tier:** 1
+- **Category:** Tiger Woods / Recovery / PGA Tour / 2027 Schedule / comeback
+- **Key facts:** Completed 72 holes — first full event since 2024 Masters; finished last (20-man field); never broke par; "My body is responding"; Farmers/Genesis possible 2027 targets; medical team holds schedule decisions
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: Grant Thornton Invitational — Final Pairings, Dec. 11 Tee-Off Preview
+- **Tier:** 2
+- **Category:** Grant Thornton Invitational / LPGA / PGA Tour / Naples Florida / Nelly Korda / Michael Brennan
+- **Key facts:** Dec 11-13 Tiburón Golf Club Naples FL; $4.1M purse $1M to winners; 16 mixed teams; Korda/Brennan favorites; defending champs Coughlin/Novak (28-under record); Golf Channel/ESPN+ Dec 11; NBC final
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Nelly Korda Named LPGA Tour Player of the Year for 2026
+- **Tier:** 2
+- **Category:** Nelly Korda / LPGA Tour / Player of the Year / Chevron Championship / U.S. Women's Open / Hall of Fame
+- **Key facts:** POY for second time (first 2021); 4 LPGA wins; 2 majors (Chevron + U.S. Women's Open); scoring avg under 69.0; CME Globe winner; Rolex ANNIKA Major Award; 26/27 HOF points
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: PGA Tour Q-School Begins Tomorrow at TPC Sawgrass
+- **Tier:** 2
+- **Category:** PGA Tour / Q-School / TPC Sawgrass / Tour Cards / 2027 Season
+- **Key facts:** Dec 10-13 TPC Sawgrass Ponte Vedra Beach FL; 156 players; 25 PGA Tour cards for 2027; Golf Channel coverage starting Dec 10; former Tour players and KFT graduates in field
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+---
+
 ## 2026-12-08
 
 ### STORY 1: Scheffler Wins Hero World Challenge — Third Title, Closing 64, 22-Under
