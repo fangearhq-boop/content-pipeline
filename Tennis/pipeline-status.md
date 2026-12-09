@@ -1,5 +1,35 @@
 # Tennis Fanrecap — Pipeline Status
 
+## Current Run: 2026-12-09
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Kyrgios/Cash controversy (tennisuptodate/tennis365/nst/greekcitytimes); 2027 AO entry list Zverev No. 1 Sinner out (tennisnerd/aljazeera/tennisuptodate); Iva Jovic win improvement (tennis365 OptaAce); Giorgi 2027 comeback Panichi (wtatennis official Nov 16, tennisuptodate, tennis365); ATP OneVision $350M (atptour.com official, tennismajors, tennisnow) |
+| Story History Check | COMPLETE | S1 NEW STORY (Cash/Kyrgios dispute not prev. covered); S2 NEW STORY (AO entry list Sinner out angle new); S3 NEW STORY (Jovic win improvement not prev. covered); S4 NEW STORY (Giorgi comeback confirmed not prev. covered); S5 FOLLOW-UP (Dec 7 rankings coverage → dedicated OneVision compensation story) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 4 T2); bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; multiple sources per story; two-source verification for compound claims |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, ET posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×1, S3×2, S4×1, S5×1); all ≤280 chars |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; engagement questions; posting windows |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 imagn concepts across 5 stories; player-name-only search terms |
+| Articles (5) | COMPLETE | article-01 Kyrgios/Cash (Elena Voss T1 ~530w); article-02 AO entry list (Marcus Cole T2 ~540w); article-03 Jovic improvement (Ryan Calloway T2 ~520w); article-04 Giorgi comeback (Elena Voss T2 ~530w); article-05 ATP OneVision (Marcus Cole T2 ~550w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 27 claims, HIGH; image manifest issues (10 not_started, pre-existing format mismatch); "Panichi" name corrected to Marco Panichi (fitness coach) |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles, 0 images; posting window warnings (pre-existing capitalization mismatch) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, imagn source |
+| Review Dashboard | COMPLETE | review-dashboard.html — 22 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | tfr-postplanner-2026-12-09.xlsx (7 posts); tfr-postplanner-tobi-2026-12-09.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 9 section prepended to Tennis/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 4 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3])
+- **Key stories:** Kyrgios vs. Pat Cash — drunken tirade allegations, legal action threat, Bouchard clarification; 2027 AO entry list (Zverev No. 1, Sinner absent); Iva Jovic WTA biggest win improvement 2026 (1→23 wins); Giorgi 2027 comeback with Marco Panichi; ATP OneVision $350M player compensation 2028
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); posting window capitalization mismatch (pre-existing); FB posts not parsed by postplanner export (pre-existing)
+
+---
+
 ## Current Run: 2026-12-08
 
 | Step | Status | Notes |

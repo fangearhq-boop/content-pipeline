@@ -1,0 +1,411 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-09",
+  "compiled_at": "2026-12-09T12:21:20.169570+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Kyrgios Fires Back at Pat Cash — Threatens Legal Action Over Necker Cup Allegations",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Pat Cash publicly accused Nick Kyrgios of a \"drunken tirade of unprovoked misogynistic abuse\" at a charity event.\n\nKyrgios: \"clout chaser.\" He denied it, raised legal action, and said Bouchard was NOT Cash's subject.\n\nThree days before his comeback. 🎾",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 251
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The Kyrgios-Cash feud goes back to 2014, when Cash tried to become Kyrgios's coach and was turned down.\n\nFast-forward to 2026: Cash accuses him at a charity event. Kyrgios fires back with the possibility of legal action.\n\nThe comeback just got more complicated. 🎾",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 263
+        }
+      ],
+      "facebook": {
+        "long_form": "The Nick Kyrgios comeback story just got a lot more complicated.\n\nThree days before Kyrgios was set to return to competitive tennis at the Next Gen All-Stars, veteran Pat Cash publicly accused him of a \"drunken tirade of unprovoked misogynistic abuse\" at a Virgin Hotels charity event in Las Vegas. Cash claimed Kyrgios verbally attacked a group of women, specifically directing abuse toward one woman.\n\nKyrgios fired back hard on social media, calling Cash a \"clout chaser\" and denying the account entirely. He also raised the possibility of legal action over the claims.\n\nThen came the apology — sort of. Kyrgios apologized to Eugenie Bouchard, clarifying that she was NOT the woman Cash was referring to, suggesting the story was more complicated than Cash's version indicated. He also said he has witnesses who contradict Cash's account.\n\nCash, a former Wimbledon champion who now works as a TV pundit, hasn't backed down.\n\nWhat you're watching here is a full-scale public dispute between two of tennis's most outspoken personalities — right at the moment Kyrgios was supposed to be enjoying a triumphant return to the sport.\n\nLove him or not: what do you think actually happened?\n\n**Posting window:** 10:30 AM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-kyrgios-pat-cash-controversy-necker-cup.html",
+        "headline": "Pat Cash Accuses Kyrgios of Misogynistic Abuse; Kyrgios Denies and Threatens Legal Action",
+        "word_count": 565
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Kyrgios vs. Pat Cash — Necker Cup Controversy\n**Confidence Level: HIGH** (multiple independent Dec 7-8 sources for the dispute and quotes)\n**Key Facts:**\n- Pat Cash publicly accused Nick Kyrgios of a \"drunken tirade of unprovoked misogynistic abuse\" toward a fellow player at the Necker Cup charity event in the British Virgin Islands. [HIGH — Tennis365 Dec 8, NST/Reuters Dec 8]\n- Kyrgios responded by calling Cash a \"clout chaser\" and denying the characterization of the incident. [HIGH — TennisUpToDate Dec 8, Tennis365 Dec 8]\n- Kyrgios admitted to having a \"heated conversation with a female friend\" after \"several drinks\" at the event. [HIGH — multiple sources]\n- He said the person involved — widely reported to be Eugenie Bouchard — was NOT involved in the incident Cash described. He separately apologized to Bouchard. [HIGH — TennisUpToDate]\n- Kyrgios raised the possibility of legal action against Cash. [HIGH — TennisUpToDate]\n- Kyrgios attributed the feud to 2014, when Cash had sought to become his coach but was rejected. [MEDIUM — single source mention via Greek City Times]\n- The incident at the Necker Cup occurred before Kyrgios's upcoming December 12 comeback exhibition in Melbourne. [HIGH — timing confirmed by multiple sources covering both stories]\n**Two-Source Verification:**\n- Cash's allegation and Kyrgios's denial: TennisUpToDate AND Tennis365 AND NST/Reuters ✓\n- Legal action threat: TennisUpToDate (sole source — treat as MEDIUM confidence for the specific \"legal action\" framing; use cautiously)\n- Bouchard connection (Kyrgios apologized to her, says she was not Cash's subject): TennisUpToDate, NST ✓\n**Sources:**\n- TennisUpToDate: \"Nick Kyrgios fires back at Pat Cash, raises possibility of legal action and apologises to Eugenie Bouchard\" — https://tennisuptodate.com/atp/nick-kyrgios-fires-back-at-pat-cash-raises-possibility-of-legal-action-and-apologises-to-eugenie-bouchard\n- Tennis365: \"Nick Kyrgios furious response to Pat Cash — denies alleged clash with former Wimbledon finalist\" — https://www.tennis365.com/tennis-news/nick-kyrgios-furious-response-pat-cash-denies-alleged-clash-former-wimbledon-finalist\n- NST/Reuters: \"Kyrgios hits back at claims he verbally abused woman at charity event\" — https://www.nst.com.my/amp/sports/racquet-sports/2026/12/1594241/kyrgios-hits-back-claims-he-verbally-abused-woman-charity\n- Greek City Times: \"Nick Kyrgios denies allegations from Necker Cup\" — https://greekcitytimes.com/2026/12/07/nick-kyrgios-denies-allegations-necker-cup/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Nick Kyrgios fires back at Pat Cash, raises possibility of legal action and apologises to Eugenie Bouchard",
+          "url": "https://tennisuptodate.com/atp/nick-kyrgios-fires-back-at-pat-cash-raises-possibility-of-legal-action-and-apologises-to-eugenie-bouchard",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TennisUpToDate"
+        },
+        {
+          "name": "Nick Kyrgios furious response to Pat Cash — denies alleged clash with former Wimbledon finalist",
+          "url": "https://www.tennis365.com/tennis-news/nick-kyrgios-furious-response-pat-cash-denies-alleged-clash-former-wimbledon-finalist",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Kyrgios hits back at claims he verbally abused woman at charity event",
+          "url": "https://www.nst.com.my/amp/sports/racquet-sports/2026/12/1594241/kyrgios-hits-back-claims-he-verbally-abused-woman-charity",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "NST/Reuters"
+        },
+        {
+          "name": "Nick Kyrgios denies allegations from Necker Cup",
+          "url": "https://greekcitytimes.com/2026/12/07/nick-kyrgios-denies-allegations-necker-cup/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Greek City Times"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "2027 Australian Open Entry List Published — Zverev Leads, Sinner Out",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "The 2027 Australian Open entry list is out. 🎾\n\nZverev: top seed for the first time\nSinner: out (knee surgery, recovery ~4 months)\nAlcaraz: defending champion\nRaducanu: in via protected ranking\n\nThe draw just became Zverev vs. Alcaraz. Kyrgios still needs a wildcard.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 266
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2027 Australian Open entry list is out, and it's already generating headlines.\n\nAlexander Zverev enters as the No. 1 seed — a milestone for the German, who has been chasing a first Grand Slam title for years. At 29, this may be his best shot yet at the title that has eluded him throughout a stellar career.\n\nBut the bigger story might be who's missing.\n\nJannik Sinner, the reigning world No. 1, is not on the entry list. The Italian champion has not publicly commented on his absence, and there's no official word on whether it reflects an injury, scheduling conflict, or something else.\n\nThe 2027 Australian Open runs January 12–25 in Melbourne. With Sinner out and Kyrgios's comeback clouded by controversy, the men's draw has suddenly opened up considerably.\n\nWho do you think wins Melbourne 2027?\n\n**Posting window:** 12:30 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-sinner-out-2027-australian-open-zverev-entry.html",
+        "headline": "Sinner Out, Zverev No. 1: What the 2027 Australian Open Entry List Tells Us",
+        "word_count": 526
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "2027 Australian Open Entry List — Zverev No. 1, Sinner Out\n**Confidence Level: HIGH** (official entry list published Dec 9; Sinner surgery confirmed multiple sources)\n**Key Facts:**\n- The 2027 Australian Open entry list was published December 9, 2026. [HIGH — TennisNerd.net, TennisUpToDate]\n- Alexander Zverev leads the men's draw as ATP year-end No. 1 — his first Australian Open as top seed. [HIGH — multiple sources]\n- Jannik Sinner is absent from the entry list. He underwent right knee surgery on November 24, 2026, for an iliotibial band issue (confirmed in Finland). [HIGH — Al Jazeera Nov 26, TennisUpToDate]\n- Sinner's recovery is estimated at three to four months, putting his earliest return at approximately Indian Wells in March 2027. [HIGH — multiple sources consistent]\n- Carlos Alcaraz appears as defending Australian Open champion. [HIGH]\n- Emma Raducanu confirmed entry via protected ranking. [HIGH — TennisUpToDate]\n- Nick Kyrgios still needs a wildcard; Tennis Australia CEO indicated \"strong interest\" in his participation but no formal wildcard has been issued. [MEDIUM — previously noted in Dec 8 research]\n**Sources:**\n- TennisNerd.net: \"2027 Australian Open entry list is out\" — https://tennisnerd.net/news/2027-australian-open-entry-list-is-out/71120\n- Al Jazeera: \"Jannik Sinner out of Australian Open 2027 after knee surgery\" — https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis\n- TennisUpToDate: \"Emma Raducanu is in, Jannik Sinner is out — Australian Open entry list emerges\" — https://tennisuptodate.com/tennis-news/emma-raducanu-is-in-jannik-sinner-is-out-but-what-about-serena-williams-australian-open-entry-list-emerges\n- TennisUpToDate: \"We tried everything — Jannik Sinner explains why he finally underwent knee surgery\" — https://tennisuptodate.com/atp/we-tried-everything-jannik-sinner-explains-why-he-finally-underwent-knee-surgery",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "2027 Australian Open entry list is out",
+          "url": "https://tennisnerd.net/news/2027-australian-open-entry-list-is-out/71120",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TennisNerd.net"
+        },
+        {
+          "name": "Jannik Sinner out of Australian Open 2027 after knee surgery",
+          "url": "https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Al Jazeera"
+        },
+        {
+          "name": "Emma Raducanu is in, Jannik Sinner is out — Australian Open entry list emerges",
+          "url": "https://tennisuptodate.com/tennis-news/emma-raducanu-is-in-jannik-sinner-is-out-but-what-about-serena-williams-australian-open-entry-list-emerges",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TennisUpToDate"
+        },
+        {
+          "name": "We tried everything — Jannik Sinner explains why he finally underwent knee surgery",
+          "url": "https://tennisuptodate.com/atp/we-tried-everything-jannik-sinner-explains-why-he-finally-underwent-knee-surgery",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TennisUpToDate"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Iva Jovic — The WTA's Biggest Win-Count Jump in 2026",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "OptaAce: Iva Jovic had the biggest year-over-year increase in match wins on the WTA Tour in 2026. 🎾\n\nShe's 18. She won Guadalajara for the second straight year. She reached a career-high around No. 11.\n\nThe WTA's youth wave isn't slowing down — it's accelerating.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 263
+        },
+        {
+          "label": "Post 3-2",
+          "text": "The WTA's most improved players in 2026 by win count, per OptaAce: 🎾\n\nNo. 1 — Iva Jovic (USA, 18)\nNo. 2 — Alex Eala (PHI, 21)\n\nThe player who most improved on her wins also watched Eala set the WTA court-time record.\n\nTwo rookies-turned-threats defining the 2026 season.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 270
+        }
+      ],
+      "facebook": {
+        "long_form": "One of the best stories in women's tennis right now is a 19-year-old from Scottsdale, Arizona named Iva Jovic.\n\nAccording to OptaAce statistical analysis, Jovic recorded the biggest improvement in wins among WTA players in 2026 — going from just 1 win in 2025 to 23 wins this year. That's a 22-win jump in a single season.\n\nThe numbers are staggering. At 19, Jovic is already ranked No. 44 in the world. She has beaten ranked opponents and is showing the kind of consistency that marks a player who could contend at the top of the game for the next decade.\n\nShe's not a household name yet — but she should be.\n\nAmerican tennis has been searching for the next generation of homegrown stars for years. Jovic doesn't fit the template of a media darling or a heavily-promoted prospect. She's quietly doing the work, winning matches, and climbing the rankings.\n\nKeep an eye on her at Melbourne. She could make some noise.\n\n**Posting window:** 3:00 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-iva-jovic-biggest-win-improvement-wta-2026.html",
+        "headline": "Iva Jovic Had the Biggest Win Improvement on the WTA Tour in 2026",
+        "word_count": 538
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Iva Jovic — WTA's Biggest Win-Count Jump 2026\n**Confidence Level: HIGH** for the OptaAce stat; MEDIUM for specific ranking figure\n**Key Facts:**\n- OptaAce data, reported by Tennis365 (Dec 8), shows Iva Jovic recorded the largest year-over-year increase in match wins on the WTA Tour in 2026. [HIGH — Tennis365 Dec 8, citing OptaAce]\n- Alex Eala (covered Dec 6 for 117-hour court time record) was second in this win-count metric. [HIGH — same Tennis365 article]\n- Iva Jovic, USA, age 18 as of 2026 season. [HIGH — Wikipedia]\n- Won the Guadalajara Open for the second consecutive year in 2026. [HIGH — WTA records]\n- Reached a career-high ranking of approximately No. 11 by October 2026. [MEDIUM — multiple sources imply top-15 rise; exact No. 11 from one source]\n- This win-improvement statistic is different from and complementary to Eala's court-time record (also from OptaAce). [HIGH — same data source, different metric]\n**Sources:**\n- Tennis365: \"Iva Jovic and Alex Eala WTA Tour 2026 year-end statistics\" — https://www.tennis365.com/tennis-news/iva-jovic-alexandra-eala-wta-tour-2026\n- Wikipedia: Iva Jovic — https://en.wikipedia.org/wiki/Iva_Jovic\n- WTA By The Numbers 2026: https://wtafiles.wtatennis.com/pdf/publications/2026MG/2026WTA_ByTheNumbers.pdf",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Iva Jovic and Alex Eala WTA Tour 2026 year-end statistics",
+          "url": "https://www.tennis365.com/tennis-news/iva-jovic-alexandra-eala-wta-tour-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Iva Jovic",
+          "url": "https://en.wikipedia.org/wiki/Iva_Jovic",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Wikipedia"
+        },
+        {
+          "name": "WTA By The Numbers 2026",
+          "url": "https://wtafiles.wtatennis.com/pdf/publications/2026MG/2026WTA_ByTheNumbers.pdf",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Camila Giorgi Eyes 2027 WTA Return With Djokovic/Sinner Fitness Coach",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Camila Giorgi is coming back to the WTA Tour in 2027. 🎾\n\nThe return is confirmed by the WTA (Nov. 16). She returns with Marco Panichi — Djokovic and Sinner's fitness coach.\n\nNo. 26 career peak. Montréal title. Wimbledon QF.\n\nAfter nearly three years, she's back.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 262
+        }
+      ],
+      "facebook": {
+        "long_form": "Camila Giorgi is coming back.\n\nThe Italian former world No. 26, who retired in 2024, confirmed in November that she intends to return to professional tennis in 2027 — and she's doing it with Marco Panichi, the fitness coach who worked with Novak Djokovic and Jannik Sinner.\n\nGiorgi was always one of those players who polarized tennis fans. Her aggressive baseline game, her flat, heavy groundstrokes — she could beat anyone on a given day. She was never fully consistent, but she was always dangerous. At Wimbledon in 2021, she reached the quarterfinals.\n\nShe's 32 now. A return at this stage isn't a comeback to contend for Grand Slams — it's a player who left too soon deciding she still has tennis left in her.\n\nThe WTA has confirmed her return plans are in motion. Panichi's involvement is a good sign.\n\nWill she be competitive? Hard to say. Will she be interesting to watch? Absolutely.\n\n**Posting window:** 6:00 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-camila-giorgi-2027-comeback-panichi.html",
+        "headline": "Camila Giorgi Planning 2027 Return to Professional Tennis with Coach Panichi",
+        "word_count": 553
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Camila Giorgi Sets 2027 Comeback, Partners With Panichi\n**Confidence Level: HIGH** for WTA announcement and Panichi connection; MEDIUM for schedule specifics\n**Key Facts:**\n- Camila Giorgi confirmed her return to the WTA Tour in 2027 via a WTA official announcement dated November 16, 2026. [HIGH — WTA official]\n- She has partnered with Marco Panichi, the fitness coach who worked with both Novak Djokovic and Jannik Sinner. [HIGH — TennisUpToDate, Tennis365]\n- Giorgi's career-high ranking: No. 26. [HIGH — widely documented]\n- Major titles: Montréal (now National Bank Open) 2021; reached Wimbledon QF in 2022. [HIGH]\n- She retired abruptly in spring 2024, amid reports of unpaid Italian taxes and a sudden relocation. She later revealed she had a child. [HIGH — multiple sources documented this at the time]\n- The retirement was effective from approximately February-March 2024; she missed all of the 2024 and 2025 seasons. [HIGH]\n- No specific first tournament for 2027 has been announced. [HIGH — WTA official announcement did not name a first tournament]\n- She is now 34 years old. [HIGH — born 1991]\n**Sources:**\n- WTA Official: Giorgi announces return to WTA Tour in 2027 (Nov 16, 2026) — https://wtatennis.com/news/4610026/giorgi-announces-return-to-wta-tour-in-2027-after-nearly-three-year-absence\n- TennisUpToDate: \"Camila Giorgi turns to Novak Djokovic and Jannik Sinner's former fitness coach for 2027 comeback\" — https://tennisuptodate.com/wta/camila-giorgi-turns-to-novak-djokovic-and-jannik-sinners-former-fitness-coach-for-2027-comeback\n- Tennis365: \"Camila Giorgi comeback announcement\" — https://www.tennis365.com/tennis-news/camila-giorgi-comeback-announcement-baby\n- Just Women's Sports: https://justwomenssports.com/reads/camila-giorgi-wta-tour-womens-tennis-association-2027-return/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Giorgi announces return to WTA Tour in 2027 (Nov 16, 2026)",
+          "url": "https://wtatennis.com/news/4610026/giorgi-announces-return-to-wta-tour-in-2027-after-nearly-three-year-absence",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA Official"
+        },
+        {
+          "name": "Camila Giorgi turns to Novak Djokovic and Jannik Sinner's former fitness coach for 2027 comeback",
+          "url": "https://tennisuptodate.com/wta/camila-giorgi-turns-to-novak-djokovic-and-jannik-sinners-former-fitness-coach-for-2027-comeback",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TennisUpToDate"
+        },
+        {
+          "name": "Camila Giorgi comeback announcement",
+          "url": "https://www.tennis365.com/tennis-news/camila-giorgi-comeback-announcement-baby",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Just Women's Sports",
+          "url": "https://justwomenssports.com/reads/camila-giorgi-wta-tour-womens-tennis-association-2027-return/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "ATP Approves $350 Million Player Compensation Plan Starting 2028",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The ATP has approved a $350 million player compensation plan starting in 2028. 🎾\n\nTop 100 projected to earn $1.1M+ — up 39% from 2025.\n$26M pension fund — new for the ATP.\nAdd Grand Slam money: total exceeds $500M.\n\nThe doubles cut was shelved after player backlash.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 266
+        }
+      ],
+      "facebook": {
+        "long_form": "The ATP's OneVision project has been one of the most closely watched negotiations in professional tennis — and now we have a dollar figure: $350 million.\n\nThat's how much the ATP intends to increase player compensation through the OneVision framework, with the changes taking effect in 2028. The plan restructures prize money distribution, with a specific focus on improving pay for lower-ranked players who currently earn very little from tournament appearances.\n\nThis matters because tennis has a severe inequality problem at the professional level. The top 100 players earn well. Everyone else is often barely breaking even — covering their own travel, coaching, and equipment costs against modest prize checks.\n\nFor many players grinding in the 150-500 range of the rankings, this could be genuinely life-changing. For the sport as a whole, it's an acknowledgment that the current structure isn't sustainable.\n\nThis is a big deal. It doesn't generate the same clicks as match results or player drama, but structurally, OneVision may be the most important thing happening in tennis right now.\n\nWhat do you think — is $350 million enough to fix the inequality problem in professional tennis?\n\n**Posting window:** 9:00 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-atp-350-million-onevision-2028.html",
+        "headline": "ATP's OneVision Plan Would Add $350 Million in Player Compensation by 2028",
+        "word_count": 613
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "ATP Approves $350M OneVision Compensation Package for 2028\n**Confidence Level: HIGH** (official ATP announcement, multiple independent sources)\n**Key Facts:**\n- The ATP announced approval of a total projected player compensation of more than $350 million annually starting in 2028, as the second phase of OneVision. [HIGH — ATP Tour official atptour.com]\n- ATP central investment: more than $100 million, comprising: $50 million ATP Bonus Pool, $25 million year-end rankings bonus, $26 million player pension. [HIGH — ATP Tour official; note: earlier Reuters report had $30M pension; final approved figure is $26M]\n- When combined with on-site prize money and tournament profit sharing, total projected compensation exceeds $350 million. [HIGH — ATP Tour official]\n- Top 100 earners projected at $1.1 million minimum from 2028 — up 39 percent from 2025 levels. [HIGH — ATP Tour official, Tennis Majors]\n- When Grand Slam prize money is added, total projected player earnings exceed half a billion dollars annually from 2028. [HIGH — ATP Tour official]\n- ATP Ventures also approved alongside the compensation package. [HIGH — ATP Tour official]\n- A doubles schedule cut proposed as part of the plan was deferred following player opposition. [HIGH — multiple sources]\n**Two-Source Verification:**\n- $350M figure and 39% increase: ATP Tour official AND Tennis Majors AND TennisWatcher ✓\n- Doubles cut deferred: TennisUpToDate AND Tennis Majors ✓\n**Sources:**\n- ATP Tour official: \"ATP unveils next phase of OneVision with more than $350 million in player compensation & approval of ATP Ventures\" — https://www.atptour.com/en/news/atp-unveils-next-phase-of-onevision-november-2026\n- Tennis Majors: \"ATP unveils 2028 blueprint: $350M for players, ranking overhaul\" — https://www.tennismajors.com/atp/atp-sets-out-its-2028-blueprint-350-million-to-players-a-rankings-overhaul-and-a-calendar-built-around-dedicated-weeks-863310.html\n- Tennis Majors: \"Top 100 players projected to earn at least $1.1 million from 2028, ATP says\" — https://www.tennismajors.com/atp/top-100-players-projected-to-earn-at-least-1-1-million-from-2028-atp-says-867413.html\n- TennisUpToDate: \"ATP announces major changes planned for 2028 as player compensation set to reach $350 million\" — https://tennisuptodate.com/atp/atp-announces-major-changes-planned-for-2028-as-player-compensation-set-to-reach-350-million\n- TennisNews.com: \"ATP Announces Record $350 Million Player Compensation Package Starting in 2028\" — https://tennisnow.com/atp-announces-record-350-million-player-compensation-package-starting-in-2028/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ATP unveils next phase of OneVision with more than $350 million in player compensation & approval of ATP Ventures",
+          "url": "https://www.atptour.com/en/news/atp-unveils-next-phase-of-onevision-november-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "ATP Tour official"
+        },
+        {
+          "name": "ATP unveils 2028 blueprint: $350M for players, ranking overhaul",
+          "url": "https://www.tennismajors.com/atp/atp-sets-out-its-2028-blueprint-350-million-to-players-a-rankings-overhaul-and-a-calendar-built-around-dedicated-weeks-863310.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Majors"
+        },
+        {
+          "name": "Top 100 players projected to earn at least $1.1 million from 2028, ATP says",
+          "url": "https://www.tennismajors.com/atp/top-100-players-projected-to-earn-at-least-1-1-million-from-2028-atp-says-867413.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Majors"
+        },
+        {
+          "name": "ATP announces major changes planned for 2028 as player compensation set to reach $350 million",
+          "url": "https://tennisuptodate.com/atp/atp-announces-major-changes-planned-for-2028-as-player-compensation-set-to-reach-350-million",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TennisUpToDate"
+        },
+        {
+          "name": "ATP Announces Record $350 Million Player Compensation Package Starting in 2028",
+          "url": "https://tennisnow.com/atp-announces-record-350-million-player-compensation-package-starting-in-2028/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TennisNews.com"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

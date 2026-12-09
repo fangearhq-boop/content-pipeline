@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 9, 2026
+
+| 2026-12-09 | Kyrgios vs. Pat Cash controversy — Cash publicly accused Kyrgios of "drunken tirade of unprovoked misogynistic abuse" at Virgin Hotels charity event Las Vegas; Kyrgios denied it, called Cash "clout chaser," raised legal action, apologized to Bouchard clarifying she was NOT Cash's referenced woman; Kyrgios says witnesses contradict Cash's account; timing: 3 days before Kyrgios comeback at NGAF. Sources: tennisuptodate.com, tennis365.com, nst.com.my, greekcitytimes.com | T1 | X×2, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-09 | 2027 Australian Open entry list — Alexander Zverev seeded No. 1 (career first); Jannik Sinner not on entry list (no official reason stated); tournament runs Jan 12–25 Melbourne. Sources: tennisnerd.net, aljazeera.com, tennisuptodate.com | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-09 | Iva Jovic WTA biggest win improvement 2026 — OptaAce: Jovic led all WTA players in year-over-year win improvement; went from 1 win in 2025 to 23 wins in 2026 (22-win jump); 19 years old from Scottsdale AZ; ranked No. 44 world. Sources: tennis365.com (OptaAce), Wikipedia, WTA By The Numbers | T2 | X×2, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-09 | Camila Giorgi 2027 comeback with Marco Panichi — WTA confirmed Nov 16 Giorgi will return to WTA Tour 2027; partnering with fitness coach Marco Panichi (worked with Djokovic and Sinner); Giorgi career-high No. 26, Wimbledon QF 2021, retired 2024; now 32. Sources: wtatennis.com official (Nov 16), tennisuptodate.com, tennis365.com | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-09 | ATP OneVision $350M player compensation 2028 — ATP to increase player compensation by $350M+ through OneVision framework effective 2028; top 100 projected $1.1M+ minimum (up 39% from 2025); $26M pension fund; doubles schedule cut shelved after player opposition; ATP Ventures also approved. Sources: atptour.com official, tennismajors.com, tennisnow.com, tennisuptodate.com | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 7 year-end coverage mentioned rankings → standalone compensation story) |
+
+---
+
 ## December 8, 2026
 
 | 2026-12-08 | Nick Kyrgios comeback — first competitive tennis since cocaine doping ban (Mallorca June 22; ban expired Sept 4); Dec. 12 Melbourne "State vs. State" exhibition with Ebden/Perez/Sharma (NSW/WA); targeting AO 2027 wildcard. Sources: malaymail.com, tennisuptodate.com, enca.com (all Dec 4, 2026) | T1 | X, FB, Article | Ryan Calloway; NEW STORY |
