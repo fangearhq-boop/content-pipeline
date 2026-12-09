@@ -5,6 +5,57 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 9, 2026
+
+### Story 1: CBA Talks Tomorrow — First Session Since Lockout Began
+- **Date:** 2026-12-09
+- **Tier:** 1
+- **Classification:** NEW STORY (first formal bargaining session since Dec 2 lockout start)
+- **Angle:** MLB and MLBPA scheduled to meet Thursday Dec 10 in New York (confirmed by Nightengale/González). Day 8 of lockout. Second session planned Dec 17 before holiday break. Core dispute: owners want cap ($258.2M ceiling/$180.2M floor/2028 implementation, 5-year max for switching FAs); MLBPA rejects any cap ($1.5M min rising to $2M by 2030 counter). "Earlier than expected" vs. 2021 (talks didn't resume until mid-January). P&C Feb 13 (65 days); OD March 24 (105 days).
+- **Content Produced:** Article (article-01, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 10 negotiating session outcome
+  - Dec 17 follow-up session
+  - P&C cancellation risk if no deal by mid-February
+
+### Story 2: 2027 BBWAA HOF Ballot — Posey Headlines 14 Newcomers
+- **Date:** 2026-12-09
+- **Tier:** 1
+- **Classification:** NEW STORY (ballot officially released Nov 16, 2026)
+- **Angle:** 27 total candidates (14 new + 13 holdovers). Posey: first-year candidate, 3x WS champion (SF 2010/2012/2014), 2012 NL MVP, .302 avg, 1,500 hits; widely expected first-ballot. A-Rod: 6th year, 40% in 2026 (up from 37.1%), needs 75%. Other newcomers: Jon Lester (200 wins), Cole Hamels. Voting closes Dec 31; results Jan 19, 2027 on MLB Network.
+- **Content Produced:** Article (article-02, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - BBWAA voting results January 19, 2027
+
+### Story 3: Frozen Hot Stove — What the Lockout Is Costing the FA Class
+- **Date:** 2026-12-09
+- **Tier:** 2
+- **Classification:** FOLLOW UP (lockout frozen FA class since Dec 2)
+- **Angle:** Arozarena (26 HR/79 RBI/AL-leading 113 runs/5.7 WAR, 6 consecutive 20-20 seasons, declined $15.65M QO, Blue Jays/Cubs/Yankees, $100M+) and Lowe (35 HR/96 RBI/4.9 fWAR, $54–66M projected) headlining frozen class. Also frozen: Happ, Springer, Flaherty, Mize, Ray, Suarez. Only minor-league deals allowed under lockout rules. Hot Stove dark for 8 days vs. $3B+ pre-lockout spending (71 FAs including Skubal $450M).
+- **Content Produced:** Article (article-03, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Any CBA resolution unlocking FA market
+
+### Story 4: The 2026 MLB Season by the Numbers — Records That Defined It
+- **Date:** 2026-12-09
+- **Tier:** 2
+- **Classification:** NEW STORY (season retrospective, unusual/milestone stats)
+- **Angle:** Crow-Armstrong 45 HR/41 SB (40-40 club, 7th ever, NL MVP at 24). Montgomery 227 Ks (new MLB record, previous 223 Mark Reynolds 2009). 7 players hit 300th career HR (ties single-season record). 16 debut HRs (new record, previous 13 in 2022). Misiorowski 1,115 pitches 100+ mph (MLB record), NL Cy Young, .157 BAA. Brewers WS in 5 over Rays, first title in franchise's 57-year history (103 wins, franchise record). Nuñez 48 SB (Nationals single-season record). Two ERA+ 200+ pitchers in same season (only twice before this century).
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - HOF voting implications for stat leaders
+
+### Story 5: The Five-Year Max Proposal — What MLB's Cap Would Have Done to Skubal
+- **Date:** 2026-12-09
+- **Tier:** 2
+- **Classification:** NEW STORY (CBA explainer using Skubal deal as lens)
+- **Angle:** Skubal signed 9yr/$450M with Mets pre-lockout. Under MLB's cap proposal: switching FAs limited to 5-year max, 15% of cap ($38.7M/yr max at $258.2M cap) = $193.5M total — less than half his actual deal. "Cornerstone" exception for re-signings: 6yr/16% of cap. MLB also proposed eliminating QOs and deferred contracts. MLBPA countered: $1.5M min rising to $2M by 2030, no cap.
+- **Content Produced:** Article (article-05, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - CBA negotiations outcome on max contract length
+
+---
+
 ## December 8, 2026
 
 ### Story 1: Baker and Bochy Elected to Hall of Fame — Unanimous Vote
