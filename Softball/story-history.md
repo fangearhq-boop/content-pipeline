@@ -3,6 +3,61 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2026-12-09
+
+### Story 1: Dead Period Day 2 — The Silent Stretch Settles In
+- **Date:** 2026-12-09
+- **Tier:** 1
+- **Classification:** FOLLOW UP (dead period Day 2 of 5; Dec 8–12)
+- **Angle:** Dead period fully in effect — coaches restricted to phone/text/email/DM. 6 days until portal closes Dec 15. 4 players still uncommitted. Final 72-hour sprint begins Dec 12.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dead period lift Dec 12 — final visit window opens
+  - Any commitments announced during dead period
+  - Dec 15 portal close — final scoreboard
+
+### Story 2: Saylor Davis — Day 9, Six Days to Close
+- **Date:** 2026-12-09
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–8 covered; still uncommitted)
+- **Angle:** Day 9, still uncommitted. Dead period prohibits visits. Arizona frontrunner. Ole Miss, Auburn, TAMU competing. 6 days left. 72-hour final window opens Dec 12.
+- **Content Produced:** Article (article-02, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected Dec 9–15)
+  - Final campus visit Dec 12–15 if she waits for dead period lift
+
+### Story 3: Tennessee 2028 Class — Five Commits Including No. 4 Prospect
+- **Date:** 2026-12-09
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Tennessee adds 5 Class of 2028 commits including five-star outfielder Caelyn Campos (No. 4 nationally, SA). Mardjetko back, 9 starters returning, Weekly through 2030. Building 2028 while portal wars rage.
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Tennessee 2027 preseason ranking (January polls)
+  - Mardjetko preseason All-American watch
+
+### Story 4: Portal Final Week Scoreboard — Six Programs, Six Days
+- **Date:** 2026-12-09
+- **Tier:** 2
+- **Classification:** FOLLOW UP (portal scoreboard tracking; prior grades Dec 8)
+- **Angle:** Tennessee A, Florida A, LSU B+, Texas B+, Arizona B (needs Davis), OU B (needs arm). 6 days left, dead period through Dec 12.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Grade updates if commits happen Dec 9–15
+  - Final scoreboard Dec 15
+
+### Story 5: What's at Stake in the Final Six Days — A Program-by-Program Preview
+- **Date:** 2026-12-09
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Dec 12 dead period lifts → 72-hour sprint Dec 12–15. Arizona needs Davis, OU needs ace, LSU needs pitching depth (replacing Heavener 2.81 ERA 128K). Tennessee/Florida already set.
+- **Content Produced:** Article (article-05, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 12–15 commitment announcements
+  - Final portal close Dec 15 recap
+
+---
+
 ## Pipeline Run: 2026-12-08
 
 ### Story 1: Dead Period Begins — The Portal Race Enters Silent Phase
