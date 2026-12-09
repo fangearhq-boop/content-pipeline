@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-09
+
+### STORY 1: NBA Cup Final Set — Celtics vs. Spurs, Dec 11 at Hinkle Fieldhouse
+- **Tier:** 1
+- **Category:** NBA Cup / Boston Celtics / San Antonio Spurs / Victor Wembanyama / Jayson Tatum
+- **Key facts:** Final set after both semis decided Dec 8; Celtics vs. Spurs; Dec 11 8PM ET on Prime Video at Hinkle Fieldhouse Indianapolis; first Cup final outside Las Vegas; Spurs second consecutive final
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Tatum 33, Celtics 111-97 — Advance to Cup Final
+- **Tier:** 1
+- **Category:** Boston Celtics / Atlanta Hawks / Jayson Tatum / NBA Cup
+- **Key facts:** Tatum 33 pts (season-high 7 threes, 10 reb); Celtics built 22-pt lead; Hawks trimmed to 6 in 3Q but Celtics held; Okongwu 19/14/8 for ATL; Alexander-Walker 20
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Wembanyama 35/14, Spurs 109-91 — Wire-to-Wire Cup Final
+- **Tier:** 1
+- **Category:** San Antonio Spurs / Memphis Grizzlies / Victor Wembanyama / Stephon Castle / NBA Cup
+- **Key facts:** Wembanyama 35 pts 14 reb 3 blk; Castle 20 pts; Spurs never trailed; San Antonio 19-5 record; second straight Cup final
+- **Byline:** Damon Pierce
+- **Status:** FOLLOW UP
+
+### STORY 4: OKC Thunder — Jalen Williams Follow-Up Wrist Procedure
+- **Tier:** 2
+- **Category:** Oklahoma City Thunder / Jalen Williams / Injuries
+- **Key facts:** JW had follow-up wrist procedure after Oct 26 fibula fracture/ankle dislocation; out at least few more weeks; Cason Wallace also out all season (torn labrum, 5-6 month recovery)
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 5: NBA Trade Season Opens December 15
+- **Tier:** 2
+- **Category:** NBA trades / Kristaps Porzingis / Golden State Warriors / trade eligibility
+- **Key facts:** Dec 15 when offseason FAs become trade-eligible; Warriors exploring Porzingis trade (Shams); Dejounte Murray-to-Phoenix trade shows market is active
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
 ## 2026-12-07
 
 ### STORY 1: Lakers 117, Thunder 113 — Dončić 36 Points; L.A. Wins Western Showdown
