@@ -5,6 +5,58 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-09 (OFF DAY — Wednesday. Offseason. MLB LOCKOUT DAY 8 — TALKS RESUMING THURSDAY (Dec. 10) — first formal session since lockout began Dec. 2, second session Dec. 17. 2021-22 lockout went 43 days before first meeting; we're 8 days in. Salary cap still the wall. Minor league Rule 5 Draft ran online today (2 PM ET) — Cubs farm intact (Wiggins No. 6 + McCullough protected pre-lockout). Arozarena still frozen in FA. Corner OF wide open (Suzuki gone, Happ FA, Shaw/Ramirez internal). Cardinals 77-85 rebuild. Brewers quiet. Insights: 10 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override continued) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER + has_stat WINNER.)
+
+### STORY 1: MLB Talks Resuming Thursday — First Meeting Since Lockout
+- **Angle:** BREAKING — MLB and MLBPA will resume negotiations for the FIRST time since the lockout began Dec. 2. Meeting set for Thursday, Dec. 10 at the commissioner's office. Second session Dec. 17. 2021-22 lockout went 43 days before first meeting. Salary cap still the wall. Not a deal — just a table.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 265 chars)
+- **Follow-Up Opportunities:**
+  - Thursday meeting outcome → breaking news (deal progress or breakdown)
+  - Dec. 17 session → Lockout Day 16 follow-up
+
+### STORY 2: Minor League Rule 5 Draft — Cubs Farm Intact
+- **Angle:** INFORMATIVE — MiLB Rule 5 Draft ran online today (Dec. 9, 2 PM ET). MLB major league phase still postponed. Cubs entered PROTECTED — Jaxon Wiggins (No. 6 prospect) + Brody McCullough (3.27 ERA, 62 K in 13 starts) both on the 40-man since Nov. 17. Hoyer's pre-lockout timing was perfect.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 277 chars)
+- **Follow-Up Opportunities:**
+  - MiLB draft results (other teams' picks) → coverage if affects Cubs rivals
+  - MLB major league phase rescheduled post-CBA → new post
+
+### STORY 3: Corner OF Crisis — Suzuki, Happ Gone; No Answer Yet
+- **Angle:** ANALYSIS — Sato (39 HRs) locks one corner. The other is wide open. Suzuki → Padres. Happ → free agency. Shaw + Ramírez are the internal plan — neither proven as MLB corner OF. Top prospects (Hartshorn, Conrad) not ready until 2028. Arozarena is the best answer, frozen by the lockout.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 278 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Arozarena signing
+  - Spring training → Shaw/Ramírez position battle
+
+### STORY 4: Lockout Math — Day 8, the 99-Day Clock
+- **Angle:** BOLD TAKE — Day 8. 2021-22 lockout ran 99 days, canceled 91 games. If this one matches, 2027 OD in jeopardy. Cubs committed $240M+ expecting to play. Talks returning Thursday offers a slim window.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, 266 chars)
+- **Follow-Up Opportunities:**
+  - Every lockout day → continue countdown series
+  - Deal reached → "It's over" breaking post
+
+### STORY 5: NL Central Rival Watch — Cardinals Rebuild, Brewers Quiet
+- **Angle:** ANALYSIS — Cardinals 77-85, full rebuild. Brewers WS champs, quiet offseason (tendered all eligible players). Cubs committed $240M+, frozen. NL Central 2027 = two-team race.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, 270 chars)
+- **Follow-Up Opportunities:**
+  - Brewers add post-lockout → updated rival watch
+  - Cardinals trade more assets → rebuild confirmation
+
+### STORY 6: Nightly Recap Longform — Lockout Day 8 Digest
+- **Angle:** RECAP LONGFORM — Full Day 8 digest: talks resuming Thursday (first glimmer), farm intact (Rule 5 cleared), Cubs' frozen corner OF holes, rotation bridge plan (Assad/Brown/Horton), 2027 Cubs on paper. The Cubs are good — baseball just keeps making everyone wait.
+- **Tier:** 2 (recap)
+- **Content Type:** recap_longform (X Premium long post, 1,373 chars)
+- **Content Produced:** X Text Post (1 post — 11:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap series through lockout (Day 9+)
+
+---
+
 ## 2026-12-08 (OFF DAY — Tuesday. Offseason. MLB LOCKOUT DAY 7 — One week in. No talks scheduled. No path to compromise (ESPN's Passan). MLBPA $519M war chest. ~110 days to 2027 OD. Minor league Rule 5 Draft online tomorrow (Dec. 9). Arozarena still unsigned, Cubs projected landing spot. Brewers WS champs locked and loaded (Soroka $16.5M, Duran, Miller extension, Walker). Moncada MiLB deal signed pre-lockout (up to $3.25M, knee surgery, 41 games 2026). Insights: 6 findings — morning_06_12 LOSER + hashtag_count=1 WINNER (override applied) + hashtag_count=0 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER.)
 
 ### STORY 1: MLB Lockout Day 7 — One Week, No Path Forward
