@@ -2070,3 +2070,42 @@
 - **Key facts:** Wolf 22 pts 10 reb (2nd season starter); Brooklyn dominant win at home
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-12-10
+
+### STORY 1: NBA Cup Final — Celtics vs. Spurs, Dec. 11 Hinkle Fieldhouse
+- **Tier:** 1
+- **Category:** NBA Cup / Boston Celtics / San Antonio Spurs / Game Preview
+- **Key facts:** Final set for Hinkle Fieldhouse Dec 11 8PM ET Prime Video; Tatum 33pts 10-17 FG vs Hawks; Wemby 35pts 14reb vs Grizzlies; Spurs 19-5 best record; venue capacity 9,100
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 2: 13-Game NBA Thursday — Nuggets at Warriors, Lakers at Jazz
+- **Tier:** 1
+- **Category:** NBA Schedule / Game Preview / Denver Nuggets / Golden State Warriors / Los Angeles Lakers
+- **Key facts:** 13 games Dec 10; tip 7PM ET; Nuggets@Warriors 10PM ET; Lakers@Jazz 10PM ET; Bucks 5-19; Knicks vs Hornets, Pacers vs Wizards, Pistons vs 76ers
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Warriors Porzingis Trade Rumors — Dec. 15 Window
+- **Tier:** 1
+- **Category:** Golden State Warriors / Kristaps Porzingis / NBA Trade Rumors
+- **Key facts:** Warriors "determined" to trade Porzingis (Stein/Fischer); Dec 15 key date; $20M expiring salary; Bucks framework rejected (Moody+picks for Turner); Mavs also inquired; re-aggregation strategy
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Jalen Williams Out Long-Term — Thunder Update
+- **Tier:** 2
+- **Category:** Oklahoma City Thunder / Jalen Williams / NBA Injuries
+- **Key facts:** Williams fractured left fibula + dislocated ankle vs Clippers Oct 2026; surgery done; no return timeline; Cason Wallace also out all season; SGA carrying load
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 5: NBA Dec. 15 Trade Eligibility Preview
+- **Tier:** 2
+- **Category:** NBA Trades / Trade Deadline Preview
+- **Key facts:** Dec 15 offseason signees become trade-eligible; Porzingis (Warriors), Lopez (Clippers, 1st-rd ask), Mathurin (Pelicans 7-16), Randle (Nets, Kings interest), Jalen Smith (Bulls, $9.4M expiring)
+- **Byline:** Marcus Cole
+- **Status:** NEW
