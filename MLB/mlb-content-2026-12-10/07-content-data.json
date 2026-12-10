@@ -1,0 +1,250 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-10",
+  "compiled_at": "2026-12-10T10:22:37.429181+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "CBA Talks Resume — First Session Since the Lockout Began",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "MLB and the MLBPA sit down for the first time since the lockout began eight days ago. Today's session in New York is the first formal CBA negotiation since the December 1 work stoppage froze all major league transactions. The core dispute: Commissioner Manfred wants a salary cap ($258.2M ceiling, $180.2M floor) with a proposed 2028 start date and a 5-year maximum on free agent contracts. MLBPA interim director Bruce Meyer has countered that the union will not accept a cap under any circumstances. Spring training pitchers and catchers are 65 days away.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "MLB and the MLBPA sit down today for the first time since the lockout began.\n\nDay 9. First formal talks. New York.\n\nMLB wants a salary cap and a 5-year max on free agent contracts.\n\nThe union says no. 65 days until pitchers and catchers.\n\n#MLB #MLBLockout",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 255
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The gap between MLB and the MLBPA is wide.\n\nMLB: cap ceiling $258.2M, floor $180.2M, free agent max 5 years.\n\nMLBPA: no cap. Full stop.\n\nOne session won't close that gap. But it had to start somewhere.\n\n65 days to spring training. #MLBLockout",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLBLockout"
+          ],
+          "char_count": 242
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-cba-talks-resume-day-9.html",
+        "headline": "CBA Talks Resume for the First Time Since the Lockout — Here's Where Both Sides Stand",
+        "word_count": 697
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "CBA Talks Resume\n\n#### Image Concept 1 — S1-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** gemini\n- **Mode:** base_only (clean background for Canva text overlay)\n- **Prompt:** A conference room table viewed from above, with two opposing sets of chairs. Baseball bat and ball on one side, stack of papers on the other. Dark blue and gray tones, serious executive atmosphere. No people, no text. Mood: tense negotiation, two sides.\n- **Canva text overlay:** \"LOCKOUT TALKS BEGIN / DAY 9 / DEC 10\"\n- **Status:** not_started\n\n#### Image Concept 2 — S1-Article Hero\n- **Type:** Article hero (1200x630, landscape)\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Editorial graphic showing two handshake silhouettes not quite meeting, baseball diamond visible in background, dark overlay. Text baked in: \"CBA TALKS RESUME\" in bold white, \"Day 9 of the MLB Lockout\" subtitle. Colors: deep navy, white, red accent. Modern sports editorial layout.\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "The Frozen 46 — What the Lockout Is Doing to Unsigned Free Agents",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Forty-six or more free agents entered the lockout without signed contracts. The biggest names — Randy Arozarena (26 HR, 79 RBI, 113 runs, 5.7 WAR, 6 consecutive 20-20 seasons, declined $15.65M qualifying offer), Brandon Lowe (35 HR, 96 RBI, 4.9 fWAR, declined qualifying offer) — are frozen in place, unable to negotiate or sign with any team. No trades, no signings, no extensions. The Hot Stove that was running at $3B+ in pre-lockout spending has gone completely dark.",
+      "posting_window": "10:30 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Randy Arozarena is 31 years old.\n\nHe hit 26 HR, drove in 79, scored 113 runs (best in the AL), and posted 5.7 WAR last season.\n\nHe cannot sign a contract right now.\n\nNeither can Brandon Lowe (35 HR, 4.9 WAR).\n\nThe Hot Stove is frozen. #MLB #MLBLockout",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 251
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Every player who didn't sign before December 1 is frozen.\n\nNo talks. No deals. No signings.\n\nArozarena. Lowe. Happ. Springer. Flaherty.\n\nThe Hot Stove ran $3B+ before the lockout. Now it's completely dark.\n\nThis is what a lockout costs players. #MLB",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 249
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-frozen-free-agents.html",
+        "headline": "The Frozen Hot Stove: What the MLB Lockout Is Costing Unsigned Free Agents",
+        "word_count": 603
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Frozen Free Agents\n\n#### Image Concept 3 — S2-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** imagn\n- **Search terms:** Randy Arozarena Tampa Bay\n- **Credit:** (USA TODAY Sports Images)\n- **Canva text overlay:** \"FROZEN / LOCKOUT DAY 9 / CAN'T SIGN\"\n- **Status:** not_started\n\n#### Image Concept 4 — S2-Article Hero\n- **Type:** Article hero (1200x630, landscape)\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Baseball glove and bat encased in ice block, cold blue-white lighting, dark background. Mood: frozen, cold, waiting. Text baked in: \"THE FROZEN HOT STOVE\" in large bold white letters, \"MLB Lockout Day 9\" subtitle in smaller text below. Clean editorial sports graphic.\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Rule 5 Draft Postponed — Minor Leaguers in Limbo",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "The MLB phase of the Rule 5 draft — originally scheduled for December 9 at the Winter Meetings in San Diego — has been indefinitely postponed. The draft is a critical pathway for minor leaguers who have spent five or more years in a system without being added to the 40-man roster. For those players, the postponement means their chance to reach the majors is on hold indefinitely. The Minor League portion of the Rule 5 draft proceeded as scheduled.",
+      "posting_window": "12:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "The MLB phase of the Rule 5 draft — which was set for yesterday — has been indefinitely postponed.\n\nMinor leaguers who spent 5+ years in the system without being added to a 40-man roster are now in limbo.\n\nNo big league opportunity. No timeline. Just waiting. #MLB",
+          "posting_time": "12:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 264
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-rule-5-draft-postponed.html",
+        "headline": "The Rule 5 Draft Is Postponed. For Minor Leaguers, the Wait Gets Longer.",
+        "word_count": 541
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Rule 5 Draft Postponed\n\n#### Image Concept 5 — S3-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Clean editorial graphic showing a baseball draft board with player names, with a large \"POSTPONED\" stamp across it in red. Dark background, stadium lighting effect. Text: \"RULE 5 DRAFT POSTPONED\" in bold, \"Minor Leaguers in Limbo\" subtitle. Modern sports broadcast aesthetic.\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Spring Training on the Clock — 65 Days Until P&C (And Counting)",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Pitchers and catchers are scheduled to report February 13 — just 65 days from today. Opening Day is March 24, 105 days away. During the 2021-22 lockout, the absence of a CBA cost the first 7 weeks of spring training and pushed Opening Day back one week (from March 31 to April 7). If talks today don't gain traction soon, February's spring training is at risk. The owners have a window, but it's closing quickly.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Pitchers and catchers report in 65 days (Feb 13).\n\nOpening Day is 105 days away (March 24).\n\nIn 2022, the lockout cost 7 weeks of spring training and pushed OD back a week.\n\nThe clock is running. The negotiations just started. #MLB #MLBLockout",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 243
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-spring-training-countdown.html",
+        "headline": "65 Days Until Pitchers and Catchers. The Clock Is Running.",
+        "word_count": 784
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Spring Training Countdown\n\n#### Image Concept 6 — S4-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Large countdown clock face in a stadium setting, baseball diamond in background, golden spring training sunlight. Text baked in: \"65 DAYS\" in large bold numbers, \"Until Pitchers & Catchers\" below in white. Colors: warm orange-gold, navy. Mood: anticipation, urgency.\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Baseball's Salary Cap Question — Why Players Have Held the Line for 50 Years",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "MLB is the only major North American professional sport without a salary cap. The NHL, NBA, and NFL all operate with one. The MLBPA has fought against one for over 50 years, since Marvin Miller built the union into the most powerful players' association in sports history. This lockout's core dispute — cap vs. no-cap — is not new. And history suggests the union has the staying power to outlast ownership.",
+      "posting_window": "6:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Every major North American sport has a salary cap except one: MLB.\n\nThe owners want to change that. The players have fought it for 50 years.\n\nUnder MLB's current proposal, Skubal's $450M deal would be capped at $193.5M.\n\nThat's what's actually at stake. #MLB #MLBLockout",
+          "posting_time": "6:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 270
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-salary-cap-history.html",
+        "headline": "Baseball's Salary Cap Question — Why Players Have Held the Line for 50 Years",
+        "word_count": 904
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Salary Cap History\n\n#### Image Concept 7 — S5-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Clean infographic-style graphic with two columns: \"WITH CAP\" (showing a baseball with $193.5M) and \"WITHOUT CAP\" (showing a baseball with $450M). Bold contrast colors: red vs. green. Background: dark navy with subtle baseball pattern. Title: \"THE SALARY CAP MATH\" at top in white. Clean, modern ESPN-style data visualization.\n- **Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

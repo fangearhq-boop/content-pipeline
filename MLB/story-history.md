@@ -5,6 +5,61 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 10, 2026
+
+### Story 1: CBA Talks Resume Day 9 — First Formal Session Since Lockout Began
+- **Date:** 2026-12-10
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (yesterday covered "talks scheduled for Dec 10"; today covers what actually happened)
+- **Angle:** First formal CBA session held Dec 10 in New York, Day 9 of lockout. MLB presented economic framework. MLBPA expected to submit counter-proposal within two weeks. Additional sessions scheduled before holiday break. Salary cap ($258.2M ceiling/$180.2M floor) remains core dispute. P&C Feb 13 (65 days); OD March 24 (105 days).
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - MLBPA counter-proposal (expected within two weeks)
+  - Holiday break session schedule
+  - P&C cancellation risk if no deal by mid-February
+
+### Story 2: The Frozen 46 — What the Lockout Is Doing to Free Agents Right Now
+- **Date:** 2026-12-10
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (cumulative lockout free agent freeze coverage continues)
+- **Angle:** 46+ free agents frozen at lockout including Arozarena (26 HR, 79 RBI, 113 runs AL-leading, 5.7 WAR, 6 consecutive 20-20 seasons, declined $15.65M QO), Lowe (35 HR, 96 RBI, 4.9 fWAR), Happ, Springer, Flaherty, Mize, Ray, Suarez. Pre-lockout spending exceeded $3B+ in hot stove period.
+- **Content Produced:** Article (article-02, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - CBA resolution and free agent market reopening
+  - Individual free agent signing announcements
+
+### Story 3: Rule 5 Draft Postponed — Minor Leaguers in Limbo
+- **Date:** 2026-12-10
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (Rule 5 postponement first covered Dec 7; this covers player impact angle)
+- **Angle:** MLB portion of Rule 5 Draft postponed indefinitely (originally Dec 9). Minor league portion proceeded. 40-man roster protection decisions already made; now frozen with no MLB draft to respond to. Players in limbo waiting to learn their fate.
+- **Content Produced:** 1 X post, FB + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Rule 5 rescheduling announcement
+  - 40-man roster cutdown stories
+
+### Story 4: Spring Training on the Clock — 65 Days Until Pitchers and Catchers
+- **Date:** 2026-12-10
+- **Tier:** 2
+- **Classification:** EVERGREEN/COUNTDOWN (new angle: 65-day clock, 2021 comparison timeline)
+- **Angle:** P&C Feb 13 (65 days), OD March 24 (105 days). 2021-22 lockout ran 99 days, consumed seven weeks spring training, pushed OD from March 31 to April 7. MLBPA $225K per-player stipends change pressure calculus. Both sides testing willingness to absorb short-term costs.
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Formal spring training cancellation announcement
+  - P&C report date official modification
+
+### Story 5: Baseball's Salary Cap Question — Why Players Have Held the Line for 50 Years
+- **Date:** 2026-12-10
+- **Tier:** 2
+- **Classification:** ANALYSIS/EVERGREEN (deep dive angle; salary cap history and current dispute math)
+- **Angle:** MLB only major North American sport without hard cap. 50-year MLBPA resistance. Cap proposal math: $258.2M ceiling/$180.2M floor, 5-year max, 15%=$38.7M/yr=$193.5M total — vs. Skubal's $450M/9yr pre-lockout. MLBPA ~$519M assets/$415M cash. Luxury tax soft cap critique. Owner competitive balance argument.
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Cap agreement or rejection in final CBA
+  - Other sports cap comparison coverage
+
+---
+
 ## December 9, 2026
 
 ### Story 1: CBA Talks Tomorrow — First Session Since Lockout Began
