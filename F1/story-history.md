@@ -1676,3 +1676,42 @@
 - **Key facts:** ICE/electric split 58/42 (up from 50/50); max ICE output 400kW→420kW; electrical deployment 350kW→300kW; race distance 305km→290km; sprints 6→10; pre-season testing 3→4 days; gearbox homologation removed; new aero package
 - **Byline:** Elena Voss
 - **Status:** NEW
+
+---
+
+## 2026-12-10
+
+### STORY 1: Abu Dhabi Post-Season Test Wrap — Hadjar Leads, Ferrari PU Concerns
+- **Tier:** 1
+- **Category:** F1 Testing / Red Bull Racing / Isack Hadjar / Ferrari / Abu Dhabi
+- **Key facts:** Hadjar fastest 1:24.870 / 113 laps; Ferrari PU failures (Hamilton 20 laps); Verstappen/Alonso/Stroll absent; Lindblad ran for Racing Bulls; focus on 2027 Pirelli proto tyres
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: 2027 F1 Grid Complete — 22 Drivers 11 Teams
+- **Tier:** 1
+- **Category:** F1 2027 Driver Lineup / All Teams / Cadillac
+- **Key facts:** Bearman/Haas confirmed Nov 26 completed grid; full grid: Merc (Antonelli/Russell), Ferrari (Hamilton/Leclerc), RBR (Verstappen/Hadjar), McLaren (Norris/Piastri), Racing Bulls (Lawson/Lindblad), Alpine (Gasly/Colapinto), Audi (Hulk/Bortoleto), Williams (Sainz/Albon), Cadillac (Perez/Bottas), AM (Alonso/Stroll), Haas (Bearman/Camara); only Haas changed
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 3: F1 2027 Rule Changes — PU Split 60/40, Exhaust Wings Banned
+- **Tier:** 1
+- **Category:** F1 Regulations / 2027 Season
+- **Key facts:** FIA WMSC approved; PU split → 58/42 (2027) → 60/40 (2028); combustion 400kW→420kW via fuel flow; ERS deployment drops equivalent; exhaust wings banned; 4-day pre-season testing
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: McLaren Extends Mercedes PU Deal to 2030
+- **Tier:** 2
+- **Category:** McLaren F1 / Mercedes Power Unit
+- **Key facts:** Deal extended to 2030; 2026 problems (China double DNF, Norris 10pl penalty Spa); Stella optimistic 2027; McLaren extracts less from same PU than works team
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: Mercedes "Macarena Wing" Abu Dhabi + 4-Day Testing
+- **Tier:** 2
+- **Category:** Mercedes F1 / 2027 Aerodynamics / Pre-Season Testing
+- **Key facts:** Mercedes ran experimental "Macarena wing" aero config at post-season test (German press report Dec 4); 4-day pre-season testing FIA-confirmed for 2027
+- **Byline:** Elena Voss
+- **Status:** NEW

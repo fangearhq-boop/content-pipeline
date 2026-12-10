@@ -1,0 +1,356 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-10",
+  "compiled_at": "2026-12-10T11:23:00.162038+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Abu Dhabi Post-Season Test Wrap — Hadjar Leads Red Bull, Verstappen Absent",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Test analysis — what we learned, rookies who impressed, Ferrari concerns",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Abu Dhabi test wrap: Isack Hadjar fastest for Red Bull — 1:24.870, 113 laps.\n\nFerrari had power unit failures (Hamilton: 20 laps).\n\nVerstappen, Alonso, Stroll all skipped. 2027 begins now. #F1 #F12027",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#F12027"
+          ],
+          "char_count": 200
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Ferrari's post-season test was a worry.\n\nHamilton managed just 20 laps due to power unit failures.\n\nRed Bull looked strong. McLaren looked solid. Ferrari has questions to answer. #F1 #Ferrari",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#Ferrari"
+          ],
+          "char_count": 191
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-abu-dhabi-test-wrap-hadjar-ferrari-concerns.html",
+        "headline": "Abu Dhabi Test Wrap: Hadjar Leads Red Bull, Ferrari Faces Power Unit Questions",
+        "word_count": 535
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Abu Dhabi Post-Season Test\n\n**Image 1-A** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Isack Hadjar Red Bull Racing\"\n- **Concept:** Hadjar in Red Bull car cockpit or pit lane, \"FASTEST IN ABU DHABI TEST\" headline, lap time and laps completed data\n- **Status:** not_started\n\n**Image 1-B** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Lewis Hamilton Ferrari\"\n- **Concept:** Hamilton in Ferrari suit, \"FERRARI PU CONCERNS\" text, 2027 season marker\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "crash.net",
+          "url": "https://www.crash.net/f1/news/1112255/1/who-driving-f1s-post-season-abu-dhabi-test-and-why-max-verstappen-isnt",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/gallery-hadjar-at-red-bull-lindblad-at-racing-bulls-and-more-as-drivers-hit.2alyB7MqJRPK88S8d6LKOV",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "2027 F1 Grid Officially Complete — 22 Drivers, 11 Teams Confirmed",
+      "tier": 1,
+      "status": "",
+      "angle": "Full 2027 grid breakdown, what changed, key rookies (Lindblad, Camara), Cadillac's debut year",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "The 2027 F1 grid is complete. 22 drivers. 11 teams.\n\nBearman stays at Haas. Cadillac debuts with Perez + Bottas.\n\nRookies: Lindblad (Racing Bulls), Câmara (Haas).\n\nIt's a stacked grid. #F12027 #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F12027",
+            "#F1"
+          ],
+          "char_count": 196
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Cadillac F1 makes its grid debut in 2027.\n\nSergio Perez. Valtteri Bottas. An 11th team on the grid.\n\nThis is F1's biggest expansion in years. #Cadillac #F12027 #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cadillac",
+            "#F12027",
+            "#F1"
+          ],
+          "char_count": 163
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-f1-2027-grid-complete-all-22-drivers.html",
+        "headline": "2027 F1 Grid Complete: All 22 Drivers and 11 Teams Confirmed — Full Breakdown",
+        "word_count": 558
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2027 Grid Complete\n\n**Image 2-A** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Lando Norris McLaren\" / \"Max Verstappen Red Bull\"\n- **Concept:** Grid announcement graphic with all 11 team logos, \"2027 GRID CONFIRMED — 22 DRIVERS 11 TEAMS\" headline\n- **Status:** not_started\n\n**Image 2-B** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Ollie Bearman Haas F1\"\n- **Concept:** Bearman in Haas gear, \"GRID COMPLETE\" badge overlay, Cadillac logo accent\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "F1 2027 Rule Changes Approved — Power Unit Shift and Aero Bans",
+      "tier": 1,
+      "status": "",
+      "angle": "What teams need to know, who benefits, biggest technical shifts",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "F1 2027 power unit rules are approved.\n\nElectric/combustion split shifts toward 60/40 (from 53/47 today).\n\nCombustion output rises by ~50kW.\n\nThe engine fight is about to get more interesting. #F1 #F12027",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#F12027"
+          ],
+          "char_count": 204
+        },
+        {
+          "label": "Post 3-2",
+          "text": "F1 2027: Exhaust wings are BANNED.\n\nPre-season testing extended to 4 days (up from 3).\n\nActive aero continues from 2026.\n\nThe regulation reset is real. #F12027 #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F12027",
+            "#F1"
+          ],
+          "char_count": 163
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-f1-2027-rule-changes-power-unit-aero.html",
+        "headline": "F1 2027 Rule Changes Explained: New Power Unit Split, Aero Bans, and Extended Testing",
+        "word_count": 541
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2027 Rule Changes\n\n**Image 3-A** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Formula 1 2027 car\"\n- **Concept:** F1 car graphic with technical overlay — \"2027 RULES: WHAT CHANGES\" headline, three bullet points on PU/aero/testing\n- **Status:** not_started\n\n**Image 3-B** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"FIA Formula 1 championship\"\n- **Concept:** FIA regulations graphic, \"60/40 ELECTRIC SPLIT COMING 2028\" infographic style\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/agreement-reached-on-proposed-f1-regulatory-changes-for-2027-and-2028.dlv3dZcWoXsXGbhw2WWyb",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "the-race.com",
+          "url": "https://www.the-race.com/formula-1/significant-aero-rule-changes-for-f1-2027-explained/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "motorsportmagazine.com",
+          "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-2027-engine-regulations-how-and-why-the-power-unit-rules-are-changing/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "McLaren Extends Mercedes PU Deal to 2030 — 2027 Outlook Positive",
+      "tier": 2,
+      "status": "",
+      "angle": "McLaren's Mercedes relationship, lessons from 2026, what 2027 looks like for the team",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "McLaren has extended its Mercedes power unit deal to 2030.\n\nAfter a rocky 2026 start (double DNF China, upgrade delays), Stella says 2027 is a \"clean slate\" with better PU understanding. #McLaren #F12027",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#McLaren",
+            "#F12027"
+          ],
+          "char_count": 203
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-mclaren-mercedes-pu-deal-2030-f1-2027.html",
+        "headline": "McLaren Extends Mercedes Power Unit Deal to 2030 — 2027 Outlook Shows Promise After Rocky Year",
+        "word_count": 489
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "McLaren 2027 Mercedes PU\n\n**Image 4-A** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Lando Norris McLaren\"\n- **Concept:** Norris in McLaren car, \"McLAREN x MERCEDES 2030\" partnership graphic\n- **Status:** not_started\n\n**Image 4-B** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Oscar Piastri McLaren\"\n- **Concept:** Piastri in McLaren suit, 2027 season countdown graphic\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "sg.finance.yahoo.com",
+          "url": "https://sg.finance.yahoo.com/news/1-motor-racing-mclaren-f1-095101868.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "planetf1.com",
+          "url": "https://www.planetf1.com/news/mclaren-f1-2027-mercedes-power-unit",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Mercedes Tests \"Macarena Wing\" in Abu Dhabi — 4-Day Pre-Season Testing for 2027",
+      "tier": 2,
+      "status": "",
+      "angle": "What the Macarena wing is, what Mercedes is trying to achieve, extended testing format",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Mercedes ran a secret \"Macarena wing\" aero experiment at the Abu Dhabi post-season test.\n\nThey're not waiting for February to start the 2027 car fight.\n\n4-day pre-season testing confirmed for 2027. #F12027 #Mercedes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F12027",
+            "#Mercedes"
+          ],
+          "char_count": 215
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-mercedes-macarena-wing-abu-dhabi-2027-testing.html",
+        "headline": "Mercedes Tests 'Macarena Wing' in Abu Dhabi While F1 Extends Pre-Season Testing to Four Days",
+        "word_count": 509
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Mercedes Macarena Wing\n\n**Image 5-A** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"George Russell Mercedes\"\n- **Concept:** Russell in Mercedes gear, \"MERCEDES 2027 EXPERIMENT\" headline, Abu Dhabi circuit watermark\n- **Status:** not_started\n\n**Image 5-B** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Kimi Antonelli Mercedes\"\n- **Concept:** Antonelli in Mercedes uniform, \"4-DAY PRE-SEASON TESTING — 2027\" info graphic\n- **Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "auto-motor-und-sport.de",
+          "url": "https://www.auto-motor-und-sport.de/formel-1/mercedes-testet-macarena-fluegel/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "autosport.com",
+          "url": "https://www.autosport.com/f1/news/fia-reveals-latest-tweaks-to-f1-rules-for-2027-season/10819143/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
