@@ -3,6 +3,17 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 10, 2026
+
+| 2026-12-10 | Next Gen ATP Finals Day 2 — Landaluce vs. Blanch marquee Day 2 matchup; Day 1 recap: Landaluce beat Schwaerzler 4-1, 4-2, 4-2 (67 min); Blanch beat Cinà 2-4, 4-2, 4-2, 4-3(5) (comeback from set and 0-3 down); Kouamé beat Basile (5 sets, saving 8 match points); Kumstat beat Sakamoto 4-1, 4-1, 4-1 (50 min, cited as fastest NGAF match ever); Day 2 written as preview (matches at 14:00 CET = 8:00 AM ET). Sources: atptour.com official, tennismajors.com, lapresse.it | T2 | X×2, FB, Article | Elena Voss; FOLLOW-UP (Dec 8/9 NGAF coverage) |
+| 2026-12-10 | Sinner-Cahill split + Magnus Norman coaching era — Darren Cahill departing after 5 Slams together; Magnus Norman (ex-World No. 2, coached Wawrinka to 3 Slams) joins alongside Vagnozzi in 2027; Sinner had right knee surgery Nov 24 (iliotibial band); official AO 2027 withdrawal (Jan 12–25); return target clay season earliest. Sources: SI, tennisnow.com, tennisuptodate.com, tenngrand.com | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-10 | WTA 2027 calendar — 55 events, 26 countries; new Manila WTA 250 in November (Asian swing, week before WTA Finals); WTA Finals to Charlotte NC (majority sources; flag one Indian Wells outlier); mandatory WTA 500s cut from 6 to 4; equal prize money milestone. Sources: tennisuptodate.com, tennismajors.com, tennistourcalendar.com, gmanetwork.com | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-10 | Alex Eala Manila homecoming dilemma — Manila WTA 250 (Nov 2027) falls one week before WTA Finals; ranking points will NOT count toward Finals qualification due to cutoff timing; Eala (20, Caloocan City) faces choice between home crowd and Finals chase; January WTA 125 wildcard offer reportedly in play. Sources: tennis365.com (2 articles), sunstar.com.ph, tennisuptodate.com | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-10 | NGAF future host search — no confirmed host beyond 2026; Saudi Arabia triggered opt-out clause after 5 years hosting; Italy (Reggio Calabria) won rights on short notice for 2026 only; ATP statement "further updates to come"; Yahoo Sports reports 3 cities in running (names unconfirmed). Sources: atptour.com official, sportcal.com, Yahoo Sports | T2 | X×2, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
+
 ## December 9, 2026
 
 | 2026-12-09 | Kyrgios vs. Pat Cash controversy — Cash publicly accused Kyrgios of "drunken tirade of unprovoked misogynistic abuse" at Virgin Hotels charity event Las Vegas; Kyrgios denied it, called Cash "clout chaser," raised legal action, apologized to Bouchard clarifying she was NOT Cash's referenced woman; Kyrgios says witnesses contradict Cash's account; timing: 3 days before Kyrgios comeback at NGAF. Sources: tennisuptodate.com, tennis365.com, nst.com.my, greekcitytimes.com | T1 | X×2, FB, Article | Elena Voss; NEW STORY |

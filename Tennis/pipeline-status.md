@@ -1,6 +1,36 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-09
+## Current Run: 2026-12-10
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | NGAF Day 2 (atptour.com official, tennismajors.com, lapresse.it); Sinner/Cahill split + Magnus Norman (SI, tennisnow.com, tennisuptodate.com, tenngrand.com); WTA 2027 calendar Manila/Charlotte (tennisuptodate, tennismajors, gmanetwork HIGH); Eala Manila dilemma (tennis365.com ×2, sunstar.com.ph); NGAF future host (atptour.com official, sportcal.com, Yahoo Sports) |
+| Story History Check | COMPLETE | S1 FOLLOW-UP (Dec 8/9 NGAF ongoing coverage → Day 2); S2 NEW STORY (Cahill split + Norman coaching angle not prev. covered; Dec 9 covered AO entry list absence only); S3 NEW STORY (WTA 2027 calendar not prev. covered); S4 NEW STORY (Eala Manila dilemma not prev. covered); S5 NEW STORY (NGAF future host not prev. covered) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (0 T1, 5 T2); bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM/LOW confidence tags; atptour.com official for S1,S5; SI + tennisnow for S2; multiple independent for S3; tennis365 ×2 for S4 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, ET posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×1, S3×1, S4×1, S5×2); all ≤280 chars; fixed one 289-char post to 232 chars |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; engagement questions; posting windows |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 imagn concepts across 5 stories; player-name-only search terms |
+| Articles (5) | COMPLETE | article-01 NGAF Day 2 (Elena Voss T2 ~530w); article-02 Sinner/Cahill/Norman (Marcus Cole T2 ~580w); article-03 WTA 2027 calendar (Ryan Calloway T2 ~550w); article-04 Eala Manila (Elena Voss T2 ~560w); article-05 NGAF future host (Marcus Cole T2 ~540w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 24 claims, HIGH; image manifest pre-existing format mismatch; fact-check log parser format mismatch (pre-existing) |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles, 5 images; posting window warnings (pre-existing format mismatch) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, imagn source |
+| Review Dashboard | COMPLETE | review-dashboard.html — 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | tfr-postplanner-2026-12-10.xlsx (7 posts); tfr-postplanner-tobi-2026-12-10.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 10 section prepended to Tennis/story-history.md |
+
+- **Stories:** 5 stories (0 Tier 1, 5 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3])
+- **Key stories:** NGAF Day 2 Landaluce vs. Blanch (Day 1: Blanch comeback, Kumstat NGAF speed record 50 min, Kouamé saves 8 match points); Sinner-Cahill split after 5 Slams, Magnus Norman in; WTA 2027 calendar — Manila WTA 250 November, Finals to Charlotte NC, mandatory 500s cut 6→4; Eala Manila homecoming dilemma (points don't count for Finals); NGAF no host beyond 2026 — 3 cities in running
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); posting window format mismatch (pre-existing); FB posts not parsed by postplanner export (pre-existing)
+
+---
+
+## Previous Run: 2026-12-09
 
 | Step | Status | Notes |
 |------|--------|-------|

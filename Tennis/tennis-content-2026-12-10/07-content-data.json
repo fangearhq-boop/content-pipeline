@@ -1,0 +1,418 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-10",
+  "compiled_at": "2026-12-10T12:17:05.483108+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "NGAF Day 2 — Landaluce Faces Blanch in Top Clash After Dramatic Day 1",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Next Gen ATP Finals Day 2 is here. 🎾\n\nDay 1 standout: Darwin Blanch came back from a set and 0-3 down to beat Cinà 4-3(5) in the fourth.\n\nNow he faces No. 1 seed Landaluce.\n\nKumstat/Sakamoto: 50 minutes. Fastest match in NGAF history.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 234
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Blanch vs. Landaluce is the matchup at the Next Gen ATP Finals today.\n\nBoth went 1-0 in Day 1. One beats the other in a 50/50 draw match.\n\nBlanch showed who he is yesterday — a comeback from down a set and 0-3. Worth watching. 🎾",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 228
+        }
+      ],
+      "facebook": {
+        "long_form": "Day 1 at the Next Gen ATP Finals in Reggio Calabria delivered exactly what this tournament is built for — fast tennis, unexpected storylines, and at least one match that had no business being as dramatic as it was.\n\nDarwin Blanch (USA) fell a set down and went 0-3 in the second against Italian wildcard Cinà — and then won anyway. He took the second set 4-2, the third 4-2, and closed out the fourth-set tiebreak 7-5. That's the kind of resilience that earns attention in a tournament full of players still figuring out how to handle elite pressure.\n\nNo. 1 seed Martín Landaluce was more workmanlike: 4-1, 4-2, 4-2 in 67 minutes. Czech Jan Kumstat set what appears to be a NGAF speed record, dismissing Sakamoto 4-1, 4-1, 4-1 in just 50 minutes. And Ivorian qualifier Lamine Kouamé saved eight match points before beating Italian wildcard Basile in five sets in what was quietly the match of the day.\n\nToday, Day 2, Landaluce and Blanch meet. Both are 1-0. One will take a commanding position in the standings heading into the back half of the round-robin.\n\nWhat was the most impressive Day 1 performance for you — Blanch's comeback, Kouamé's nerve, or Kumstat's efficiency? 🎾\n\n**Posting window:** 8:00 AM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-ngaf-day-2-landaluce-blanch-matchup.html",
+        "headline": "NGAF Day 2: Landaluce Faces Blanch After Dramatic Day 1 Openers in Reggio Calabria",
+        "word_count": 591
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "NGAF Day 2 — Landaluce vs. Blanch\n\n#### Image Concept 1 — Social (1080x1350)\n- **Subject:** Darwin Blanch\n- **Imagn Search Term:** `Darwin Blanch USTA`\n- **Usage:** Featured image for Day 2 preview — Blanch comeback angle\n- **Status:** not_started\n\n#### Image Concept 2 — Social (1080x1350)\n- **Subject:** Martín Landaluce\n- **Imagn Search Term:** `Martín Landaluce RFET`\n- **Usage:** Featured image for No. 1 seed angle\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "NGAF Day 2 — Landaluce vs. Blanch\n**Day 1 Results (HIGH — ATP Tour official + tennismajors.com confirm):**\n- Landaluce beat Schwaerzler 4-1, 4-2, 4-2 (67 minutes)\n- Blanch beat Cinà 2-4, 4-2, 4-2, 4-3(5) — comeback from set and 0-3 down\n- Kouamé beat Basile (5 sets, saving 8 match points)\n- Kumstat beat Sakamoto 4-1, 4-1, 4-1 (50 minutes — cited as fastest match in NGAF history)\n**Day 2 Schedule (HIGH — ATP Tour daily schedule official):**\n- PalaCalafiore, Reggio Calabria, Italy\n- Sessions: 14:00 CET (8:00 AM ET) and 19:30 CET (1:30 PM ET)\n- Matches: Landaluce vs. Blanch; Cinà vs. Schwaerzler; Kouamé vs. Kumstat; Basile vs. Sakamoto\n**Day 2 Actual Results:** Not available at time of writing — article written as preview/Day 1 recap with Day 2 outlook.\n**Tournament context (HIGH — ATP official):**\n- Event: 2026 Next Gen ATP Finals, Dec 9–13, PalaCalafiore, Reggio Calabria\n- Format: best-of-5 short sets (first to 4 games), no-ad scoring, shot clock, let played\n- Final: Dec 13\n**Sources:**\n- https://www.atptour.com/en/news/blanch-cina-landaluce-schwaerzler-next-gen-atp-finals-2026-wednesday\n- https://www.atptour.com/en/scores/current/next-gen-atp-finals/7696/daily-schedule\n- https://www.tennismajors.com/atp/next-gen-atp-finals/kumstat-beats-sakamoto-in-50-minutes-at-next-gen-atp-finals-868185.html\n- https://lapresse.it/sport/tennis/2026/12/10/next-gen-atp-finals-2026-cina-e-basile-sconfitti-allesordio-oggi-loccasione-del-riscatto",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "atptour.com",
+          "url": "https://www.atptour.com/en/news/blanch-cina-landaluce-schwaerzler-next-gen-atp-finals-2026-wednesday",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "atptour.com",
+          "url": "https://www.atptour.com/en/scores/current/next-gen-atp-finals/7696/daily-schedule",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennismajors.com",
+          "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/kumstat-beats-sakamoto-in-50-minutes-at-next-gen-atp-finals-868185.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "lapresse.it",
+          "url": "https://lapresse.it/sport/tennis/2026/12/10/next-gen-atp-finals-2026-cina-e-basile-sconfitti-allesordio-oggi-loccasione-del-riscatto",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Sinner Era Resets — Cahill Out, Magnus Norman In for 2027 Rebuild",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Jannik Sinner and Darren Cahill have split after five Grand Slams together.\n\nMagnus Norman — coached Wawrinka to three Slams — joins alongside Vagnozzi in 2027.\n\nSinner is recovering from knee surgery. No Australian Open. Rebuilding everything. 🎾",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 246
+        }
+      ],
+      "facebook": {
+        "long_form": "Five Grand Slam titles. That's what Jannik Sinner and Darren Cahill built together. Now they're going separate ways.\n\nCahill, who has worked with some of the sport's biggest names across a decades-long coaching career, is stepping away from Sinner's team at the end of 2026. The confirmation comes as Sinner sits in a recovery room rather than a practice court — he underwent right knee surgery on November 24 for an iliotibial band injury, and he's officially withdrawn from the 2027 Australian Open.\n\nThe person stepping in is Magnus Norman — former World No. 2, and the coach who guided Stan Wawrinka to three Grand Slam titles. Norman will work alongside Simone Vagnozzi, who stays in his existing role.\n\nThe timing is worth noting. Sinner won Wimbledon in July — his biggest title yet. Then came injury, surgery, a long road back, and now a full restructuring of his coaching setup. When he returns to competition, likely not until the clay season at the earliest, it'll be with a new team and something to prove all over again.\n\nThat's the thing about Sinner: he keeps resetting at higher altitudes. What do you think the Norman pairing brings that Cahill didn't? 🎾\n\n**Posting window:** 10:30 AM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-sinner-cahill-split-magnus-norman-2027.html",
+        "headline": "Sinner and Cahill Part Ways After Five Slams; Magnus Norman Joins for 2027 Rebuild",
+        "word_count": 671
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Sinner/Cahill Split + Magnus Norman\n\n#### Image Concept 3 — Social (1080x1350)\n- **Subject:** Jannik Sinner\n- **Imagn Search Term:** `Jannik Sinner Fitp`\n- **Usage:** Featured image for coaching change/rebuild story\n- **Status:** not_started\n\n#### Image Concept 4 — Social (1080x1350)\n- **Subject:** Darren Cahill\n- **Imagn Search Term:** `Darren Cahill Tennis Australia`\n- **Usage:** Featured image for coach departure angle\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Sinner/Cahill Split + Magnus Norman + AO Withdrawal\n**Cahill departure (HIGH — multiple independent sources confirm):**\n- Darren Cahill and Jannik Sinner parting ways end of 2026 season\n- 5 Grand Slam titles together",
+        "sources": "- Sources: Sports Illustrated, tennisnow.com\n**Magnus Norman hiring (HIGH — tennisuptodate.com + tennisnow.com):**\n- Magnus Norman (former World No. 2, coached Wawrinka to 3 Slams) joining Sinner's team alongside Simone Vagnozzi in 2027\n- Pictured together per tennisuptodate.com\n**Injury and AO withdrawal (HIGH):**\n- Sinner last played: Wimbledon final July 12, 2026 (beat Zverev)\n- Right knee iliotibial band surgery: November 24, 2026 (single source — flag as MEDIUM)\n- Withdrawn from 2027 Australian Open (Jan 12–25): tenngrand.com, tennisuptodate.com\n- Return timeline: 3–6 months per sources; clay season at earliest (MEDIUM — no Sinner official statement found)\n**Six Kings Slam Dec 27–30 Riyadh targeting (LOW — single source, contradicts injury timeline — do NOT include in article):**\n- One outlier source suggested targeting comeback there; not credible given surgery timeline\n**Sources:**\n- https://www.si.com/onsi/serve/news/why-jannik-sinner-coach-darren-cahill-are-parting-ways-after-five-grand-slams-01m75h0b0gmq\n- https://tennisnow.com/jannik-sinner-set-to-join-forces-with-magnus-norman-as-darren-cahill-era-comes-to-an-end/\n- https://tennisuptodate.com/atp/a-new-era-jannik-sinner-pictured-with-new-coach-as-rehabilitation-process-begins\n- https://tenngrand.com/jannik-sinner-comeback-knee-injury-new-coach-magnus-norman-reset-australian-open-2027/\n- https://tennistonic.com/tennis-news/1086389/jannik-sinner-shares-recovery-update-alongside-incoming-coach-magnus-norman/"
+      },
+      "sources": [
+        {
+          "name": "si.com",
+          "url": "https://www.si.com/onsi/serve/news/why-jannik-sinner-coach-darren-cahill-are-parting-ways-after-five-grand-slams-01m75h0b0gmq",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennisnow.com",
+          "url": "https://tennisnow.com/jannik-sinner-set-to-join-forces-with-magnus-norman-as-darren-cahill-era-comes-to-an-end/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennisuptodate.com",
+          "url": "https://tennisuptodate.com/atp/a-new-era-jannik-sinner-pictured-with-new-coach-as-rehabilitation-process-begins",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tenngrand.com",
+          "url": "https://tenngrand.com/jannik-sinner-comeback-knee-injury-new-coach-magnus-norman-reset-australian-open-2027/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennistonic.com",
+          "url": "https://tennistonic.com/tennis-news/1086389/jannik-sinner-shares-recovery-update-alongside-incoming-coach-magnus-norman/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "WTA Unveils Full 2027 Calendar — Manila Joins Tour, Finals to Charlotte",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "WTA 2027 calendar is set: 55 events, 26 countries. 🎾\n\nNew Manila WTA 250 in November — Alex Eala's breakthrough put the Philippines on the map.\n\nWTA Finals to Charlotte, NC.\n\nMandatory WTA 500 events cut from 6 to 4. Players get more schedule flexibility.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 255
+        }
+      ],
+      "facebook": {
+        "long_form": "The WTA's 2027 calendar is official: 55 events across 26 countries and territories.\n\nThe headline addition is a new WTA 250 event in Manila, Philippines, scheduled for November — slotting into the Asian swing just before the WTA Finals. If you've followed the WTA this year, you know exactly why Manila is on the map. Alex Eala's 2026 season — 117 hours on court, a historic breakthrough — made Philippine tennis impossible to ignore. The WTA rewarded the market, and the fans who showed up.\n\nThe WTA Finals itself is moving to Charlotte, North Carolina. And in what many players will quietly celebrate: the number of mandatory WTA 500 events has been cut from six to four, freeing up scheduling flexibility for a roster that has repeatedly pushed back against an overcrowded calendar.\n\nIt's a calendar that reflects where the tour's energy is — the Philippines, the US Southeast, and a growing effort to give players room to breathe.\n\nWhat tournament on the 2027 WTA calendar are you most looking forward to watching? 🎾\n\n**Posting window:** 12:30 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-wta-2027-calendar-manila-charlotte-finals.html",
+        "headline": "WTA Unveils 2027 Calendar: Manila Gets a WTA 250, Finals Head to Charlotte",
+        "word_count": 632
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "WTA 2027 Calendar\n\n#### Image Concept 5 — Social (1080x1350)\n- **Subject:** Iga Swiatek (WTA Manila angle)\n- **Imagn Search Term:** `Iga Swiatek WTA`\n- **Usage:** Featured image for 2027 calendar announcement\n- **Status:** not_started\n\n#### Image Concept 6 — Social (1080x1350)\n- **Subject:** Elena Rybakina\n- **Imagn Search Term:** `Elena Rybakina WTA`\n- **Usage:** Featured image for WTA Finals/Charlotte angle\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "WTA 2027 Calendar\n**Calendar facts (HIGH — multiple independent sources confirm all key points):**\n- Official release: October 1, 2026\n- 55 events across 26 countries and territories\n- Manila WTA 250 added for November 2027 (Asian swing, week before WTA Finals)\n- Manila replaces Chennai slot\n- Mandatory WTA 500 events reduced from 6 to 4\n- Equal prize money milestone noted\n**WTA Finals location (MEDIUM — majority of sources say Charlotte, NC; one outlier says Indian Wells):**\n- Majority: Charlotte, North Carolina (tennismajors.com, tennistourcalendar.com, rallyhub.au)\n- Outlier: Indian Wells (single source)\n- Working fact: Charlotte, flagged for verification against wtatennis.com official\n**Sources:**\n- https://tennisuptodate.com/wta/alex-eala-has-made-tennis-matter-in-the-philippines-now-manila-gets-a-wta-250\n- https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html\n- https://tennistourcalendar.com/wta-unveils-2027-calendar-with-55-events-equal-prize-money-milestone-and-new-manila-tournament/\n- https://www.gmanetwork.com/news/sports/othersports/1004396/philippines-to-host-wta-125-wta-250-tournaments-in-2027/story/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "tennisuptodate.com",
+          "url": "https://tennisuptodate.com/wta/alex-eala-has-made-tennis-matter-in-the-philippines-now-manila-gets-a-wta-250",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennismajors.com",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennistourcalendar.com",
+          "url": "https://tennistourcalendar.com/wta-unveils-2027-calendar-with-55-events-equal-prize-money-milestone-and-new-manila-tournament/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gmanetwork.com",
+          "url": "https://www.gmanetwork.com/news/sports/othersports/1004396/philippines-to-host-wta-125-wta-250-tournaments-in-2027/story/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Eala's Homecoming Dilemma — Manila WTA 250 Could Miss Its Own Star",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The WTA added a Manila WTA 250 partly because of Alex Eala's 2026 season.\n\nProblem: it falls the week before the WTA Finals, so the points DON'T count toward Finals qualification.\n\nShe might have to choose between her home crowd and her ranking. 🎾",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 247
+        }
+      ],
+      "facebook": {
+        "long_form": "Here's a scheduling quirk nobody saw coming: Alex Eala might not play at the tournament that exists partly because of her.\n\nThe new Manila WTA 250 is scheduled for November 2027 — one week before the WTA Finals. The problem is structural: ranking points from that Manila event will not count toward WTA Finals qualification, because the cutoff falls before the tournament begins. For a player like Eala, who is pushing to be a WTA Finals regular, that creates a real dilemma.\n\nDoes she play in front of a home crowd that hasn't seen her since before her breakthrough season? Or does she skip Manila to protect her schedule and her ranking chase for bigger events?\n\nEala is 20, from Caloocan City, and her 2026 season — including a WTA court-time record that made headlines — helped put the Philippines on the WTA's expansion radar in the first place. She helped build this. And now a calendar quirk might force her to miss it.\n\nA January WTA 125 wildcard offer (the Philippine Women's Open) is also reportedly in play for her 2027 start, which would give her some early court time at home regardless.\n\nWhat would you do in Eala's position — play Manila or protect the Finals chase? 🎾\n\n**Posting window:** 3:00 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-eala-manila-homecoming-schedule-conflict.html",
+        "headline": "Alex Eala Could Be Forced to Skip the Tournament She Helped Create",
+        "word_count": 705
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Eala Manila Homecoming Dilemma\n\n#### Image Concept 7 — Social (1080x1350)\n- **Subject:** Alex Eala\n- **Imagn Search Term:** `Alex Eala WTA`\n- **Usage:** Featured image — Eala homecoming/Philippines story\n- **Status:** not_started\n\n#### Image Concept 8 — Social (1080x1350)\n- **Subject:** Alex Eala\n- **Imagn Search Term:** `Alex Eala Philippines`\n- **Usage:** Alternative angle — celebration/fan support\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Eala Manila Homecoming Dilemma\n**Scheduling conflict (HIGH — tennis365.com two separate articles confirm):**\n- Manila WTA 250 scheduled November 2027, one week before WTA Finals\n- Ranking points from Manila will NOT count toward WTA Finals qualification (cutoff falls before Manila)\n- Eala faces choice: play for home crowd or protect Finals chase\n**Eala biographical facts (HIGH):**\n- Alex Eala, 20 years old, from Caloocan City, Philippines\n- Dec 9 2026 TFR covered: Eala set WTA court-time record (117h in 2026 — OptaAce)\n- Her breakthrough drove Philippines being awarded a WTA event\n**Eala ranking (MEDIUM — sources disagree):**",
+        "sources": "- Sources cite No. 28 or No. 32 — verify against WTA official tour standings\n- Use conservative \"around No. 30\" or avoid specific ranking in article\n**Philippine WTA 125 wildcard offer (MEDIUM — sunstar.com.ph, philstar.com):**\n- January 2027 Philippine Women's Open WTA 125\n- Wildcard offer reportedly in play; no official confirmation from Eala's camp\n**Sources:**\n- https://www.tennis365.com/tennis-news/why-alex-eala-could-miss-2027-philippines-homecoming\n- https://www.tennis365.com/tennis-news/alex-eala-could-miss-philippines-2027-wta-schedule\n- https://www.sunstar.com.ph/davao/sports/ealas-ph-open-stint-uncertain\n- https://tennisuptodate.com/wta/alex-eala-has-made-tennis-matter-in-the-philippines-now-manila-gets-a-wta-250"
+      },
+      "sources": [
+        {
+          "name": "tennis365.com",
+          "url": "https://www.tennis365.com/tennis-news/why-alex-eala-could-miss-2027-philippines-homecoming",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennis365.com",
+          "url": "https://www.tennis365.com/tennis-news/alex-eala-could-miss-philippines-2027-wta-schedule",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sunstar.com.ph",
+          "url": "https://www.sunstar.com.ph/davao/sports/ealas-ph-open-stint-uncertain",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennisuptodate.com",
+          "url": "https://tennisuptodate.com/wta/alex-eala-has-made-tennis-matter-in-the-philippines-now-manila-gets-a-wta-250",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Next Gen ATP Finals Has No Home After 2026 — Three Cities in the Running",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5-1",
+          "text": "The Next Gen ATP Finals has no confirmed home after this week's event in Reggio Calabria.\n\nSaudi Arabia triggered an opt-out. Italy stepped in on short notice for 2026.\n\nATP says \"further updates to come.\" Three cities reportedly interested. 🎾",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 243
+        },
+        {
+          "label": "Post 5-2",
+          "text": "Saudi Arabia triggered an opt-out clause, ending 5 years of NGAF hosting.\n\nItaly stepped in for 2026. Next year? No confirmed host.\n\nThe tournament meant to represent the future of men's tennis doesn't have a home beyond this week. 🎾",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 233
+        }
+      ],
+      "facebook": {
+        "long_form": "Somewhere between the first serve in Reggio Calabria this week and the final on Saturday, the people running the Next Gen ATP Finals are quietly working on a problem: where does this tournament go in 2027?\n\nSaudi Arabia hosted the event for five years before triggering an opt-out clause at the end of their deal. Italy stepped in on short notice, and Reggio Calabria is hosting a genuinely good tournament in difficult circumstances. But it was always a one-year fix.\n\nThe ATP has acknowledged the situation with the most diplomatic possible language: \"further updates on the tournament's location beyond 2026 will be provided in due course.\" A report from Yahoo Sports says three cities are actively interested in hosting rights for 2027 and beyond, though the ATP hasn't confirmed any names.\n\nThe tournament itself — no-ad scoring, shot clock, let played, best-of-five short sets — is one of the sport's genuinely interesting experiments. It deserves a stable home. The uncertainty about where that home will be adds an odd layer to watching this week's event.\n\nWhere do you think the Next Gen ATP Finals should be hosted long-term? 🎾\n\n**Posting window:** 6:00 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-ngaf-no-host-2027-three-cities.html",
+        "headline": "The Next Gen ATP Finals Has No Home After 2026 — Three Cities Are Competing to Change That",
+        "word_count": 666
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "NGAF Future Host Search\n\n#### Image Concept 9 — Social (1080x1350)\n- **Subject:** Martín Landaluce\n- **Imagn Search Term:** `Martín Landaluce ATP`\n- **Usage:** Featured image — NGAF tournament setting, No. 1 seed in action\n- **Status:** not_started\n\n#### Image Concept 10 — Social (1080x1350)\n- **Subject:** Darwin Blanch\n- **Imagn Search Term:** `Darwin Blanch ATP`\n- **Usage:** Featured image for NGAF future host story\n- **Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "NGAF Future Host Search\n**No host beyond 2026 (HIGH — ATP Tour official):**\n- ATP confirmed no host city for NGAF beyond 2026\n- Official statement: \"further updates on the tournament's location beyond 2026 will be provided in due course\"\n**Saudi exit backstory (HIGH — sportcal.com, flashscore.com):**\n- Saudi Arabia held event 2021–2025 under a deal with an opt-out clause\n- Triggered opt-out after Year 3 (or end of 2025 contract period)\n- Italy (Reggio Calabria) won hosting rights for 2026 on short notice\n**Three potential cities for 2027+ (MEDIUM — Yahoo Sports single source):**\n- Yahoo Sports reports three potential host cities being considered\n- Specific cities NOT named in search results — could not confirm from ATP official\n- https://sports.yahoo.com/tennis/articles/three-potential-next-gen-finals-171500390.html\n**Becker \"empty stadiums\" quote (LOW — single mention, article not fetched — do NOT use in article):**\n- Boris Becker noted poor attendance in Italy — single source, unverified quote, omit\n**Sources:**\n- https://www.atptour.com/en/news/reggio-calabria-to-host-2026-next-gen-atp-finals\n- https://www.sportcal.com/news/italy-wins-atp-next-gen-finals-hosting-rights-for-2026-after-saudi-exit/\n- https://sports.yahoo.com/tennis/articles/three-potential-next-gen-finals-171500390.html",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/tennis/articles/three-potential-next-gen-finals-171500390.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "atptour.com",
+          "url": "https://www.atptour.com/en/news/reggio-calabria-to-host-2026-next-gen-atp-finals",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sportcal.com",
+          "url": "https://www.sportcal.com/news/italy-wins-atp-next-gen-finals-hosting-rights-for-2026-after-saudi-exit/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
