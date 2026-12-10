@@ -2,6 +2,50 @@
 
 ---
 
+## December 10, 2026
+
+### Story 1: AAP Expands Early MMR Guidance to Domestic U.S. Travel
+- **Date:** 2026-12-10
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** AAP Red Book Online Emerging Issue Brief Dec 9, 2026; early MMR for infants 6–11 months now recommended for domestic U.S. travel (not just international); early dose does not count toward routine 2-dose schedule; ~7,000 U.S. measles cases, 17 deaths (9 children); U.S. lost measles elimination status Nov 2026; El Paso County cases confirmed in 2026
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 2: CPSC Warns Families to Stop Using Pishuw DreamCradle Infant Cushions
+- **Date:** 2026-12-10
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC Warning #27-114; U-shaped infant support cushion in light/dark gray with Velcro straps; $76–$117 on Pishuw.com; Pishuw Noxcho Ltd. (Hong Kong) did not respond to CPSC; hazard: strangulation and suffocation; violates mandatory standard; no recall/no refund; action: stop use, remove inserts, cut in half, dispose; report at SaferProducts.gov
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 3: Bob Telmosse Foundation Christmas Giveaway — December 19
+- **Date:** 2026-12-10
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Annual COS tradition since 1983; ~44th annual in 2026; Dec 19, 9 a.m.–3 p.m.; Colorado Springs Event Center (Norris-Penrose area); each child receives book, stuffed animal, age-appropriate toy, bike raffle chance; kids must be present; serves COS families experiencing financial hardship
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 4: Free PPLD Holiday Storytimes — December 2026
+- **Date:** 2026-12-10
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Dec 12 Sensory Storytime 10:30 a.m. Library 21c; Dec 12 Toddler Time 10:30 a.m. Old Colorado City Library (ages 0–12); Dec 14 Storytime 9:30 a.m. Library 21c (ages 0–5); Dec 22 Storytimes at Fountain Library and Monument Library 10:30 a.m. (ages 0–12); all free; verify at ppld.org
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 5: D11 Superintendent Investigation — What Parents Need to Know
+- **Date:** 2026-12-10
+- **Tier:** T2
+- **Pillar:** Local News
+- **Key Facts:** Independent third-party investigation involving Superintendent Michael Gaal and Deputy Superintendent Brandan Comfort; allegations not publicly specified; CSEA demanded public release of results; Nov 2026 "Message Mile" march on Uintah Street; 11 D11 schools meet state underused criteria but enrollment has increased; D11 pursuing co-location, not closures; 3 new board members seated after Nov 2025 election; investigation results expected Dec/Jan board meetings
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+---
+
 ## December 9, 2026
 
 ### Story 1: New Federal Car Seat Safety Standard FMVSS 213a Takes Effect

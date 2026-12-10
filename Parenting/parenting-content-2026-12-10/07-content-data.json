@@ -1,0 +1,491 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-10",
+  "compiled_at": "2026-12-10T12:28:04.017024+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "AAP Expands Early MMR Vaccine Guidance to Include Domestic Travel",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "New AAP guidance: infants 6–11 months can get an early MMR dose before domestic travel. The U.S. lost measles elimination status this year. This dose doesn't replace routine shots at 12–15 months or 4–6 years. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 269
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Colorado had measles cases in 2026 — including El Paso County. AAP updated guidance: early MMR now recommended for infants 6–11 months before domestic travel. Talk to your pediatrician. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 245
+        }
+      ],
+      "facebook": {
+        "long_form": "Something changed this week that Colorado Springs parents with infants should know about.\n\nThe American Academy of Pediatrics updated its guidance on Monday: babies 6–11 months old can now receive an early MMR (measles-mumps-rubella) dose before domestic U.S. travel. Previously, this early dose was only recommended for international travel or if you lived in an active outbreak area.\n\nWhy the change? Because the U.S. officially lost measles elimination status in 2026. PAHO — the Pan American Health Organization — made that determination after the country saw more than 12 consecutive months of measles transmission. CDC reported approximately 7,000 cases as of early December, including at least 17 deaths, 9 of them children. Colorado had confirmed cases this year.\n\nHere's the important part for parents: an early dose at 6–11 months does NOT count toward the routine 2-dose schedule. Your child will still need doses at 12–15 months and again at 4–6 years. This early shot is an extra layer of protection for travel, not a shortcut.\n\nIf you have a baby and you're traveling over the holidays — including road trips within Colorado or the U.S. — it's worth calling your pediatrician's office to ask whether an early dose makes sense for your family.\n\nWhich part of this do you want to know more about? Drop your questions below. 👇\n\n**Posting window:** 10:00 AM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-aap-mmr-vaccine-domestic-travel-measles-2026.html",
+        "headline": "AAP Now Recommends Early MMR for Infants Before Domestic Travel: What Colorado Springs Families Need to Know",
+        "word_count": 683
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "AAP Expands Early MMR Guidance\n\n#### Image Concept 1A — Social (1200x675 / X format)\n**Prompt:** A warm, softly lit medical office scene showing a smiling pediatric nurse gently preparing a syringe near a baby sitting upright on an exam table, with a parent's hands visible supportively nearby. Soft teal and white color palette. Bright, clean, reassuring mood. Modern medical setting with blurred background. Leave generous empty space in the bottom third for text overlay. Photorealistic style, no text, no visible product branding.\n\n#### Image Concept 1B — Social (1200x630 / Facebook format)\n**Prompt:** A close-up of a mother's arms cradling a healthy, alert infant (6–9 months old) in natural indoor lighting. Warm neutral tones — cream, soft sage green. The infant looks calm and healthy. Clean, uncluttered background. Generous empty space in the bottom third for text overlay. No text, no product branding, photorealistic.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "AAP Expands Early MMR to Domestic Travel\n**AAP guidance facts (HIGH — AAP official + medical trade publication confirm):**\n- Date: December 9, 2026 — AAP issued Red Book Online Emerging Issue Brief\n- Change: early MMR guidance for infants 6–11 months expanded to include domestic U.S. travel\n- Previous scope: international travel only or outbreak-area residents\n- Early dose does NOT count toward routine 2-dose schedule\n- Routine schedule unchanged: 12–15 months + 4–6 years still required\n- Context: PAHO determined U.S. lost measles elimination status (Nov 2026, 12+ months continuous transmission)\n- CDC Dec 3, 2026: approximately 7,000 U.S. measles cases; at least 17 deaths, including 9 children\n**Colorado angle (MEDIUM — CBSnews Colorado, single source for El Paso County):**\n- Broomfield High School cluster: 10+ cases, March 2026 (confirmed in multiple Colorado sources)\n- El Paso County cases: confirmed in 2026 season (single source)\n- Exposure site: Chick-fil-A on N. Academy Blvd., Colorado Springs — March 25, 2026 (MEDIUM)\n- Do NOT cite this specific Chick-fil-A as an active 2026-12-10 exposure; use past-tense local context only\n**AAP coalition (HIGH — aap.org):**\n- Dec 3, 2026: AAP-led coalition of 9 organizations published \"Strengthening the U.S. Childhood Immunization Infrastructure: 2027 Policy Priorities\"\n**Sources:**\n- https://www.aap.org/en/news-room/news-releases/aap/2026/aap-statement-on-highest-number-of-u.s.-measles-cases-in-more-than-three-decades\n- https://www.contemporarypediatrics.com/view/aap-expands-early-mmr-dosing-to-domestic-travel-as-measles-spreads\n- https://thehill.com/policy/healthcare/6268950-infants-traveling-us-early-measles-shot-recommendation\n- https://cdphe.colorado.gov/diseases-a-to-z/measles/2026-case-information\n- https://www.cbsnews.com/colorado/news/colorado-2-measles-cases-weld-county",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "American Academy of Pediatrics",
+          "url": "https://www.aap.org/en/news-room/news-releases/aap/2026/aap-statement-on-highest-number-of-u.s.-measles-cases-in-more-than-three-decades",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "cdphe.colorado.gov",
+          "url": "https://cdphe.colorado.gov/diseases-a-to-z/measles/2026-case-information",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "| LOW | Organization | aap | 4–6 years). Sources",
+          "url": "https://www.aap.org/en/news-",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "contemporarypediatrics.com",
+          "url": "https://www.contemporarypediatrics.com/view/aap-expands-early-mmr-dosing-to-domestic-travel-as-measles-spreads",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "thehill.com",
+          "url": "https://thehill.com/policy/healthcare/6268950-infants-traveling-us-early-measles-shot-recommendation",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cbsnews.com",
+          "url": "https://www.cbsnews.com/colorado/news/colorado-2-measles-cases-weld-county",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "| LOW | URL Reference | cdphe.colorado.gov | es-in-more-than-three-decades",
+          "url": "https://cdphe.colorado",
+          "official": false,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "CPSC Warns Families to Stop Using Pishuw DreamCradle Infant Cushions",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "CPSC Warning: Stop using Pishuw DreamCradle infant cushions immediately. The restraint straps are a strangulation hazard. The company didn't respond to CPSC — no recall, no refunds. Cut it in half and throw it out. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 274
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Pishuw DreamCradle infant cushions — U-shaped, gray, Velcro straps — violate mandatory safety standards. Strangulation risk. Sold on Pishuw.com for $76–$117. Stop using; cut it in half and dispose. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 257
+        }
+      ],
+      "facebook": {
+        "long_form": "If you have a Pishuw DreamCradle infant cushion in your home — the gray U-shaped one with two Velcro straps — stop using it right now.\n\nThe CPSC issued a warning this week: the restraint straps on these cushions can strangle an infant. The product violates mandatory federal safety standards for infant support cushions. This is a warning, not a recall — the difference matters because the company (Pishuw Noxcho Ltd., based in Hong Kong) did not respond to CPSC outreach, so there's no refund program and nowhere to return it.\n\nCPSC's recommended action is explicit: stop using it, remove the cushion inserts from the fabric, cut the entire thing — cushion, restraints, and fabric — in half, and throw it away. If you bought it on Pishuw.com between $76 and $117, that money is gone. The priority is getting it out of circulation.\n\nThe warning covers a U-shaped cushion in light or dark gray with two Velcro fabric straps and two cushioned bumpers. The word \"Pishuw\" is printed on the underside label. If that description matches something in your home, please take action today.\n\nYou can report any incidents or injuries at SaferProducts.gov.\n\nPlease share this post if you know any families with young infants who might have this product. 🚨\n\n**Posting window:** 8:00 AM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-pishuw-dreamcradle-cpsc-strangulation-warning.html",
+        "headline": "CPSC Warns Parents to Stop Using Pishuw DreamCradle Infant Cushions Immediately",
+        "word_count": 668
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Pishuw DreamCradle CPSC Warning\n\n#### Image Concept 2A — Social (1200x675 / X format)\n**Prompt:** A graphic-style illustration of a warning/alert symbol in orange-red against a white background — a shield or hexagon with a simple exclamation mark in the center. Clean, bold, urgent feel. Modern flat-design style. Generous empty space in the bottom two-thirds for text overlay. No real product shown, no text.\n\n#### Image Concept 2B — Social (1200x630 / Facebook format)\n**Prompt:** A concerned parent's hands gently but firmly setting aside a soft cushion-style infant product — a neutral gray, U-shaped object — on a white surface, gesturing removal. Clean, alert mood. White and light gray tones. Blurred background. Leave the bottom third clean for text overlay. No text, photorealistic style.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Pishuw DreamCradle CPSC Warning\n**Warning facts (HIGH — CPSC official page confirmed):**\n- Warning number: #27-114 (secondary coverage date: Dec 4, 2026; CPSC URL labeled /2027/ — article should note \"as of December 2026\")\n- Product: Pishuw DreamCradle infant support cushions\n- Description: U-shaped, light/dark gray, two Velcro fabric straps, two cushioned bumpers, \"Pishuw\" printed on underside label\n- Hazard: restraint straps create strangulation and suffocation risk; violates mandatory standard for infant support cushions\n- Price: $76–$117 on Pishuw.com\n- Seller: Pishuw Noxcho Ltd. (Hong Kong) — did NOT respond to CPSC requests\n- No recall/no refund program available\n- Action: stop using immediately; remove cushion inserts from fabric; CUT the cushion, restraints, and fabric in half; dispose\n- Report incidents: SaferProducts.gov\n- Part of broader cluster of infant support cushion/lounger warnings (Baby Bliss Nest, The Original RestNest also warned)\n**Sources:**\n- https://www.cpsc.gov/Warnings/2027/CPSC-Warns-Consumers-to-Stop-Using-Pishuw-DreamCradle-Infant-Support-Cushions-Immediately-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-and-Strangulation-Hazards-Violate-Mandatory-Standard-for-Infant-Support-Cushions\n- https://www.karmactive.com/cpsc-infant-support-cushion-warning-pishuw-baby-bliss-restnest/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/Warnings/2027/CPSC-Warns-Consumers-to-Stop-Using-Pishuw-DreamCradle-Infant-Support-Cushions-Immediately-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-and-Strangulation-Hazards-Violate-Mandatory-Standard-for-Infant-Support-Cushions",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "| LOW | Organization | cpsc | roducts.gov. Sources",
+          "url": "https://www.cpsc.gov/Warnin",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "saferproducts.gov",
+          "url": "https://www.SaferProducts.gov",
+          "official": true,
+          "found_in": [
+            "articles/article-02-pishuw-dreamcradle-cpsc-strangulation-warning.html"
+          ]
+        },
+        {
+          "name": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov",
+          "official": true,
+          "found_in": [
+            "articles/article-02-pishuw-dreamcradle-cpsc-strangulation-warning.html"
+          ]
+        },
+        {
+          "name": "karmactive.com",
+          "url": "https://www.karmactive.com/cpsc-infant-support-cushion-warning-pishuw-baby-bliss-restnest/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Bob Telmosse Foundation Annual Christmas Giveaway — Dec. 19 in COS",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "COS families: the Bob Telmosse Christmas Giveaway is Dec. 19, 9 a.m.–3 p.m. at the Colorado Springs Event Center. Kids get a book, stuffed animal, and toy — plus a bike raffle. Free. Running since 1983. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 262
+        }
+      ],
+      "facebook": {
+        "long_form": "Colorado Springs has a Christmas tradition that's been going strong since 1983, and it's back on December 19.\n\nThe Bob Telmosse Foundation Annual Christmas Giveaway runs 9 a.m.–3 p.m. at the Colorado Springs Event Center. Every child who attends in person receives a book, a stuffed animal, and an age-appropriate toy. Kids are also entered to win a bike.\n\nThe event is completely free for families, and it's one of those Colorado Springs institutions that tends to draw massive crowds every year — the foundation has served thousands of families over the decades.\n\nKids need to be there in person to receive gifts, so this isn't a registration event — just show up during the window and your child gets a gift.\n\nIf you're looking for a free holiday activity with the kids that also gives them something to take home, mark December 19 on your calendar. The Colorado Springs Event Center is on the south end of COS near the Powers corridor.\n\nWho else grew up going to this giveaway? 🎁\n\n**Posting window:** 8:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-bob-telmosse-christmas-giveaway-december-19-cos.html",
+        "headline": "Colorado Springs' Annual Bob Telmosse Christmas Giveaway Returns December 19",
+        "word_count": 489
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Bob Telmosse Christmas Giveaway\n\n#### Image Concept 3A — Social (1200x675 / X format)\n**Prompt:** A joyful scene of a diverse group of young children (ages 3–8) sitting around colorfully wrapped gift boxes in a bright community center with holiday decorations. Warm festive lighting, red and green accents, natural smiles. Photorealistic, candid feel. Leave the bottom third of the image largely uncluttered for text overlay. No text, no recognizable faces of real people.\n\n#### Image Concept 3B — Social (1200x630 / Facebook format)\n**Prompt:** A single young child (around age 5, gender-neutral, diverse representation) holding a wrapped gift box with a big smile in a holiday-decorated indoor setting. Warm golden and red tones. Festive but approachable. Clean lower portion for text overlay. Photorealistic, no text, no product branding.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Bob Telmosse Christmas Giveaway\n**Event facts (MEDIUM — 2026 date from aggregator listing; event history from multiple historical sources):**\n- Annual Colorado Springs tradition since 1983\n- 2026 date: December 19, 9 a.m.–3 p.m.\n- Venue: Colorado Springs Event Center (Norris-Penrose area) — historical venue per KOAA\n- Each child receives: book, stuffed animal, age-appropriate toy, bike raffle chance\n- Kids must be present to receive gifts\n- Approximately 44th annual event in 2026\n- Historically serves thousands of COS families\n**Confidence flags:**\n- MEDIUM: 2026 specific date and venue — from aggregator listing, not Foundation's own site\n- Do NOT cite specific capacity numbers or crowd estimates without HIGH source\n- Recommend: writers verify via Google search \"Bob Telmosse Foundation 2026\" before final edit\n**Sources:**\n- Gazette historical coverage: https://gazette.com/2024/12/14/annual-staple-christmas-giveaway-events-spread-the-holiday-cheer-across-colorado-springs/\n- CSPM historical reference: https://www.cspm.org/?p=22456\n- KOAA historical: https://koaa.com/news/covering-colorado/the-40th-annual-bob-telmosse-giveaway-draws-some-of-their-largest-crowds-yet",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Gazette historical coverage",
+          "url": "https://gazette.com/2024/12/14/annual-staple-christmas-giveaway-events-spread-the-holiday-cheer-across-colorado-springs/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "CSPM historical reference",
+          "url": "https://www.cspm.org/?p=22456",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "KOAA historical",
+          "url": "https://koaa.com/news/covering-colorado/the-40th-annual-bob-telmosse-giveaway-draws-some-of-their-largest-crowds-yet",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Colorado Springs Gazette",
+          "url": "https://gazette.com",
+          "official": false,
+          "found_in": [
+            "articles/article-03-bob-telmosse-christmas-giveaway-december-19-cos.html"
+          ]
+        },
+        {
+          "name": "KOAA",
+          "url": "https://koaa.com",
+          "official": false,
+          "found_in": [
+            "articles/article-03-bob-telmosse-christmas-giveaway-december-19-cos.html"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Free PPLD Holiday Storytimes for COS Kids — Dec. 11–22",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Free holiday storytimes at Pikes Peak Library this week and next. Dec. 12: Sensory Storytime + Toddler Time. More dates through Dec. 22. Check ppld.org for the full schedule and current hours. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 252
+        }
+      ],
+      "facebook": {
+        "long_form": "Looking for free activities for your kids over the next couple of weeks? Pikes Peak Library District has you covered.\n\nPPLD is hosting a series of holiday storytimes through December 22, spread across multiple Colorado Springs branches. Here's what's on the schedule:\n\nSaturday, Dec. 12 at Library 21c: Sensory Storytime at 10:30 a.m. in the Children's Room — this one has sensory accommodations available, which makes it a good option for families with kids who benefit from that environment.\n\nSaturday, Dec. 12 at Old Colorado City Library: Toddler Time at 10:30 a.m., open to ages 0–12.\n\nMonday, Dec. 14 at Library 21c Children's Room: Storytime at 9:30 a.m. for ages 0–5.\n\nTuesday, Dec. 22 at Fountain Library and Monument Library: Storytimes at 10:30 a.m. for ages 0–12 at both locations.\n\nAll events are free. PPLD has branches across Colorado Springs, so there's likely one near you. Check ppld.org for the most current hours and to confirm library availability before you go.\n\nWhich branch is closest to your family? 📚\n\n**Posting window:** 3:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-ppld-holiday-storytimes-december-2026.html",
+        "headline": "Free PPLD Holiday Storytimes for Colorado Springs Families: December 2026",
+        "word_count": 591
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "PPLD Holiday Storytimes\n\n#### Image Concept 4A — Social (1200x675 / X format)\n**Prompt:** A cozy library storytime scene: a small group of toddlers and young children (ages 1–5) seated on colorful floor cushions in a bright, cheerful children's library space. Books on shelves in background, soft warm lighting, one adult reader partially visible. Happy, engaged children. Leave bottom third clear for text overlay. No text, photorealistic.\n\n#### Image Concept 4B — Social (1200x630 / Facebook format)\n**Prompt:** A close-up of a child's hands holding an open picture book with colorful illustrations, sitting on a bright patterned rug in a library. Warm, inviting colors — blues and oranges. Shallow depth of field with soft background blur. Clean space in lower portion for text overlay. Photorealistic, no text visible in the image.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "PPLD Holiday Storytimes\n**Event schedule (MEDIUM — PPLD official event calendar snippets; verify at ppld.org):**\n- Dec. 11 (Fri): Storytime 10:30–11:15 a.m. — Sensory Accommodations Kit available\n- Confidence: MEDIUM — flag possible library closure Dec. 10–11 for ILS upgrade (may be from 2025, not confirmed 2026)\n- Dec. 12 (Sat): Sensory Storytime 10:30 a.m., Library 21c Children's Room\n- Dec. 12 (Sat): Toddler Time 10:30 a.m., Old Colorado City Library (ages 0–12)\n- Dec. 14 (Mon): Storytime 9:30 a.m., Library 21c Children's Room (ages 0–5)\n- Dec. 22 (Tue): Storytimes at Fountain Library and Monument Library at 10:30 a.m. (ages 0–12)\n- All events free; Pikes Peak Library District operates multiple COS branches\n**Decision on ILS closure:** Write article with events starting Dec. 12 to avoid any risk of wrong dates on Dec. 11 closure question. Social posts can note \"check ppld.org for today's hours.\"\n**Sources:**\n- https://ppld.librarymarket.com (PPLD official event calendar — MEDIUM confidence; partial snippets)\n- Recommend: verify current calendar at ppld.org before publishing",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Pikes Peak Library District",
+          "url": "https://ppld.org",
+          "official": true,
+          "found_in": [
+            "articles/article-04-ppld-holiday-storytimes-december-2026.html"
+          ]
+        },
+        {
+          "name": "ppld.librarymarket.com",
+          "url": "https://ppld.librarymarket.com",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "D11 Superintendent Investigation — What Parents Need to Know",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "D11 update: CSEA is demanding release of the independent investigation into D11 leadership. A \"Message Mile\" march on Uintah Street took place in November. Watch for board meeting updates in December and January. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 272
+        }
+      ],
+      "facebook": {
+        "long_form": "D11 families have been asking questions about the district's leadership for weeks — and there's still a lot the district hasn't said publicly.\n\nHere's where things stand. The Colorado Springs Education Association (CSEA) — the teacher union — has been demanding the public release of an independent, third-party investigation into allegations against Superintendent Michael Gaal and Deputy Superintendent Brandan Comfort. The specific nature of those allegations hasn't been officially released by the district.\n\nIn November, educators and parents organized a \"Message Mile\" march on Uintah Street, calling for transparency from D11 leadership. That kind of public action from teachers is a signal that the frustration isn't just one or two voices.\n\nSeparately, D11 also updated its enrollment picture in November. The district identified 11 schools that meet the state's criteria for being \"underused\" — but administrators were clear: they are NOT planning to close schools. The proposed approach is co-location, where multiple programs share a building.\n\nThe school board has three new members who took their seats after the November 2025 election. December and January board meetings are expected to address investigation results and the district's transition plans.\n\nWe'll be watching and keeping families updated as more information becomes available.\n\nWhat questions do you want answered about D11 leadership right now? 👇\n\n**Posting window:** 5:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-d11-superintendent-investigation-parents-guide.html",
+        "headline": "D11 Superintendent Investigation: What Colorado Springs Parents Need to Know",
+        "word_count": 643
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "D11 Superintendent Investigation\n\n#### Image Concept 5A — Social (1200x675 / X format)\n**Prompt:** A wide exterior shot of a modern American public school building in Colorado at midday — brick or stone facade, clear sky, American flag. Serious but neutral tone. Warm autumn/early winter light, bare trees visible. Clean lower third for text overlay. No text visible on building, no identifiable school name, photorealistic.\n\n#### Image Concept 5B — Social (1200x630 / Facebook format)\n**Prompt:** An aerial or slightly elevated view of a school district administrative building — a civic/government-style building in a mid-size Colorado city setting, surrounded by parking and walkways, clear winter sky. Serious, informational mood. Neutral tones — beige, gray, blue sky. Leave bottom third clear for text overlay. Photorealistic, no identifying text or signage visible."
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "D11 Superintendent Investigation\n**Key facts (MEDIUM — KRDO local news reporting, two separate articles):**\n- Superintendent: Michael Gaal; Deputy Superintendent: Brandan Comfort\n- Investigation: independent third-party; allegations not publicly specified in sources\n- CSEA demand: public release of investigation results\n- November 2026 \"Message Mile\" march: educators and parents on Uintah Street, calling for transparency from D11 leadership\n- Enrollment updates (Nov 18–19, 2026): 11 schools meet state criteria for \"underused\"; D11 says enrollment has INCREASED; pursuing co-location, NOT closing schools\n- Board context: 3 new board members seated after November 2025 election\n- Next steps: investigation results expected at December/January board meetings\n**Confidence flags:**\n- MEDIUM: nature of allegations against Gaal/Comfort not publicly released\n- Do NOT speculate on nature of allegations in article — report only what's confirmed\n- MEDIUM: investigation timeline from KRDO — single-outlet reporting\n**Sources:**\n- https://krdo.com/news/2026/11/10/colorado-springs-school-district-protest/\n- https://krdo.com/news/2026/11/19/d11-enrollment-school-capacity/\n- https://www.flashalert.net/id/CSD11",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Colorado Springs School District 11",
+          "url": "https://www.d11.org",
+          "official": true,
+          "found_in": [
+            "articles/article-05-d11-superintendent-investigation-parents-guide.html"
+          ]
+        },
+        {
+          "name": "krdo.com",
+          "url": "https://krdo.com/news/2026/11/10/colorado-springs-school-district-protest/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "krdo.com",
+          "url": "https://krdo.com/news/2026/11/19/d11-enrollment-school-capacity/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "flashalert.net",
+          "url": "https://www.flashalert.net/id/CSD11",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "| MEDIUM | School District | d11 | est/",
+          "url": "https://krdo.com/news/2026/11/19/d11-enrollment-",
+          "official": false,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
