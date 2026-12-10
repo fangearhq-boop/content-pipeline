@@ -2,6 +2,45 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-12-10
+
+### STORY 1: Grant Thornton Invitational Preview — Korda/Brennan Favorites
+- **Tier:** 1
+- **Category:** Grant Thornton Invitational / LPGA / PGA Tour / Naples Florida / Nelly Korda / Michael Brennan / mixed team
+- **Key facts:** Dec 11-13 Tiburón Golf Club Naples FL; $4.1M purse; 16 mixed teams; Korda/Brennan top pairing; Dec 11 Golf Channel/ESPN+; NBC final round
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: PGA Tour Q-School Final Stage at TPC Sawgrass
+- **Tier:** 1
+- **Category:** PGA Tour / Q-School Final Stage / TPC Sawgrass / Tour Cards / 2027 Season
+- **Key facts:** Dec 10-13 TPC Sawgrass Ponte Vedra Beach FL; 156 players competing; 25 cards available for 2027 season; Golf Channel coverage; former Tour players and KFT graduates
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: 2027 PGA Tour Schedule Breakdown — 36 Events
+- **Tier:** 1
+- **Category:** PGA Tour / 2027 Schedule / American Express / Augusta National / Pebble Beach / St Andrews / Sompo Championship / Silverado
+- **Key facts:** 36-event slate; Sentry to Torrey Pines; AmEx Jan 21-24 at PGA West; Majors at Augusta/Frisco/Pebble Beach/St Andrews; new Sompo Championship Napa; last season before two-tier format
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: Tiger Woods 2027 Plans — Farmers and Genesis Targets
+- **Tier:** 2
+- **Category:** Tiger Woods / 2027 PGA Tour / Farmers Insurance Open / Genesis Invitational / Torrey Pines / Riviera / comeback
+- **Key facts:** Completed 72 holes at Hero World Challenge Dec; targeting Farmers at Torrey Pines Jan; Genesis Invitational (TGR Foundation event) Feb; body/health still determining factor
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: PGA Tour Champions 2027 Schedule Announced
+- **Tier:** 2
+- **Category:** PGA Tour Champions / 2027 Schedule / Charles Schwab Cup / Senior Golf
+- **Key facts:** Schedule announced Oct 28; full calendar through Charles Schwab Cup finale; five senior major championships; accessible ticket prices; multiple regional markets
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+---
+
 ## 2026-12-09
 
 ### STORY 1: Scheffler's Historic 2026 Season — Player of the Year, Stats Breakdown

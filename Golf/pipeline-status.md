@@ -1,10 +1,31 @@
 # Golf Fanrecap — Pipeline Status
 
-## Last Run: 2026-12-09
+## Last Run: 2026-12-10
 
 **Status:** COMPLETE (with known proxy limitations)
 
 ## Pipeline Run Log
+
+### 2026-12-10 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 29 claims, HIGH: 54; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 8 tweets, 0 FB posts, 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (23 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: Grant Thornton Invitational opens Friday — Tiburón Naples FL; $4.1M purse; Korda/Brennan favorites (Ryan Calloway)
+2. T1 NEW: PGA Tour Q-School Final Stage at TPC Sawgrass — 156 players; 25 cards for 2027 season; Golf Channel (Jake Torres)
+3. T1 NEW: 2027 PGA Tour Schedule — 36 events; Sentry to Torrey Pines; AmEx Jan 21-24; Majors Augusta/Frisco/Pebble/St Andrews; Sompo Championship Napa (Marcus Cole)
+4. T2 NEW: Tiger Woods 2027 plans — Farmers and Genesis targeted; 72 holes at Hero milestone (Jake Torres)
+5. T2 NEW: PGA Tour Champions 2027 schedule announced Oct 28 — full slate through Charles Schwab Cup finale (Ryan Calloway)
+
+---
 
 ### 2026-12-09 ✅ (Automated)
 - Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
