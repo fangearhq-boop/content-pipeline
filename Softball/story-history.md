@@ -3,6 +3,61 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2026-12-10
+
+### Story 1: Dead Period Day 3 — The Art of Closing Without a Campus Visit
+- **Date:** 2026-12-10
+- **Tier:** 1
+- **Classification:** FOLLOW UP (dead period Day 3 of 5; Dec 8–12)
+- **Angle:** How coaches recruit during a dead period — phone/DM only. What they can't do vs. what works. 72-hour sprint starts Dec 12. Programs with pre-December relationships win this stretch.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dead period lift Dec 12 — final visit window opens
+  - Any commitments announced during dead period
+  - Dec 15 portal close — final scoreboard
+
+### Story 2: Saylor Davis — Day 10, Five Days Left to Decide
+- **Date:** 2026-12-10
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–9 covered; still uncommitted)
+- **Angle:** Day 10, still uncommitted. Dead period prohibits visits. Arizona frontrunner. Ole Miss, Auburn, TAMU competing. 5 days left. Dead period lifts Dec 12 — final visit window opens before Dec 15 close.
+- **Content Produced:** Article (article-02, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected Dec 10–15)
+  - Final campus visit Dec 12–15 if she waits for dead period lift
+
+### Story 3: Arizona's December Checklist — Harrison and Yoder In, Davis the Missing Piece
+- **Date:** 2026-12-10
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Arizona portal activity — ongoing)
+- **Angle:** Arizona has done real work: Harrison (SA, 2.41 ERA, 204K) in, Yoder (Liberty LHP) in, Shockey (Big 12 DPOY) returning. Davis is the final piece. Without her, Arizona has a good staff. With her, a WCWS-caliber rotation.
+- **Content Produced:** Article (article-03, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Davis commitment to Arizona (or not) Dec 10–15
+  - Arizona 2027 preseason ranking impact
+
+### Story 4: Oklahoma's One Missing Piece — Five Days to Answer the Question
+- **Date:** 2026-12-10
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU portal needs — ongoing)
+- **Angle:** OU has No. 1 D1Softball class, Wells/Kavan returning, Hutchens enrolled. The only open question: a veteran portal arm. 5 days left. Guachino (3yr, Ole Miss, 16-11 3.43 ERA) + Lowry capable but OU wants proven ace.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - OU portal arm commitment Dec 10–15
+  - OU 2027 preseason ranking/national title conversation
+
+### Story 5: December Portal Scoreboard — Five Days Left, Final Grades
+- **Date:** 2026-12-10
+- **Tier:** 2
+- **Classification:** FOLLOW UP (portal scoreboard tracking; prior grades Dec 9)
+- **Angle:** Tennessee A, Florida A, LSU B+, Texas B+, Arizona B (needs Davis), OU B (needs arm). 5 days left, dead period through Dec 12. Final grades written Dec 15.
+- **Content Produced:** Article (article-05, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Grade updates if commits happen Dec 10–15
+  - Final scoreboard Dec 15
+
+---
+
 ## Pipeline Run: 2026-12-09
 
 ### Story 1: Dead Period Day 2 — The Silent Stretch Settles In
