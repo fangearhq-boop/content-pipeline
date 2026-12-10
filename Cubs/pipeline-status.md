@@ -1,32 +1,39 @@
-# Cubs Pipeline Status — Updated 2026-12-09
+# Cubs Pipeline Status — Updated 2026-12-10
 
 ## Latest Run
-- **Date:** 2026-12-09 (Wednesday — Off day. MLB LOCKOUT DAY 8 — TALKS RESUMING THURSDAY (Dec. 10), first formal session since lockout began Dec. 2. Second session Dec. 17. 2021-22 lockout went 43 days before first meeting. Minor league Rule 5 Draft ran online today (Cubs farm intact — Wiggins/McCullough protected). Arozarena frozen. Corner OF wide open. Cardinals 77-85 rebuild, Brewers quiet.)
+- **Date:** 2026-12-10 (Thursday — Off day. MLB LOCKOUT DAY 9 — FIRST FORMAL SESSION TODAY in Manhattan. MLB offer: $258.3M cap/$180.2M floor/2028 start. MLBPA: no cap. "Modest progress" per one report. Next session Dec. 17. Cubs rotation reckoning: Imanaga/Rangers, Gausman/Tigers, Boyd/Rays, Holmes/Dodgers, Peterson/Rockies — FIVE starters gone. Sato locked in (.306/39 HR/106 RBI/196 wRC+, $120M/6yr). Hartshorn: .284/.407/.518, 23 HR, 112 RBI, 17 SB at 19. Woodruff derby: Cardinals + Brewers both want him.)
 - **Stories:** 6
 - **X posts:** 6
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled — 6 stories, 6 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00/11:00 PM CT). Story 6 recap_longform intentionally >280 chars (1,373 chars — X Premium long post, type=recap_longform). Stories 1–5 in 265–278 chars range.
-- **07-content-data.json:** ✅ Valid JSON, all 6 posts with posting_time (6–11 PM CT). Char counts: 265/277/278/266/270/1373. Stories 1–5 all within 280 ✅. Story 6 recap_longform exception ✅.
+- **Compiler:** ✅ Valid JSON compiled — 6 stories, 6 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00/11:00 PM CT). Story 6 recap_longform intentionally >280 chars (1,646 chars — X Premium long post, type=recap_longform). Stories 1–5 in 261–279 chars range. Compile script reported ERROR for Story 6 char count — non-blocking, recap_longform exception.
+- **07-content-data.json:** ✅ Valid JSON, all 6 posts with posting_time (6–11 PM CT). Char counts: 272/269/277/261/268/1646. Stories 1–5 all within 280 ✅. Story 6 recap_longform exception ✅.
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. HIGH: Talks resuming Thursday (Washington Post + ESPN + MLB Trade Rumors Dec. 8 — 3 independent sources); 43 days without meeting in 2021-22 (Washington Post); 2021-22 lockout 99 days / 91 games canceled (widely confirmed); Cubs protected Wiggins/McCullough (BVM Sports Nov. 17); McCullough 3.27 ERA / 62 K in 13 starts (BVM Sports + SI); Sato 39 HRs (prior research); Cardinals 77-85 (prior research); Brewers WS champs (prior research); Cubs $240M+ (calculation: Rogers $120M + Sato $120M + Itoh $8M). MEDIUM: second session Dec. 17 (CBC + MLB Trade Rumors); Arozarena Cubs projection (Cubs HQ + Yardbarker — framed as projection); McCullough No. 29 prospect (SI).
-- **Note:** 10 significant findings applied — most comprehensive insights application to date. hashtag_count=1 WINNER (delta=0.732, large) override continued (22nd+ consecutive day). ZERO MORNING POSTS (morning_06_12 LOSER, delta=0.722, large). ALL 6 POSTS in evening window (6–11 PM CT — evening_18_24 WINNER). len_260+ WINNER (delta=0.744, largest finding): all standard tweets in 265–278 range. has_allcaps WINNER (delta=0.448, medium). has_stat WINNER (delta=0.371, medium). recap_longform WINNER: Story 6 at 11:00 PM CT.
+- **Fact-check:** ✅ PASS overall. HIGH: Talks today confirmed (ESPN/NBC Sports/multiple); First session since Dec. 2 (multiple); MLB cap $258.3M/$180.2M (ESPN); Imanaga/Rangers 3yr/$51M (Wikipedia + multiple); Gausman/Tigers (multiple); Rogers + Itoh added (MLB Trade Rumors); Sato .306/39/106/196 wRC+ $120M/6yr (UPI + Yahoo + Fantasy Alarm); Hartshorn .284/.407/.518/23/112/17 (MLB.com + MiLB.com); Cardinals 77-85 (multiple). MEDIUM: "Modest progress" (TLDRDailyNews only — framed in recap as "one report says"); Boyd/Holmes/Peterson destinations (ChiSportsNation only — framed as "where they are now" per reporting); Cardinals/Woodruff interest (Goold/Yahoo — 1 outlet).
+- **Note:** 10 significant findings applied. hashtag_count=1 WINNER (delta=0.688, large) override continued. ZERO MORNING POSTS (morning_06_12 LOSER, delta=0.776, large). ALL 6 POSTS in evening window (6–11 PM CT — evening_18_24 WINNER). len_260+ WINNER: all standard tweets in 261–279 range. has_allcaps WINNER. has_stat WINNER. recap_longform WINNER at 11:00 PM CT.
 
-## Insights Summary (2026-12-09 run — from 2026-12-09T08:30 UTC snapshot)
-- **Generated:** 2026-12-09T08:30:01.196916+00:00
+## Insights Summary (2026-12-10 run — from 2026-12-10T08:30 UTC snapshot)
+- **Generated:** 2026-12-10T08:30:00.451571+00:00
 - **Significant findings:** 10
-  1. `content_type=x_article` LOSER — delta=0.744 (large). 0 article posts. ✅
-  2. `len_bucket=260+` WINNER — delta=0.744 (large). All standard tweets 265–278 chars. ✅
-  3. `len_bucket=<140` LOSER — delta=0.744 (large). No tweets under 140 chars. ✅
-  4. `hashtag_count=0` LOSER — delta=0.732 (large). No tweets with 0 hashtags. ✅
-  5. `hashtag_count=1` WINNER — delta=0.732 (large). 1 hashtag (#Cubs) in all 6 tweets. ✅ Override applied.
-  6. `posting_window=morning_06_12` LOSER — delta=0.722 (large). 0 morning posts. ✅
-  7. `posting_window=evening_18_24` WINNER — delta=0.580 (large). All 6 posts in 6:00–11:00 PM CT. ✅
-  8. `content_type=recap_longform` WINNER — delta=0.549 (large). Story 6 recap_longform at 11:00 PM CT. ✅
-  9. `has_allcaps` WINNER — delta=0.448 (medium). ALL CAPS in every tweet. ✅
-  10. `has_stat` WINNER — delta=0.371 (medium). Stat in every tweet. ✅
+  1. `content_type=x_article` LOSER — delta=0.789 (large). 0 article posts. ✅
+  2. `len_bucket=260+` WINNER — delta=0.789 (large). All standard tweets 261–279 chars. ✅
+  3. `len_bucket=<140` LOSER — delta=0.789 (large). No tweets under 140 chars. ✅
+  4. `posting_window=morning_06_12` LOSER — delta=0.776 (large). 0 morning posts. ✅
+  5. `hashtag_count=0` LOSER — delta=0.688 (large). No tweets with 0 hashtags. ✅
+  6. `hashtag_count=1` WINNER — delta=0.688 (large). 1 hashtag (#Cubs) in all 6 tweets. ✅ Override applied.
+  7. `posting_window=evening_18_24` WINNER — delta=0.600 (large). All 6 posts in 6:00–11:00 PM CT. ✅
+  8. `content_type=recap_longform` WINNER — delta=0.564 (large). Story 6 recap_longform at 11:00 PM CT. ✅
+  9. `has_allcaps` WINNER — delta=0.519 (large). ALL CAPS in every tweet. ✅
+  10. `has_stat` WINNER — delta=0.369 (medium). Stat in every tweet. ✅
 
 ## Pipeline Run Log
+
+### 2026-12-10 — Thursday (Off day — MLB Lockout Day 9)
+- 6 stories | 6 X posts | JSON compiled | Fact-check PASS (HIGH: talks today confirmed by ESPN/NBC/multiple; MLB cap figures from ESPN; Imanaga/Rangers from Wikipedia+multiple; Sato stats from UPI+Yahoo+Fantasy Alarm; Hartshorn stats from MLB.com+MiLB.com; Cardinals 77-85 from multiple. MEDIUM: modest progress TLDRDailyNews only; Boyd/Holmes/Peterson ChiSportsNation only)
+- MLB Lockout Day 9 — FIRST formal talks today (modest progress, cap wall unchanged, next Dec. 17) | Rotation reckoning (5 starters gone: Rangers/Tigers/Rays/Dodgers/Rockies) | Sato NPB Triple Crown (.306/39/106) | Hartshorn farm report (.284/.407/.518, 23 HRs, 19 yrs) | Rival watch (Woodruff derby: Cardinals + Brewers) | Nightly recap longform (Day 9 digest)
+- Insights: 10 findings — len_260+ WINNER (261–279), morning_06_12 LOSER (0 morning), hashtag_count=1 WINNER (override), evening_18_24 WINNER (all 6 in 6–11 PM), recap_longform WINNER, has_allcaps WINNER, has_stat WINNER
+- Char counts: 272/269/277/261/268/1646 (1–5 within 280 ✅, 6 recap_longform exception ✅)
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ### 2026-12-09 — Wednesday (Off day — MLB Lockout Day 8)
 - 6 stories | 6 X posts | JSON compiled | Fact-check PASS (HIGH: talks resuming Thursday confirmed by WaPo+ESPN+MLBTradeRumors; 43 days 2021-22 gap confirmed; McCullough 3.27 ERA/62K; Sato 39 HRs; Cardinals 77-85; Brewers WS; Cubs $240M+)

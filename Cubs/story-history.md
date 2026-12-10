@@ -5,6 +5,62 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-10 (OFF DAY — Thursday. Offseason. MLB LOCKOUT DAY 9 — FIRST FORMAL SESSION TODAY in Manhattan. MLB offer: $258.3M cap/$180.2M floor/2028 start. MLBPA: no cap. "Modest progress" per one report. Next session Dec. 17. Cubs rotation reckoning: Imanaga/Rangers, Gausman/Tigers, Boyd/Rays, Holmes/Dodgers, Peterson/Rockies — FIVE starters gone. Cubs have Rogers + Itoh. Sato locked in (NPB Triple Crown: .306/39 HR/106 RBI/196 wRC+, $120M/6yr). Hartshorn: .284/.407/.518, 23 HR, 112 RBI, 17 SB at age 19. Woodruff derby: Cardinals + Brewers both want him. Insights: 10 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override continued) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER + has_stat WINNER.)
+
+### STORY 1: MLB Lockout Day 9 — Talks Happen Today, Modest Progress
+- **Angle:** FOLLOW UP — FIRST formal session between MLB and MLBPA since lockout began Dec. 2. Sat down in Manhattan. MLB offer: $258.3M cap, $180.2M floor, start 2028. MLBPA: no cap, period. "Modest progress" per one report. Fundamental impasse unchanged. Next session Dec. 17. Day 9 vs. 43 days in '21-22 before first meeting.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 273 chars)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session → next formal meeting
+  - Any deal progress (or breakdown) → breaking news
+  - Lockout Day 10+ → continue countdown series
+
+### STORY 2: Cubs Rotation Reckoning — FIVE Starters Gone
+- **Angle:** NEW STORY — Comprehensive single-post on the rotation exodus: Imanaga (Rangers, 3yr/$51M), Gausman (Tigers), Boyd (Rays), Holmes (Dodgers), Peterson (Rockies). Five pitchers gone. Left: Steele (recovering), Horton, Rogers, Itoh. Construction zone. Lockout froze the market for more help.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 271 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Cubs sign rotation arm → new post
+  - Steele recovery update → standalone story
+  - Horton 2027 projection → feature post
+
+### STORY 3: Teruaki Sato — NPB Triple Crown, the Cornerstone Locked In
+- **Angle:** NEW STORY — Sato's 2026 NPB stats front and center: .306/.383/.609, 39 HRs, 106 RBI, 196 wRC+, Triple Crown, MVP. 6yr/$120M signed pre-lockout. The Cubs' locked-in cleanup hitter while rivals are frozen.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 279 chars)
+- **Follow-Up Opportunities:**
+  - Sato spring training arrival → first look in MLB
+  - MLB debut (spring/regular season) → big moment post
+  - Projection updates → stat-based preview
+
+### STORY 4: Josiah Hartshorn — The Farm Report
+- **Angle:** NEW STORY — Hartshorn at 19: .284/.407/.518, 23 HRs, 112 RBI, 17 SB across three levels. No. 1 Cubs prospect. The pipeline is growing while the lockout drags.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, 262 chars)
+- **Follow-Up Opportunities:**
+  - Hartshorn spring training assignment → next step
+  - 2027 minor league season start → early-season prospect post
+  - Prospect rankings update → feature post
+
+### STORY 5: NL Central Rival Watch — Woodruff Derby
+- **Angle:** FOLLOW UP — Both Cardinals and Brewers reportedly want Brandon Woodruff. Cardinals (77-85) could accelerate rebuild. Brewers (WS champs) would get stronger. Either outcome bad for Cubs. Lockout means nothing signed yet.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, 269 chars)
+- **Follow-Up Opportunities:**
+  - Woodruff signs (post-lockout) → breaking news
+  - Cardinals/Brewers add other arms → updated rival watch
+
+### STORY 6: Nightly Recap Longform — Lockout Day 9 Digest
+- **Angle:** RECAP LONGFORM — Full Day 9 accounting: first session happened (modest progress, cap wall unchanged), rotation five losses, Sato locked in, Hartshorn development, Woodruff derby. Cubs are good — baseball keeps making everyone wait.
+- **Tier:** 2 (recap)
+- **Content Type:** recap_longform (X Premium long post, 1,646 chars)
+- **Content Produced:** X Text Post (1 post — 11:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap series through lockout (Day 10+)
+
+---
+
 ## 2026-12-09 (OFF DAY — Wednesday. Offseason. MLB LOCKOUT DAY 8 — TALKS RESUMING THURSDAY (Dec. 10) — first formal session since lockout began Dec. 2, second session Dec. 17. 2021-22 lockout went 43 days before first meeting; we're 8 days in. Salary cap still the wall. Minor league Rule 5 Draft ran online today (2 PM ET) — Cubs farm intact (Wiggins No. 6 + McCullough protected pre-lockout). Arozarena still frozen in FA. Corner OF wide open (Suzuki gone, Happ FA, Shaw/Ramirez internal). Cardinals 77-85 rebuild. Brewers quiet. Insights: 10 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override continued) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER + has_stat WINNER.)
 
 ### STORY 1: MLB Talks Resuming Thursday — First Meeting Since Lockout
