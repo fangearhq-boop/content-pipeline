@@ -33,6 +33,8 @@ Repeat this block for each story (1 through N). Each story gets 1-2 text posts (
 
 **Character count:** Do NOT put `[CHARACTER COUNT: XX/280]` tags inside code blocks — they inflate the real tweet length and will appear as tweet text. The `verify-facts.py` script (Step 10) calculates accurate counts automatically. If you need a reference count, place it *outside* the code block as a markdown note.
 
+<!-- d462 --> **Pending a physical (d462):** a short X text post may put the player on the team for an agreed deal that is pending a physical (for example "[Player] is a [team member]" or "[Player] joins the [team]"). The qualifier is optional on short posts: do not require it, and do not flag or rewrite a short post for leaving it out. Long-form content states the physical (see the Facebook long-form and Articles formats). A post of 280 characters or fewer counts as short-form here, even in a recap slot.
+
 #### Image Post — {POSTING_WINDOW}
 
 ```
