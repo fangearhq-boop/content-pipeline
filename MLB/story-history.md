@@ -5,6 +5,60 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 11, 2026
+
+### Story 1: CBA Session Post-Game — MLBPA Rejected 154-Game Proposal, Next Meeting Dec 17
+- **Date:** 2026-12-11
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (first formal CBA bargaining session Dec 10 ended without progress; MLBPA rejected 154-game season and expanded DS proposals)
+- **Angle:** Dec 10 session in New York: MLBPA rejected MLB's 154-game regular season proposal and expanded best-of-7 Division Series format. No movement on salary cap (MLB: $258.2M ceiling/$180.2M floor; MLBPA: refuses cap). Next session Dec 17. P&C Feb 13 (64 days); OD March 24 (104 days).
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 17 session outcome
+  - MLBPA counter-proposal details
+  - Spring training risk if no deal by mid-January
+
+### Story 2: Buster Posey's Hall of Fame Case — The Perfect Backstop Built for October
+- **Date:** 2026-12-11
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (HOF ballot introduced Dec 9; first-year candidate deep feature)
+- **Angle:** Posey first-year 2027 HOF ballot. Career .302/.372, NL MVP 2012, ROY 2010, 3 WS titles (2010/2012/2014), 6 All-Stars, ~45 WAR. OPS+ 129 (2nd all-time catchers min 1,000 games, behind Piazza). 1,500+ hits, 158 HR. Retired after 2021. First-ballot lock. Entire career SF Giants.
+- **Content Produced:** Article (article-02, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - HOF voting results (announced January)
+  - Induction ceremony July 2027
+
+### Story 3: MLB's 154-Game Season Proposal — Why It Was Dead on Arrival
+- **Date:** 2026-12-11
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** 8 fewer games = estimated $200M less total player salary league-wide. MLBPA rejected immediately in Dec 10 session. 162-game season standard since 1962. Paired with expanded DS (best-of-7), also rejected. Financial analysis of why the proposal was always a non-starter.
+- **Content Produced:** Article (article-03, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Alternative schedule proposals from either side
+
+### Story 4: Randy Arozarena and the Players Waiting Out the Lockout
+- **Date:** 2026-12-11
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (Frozen 46 from Dec 10; spotlight on Arozarena specifically)
+- **Angle:** Arozarena profile: 26 HR/79 RBI/113 runs/5.7 WAR/6 consecutive 20-20 seasons; declined $15.65M QO; Blue Jays frontrunner; market $100M+. All frozen. Brandon Lowe (35 HR/4.9 fWAR) also frozen. 46+ unsigned free agents. Next session Dec 17.
+- **Content Produced:** Article (article-04, Marcus Cole), 2 X posts, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Free agent market reopening when CBA agreed
+  - Arozarena/Lowe signing announcements
+
+### Story 5: Finding the Middle Ground — What a CBA Deal Looks Like
+- **Date:** 2026-12-11
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** 2021-22 lockout (99 days) framework: CBT threshold increases, pre-arb bonus pool, minimum salary hikes, expanded playoffs. No hard cap; MLBPA principle preserved. Same blueprint available now. MLB reserves ~$2.25-2.5B; MLBPA ~$519M assets/$415M cash. Dec 17 is next session; mid-January is spring training save deadline.
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 17 session outcome
+  - Framework agreement announcement
+
+---
+
 ## December 10, 2026
 
 ### Story 1: CBA Talks Resume Day 9 — First Formal Session Since Lockout Began
