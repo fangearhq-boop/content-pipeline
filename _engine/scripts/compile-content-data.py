@@ -25,9 +25,11 @@ from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import story_sources  # noqa: E402  (sibling module; this file's name is hyphenated)
+import post_types  # noqa: E402
 
-# Fix Unicode output on Windows console
-if sys.platform == 'win32':
+# Fix Unicode output on Windows console (once: a second load of this module,
+# e.g. two test files importing it by path, must not re-wrap and close stdout)
+if sys.platform == 'win32' and (getattr(sys.stdout, 'encoding', '') or '').lower() != 'utf-8':
     import io
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
     sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8', errors='replace')
@@ -189,10 +191,12 @@ def parse_daily_brief(content):
 # X Posts parser
 # ---------------------------------------------------------------------------
 
-def parse_x_posts(content, brief_stories):
+def parse_x_posts(content, brief_stories, post_type_diagnostics=None):
     """
     Parse X/Twitter posts file into structured tweet data.
     Returns dict: story_num -> list of tweet dicts.
+    ``post_type_diagnostics`` (a list) collects ('warning'|'error', message)
+    tuples about POST_TYPE tags.
     """
     result = {}
 
@@ -210,6 +214,8 @@ def parse_x_posts(content, brief_stories):
         lines = story_body.split('\n')
         title = lines[0].strip() if lines else ''
 
+        pt_issues, pt_fences = post_types.story_tags(story_id, story_body)
+
         # Try extracting tweets by **Post XY** labels
         tweets = _extract_by_post_labels(story_body, story_id)
 
@@ -220,6 +226,28 @@ def parse_x_posts(content, brief_stories):
         # Final fallback: treat entire content as one tweet
         if not tweets:
             tweets = _extract_single_tweet(story_body, story_id, title)
+
+        # A post whose text still holds a POST_TYPE-like marker is never
+        # repaired: it is withheld (fail closed for that post only).
+        pt_errors = [f"Story {story_id}, {t['label']}: POST_TYPE marker left in the post "
+                     f"text; post withheld" for t in tweets if post_types.has_marker(t['text'])]
+        tweets = [t for t in tweets if not post_types.has_marker(t['text'])]
+
+        # post_type: only on an exact 1:1, in-order mapping of posts onto the
+        # story's closed fences, and only when the story has no tag problem.
+        if any(v is not None for _, v in pt_fences) and not pt_issues and not pt_errors:
+            fence_texts = [_make_tweet('', b)['text'] for b, _ in pt_fences]
+            if (len(tweets) == len(pt_fences) and all(fence_texts)
+                    and all(t['text'] == f for t, f in zip(tweets, fence_texts))):
+                for t, (_, value) in zip(tweets, pt_fences):
+                    if value is not None:
+                        t['post_type'] = value
+            else:
+                pt_issues.append(f"Story {story_id}: POST_TYPE tags ignored, posts do not map 1:1 "
+                                 f"onto ``` fences; story left untyped")
+        if post_type_diagnostics is not None:
+            post_type_diagnostics.extend(('warning', w) for w in pt_issues)
+            post_type_diagnostics.extend(('error', e) for e in pt_errors)
 
         # Enrich with daily brief metadata
         brief = brief_stories.get(parent_num, {})
@@ -323,8 +351,10 @@ def _strip_code_fence(text):
 
 def _make_tweet(label, text):
     """Create a tweet dict from label and raw text."""
+    # Whole-line POST_TYPE tags are deleted here (nothing else); parse_x_posts
+    # decides post_type and withholds posts with any other marker.
+    clean = post_types.strip_tags(text)
     # Clean metadata tags from text
-    clean = text
     clean = re.sub(r'\[CHARACTER COUNT:.*?\]', '', clean, flags=re.IGNORECASE)
     clean = re.sub(r'\[CHAR COUNT:.*?\]', '', clean, flags=re.IGNORECASE)
     clean = re.sub(r'\[\d+/280\]', '', clean)
@@ -596,7 +626,8 @@ def scan_articles(content_folder):
 
 def assemble_json(config, date_str, brief_stories, schedule, x_posts,
                   fb_posts, image_concepts, fact_checks, articles,
-                  research_notes=None, story_source_map=None):
+                  research_notes=None, story_source_map=None,
+                  post_type_diagnostics=None):
     """Assemble all parsed data into the final JSON structure.
 
     ``story_source_map`` is {story_num: [source dicts]} from
@@ -626,7 +657,8 @@ def assemble_json(config, date_str, brief_stories, schedule, x_posts,
             'status': brief['status'],
             'angle': brief.get('angle', ''),
             'posting_window': brief.get('posting_window', ''),
-            'x_posts': x_posts.get(num, []),
+            # copies: the post_type sanitize below must not mutate the input
+            'x_posts': [dict(t) for t in x_posts.get(num, [])],
             'facebook': fb_posts.get(num) if has_facebook else None,
             'article': articles.get(num),
             'image_concepts': image_concepts.get(num),
@@ -646,6 +678,13 @@ def assemble_json(config, date_str, brief_stories, schedule, x_posts,
         for tweet in story['x_posts']:
             if tweet['char_count'] > 280:
                 errors.append(f"Story {num}, {tweet['label']}: {tweet['char_count']} chars (over 280 limit)")
+
+    # post_type choke point: drop anything outside the closed registry (never
+    # written through, never fails the brief), one warning per distinct value.
+    for level, msg in dict.fromkeys(post_type_diagnostics or []):
+        (errors if level == 'error' else warnings).append(msg)
+    for bad in post_types.sanitize_x_posts(stories):
+        warnings.append(f"post_type {bad} is not an emittable registered type; dropped")
 
     # Check for X posts that don't match any daily brief story
     all_brief_nums = set(brief_stories.keys())
@@ -738,7 +777,8 @@ def main():
 
     # 2. Parse X/Twitter posts
     x_content = read_file(os.path.join(content_folder, "03-social-posts-x.md"))
-    x_posts = parse_x_posts(x_content, brief_stories) if x_content else {}
+    post_type_diagnostics = []
+    x_posts = parse_x_posts(x_content, brief_stories, post_type_diagnostics) if x_content else {}
     total_tweets = sum(len(v) for v in x_posts.values())
     print(f"  ✓ X/Twitter Posts: {total_tweets} tweets across {len(x_posts)} stories")
 
@@ -795,7 +835,7 @@ def main():
     # 8. Assemble JSON
     data = assemble_json(config, date_str, brief_stories, schedule, x_posts,
                          fb_posts, image_concepts, fact_checks, articles,
-                         research_notes, story_source_map)
+                         research_notes, story_source_map, post_type_diagnostics)
 
     # 8. Write output
     output_path = os.path.join(content_folder, "07-content-data.json")
