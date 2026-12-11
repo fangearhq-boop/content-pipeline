@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-11
+
+### STORY 1: NBA Cup Final TONIGHT — Celtics vs. Spurs, 8 PM ET at Hinkle Fieldhouse
+- **Tier:** 1
+- **Category:** NBA Cup / Boston Celtics / San Antonio Spurs / Game Preview
+- **Key facts:** 8PM ET Prime Video Hinkle Fieldhouse; Spurs 2.5-pt favorites; single-game elimination; Spurs 19-5 record
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 2: Warriors 142-117 Nuggets — Golden State Erupts at Chase Center
+- **Tier:** 1
+- **Category:** Golden State Warriors / Denver Nuggets / Game Recap
+- **Key facts:** Warriors 142-117 Nuggets Dec 10 at Chase Center; 25-point blowout; Warriors offensive explosion
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Keyonte George Buzzer-Beater — Jazz 120-119 Lakers
+- **Tier:** 1
+- **Category:** Utah Jazz / Los Angeles Lakers / Keyonte George / Game Recap
+- **Key facts:** George hit go-ahead 3 at final buzzer; Jazz 120 Lakers 119; Dec 10 at Delta Center
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Warriors Linked to Anthony Davis — Moody Cleared, Butler ACL Update
+- **Tier:** 2
+- **Category:** Golden State Warriors / Anthony Davis / NBA Trade Rumors / NBA Injuries
+- **Key facts:** Warriors linked to Anthony Davis (Wizards); asking price "really aggressive" per The Athletic; Moody cleared for contact; Butler individual workouts; both reevaluated January
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Bucks Fall to 5-19 After Raptors Blowout
+- **Tier:** 2
+- **Category:** Milwaukee Bucks / Toronto Raptors / NBA Standings
+- **Key facts:** Raptors 130-119 Bucks Dec 10; Bucks 5-19; 7 losses in last 8 games
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+---
+
 ## 2026-12-09
 
 ### STORY 1: NBA Cup Final Set — Celtics vs. Spurs, Dec 11 at Hinkle Fieldhouse
