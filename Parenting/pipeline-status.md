@@ -1,6 +1,36 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-10
+## Current Run: 2026-12-11
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Weekend Roundup Dec 12–14 (YMCA Jingle Jog, Second Saturday Science, Skate in the Park, Christmas Joy!, PPLD storytimes) — MEDIUM (various COS sources); D11 11 underused schools (Gaal identification, closures possible 2027–28) — MEDIUM (KRDO, Gazette); AAP Dec 2026 SUD report (1 in 4 kids, 18.5M) — HIGH (aap.org, healthychildren.org); puffy coat car seat safety — HIGH (NHTSA, Car Seat Lady, AAP); PPLD holiday storytimes Dec 12–22 — MEDIUM (ppld.org) |
+| Story History Check | COMPLETE | S1 NEW STORY (Weekend Roundup, Thursday required); S2 FOLLOW-UP (D11 closures distinct from Dec 10 investigation angle); S3 NEW STORY (AAP SUD report); S4 NEW STORY (winter car seat safety); S5 FOLLOW-UP (PPLD storytimes distinct holiday/winter break schedule from Dec 10) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 4 T2); bylines: Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; full source URLs; aap.org official for S3; NHTSA.gov for S4; ppld.org for S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×1, S3×2, S4×1, S5×1); all ≤280 chars; 4 required hashtags each |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; no hashtags; engagement questions; contractions; 0 exclamation marks in body; "kiddos" on Facebook only |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts across 5 stories; clean bottom third; no celebrity likenesses; dimensions 1200x675 (X) and 1200x630 (Facebook) |
+| Articles (5) | COMPLETE | article-01 Weekend Roundup Dec 12–14 (Jamie Rivera T2 ~600w, Thursday required, 3 springsdaily.com internal links); article-02 D11 underused schools (Sarah Morales T2 ~570w); article-03 AAP SUD report (Jamie Rivera T1 ~600w, SAMHSA helpline included); article-04 puffy coat car seat safety (Sarah Morales T2 ~580w); article-05 PPLD holiday storytimes (Jamie Rivera T2 ~540w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 35 claims; P1 priorities verified (prices, free claims, addresses); 87% HIGH/MEDIUM |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 8 X posts, 5 FB posts, 5 articles, 5 images |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, gemini base_only, model gemini-2.5-flash-image |
+| Review Dashboard | COMPLETE | review-dashboard.html — 23 items |
+| Publish Dashboard | COMPLETE | Pushed to fangearhq-boop/cos-parenting; live at https://fangearhq-boop.github.io/cos-parenting; deploy verification timed out but push confirmed |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-12-11.xlsx (7 posts); cosp-postplanner-tobi-2026-12-11.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 11 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 4 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4])
+- **Key stories:** Thursday Weekend Roundup Dec 12–14 (YMCA Jingle Jog, Second Saturday Science, Skate in the Park, Christmas Joy concert, PPLD storytimes); D11 11 underused schools possible closures 2027–28; AAP Dec 2026 — 1 in 4 children (18.5M) lives with adult with SUD, 4–7× higher risk; puffy coat car seat winter safety guide; PPLD free holiday storytimes Dec 12–22 all branches
+- **Issues:** WordPress proxy 403 (known); dashboard deploy verification timed out (push confirmed, site updating)
+
+---
+
+## Previous Run: 2026-12-10
 
 | Step | Status | Notes |
 |------|--------|-------|

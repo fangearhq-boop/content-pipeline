@@ -2,6 +2,50 @@
 
 ---
 
+## December 11, 2026
+
+### Story 1: Things to Do with Kids in Colorado Springs This Weekend (December 12–14)
+- **Date:** 2026-12-11
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Thursday mandatory Weekend Roundup; Dec 12–14 2026; 5 picks — YMCA Jingle Jog Dec 12 Ketring Park 8am free ages all; Second Saturday Science Dec 13 Western Museum 10am–4pm $7–10 ages 5+; Skate in the Park Dec 13 Colorado Springs Skate Park free ages all; Christmas Joy! First United Methodist Dec 13 7:30pm free family concert; PPLD Holiday Storytimes Library 21c / Old Colorado City / Fountain / Monument branches various times free
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (Thursday required piece)
+
+### Story 2: D11 May Close 11 Schools — What Colorado Springs Families Need to Know
+- **Date:** 2026-12-11
+- **Tier:** T2
+- **Pillar:** Local News
+- **Key Facts:** D11 Superintendent Gaal identified 11 underused schools; criteria: enrollment <40% building capacity; closures possible 2027–28; names not officially released Dec 11; community input meetings planned; enrollment shifted from closures toward charter schools and D20/D49; Gaal faced independent investigation; CSEA demanded public release
+- **Byline:** Sarah Morales
+- **Status:** FOLLOW-UP (D11 Gaal investigation covered Dec 10; underused school closures is new distinct angle)
+
+### Story 3: 1 in 4 Kids Lives with Parental Substance Use Disorder, AAP Report Finds
+- **Date:** 2026-12-11
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** AAP Clinical Report "Caring for Children in Families Affected by Substance Use Disorders" Dec 2026; 1 in 4 children (18.5M) lives with adult with SUD; 1 in 8 (8.7M) lives with adult with alcohol use disorder; children with SUD parent 4–7× more likely to develop SUD; ACE-based recommendations; SAMHSA National Helpline 1-800-662-4357; healthychildren.org resources
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 4: Puffy Coats and Car Seats — A Colorado Winter Safety Guide
+- **Date:** 2026-12-11
+- **Tier:** T2
+- **Pillar:** Evergreen
+- **Key Facts:** Puffy/bulky coats create gap between harness and child body; crash force compresses coat, child slides through harness; correct test: coat on → buckle + pinch chest clip → remove coat → buckle again; harness should not loosen; fleece/thin layers OK; NHTSA.gov/TheRightSeat; American Academy of Pediatrics and AAA both recommend; Car Seat Lady resources
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 5: Free PPLD Holiday Storytimes for Colorado Springs Families
+- **Date:** 2026-12-11
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Dec 12 Sensory Storytime 10:30am Library 21c (sensory-friendly); Dec 12 Toddler Time 10:30am Old Colorado City Library ages 0–12; Dec 14 Storytime 9:30am Library 21c ages 0–5; Dec 22 Storytimes Fountain Library + Monument Library 10:30am ages 0–12; all free, no registration; ppld.org for details
+- **Byline:** Jamie Rivera
+- **Status:** FOLLOW-UP (Dec 10 also covered PPLD storytimes; this is a distinct article focusing on the holiday/winter break schedule)
+
+---
+
 ## December 10, 2026
 
 ### Story 1: AAP Expands Early MMR Guidance to Domestic U.S. Travel
