@@ -278,3 +278,19 @@
 - **Steps Completed**: Full pipeline (Steps 1-15) -- research (WebSearch live; 5 stories verified HIGH/MEDIUM confidence; KEY FACTS: Kasidi Pickering signs Texas Tech/.384 BA 50 HR 169 RBI 3 seasons OU/Cottrill+Pendley staff/Beachum FSU transfer joins; OU Battle Series Game 4 Oct21 6:30PM CT Love's Field 1oklahoma.com/Kavan 2x WCWS MOP+Wells 39HR NFCA FY+Berzon; 2028 commit wave post-contact-window/1000+ commits since Sept1/Texas Landers No.1+Morvan 22HR/Florida Holden No.2+Evans/Tennessee 5 commits Campos No.4+Kuiper/OU 5 commits/OSU Cleary top-100; Tennessee fall finale Oct23 vs Lee University Sherri Parker Lee Stadium/Pickens 194K 1.70ERA+Mardjetko 16-3 1.26ERA/Clarke cycle; early recruiting era explainer 8th-graders committing), brief (5 stories), research notes, story analysis, X posts (7; all verified under 280), FB posts (5 stories), image concepts (6 items), image manifest (10 entries YAML, not_started), articles (5; Emily Rawlings/Jordan Reeves/Sarah Mitchell/Emily Rawlings/Jordan Reeves), fact-check (verify-facts.py ran; 77 claims), compile (content-data.json generated; 5 stories, 7 tweets, 5 FB posts, 5 articles, 6 images; all clear), dashboard (review-dashboard.html generated; 27 items), PostPlanner exports (standard + TOBI; 7 posts each). WordPress publish blocked (403 proxy restriction -- known issue). Dashboard push failed (content-dashboards not authorized -- known restriction). Story history updated.
 - **Dashboard Published**: Attempted via publish-unified-dashboard.py (push failed, proxy known restriction -- content-dashboards not authorized).
 - **GitHub Pages Status**: unknown (push failed, known proxy restriction)
+
+---
+
+## Pipeline Run: 2026-12-11
+
+**Status:** Complete (WordPress blocked by proxy)
+**Steps completed:** 1–13 (verify-facts, compile, dashboard, postplanner exports)
+**WordPress:** BLOCKED — fanrumor.com:443 not allowed by session network policy
+**Articles published:** 0 (blocked)
+**Dashboard:** Generated locally; push to fangearhq-boop/content-dashboards FAILED (repo not in session scope)
+**Stories:** 5 (2 Tier 1 + 3 Tier 2)
+  - Dead Period Day 4 (Tier 1)
+  - Saylor Davis Day 11 (Tier 1)
+  - Florida Retention Model (Tier 2)
+  - LSU Pitching Question (Tier 2)
+  - 72-Hour Sprint Preview (Tier 2)

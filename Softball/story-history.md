@@ -5937,3 +5937,57 @@ _This file tracks every story covered, the angle used, content produced, and fol
 - **Follow-Up Opportunities:**
   - Tennessee 2027 preseason ranking
   - SEC pitching comparison (Mardjetko vs. field)
+
+---
+
+## Pipeline Run: 2026-12-11
+
+### Story 1: Dead Period Day 4 — Tonight It Ends, Tomorrow the Sprint Begins
+- **Date:** 2026-12-11
+- **Tier:** 1
+- **Classification:** FOLLOW UP (dead period Dec 8–12 Day 4; lifts Dec 12; portal closes Dec 15)
+- **Angle:** Last full day of the NCAA dead period. Tonight at midnight in-person recruiting resumes, opening the final 72-hour window before portal closes December 15. Arizona, OU, LSU have unfinished portal business.
+- **Content Produced:** Article (article-01, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Portal activity Dec 12-15 sprint recap
+  - Commitments announced in 72-hour window
+
+### Story 2: Saylor Davis — Day 11, Tomorrow the Final Push Starts
+- **Date:** 2026-12-11
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1 — Day 11 uncommitted; dead period lifts tomorrow)
+- **Angle:** Davis still uncommitted Day 11. Dead period ends tonight. Arizona can close in person starting Dec 12. Ole Miss, Auburn, Texas A&M still competing. Portal closes Dec 15.
+- **Content Produced:** Article (article-02, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected Dec 12–15)
+  - Arizona close vs. alternate landing spot
+
+### Story 3: Florida Is Already Done — All 14 Returners, Zero Portal Exits
+- **Date:** 2026-12-11
+- **Tier:** 2
+- **Classification:** NEW STORY (Florida retention model; zero portal exits confirmed)
+- **Angle:** All 14 eligible Gators returning for 2027. Zero exits. No. 4 SA recruiting class. Tim Walton retention-first model in action while other programs scramble through December portal.
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Florida 2027 preseason ranking
+  - SEC comparison vs. portal-heavy programs
+
+### Story 4: LSU Has Four Days to Answer the Pitching Question
+- **Date:** 2026-12-11
+- **Tier:** 2
+- **Classification:** FOLLOW UP (LSU portal activity Dec 3+; Heavener departure Dec 3; Pickens/Winchell Dec 3–10)
+- **Angle:** LSU added Pickens twins + Winchell + No. 1 SA class but Heavener (2.81 ERA/128K) is at Texas Tech. Dead period ends tonight. 4 days to find a Heavener replacement before portal closes December 15.
+- **Content Produced:** Article (article-04, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - LSU pitching commitment announcement
+  - If no add: how LSU manages without a Heavener replacement
+
+### Story 5: The 72-Hour Sprint — What to Watch When the Dead Period Ends Tonight
+- **Date:** 2026-12-11
+- **Tier:** 2
+- **Classification:** NEW STORY (forward-looking preview of Dec 12–15 sprint)
+- **Angle:** Five storylines for the 72-hour sprint: Davis decision, LSU pitcher, OU arm, Arizona depth, wild cards. Portal closes Dec 15. The 2027 season gets decided in the next 72 hours.
+- **Content Produced:** Article (article-05, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 15 portal close recap
+  - Full sprint winners and losers analysis
