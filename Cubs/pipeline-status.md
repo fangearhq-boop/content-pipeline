@@ -1,32 +1,39 @@
-# Cubs Pipeline Status — Updated 2026-12-10
+# Cubs Pipeline Status — Updated 2026-12-11
 
 ## Latest Run
-- **Date:** 2026-12-10 (Thursday — Off day. MLB LOCKOUT DAY 9 — FIRST FORMAL SESSION TODAY in Manhattan. MLB offer: $258.3M cap/$180.2M floor/2028 start. MLBPA: no cap. "Modest progress" per one report. Next session Dec. 17. Cubs rotation reckoning: Imanaga/Rangers, Gausman/Tigers, Boyd/Rays, Holmes/Dodgers, Peterson/Rockies — FIVE starters gone. Sato locked in (.306/39 HR/106 RBI/196 wRC+, $120M/6yr). Hartshorn: .284/.407/.518, 23 HR, 112 RBI, 17 SB at 19. Woodruff derby: Cardinals + Brewers both want him.)
+- **Date:** 2026-12-11 (Friday — Off day. MLB LOCKOUT DAY 10 — 154-game proposal rejected by MLBPA. Cubs medical: Horton second TJS April 16 (July 2027 earliest), Brown cervical spine surgery Nov. 9 (first half 2027). Steele targeting pre-All-Star break return. Cardinals/Woodruff short-term (Goold). Brewers Senzatela 1yr/$4.75M.)
 - **Stories:** 6
 - **X posts:** 6
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled — 6 stories, 6 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00/11:00 PM CT). Story 6 recap_longform intentionally >280 chars (1,646 chars — X Premium long post, type=recap_longform). Stories 1–5 in 261–279 chars range. Compile script reported ERROR for Story 6 char count — non-blocking, recap_longform exception.
-- **07-content-data.json:** ✅ Valid JSON, all 6 posts with posting_time (6–11 PM CT). Char counts: 272/269/277/261/268/1646. Stories 1–5 all within 280 ✅. Story 6 recap_longform exception ✅.
+- **Compiler:** ✅ Valid JSON compiled — 6 stories, 6 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00/11:00 PM CT). Story 6 recap_longform intentionally >280 chars (2,116 chars — X Premium long post, type=recap_longform). Stories 1–5 in 267–279 chars range. Compile script reported ERROR for Story 6 char count — non-blocking, recap_longform exception.
+- **07-content-data.json:** ✅ Valid JSON, all 6 posts with posting_time (6–11 PM CT). Char counts: 273/267/279/277/274/2116. Stories 1–5 all within 280 ✅. Story 6 recap_longform exception ✅.
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. HIGH: Talks today confirmed (ESPN/NBC Sports/multiple); First session since Dec. 2 (multiple); MLB cap $258.3M/$180.2M (ESPN); Imanaga/Rangers 3yr/$51M (Wikipedia + multiple); Gausman/Tigers (multiple); Rogers + Itoh added (MLB Trade Rumors); Sato .306/39/106/196 wRC+ $120M/6yr (UPI + Yahoo + Fantasy Alarm); Hartshorn .284/.407/.518/23/112/17 (MLB.com + MiLB.com); Cardinals 77-85 (multiple). MEDIUM: "Modest progress" (TLDRDailyNews only — framed in recap as "one report says"); Boyd/Holmes/Peterson destinations (ChiSportsNation only — framed as "where they are now" per reporting); Cardinals/Woodruff interest (Goold/Yahoo — 1 outlet).
-- **Note:** 10 significant findings applied. hashtag_count=1 WINNER (delta=0.688, large) override continued. ZERO MORNING POSTS (morning_06_12 LOSER, delta=0.776, large). ALL 6 POSTS in evening window (6–11 PM CT — evening_18_24 WINNER). len_260+ WINNER: all standard tweets in 261–279 range. has_allcaps WINNER. has_stat WINNER. recap_longform WINNER at 11:00 PM CT.
+- **Fact-check:** ✅ PASS overall. HIGH: 154-game rejection confirmed (AJC/The Score/SI.com/TLDRDailyNews); Horton second TJS April 16 (MLB Trade Rumors/NBC Sports/Heavy.com/TSN/Fox Sports); Brown C5 cervical spine surgery Nov. 9 (Sun-Times/MLB.com/Yardbarker); Senzatela 1yr/$4.75M (MLB.com official/Roundtable); Cardinals 77-85 (multiple). MEDIUM: Steele "pre-All-Star break" target (single MLB.com article — "reportedly targeting" conditional language applied); Woodruff/Cardinals short-term (Goold via Yardbarker — "reports/exploring" conditional language applied).
+- **Note:** 9 significant findings applied. hashtag_count=1 WINNER (delta=0.688, large) override continued (Day 11+). ZERO MORNING POSTS (morning_06_12 LOSER, large). ALL 6 POSTS in evening window (6–11 PM CT — evening_18_24 WINNER). len_260+ WINNER: all standard tweets in 267–279 range. has_allcaps WINNER (FIVE/LONG/SHORT-TERM/REAL/+section headers in recap). recap_longform WINNER at 11:00 PM CT.
 
-## Insights Summary (2026-12-10 run — from 2026-12-10T08:30 UTC snapshot)
-- **Generated:** 2026-12-10T08:30:00.451571+00:00
-- **Significant findings:** 10
-  1. `content_type=x_article` LOSER — delta=0.789 (large). 0 article posts. ✅
-  2. `len_bucket=260+` WINNER — delta=0.789 (large). All standard tweets 261–279 chars. ✅
-  3. `len_bucket=<140` LOSER — delta=0.789 (large). No tweets under 140 chars. ✅
-  4. `posting_window=morning_06_12` LOSER — delta=0.776 (large). 0 morning posts. ✅
-  5. `hashtag_count=0` LOSER — delta=0.688 (large). No tweets with 0 hashtags. ✅
-  6. `hashtag_count=1` WINNER — delta=0.688 (large). 1 hashtag (#Cubs) in all 6 tweets. ✅ Override applied.
-  7. `posting_window=evening_18_24` WINNER — delta=0.600 (large). All 6 posts in 6:00–11:00 PM CT. ✅
-  8. `content_type=recap_longform` WINNER — delta=0.564 (large). Story 6 recap_longform at 11:00 PM CT. ✅
-  9. `has_allcaps` WINNER — delta=0.519 (large). ALL CAPS in every tweet. ✅
-  10. `has_stat` WINNER — delta=0.369 (medium). Stat in every tweet. ✅
+## Insights Summary (2026-12-11 run — from 2026-12-11T08:30 UTC snapshot)
+- **Generated:** 2026-12-11T08:30:00.376863+00:00
+- **Measured tweet count:** 46
+- **Significant findings:** 9
+  1. `len_bucket=260+` WINNER — delta=0.789 (large, p=0.0001). All standard tweets 267–279 chars. ✅
+  2. `hashtag_count=0` LOSER — delta=0.789 (large, p=0.0001). No tweets with 0 hashtags. ✅
+  3. `hashtag_count=1` WINNER — delta=0.789 (large, p=0.0001). 1 hashtag (#Cubs) in all 6 tweets. ✅ Override applied (Day 11+).
+  4. `content_type=x_article` LOSER — delta=0.789 (large, p=0.0007). 0 article posts. ✅
+  5. `len_bucket=<140` LOSER — delta=0.789 (large, p=0.0007). No tweets under 140 chars. ✅
+  6. `posting_window=morning_06_12` LOSER — delta=0.789 (large, p=0.0003). 0 morning posts. ✅
+  7. `posting_window=evening_18_24` WINNER — delta=0.789 (large, p=0.0008). All 6 posts in 6:00–11:00 PM CT. ✅
+  8. `content_type=recap_longform` WINNER — delta=0.789 (large, p=0.0014). Story 6 recap_longform at 11:00 PM CT. ✅
+  9. `has_allcaps` WINNER — delta=0.389 (medium, p=0.0058). ALL CAPS in every tweet. ✅
 
 ## Pipeline Run Log
+
+### 2026-12-11 — Friday (Off day — MLB Lockout Day 10)
+- 6 stories | 6 X posts | JSON compiled | Fact-check PASS (HIGH: 154-game rejection/multiple; Horton TJS/multiple; Brown spine surgery/multiple; Senzatela 1yr/MLB.com official. MEDIUM: Steele timeline/single source; Woodruff/Cardinals/Goold single source)
+- MLB Lockout Day 10 — 154-game proposal rejected (Horton/Brown medical report (second TJS + spine surgery) | Steele targeting pre-All-Star break return | Cardinals/Woodruff short-term (Goold) | Brewers Senzatela added | Nightly recap longform (Day 10 digest)
+- Insights: 9 findings — len_260+ WINNER (267–279), morning_06_12 LOSER (0 morning), hashtag_count=1 WINNER (override Day 11), evening_18_24 WINNER (all 6 in 6–11 PM), recap_longform WINNER, has_allcaps WINNER
+- Char counts: 273/267/279/277/274/2116 (1–5 within 280 ✅, 6 recap_longform exception ✅)
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ### 2026-12-10 — Thursday (Off day — MLB Lockout Day 9)
 - 6 stories | 6 X posts | JSON compiled | Fact-check PASS (HIGH: talks today confirmed by ESPN/NBC/multiple; MLB cap figures from ESPN; Imanaga/Rangers from Wikipedia+multiple; Sato stats from UPI+Yahoo+Fantasy Alarm; Hartshorn stats from MLB.com+MiLB.com; Cardinals 77-85 from multiple. MEDIUM: modest progress TLDRDailyNews only; Boyd/Holmes/Peterson ChiSportsNation only)

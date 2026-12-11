@@ -1,0 +1,444 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-11",
+  "compiled_at": "2026-12-11T09:21:39.285395+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "MLB Lockout Day 10 — 154-Game Proposal Dead on Arrival (Tier 1)",
+      "tier": 0,
+      "status": "",
+      "angle": "FOLLOW UP — Yesterday's session delivered a new headline: MLB proposed a 154-game regular season plus an expanded Division Series (7 games), both tied to a salary cap. MLBPA rejected the whole package. Some minor progress on disciplinary procedures. The cap wall is unchanged. Next session Dec. 17.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Day 10. The first lockout session delivered a new headline: MLB proposed a 154-GAME season tied to a salary cap.\n\nThe MLBPA rejected it. The cap wall hasn't moved an inch.\n\nSome progress on disciplinary procedures. Structural impasse unchanged. Next session Dec. 17.\n\n#Cubs",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 273
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "MLB Lockout Day 10 — 154-Game Proposal Dead on Arrival\n**Core facts:**\n- TODAY is Day 10 of MLB lockout (started Dec. 1–2, 2026)\n- Yesterday (Dec. 10): first formal CBA session since lockout began\n- MLB's proposal at that session: **154-game regular season** + expanded Division Series (7 games), tied to salary cap\n- MLBPA rejection: rejected the entire structural/economic package\n- MLBPA position: union argues fewer games would widen earning disparity between stars and bench players, compounding cap opposition\n- Partial progress: some movement on \"non-core\" economic issues — disciplinary procedures and investigations\n- Core sticking point unchanged: **salary cap** — MLB wants one, MLBPA will not accept one\n- Next session: **December 17**\n- Stakes: 2027 season still at risk if stalemate persists\n**Sources:**\n- AJC (Dec. 10): https://www.ajc.com/sports/2026/12/mlb-players-union-rejects-154-game-schedule/\n- The Score (Dec. 10): https://www.thescore.com/mlb/news/3680521/report-mlbpa-rejects-proposal-for-154-game-season-with-expanded-playoffs\n- SI.com: https://www.si.com/fannation/mlb/fastball/news/players-reject-mlb-s-shortened-season-plan-as-salary-cap-fight-keeps-lockout-stuck-alyssa3\n- TLDRDailyNews: https://tldrdailynews.com/news/sports/sports/mlb-players-reject-154-game-season-proposal-in-stalled-lockout-talks-avdwm1yl4w\n- Bleacher Nation (Dec. 10): https://bleachernation.com/cubs/2026/12/10/mlb-lockout-negotiations-they-came-they-talked-they-left\n**Confidence:** HIGH — 154-game rejection confirmed by AJC, The Score, SI.com, TLDRDailyNews, Bleacher Nation. Partial discipline progress: MEDIUM (mentioned in TLDR/multiple but not primary focus of most coverage).",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "AJC (Dec. 10)",
+          "url": "https://www.ajc.com/sports/2026/12/mlb-players-union-rejects-154-game-schedule/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "The Score (Dec. 10)",
+          "url": "https://www.thescore.com/mlb/news/3680521/report-mlbpa-rejects-proposal-for-154-game-season-with-expanded-playoffs",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "si.com",
+          "url": "https://www.si.com/fannation/mlb/fastball/news/players-reject-mlb-s-shortened-season-plan-as-salary-cap-fight-keeps-lockout-stuck-alyssa3",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "SI.com"
+        },
+        {
+          "name": "TLDRDailyNews",
+          "url": "https://tldrdailynews.com/news/sports/sports/mlb-players-reject-154-game-season-proposal-in-stalled-lockout-talks-avdwm1yl4w",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Bleacher Nation (Dec. 10)",
+          "url": "https://bleachernation.com/cubs/2026/12/10/mlb-lockout-negotiations-they-came-they-talked-they-left",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Cubs Medical Report — Horton + Brown (Tier 1)",
+      "tier": 0,
+      "status": "",
+      "angle": "NEW STORY — Five starters gone was yesterday's story. Today: the internal injuries. Cade Horton had his second Tommy John surgery April 16; Counsell put recovery at 15–16 months = earliest return July 2027. Ben Brown had C5 cervical spine surgery Nov. 9; expected back first half 2027. Rogers and Itoh are the only confirmed healthy starters.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "FIVE starters gone isn't even the full story.\n\nCade Horton: second Tommy John surgery April 16. Out until July 2027 at earliest.\n\nBen Brown: cervical spine surgery Nov. 9. Expected back first half 2027.\n\nRogers and Itoh — the only healthy, contracted starters.\n\n#Cubs",
+          "posting_time": "7:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 267
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Cubs Medical Report — Cade Horton + Ben Brown\n**Core facts (Horton):**\n- Surgery: second Tommy John (full UCL repair, NOT internal brace) on **April 16, 2026**\n- Craig Counsell put recovery at **15–16 months**\n- Earliest return: **July or August 2027** (counting from April 16)\n- This is his second UCL repair — first was in 2021 at Oklahoma\n- Context: previously covered as \"developing\" in pipeline — now confirmed as SEASON-ENDING surgery with known 2027 timeline\n- Also: Horton missed all of 2026 — full year lost\n**Core facts (Brown):**\n- Surgery: **cervical spine (C5 vertebra)** surgery on **November 9, 2026**\n- GM Carter Hawkins: \"around the middle of next season\" for return\n- Prognosis: \"doctors gave him a really good prognosis\" (Hawkins)\n- Expected to start throwing progression early 2027; return first half 2027\n**Sources (Horton):**\n- NBC Sports: https://www.nbcsports.com/mlb/news/cubs-ace-cade-horton-headed-for-elbow-surgery-will-miss-the-rest-of-the-2026-season\n- MLB Trade Rumors: https://www.mlbtraderumors.com/2026/04/cade-horton-to-undergo-season-ending-elbow-surgery.html\n- Heavy.com: https://heavy.com/sports/mlb/chicago-cubs/cade-horton-return-timeline-second-tommy-john-surgery/ (confirms full procedure not brace)\n- TSN: https://www.tsn.ca/mlb/article/cubs-expect-horton-to-miss-up-to-16-months-after-elbow-surgery-and-place-palencia-on-il/\n- The Score: https://www.thescore.com/news/3517296/related\n- Field Level Media: Counsell \"15 to 16 months\" quote\n- Lines.com: https://www.lines.com/cade-horton-second-tommy-john-surgery-16-months-out\n**Sources (Brown):**\n- Chicago Sun-Times (Nov. 10): https://chicago.suntimes.com/cubs/2026/11/10/cubs-ben-brown-injury-neck-surgery-starting-rotation-mlb-offseason-free-agent-pitchers\n- MLB.com: https://www.mlb.com/news/ben-brown-discusses-neck-injury\n- Yardbarker: https://www.yardbarker.com/mlb/articles/cubs_p_ben_brown_recovering_from_cervical_spine_surgery/s1_17044_44544520\n- worldbaseball.com: confirms \"likely won't resume throwing until midseason\"\n**Confidence:** HIGH — both Horton and Brown facts confirmed by MLB.com + multiple major outlets.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "NBC Sports",
+          "url": "https://www.nbcsports.com/mlb/news/cubs-ace-cade-horton-headed-for-elbow-surgery-will-miss-the-rest-of-the-2026-season",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/04/cade-horton-to-undergo-season-ending-elbow-surgery.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "heavy.com",
+          "url": "https://heavy.com/sports/mlb/chicago-cubs/cade-horton-return-timeline-second-tommy-john-surgery/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Heavy.com"
+        },
+        {
+          "name": "TSN",
+          "url": "https://www.tsn.ca/mlb/article/cubs-expect-horton-to-miss-up-to-16-months-after-elbow-surgery-and-place-palencia-on-il/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "The Score",
+          "url": "https://www.thescore.com/news/3517296/related",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "lines.com",
+          "url": "https://www.lines.com/cade-horton-second-tommy-john-surgery-16-months-out",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Lines.com"
+        },
+        {
+          "name": "Chicago Sun-Times (Nov. 10)",
+          "url": "https://chicago.suntimes.com/cubs/2026/11/10/cubs-ben-brown-injury-neck-surgery-starting-rotation-mlb-offseason-free-agent-pitchers",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/ben-brown-discusses-neck-injury",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "MLB.com"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Justin Steele Targets 2027 Return (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "NEW — Steele reportedly targeting a return before the 2027 All-Star break. Second elbow procedure in two years; setback in April 2026. No guarantees, but hopeful sign for the rotation.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Good news in a rough spot: Justin Steele is reportedly targeting a return before the 2027 All-Star break.\n\nRevision UCL surgery in 2025, setback in April 2026. The road back has been LONG.\n\nA healthy Steele in the second half of that rotation math would be a game-changer.\n\n#Cubs",
+          "posting_time": "8:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 279
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "warning",
+        "claims_checked": 0,
+        "claims_flagged": 1,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Justin Steele Targets Pre-All-Star Break 2027 Return\n**Core facts:**\n- Steele reportedly targeting return before **2027 All-Star break**\n- History: revision UCL surgery spring 2025, flexor muscle setback April 2026, shut down for year\n- Last confirmed update (July 31, 2026): \"recovery progressing, no timetable\"\n- If he returns pre-All-Star 2027, it changes Cubs rotation math significantly\n**Sources:**\n- MLB.com (single article, pre-December): https://www.mlb.com/amp/news/cubs-update-justin-steele-recovery-elbow-surgery.html\n- Chicago Sun-Times (July 31, 2026): https://chicago.suntimes.com/cubs/2026/07/31/cubs-justin-steele-injury-recovery-is-progressing-no-timetable-for-return\n- MLB.com (recovery article): https://www.mlb.com/news/cubs-justin-steele-focused-on-return-from-injury\n**Confidence:** MEDIUM — \"before All-Star break\" target from single MLB.com article. No December 2026 confirmation found. Will use conditional language (\"reportedly targeting\") in tweet. ⚠️ FLAG in fact-check.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "MLB.com (single article, pre-December)",
+          "url": "https://www.mlb.com/amp/news/cubs-update-justin-steele-recovery-elbow-surgery.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Chicago Sun-Times (July 31, 2026)",
+          "url": "https://chicago.suntimes.com/cubs/2026/07/31/cubs-justin-steele-injury-recovery-is-progressing-no-timetable-for-return",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "MLB.com (recovery article)",
+          "url": "https://www.mlb.com/news/cubs-justin-steele-focused-on-return-from-injury",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Woodruff — Cardinals Making Their Move (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "FOLLOW UP with new detail — Derrick Goold (Post-Dispatch) reports Cardinals exploring short-term deal with free agent Woodruff. One-year, trade chip upside for the rebuild. Brewers also in mix. Lockout freezes everything for now.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Woodruff update: Derrick Goold reports the Cardinals are exploring a SHORT-TERM deal with the free agent.\n\nOne year. Trade chip value. That's the 77-85 rebuild's play.\n\nA rebuilding team landing a rotation ace overnight while the Cubs sit frozen is a nightmare scenario.\n\n#Cubs",
+          "posting_time": "9:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 277
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Brandon Woodruff — Cardinals' Short-Term Push\n**Core facts:**\n- Woodruff is a **free agent** (injury-riddled 2026, World Series comeback)\n- Derrick Goold (St. Louis Post-Dispatch) reported Cardinals have explored short-term deal\n- Concept: one-year deal, Woodruff as trade chip for rebuilding St. Louis\n- Brewers also in the mix per multiple outlets\n- Lockout status: no deal can be signed while lockout is active\n**Sources:**\n- Yardbarker (Dec. 8): https://www.yardbarker.com/mlb/articles/cardinals_interested_in_brandon_woodruff/s1_13237_44672190\n- FanSided: https://fansided.com/mlb/mlb-rumors-cardinals-could-sign-longtime-rival-and-jarren-duran-s-drama-with-red-sox-01m98save6p6\n- MLB.com Cardinals: https://www.mlb.com/cardinals/news/brandon-woodruff-brewers-free-agent-contract\n- SI.com (Brewers angle): https://www.si.com/mlb/brewers/news-feed/brewers-get-unexpected-trade-buzz-involving-cardinals-pat3\n**Confidence:** MEDIUM — Goold is a reliable Cardinals beat reporter. Cardinals interest exploratory/not confirmed deal. Conditional language used in tweet.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Yardbarker (Dec. 8)",
+          "url": "https://www.yardbarker.com/mlb/articles/cardinals_interested_in_brandon_woodruff/s1_13237_44672190",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "FanSided",
+          "url": "https://fansided.com/mlb/mlb-rumors-cardinals-could-sign-longtime-rival-and-jarren-duran-s-drama-with-red-sox-01m98save6p6",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "MLB.com Cardinals",
+          "url": "https://www.mlb.com/cardinals/news/brandon-woodruff-brewers-free-agent-contract",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "SI.com (Brewers angle)",
+          "url": "https://www.si.com/mlb/brewers/news-feed/brewers-get-unexpected-trade-buzz-involving-cardinals-pat3",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Brewers Keep Building — Senzatela Added (Tier 3)",
+      "tier": 0,
+      "status": "",
+      "angle": "NEW — Brewers re-signed Senzatela (1yr/$4.75M). On top of Soroka ($16.5M), Mason Miller extended, and prior winter trades. Reigning WS champs refuse to stand still. Cubs committed $240M+ to close this gap; Milwaukee refuses to let it close.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The reigning champs aren't slowing down.\n\nBrewers re-signed Senzatela (1yr/$4.75M). Add that to Soroka ($16.5M), Mason Miller extended, and the winter trades. The pitching depth is REAL.\n\nThe Cubs committed $240M+ to close this gap. Milwaukee refuses to let it close.\n\n#Cubs",
+          "posting_time": "10:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 274
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "warning",
+        "claims_checked": 0,
+        "claims_flagged": 1,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Brewers Keep Building — Senzatela Re-Signed\n**Core facts:**\n- Brewers re-signed Antonio Senzatela: **1yr/$4.75M** (+$3M incentives) in late November 2026\n- Acquired from Rockies in August 2026 trade; worked in bullpen\n- 2026 combined: 4.05 ERA, 60 K, 73.1 IP, 57 appearances\n- Brewers pre-lockout haul also includes: Michael Soroka ($16.5M), Mason Miller extended, Walker trade\n- Reigning World Series champions\n- Context: Cubs committed $240M+ and are frozen; Brewers continue adding depth\n**Sources:**\n- MLB.com Brewers (official): https://mlb.com/brewers/news/antonio-senzatela-brewers-contract\n- Roundtable: https://roundtable.io/sports/mlb/brewers/news/brewers-re-sign-senzatela-on-one-year-incentive-deal\n- Yardbarker: https://www.yardbarker.com/mlb/articles/brewers_sign_antonio_senzatela/s1_13237_44618307\n- Spectrum News 1 (Nov. 25): https://spectrumnews1.com/wi/milwaukee/news/2026/11/25/veteran-pitcher--antonio-senzatela--brewers--one-year-deal\n**Confidence:** HIGH — MLB.com official news + Roundtable + multiple corroborating sources.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "MLB.com Brewers (official)",
+          "url": "https://mlb.com/brewers/news/antonio-senzatela-brewers-contract",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Roundtable",
+          "url": "https://roundtable.io/sports/mlb/brewers/news/brewers-re-sign-senzatela-on-one-year-incentive-deal",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/mlb/articles/brewers_sign_antonio_senzatela/s1_13237_44618307",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Spectrum News 1 (Nov. 25)",
+          "url": "https://spectrumnews1.com/wi/milwaukee/news/2026/11/25/veteran-pitcher--antonio-senzatela--brewers--one-year-deal",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 6,
+      "title": "Nightly Recap Longform — Lockout Day 10 Digest (Tier 2 recap)",
+      "tier": 0,
+      "status": "",
+      "angle": "Full Day 10 accounting: 154-game rejection, medical report (Horton/Brown), Steele's 2027 hope, Woodruff Cardinals play, Brewers building.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 6",
+          "text": "🔒 LOCKOUT DAY 10 — The session happened. Here's what we actually learned:\n\n154-GAME PROPOSAL REJECTED: MLB came to Thursday's table with a full restructuring plan: shorten the season to 154 games, expand the Division Series to 7 games — all tied to a salary cap. The MLBPA rejected the entire package. Their reasoning: fewer regular-season games widens the earning gap between stars and bench players, compounding their opposition to any cap. Some minor progress on disciplinary procedures. The wall — the salary cap — hasn't moved. Next session December 17.\n\nTHE MEDICAL REPORT: Yesterday it was five starters gone. Today: the internal injuries. Cade Horton had his SECOND full Tommy John surgery on April 16. Manager Craig Counsell put the recovery at 15 to 16 months — that means July or August 2027 at the earliest. Ben Brown had cervical spine (C5) surgery on November 9. GM Carter Hawkins says Brown is expected back around the middle of next season. That's two more arms in extended medical limbo on top of the rotation exodus.\n\nTHE BRIGHT SPOT: Justin Steele is reportedly targeting a return before the 2027 All-Star break. His road back has included revision UCL surgery in 2025 and a setback in April 2026 — no guarantees. But a healthy Steele by mid-2027 would change the Cubs' rotation math overnight.\n\nWOODRUFF WATCH: Per Derrick Goold of the Post-Dispatch, the Cardinals are exploring a short-term deal — one year, trade chip upside. They're 77-85 and rebuilding. The Brewers are still in the mix too. No deal can happen while the lockout is active, but this one is worth watching.\n\nRIVAL CHECK: The reigning World Series champions just re-signed Antonio Senzatela (1yr/$4.75M). That's on top of Soroka ($16.5M), Mason Miller's extension, and the winter trades. The Brewers are very good at running their organization.\n\nThe Cubs are built to win in 2027. The rotation is a construction zone, the lockout has the market frozen, and the division keeps adding pieces. But the core — $240M+ committed, Sato locked in, Hartshorn developing — is elite.\n\n108 days to Opening Day. Assuming there is one.\n\n#Cubs",
+          "posting_time": "11:00 PM CT",
+          "tweet_type": "recap_longform",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 2116
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Nightly Recap Longform — Day 10 Digest\n**All facts sourced from Stories 1–5 above. Composite story — no additional new facts.**",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 6,
+    "x_posts_count": 6,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 6, Post 6: 2116 chars (over 280 limit)"
+    ],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified",
+      "Story 6: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

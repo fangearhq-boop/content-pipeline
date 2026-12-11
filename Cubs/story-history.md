@@ -5,6 +5,55 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-11 (OFF DAY — Friday. Offseason. MLB LOCKOUT DAY 10 — 154-game proposal rejected by MLBPA at first formal session. Next session Dec. 17. Cubs medical report: Horton second TJS April 16 (back July 2027 earliest), Brown cervical spine C5 surgery Nov. 9 (back first half 2027). Steele targeting pre-All-Star break return. Cardinals/Woodruff short-term deal (Goold). Brewers sign Senzatela 1yr/$4.75M. Insights: 9 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override Day 11) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER.)
+
+### STORY 1: MLB Lockout Day 10 — 154-Game Proposal Dead on Arrival
+- **Angle:** FOLLOW UP — Yesterday's session delivered a new headline: MLB proposed a 154-game regular season plus an expanded Division Series (7 games), both tied to a salary cap. MLBPA rejected the whole package. Some minor progress on disciplinary procedures. Next session Dec. 17.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 273 chars)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session → next formal meeting
+  - Any deal progress (or breakdown) → breaking news
+  - Lockout Day 11+ → continue countdown series
+
+### STORY 2: Cubs Medical Report — Horton + Brown
+- **Angle:** NEW STORY — Internal injury update: Cade Horton had his second Tommy John surgery April 16 (back July–August 2027 earliest per Counsell 15–16 month timeline). Ben Brown had C5 cervical spine surgery Nov. 9 (expected back first half 2027 per GM Carter Hawkins). Rogers and Itoh are the only healthy, contracted starters.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 267 chars)
+- **Follow-Up Opportunities:**
+  - Horton/Brown recovery milestones → update stories
+  - Spring Training reports → rotation health check
+
+### STORY 3: Justin Steele Targets 2027 Return
+- **Angle:** BRIGHT SPOT — Steele reportedly targeting return before 2027 All-Star break. Revision UCL surgery in 2025, setback April 2026. Conditional language used (MEDIUM confidence — single MLB.com article).
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 279 chars)
+- **Follow-Up Opportunities:**
+  - Steele spring reports → update on recovery timeline
+
+### STORY 4: Woodruff — Cardinals Making Their Move
+- **Angle:** RIVAL WATCH — Per Derrick Goold/Post-Dispatch, Cardinals exploring short-term deal with Woodruff (1 year, trade chip value). Their 77-85 rebuild play. No deal while lockout active. Brewers also in mix.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, 277 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Woodruff signs → update story
+
+### STORY 5: Brewers Keep Building — Senzatela Added
+- **Angle:** RIVAL WATCH — Brewers re-signed Senzatela (1yr/$4.75M). On top of Soroka ($16.5M), Mason Miller extended, winter trades. Pitching depth is real. Cubs committed $240M+ to close this gap.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, 274 chars)
+- **Follow-Up Opportunities:**
+  - Additional Brewers offseason moves → continue rival watch
+
+### STORY 6: Nightly Recap Longform — Lockout Day 10 Digest
+- **Angle:** RECAP LONGFORM — Day 10 digest covering 154-game rejection, Horton/Brown medical report, Steele 2027 hope, Woodruff/Cardinals play, Brewers Senzatela signing. 108 days to Opening Day.
+- **Tier:** recap
+- **Content Produced:** X Premium Long Post (1 post — 11:00 PM CT, 2116 chars, type=recap_longform)
+- **Follow-Up Opportunities:**
+  - Each day's events → continue nightly recap series
+
+---
+
 ## 2026-12-10 (OFF DAY — Thursday. Offseason. MLB LOCKOUT DAY 9 — FIRST FORMAL SESSION TODAY in Manhattan. MLB offer: $258.3M cap/$180.2M floor/2028 start. MLBPA: no cap. "Modest progress" per one report. Next session Dec. 17. Cubs rotation reckoning: Imanaga/Rangers, Gausman/Tigers, Boyd/Rays, Holmes/Dodgers, Peterson/Rockies — FIVE starters gone. Cubs have Rogers + Itoh. Sato locked in (NPB Triple Crown: .306/39 HR/106 RBI/196 wRC+, $120M/6yr). Hartshorn: .284/.407/.518, 23 HR, 112 RBI, 17 SB at age 19. Woodruff derby: Cardinals + Brewers both want him. Insights: 10 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override continued) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER + has_stat WINNER.)
 
 ### STORY 1: MLB Lockout Day 9 — Talks Happen Today, Modest Progress
