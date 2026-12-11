@@ -1,10 +1,31 @@
 # Golf Fanrecap — Pipeline Status
 
-## Last Run: 2026-12-10
+## Last Run: 2026-12-11
 
 **Status:** COMPLETE (with known proxy limitations)
 
 ## Pipeline Run Log
+
+### 2026-12-11 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 30 claims, HIGH: 62; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 8 tweets, 0 FB posts, 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (23 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 FOLLOW UP: Grant Thornton Invitational opens today — Tiburón Naples FL; $4.1M purse; Korda/Finau favorites; Novak/Coughlin defending -28 (Ryan Calloway)
+2. T1 FOLLOW UP: PGA Tour Q-School Final Stage Day 2 — TPC Sawgrass; ~160 players; limited Tour cards for 2027 season; Dec 10-13 (Jake Torres)
+3. T1 NEW: World Golf Hall of Fame Class of 2027 — Furyk, Inbee Park, Pepper, Sigel, Harmon, Colt; announced Dec 7; ceremony St. Andrews July 2027 (Marcus Cole)
+4. T2 NEW: Tiger Woods expected for TGL Season 3 opener Dec 27 — Jupiter Links vs LA Golf Club; ABC 1 PM ET (Ryan Calloway)
+5. T2 NEW: PNC Championship Dec 19-20 — Koepka debut with father Bob; Tiger/Charlie Woods sit out (Jake Torres)
+
+---
 
 ### 2026-12-10 ✅ (Automated)
 - Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)

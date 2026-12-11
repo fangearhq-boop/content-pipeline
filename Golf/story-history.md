@@ -2,6 +2,45 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-12-11
+
+### STORY 1: Grant Thornton Invitational Round 1 — Day 1 at Tiburón
+- **Tier:** 1
+- **Category:** Grant Thornton Invitational / LPGA / PGA Tour / Naples Florida / Nelly Korda / Tony Finau / mixed team
+- **Key facts:** Dec 11-13 Tiburón Golf Club Naples FL; $4.1M purse; Korda/Finau favorites; Novak/Coughlin defending champs at 28-under; Golf Channel coverage
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: PGA Tour Q-School Final Stage Day 2 at TPC Sawgrass
+- **Tier:** 1
+- **Category:** PGA Tour / Q-School Final Stage / TPC Sawgrass / Tour Cards / 2027 Season / Korn Ferry Tour
+- **Key facts:** Dec 10-13 TPC Sawgrass Ponte Vedra Beach FL; ~160 players; limited PGA Tour cards for 2027 season; Golf Channel; Day 2 of 4
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: World Golf Hall of Fame Class of 2027
+- **Tier:** 1
+- **Category:** World Golf Hall of Fame / Jim Furyk / Inbee Park / Dottie Pepper / Jay Sigel / Butch Harmon / Harry Colt / St. Andrews
+- **Key facts:** Announced Dec 7; 6 inductees: Furyk (17 wins, 2003 US Open, 58 round record), Inbee Park (7 majors, Olympic gold 2016), Pepper (17 wins, 2 majors), Sigel (2x US Amateur), Harmon (elite instructor), Colt (course architect); ceremony St. Andrews July 2027
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: Tiger Woods TGL Season 3 Opener Dec 27
+- **Tier:** 2
+- **Category:** Tiger Woods / TGL / Jupiter Links Golf Club / ABC / TMRW Sports / TGL Season 3
+- **Key facts:** Dec 27 1 PM ET on ABC; Jupiter Links vs LA Golf Club; not formally confirmed; Woods managing physical condition post-surgery; TGL grew from co-founding by Woods and McIlroy
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: PNC Championship — Koepka Debut, Tiger/Charlie Out
+- **Tier:** 2
+- **Category:** PNC Championship / Brooks Koepka / Tiger Woods / Charlie Woods / Ritz-Carlton Golf Club Orlando / family golf
+- **Key facts:** Dec 19-20 Ritz-Carlton Golf Club of Orlando; Koepka debut with father Bob; Tiger/Charlie sit out; modified alternate shot format; 36 holes
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+---
+
 ## 2026-12-10
 
 ### STORY 1: Grant Thornton Invitational Preview — Korda/Brennan Favorites
