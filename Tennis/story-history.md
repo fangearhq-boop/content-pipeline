@@ -3,6 +3,17 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 11, 2026
+
+| 2026-12-11 | NGAF Day 3 — Blanch vs. Schwaerzler (Red Group) and Kouamé vs. Sakamoto (Blue Group) for final two semifinal spots; Landaluce (2-0) and Kumstat (2-0) already through; Basile and Cinà eliminated; Semis Dec 12, Final Dec 13. Sources: atptour.com official, tennismajors.com, lastwordonsports.com | T2 | X×2, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 8/9/10 NGAF coverage) |
+| 2026-12-11 | Madison Keys withdraws from 2027 Australian Open — absent from entry list; last played 2026 US Open R3 September; "I'm not pregnant"; working to return soon. With Sinner also out, both 2025 AO champions absent from Melbourne (Jan 12–25). Sources: wtatennis.com official, tennisuptodate.com, The Star Malaysia | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-11 | ATP doubles restructure formally approved — doubles share 20%→15% from 2028; Masters 1000 draws 32→24 teams; ~$9.2M redirected to lower-ranked singles players; softer than leaked 10% proposal; doubles pension ~$6M maintained. Sources: atptour.com official, tennismajors.com, TSN/AP | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-11 | Svitolina "provocation" controversy — Andreeva praised Svitolina in WTA Finals speech; Svitolina called it "a provocation"; coach Stakhovsky: "manipulation"; widespread fan backlash against Svitolina. Context: Ukrainian/Russian tensions on tour. Sources: tennisuptodate.com (×2), essentiallysports.com | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-11 | Kyrgios comeback eve — "miracle" injury breakthrough reported; first competitive match since doping ban Dec 12 Tennis Victoria Premier League Frankston; full road map: Brisbane International Jan 3–10, Kooyong Classic exhibitor Jan 12–14, AO wildcard target. Sources: tennisuptodate.com, tennis365.com, skysports.com, greekcitytimes.com | T2 | X×2, FB, Article | Marcus Cole; FOLLOW-UP (Dec 8 comeback context → Day-before eve piece) |
+
+---
+
+
 ## December 10, 2026
 
 | 2026-12-10 | Next Gen ATP Finals Day 2 — Landaluce vs. Blanch marquee Day 2 matchup; Day 1 recap: Landaluce beat Schwaerzler 4-1, 4-2, 4-2 (67 min); Blanch beat Cinà 2-4, 4-2, 4-2, 4-3(5) (comeback from set and 0-3 down); Kouamé beat Basile (5 sets, saving 8 match points); Kumstat beat Sakamoto 4-1, 4-1, 4-1 (50 min, cited as fastest NGAF match ever); Day 2 written as preview (matches at 14:00 CET = 8:00 AM ET). Sources: atptour.com official, tennismajors.com, lapresse.it | T2 | X×2, FB, Article | Elena Voss; FOLLOW-UP (Dec 8/9 NGAF coverage) |

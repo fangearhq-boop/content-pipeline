@@ -1,5 +1,35 @@
 # Tennis Fanrecap — Pipeline Status
 
+## Current Run: 2026-12-11
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | NGAF Day 3 (atptour.com official, tennismajors.com, lastwordonsports.com); Madison Keys AO withdrawal (wtatennis.com official, tennisuptodate.com, The Star Malaysia); ATP doubles restructure (atptour.com official, tennismajors.com, TSN/AP); Svitolina/Andreeva provocation (tennisuptodate.com ×2, essentiallysports.com); Kyrgios comeback eve (tennisuptodate.com, tennis365.com, skysports.com, greekcitytimes.com) |
+| Story History Check | COMPLETE | S1 FOLLOW-UP (Dec 8/9/10 NGAF coverage → Day 3 stakes); S2 NEW STORY (Keys withdrawal not prev. covered); S3 NEW STORY (doubles restructure distinct from Dec 9 OneVision singles story); S4 NEW STORY (Svitolina/Andreeva provocation not prev. covered); S5 FOLLOW-UP (Dec 8 comeback context → eve-of-match piece) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (0 T1, 5 T2); bylines: Ryan Calloway [S1], Elena Voss [S2,S4], Marcus Cole [S3,S5] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; atptour.com official for S1; wtatennis.com official for S2; atptour.com official for S3; multiple independent for S4; multiple independent for S5; Andreeva age correction applied (19 not 17) |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, ET posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×1, S3×1, S4×1, S5×2); all ≤280 chars |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; engagement questions; posting windows |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 imagn concepts across 5 stories; player-name-only search terms |
+| Articles (5) | COMPLETE | article-01 NGAF Day 3 (Ryan Calloway T2 ~520w); article-02 Keys withdrawal (Elena Voss T2 ~510w); article-03 ATP doubles cuts (Marcus Cole T2 ~530w); article-04 Svitolina/Andreeva (Elena Voss T2 ~550w); article-05 Kyrgios comeback (Marcus Cole T2 ~540w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 31 claims, 87% HIGH; Andreeva age corrected (19, not 17) in article-04; posting window format mismatch (pre-existing) |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 0 FB posts (pre-existing parse issue), 5 articles, 5 images; posting window warnings (pre-existing format mismatch) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, imagn source |
+| Review Dashboard | COMPLETE | review-dashboard.html — 22 items |
+| Publish Dashboard | BLOCKED | Push failed: non-fast-forward (pulled and rebased); dashboard commit was on detached HEAD; re-running after pull |
+| PostPlanner Export | COMPLETE | tfr-postplanner-2026-12-11.xlsx (7 posts); tfr-postplanner-tobi-2026-12-11.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 11 section prepended to Tennis/story-history.md |
+
+- **Stories:** 5 stories (0 Tier 1, 5 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Ryan Calloway [S1], Elena Voss [S2,S4], Marcus Cole [S3,S5])
+- **Key stories:** NGAF Day 3 — Blanch/Schwaerzler + Kouamé/Sakamoto for final semi spots; Madison Keys withdraws from 2027 AO (both 2025 champs absent); ATP doubles restructure formally approved (20%→15% from 2028, draws 32→24); Svitolina calls Andreeva's WTA Finals speech "a provocation" (coach says "manipulation"); Kyrgios "miracle" injury update, comeback starts Dec 12, Brisbane+Kooyong+AO road map set
+- **Issues:** WordPress proxy 403 (known); dashboard push non-fast-forward then detached HEAD (pulled, re-attempting); posting window format mismatch (pre-existing); FB posts not parsed by postplanner export (pre-existing)
+
+---
+
 ## Current Run: 2026-12-10
 
 | Step | Status | Notes |
