@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-11
+
+### STORY 1: McLaren Right of Review — Norris Abu Dhabi Penalty
+- **Tier:** 1
+- **Category:** McLaren F1 / Lando Norris / FIA / Abu Dhabi GP / Constructors Championship
+- **Key facts:** 5-sec penalty applied post-race Abu Dhabi; Norris 4th→5th; McLaren lost 3rd constructors by 1pt (Red Bull 485, McLaren 484); right of review Article 14 ISC; 360° camera evidence; $10M prize difference; hearing Dec 11-12
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Kimi Antonelli 2026 World Champion Review
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / F1 World Championship
+- **Key facts:** Antonelli 442pts; Verstappen 341pts; Russell ~292-294pts; 101-pt margin; first Italian champion since Ascari 1953; youngest-ever WDC; Mercedes constructors ~736pts; second F1 season
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+### STORY 3: F1 2030 V8 Engine — WMSC Ratification Expected
+- **Tier:** 1
+- **Category:** F1 Regulations / 2030 Power Unit / V8 Engine
+- **Key facts:** Unanimous agreement Nov 20 2026; 2.1L turbo V8; limited hybrid + overtake mode; sustainable fuel; WMSC ratification expected Dec 2026 Shanghai
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: Aston Martin Names Wheatley as Team Principal, Krack Out
+- **Tier:** 2
+- **Category:** Aston Martin F1 / Jonathan Wheatley / Mike Krack
+- **Key facts:** Wheatley confirmed as new TP; Krack departed after 3 seasons; Wheatley ~20 yrs Red Bull sporting director
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: Verstappen Says Antonelli "Hasn't Faced a Real Title Fight"
+- **Tier:** 2
+- **Category:** Max Verstappen / Kimi Antonelli / George Russell
+- **Key facts:** Verstappen quote: Antonelli "hasn't faced a real title fight"; called Russell "not much of a competitor"; post-season remarks
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+---
+
 ## 2026-12-09
 
 ### STORY 1: Post-Season Test — Hadjar Tops, Ferrari Power Unit Nightmare
