@@ -751,7 +751,7 @@ Each day's stories are appended at the top (newest first).
   - CBA lockout pauses negotiations → Tier 2 update
 
 ### STORY 5: CBA Countdown — 15 Days Until the Freeze
-- **Angle:** FOLLOW UP (Nov 15 CBA story). 15 days to Dec 1 expiration. Lockout expected Dec 2. All transactions freeze. Cubs have zero confirmed starters for 2027. Urgency framing.
+- **Angle:** FOLLOW UP (Nov 15 CBA story). 15 days to Dec 1 expiration. Lockout expected Dec 2. All transactions freeze. Cubs have zero confirmed starters for 2027. Urgency framing. [Corrected 2026-11-30: "zero confirmed starters" is not backed: Edward Cabrera (15 starts in 2026) and Javier Assad (11) were on the Cubs 40-man with Active status on 2026-11-16 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-16)]
 - **Tier:** 2
 - **Content Produced:** X Text Post (1 post — 8:00 PM CT bold take/urgency)
 - **Follow-Up Opportunities:**
@@ -782,7 +782,7 @@ Each day's stories are appended at the top (newest first).
   - King signs elsewhere → Tier 2 Cubs-must-pivot angle
 
 ### STORY 3: CBA Expires December 1 — 16 Days to Move
-- **Angle:** NEW STORY. CBA expires Dec 1. If lockout occurs, all transactions freeze. Cubs have zero confirmed starters. 16 days to act before potential freeze.
+- **Angle:** NEW STORY. CBA expires Dec 1. If lockout occurs, all transactions freeze. Cubs have zero confirmed starters. 16 days to act before potential freeze. [Corrected 2026-11-30: "zero confirmed starters" is not backed: Edward Cabrera (15 starts in 2026) and Javier Assad (11) were on the Cubs 40-man with Active status on 2026-11-15 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-15)]
 - **Tier:** 2
 - **Content Produced:** X Text Post (1 post — 5:00 PM CT bold take / urgency)
 - **Follow-Up Opportunities:**
@@ -819,7 +819,7 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
-## 2026-11-14 (OFF DAY — Offseason. Mesa Solar Sox eliminated from AFL playoffs (5-2 by Salt River in Round 1); Dominick Reid closed AFL as All-Star. 40-man roster deadline Nov 20 (6 days). Rotation market: Peralta seeking 7-8 years. Brewers built: WS title + Cy Young + locked WS MVP. Cubs zero confirmed starters for 2027. Insights: evening_18_24 WINNER (delta=0.869, large) + recap_longform WINNER (not applicable off day) + hashtag_count=3 LOSER (delta=0.815, OVERRIDE — 1 hashtag used) + not_brief WINNER (delta=0.795) + hashtag_count=1 WINNER (delta=0.729) + opening=statement WINNER (delta=0.689) + opening=allcaps_lead LOSER (delta=0.689) + not_200-260 WINNER (delta=0.679) + not_morning WINNER (delta=0.424) + has_stat WINNER (delta=0.327).)
+## 2026-11-14 (OFF DAY — Offseason. Mesa Solar Sox eliminated from AFL playoffs (5-2 by Salt River in Round 1); Dominick Reid closed AFL as All-Star. 40-man roster deadline Nov 20 (6 days). Rotation market: Peralta seeking 7-8 years. Brewers built: WS title + Cy Young + locked WS MVP. Cubs zero confirmed starters for 2027. Insights: evening_18_24 WINNER (delta=0.869, large) + recap_longform WINNER (not applicable off day) + hashtag_count=3 LOSER (delta=0.815, OVERRIDE — 1 hashtag used) + not_brief WINNER (delta=0.795) + hashtag_count=1 WINNER (delta=0.729) + opening=statement WINNER (delta=0.689) + opening=allcaps_lead LOSER (delta=0.689) + not_200-260 WINNER (delta=0.679) + not_morning WINNER (delta=0.424) + has_stat WINNER (delta=0.327).) [Corrected 2026-11-30: "zero confirmed starters" is not backed: Edward Cabrera (15 starts in 2026) and Javier Assad (11) were on the Cubs 40-man with Active status on 2026-11-14 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-14)]
 
 ### STORY 1: 40-Man Roster Deadline Approaching — Friday November 20
 - **Angle:** NEW STORY. 40-man deadline Nov 20 — 6 days away. Cubs at 34 of 40 spots. Prospect protection decisions imminent.
@@ -854,7 +854,7 @@ Each day's stories are appended at the top (newest first).
   - Cubs sign any SP → Tier 1 breaking
 
 ### STORY 5: NL Central Rival Watch — Brewers Built, Cardinals Moving
-- **Angle:** FOLLOW UP (Nov 1 Brewers WS + Nov 13 Contreras option). Full contrast: Brewers have WS title + NL Cy Young (Misiorowski) + WS MVP (Contreras, locked through 2027). Cubs have zero confirmed starters. Cardinals making minor moves.
+- **Angle:** FOLLOW UP (Nov 1 Brewers WS + Nov 13 Contreras option). Full contrast: Brewers have WS title + NL Cy Young (Misiorowski) + WS MVP (Contreras, locked through 2027). Cubs have zero confirmed starters. Cardinals making minor moves. [Corrected 2026-11-30: "zero confirmed starters" is not backed: Edward Cabrera (15 starts in 2026) and Javier Assad (11) were on the Cubs 40-man with Active status on 2026-11-14 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-14)]
 - **Tier:** 2
 - **Content Produced:** X Text Post (1 post — 8:00 PM CT evening bold take)
 - **Follow-Up Opportunities:**
@@ -990,7 +990,7 @@ Each day's stories are appended at the top (newest first).
   - Other FA starters linked (Gray, Sandoval, Morejon) → Tier 2-3
 
 ### STORY 3: Ben Brown Surgery Not Ruled Out
-- **Angle:** NEW. Ben Brown not cleared to throw, surgery not off the table (Bleacher Nation Nov 10). Deepens Cubs rotation crisis — zero confirmed starters for 2027.
+- **Angle:** NEW. Ben Brown not cleared to throw, surgery not off the table (Bleacher Nation Nov 10). Deepens Cubs rotation crisis — zero confirmed starters for 2027. [Corrected 2026-11-30: "zero confirmed starters" is not backed: Edward Cabrera (15 starts in 2026) and Javier Assad (11) were on the Cubs 40-man with Active status on 2026-11-11 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-11)]
 - **Tier:** 2
 - **Content Produced:** X Text Post (1 post — 2:30 PM CT, injury update)
 - **Follow-Up Opportunities:**
@@ -1015,7 +1015,7 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
-## 2026-11-10 (OFF DAY — Offseason. BBWAA awards week: Cy Young Nov 11, NL MVP Nov 12 (PCA heavy favorite). Cubs 40-man moves: Orze claimed, Webb re-signed, Kelly to Cleveland. Rotation still blank — Assad only internal option. Suzuki QO deadline Nov 17. Brewers WS champs + Misiorowski NL Cy Young frontrunner. Insights: evening_18_24 WINNER (massive, delta=0.956) + not_brief WINNER (large, delta=0.902) + hashtag_count=3 LOSER (large, delta=0.829, CONFLICT with pipeline rule) + len_bucket=<140 WINNER + statement opening WINNER + transaction WINNER + not_200-260 WINNER.)
+## 2026-11-10 (OFF DAY — Offseason. BBWAA awards week: Cy Young Nov 11, NL MVP Nov 12 (PCA heavy favorite). Cubs 40-man moves: Orze claimed, Webb re-signed, Kelly to Cleveland. Rotation still blank — Assad only internal option. Suzuki QO deadline Nov 17. Brewers WS champs + Misiorowski NL Cy Young frontrunner. Insights: evening_18_24 WINNER (massive, delta=0.956) + not_brief WINNER (large, delta=0.902) + hashtag_count=3 LOSER (large, delta=0.829, CONFLICT with pipeline rule) + len_bucket=<140 WINNER + statement opening WINNER + transaction WINNER + not_200-260 WINNER.) [Corrected 2026-11-30: not backed: Edward Cabrera (15 starts in 2026) was on the Cubs 40-man with Active status on 2026-11-10 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-10)]
 
 ### STORY 1: BBWAA Awards Week Preview — Cy Young Tomorrow, NL MVP Thursday
 - **Angle:** Calendar-setter for Cubs fans: Cy Young revealed tomorrow (Nov 11), NL MVP on Thursday (Nov 12). PCA heavy favorite for MVP; Misiorowski/Brewers heavy favorite for NL Cy Young. New: BBWAA added Reliever of the Year award in 2026.
@@ -1026,7 +1026,7 @@ Each day's stories are appended at the top (newest first).
   - NL MVP announced Thursday (Nov 12) → Tier 1 reaction (celebration if PCA wins)
 
 ### STORY 2: Cubs 40-Man Roster Transactions — Early Offseason Moves
-- **Angle:** NEW. Early hot-stove 40-man moves: Orze claimed off waivers (Twins), Webb re-signed 1-year/$2M, Kelly to Cleveland minor-league deal, Austin outrighted. Assad as the only viable internal rotation option (Horton July 2027, Steele TJ rehab).
+- **Angle:** NEW. Early hot-stove 40-man moves: Orze claimed off waivers (Twins), Webb re-signed 1-year/$2M, Kelly to Cleveland minor-league deal, Austin outrighted. Assad as the only viable internal rotation option (Horton July 2027, Steele TJ rehab). [Corrected 2026-11-30: Justin Steele was activated from the 60-day injured list on 2026-11-02 and is Active on the 40-man (source: MLB Stats API transactions + 40-man, 2026-11-10); Just Baseball via Yardbarker (Nov 23) says he "is set to rejoin the club this spring" (https://www.yardbarker.com/mlb/articles/whats_the_cubs_plan_for_their_2027_starting_rotation/s1_17194_44605604). Assad was not the only internal option: Edward Cabrera (15 starts in 2026) was on the Cubs 40-man with Active status on 2026-11-10 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-10). Horton's and Brown's return timelines are not confirmed by the league feed (an offseason 60-day activation is routine); the cited Nov 23 article says they "could work their way back into the rotation as the season progresses" (https://www.yardbarker.com/mlb/articles/whats_the_cubs_plan_for_their_2027_starting_rotation/s1_17194_44605604)]
 - **Tier:** 2
 - **Content Produced:** X Text Post (1 post — 9:30 AM CT, roster news / transaction)
 - **Follow-Up Opportunities:**
@@ -1034,7 +1034,7 @@ Each day's stories are appended at the top (newest first).
   - Assad's projected 2027 role → Tier 3 analysis
 
 ### STORY 3: Cubs Rotation: Five FA Starters + Suzuki QO Countdown
-- **Angle:** FOLLOW UP (Nov 4 rotation blank slate). Deepened: five named FA starters (Gausman, Imanaga, Holmes, Boyd, Peterson), Assad only internal option, Suzuki QO deadline Nov 17 (expected decline → 4yr/$110M market), FA targets on board (King, Peralta, Martinez, Ray).
+- **Angle:** FOLLOW UP (Nov 4 rotation blank slate). Deepened: five named FA starters (Gausman, Imanaga, Holmes, Boyd, Peterson), Assad only internal option, Suzuki QO deadline Nov 17 (expected decline → 4yr/$110M market), FA targets on board (King, Peralta, Martinez, Ray). [Corrected 2026-11-30: not backed: Edward Cabrera (15 starts in 2026) was on the Cubs 40-man with Active status on 2026-11-10 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-10)]
 - **Tier:** 2
 - **Content Produced:** X Text Post (1 post — 2:30 PM CT, analysis)
 - **Follow-Up Opportunities:**
@@ -1060,7 +1060,7 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
-## 2026-11-04 (OFF DAY — Offseason. Kanzler hired as Mariners manager (Nov 3) — Cubs lose farm director. PCA officially NL MVP finalist (45 HR, 41 SB, Gold Glove). Cubs declined Happ QO (Suzuki only). King market open to all teams. Rotation still blank. AFL: Reid AFL-leading 14 Ks. Insights: not_brief WINNER (large, delta=0.829) + not_200-260 chars WINNER (small, delta=0.261).)
+## 2026-11-04 (OFF DAY — Offseason. Kanzler hired as Mariners manager (Nov 3) — Cubs lose farm director. PCA officially NL MVP finalist (45 HR, 41 SB, Gold Glove). Cubs declined Happ QO (Suzuki only). King market open to all teams. Rotation still blank. AFL: Reid AFL-leading 14 Ks. Insights: not_brief WINNER (large, delta=0.829) + not_200-260 chars WINNER (small, delta=0.261).) [Corrected 2026-11-30: not backed: Edward Cabrera (15 starts in 2026) and Javier Assad (11) were on the Cubs 40-man with Active status on 2026-11-04 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-04)]
 
 ### STORY 1: Jason Kanzler Hired as Mariners Manager — Cubs Lose Farm Director
 - **Angle:** BREAKING (follow-up from Nov 2 "Kanzler/Mariners decision expected this week"). Seattle officially hired Kanzler as manager on Nov 3. Cubs lose their player development director (3-year tenure) in the same week they need to rebuild the rotation. Hoyer must fill a critical front office hole.
@@ -1101,7 +1101,7 @@ Each day's stories are appended at the top (newest first).
   - Market reports / competing offers → Tier 2 updates
 
 ### STORY 5: Cubs Rotation Enters 2027 as Blank Slate
-- **Angle:** FOLLOW UP (5-SP FA situation tracked since Oct 30; cumulative framing). Five starters all free agents. Horton out until July 2027. Steele rehabbing TJ. ZERO confirmed starters for 2027. Hoyer: pitching is the top priority. Rosenthal: at least two SP additions expected.
+- **Angle:** FOLLOW UP (5-SP FA situation tracked since Oct 30; cumulative framing). Five starters all free agents. Horton out until July 2027. Steele rehabbing TJ. ZERO confirmed starters for 2027. Hoyer: pitching is the top priority. Rosenthal: at least two SP additions expected. [Corrected 2026-11-30: Justin Steele was activated from the 60-day injured list on 2026-11-02 and is Active on the 40-man (source: MLB Stats API transactions + 40-man, 2026-11-04); Just Baseball via Yardbarker (Nov 23) says he "is set to rejoin the club this spring" (https://www.yardbarker.com/mlb/articles/whats_the_cubs_plan_for_their_2027_starting_rotation/s1_17194_44605604). "ZERO confirmed starters" is not backed: Edward Cabrera (15 starts in 2026) and Javier Assad (11) were on the Cubs 40-man with Active status on 2026-11-04 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-04). Horton's and Brown's return timelines are not confirmed by the league feed (an offseason 60-day activation is routine); the cited Nov 23 article says they "could work their way back into the rotation as the season progresses" (https://www.yardbarker.com/mlb/articles/whats_the_cubs_plan_for_their_2027_starting_rotation/s1_17194_44605604)]
 - **Tier:** 1
 - **Content Produced:** X Text Post (1 post — 12:00 PM CT, stat breakdown / informative)
 - **Follow-Up Opportunities:**
@@ -10641,7 +10641,7 @@ Each day's stories are appended at the top (newest first).
 ## 2026-11-20 (OFF DAY — Offseason. CBA 11 days to Dec 1 lockout — Manfred "won't compromise" on salary cap; MLBPA unmoved. Cubs top suitor for Kaima Taira (virtual meetings active). Trevor Rogers identified as LH rotation target. AFL season over — Snell + Reid named All-Stars, Mesa 11-15. Cardinals filled 40-man, Brewers quiet post-WS. Insights: 12 findings — evening_18_24 WINNER + hashtag_count=3 LOSER (OVERRIDE — 1 hashtag used, 10th consecutive day) + hashtag_count=1 WINNER + len_260+ WINNER + morning_06_12 LOSER + statement WINNER + allcaps_lead LOSER + has_stat WINNER + content_type=brief LOSER + recap_longform WINNER (not applicable off day) + has_score WINNER (not applicable off day) + content_type=transaction LOSER.)
 
 ### STORY 1: CBA Countdown — Manfred Digs In, 11 Days Left
-- **Angle:** FOLLOW UP (Nov 18: 13-day frame; Nov 19: 12 days; today: 11 days + fresh hardball angle — Manfred on record "won't compromise" on salary cap; 2021-22 lockout = 99 days; Assad only starter on roster)
+- **Angle:** FOLLOW UP (Nov 18: 13-day frame; Nov 19: 12 days; today: 11 days + fresh hardball angle — Manfred on record "won't compromise" on salary cap; 2021-22 lockout = 99 days; Assad only starter on roster) [Corrected 2026-11-30: not backed: Edward Cabrera (15 starts in 2026) was on the Cubs 40-man with Active status on 2026-11-20 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-20)]
 - **Tier:** 1
 - **Content Produced:** X Text Post (1 post — 1:15 PM CT, urgency/bold take)
 - **Follow-Up Opportunities:**
@@ -10684,10 +10684,10 @@ Each day's stories are appended at the top (newest first).
   - EDLC trade completed → Tier 2 division implications
   - Brewers add starter → "WS champs keep building" framing
 
-## 2026-11-21 (OFF DAY — Offseason. CBA 10 days to Dec 1 lockout — pitching market moving (Gray/Twins $55M, May/White Sox $52.5M, Skubal in Mets meetings). Cubs claimed Joey Bart off waivers from White Sox (.662 OPS/3 teams/2026). Kaima Taira: nine teams pursuing, Cubs top suitor with virtual meetings active. Trevor Rogers QO declined, Cubs early interest confirmed by multiple sources. Rotation vacuum: Imanaga/Gausman/Peterson/Boyd/Holmes all FAs; Assad only starter. Insights: 14 findings — evening_18_24 WINNER + hashtag_count=3 LOSER (OVERRIDE — 1 hashtag used, 11th consecutive day) + hashtag_count=1 WINNER + len_260+ WINNER + morning_06_12 LOSER + statement WINNER + allcaps_lead LOSER + has_stat WINNER + content_type=transaction LOSER + recap_longform WINNER (N/A off day) + has_score WINNER (N/A off day) + content_type=brief LOSER.)
+## 2026-11-21 (OFF DAY — Offseason. CBA 10 days to Dec 1 lockout — pitching market moving (Gray/Twins $55M, May/White Sox $52.5M, Skubal in Mets meetings). Cubs claimed Joey Bart off waivers from White Sox (.662 OPS/3 teams/2026). Kaima Taira: nine teams pursuing, Cubs top suitor with virtual meetings active. Trevor Rogers QO declined, Cubs early interest confirmed by multiple sources. Rotation vacuum: Imanaga/Gausman/Peterson/Boyd/Holmes all FAs; Assad only starter. Insights: 14 findings — evening_18_24 WINNER + hashtag_count=3 LOSER (OVERRIDE — 1 hashtag used, 11th consecutive day) + hashtag_count=1 WINNER + len_260+ WINNER + morning_06_12 LOSER + statement WINNER + allcaps_lead LOSER + has_stat WINNER + content_type=transaction LOSER + recap_longform WINNER (N/A off day) + has_score WINNER (N/A off day) + content_type=brief LOSER.) [Corrected 2026-11-30: not backed: Edward Cabrera (15 starts in 2026) was on the Cubs 40-man with Active status on 2026-11-21 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-21)]
 
 ### STORY 1: CBA Countdown — Market Moving Without the Cubs
-- **Angle:** FOLLOW UP (Nov 20: 11 days + Manfred angle; today: pitching market is moving — Gray/Twins, May/White Sox, Skubal/Mets — Cubs on sideline; Assad only confirmed 2027 starter)
+- **Angle:** FOLLOW UP (Nov 20: 11 days + Manfred angle; today: pitching market is moving — Gray/Twins, May/White Sox, Skubal/Mets — Cubs on sideline; Assad only confirmed 2027 starter) [Corrected 2026-11-30: not backed: Edward Cabrera (15 starts in 2026) was on the Cubs 40-man with Active status on 2026-11-21 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-21)]
 - **Tier:** 1
 - **Content Produced:** X Text Post (1 post — 12:00 PM CT, analysis/urgency)
 - **Follow-Up Opportunities:**
@@ -10722,7 +10722,7 @@ Each day's stories are appended at the top (newest first).
   - Multiple offers surface → contract value/projection update
 
 ### STORY 5: Evening Bold Take — The Rotation Is Gone. 10 Days.
-- **Angle:** FOLLOW UP (synthesizes multiple arcs; starkest framing of rotation vacuum — Imanaga/Gausman/Peterson/Boyd/Holmes all FAs; Horton out until mid-2027; Ben Brown spine surgery; Assad only arm; Jed Hoyer has 10 days; Dec 1 lockout closes window)
+- **Angle:** FOLLOW UP (synthesizes multiple arcs; starkest framing of rotation vacuum — Imanaga/Gausman/Peterson/Boyd/Holmes all FAs; Horton out until mid-2027; Ben Brown spine surgery; Assad only arm; Jed Hoyer has 10 days; Dec 1 lockout closes window) [Corrected 2026-11-30: "Assad only arm" is not backed: Edward Cabrera (15 starts in 2026) was on the Cubs 40-man with Active status on 2026-11-21 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-21). Horton's and Brown's return timelines are not confirmed by the league feed (an offseason 60-day activation is routine); the cited Nov 23 article says they "could work their way back into the rotation as the season progresses" (https://www.yardbarker.com/mlb/articles/whats_the_cubs_plan_for_their_2027_starting_rotation/s1_17194_44605604)]
 - **Tier:** 1
 - **Content Produced:** X Text Post (1 post — 6:30 PM CT, bold take/evening prime)
 - **Follow-Up Opportunities:**
@@ -10780,7 +10780,7 @@ Each day's stories are appended at the top (newest first).
 ## 2026-11-23 (OFF DAY — Offseason. CBA 8 days to Dec 1 lockout — Skubal confirmed to Mets 9yr/$450M (second-largest pitcher contract ever). Hiromi Itoh visited Chicago (3.18 ERA / 159 K / 172 IP / Dec 1 window). Teruaki Sato NPB Triple Crown (.306 / 39 HR / 106 RBI), Cubs "extensively scouted" per The Athletic. Cardinals non-tendered Gorman; Brewers locked up WS MVP Contreras through 2027 + added Walker. Insights: 14 findings — hashtag_count=3 LOSER (13th consecutive override, 1 hashtag used) + hashtag_count=1 WINNER + len_260+ WINNER + evening_18_24 WINNER + morning_06_12 LOSER exception for Skubal breaking news + opening=statement WINNER + has_stat WINNER.)
 
 ### STORY 1: Skubal to Mets — $450M Market Reset
-- **Angle:** FOLLOW UP (Nov 22: Skubal in in-person meetings; today: 9yr/$450M to Mets confirmed — second-largest pitcher deal ever; Cubs never in; Assad only confirmed starter; 8 days to Dec 1)
+- **Angle:** FOLLOW UP (Nov 22: Skubal in in-person meetings; today: 9yr/$450M to Mets confirmed — second-largest pitcher deal ever; Cubs never in; Assad only confirmed starter; 8 days to Dec 1) [Corrected 2026-11-30: not backed: Edward Cabrera (15 starts in 2026) was on the Cubs 40-man with Active status on 2026-11-23 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-23)]
 - **Tier:** 2
 - **Content Produced:** X Text Post (1 post — 7:00 AM CT, breaking context/urgency — morning exception for confirmed $450M deal)
 - **Follow-Up Opportunities:**
@@ -10884,7 +10884,7 @@ Each day's stories are appended at the top (newest first).
   - Itoh now "last quality Japanese arm" → urgency pivot
 
 ### STORY 3: Trevor Rogers — Physical Cleared, Rotation Taking Shape
-- **Angle:** FOLLOW UP — Physical passed (confirmed pipeline Nov 24 entry); rotation crystallizing around Rogers as piece No. 1; Assad + Horton/Brown fill out depth
+- **Angle:** FOLLOW UP — Physical passed (confirmed pipeline Nov 24 entry); rotation crystallizing around Rogers as piece No. 1; Assad + Horton/Brown fill out depth [Corrected 2026-11-30: this leaves out Edward Cabrera (15 starts in 2026) was on the Cubs 40-man with Active status on 2026-11-25 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-25). Horton's and Brown's return timelines are not confirmed by the league feed (an offseason 60-day activation is routine); the cited Nov 23 article says they "could work their way back into the rotation as the season progresses" (https://www.yardbarker.com/mlb/articles/whats_the_cubs_plan_for_their_2027_starting_rotation/s1_17194_44605604)]
 - **Tier:** 2
 - **Content Produced:** X Text Post (1 post — 8:00 PM CT)
 - **Follow-Up Opportunities:**
@@ -10909,7 +10909,7 @@ Each day's stories are appended at the top (newest first).
   - Itoh signs with White Sox → crosstown rival angle
 
 ### STORY 2: Rogers + Sato — 2027 Rotation and Lineup Math
-- **Angle:** FOLLOW UP — Both $120M deals covered individually; today's combined picture: $240M in one week, rotation crystallizing with Rogers + Assad + Horton (mid-2027), Sato fills OF; still need 1-2 more arms
+- **Angle:** FOLLOW UP — Both $120M deals covered individually; today's combined picture: $240M in one week, rotation crystallizing with Rogers + Assad + Horton (mid-2027), Sato fills OF; still need 1-2 more arms [Corrected 2026-11-30: this leaves out Edward Cabrera (15 starts in 2026) was on the Cubs 40-man with Active status on 2026-11-26 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-26). Horton's and Brown's return timelines are not confirmed by the league feed (an offseason 60-day activation is routine); the cited Nov 23 article says they "could work their way back into the rotation as the season progresses" (https://www.yardbarker.com/mlb/articles/whats_the_cubs_plan_for_their_2027_starting_rotation/s1_17194_44605604)]
 - **Tier:** 1
 - **Content Produced:** X Text Post (1 post — 3:45 PM CT)
 - **Follow-Up Opportunities:**
@@ -10965,7 +10965,7 @@ Each day's stories are appended at the top (newest first).
   - Itoh returns to Japan → "lockout cost Cubs a starter" angle
 
 ### STORY 4: Gausman to Tigers — The Final Accounting
-- **Angle:** NEW ANGLE — Gausman Tigers 1yr/$25M (MLBTR confirmed); FIVE Cubs 2026 starters all now playing elsewhere: Imanaga, Gausman, Peterson, Boyd, Holmes; Cubs left with Rogers + Assad; needs King or Itoh + potentially one more arm
+- **Angle:** NEW ANGLE — Gausman Tigers 1yr/$25M (MLBTR confirmed); FIVE Cubs 2026 starters all now playing elsewhere: Imanaga, Gausman, Peterson, Boyd, Holmes; Cubs left with Rogers + Assad; needs King or Itoh + potentially one more arm [Corrected 2026-11-30: not backed: Edward Cabrera (15 starts in 2026) was on the Cubs 40-man with Active status on 2026-11-27 (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-27)]
 - **Tier:** 2
 - **Content Produced:** X Text Post (1 post — 6:30 PM CT)
 - **Follow-Up Opportunities:**
@@ -10973,7 +10973,7 @@ Each day's stories are appended at the top (newest first).
   - 2027 Cubs vs. 2026 Cubs starters comparison
 
 ### STORY 5: After $240M, What's Still Missing
-- **Angle:** NEW ANGLE — Rogers ($120M) + Sato ($120M) = $240M in one week; rotation still has holes: Rogers + Assad + Horton (mid-2027) = only TWO healthy starters for Opening Day; King or Itoh is the difference; Happ still FA; catcher serviceable (Amaya + Bart)
+- **Angle:** NEW ANGLE — Rogers ($120M) + Sato ($120M) = $240M in one week; rotation still has holes: Rogers + Assad + Horton (mid-2027) = only TWO healthy starters for Opening Day; King or Itoh is the difference; Happ still FA; catcher serviceable (Amaya + Bart) [Corrected 2026-11-30: "only TWO healthy starters" is not backed by the feed, which cannot show health: the 40-man on 2026-11-27 had four pitchers with 5+ starts in 2026 and Active status, Trevor Rogers (30), Edward Cabrera (15), Javier Assad (11) and Ben Brown (8) (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-27), and Cabrera is missing from this list. Horton's and Brown's return timelines are not confirmed by the league feed (an offseason 60-day activation is routine); the cited Nov 23 article says they "could work their way back into the rotation as the season progresses" (https://www.yardbarker.com/mlb/articles/whats_the_cubs_plan_for_their_2027_starting_rotation/s1_17194_44605604)]
 - **Tier:** 2
 - **Content Produced:** X Text Post (1 post — 8:00 PM CT)
 - **Follow-Up Opportunities:**
@@ -11037,7 +11037,7 @@ Each day's stories are appended at the top (newest first).
   - Rogers spring training preview
 
 ### STORY 3: 2027 Rotation — Where It Stands Now
-- **Angle:** NEW ANGLE — First post-Itoh full rotation breakdown; LOCKED IN: Rogers, Itoh, Assad; RETURNING MID-2027: Steele (TJ), Horton (TJ), Ben Brown (spine); SIX starters before lockout closes
+- **Angle:** NEW ANGLE — First post-Itoh full rotation breakdown; LOCKED IN: Rogers, Itoh, Assad; RETURNING MID-2027: Steele (TJ), Horton (TJ), Ben Brown (spine); SIX starters before lockout closes [Corrected 2026-11-30: Justin Steele was activated from the 60-day injured list on 2026-11-02 and is Active on the 40-man (source: MLB Stats API transactions + 40-man, 2026-11-28); Just Baseball via Yardbarker (Nov 23) says he "is set to rejoin the club this spring" (https://www.yardbarker.com/mlb/articles/whats_the_cubs_plan_for_their_2027_starting_rotation/s1_17194_44605604). "SIX starters" is not backed: the 40-man on 2026-11-28 had four pitchers with 5+ starts in 2026 and Active status, Trevor Rogers (30), Edward Cabrera (15), Javier Assad (11) and Ben Brown (8) (a 40-man roster fact, not a health claim; source: MLB Stats API 40-man, 2026-11-28), and Cabrera is missing from this list. Horton's and Brown's return timelines are not confirmed by the league feed (an offseason 60-day activation is routine); the cited Nov 23 article says they "could work their way back into the rotation as the season progresses" (https://www.yardbarker.com/mlb/articles/whats_the_cubs_plan_for_their_2027_starting_rotation/s1_17194_44605604)]
 - **Tier:** 2
 - **Content Produced:** X Text Post (1 post — 6:30 PM CT)
 - **Follow-Up Opportunities:**
