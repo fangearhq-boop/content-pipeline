@@ -1,5 +1,35 @@
 # COS Parenting — Pipeline Status
 
+## Current Run: 2026-12-12
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | SHEIN magnetic fidget ball recall (cpsc.gov official URLs MEDIUM — URL slug /2027/); T-Shirt Guys water bead recall (katu.com MEDIUM); D20 start times postponed (koaa.com ×2 HIGH); Winter break events guide (gazette.com, visitcos.com MEDIUM); Winter outdoor safety (uchealth.org, springsmag.com MEDIUM) |
+| Story History Check | COMPLETE | S1 NEW STORY (SHEIN magnetic balls distinct from Pishuw DreamCradle Dec 10); S2 NEW STORY (T-Shirt Guys water bead — distinct product category); S3 NEW STORY (D20 start times — different district from D11 covered this week); S4 NEW STORY (winter break events guide); S5 NEW STORY (winter outdoor safety — complements but does not duplicate Dec 11 car seat article) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 4 T2); bylines: Jamie Rivera [S1,S4,S5], Sarah Morales [S2,S3] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; cpsc.gov official for S1; koaa.com for S3; full source URLs included; SHEIN recall /2027/ date ambiguity noted |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 6 posts across 5 stories (S1×2, S2×1, S3×1, S4×1, S5×1); all ≤280 chars; 4 required hashtags each; fixed 2 char-count violations |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; 0 exclamation marks in body; contractions; engagement questions; no hashtags |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts across 5 stories; clean bottom third; no celebrity likenesses; gemini-2.5-flash-image |
+| Articles (5) | COMPLETE | article-01 SHEIN magnetic recall (Jamie Rivera T1 ~600w); article-02 water bead recall (Sarah Morales T2 ~530w); article-03 D20 start times (Sarah Morales T2 ~570w); article-04 winter break events (Jamie Rivera T2 ~600w); article-05 winter outdoor safety (Jamie Rivera T2 ~570w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 35 claims; P1 priorities verified with appropriate hedging; 69% HIGH; event dates from Gazette roundup noted as MEDIUM; SHEIN recall date ambiguity noted |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 6 X posts, 0 FB posts (pre-existing parse issue), 5 articles, 5 images; 2 official URL sources detected; posting window warnings (pre-existing format mismatch) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, gemini base_only, model gemini-2.5-flash-image |
+| Review Dashboard | COMPLETE | review-dashboard.html — 21 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-12-12.xlsx (6 posts); cosp-postplanner-tobi-2026-12-12.xlsx (6 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 12 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 4 Tier 2)
+- **Posts:** 6 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Jamie Rivera [S1,S4,S5], Sarah Morales [S2,S3])
+- **Key stories:** SHEIN magnetic fidget ball recall (T1 holiday safety, magnet ingestion); T-Shirt Guys water bead recall; D20 school start times postponed after parent pushback; winter break events guide (Flying W Ranch, Nutcracker, USAFA movies); winter outdoor safety for COS families at altitude
+- **Issues:** WordPress proxy 403 (known); dashboard push blocked (content-dashboards not authorized, known); posting window format mismatch (pre-existing); FB posts not parsed by postplanner export (pre-existing); SHEIN recall URL /2027/ date ambiguity (noted in fact-check, hedged in article)
+
+---
+
 ## Current Run: 2026-12-11
 
 | Step | Status | Notes |

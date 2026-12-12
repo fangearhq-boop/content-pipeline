@@ -2,6 +2,16 @@
 
 ---
 
+## December 12, 2026
+
+| 2026-12-12 | SHEIN Magnetic Sensory Fidget Ball Recall — CPSC recall for magnetic fidget ball sets; magnet ingestion hazard (can attract through intestinal walls, fatal risk); 8 silicone purple balls, black zippered case; sold on SHEIN.com; remedy: stop use, contact SHEIN for refund, confirm disposal; CPSC hotline 1-800-638-2772; distinct from Pishuw DreamCradle. Sources: cpsc.gov recall and warning URLs | T1 | X×2, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-12 | T-Shirt Guys water bead squishy toy recall — water beads absorb liquid and expand inside the body; serious swallowing hazard for young children; flagged by KATU ahead of holiday season. Sources: katu.com | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-12 | D20 school start times postponed — proposed ~40-min shift driven by bus routing; parent petition launched; district postponed change after community feedback; town halls to be held before any change; Board President Amy Shandy resigned, Susan Payne assumed presidency. Sources: koaa.com (2 articles) | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-12 | Winter break events guide — COS families winter break Dec 21-Jan 2; Flying W Ranch Cowboy Christmas Jubilee (through Dec 23); A Colorado Nutcracker at Pikes Peak Center (Dec 22-23); USAFA Family Movie Series (Dec 15, 21, 22 @6pm/10am); Kids Holiday Baking Camp Dec 30 ages 7-14; Garden of the Gods (free year-round); Mueller State Park snowshoeing; CityRock indoor climbing. Sources: gazette.com, visitcos.com | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-12 | Winter outdoor safety guide — COS 6,035 ft altitude; altitude increases UV, cold effect; children lose heat faster; three-layer system (moisture-wicking base + insulating middle + wind shell); frostbite signs; altitude acclimatization note for Pikes Peak; evergreen safety guide. Sources: uchealth.org, springsmag.com, NWS Pueblo | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
+---
+
 ## December 11, 2026
 
 ### Story 1: Things to Do with Kids in Colorado Springs This Weekend (December 12–14)
