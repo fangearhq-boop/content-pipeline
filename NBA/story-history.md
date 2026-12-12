@@ -2148,3 +2148,42 @@
 - **Key facts:** Dec 15 offseason signees become trade-eligible; Porzingis (Warriors), Lopez (Clippers, 1st-rd ask), Mathurin (Pelicans 7-16), Randle (Nets, Kings interest), Jalen Smith (Bulls, $9.4M expiring)
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-12-12
+
+### STORY 1: Celtics Claim First NBA Cup Title, Beat Spurs 94-84
+- **Tier:** 1
+- **Category:** Boston Celtics / San Antonio Spurs / NBA Cup / Jayson Tatum / Victor Wembanyama
+- **Key facts:** Celtics 94, Spurs 84 at Hinkle Fieldhouse; Tatum Cup MVP (27.9/9.1/6.4 over 7 games); Paul George 22 pts; Wembanyama 30 pts, 14 reb; Spurs lose Cup Final 2nd straight year; Boston's first Cup title
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Warriors Racing to Trade Porzingis by December 16
+- **Tier:** 1
+- **Category:** Golden State Warriors / Kristaps Porzingis / NBA Trade Rumors
+- **Key facts:** Warriors want Porzingis trade by Dec. 16 (Brett Siegel/ClutchPoints); compressed window enables re-trade; Clippers players named (Dunn, Jones Jr., Lopez); Warriors-Mavs talk shut down; Porzingis has buyout leverage; return timeline indefinite
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Nets and Pelicans Agree to Michael Porter Jr. Trade
+- **Tier:** 1
+- **Category:** Brooklyn Nets / New Orleans Pelicans / Michael Porter Jr. / NBA Trades / Trey Murphy III / Jordan Poole
+- **Key facts:** Nets send MPJ + Mann + picks; Pelicans send Murphy III + Poole; deal agreed ahead of Dec. 15 window
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Knicks Snap 5-Game Skid, Overcome 13-Point Deficit vs. Hornets
+- **Tier:** 2
+- **Category:** New York Knicks / Charlotte Hornets / Karl-Anthony Towns
+- **Key facts:** Knicks 114, Hornets 103; erased 13-point deficit; snapped 5-game losing streak; KAT led scoring
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Friday's 13-Game NBA Slate: Cup Final, Heat Blowout, Flagg Shines
+- **Tier:** 2
+- **Category:** NBA Scores / Miami Heat / Dallas Mavericks / Cooper Flagg / Detroit Pistons
+- **Key facts:** 13 games Dec. 11; Heat 139, Cavs 89; Mavs 129, Blazers 95 (Flagg 25 pts); Pistons 110, 76ers 93; Wizards 106, Pacers 105 (Young 26/12)
+- **Byline:** Marcus Cole
+- **Status:** NEW
