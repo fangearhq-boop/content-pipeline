@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T08:30:00.376863+00:00",
+  "generated_at": "2026-12-12T08:30:00.346259+00:00",
   "account": "cubs",
   "window_days": 21,
-  "tweet_count": 46,
-  "measured_tweet_count": 46,
-  "measured_median_impressions": 2624.0,
-  "measured_mean_impressions": 4060.93,
-  "median_impressions": 2624.0,
-  "mean_impressions": 4060.93,
+  "tweet_count": 48,
+  "measured_tweet_count": 48,
+  "measured_median_impressions": 2229.5,
+  "measured_mean_impressions": 3726.62,
+  "median_impressions": 2229.5,
+  "mean_impressions": 3726.62,
   "max_impressions": 14878,
   "significant_findings": [
     {
@@ -15,12 +15,12 @@
       "kind": "category_vs_rest",
       "winner": "260+",
       "loser": "not_260+",
-      "median_impressions_winner": 3518,
+      "median_impressions_winner": 2781,
       "median_impressions_loser": 720,
       "n_winner": 35,
-      "n_loser": 11,
-      "p_value": 0.0001,
-      "effect_size_cliffs_delta": 0.777,
+      "n_loser": 13,
+      "p_value": 0.0,
+      "effect_size_cliffs_delta": 0.776,
       "effect_size_label": "large"
     },
     {
@@ -28,12 +28,12 @@
       "kind": "category_vs_rest",
       "winner": "not_0",
       "loser": "0",
-      "median_impressions_winner": 4060.5,
-      "median_impressions_loser": 848.5,
-      "n_winner": 30,
-      "n_loser": 16,
-      "p_value": 0.0001,
-      "effect_size_cliffs_delta": 0.717,
+      "median_impressions_winner": 3748.5,
+      "median_impressions_loser": 951.5,
+      "n_winner": 28,
+      "n_loser": 20,
+      "p_value": 0.0,
+      "effect_size_cliffs_delta": 0.704,
       "effect_size_label": "large"
     },
     {
@@ -41,51 +41,12 @@
       "kind": "category_vs_rest",
       "winner": "1",
       "loser": "not_1",
-      "median_impressions_winner": 4060.5,
-      "median_impressions_loser": 848.5,
-      "n_winner": 30,
-      "n_loser": 16,
-      "p_value": 0.0001,
-      "effect_size_cliffs_delta": 0.717,
-      "effect_size_label": "large"
-    },
-    {
-      "dimension": "content_type=x_article",
-      "kind": "category_vs_rest",
-      "winner": "not_x_article",
-      "loser": "x_article",
-      "median_impressions_winner": 3443.0,
-      "median_impressions_loser": 730.5,
-      "n_winner": 36,
-      "n_loser": 10,
-      "p_value": 0.0007,
-      "effect_size_cliffs_delta": 0.711,
-      "effect_size_label": "large"
-    },
-    {
-      "dimension": "len_bucket=<140",
-      "kind": "category_vs_rest",
-      "winner": "not_<140",
-      "loser": "<140",
-      "median_impressions_winner": 3443.0,
-      "median_impressions_loser": 730.5,
-      "n_winner": 36,
-      "n_loser": 10,
-      "p_value": 0.0007,
-      "effect_size_cliffs_delta": 0.711,
-      "effect_size_label": "large"
-    },
-    {
-      "dimension": "posting_window=morning_06_12",
-      "kind": "time_window_vs_rest",
-      "winner": "not_morning_06_12",
-      "loser": "morning_06_12",
-      "median_impressions_winner": 3979,
-      "median_impressions_loser": 865,
-      "n_winner": 33,
-      "n_loser": 13,
-      "p_value": 0.0003,
-      "effect_size_cliffs_delta": 0.692,
+      "median_impressions_winner": 3748.5,
+      "median_impressions_loser": 951.5,
+      "n_winner": 28,
+      "n_loser": 20,
+      "p_value": 0.0,
+      "effect_size_cliffs_delta": 0.704,
       "effect_size_label": "large"
     },
     {
@@ -93,12 +54,51 @@
       "kind": "time_window_vs_rest",
       "winner": "evening_18_24",
       "loser": "not_evening_18_24",
-      "median_impressions_winner": 4142,
-      "median_impressions_loser": 956,
+      "median_impressions_winner": 3368,
+      "median_impressions_loser": 865,
       "n_winner": 29,
-      "n_loser": 17,
+      "n_loser": 19,
+      "p_value": 0.0001,
+      "effect_size_cliffs_delta": 0.673,
+      "effect_size_label": "large"
+    },
+    {
+      "dimension": "content_type=x_article",
+      "kind": "category_vs_rest",
+      "winner": "not_x_article",
+      "loser": "x_article",
+      "median_impressions_winner": 2729,
+      "median_impressions_loser": 741,
+      "n_winner": 37,
+      "n_loser": 11,
+      "p_value": 0.0012,
+      "effect_size_cliffs_delta": 0.651,
+      "effect_size_label": "large"
+    },
+    {
+      "dimension": "len_bucket=<140",
+      "kind": "category_vs_rest",
+      "winner": "not_<140",
+      "loser": "<140",
+      "median_impressions_winner": 2729,
+      "median_impressions_loser": 741,
+      "n_winner": 37,
+      "n_loser": 11,
+      "p_value": 0.0012,
+      "effect_size_cliffs_delta": 0.651,
+      "effect_size_label": "large"
+    },
+    {
+      "dimension": "posting_window=morning_06_12",
+      "kind": "time_window_vs_rest",
+      "winner": "not_morning_06_12",
+      "loser": "morning_06_12",
+      "median_impressions_winner": 3074.5,
+      "median_impressions_loser": 910.5,
+      "n_winner": 34,
+      "n_loser": 14,
       "p_value": 0.0008,
-      "effect_size_cliffs_delta": 0.598,
+      "effect_size_cliffs_delta": 0.622,
       "effect_size_label": "large"
     },
     {
@@ -106,12 +106,12 @@
       "kind": "category_vs_rest",
       "winner": "recap_longform",
       "loser": "not_recap_longform",
-      "median_impressions_winner": 4389,
-      "median_impressions_loser": 1472,
+      "median_impressions_winner": 4142,
+      "median_impressions_loser": 1065,
       "n_winner": 21,
-      "n_loser": 25,
-      "p_value": 0.0014,
-      "effect_size_cliffs_delta": 0.554,
+      "n_loser": 27,
+      "p_value": 0.0004,
+      "effect_size_cliffs_delta": 0.598,
       "effect_size_label": "large"
     },
     {
@@ -119,13 +119,26 @@
       "kind": "binary",
       "winner": "True",
       "loser": "False",
-      "median_impressions_winner": 3048.5,
-      "median_impressions_loser": 1026.0,
+      "median_impressions_winner": 2685.5,
+      "median_impressions_loser": 1010.5,
       "n_winner": 32,
-      "n_loser": 14,
-      "p_value": 0.0058,
-      "effect_size_cliffs_delta": 0.518,
+      "n_loser": 16,
+      "p_value": 0.004,
+      "effect_size_cliffs_delta": 0.516,
       "effect_size_label": "large"
+    },
+    {
+      "dimension": "has_emoji_first_line",
+      "kind": "binary",
+      "winner": "True",
+      "loser": "False",
+      "median_impressions_winner": 2781,
+      "median_impressions_loser": 1096,
+      "n_winner": 21,
+      "n_loser": 27,
+      "p_value": 0.0262,
+      "effect_size_cliffs_delta": 0.379,
+      "effect_size_label": "medium"
     }
   ],
   "significant_findings_note": null,
@@ -133,57 +146,57 @@
     "window_days": 90,
     "sample": "brief posts with a complete impressions snapshot",
     "signals": "reach (impressions, all measured briefs) and engagement rate (engagements / impressions, briefs with above-median reach only), each hour vs the rest of the day, Mann-Whitney + Cliff's delta, Holm-corrected across all hour x signal contrasts",
-    "brief_count": 263,
+    "brief_count": 259,
     "instruction": "When assigning posting_time, prefer recommended_hours and never use avoid_hours, but keep the day's usual shape: the same number of posts, spread across the day, at least 20 minutes apart, no more than 2 posts in any one hour, and within the caps of 5 posts 6AM-noon, 4 posts noon-6PM, 3 posts 6PM-midnight CT. Hours without a verdict are neutral. If recommended_hours is empty, keep the current schedule.",
     "hours": [
       {
         "hour_ct": 7,
-        "n": 43,
-        "median_impressions": 70,
+        "n": 42,
+        "median_impressions": 70.0,
         "engagement_n": 19,
         "median_engagement_rate": 0.0028,
         "reach_verdict": null,
-        "reach_p_value": 0.17100313694547142,
-        "reach_effect_size": -0.1321353065539112,
+        "reach_p_value": 0.19800038594677805,
+        "reach_effect_size": -0.12563089752029843,
         "engagement_verdict": null,
-        "engagement_p_value": 0.7922376977812409,
-        "engagement_effect_size": -0.037070938215102975
+        "engagement_p_value": 0.8032568863519385,
+        "engagement_effect_size": -0.03508771929824561
       },
       {
         "hour_ct": 8,
-        "n": 32,
-        "median_impressions": 85.5,
+        "n": 31,
+        "median_impressions": 88,
         "engagement_n": 19,
         "median_engagement_rate": 0.0025,
         "reach_verdict": null,
-        "reach_p_value": 0.30515903599377436,
-        "reach_effect_size": 0.11201298701298701,
+        "reach_p_value": 0.30366874463579263,
+        "reach_effect_size": 0.11403508771929824,
         "engagement_verdict": null,
-        "engagement_p_value": 0.963233699964239,
-        "engagement_effect_size": 0.006864988558352402
+        "engagement_p_value": 0.9549670395756231,
+        "engagement_effect_size": 0.008310249307479225
       },
       {
         "hour_ct": 9,
-        "n": 44,
-        "median_impressions": 61.0,
+        "n": 43,
+        "median_impressions": 61,
         "engagement_n": 14,
         "median_engagement_rate": 0.0072,
         "reach_verdict": null,
-        "reach_p_value": 0.00620498119017121,
-        "reach_effect_size": -0.2616230801162308,
+        "reach_p_value": 0.008636809638943754,
+        "reach_effect_size": -0.25376830318690785,
         "engagement_verdict": null,
-        "engagement_p_value": 0.5159440843892036,
-        "engagement_effect_size": 0.10357142857142858
+        "engagement_p_value": 0.5123038075517574,
+        "engagement_effect_size": 0.10444177671068428
       },
       {
         "hour_ct": 10,
-        "n": 22,
-        "median_impressions": 60.0,
-        "engagement_n": 6,
-        "median_engagement_rate": 0.0036,
+        "n": 21,
+        "median_impressions": 59,
+        "engagement_n": 5,
+        "median_engagement_rate": 0.0,
         "reach_verdict": null,
-        "reach_p_value": 0.034255615042517285,
-        "reach_effect_size": -0.27291588079969825,
+        "reach_p_value": 0.018360866118969366,
+        "reach_effect_size": -0.31072428971588634,
         "engagement_verdict": null,
         "engagement_p_value": null,
         "engagement_effect_size": null
@@ -208,11 +221,11 @@
         "engagement_n": 26,
         "median_engagement_rate": 0.0052,
         "reach_verdict": null,
-        "reach_p_value": 0.6790423897011373,
-        "reach_effect_size": 0.03964300539643005,
+        "reach_p_value": 0.7015346077762459,
+        "reach_effect_size": 0.03678646934460888,
         "engagement_verdict": null,
-        "engagement_p_value": 0.6463046070737983,
-        "engagement_effect_size": -0.056623931623931624
+        "engagement_p_value": 0.6517146774569629,
+        "engagement_effect_size": -0.05571531272465852
       },
       {
         "hour_ct": 13,
@@ -234,11 +247,11 @@
         "engagement_n": 17,
         "median_engagement_rate": 0.0038,
         "reach_verdict": null,
-        "reach_p_value": 0.04275584328980431,
-        "reach_effect_size": 0.2465546218487395,
+        "reach_p_value": 0.045348810474059364,
+        "reach_effect_size": 0.24376068376068377,
         "engagement_verdict": null,
-        "engagement_p_value": 0.7771911450538771,
-        "engagement_effect_size": -0.04172951231774761
+        "engagement_p_value": 0.7779514921109807,
+        "engagement_effect_size": -0.04158215010141988
       },
       {
         "hour_ct": 15,
@@ -247,11 +260,11 @@
         "engagement_n": 9,
         "median_engagement_rate": 0.0071,
         "reach_verdict": null,
-        "reach_p_value": 0.3347699223013194,
-        "reach_effect_size": -0.12711530893349074,
+        "reach_p_value": 0.3293038597648297,
+        "reach_effect_size": -0.12865146058423368,
         "engagement_verdict": null,
-        "engagement_p_value": 0.9926776745149668,
-        "engagement_effect_size": -0.0026666666666666666
+        "engagement_p_value": 0.9963076069286725,
+        "engagement_effect_size": -0.0017921146953405018
       },
       {
         "hour_ct": 17,
@@ -260,11 +273,11 @@
         "engagement_n": 8,
         "median_engagement_rate": 0.0081,
         "reach_verdict": null,
-        "reach_p_value": 0.9165946760843469,
-        "reach_effect_size": 0.016924842226047045,
+        "reach_p_value": 0.9342174714411879,
+        "reach_effect_size": 0.013411078717201166,
         "engagement_verdict": null,
-        "engagement_p_value": 0.4553426245671721,
-        "engagement_effect_size": 0.15376984126984128
+        "engagement_p_value": 0.4574233771255418,
+        "engagement_effect_size": 0.153
       },
       {
         "hour_ct": 18,
@@ -325,29 +338,38 @@
     "by_hour_ct": {
       "20": {
         "n": 16,
-        "mean": 5601,
-        "median": 4265.5,
+        "mean": 5221.88,
+        "median": 3755.0,
         "top": {
           "impressions": 13010,
           "text": "In case you missed Cubs news today:\n\n> \ud83d\udd25 The Cubs are reportedly among the suitors for free agent RHP Freddy Peralta, along with the White Sox, Padres, Blue Jays and at least two other teams\n   - The Rays also remain seriously engaged on Pe"
         }
       },
+      "17": {
+        "n": 2,
+        "mean": 564.5,
+        "median": 564.5,
+        "top": {
+          "impressions": 805,
+          "text": "Arizona just put a price tag on the lockout, and the Cubs' spring home is right in the middle of it.\n\nOn Thursday, Gov. Katie Hobbs, Cactus League CEO Bridget Binsbacher, the mayors of six host cities including Mesa's Mark Freeman, and Salt"
+        }
+      },
+      "11": {
+        "n": 12,
+        "mean": 1192.42,
+        "median": 848.5,
+        "top": {
+          "impressions": 3533,
+          "text": "Cubs Could Reshape Their Young Core For A Last-Minute Bat"
+        }
+      },
       "18": {
         "n": 4,
-        "mean": 5565.75,
+        "mean": 5576.5,
         "median": 4653.5,
         "top": {
           "impressions": 12686,
           "text": "Where the Cubs 2027 rotation stands \u2014 right now, post-Itoh:\n\nLOCKED IN\n\u25b8 Rogers (5yr/$120M \u2014 official)\n\u25b8 Itoh (agreed, pending physical)\n\u25b8 Javier Assad\n\nRETURNING MID-2027\n\u25b8 Steele \u00b7 Horton \u00b7 Ben Brown\n\nThat's SIX starters. All before the l"
-        }
-      },
-      "11": {
-        "n": 11,
-        "mean": 1193.27,
-        "median": 741,
-        "top": {
-          "impressions": 3533,
-          "text": "Cubs Could Reshape Their Young Core For A Last-Minute Bat"
         }
       },
       "21": {
@@ -360,12 +382,12 @@
         }
       },
       "15": {
-        "n": 2,
-        "mean": 2376.5,
-        "median": 2376.5,
+        "n": 1,
+        "mean": 539,
+        "median": 539,
         "top": {
-          "impressions": 4214,
-          "text": "The Cubs are the top suitor for Kaima Taira and virtual meetings are happening now.\n\nCBA expires December 1 and freezes the market. His posting window runs to Dec 16 \u2014 a 99-day lockout would blow past that. Projected 3-4yr at $18M per year."
+          "impressions": 539,
+          "text": "TWENTY-FOUR HOURS until the MLB lockout clock runs out.\n\nFinal talks today in Scottsdale. No deal expected. Owners want a $258M salary cap. The union calls it a non-starter. Free agency freezes at midnight Dec. 1.\n\nFor Cubs fans: Michael Ki"
         }
       },
       "10": {
@@ -397,10 +419,19 @@
       }
     },
     "by_weekday_ct": {
+      "Fri": {
+        "n": 9,
+        "mean": 3294.78,
+        "median": 947,
+        "top": {
+          "impressions": 14878,
+          "text": "Teruaki Sato said goodbye to Hanshin, and Alex Bregman is already lining up lockout workouts for Cubs teammates. Here's the full Friday \ud83d\udc47\n\n\ud83c\uddef\ud83c\uddf5 TERUAKI SATO\n\u25b8 Sato held a farewell press conference with the Hanshin Tigers in Japan and said wat"
+        }
+      },
       "Thu": {
         "n": 7,
-        "mean": 1571,
-        "median": 745,
+        "mean": 1764,
+        "median": 1626,
         "top": {
           "impressions": 4142,
           "text": "\ud83d\udea8 The rival Cardinals have reportedly checked in on Shota Imanaga. Here's the full Thanksgiving day \ud83d\udc47\n\n\ud83d\udc4b FORMER CUBS\n\u25b8 The Cardinals have reportedly been in touch with free agent lefty Shota Imanaga, along with Casey Mize and Shane Bieber\n\u25b8"
@@ -417,7 +448,7 @@
       },
       "Tue": {
         "n": 7,
-        "mean": 3329.86,
+        "mean": 3353.29,
         "median": 2610,
         "top": {
           "impressions": 9098,
@@ -450,49 +481,40 @@
           "impressions": 13010,
           "text": "In case you missed Cubs news today:\n\n> \ud83d\udd25 The Cubs are reportedly among the suitors for free agent RHP Freddy Peralta, along with the White Sox, Padres, Blue Jays and at least two other teams\n   - The Rays also remain seriously engaged on Pe"
         }
-      },
-      "Fri": {
-        "n": 7,
-        "mean": 5584.71,
-        "median": 4214,
-        "top": {
-          "impressions": 14878,
-          "text": "Teruaki Sato said goodbye to Hanshin, and Alex Bregman is already lining up lockout workouts for Cubs teammates. Here's the full Friday \ud83d\udc47\n\n\ud83c\uddef\ud83c\uddf5 TERUAKI SATO\n\u25b8 Sato held a farewell press conference with the Hanshin Tigers in Japan and said wat"
-        }
       }
     },
     "by_content_type": {
       "recap_longform": {
         "n": 21,
-        "mean": 5908.33,
-        "median": 4389,
+        "mean": 5619.48,
+        "median": 4142,
         "top": {
           "impressions": 14878,
           "text": "Teruaki Sato said goodbye to Hanshin, and Alex Bregman is already lining up lockout workouts for Cubs teammates. Here's the full Friday \ud83d\udc47\n\n\ud83c\uddef\ud83c\uddf5 TERUAKI SATO\n\u25b8 Sato held a farewell press conference with the Hanshin Tigers in Japan and said wat"
         }
       },
       "approved_post": {
-        "n": 3,
-        "mean": 1248.33,
-        "median": 865,
+        "n": 5,
+        "mean": 983.4,
+        "median": 805,
         "top": {
           "impressions": 2610,
           "text": "Where the Cubs rotation stands after the Rogers deal:\n\n\u26be STARTING OPTIONS FOR 2027\n\u25b8 Trevor Rogers (pending a physical)\n\u25b8 Javier Assad\n\u25b8 Edward Cabrera\n\u25b8 Justin Steele\n\u25b8 Braxton Garrett\n\n\ud83e\ude79 WORKING BACK\n\u25b8 Ben Brown: neck surgery Nov. 9, targ"
         }
       },
       "x_article": {
-        "n": 10,
-        "mean": 1051.6,
-        "median": 730.5,
+        "n": 11,
+        "mean": 1063.55,
+        "median": 741,
         "top": {
           "impressions": 3533,
           "text": "Cubs Could Reshape Their Young Core For A Last-Minute Bat"
         }
       },
       "brief": {
-        "n": 12,
-        "mean": 4038.92,
-        "median": 2994.5,
+        "n": 11,
+        "mean": 4023,
+        "median": 2471,
         "top": {
           "impressions": 12686,
           "text": "Where the Cubs 2027 rotation stands \u2014 right now, post-Itoh:\n\nLOCKED IN\n\u25b8 Rogers (5yr/$120M \u2014 official)\n\u25b8 Itoh (agreed, pending physical)\n\u25b8 Javier Assad\n\nRETURNING MID-2027\n\u25b8 Steele \u00b7 Horton \u00b7 Ben Brown\n\nThat's SIX starters. All before the l"
@@ -501,9 +523,9 @@
     },
     "by_opening": {
       "statement": {
-        "n": 34,
-        "mean": 4288.88,
-        "median": 2624.0,
+        "n": 36,
+        "mean": 3829.89,
+        "median": 1883.5,
         "top": {
           "impressions": 14878,
           "text": "Teruaki Sato said goodbye to Hanshin, and Alex Bregman is already lining up lockout workouts for Cubs teammates. Here's the full Friday \ud83d\udc47\n\n\ud83c\uddef\ud83c\uddf5 TERUAKI SATO\n\u25b8 Sato held a farewell press conference with the Hanshin Tigers in Japan and said wat"
@@ -511,8 +533,8 @@
       },
       "allcaps_lead": {
         "n": 3,
-        "mean": 1191.33,
-        "median": 564,
+        "mean": 1198.33,
+        "median": 585,
         "top": {
           "impressions": 2471,
           "text": "The CBA expires in 8 days. Rob Manfred won't do a deal without a salary cap. The union says that's not on the table. A lockout December 1 is now expected.\n\nFor the Cubs, that means every free agent and trade freezes \u2014 and Assad is their onl"
@@ -540,46 +562,55 @@
     "by_len_bucket": {
       "260+": {
         "n": 35,
-        "mean": 5029.06,
-        "median": 3518,
+        "mean": 4758.34,
+        "median": 2781,
         "top": {
           "impressions": 14878,
           "text": "Teruaki Sato said goodbye to Hanshin, and Alex Bregman is already lining up lockout workouts for Cubs teammates. Here's the full Friday \ud83d\udc47\n\n\ud83c\uddef\ud83c\uddf5 TERUAKI SATO\n\u25b8 Sato held a farewell press conference with the Hanshin Tigers in Japan and said wat"
         }
       },
-      "140-200": {
+      "200-260": {
         "n": 1,
-        "mean": 270,
-        "median": 270,
+        "mean": 324,
+        "median": 324,
         "top": {
-          "impressions": 270,
-          "text": "Ron Santo, traded across town. On Dec 11, 1973, the Cubs sent Santo to the White Sox for Steve Stone, Ken Frailing, Steve Swisher and a player to be named later, who turned out to be Jim Kremmel."
+          "impressions": 324,
+          "text": "Hack Wilson, shipped to St. Louis. On Dec 11, 1931, the Cubs traded Wilson and Bud Teachout to the Cardinals for Burleigh Grimes. Six weeks later, on Jan 23, 1932, the Cardinals flipped Wilson to Brooklyn."
         }
       },
       "<140": {
-        "n": 10,
-        "mean": 1051.6,
-        "median": 730.5,
+        "n": 11,
+        "mean": 1063.55,
+        "median": 741,
         "top": {
           "impressions": 3533,
           "text": "Cubs Could Reshape Their Young Core For A Last-Minute Bat"
+        }
+      },
+      "140-200": {
+        "n": 1,
+        "mean": 313,
+        "median": 313,
+        "top": {
+          "impressions": 313,
+          "text": "Ron Santo, traded across town. On Dec 11, 1973, the Cubs sent Santo to the White Sox for Steve Stone, Ken Frailing, Steve Swisher and a player to be named later, who turned out to be Jim Kremmel."
         }
       }
     },
     "by_hashtag_count": {
       "0": {
-        "n": 16,
-        "mean": 1346.69,
-        "median": 848.5,
+        "n": 20,
+        "mean": 1310.15,
+        "median": 951.5,
         "top": {
           "impressions": 4389,
           "text": "In case you missed Cubs news today: one week into the lockout, here's what it has paused and what's still on for the Cubs. Here's the full Monday \ud83d\udc47\n\n\u23f8\ufe0f WHAT THE LOCKOUT PAUSED\n\u25b8 The Cubs can't sign, trade or talk with anyone on their 40-man"
         }
       },
       "1": {
-        "n": 30,
-        "mean": 5508.53,
-        "median": 4060.5,
+        "n": 28,
+        "mean": 5452.68,
+        "median": 3748.5,
         "top": {
           "impressions": 14878,
           "text": "Teruaki Sato said goodbye to Hanshin, and Alex Bregman is already lining up lockout workouts for Cubs teammates. Here's the full Friday \ud83d\udc47\n\n\ud83c\uddef\ud83c\uddf5 TERUAKI SATO\n\u25b8 Sato held a farewell press conference with the Hanshin Tigers in Japan and said wat"
@@ -587,39 +618,39 @@
       }
     },
     "by_has_score": {
-      "False": {
-        "n": 41,
-        "mean": 3934.73,
-        "median": 2471,
-        "top": {
-          "impressions": 14878,
-          "text": "Teruaki Sato said goodbye to Hanshin, and Alex Bregman is already lining up lockout workouts for Cubs teammates. Here's the full Friday \ud83d\udc47\n\n\ud83c\uddef\ud83c\uddf5 TERUAKI SATO\n\u25b8 Sato held a farewell press conference with the Hanshin Tigers in Japan and said wat"
-        }
-      },
       "True": {
-        "n": 5,
-        "mean": 5095.8,
-        "median": 4389,
+        "n": 7,
+        "mean": 3910.57,
+        "median": 2781,
         "top": {
           "impressions": 13010,
           "text": "In case you missed Cubs news today:\n\n> \ud83d\udd25 The Cubs are reportedly among the suitors for free agent RHP Freddy Peralta, along with the White Sox, Padres, Blue Jays and at least two other teams\n   - The Rays also remain seriously engaged on Pe"
+        }
+      },
+      "False": {
+        "n": 41,
+        "mean": 3695.22,
+        "median": 2193,
+        "top": {
+          "impressions": 14878,
+          "text": "Teruaki Sato said goodbye to Hanshin, and Alex Bregman is already lining up lockout workouts for Cubs teammates. Here's the full Friday \ud83d\udc47\n\n\ud83c\uddef\ud83c\uddf5 TERUAKI SATO\n\u25b8 Sato held a farewell press conference with the Hanshin Tigers in Japan and said wat"
         }
       }
     },
     "by_has_stat": {
       "True": {
         "n": 16,
-        "mean": 4968.25,
-        "median": 3755.0,
+        "mean": 4580.19,
+        "median": 3048.5,
         "top": {
           "impressions": 13010,
           "text": "In case you missed Cubs news today:\n\n> \ud83d\udd25 The Cubs are reportedly among the suitors for free agent RHP Freddy Peralta, along with the White Sox, Padres, Blue Jays and at least two other teams\n   - The Rays also remain seriously engaged on Pe"
         }
       },
       "False": {
-        "n": 30,
-        "mean": 3577.03,
-        "median": 2268.5,
+        "n": 32,
+        "mean": 3299.84,
+        "median": 1549.0,
         "top": {
           "impressions": 14878,
           "text": "Teruaki Sato said goodbye to Hanshin, and Alex Bregman is already lining up lockout workouts for Cubs teammates. Here's the full Friday \ud83d\udc47\n\n\ud83c\uddef\ud83c\uddf5 TERUAKI SATO\n\u25b8 Sato held a farewell press conference with the Hanshin Tigers in Japan and said wat"
@@ -628,18 +659,18 @@
     },
     "by_has_emoji_first_line": {
       "True": {
-        "n": 20,
-        "mean": 4605.85,
-        "median": 3048.5,
+        "n": 21,
+        "mean": 4496.1,
+        "median": 2781,
         "top": {
           "impressions": 14878,
           "text": "Teruaki Sato said goodbye to Hanshin, and Alex Bregman is already lining up lockout workouts for Cubs teammates. Here's the full Friday \ud83d\udc47\n\n\ud83c\uddef\ud83c\uddf5 TERUAKI SATO\n\u25b8 Sato held a farewell press conference with the Hanshin Tigers in Japan and said wat"
         }
       },
       "False": {
-        "n": 26,
-        "mean": 3641.77,
-        "median": 2123.5,
+        "n": 27,
+        "mean": 3128.15,
+        "median": 1096,
         "top": {
           "impressions": 13010,
           "text": "In case you missed Cubs news today:\n\n> \ud83d\udd25 The Cubs are reportedly among the suitors for free agent RHP Freddy Peralta, along with the White Sox, Padres, Blue Jays and at least two other teams\n   - The Rays also remain seriously engaged on Pe"
@@ -649,17 +680,17 @@
     "by_has_allcaps": {
       "True": {
         "n": 32,
-        "mean": 5015.19,
-        "median": 3048.5,
+        "mean": 4719.75,
+        "median": 2685.5,
         "top": {
           "impressions": 14878,
           "text": "Teruaki Sato said goodbye to Hanshin, and Alex Bregman is already lining up lockout workouts for Cubs teammates. Here's the full Friday \ud83d\udc47\n\n\ud83c\uddef\ud83c\uddf5 TERUAKI SATO\n\u25b8 Sato held a farewell press conference with the Hanshin Tigers in Japan and said wat"
         }
       },
       "False": {
-        "n": 14,
-        "mean": 1879.79,
-        "median": 1026.0,
+        "n": 16,
+        "mean": 1740.38,
+        "median": 1010.5,
         "top": {
           "impressions": 7126,
           "text": "The Cubs' entire starting rotation is gone.\n\nImanaga. Gausman. Peterson. Boyd. Holmes \u2014 all free agents. Horton won't pitch until mid-2027. Ben Brown had spine surgery. Javier Assad is the only arm on the roster.\n\nJed Hoyer has 10 days. The"
@@ -681,20 +712,30 @@
       },
       "brief": {
         "n": 6,
-        "mean_rate": 0.0069,
-        "median_rate": 0.007
+        "mean_rate": 0.006,
+        "median_rate": 0.0055
+      },
+      "approved_post": {
+        "n": 1,
+        "mean_rate": 0.0107,
+        "median_rate": 0.0107
       }
     },
     "by_opening": {
       "statement": {
-        "n": 17,
+        "n": 16,
         "mean_rate": 0.006,
-        "median_rate": 0.0057
+        "median_rate": 0.0056
       },
       "emoji_lead": {
-        "n": 6,
-        "mean_rate": 0.0067,
-        "median_rate": 0.0062
+        "n": 7,
+        "mean_rate": 0.0068,
+        "median_rate": 0.0065
+      },
+      "allcaps_lead": {
+        "n": 1,
+        "mean_rate": 0.0045,
+        "median_rate": 0.0045
       }
     },
     "by_has_score": {
@@ -704,20 +745,20 @@
         "median_rate": 0.0055
       },
       "False": {
-        "n": 19,
-        "mean_rate": 0.0064,
+        "n": 20,
+        "mean_rate": 0.0063,
         "median_rate": 0.0061
       }
     },
     "by_has_stat": {
       "False": {
-        "n": 13,
-        "mean_rate": 0.006,
-        "median_rate": 0.0056
+        "n": 14,
+        "mean_rate": 0.0059,
+        "median_rate": 0.0055
       },
       "True": {
         "n": 10,
-        "mean_rate": 0.0064,
+        "mean_rate": 0.0065,
         "median_rate": 0.0061
       }
     }
@@ -786,16 +827,6 @@
       "text": "TWENTY-FOUR HOURS until the MLB lockout clock runs out.\n\nFinal talks today in Scottsdale. No deal expected. Owners want a $258M salary cap. The union calls it a non-starter. Free agency freezes at midnight Dec. 1.\n\nFor Cubs fans: Michael King is still out there. For now.\n\n#Cubs"
     },
     {
-      "posted_at": "2026-12-10 20:32 CT",
-      "content_type": "recap_longform",
-      "impressions": 490,
-      "engagement": 3,
-      "engagement_rate": 0.0061,
-      "opening": "statement",
-      "len": 2624,
-      "text": "In case you missed Cubs news today: lockout talks finally restarted, but the two sides are no closer on a salary cap \ud83d\udc47\n\n\ud83e\udd1d LOCKOUT TALKS RESTART\n\u25b8 MLB and the players union met Thursday in New York, their first bargaining session since the lockout began. The meeting lasted under an hour\n\u25b8 There was no movement on the core economics. MLB is still pushing for a salary cap and floor, and the union still calls a cap a non-starter\n\u25b8 The sides did make progress on smaller issues, including grievances, discipline and investigations\n\n\u26be 154 GAMES REJECTED\n\u25b8 The union formally rejected MLB's plan to cut the regular season from 162 to 154 games and expand the Division Series from best-of-five to best-of-seven. Like every MLB proposal so far, it was tied to a salary cap\n\u25b8 The union's concern: fewer games mean fewer at-bats and innings for bench and role players trying to establish themselves\n\u25b8 For the Cubs, nothing changes for 2027 either way. The 154-game plan wasn't set to start until 2029, and the 162-game 2027 schedule still opens March 25 vs. Cleveland at Wrigley\n\u25b8 Both sides have now proposed some form of playoff re-seeding, though their versions differ\n\n\ud83c\udfdb\ufe0f CONGRESS WEIGHS IN\n\u25b8 A group of 12 House members sent Rob Manfred a letter with nine questions about the lockout, asking for answers by Dec. 23\n\u25b8 The biggest ask: league revenues and expenses from 2017 through 2026, plus which teams made or lost money each year. MLB says it will respond by the requested date\n\n\ud83c\udfc8 PCA'S SURPRISE DELIVERY\n\u25b8 Pete Crow-Armstrong, wearing a Caleb Williams No. 18 jersey, joined Williams' parents and three students from his Caleb Cares foundation to tell the Bears quarterback he's the team's Walter Payton Man of the Year winner\n\u25b8 That makes Williams one of 32 finalists for the NFL award. The two are close friends, and Williams appeared in the Cubs' video announcing PCA's NL MVP last month\n\n\ud83d\udd0e HAPP'S MARKET\n\u25b8 Free agent Ian Happ is being floated as a strong fit for the Blue Jays, who still need an impact outfielder\n\u25b8 Happ, 32, hit 24 homers with 28 doubles, 89 runs and 68 RBI in 156 games in 2026, his fifth straight season of 150+ games. Like every free agent, he can't sign anywhere until the lockout ends\n\n\ud83d\uddd3\ufe0f WHAT'S NEXT\n\u25b8 Tue., Dec. 15: Chicago City Council's Zoning Committee hearing on the ordinance allowing more rooftop signs on Cubs-owned buildings around Wrigley\n\u25b8 Thu., Dec. 17: MLB and the union meet again at the MLBPA's New York headquarters, their last scheduled session before the holidays\n\u25b8 Wed., Dec. 23: deadline for Manfred's answers to the House letter\n\nEvery Cubs story, every night, in one place."
-    },
-    {
       "posted_at": "2026-11-27 11:02 CT",
       "content_type": "x_article",
       "impressions": 463,
@@ -806,11 +837,21 @@
       "text": "Cubs Rotation Takes Another Hit As Familiar Arm Lands Elsewhere"
     },
     {
+      "posted_at": "2026-12-11 17:31 CT",
+      "content_type": "approved_post",
+      "impressions": 324,
+      "engagement": 1,
+      "engagement_rate": 0.0031,
+      "opening": "statement",
+      "len": 205,
+      "text": "Hack Wilson, shipped to St. Louis. On Dec 11, 1931, the Cubs traded Wilson and Bud Teachout to the Cardinals for Burleigh Grimes. Six weeks later, on Jan 23, 1932, the Cardinals flipped Wilson to Brooklyn."
+    },
+    {
       "posted_at": "2026-12-10 18:17 CT",
       "content_type": "approved_post",
-      "impressions": 270,
+      "impressions": 313,
       "engagement": 2,
-      "engagement_rate": 0.0074,
+      "engagement_rate": 0.0064,
       "opening": "statement",
       "len": 195,
       "text": "Ron Santo, traded across town. On Dec 11, 1973, the Cubs sent Santo to the White Sox for Steve Stone, Ken Frailing, Steve Swisher and a player to be named later, who turned out to be Jim Kremmel."
@@ -818,9 +859,9 @@
     {
       "posted_at": "2026-12-10 11:00 CT",
       "content_type": "x_article",
-      "impressions": 191,
-      "engagement": 0,
-      "engagement_rate": 0.0,
+      "impressions": 288,
+      "engagement": 2,
+      "engagement_rate": 0.0069,
       "opening": "statement",
       "len": 54,
       "text": "Cubs Face A High-Risk Rotation Gamble Fans Will Debate"
