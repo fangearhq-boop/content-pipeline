@@ -1754,3 +1754,42 @@
 - **Key facts:** Mercedes ran experimental "Macarena wing" aero config at post-season test (German press report Dec 4); 4-day pre-season testing FIA-confirmed for 2027
 - **Byline:** Elena Voss
 - **Status:** NEW
+
+---
+
+## 2026-12-12
+
+### STORY 1: Kimi Antonelli — Youngest F1 World Champion in History
+- **Tier:** 1
+- **Category:** Mercedes / Kimi Antonelli / 2026 F1 Championship / World Champion
+- **Key facts:** Antonelli (Mercedes) wins 2026 F1 title; 20 years, 2 months, 7 days — youngest champion ever; breaks Vettel 2010 record; 442 pts, 10 wins, 101-pt margin over Verstappen; first Italian champion in 73 years; clinched before Abu Dhabi
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Verstappen Wins Abu Dhabi GP, Pips Piastri on Penultimate Lap
+- **Tier:** 1
+- **Category:** Max Verstappen / Red Bull / Abu Dhabi Grand Prix / Oscar Piastri / McLaren
+- **Key facts:** Verstappen won Abu Dhabi GP Dec. 6; P4 to P1; passed Piastri at Turn 9 penultimate lap; result: Verstappen, Piastri +1.672s, Antonelli +2.315s, Norris +8.790s; Red Bull edged McLaren for P3 constructors' by 1 point
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: McLaren Files FIA Review Over Norris Penalty
+- **Tier:** 1
+- **Category:** McLaren / Lando Norris / FIA / Abu Dhabi GP / Constructors' Championship / Red Bull
+- **Key facts:** McLaren filed Right of Review Article 14 on Dec. 8; Norris 5-sec penalty for leaving track vs Russell; dropped McLaren from P3 to P4 constructors' (1 pt behind Red Bull); $95M prize money at stake; FIA hearing date confirmed
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: Hadjar Tops Abu Dhabi Post-Season Test as Ferrari Struggles
+- **Tier:** 2
+- **Category:** Isack Hadjar / Red Bull / Abu Dhabi Test / Lewis Hamilton / Ferrari / Post-Season Test
+- **Key facts:** Test Dec. 8 Yas Marina; Hadjar fastest 1:24.870, 113 laps; Norris P2 +0.582s; Vesti P3 +0.606s; Hamilton limited to 20 laps (Ferrari technical problems); Hamilton classified P27 (last)
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: 2027 F1 Driver Lineup Confirmed
+- **Tier:** 2
+- **Category:** F1 2027 / Driver Lineup / Haas / Ollie Bearman / Franco Colapinto / Alpine / Cadillac
+- **Key facts:** 2027 grid fully confirmed; Verstappen at Red Bull (contract to 2030); Hadjar alongside; Bearman stays at Haas; Colapinto at Alpine with Gasly; Cadillac debuts with Pérez + Bottas
+- **Byline:** Marcus Cole
+- **Status:** NEW

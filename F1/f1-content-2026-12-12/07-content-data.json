@@ -1,0 +1,420 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-12",
+  "compiled_at": "2026-12-12T11:20:53.948836+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Kimi Antonelli — Youngest F1 World Champion in History",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "HISTORY MADE. 🏆\n\nKimi Antonelli is the 2026 F1 World Champion.\n\n20 years, 2 months, 7 days old — the youngest champion in Formula 1 history.\n\nSebastian Vettel's record is gone. The Antonelli era begins. #F1 #KimiAntonelli",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#KimiAntonelli"
+          ],
+          "char_count": 221
+        },
+        {
+          "label": "Post 1-2",
+          "text": "442 points. 10 race wins. 101-point margin.\n\nKimi Antonelli didn't just win the 2026 F1 title — he dominated.\n\nFirst Italian world champion in 73 years. #F1 #KimiAntonelli #Mercedes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#KimiAntonelli",
+            "#Mercedes"
+          ],
+          "char_count": 181
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-antonelli-youngest-f1-world-champion.html",
+        "headline": "Kimi Antonelli Becomes Youngest F1 World Champion in History at Age 20",
+        "word_count": 378
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Kimi Antonelli — Youngest F1 World Champion\n\n**Image 1A** — Article Hero (1200x630)\n- Search term: `Kimi Antonelli Mercedes`\n- Usage: Article hero image\n- Credit: (USA TODAY Sports Images)\n\n**Image 1B** — Social (1080x1350)\n- Search term: `Kimi Antonelli`\n- Usage: Social media post\n- Credit: (USA TODAY Sports Images)\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Kimi Antonelli — Youngest F1 World Champion\n**Sources:**\n- https://www.silverstone.co.uk/news/f1-2026-abu-dhabi-grand-prix-results-verstappen-takes-emotional-win-season-finale\n- https://bleacherreport.com/articles/25541962-abu-dhabi-f1-grand-prix-2026-results-winner-standings-highlights-reaction\n- https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-race-result/\n**Verified Facts (HIGH):**\n- Kimi Antonelli (Mercedes) won 2026 F1 Drivers' Championship\n- Final margin: 101 points over Max Verstappen\n- Total: 442 points, 10 race wins\n- Age at title: 20 years, 2 months, 7 days — youngest F1 champion ever\n- Breaks Sebastian Vettel's 2010 record for youngest champion\n- First Italian world champion in 73 years\n- Clinched title before Abu Dhabi season finale (Dec. 6)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "silverstone.co.uk",
+          "url": "https://www.silverstone.co.uk/news/f1-2026-abu-dhabi-grand-prix-results-verstappen-takes-emotional-win-season-finale",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "bleacherreport.com",
+          "url": "https://bleacherreport.com/articles/25541962-abu-dhabi-f1-grand-prix-2026-results-winner-standings-highlights-reaction",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "the-race.com",
+          "url": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-race-result/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Verstappen Wins Abu Dhabi GP, Pips Piastri on Penultimate Lap",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Verstappen wins Abu Dhabi. P4 to P1 on the final lap.\n\nHe passed Piastri at Turn 9 with two laps left. The champion hunts one last win.\n\nRed Bull edged McLaren for P3 in constructors' — by 1 point. #AbuDhabiGP #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AbuDhabiGP",
+            "#F1"
+          ],
+          "char_count": 213
+        },
+        {
+          "label": "Post 2-2",
+          "text": "The final lap of the 2026 F1 season:\n\nMax Verstappen passed Oscar Piastri at Turn 9.\nFinal: Verstappen. Piastri +1.672s. Antonelli +2.315s.\n\nThat's how you end a season. #AbuDhabiGP #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AbuDhabiGP",
+            "#F1"
+          ],
+          "char_count": 185
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-verstappen-wins-abu-dhabi-gp.html",
+        "headline": "Verstappen Charges From P4 to Win Abu Dhabi GP, Passes Piastri on Penultimate Lap",
+        "word_count": 374
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Verstappen Wins Abu Dhabi GP\n\n**Image 2A** — Article Hero (1200x630)\n- Search term: `Max Verstappen Red Bull`\n- Usage: Article hero image\n- Credit: (USA TODAY Sports Images)\n\n**Image 2B** — Social (1080x1350)\n- Search term: `Max Verstappen`\n- Usage: Social media post\n- Credit: (USA TODAY Sports Images)\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Verstappen Wins Abu Dhabi GP\n**Sources:**\n- https://www.formula1.com/en/results/2026/races/1302/abudhabil/race-result\n- https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-race-result/\n- https://www.businesstoday.com.my/2026/12/07/verstappen-overtakes-piastri-late-to-win-thrilling-abu-dhabi-grand-prix/\n**Verified Facts (HIGH):**\n- Verstappen won 2026 Abu Dhabi Grand Prix at Yas Marina (Dec. 6, 2026)\n- Started P4; passed Piastri at Turn 9 on penultimate lap\n- Final result: 1st Verstappen, 2nd Piastri (+1.672s), 3rd Antonelli (+2.315s), 4th Norris (+8.790s)\n- Red Bull edged McLaren for P3 in Constructors' by 1 point",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/en/results/2026/races/1302/abudhabil/race-result",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "the-race.com",
+          "url": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-race-result/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "businesstoday.com.my",
+          "url": "https://www.businesstoday.com.my/2026/12/07/verstappen-overtakes-piastri-late-to-win-thrilling-abu-dhabi-grand-prix/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "McLaren Files FIA Review Over Norris Penalty That Could Cost $95M",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "McLaren has filed a Right of Review with the FIA over Lando Norris's Abu Dhabi penalty.\n\nA 5-second penalty cost them third in the Constructors'. The gap to Red Bull: 1 point.\n\nThe hearing is coming. #F1 #McLaren #LandoNorris",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#McLaren",
+            "#LandoNorris"
+          ],
+          "char_count": 225
+        },
+        {
+          "label": "Post 3-2",
+          "text": "McLaren's appeal against Norris's Abu Dhabi penalty could be worth up to $95 million.\n\nThat's how much third place in the Constructors' Championship pays out.\n\nThis is the most expensive 5-second penalty in F1 history. #F1 #McLaren",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#McLaren"
+          ],
+          "char_count": 231
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-mclaren-fia-review-norris-penalty.html",
+        "headline": "McLaren Files FIA Right of Review Over Norris Penalty That Could Cost $95 Million",
+        "word_count": 423
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "McLaren FIA Review\n\n**Image 3A** — Article Hero (1200x630)\n- Search term: `Lando Norris McLaren`\n- Usage: Article hero image\n- Credit: (USA TODAY Sports Images)\n\n**Image 3B** — Social (1080x1350)\n- Search term: `Lando Norris`\n- Usage: Social media post\n- Credit: (USA TODAY Sports Images)\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "McLaren FIA Right of Review\n**Sources:**\n- https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK\n- https://www.crash.net/f1/news/1112287/1/mclaren-lodges-right-review-request-over-costly-lando-norris-abu-dhabi-gp-penalty\n- https://www.planetf1.com/news/mclaren-fia-lando-norris-penalty-appeal\n- https://www.gulftoday.ae/sport/2026/12/09/mclaren-appealing-lando-norris-penalty-that-cost-f1-team-millions\n**Verified Facts (HIGH):**\n- McLaren filed Right of Review under FIA Sporting Code Article 14 on Dec. 8, 2026\n- Norris received 5-second post-race penalty for leaving track and gaining advantage over Russell\n- Penalty dropped Norris from P4 to P5; dropped McLaren to P4 in constructors' (behind Red Bull by 1 point)\n- Stakes: up to $95 million in lost prize money (PlanetF1)\n- FIA confirmed hearing date — outcome not yet published",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "crash.net",
+          "url": "https://www.crash.net/f1/news/1112287/1/mclaren-lodges-right-review-request-over-costly-lando-norris-abu-dhabi-gp-penalty",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "planetf1.com",
+          "url": "https://www.planetf1.com/news/mclaren-fia-lando-norris-penalty-appeal",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gulftoday.ae",
+          "url": "https://www.gulftoday.ae/sport/2026/12/09/mclaren-appealing-lando-norris-penalty-that-cost-f1-team-millions",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Hadjar Tops Abu Dhabi Post-Season Test as Ferrari Struggles",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Isack Hadjar set the fastest time at the Abu Dhabi post-season test: 1:24.870.\n\nLewis Hamilton? Limited to 20 laps due to Ferrari technical issues. Finished last.\n\nThe off-season conversations have started. #F1 #AbuDhabiTest",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiTest"
+          ],
+          "char_count": 224
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-hadjar-fastest-abu-dhabi-post-season-test.html",
+        "headline": "Hadjar Tops Abu Dhabi Post-Season Test; Ferrari Hit by Engine Issues as Hamilton Finishes Last",
+        "word_count": 326
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Abu Dhabi Post-Season Test\n\n**Image 4A** — Article Hero (1200x630)\n- Search term: `Isack Hadjar Red Bull`\n- Usage: Article hero image\n- Credit: (USA TODAY Sports Images)\n\n**Image 4B** — Social (1080x1350)\n- Search term: `Lewis Hamilton Ferrari`\n- Usage: Social media post\n- Credit: (USA TODAY Sports Images)\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Abu Dhabi Post-Season Test\n**Sources:**\n- https://formula1.com/en/latest/article/hadjar-fastest-for-red-bull-as-f1-season-concludes-with-abu-dhabi-test.6fp3zS6IW1BTDPc4oakenw\n- https://www.crash.net/f1/results/1112272/1/2026-f1-abu-dhabi-post-season-test-full-timings-and-results\n- https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/\n**Verified Facts (HIGH):**\n- Post-season test: Dec. 8, 2026, Yas Marina\n- Isack Hadjar (Red Bull) fastest: 1:24.870, 113 laps\n- Lando Norris (McLaren) P2: +0.582s, 73 laps\n- Frederik Vesti (Mercedes) P3: +0.606s, 122 laps\n- Lewis Hamilton (Ferrari) limited to 20 laps — technical problems; classified last (P27)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "formula1.com",
+          "url": "https://formula1.com/en/latest/article/hadjar-fastest-for-red-bull-as-f1-season-concludes-with-abu-dhabi-test.6fp3zS6IW1BTDPc4oakenw",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "crash.net",
+          "url": "https://www.crash.net/f1/results/1112272/1/2026-f1-abu-dhabi-post-season-test-full-timings-and-results",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "autosport.com",
+          "url": "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "2027 F1 Grid Confirmed — Verstappen Stays, Bearman at Haas, Cadillac Debuts",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The 2027 F1 grid is set.\n\nVerstappen stays at Red Bull (contract to 2030). Ollie Bearman stays at Haas. Cadillac debuts with Pérez and Bottas.\n\nWho are you most excited to watch next season? #F1 #F12027",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#F12027"
+          ],
+          "char_count": 202
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-2027-f1-driver-lineup-confirmed.html",
+        "headline": "2027 F1 Driver Lineup Confirmed in Full: Key Moves, New Faces, and Cadillac's Historic Debut",
+        "word_count": 388
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2027 F1 Grid Confirmed\n\n**Image 5A** — Article Hero (1200x630)\n- Search term: `Formula 1 grid`\n- Usage: Article hero image\n- Credit: (USA TODAY Sports Images)\n\n**Image 5B** — Social (1080x1350)\n- Search term: `Ollie Bearman Haas`\n- Usage: Social media post\n- Credit: (USA TODAY Sports Images)"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 F1 Driver Lineup Confirmed\n**Sources:**\n- https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX\n- https://www.the-race.com/formula-1/2027-f1-grid-every-confirmed-driver/\n- https://www.crash.net/f1/feature/1088707/1/f1-2027-grid-every-teams-confirmed-driver-line\n**Verified Facts (HIGH):**\n- 2027 F1 grid fully confirmed per Formula1.com\n- Haas: Ollie Bearman stays; Esteban Ocon departed\n- Red Bull: Verstappen (contract to 2030), Isack Hadjar confirmed\n- Alpine: Franco Colapinto alongside Pierre Gasly\n- Cadillac: Sergio Pérez and Valtteri Bottas (multi-year from 2026)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "the-race.com",
+          "url": "https://www.the-race.com/formula-1/2027-f1-grid-every-confirmed-driver/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "crash.net",
+          "url": "https://www.crash.net/f1/feature/1088707/1/f1-2027-grid-every-teams-confirmed-driver-line",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
