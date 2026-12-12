@@ -1,0 +1,267 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-12",
+  "compiled_at": "2026-12-12T10:22:08.462011+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "CBA Lockout Day 11 — Sides Still Apart, Next Session December 17",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "The first formal CBA bargaining session since the lockout started took place December 10 in New York. The MLBPA rejected MLB's proposal for a 154-game season and a seven-game Division Series. No progress on the core salary cap dispute. The next scheduled session is December 17 — after which both sides take a holiday break. Pitchers and catchers are due to report February 13. Opening Day is March 25. Every day without a deal is a day closer to games being lost.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "MLB lockout: Day 11.\n\nFirst formal CBA session was December 10. MLBPA rejected the 154-game season proposal. No progress on the salary cap.\n\nNext session: December 17. Then holiday break.\n\nP&C report February 13. Opening Day March 25.\n\n#MLB #MLBLockout",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 252
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The core MLB lockout dispute in one sentence:\n\nOwners want a hard salary cap with a floor. The players refuse any cap.\n\nOne side has to move. The next session is December 17.\n\nP&C report in 63 days.\n\n#MLB #MLBLockout",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 216
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-lockout-day-11-next-session-dec-17.html",
+        "headline": "MLB Lockout Day 11 — Sides Still Apart, Next Session December 17",
+        "word_count": 519
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "CBA Lockout Day 11\n\n#### Image Concept 1 (Social — 1080x1350)\n**Type:** gemini / complete\n**Prompt:** Dark lockout graphic on deep navy blue background. Large \"DAY 11\" in bold white at top. Below: \"MLB LOCKOUT\" in red. Stats in white: \"Next Session: Dec 17 | P&C Report: Feb 13 | Opening Day: Mar 25\". Bottom: \"No deal. No signings. No trades.\" Clean, urgent sports broadcast aesthetic.\n**Usage:** Story 1 social posts\n\n#### Image Concept 2 (Article hero — 1200x630)\n**Type:** gemini / complete\n**Prompt:** Split graphic: left dark navy showing MLB logo, right showing empty stadium in winter. Text overlay: \"THE LOCKOUT CONTINUES — DAY 11\". Cinematic, moody, sports broadcast style.\n**Usage:** Story 1 article hero\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "CBA Lockout Day 11 — Next Session December 17\n**Sources consulted:**\n- mlb.com/news/mlb-lockout-begins-december-2-2026 — lockout commenced confirmed\n- cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/ — MLBPA rejected 154-game season and best-of-7 DS\n- bleacherreport.com/articles/25543144 — first formal session Dec 10\n- tldrdailynews.com — Dec 17 next session confirmed\n- nbcsports.com lockout tracker — no deal, lockout continues\n**Key Facts (HIGH confidence — multiple sources):**\n- Lockout began December 1 or 2, 2026 (sources differ on exact date, using Dec 2 per mlb.com)\n- Day 11 as of Dec 12\n- First formal bargaining session: December 10, New York\n- MLBPA rejected: 154-game regular season; best-of-7 Division Series format\n- Core dispute: MLB proposes hard salary cap (ceiling ~$258.2M, floor ~70% of cap ~$180.2M); MLBPA refuses any cap\n- Progress only on non-core issues (discipline/investigations per ESPN)\n- Next session: December 17\n- After Dec 17: holiday break through early January\n- P&C: February 13; OD: March 25\n- All 40-man roster moves (trades, signings) frozen during lockout\n- 2021-22 lockout lasted 99 days (ended March 10)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Free Agent Freeze — Arozarena, Lowe, and 46+ Others Waiting",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "The lockout froze one of the most active free agent markets in years. Randy Arozarena — 26 HR, 79 RBI, AL-leading 113 runs scored, 5.7 WAR, six consecutive 20-20 seasons — declined a $15.65M qualifying offer and had been projected at $100M+. Brandon Lowe (35 HR, 4.9 fWAR) was headed toward a $54-66M deal. Ian Happ, Corey Dickerson, Casey Mize, Raisel Iglesias — all frozen. The 2026-27 Hot Stove is officially cold.",
+      "posting_window": "10:30 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "The 2026-27 Hot Stove is officially cold.\n\nRandy Arozarena — 26 HR, 79 RBI, 113 runs, 5.7 WAR — frozen.\nBrandon Lowe — 35 HR, 4.9 fWAR — frozen.\n46+ other free agents — frozen.\n\nNo signings allowed until a new CBA is in place.\n\n#MLB #MLBLockout",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 244
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Arozarena declined a $15.65M qualifying offer this fall.\n\nThe projection: $100M+. Blue Jays, Cubs, Yankees all circling.\n\nThen the lockout hit. Now he waits — and so does every other team trying to build its roster.\n\n#MLB #MLBLockout",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 233
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-free-agent-freeze.html",
+        "headline": "The Lockout's Other Victims: Every Free Agent Is Frozen",
+        "word_count": 503
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Free Agent Freeze\n\n#### Image Concept 3 (Social — 1080x1350)\n**Type:** gemini / complete\n**Prompt:** \"FROZEN\" text in large ice-blue letters on dark background. Below: \"2026-27 Free Agent Market\". Three player stat lines in smaller white text. Bottom: \"NO SIGNINGS UNTIL A CBA IS REACHED\". Sports news graphic style with dramatic lighting.\n**Usage:** Story 2 social posts\n\n#### Image Concept 4 (Article hero — 1200x630)\n**Type:** gemini / complete\n**Prompt:** Thermometer graphic on dark background showing \"HOT STOVE\" frozen at the bottom. Text overlay: \"FREE AGENT MARKET: FROZEN\". MLB team colors in background blurred. Cinematic editorial style.\n**Usage:** Story 2 article hero\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Free Agent Freeze — Arozarena, Lowe, Others Waiting\n**Sources consulted:**\n- mlbtraderumors.com — lockout froze free agent market; Arozarena/Lowe among top unsigned\n- particle.news — multiple articles on lockout freezing offseason\n- centraloregondaily.com — \"MLB's top 56 remaining free agents as lockout freezes offseason\"\n- Prior pipeline research (Dec 8–11) — Arozarena/Lowe stats confirmed\n**Key Facts (HIGH confidence):**\n- Randy Arozarena: 26 HR, 79 RBI, 113 runs (AL-leading), 5.7 WAR, 6 consecutive 20-20 seasons; declined $15.65M QO; projected at $100M+; Blue Jays, Cubs, Yankees linked pre-lockout\n- Brandon Lowe: 35 HR, 4.9 fWAR; projected $54-66M\n- Ian Happ, Carson Kelly, Casey Mize, Raisel Iglesias — also frozen\n- Pre-lockout market: $3B+ in signings before Dec 1\n- MLBTradeRumors confirmed: \"No major league trades or free agent signings... allowed during the lockout\"\n- 71 free agents had already signed before lockout (per prior research)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Buster Posey's Hall of Fame Case — The Giants Catcher on His First Ballot",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Buster Posey is on the 2027 BBWAA Hall of Fame ballot for the first time. He retired as one of the best catchers in modern baseball history: three World Series titles, the 2012 NL MVP, the 2010 NL Rookie of the Year, six All-Star selections, a .302/.372/.460 career slash line, 158 home runs, and an OPS+ of 129 (second all-time among catchers with 1,000+ games, behind only Mike Piazza). Forbes calls him the ballot's sole newcomer with a realistic shot at first-ballot election. Voting results announced January 19 on MLB Network.",
+      "posting_window": "12:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Buster Posey is on the Hall of Fame ballot for the first time.\n\n.302/.372/.460 career. Three World Series rings. NL MVP 2012. ROY 2010. 6 All-Stars.\n\nOPS+ 129 — second all-time for catchers behind only Mike Piazza.\n\nVoting results January 19 on MLB Network.\n\n#MLB #SFGiants",
+          "posting_time": "12:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#SFGiants"
+          ],
+          "char_count": 273
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-buster-posey-hof-ballot.html",
+        "headline": "Buster Posey Is on the 2027 Hall of Fame Ballot. The Answer Is Obviously Yes.",
+        "word_count": 499
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Buster Posey HOF\n\n#### Image Concept 5 (Social — 1080x1350)\n**Type:** gemini / complete\n**Prompt:** Hall of Fame plaque-style graphic on gold and navy background. Text: \"BUSTER POSEY\" in bold serif font. Below: \"FIRST BALLOT | CLASS OF 2027?\" Key stats: \".302 AVG | 3 WS RINGS | NL MVP 2012\". Cooperstown aesthetic, classic baseball design.\n**Usage:** Story 3 social post\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Buster Posey's Hall of Fame Case\n**Sources consulted:**\n- sfchronicle.com — \"Giants dynasty stars Buster Posey, Pablo Sandoval on 2027 Hall of Fame ballot\"\n- mlb.com/news/2027-hall-of-fame-ballot-debuts — Posey among 14 newcomers\n- forbes.com — \"Buster Posey Leads 2027 Baseball Hall of Fame Ballot\"\n- yahoo.com — Posey career stats confirmed\n- wikipedia.org/2027_Baseball_Hall_of_Fame_balloting — ballot details\n- mlb.com/news/buster-posey-hall-of-fame-case — career review\n**Key Facts (HIGH confidence — multiple sources):**\n- 2027 BBWAA HOF ballot released November 16, 2026\n- Voting results: January 19, 2027 on MLB Network\n- Induction ceremony: July 25, 2027\n- Threshold: 75% of votes needed for election\n- Buster Posey: 12 seasons (all SF Giants); retired 2021\n- Career: .302/.372/.460 slash; 158 HR; 1,500+ hits\n- Awards: 2010 NL ROY; 2012 NL MVP; 6 All-Star selections; 3 WS (2010/2012/2014)\n- OPS+ 129 (2nd all-time catchers min 1,000 games, behind Mike Piazza only)\n- ~45 WAR career\n- Forbes: \"sole newcomer with a realistic chance of election\" (first ballot)\n- Other newcomers: Jon Lester (200+ wins); Pablo Sandoval\n- Key holdover: Chase Utley (59.1% last year — needs 75%)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "The Records That Defined the 2026 Season",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "With the offseason frozen by the lockout, it's worth revisiting what made the 2026 season historic. Pete Crow-Armstrong hit 45 HR and stole 41 bases, becoming the seventh player in MLB history to reach 40-40, at age 24. The Brewers went 103-59, a franchise record, and won the NL Central for the fourth consecutive year. Jordan Montgomery set a new MLB single-season strikeout record. Yomar Misiorowski posted the lowest batting average against in modern history (.157). The 2026 season rewrote multiple record books.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The 2026 season rewrote the record books:\n\n— Pete Crow-Armstrong: 45 HR, 41 SB (40-40, 7th in MLB history)\n— Brewers: 103-59, franchise record\n— Misiorowski: .157 BAA, lowest in modern history\n— 16 rookie debut HRs, an MLB record\n\nOne for the history books.\n\n#MLB",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 263
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-2026-season-records.html",
+        "headline": "The 2026 MLB Season Set Records That Deserve More Attention",
+        "word_count": 586
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2026 Season Records\n\n#### Image Concept 6 (Social — 1080x1350)\n**Type:** gemini / complete\n**Prompt:** Record-book graphic on dark background. Title: \"2026 BY THE NUMBERS\" in bold white. Four stat highlights with icons: trophy icon \"Crow-Armstrong: 45 HR / 41 SB (40-40)\", star icon \"Brewers: 103-59 (franchise record)\", flame icon \"Misiorowski: .157 BAA\", rocket icon \"16 debut HRs (MLB record)\". Clean stats-card design.\n**Usage:** Story 4 social post\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Records That Defined the 2026 Season\n**Sources consulted:**\n- mlb.com — \"26 things to be thankful for from the 2026 baseball season\"\n- mlb.com — \"These milestones made 2026 a season to remember\"\n- Prior pipeline research (Dec 9) — Crow-Armstrong, Montgomery, Misiorowski, Brewers confirmed\n- baseball-reference.com/bullpen/2026_Milwaukee_Brewers\n**Key Facts (HIGH confidence — multiple sources):**\n- Pete Crow-Armstrong (Cubs): 45 HR/41 SB; NL MVP at 24; 7th player in MLB history with 40-40 (per Elias via MLB.com); also co-leads in HR with 40+ SB — 2nd player since modern SB era (1898)\n- Milwaukee Brewers: 103-59 (franchise record); NL Central champions 4 consecutive years; 8 playoff berths in 9 years; first team to lead MLB in win% in consecutive years since 2010-11 Phillies\n- Yomar Misiorowski: .157 BAA (MLB record single season; prev .165 Freddy Peralta 2021); NL Cy Young; 1,115 pitches at 100+ mph (per prior research)\n- 2026 season: 16 rookie debut HRs (MLB record; prev 13 in 2022)\n- Jordan Montgomery: 227 Ks — new MLB single-season record (prev 223, Reynolds 2009) — per prior research\n- 7 players reached 300th career HR (ties record — per prior research)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "What Spring Training 2027 Looks Like Right Now",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "With the lockout at Day 11 and the next bargaining session not until December 17, fans need to understand what the 2027 spring calendar looks like under the current circumstances. Pitchers and catchers report February 13. The first spring training games are scheduled February 19. Opening Day is March 25. The 2021-22 lockout lasted 99 days and compressed spring training but didn't cancel regular season games. If this lockout extends past mid-February, those spring games are at risk. If it reaches late March, Opening Day is in jeopardy.",
+      "posting_window": "6:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Your 2027 spring training calendar — as it stands today:\n\nPitchers & catchers report: February 13\nFirst spring games: February 19\nOpening Day: March 25\n\nThe 2021 lockout lasted 99 days and cost nothing. This one is on Day 11. Dec 17 is the next session.\n\n#MLB #MLBLockout",
+          "posting_time": "6:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-spring-training-2027.html",
+        "headline": "Spring Training 2027: Pitchers and Catchers Report February 13 — If the Lockout Ends",
+        "word_count": 495
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Spring Training 2027 Calendar\n\n#### Image Concept 7 (Social — 1080x1350)\n**Type:** gemini / complete\n**Prompt:** Calendar graphic showing February-March 2027. Key dates highlighted: Feb 13 (P&C report), Feb 19 (first spring games), Mar 25 (Opening Day). Red X marks on \"December\" days labeled \"LOCKOUT\". Clean sports calendar design on white and navy. Bottom: \"Will these dates hold?\"\n**Usage:** Story 5 social post"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "What Spring Training 2027 Looks Like Now\n**Sources consulted:**\n- battingcagesnearby.com — P&C dates Feb 2027\n- itinerantfan.com — spring training chaos guide\n- espn.com — \"Pitchers continue training amid MLB lockout\"\n- yahoo.com — fan guide to lockout\n- Prior research — 2021-22 lockout lasted 99 days / ended March 10 / no games lost\n**Key Facts (HIGH confidence):**\n- P&C report: Feb 13, 2027\n- First spring games: Feb 19, 2027\n- Opening Day: March 25, 2027\n- 2021-22 lockout: 99 days; ended March 10; spring compressed to 3 weeks; no regular season games lost; OD delayed March 31→April 7\n- Current lockout start: Dec 1/2 — 99 days from Dec 2 = March 11\n- If lockout matches 2021-22 duration: ends ~March 11, OD at risk\n- Dec 17 session next; holiday break follows; market could remain frozen until January\n- Logan Webb and other pitchers training independently (per ESPN)\n- MLBPA: $225K per-player stipend ($15K/month Jan-Mar, $30K/month Apr-Sep)\n- Union reserves: ~$519M total assets, $415M cash",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

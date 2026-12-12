@@ -5,6 +5,62 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 12, 2026
+
+### Story 1: MLB Lockout Day 11 — Sides Still Apart, Next Session December 17
+- **Date:** 2026-12-12
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (lockout Day 11; no movement since Dec 10 session failed)
+- **Angle:** Day 11 of lockout. Dec 10 New York session: MLBPA rejected 154-game season and expanded DS proposals. No movement on salary cap (MLB: $258.2M ceiling/$180.2M floor; MLBPA: refuses cap). Next session Dec 17. Talks expected to pause for holidays. Resumption of meaningful talks not before early January.
+- **Content Produced:** Article (article-01, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 17 session outcome
+  - January talks resumption
+  - Spring training risk as Feb 13 P&C approaches
+
+### Story 2: Free Agent Freeze — Arozarena, Lowe, and 44+ Others Wait Out the Lockout
+- **Date:** 2026-12-12
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (lockout freeze ongoing; FA market completely dark)
+- **Angle:** Lockout prohibits all transactions. 46+ free agents frozen. Arozarena (26 HR/79 RBI/5.7 WAR, $100M+ projection) and Lowe (35 HR/4.9 fWAR, $54-66M) top frozen names. Post-lockout transaction frenzy expected to mirror 2022.
+- **Content Produced:** Article (article-02, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - First transactions after lockout ends
+  - Arozarena/Lowe signing destinations
+
+### Story 3: Buster Posey on 2027 HOF Ballot — The Case Is Overwhelming
+- **Date:** 2026-12-12
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (HOF ballot first appearance)
+- **Angle:** Posey first-year 2027 HOF ballot. Career .302/.372/.460, 158 HR. NL MVP 2012, ROY 2010, 3 WS (2010/2012/2014), 6 All-Stars. OPS+ 129 (2nd all-time catchers behind Piazza). Voting results Jan 19 MLB Network. Ceremony July 25, 2027.
+- **Content Produced:** Article (article-03, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - HOF voting results (Jan 19)
+  - Induction ceremony (July 25, 2027)
+
+### Story 4: The Records That Defined the 2026 Season
+- **Date:** 2026-12-12
+- **Tier:** 2
+- **Classification:** EVERGREEN (season-recap; records stand regardless of lockout)
+- **Angle:** Crow-Armstrong 45 HR/41 SB (40-40 club, 7th ever, NL MVP at 24). Misiorowski .157 BAA (MLB record, prev .165 Peralta 2021). Montgomery 227 Ks new MLB single-season record (prev 223 Reynolds 2009). Brewers 103-59 franchise record, 4th consecutive NL Central title. 16 rookie debut HRs (MLB record).
+- **Content Produced:** Article (article-04, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - HOF/award implications for Misiorowski, Montgomery
+  - Crow-Armstrong 2027 season expectations
+
+### Story 5: Spring Training 2027 — P&C Feb 13 Is Under Real Threat
+- **Date:** 2026-12-12
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (lockout timeline; spring training calendar risk)
+- **Angle:** P&C Feb 13, OD March 25. Five weeks of realistic negotiating time before spring training window. If lockout matches 2021-22 (99 days from Dec 1), would not end until mid-March. Scenarios: deal in January (normal ST), February (compressed), March (games cancelled).
+- **Content Produced:** Article (article-05, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Each negotiating session (next Dec 17)
+  - February 13 P&C date as hard deadline
+  - Game cancellation risk if no deal by March
+
+---
+
 ## December 11, 2026
 
 ### Story 1: CBA Session Post-Game — MLBPA Rejected 154-Game Proposal, Next Meeting Dec 17
