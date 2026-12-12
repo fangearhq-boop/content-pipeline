@@ -1,0 +1,435 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-12",
+  "compiled_at": "2026-12-12T12:13:11.740998+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Kyrgios Returns — Wins Singles Match, \"Shadow of Myself\"",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Nick Kyrgios is back. First competitive match since his doping ban — he beat Omar Jasika 6-3 in Frankston today.\n\nHis words: \"I'm definitely a shadow of myself. I'm not the player I used to be, but I've still got a lot to offer.\" #TennisFanrecap #Kyrgios #Tennis #AusOpen2027",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Kyrgios",
+            "#Tennis",
+            "#AusOpen2027"
+          ],
+          "char_count": 275
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Kyrgios wins his first match back — now targeting an AO 2027 wildcard. His camp thinks doubles is more realistic than singles for now. The road to Melbourne starts in Frankston. #TennisFanrecap #Kyrgios #Tennis #AusOpen2027",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Kyrgios",
+            "#Tennis",
+            "#AusOpen2027"
+          ],
+          "char_count": 223
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-kyrgios-returns-wins-first-match-after-doping-ban.html",
+        "headline": "Nick Kyrgios Wins First Match After Doping Ban: \"I'm a Shadow of Myself\"",
+        "word_count": 512
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Kyrgios Returns\n\n**Image Concept 1 — Social (1080x1350)**\n- **Imagn Search Term:** `Nick Kyrgios Tennis Australia`\n- **Concept:** Kyrgios in action, full-body shot, ideally mid-serve or celebrating a point. Energy and intensity.\n- **Credit:** (Imagn Images)\n- **Status:** not_started\n\n**Image Concept 2 — Article Hero (1200x630)**\n- **Imagn Search Term:** `Nick Kyrgios`\n- **Concept:** Portrait or close-up, showing emotion. The \"shadow of myself\" headline works with an introspective shot.\n- **Credit:** (USA TODAY Sports Images)\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Kyrgios Returns — Tennis Victoria Premier League, Frankston\n**Confidence: HIGH** (3+ independent sources confirming match result and quotes)\n**Verified Facts (HIGH):**\n- Kyrgios won his singles match at the Tennis Victoria Premier League in Frankston, Australia on December 12, 2026\n- Opponent: Omar Jasika (Australian). Score: 6-3 (one set exhibition format)\n- Quote (HIGH): \"I'm definitely a shadow of myself. I'm not the player I used to be, but I've still got a lot to offer.\" — Nick Kyrgios, December 12, 2026\n- His doping suspension was for cocaine use\n- The ban was cut from three months to one after he entered a treatment programme\n- He is targeting an Australian Open wildcard; doubles invitation more likely than singles\n- This was his first competitive match since his doping ban\n**Contested/MEDIUM facts:**\n- Doubles result: Conflicting reports — one source says he lost partnered with Matt Ebden; another says he won 10-7 in mixed with Ellen Perez. DO NOT USE doubles details in article.\n**Sources:**\n- ianslive.in: \"Nick Kyrgios returns from suspension with exhibition win, says he is a 'shadow of former self'\" — https://ianslive.in/nick-kyrgios-returns-from-suspension-with-exhibition-win-says-he-is-a-shadow-of-former-self--20261212170146\n- inshorts.com: \"Kyrgios wins match on return from doping ban\" — https://inshorts.com/en/news/kyrgios-wins-match-on-return-from-doping-ban--says--i-m-a-shadow-of-myself--1797072973974\n- deccanherald.com: \"'Shadow of myself': Nick Kyrgios returns from ban for cocaine use\" — https://www.deccanherald.com/sports/other-sports/shadow-of-myself-nick-kyrgios-returns-from-ban-for-cocaine-use-4251757\n- periskopi.com: \"Kyrgios returns to court hoping for Australian wildcard\" — https://periskopi.com/en/2026/12/kyrgios-returns-court-hoping-australian-wild-card-2f3494",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Nick Kyrgios returns from suspension with exhibition win, says he is a 'shadow of former self'",
+          "url": "https://ianslive.in/nick-kyrgios-returns-from-suspension-with-exhibition-win-says-he-is-a-shadow-of-former-self--20261212170146",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "ianslive.in"
+        },
+        {
+          "name": "Kyrgios wins match on return from doping ban",
+          "url": "https://inshorts.com/en/news/kyrgios-wins-match-on-return-from-doping-ban--says--i-m-a-shadow-of-myself--1797072973974",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "inshorts.com"
+        },
+        {
+          "name": "'Shadow of myself': Nick Kyrgios returns from ban for cocaine use",
+          "url": "https://www.deccanherald.com/sports/other-sports/shadow-of-myself-nick-kyrgios-returns-from-ban-for-cocaine-use-4251757",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "deccanherald.com"
+        },
+        {
+          "name": "Kyrgios returns to court hoping for Australian wildcard",
+          "url": "https://periskopi.com/en/2026/12/kyrgios-returns-court-hoping-australian-wild-card-2f3494",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "periskopi.com"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "NGAF Semifinals Preview — Landaluce/Sakamoto + Kumstat/Blanch",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "NGAF semis tonight from Reggio Calabria (19:00 CET):\n\n🇪🇸 No. 1 Landaluce vs. Sakamoto 🇯🇵 — first Japanese player in a NGAF semi\n🇨🇿 Kumstat vs. Blanch 🇺🇸 — two wins from becoming the third American champion\n\n#TennisFanrecap #NGAF2026 #Tennis #NextGenATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#NGAF2026",
+            "#Tennis",
+            "#NextGenATP"
+          ],
+          "char_count": 252
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Darwin Blanch survived a thriller vs. Schwaerzler to reach the NGAF semis. Down a set, down 0-3 — came back to win 4-1, 2-4, 4-3, 4-3. Tonight he faces Kumstat for a spot in the final. #TennisFanrecap #NGAF2026 #Tennis #Blanch",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#NGAF2026",
+            "#Tennis",
+            "#Blanch"
+          ],
+          "char_count": 226
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-ngaf-semifinals-preview-landaluce-sakamoto-kumstat-blanch.html",
+        "headline": "NGAF Semifinals Preview: Blanch Chases History, Sakamoto Makes His Mark",
+        "word_count": 465
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "NGAF Semifinals\n\n**Image Concept 3 — Social (1080x1350)**\n- **Imagn Search Term:** `Darwin Blanch`\n- **Concept:** Blanch in action, ideally a service or forehand shot. American flag/pride connection works well.\n- **Credit:** (Imagn Images)\n- **Status:** not_started\n\n**Image Concept 4 — Article Hero (1200x630)**\n- **Imagn Search Term:** `Martin Landaluce`\n- **Concept:** Landaluce, the No. 1 seed, in full competitive stance. Reggio Calabria background if available.\n- **Credit:** (USA TODAY Sports Images)\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "NGAF Semifinals — Landaluce/Sakamoto + Kumstat/Blanch\n**Confidence: MEDIUM** (semifinal scores not confirmed at research time — matches scheduled Dec 12 evening CET; bracket and preview facts are HIGH)\n**Verified Facts (HIGH):**\n- Semis: Martin Landaluce (Spain, No. 1 seed) vs. Rei Sakamoto (Japan) AND Jan Kumstat (Czech Republic) vs. Darwin Blanch (USA)\n- Landaluce won all round robin matches without dropping a set\n- Kumstat went through round robin unbeaten\n- Sakamoto is the first Japanese player to reach a NGAF semifinal — beat Kouamé 4-3(4), 4-2, 4-1 in decisive Blue Group match\n- Blanch beat Schwaerzler 4-1, 2-4, 4-3(5), 4-3(5) in decisive Red Group match on Dec 11\n- Darwin Blanch (USA) is two wins from becoming the third American to win the NGAF title\n- Venue: PalaCalafiore, Reggio Calabria, Italy\n- Semifinals: Dec 12, matches from 19:00 CET\n- Final: Dec 13\n**Sources:**\n- atptour.com: NGAF Day 3 results — https://www.atptour.com/en/news/landaluce-cina-blanch-schwaerzler-next-gen-atp-finals-2026-friday\n- tennisnow.com: \"Blanch and Sakamoto Join Unbeaten Duo in Next Gen Semis\" — https://tennisnow.com/blanch-and-sakamoto-join-unbeaten-duo-in-next-gen-semis/\n- flashscore.com: NGAF draw — https://www.flashscore.com/tennis/atp-singles/next-gen-finals-reggio-calabria/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "NGAF Day 3 results",
+          "url": "https://www.atptour.com/en/news/landaluce-cina-blanch-schwaerzler-next-gen-atp-finals-2026-friday",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "atptour.com"
+        },
+        {
+          "name": "Blanch and Sakamoto Join Unbeaten Duo in Next Gen Semis",
+          "url": "https://tennisnow.com/blanch-and-sakamoto-join-unbeaten-duo-in-next-gen-semis/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennisnow.com"
+        },
+        {
+          "name": "NGAF draw",
+          "url": "https://www.flashscore.com/tennis/atp-singles/next-gen-finals-reggio-calabria/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "flashscore.com"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "AO 2027 Entry List — Zverev/Rybakina Lead, Sinner/Keys Absent",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Australian Open 2027 entry list is out. Men: Zverev No. 1, Alcaraz No. 2, Djokovic No. 11. Women: Rybakina defending, Sabalenka and Swiatek in. 101 of 103 women confirmed. Big names missing: Sinner and Keys. Main draw Jan 17–31. #TennisFanrecap #AusOpen2027 #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#AusOpen2027",
+            "#Tennis"
+          ],
+          "char_count": 265
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-australian-open-2027-entry-list-zverev-rybakina-sinner-keys-out.html",
+        "headline": "AO 2027 Entry List: Zverev and Rybakina Lead, But Sinner and Keys Are Out",
+        "word_count": 489
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "AO 2027 Entry List\n\n**Image Concept 5 — Social (1080x1350)**\n- **Imagn Search Term:** `Alexander Zverev`\n- **Concept:** Zverev in action, strong competitive moment. As men's No. 1 seed he leads the article.\n- **Credit:** (Imagn Images)\n- **Status:** not_started\n\n**Image Concept 6 — Article Hero (1200x630)**\n- **Imagn Search Term:** `Elena Rybakina`\n- **Concept:** Rybakina defending champion portrait or on-court action.\n- **Credit:** (USA TODAY Sports Images)\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "AO 2027 Entry List — Zverev/Rybakina Lead\n**Confidence: HIGH** (multiple independent sources from official ATP, WTA, and tennis media)\n**Verified Facts (HIGH):**\n- Men's No. 1 seed: Alexander Zverev\n- Men's No. 2 seed: Carlos Alcaraz\n- Men's No. 11 seed: Novak Djokovic\n- Women's draw led by defending champion Elena Rybakina; also confirmed: Aryna Sabalenka, Iga Swiatek\n- 101 of top 103 women entered (WTA official)\n- Sinner absence: confirmed out due to knee surgery (Nov 24); confirmed by Tennis Australia CEO Andrew Abdo\n- Madison Keys: not entered — 2025 AO champion, also absent\n- Emma Raducanu: entered on protected ranking No. 38; shin stress fracture ended her 2026 season in June\n- Holger Rune: entered on protected ranking No. 14; Achilles injury kept him out of most of 2026\n- Main draw: January 17-31, 2027\n**Sources:**\n- atptour.com: Australian Open 2027 entry list — https://www.atptour.com/en/news/australian-open-2027-entry-list\n- wtatennis.com: \"Sabalenka, Swiatek Head Australian Open Entry List; 101 of Top 103 Entered\" — https://www.wtatennis.com/news/4416794/sabalenka-swiatek-head-australian-open-entry-list-101-of-top-103-entered\n- tennis365.com: AO entry list analysis — https://www.tennis365.com/australian-open/australian-open-mens-entry-list-zverev-djokovic-federer-record-draper-wildcard\n- tennisuptodate.com: \"Raducanu In, Sinner Out — What About Serena Williams?\" — https://tennisuptodate.com/tennis-news/emma-raducanu-is-in-jannik-sinner-is-out-but-what-about-serena-williams-australian-open-entry-list-emerges",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Australian Open 2027 entry list",
+          "url": "https://www.atptour.com/en/news/australian-open-2027-entry-list",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "atptour.com"
+        },
+        {
+          "name": "Sabalenka, Swiatek Head Australian Open Entry List; 101 of Top 103 Entered",
+          "url": "https://www.wtatennis.com/news/4416794/sabalenka-swiatek-head-australian-open-entry-list-101-of-top-103-entered",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "wtatennis.com"
+        },
+        {
+          "name": "AO entry list analysis",
+          "url": "https://www.tennis365.com/australian-open/australian-open-mens-entry-list-zverev-djokovic-federer-record-draper-wildcard",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennis365.com"
+        },
+        {
+          "name": "Raducanu In, Sinner Out — What About Serena Williams?",
+          "url": "https://tennisuptodate.com/tennis-news/emma-raducanu-is-in-jannik-sinner-is-out-but-what-about-serena-williams-australian-open-entry-list-emerges",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennisuptodate.com"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Djokovic's Record 22nd Australian Open — Eclipsing Federer",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Novak Djokovic will make a record 22nd Australian Open appearance in 2027 — eclipsing Federer's men's Open-era mark. He's No. 11 seed. He's 39. And he's still chasing history in Melbourne. #TennisFanrecap #Djokovic #AusOpen2027 #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Djokovic",
+            "#AusOpen2027",
+            "#Tennis"
+          ],
+          "char_count": 235
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-djokovic-record-22nd-australian-open-eclipsing-federer.html",
+        "headline": "Djokovic to Make Record 22nd Australian Open — Eclipsing Federer's Mark",
+        "word_count": 425
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Djokovic's Record 22nd AO\n\n**Image Concept 7 — Social (1080x1350)**\n- **Imagn Search Term:** `Novak Djokovic`\n- **Concept:** Djokovic iconic celebration or close-up — the record-setter. Melbourne connection if available.\n- **Credit:** (Imagn Images)\n- **Status:** not_started\n\n**Image Concept 8 — Article Hero (1200x630)**\n- **Imagn Search Term:** `Novak Djokovic Australian Open`\n- **Concept:** Djokovic on court, Melbourne Park feel. Looking determined and focused.\n- **Credit:** (USA TODAY Sports Images)\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Djokovic's Record 22nd Australian Open\n**Confidence: HIGH** (confirmed by multiple sources across AO entry list coverage)\n**Verified Facts (HIGH):**\n- Novak Djokovic will make a record 22nd Australian Open main draw appearance in the Open era\n- This eclipses Roger Federer's previous men's Open-era record for most AO main draw appearances\n- Djokovic is seeded No. 11 for the 2027 AO\n- Age: 39\n**Sources:**\n- tennis365.com: AO entry list analysis — https://www.tennis365.com/australian-open/australian-open-mens-entry-list-zverev-djokovic-federer-record-draper-wildcard\n- jang.com.pk: \"Australian Open 2027 entry list confirms Djokovic's record 22nd appearance\" — https://jang.com.pk/en/77503-australian-open-2027-entry-list-confirms-djokovics-record-22nd-appearance-news",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "AO entry list analysis",
+          "url": "https://www.tennis365.com/australian-open/australian-open-mens-entry-list-zverev-djokovic-federer-record-draper-wildcard",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennis365.com"
+        },
+        {
+          "name": "Australian Open 2027 entry list confirms Djokovic's record 22nd appearance",
+          "url": "https://jang.com.pk/en/77503-australian-open-2027-entry-list-confirms-djokovics-record-22nd-appearance-news",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "jang.com.pk"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Comeback Class — Rune, Raducanu, Korda Return for AO 2027",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The comeback class heading to AO 2027:\n\n🇩🇰 Rune — Achilles injury, protected ranking No. 14\n🇬🇧 Raducanu — shin fracture, protected ranking No. 38\n🇺🇸 Korda — wrist injury, protected ranking entry\n\nMelbourne is a fresh start for all three. #TennisFanrecap #AusOpen2027 #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#AusOpen2027",
+            "#Tennis"
+          ],
+          "char_count": 274
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-comeback-class-rune-raducanu-korda-australian-open-2027.html",
+        "headline": "The Comeback Class: Rune, Raducanu, and Korda Return for Australian Open 2027",
+        "word_count": 510
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Comeback Class\n\n**Image Concept 9 — Social (1080x1350)**\n- **Imagn Search Term:** `Holger Rune`\n- **Concept:** Rune in action, showing fight and intensity — represents the comeback theme.\n- **Credit:** (Imagn Images)\n- **Status:** not_started\n\n**Image Concept 10 — Article Hero (1200x630)**\n- **Imagn Search Term:** `Emma Raducanu`\n- **Concept:** Raducanu smiling or in action. Hope and return theme.\n- **Credit:** (USA TODAY Sports Images)\n- **Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Comeback Class — Rune, Raducanu, Korda at AO 2027\n**Confidence: MEDIUM** (Rune and Raducanu are HIGH; Korda details MEDIUM — fewer specific sources)\n**Verified Facts (HIGH):**\n- Holger Rune (Denmark): Achilles injury sustained October 2025; returned Davis Cup September 2026; entered AO 2027 on protected ranking No. 14; live ranking approximately No. 315 (Nov 2026)\n- Emma Raducanu (GB): Shin stress fracture; out since June 2026; entered AO 2027 on protected ranking No. 38\n- Sebastian Korda (USA): Entered AO 2027 on protected ranking (wrist injury history)\n**Sources:**\n- tennismajors.com: \"Comebacks in Melbourne: Rune, Korda, Raducanu and Boisson Enter AO 2027 on Protected Ranking\" — https://www.tennismajors.com/australian-open-news/comebacks-in-melbourne-rune-korda-raducanu-and-boisson-enter-ao-2027-on-protected-ranking-868177.html\n- flashscore.com: Rune ranking comeback — https://www.flashscore.com/news/rune-has-climbed-incredible-890-spots-in-world-rankings-within-a-month-since-severe-injury/Ctq3WTxR/\n- tennisuptodate.com: AO entry list (Raducanu) — https://tennisuptodate.com/tennis-news/emma-raducanu-is-in-jannik-sinner-is-out-but-what-about-serena-williams-australian-open-entry-list-emerges",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Comebacks in Melbourne: Rune, Korda, Raducanu and Boisson Enter AO 2027 on Protected Ranking",
+          "url": "https://www.tennismajors.com/australian-open-news/comebacks-in-melbourne-rune-korda-raducanu-and-boisson-enter-ao-2027-on-protected-ranking-868177.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennismajors.com"
+        },
+        {
+          "name": "Rune ranking comeback",
+          "url": "https://www.flashscore.com/news/rune-has-climbed-incredible-890-spots-in-world-rankings-within-a-month-since-severe-injury/Ctq3WTxR/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "flashscore.com"
+        },
+        {
+          "name": "AO entry list (Raducanu)",
+          "url": "https://tennisuptodate.com/tennis-news/emma-raducanu-is-in-jannik-sinner-is-out-but-what-about-serena-williams-australian-open-entry-list-emerges",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennisuptodate.com"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

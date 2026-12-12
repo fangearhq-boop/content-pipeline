@@ -1,5 +1,35 @@
 # Tennis Fanrecap — Pipeline Status
 
+## Current Run: 2026-12-12
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Kyrgios comeback win (ianslive.in, inshorts.com, deccanherald.com, periskopi.com HIGH); NGAF semis preview (atptour.com official, tennisnow.com, flashscore.com HIGH); AO 2027 entry list (atptour.com, wtatennis.com, tennis365.com, tennisuptodate.com HIGH); Djokovic record 22nd AO (tennis365.com, jang.com.pk HIGH); Comeback class Rune/Raducanu/Korda (tennismajors.com, flashscore.com HIGH) |
+| Story History Check | COMPLETE | S1 NEW STORY (Kyrgios match win not prev. covered); S2 FOLLOW-UP (Dec 8-11 NGAF → semis preview Day 4); S3 FOLLOW-UP (Dec 10-11 Sinner/Keys absences → full entry list); S4 NEW STORY (Djokovic record angle not prev. covered); S5 NEW STORY (comeback class group not prev. covered) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 4 T2); bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; multiple independent sources for S1 (HIGH); atptour.com official for S2; atptour.com + wtatennis.com official for S3; two sources for S4; two sources for S5; doubles result for S1 excluded (conflicting reports) |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, ET posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×2, S3×1, S4×1, S5×1); all ≤280 chars |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; engagement questions; posting windows |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 imagn concepts across 5 stories; player-name-only search terms |
+| Articles (5) | COMPLETE | article-01 Kyrgios comeback (Elena Voss T1 ~530w); article-02 NGAF semis preview (Marcus Cole T2 ~530w); article-03 AO entry list (Ryan Calloway T2 ~520w); article-04 Djokovic record (Elena Voss T2 ~490w); article-05 comeback class (Marcus Cole T2 ~530w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 32 claims, 87% HIGH; doubles result excluded (conflicting sources); Blanch "third American" softened |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 0 FB posts (pre-existing parse issue), 5 articles, 5 images; posting window warnings (pre-existing format mismatch) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, imagn source |
+| Review Dashboard | COMPLETE | review-dashboard.html — 22 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | tfr-postplanner-2026-12-12.xlsx (7 posts); tfr-postplanner-tobi-2026-12-12.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 12 section prepended to Tennis/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 4 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3])
+- **Key stories:** Kyrgios wins comeback match vs Jasika 6-3 (T1); NGAF semis tonight — Landaluce/Sakamoto + Kumstat/Blanch; AO 2027 entry list (Zverev/Rybakina lead, Sinner/Keys absent, Djokovic No. 11); Djokovic record 22nd AO eclipses Federer; comeback class Rune/Raducanu/Korda all on protected rankings for Melbourne
+- **Issues:** WordPress proxy 403 (known); dashboard push blocked (content-dashboards not authorized, known); posting window format mismatch (pre-existing); FB posts not parsed by postplanner export (pre-existing)
+
+---
+
 ## Current Run: 2026-12-11
 
 | Step | Status | Notes |

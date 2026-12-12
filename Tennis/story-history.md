@@ -3,6 +3,17 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 12, 2026
+
+| 2026-12-12 | Kyrgios wins first match back — beat Omar Jasika 6-3 at Tennis Victoria Premier League in Frankston; first competitive match since doping ban for cocaine use; quote "shadow of myself"; three-month ban cut to one after treatment programme; targeting AO wildcard (doubles more likely than singles). Sources: ianslive.in, inshorts.com, deccanherald.com, periskopi.com | T1 | X×2, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-12 | NGAF Semifinals preview — Landaluce (ESP, No. 1 seed) vs. Sakamoto (JPN, first Japanese in NGAF semi); Kumstat (CZE) vs. Blanch (USA, two wins from title); Landaluce unbeaten in round robin; Blanch dramatic comeback vs. Schwaerzler; Semis from 19:00 CET PalaCalafiore; Final Dec 13. Sources: atptour.com official, tennisnow.com, flashscore.com | T2 | X×2, FB, Article | Marcus Cole; FOLLOW-UP (Dec 8-11 NGAF coverage) |
+| 2026-12-12 | AO 2027 entry list released — Zverev No. 1 seed men, Rybakina defending women; Alcaraz No. 2, Djokovic No. 11; Sinner out (knee surgery Nov 24, confirmed by Tennis Australia CEO Abdo); Madison Keys not entered (both 2025 champions absent); Raducanu enters protected ranking No. 38 (shin fracture); Rune enters protected ranking No. 14; 101/103 top women confirmed. Sources: atptour.com, wtatennis.com, tennis365.com, tennisuptodate.com | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Sinner/Keys AO absence) |
+| 2026-12-12 | Djokovic record 22nd Australian Open — eclipses Federer's men's Open-era record; seeded No. 11 at age 39; chasing 25th Grand Slam and 11th AO title. Sources: tennis365.com, jang.com.pk | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-12 | Comeback class AO 2027 — Holger Rune (Achilles, protected ranking No. 14, returned Davis Cup Sep 2026); Emma Raducanu (shin fracture June 2026, protected ranking No. 38); Sebastian Korda (wrist injury, protected ranking); all three entering on protected rankings for Melbourne. Sources: tennismajors.com, flashscore.com, tennisuptodate.com | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
+
 ## December 11, 2026
 
 | 2026-12-11 | NGAF Day 3 — Blanch vs. Schwaerzler (Red Group) and Kouamé vs. Sakamoto (Blue Group) for final two semifinal spots; Landaluce (2-0) and Kumstat (2-0) already through; Basile and Cinà eliminated; Semis Dec 12, Final Dec 13. Sources: atptour.com official, tennismajors.com, lastwordonsports.com | T2 | X×2, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 8/9/10 NGAF coverage) |
