@@ -1,16 +1,40 @@
-# Cubs Pipeline Status — Updated 2026-12-11
+# Cubs Pipeline Status — Updated 2026-12-12
 
 ## Latest Run
-- **Date:** 2026-12-11 (Friday — Off day. MLB LOCKOUT DAY 10 — 154-game proposal rejected by MLBPA. Cubs medical: Horton second TJS April 16 (July 2027 earliest), Brown cervical spine surgery Nov. 9 (first half 2027). Steele targeting pre-All-Star break return. Cardinals/Woodruff short-term (Goold). Brewers Senzatela 1yr/$4.75M.)
+- **Date:** 2026-12-12 (Saturday — Off day. MLB LOCKOUT DAY 11 — Quiet Saturday; no session. Next formal session Dec. 17. Cubs minor moves: Rivas (waiver claim, MiLB depth) + Moncada (MiLB, rehab). Alcantara on trade radar (single source/reportedly). Sato swing-and-miss rebuttal. NL Central scoreboard.)
 - **Stories:** 6
 - **X posts:** 6
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled — 6 stories, 6 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00/11:00 PM CT). Story 6 recap_longform intentionally >280 chars (2,116 chars — X Premium long post, type=recap_longform). Stories 1–5 in 267–279 chars range. Compile script reported ERROR for Story 6 char count — non-blocking, recap_longform exception.
-- **07-content-data.json:** ✅ Valid JSON, all 6 posts with posting_time (6–11 PM CT). Char counts: 273/267/279/277/274/2116. Stories 1–5 all within 280 ✅. Story 6 recap_longform exception ✅.
+- **Compiler:** ✅ Valid JSON compiled — 6 stories, 6 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00/11:00 PM CT). Story 6 recap_longform intentionally >280 chars (2,303 chars — X Premium long post, type=recap_longform). Stories 1–5 in 267–279 chars range. Compile script reported ERROR for Story 6 char count — non-blocking, recap_longform exception.
+- **07-content-data.json:** ✅ Valid JSON, all 6 posts with posting_time (6–11 PM CT). Char counts: 267/269/279/271/268/2303. Stories 1–5 all within 280 ✅. Story 6 recap_longform exception ✅.
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. HIGH: 154-game rejection confirmed (AJC/The Score/SI.com/TLDRDailyNews); Horton second TJS April 16 (MLB Trade Rumors/NBC Sports/Heavy.com/TSN/Fox Sports); Brown C5 cervical spine surgery Nov. 9 (Sun-Times/MLB.com/Yardbarker); Senzatela 1yr/$4.75M (MLB.com official/Roundtable); Cardinals 77-85 (multiple). MEDIUM: Steele "pre-All-Star break" target (single MLB.com article — "reportedly targeting" conditional language applied); Woodruff/Cardinals short-term (Goold via Yardbarker — "reports/exploring" conditional language applied).
-- **Note:** 9 significant findings applied. hashtag_count=1 WINNER (delta=0.688, large) override continued (Day 11+). ZERO MORNING POSTS (morning_06_12 LOSER, large). ALL 6 POSTS in evening window (6–11 PM CT — evening_18_24 WINNER). len_260+ WINNER: all standard tweets in 267–279 range. has_allcaps WINNER (FIVE/LONG/SHORT-TERM/REAL/+section headers in recap). recap_longform WINNER at 11:00 PM CT.
+- **Fact-check:** ✅ PASS overall. HIGH: Lockout Day 11 / next session Dec. 17 (ESPN/multiple); Sato NPB stats wRC+ 196/39 HRs (NPB official/multiple). MEDIUM: Rivas waiver claim (single source — "reportedly" language used); Moncada MiLB (single source — MiLB deals rarely confirmed until Spring); Alcantara trade rumors (single source — "reportedly" language used); Cardinals "no major signing" (can't verify all transactions — no signing found in research). No compound superlative claims made.
+- **Note:** 10 significant findings applied (1 new: has_emoji_first_line WINNER). hashtag_count=1 WINNER override continued (Day 12). ZERO MORNING POSTS (morning_06_12 LOSER). ALL 6 POSTS in evening window (6–11 PM CT — evening_18_24 WINNER). len_260+ WINNER: all standard tweets in 267–279 range. has_allcaps WINNER (STILL/LOCKOUT/FROZEN/ZERO/+section headers in recap). has_emoji_first_line WINNER — emoji leads all 6 posts. recap_longform WINNER at 11:00 PM CT.
+
+## Insights Summary (2026-12-12 run — from 2026-12-12T08:30 UTC snapshot)
+- **Generated:** 2026-12-12T08:30:00 UTC
+- **Measured tweet count:** 58 (inferred from finding n values)
+- **Significant findings:** 10
+  1. `len_bucket=260+` WINNER — delta=0.776 (large). All standard tweets 267–279 chars. ✅
+  2. `hashtag_count=0` LOSER — delta=0.704 (large). No tweets with 0 hashtags. ✅
+  3. `hashtag_count=1` WINNER — delta=0.704 (large). 1 hashtag (#Cubs) in all 6 tweets. ✅ Override continued (Day 12).
+  4. `posting_window=evening_18_24` WINNER — delta=0.673 (large). All 6 posts in 6:00–11:00 PM CT. ✅
+  5. `content_type=x_article` LOSER — delta=0.651 (large). 0 article posts. ✅ (not applicable)
+  6. `len_bucket=<140` LOSER — delta=0.651 (large). No tweets under 140 chars. ✅
+  7. `posting_window=morning_06_12` LOSER — delta=0.622 (large). 0 morning posts. ✅
+  8. `content_type=recap_longform` WINNER — delta=0.598 (large). Story 6 recap_longform at 11:00 PM CT. ✅
+  9. `has_allcaps` WINNER — delta=0.516 (large). ALL CAPS 1-2 words in every tweet. ✅
+  10. `has_emoji_first_line` WINNER — delta=0.379 (medium). Emoji leads every tweet. ✅ **NEW finding today.**
+
+## Pipeline Run Log
+
+### 2026-12-12 — Saturday (Off day — MLB Lockout Day 11)
+- 6 stories | 6 X posts | JSON compiled | Fact-check PASS (HIGH: Lockout status/multiple; Sato stats/multiple. MEDIUM: Rivas claim/single source; Moncada MiLB/single source; Alcantara rumors/single source; Cardinals scoreboard/MEDIUM)
+- MLB Lockout Day 11 — Quiet Saturday (next session Dec. 17) | Rivas + Moncada minor moves | Alcantara trade rumors | NL Central offseason scoreboard | Sato swing-and-miss rebuttal | Nightly recap longform (Day 11 digest)
+- Insights: 10 findings — len_260+ WINNER (267–279), morning_06_12 LOSER (0 morning), hashtag_count=1 WINNER (override Day 12), evening_18_24 WINNER (all 6 in 6–11 PM), recap_longform WINNER, has_allcaps WINNER, has_emoji_first_line WINNER (NEW)
+- Char counts: 267/269/279/271/268/2303 (1–5 within 280 ✅, 6 recap_longform exception ✅)
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ## Insights Summary (2026-12-11 run — from 2026-12-11T08:30 UTC snapshot)
 - **Generated:** 2026-12-11T08:30:00.376863+00:00

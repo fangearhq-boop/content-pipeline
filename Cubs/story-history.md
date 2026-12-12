@@ -5,6 +5,58 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-12 (OFF DAY — Saturday. Offseason. MLB LOCKOUT DAY 11 — Quiet Saturday; no session. Next formal session Dec. 17. Cubs minor moves: Rivas (waiver claim, MiLB depth) + Moncada (MiLB, rehab). Alcantara on trade radar (single source/reportedly). Sato swing-and-miss rebuttal (Fangraphs data HIGH confidence). NL Central scoreboard check. Insights: 10 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override Day 12) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER + has_emoji_first_line WINNER.)
+
+### STORY 1: MLB Lockout Day 11 — Quiet Saturday, Next Session Dec. 17
+- **Angle:** FOLLOW UP — Day 11 of lockout. No session today (Saturday). MLB/MLBPA last met Dec. 10 (first formal session). MLB proposed 154-game season + expanded Division Series tied to salary cap. MLBPA rejected. Next session Dec. 17 — 7 days away. No deal in sight.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 267 chars)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session → next formal meeting coverage
+  - Any deal progress (or breakdown) → breaking news
+  - Lockout Day 12+ → continue countdown series
+
+### STORY 2: Rivas + Moncada Minor Moves
+- **Angle:** NEW STORY — Cubs claimed OF Alfonso Rivas off waivers (MiLB depth, 4th OF candidate) and inked Yoán Moncada to a MiLB deal (rehab tryout, 41 games pre-lockout). Both are off-the-radar moves that show the organization keeping options open under lockout constraints.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 269 chars)
+- **Follow-Up Opportunities:**
+  - Spring invites → update on Rivas/Moncada chances
+  - Moncada health → track knee recovery
+
+### STORY 3: Sandy Alcantara Trade Rumors
+- **Angle:** NEW STORY — Cubs reportedly interested in Alcantara (Marlins, former Cy Young) as rotation upgrade. Single source, "reportedly." Lockout stalls any move. Rogers + Itoh are locked in. Rotation is still a move short.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 279 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Alcantara trade market opens
+  - Marlins extension talks → update story
+
+### STORY 4: NL Central Offseason Scoreboard
+- **Angle:** ANALYSIS — Weekly snapshot of NL Central offseason moves. Cardinals: quiet (no major signing). Brewers: Soroka/Senzatela/Duran/Mason Miller ext (deep). Pirates: TBD. Reds: quiet. Cubs: Rogers + Itoh + Sato. Division race taking shape.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, 271 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → division moves resume
+  - Cardinals/Woodruff deal → update rival watch
+
+### STORY 5: Sato Swing-and-Miss Rebuttal
+- **Angle:** BOLD TAKE — Rebuttal to concerns about Sato's K-rate. Fangraphs data: elite power hitters (Schwarber/Judge type) carry high K-rates. Sato's NPB wRC+ 196 + 39 HRs show he can carry the lineup even striking out. Cubs knew what they were getting.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, 268 chars)
+- **Follow-Up Opportunities:**
+  - Spring training → Sato first MLB at-bats
+  - Any Sato evaluation pieces → continue narrative
+
+### STORY 6: Nightly Recap Longform — Lockout Day 11 Digest
+- **Angle:** RECAP LONGFORM — Day 11 digest covering quiet Saturday update, Rivas/Moncada minor moves, Alcantara trade rumors, NL Central scoreboard, Sato rebuttal, 107 days to Opening Day.
+- **Tier:** recap
+- **Content Produced:** X Premium Long Post (1 post — 11:00 PM CT, 2303 chars, type=recap_longform)
+- **Follow-Up Opportunities:**
+  - Each day's events → continue nightly recap series
+
+---
+
 ## 2026-12-11 (OFF DAY — Friday. Offseason. MLB LOCKOUT DAY 10 — 154-game proposal rejected by MLBPA at first formal session. Next session Dec. 17. Cubs medical report: Horton second TJS April 16 (back July 2027 earliest), Brown cervical spine C5 surgery Nov. 9 (back first half 2027). Steele targeting pre-All-Star break return. Cardinals/Woodruff short-term deal (Goold). Brewers sign Senzatela 1yr/$4.75M. Insights: 9 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override Day 11) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER.)
 
 ### STORY 1: MLB Lockout Day 10 — 154-Game Proposal Dead on Arrival
