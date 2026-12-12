@@ -651,3 +651,15 @@
 - Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy)
 - Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
 - Git commit + push: via git remote with PAT
+
+### 2026-12-12 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 12 claims, HIGH: 34; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 6 tweets, 0 FB posts (known parsing issue), 5 articles
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — 21 items
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy)
+- Git commit + push: via git remote with PAT

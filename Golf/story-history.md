@@ -1578,3 +1578,42 @@ Tracking published stories to avoid repeats and maintain coverage breadth.
 - **Key facts:** Returned at Farmers Insurance Open Jan 29; $5M fine; forfeited equity 5 years; ineligible $100M FedEx Cup bonus; first to use Returning Member Program; LIV now in bankruptcy
 - **Byline:** Jake Torres
 - **Status:** NEW
+
+---
+
+## 2026-12-12
+
+### STORY 1: Scheffler Wins Hero World Challenge, Tiger Finishes Last
+- **Tier:** 1
+- **Category:** Scottie Scheffler / Tiger Woods / Hero World Challenge / PGA Tour / Albany Bahamas
+- **Key facts:** Scheffler won Hero World Challenge Dec. 3-6 at Albany, Bahamas; closed 64, 22-under, two-shot win; $1M prize; first 3-time winner since move to Bahamas (2016); Tiger Woods finished last (19 of 19) at 12-over par; Tiger's return to competition
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Scheffler on Ballot for Fifth Straight PGA Tour Player of the Year
+- **Tier:** 2
+- **Category:** Scottie Scheffler / PGA Tour Awards / Tiger Woods / Player of the Year / 2026 Season
+- **Key facts:** 2026 POY nominees: Scheffler, Fitzpatrick, Clark, Gotterup, C. Young; Scheffler won 4th consecutive POY Jan. 2026; 5th straight would tie Tiger's record; Scheffler won 2026 Byron Nelson Award (68.619 avg); vote closed Dec. 4, announcement pending
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: Thitikul Wins CME Group Tour Championship for Third Straight Year
+- **Tier:** 2
+- **Category:** Jeeno Thitikul / LPGA Tour / CME Group Tour Championship / Naples Florida
+- **Key facts:** Thitikul won CME Group Tour Championship at Tiburon, Naples; 24-under; $4M from $11M purse; third consecutive title; final event (31st) of 2026 LPGA season
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: Marco Penge Wins RSM Classic in Four-Way Playoff
+- **Tier:** 2
+- **Category:** Marco Penge / RSM Classic / PGA Tour / Sea Island / FedExCup Fall
+- **Key facts:** Penge (England) won 2026 RSM Classic Nov. 23 Sea Island; four-way playoff vs Greyserman, Haotong Li, Thorbjornsen; Penge birdied hole 1; 16-under; 7th playoff in RSM history; $1,332,000 from $7.4M purse; first PGA Tour title; returned from health break in 2026
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: Saudi PIF to End LIV Golf Funding After 2026 Season
+- **Tier:** 2
+- **Category:** LIV Golf / PIF / Saudi Arabia / Golf Merger / Investment
+- **Key facts:** Saudi PIF ending LIV funding after 2026; invested $1B+/year since 2022; LIV seeking new investors; LIV claims 40% sponsorship growth, doubled ticket sales in 2026; 2026 format: 54→72 holes, 54→57 field, $30M purse
+- **Byline:** Jake Torres
+- **Status:** NEW
