@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-13
+
+### STORY 1: Celtics Win First NBA Cup 94-84 Over Spurs — Tatum MVP
+- **Tier:** 1
+- **Category:** NBA Cup / Boston Celtics / San Antonio Spurs / Jayson Tatum
+- **Key facts:** Celtics 94 Spurs 84 Dec 11 at Hinkle Fieldhouse; Tatum named Cup MVP; Boston led 53-40 at half; Wembanyama 30/14; Paul George 22 pts (15 in 4Q); first Cup title for Boston; Spurs lose 2nd consecutive Cup Final
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 2: Warriors 116, Cavaliers 106 — Back-to-Back Dominant Wins
+- **Tier:** 1
+- **Category:** Golden State Warriors / Cleveland Cavaliers / Game Recap
+- **Key facts:** Warriors 116 Cavaliers 106 Dec 12; second straight dominant win after 142-117 over Nuggets Dec 10
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Murray's 31 Lead Nuggets Past Jazz 137-123; Coach Adelman Ejected
+- **Tier:** 1
+- **Category:** Denver Nuggets / Utah Jazz / Jamal Murray / David Adelman
+- **Key facts:** Nuggets 137 Jazz 123 Dec 12; Jamal Murray 31 points; coach David Adelman ejected
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Grizzlies Rout Bucks 136-103 — Milwaukee in Crisis
+- **Tier:** 2
+- **Category:** Memphis Grizzlies / Milwaukee Bucks / NBA Standings
+- **Key facts:** Grizzlies 136 Bucks 103 Dec 12; 33-point margin; Bucks continuing historically poor season
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Heat 104, Knicks 98 — Miami Road Win at MSG
+- **Tier:** 2
+- **Category:** Miami Heat / New York Knicks / Game Recap / Eastern Conference
+- **Key facts:** Heat 104 Knicks 98 Dec 12 at Madison Square Garden; road win for Miami; home loss for New York
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
 ## 2026-12-11
 
 ### STORY 1: NBA Cup Final TONIGHT — Celtics vs. Spurs, 8 PM ET at Hinkle Fieldhouse
