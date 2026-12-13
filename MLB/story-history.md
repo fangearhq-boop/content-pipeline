@@ -5,6 +5,61 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 13, 2026
+
+### Story 1: Lockout Day 12 — Four Days Until the Next Session
+- **Date:** 2026-12-13
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (lockout Day 12; Dec 17 session preview; holiday break risk)
+- **Angle:** Day 12 of lockout. Dec 10 session produced nothing — MLBPA rejected 154-game season and expanded DS. Next session Dec 17. After that, holiday break. P&C Feb 13, OD March 25. The window is tight. Dec 17 is the last real chance before January.
+- **Content Produced:** Article (article-01, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 17 session outcome
+  - Holiday break — any back-channel progress
+  - January CBA talks resumption
+
+### Story 2: Buster Posey's Hall of Fame Case — The Most Compelling First-Timer in Years
+- **Date:** 2026-12-13
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (2027 HOF ballot; Posey first year of eligibility)
+- **Angle:** 27 names on the 2027 ballot (14 newcomers, 13 holdovers). Posey leads the conversation. Career .302 avg, 158 HR, 3 WS, NL MVP 2012, NL ROY 2010, OPS+ 129 (2nd all-time catchers behind Piazza). Utley at 59.1%, Rodriguez, Hernandez also on ballot. Results Jan 19.
+- **Content Produced:** Article (article-02, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - HOF voting results Jan 19, 2027
+  - Induction Weekend July 23-26, 2027
+
+### Story 3: The Frozen Hot Stove — Arozarena and 46+ FAs Waiting
+- **Date:** 2026-12-13
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (lockout free agent freeze; Arozarena marquee name)
+- **Angle:** Arozarena (26 HR, 113 runs AL-leading, 5.7 WAR, $100M+ projection) frozen by lockout. Lowe (35 HR, 4.9 fWAR) also frozen. 46+ FAs unsigned. Blue Jays/Phillies/Red Sox were frontrunners. The Hot Stove is cold.
+- **Content Produced:** Article (article-03, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - First transactions after lockout ends
+  - Arozarena/Lowe destinations
+
+### Story 4: Pete Crow-Armstrong's Historic 2026 Season in Context
+- **Date:** 2026-12-13
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (Crow-Armstrong NL MVP; 40-40 club; historical context)
+- **Angle:** 45 HR, 41 SB, .943 OPS, 9.8+ WAR, NL MVP at 24. 40-40 club — 7th player in MLB history. Tied for MLB HR lead while stealing 41 bases. Cubs CF, pre-arb eligible. Historical context: Canseco, Bonds, A-Rod, Soriano, Braun, Acuña, Crow-Armstrong.
+- **Content Produced:** Article (article-04, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Crow-Armstrong extension talks
+  - 2027 season expectations
+
+### Story 5: How the Brewers Built Baseball's Most Surprising World Series Winner
+- **Date:** 2026-12-13
+- **Tier:** 2
+- **Classification:** EVERGREEN (Brewers WS champions blueprint; Misiorowski story)
+- **Angle:** Brewers beat Rays 4-1 — franchise first title. Misiorowski unanimous NL Cy Young: 1,000+ pitches at 100+ mph (MLB record), .157 BAA (MLB record). Contreras WS MVP. Built without big free agent spending.
+- **Content Produced:** Article (article-05, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Brewers offseason roster moves (once lockout ends)
+  - Misiorowski 2027 contract situation
+
+---
+
 ## December 12, 2026
 
 ### Story 1: MLB Lockout Day 11 — Sides Still Apart, Next Session December 17
