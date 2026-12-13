@@ -3,6 +3,17 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 13, 2026
+
+| 2026-12-13 | NGAF Final — Landaluce vs. Blanch at PalaCalafiore Reggio Calabria, 17:00 CET (11:00 AM ET); No. 1 seed Martín Landaluce (ESP, 22) beat Sakamoto 4-0, 3-4(4), 4-2, 4-3(4) in semis; Darwin Blanch (USA, 18) upset Kumstat 1-4, 4-1, 4-3(7), 4-2; Blanch = lowest-ranked finalist in event history; Blanch win would make him third American NGAF champion. Sources: atptour.com, tennismajors.com, tenniswatcher.com | T1 | X×2, FB, Article | Elena Voss; FOLLOW-UP (Dec 12 NGAF semifinals) |
+| 2026-12-13 | Kyrgios and Serena Williams in AO 2027 wildcard consideration — Tennis Australia director Andrew Abdo confirmed both "in consideration"; Kyrgios ranked outside top 900 (returned Dec 12, beat Jasika 6-3); Williams 44/45, last GS singles match US Open 2021, right-knee concern; five wildcards per draw yet to be announced; main draw Jan 17. Sources: particle.news, tenniswatcher.com, tennistonic.com, archysport.com, ticotimes.net | T1 | X×2, FB, Article | Marcus Cole; FOLLOW-UP (Dec 12 Kyrgios comeback) |
+| 2026-12-13 | Cirstea commits to full 2027 WTA season — new quotes + career recap angle; career-best 2026 (fourth WTA title Cluj-Napoca, upset Sabalenka Rome, French Open QF); "Tennis makes me happy"; on AO 2027 entry list; plans to defend Transylvania Open. Sources: tennishead.net, essentiallysports.com, lastwordonsports.com, tenniswatcher.com | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-13 | Djokovic ends 2026 ranked No. 12 — first year-end outside top 10 since 2017 (also No. 12 that year); fell from No. 4 to No. 12 over season; FO R3 exit, US Open R1; enters AO 2027 as No. 11 seed chasing 25th Slam at 39. Sources: sports.yahoo.com (year-end review), wikipedia.org/2026_Novak_Djokovic_tennis_season | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 12 Djokovic AO entry) |
+| 2026-12-13 | Sinner ranking arithmetic — 3,050+ points expire before AO 2027 (2025 autumn-circuit results + 800 AO 2026 SF); 2026 season ~7,950 race points (44-3, six titles inc. Wimbledon); Zverev needs only to finish season to displace Sinner at No. 1 on rolling 52-week table. Sources: tennisuptodate.com, sport.quotidiano.net, aceify.me, wikipedia.org/2026_Jannik_Sinner_tennis_season | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 12 AO entry / Sinner absence) |
+
+---
+
+
 ## December 12, 2026
 
 | 2026-12-12 | Kyrgios wins first match back — beat Omar Jasika 6-3 at Tennis Victoria Premier League in Frankston; first competitive match since doping ban for cocaine use; quote "shadow of myself"; three-month ban cut to one after treatment programme; targeting AO wildcard (doubles more likely than singles). Sources: ianslive.in, inshorts.com, deccanherald.com, periskopi.com | T1 | X×2, FB, Article | Elena Voss; NEW STORY |

@@ -1,5 +1,35 @@
 # Tennis Fanrecap — Pipeline Status
 
+## Current Run: 2026-12-13
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | NGAF final Landaluce/Blanch (atptour.com, tennismajors.com, tenniswatcher.com HIGH); Kyrgios/Serena wildcard consideration (particle.news, tenniswatcher.com, tennistonic.com, archysport.com, ticotimes.net HIGH); Cirstea career-best 2026 quotes (tennishead.net, essentiallysports.com HIGH); Djokovic year-end No. 12 (yahoo sports, wikipedia HIGH); Sinner ranking arithmetic (tennisuptodate.com, sport.quotidiano.net, aceify.me HIGH) |
+| Story History Check | COMPLETE | S1 FOLLOW-UP (Dec 12 NGAF semis → final day); S2 FOLLOW-UP (Dec 12 Kyrgios comeback → wildcard consideration); S3 NEW STORY (new quotes + career recap angle); S4 FOLLOW-UP (Dec 12 Djokovic AO entry → year-end ranking profile); S5 FOLLOW-UP (Dec 12 Sinner AO absence → ranking arithmetic analysis) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (2 T1, 3 T2); bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; multiple sources per story; atptour.com official for S1 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, ET posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×2, S3×1, S4×1, S5×1); all ≤280 chars |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; engagement questions; posting windows |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 imagn concepts across 5 stories; player-name-only search terms |
+| Articles (5) | COMPLETE | article-01 NGAF final preview (Elena Voss T1 ~550w); article-02 Kyrgios/Serena wildcard (Marcus Cole T1 ~550w); article-03 Cirstea reversal (Ryan Calloway T2 ~520w); article-04 Djokovic year-end No. 12 (Elena Voss T2 ~510w); article-05 Sinner ranking arithmetic (Marcus Cole T2 ~530w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — verify-facts.py ran; all 5 stories present across all content files; ⚠ image missing warnings (pre-existing format mismatch) |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles; ⚠ posting window format warnings (pre-existing) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, imagn source |
+| Review Dashboard | COMPLETE | review-dashboard.html — 25 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | tfr-postplanner-2026-12-13.xlsx (7 posts); tfr-postplanner-tobi-2026-12-13.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 13 section prepended to Tennis/story-history.md |
+
+- **Stories:** 5 stories (2 Tier 1, 3 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3])
+- **Key stories:** NGAF final Landaluce vs. Blanch today (T1 match-day); Kyrgios and Serena Williams both in AO 2027 wildcard consideration (T1 breaking); Cirstea commits to full 2027 season; Djokovic year-end No. 12 (first outside top 10 since 2017); Sinner loses 3,050+ points before AO
+- **Issues:** WordPress proxy 403 (known); dashboard push blocked (content-dashboards not authorized, known); posting window format mismatch (pre-existing)
+
+---
+
 ## Current Run: 2026-12-12
 
 | Step | Status | Notes |
