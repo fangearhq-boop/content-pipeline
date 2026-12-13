@@ -1,10 +1,31 @@
 # Golf Fanrecap — Pipeline Status
 
-## Last Run: 2026-12-11
+## Last Run: 2026-12-13
 
 **Status:** COMPLETE (with known proxy limitations)
 
 ## Pipeline Run Log
+
+### 2026-12-13 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 31 claims, HIGH: 62; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 9 tweets, 0 FB posts (known parsing issue), 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (19 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered:**
+1. T1 FOLLOW UP: Grant Thornton Invitational final round — Woad/Fitzpatrick lead at 21-under; Romero/Koivun 3 back at Tiburón Naples FL (Ryan Calloway)
+2. T1 FOLLOW UP: Q-School Final Stage final day — 5 PGA Tour cards for 2027 season; ~161 players at TPC Sawgrass (Jake Torres)
+3. T1 NEW: Rahm wins Abu Dhabi Championship — first post-LIV start; beats Hatton by 2, McIlroy third at Yas Links (Marcus Cole)
+4. T2 FOLLOW UP: LIV Golf bankruptcy — Gooch $25M claim; PIF settlement offer raised; $30M pool; Jan 7 hearing (Ryan Calloway)
+5. T2 FOLLOW UP: PNC Championship preview — Koepka/Bob debut; Tiger/Charlie out; Dec 19-20 Ritz-Carlton Orlando (Jake Torres)
+
+---
 
 ### 2026-12-11 ✅ (Automated)
 - Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)

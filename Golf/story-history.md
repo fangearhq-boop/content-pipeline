@@ -2,6 +2,45 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-12-13
+
+### STORY 1: Grant Thornton Invitational Final Round — Woad and Fitzpatrick Lead at 21-Under
+- **Tier:** 1
+- **Category:** Grant Thornton Invitational / LPGA / PGA Tour / Lottie Woad / Alex Fitzpatrick / Tiburón Naples Florida / Kiara Romero / Jackson Koivun
+- **Key facts:** Final round Sunday Tiburón Golf Club Naples FL; Woad/Fitzpatrick 21-under lead by 3; Romero/Koivun 18-under; Henseleit/Bridgeman 17-under; Korda/Brennan 15-under; defending champs Hoge/Duncan record 28-under
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Q-School Final Stage — Five PGA Tour Cards on the Line at TPC Sawgrass
+- **Tier:** 1
+- **Category:** PGA Tour / Q-School Final Stage / TPC Sawgrass / Tour Cards / 2027 Season / Korn Ferry Tour
+- **Key facts:** Final day Dec 13; TPC Sawgrass Valley Course + Sawgrass Country Club Ponte Vedra Beach FL; ~161 players; 5 PGA Tour cards for 2027 season
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: Rahm Wins Abu Dhabi — First Post-LIV Start a Statement Victory
+- **Tier:** 1
+- **Category:** Jon Rahm / DP World Tour / Abu Dhabi Championship / Yas Links / LIV Golf / Rory McIlroy / Tyrrell Hatton
+- **Key facts:** Rahm wins by 2 over Hatton; McIlroy third; first competitive start since leaving LIV Golf; LIV bankruptcy proceedings underway during tournament
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: LIV Golf Bankruptcy — Gooch Files $25M Claim as PIF Settlement Offer Surfaces
+- **Tier:** 2
+- **Category:** LIV Golf / Bankruptcy / Talor Gooch / PIF / Saudi Arabia / New Jersey court
+- **Key facts:** Gooch $25M last-minute claim; PIF raised settlement offer; $30M pool for players/caddies/suppliers; Jan 7 disclosure statement hearing
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: PNC Championship Preview — Koepka/Bob Debut, Tiger Sits Out Again
+- **Tier:** 2
+- **Category:** PNC Championship / Brooks Koepka / Bob Koepka / Tiger Woods / Charlie Woods / Ritz-Carlton Golf Club Orlando
+- **Key facts:** Dec 19-20 Ritz-Carlton Golf Club Orlando; Koepka father-son debut; Tiger/Charlie not playing; 36-hole modified alternate shot
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+---
+
 ## 2026-12-11
 
 ### STORY 1: Grant Thornton Invitational Round 1 — Day 1 at Tiburón
