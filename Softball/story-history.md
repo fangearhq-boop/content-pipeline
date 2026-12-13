@@ -3,6 +3,61 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2026-12-13
+
+### Story 1: Final 48 Hours — The Portal Window Closes Saturday
+- **Date:** 2026-12-13
+- **Tier:** 1
+- **Classification:** FOLLOW UP (portal closes Dec 15; 48-hour final window; dead period ended Dec 12)
+- **Angle:** 48 hours left. Dead period ended yesterday. Coaches are flying. Players are hosting visits. 147 portal players; ~4–5 still uncommitted. The decisions being made right now define rosters for 2027.
+- **Content Produced:** Article (article-01, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Saylor Davis commitment (imminent — coaches now visiting in person)
+  - Portal close scoreboard Dec 15
+  - Any surprise late additions to Power programs
+
+### Story 2: Saylor Davis — Day 13, Coaches Coming to Her
+- **Date:** 2026-12-13
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–12 covered; still uncommitted; dead period now over)
+- **Angle:** Day 13. Dead period ended. Coaches now visiting in person. Arizona frontrunner. Ole Miss, Auburn, TAMU still competing. 48-hour window to decide.
+- **Content Produced:** Article (article-02, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected within 48 hrs)
+  - Arizona response if Davis commits elsewhere
+
+### Story 3: Arizona's In-Person Moment — Caitlin Lowe Makes Her Case
+- **Date:** 2026-12-13
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Arizona portal activity; Harrison + Yoder in; Shockey returning; Davis target)
+- **Angle:** Three boxes checked. Davis is the fourth. Lowe can now visit in person for the first time. The close is on.
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Davis commitment to Arizona — program transformation story
+  - Arizona 2027 preseason ranking impact
+
+### Story 4: Oklahoma's 48-Hour Pitcher Question
+- **Date:** 2026-12-13
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU pitcher search; No. 1 class; needs proven arm)
+- **Angle:** No. 1 D1Softball class. Wells, Kavan, Hutchens. Roster is built except for one piece — a veteran pitching arm. 48 hours to find it.
+- **Content Produced:** Article (article-04, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - OU pitcher commitment Dec 13–15
+  - OU preseason ranking with or without the add
+
+### Story 5: 2-Day Portal Scoreboard
+- **Date:** 2026-12-13
+- **Tier:** 2
+- **Classification:** FOLLOW UP (portal scoreboard tracking; prior grades Dec 10–12)
+- **Angle:** Tennessee A, Florida A, Texas B+, LSU B+ (needs pitcher), Arizona B (needs Davis), Oklahoma B (needs arm). 2 days left. Final grades Saturday.
+- **Content Produced:** Article (article-05, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Grade updates if commits happen Dec 13–15
+  - Final scoreboard Dec 15 close
+
+---
+
 ## Pipeline Run: 2026-12-12
 
 ### Story 1: The 72-Hour Sprint Is Live — Dead Period Ends Today
