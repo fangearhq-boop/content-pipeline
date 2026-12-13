@@ -1,5 +1,35 @@
 # COS Parenting — Pipeline Status
 
+## Current Run: 2026-12-13
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | LED finger light toy recalls (cpsc.gov official pages, Fox Business, Medical Daily HIGH); Electric Safari CMZoo (cmzoo.org official, deeparrival.com HIGH); OCC Christkindlmarket Dec 16–23 (official OCC, fox21news.com, springsmag.com HIGH); D49 Student Success Center (d49.org official HIGH); flu vaccine 80% pediatric death risk (Pediatrics doi 10.1542/peds.2026-076453, CHEST Physician, Medscape, CDC HIGH) |
+| Story History Check | COMPLETE | S1 NEW STORY (button-cell battery LED toys distinct from SHEIN magnets Dec 12 and T-Shirt Guys water beads Dec 12); S2 NEW STORY (Electric Safari not prev. covered); S3 NEW STORY (OCC Christkindlmarket not prev. covered as dedicated piece); S4 NEW STORY (D49 preschool expansion not prev. covered); S5 NEW STORY (flu vaccine study distinct from all prior health coverage) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (2 T1, 3 T2); bylines: Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; cpsc.gov official for S1; multiple sources for S2; full source URLs included; doi and official journal for S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×1, S3×1, S4×1, S5×2); all ≤280 chars; fixed 4 char-count violations; 4 required hashtags each |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; 0 exclamation marks in body; contractions; engagement questions; no hashtags |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 7 Gemini base_only prompts across 5 stories; clean bottom third; no celebrity likenesses; gemini-2.5-flash-image |
+| Articles (5) | COMPLETE | article-01 LED recall (Jamie Rivera T1 ~550w); article-02 Electric Safari (Sarah Morales T2 ~520w); article-03 Christkindlmarket (Jamie Rivera T2 ~530w); article-04 D49 preschool (Sarah Morales T2 ~530w); article-05 flu vaccine study (Jamie Rivera T1 ~570w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 86 claims; majority HIGH; Gemini drone show duration and ticket prices noted MEDIUM (verify at cmzoo.org); D49 service area MEDIUM |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles, 7 images; 3 official URL sources detected; posting window warnings (pre-existing format mismatch) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 7 entries, all not_started, gemini base_only, model gemini-2.5-flash-image |
+| Review Dashboard | COMPLETE | review-dashboard.html — 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-12-13.xlsx (7 posts); cosp-postplanner-tobi-2026-12-13.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 13 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (2 Tier 1, 3 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4])
+- **Key stories:** Multiple LED finger light toy brands recalled (button-cell battery hazard, nearly 180,000 units on Amazon, T1); Electric Safari at CMZoo runs through Jan 1 (advance tickets required, T2); OCC Christkindlmarket returns Dec 16–23 with free shuttle (T2); D49 opens two new preschool classrooms at Student Success Center (T2); flu vaccine cuts kids' death risk 80% — Pediatrics study (T1)
+- **Issues:** WordPress proxy 403 (known); dashboard push blocked (content-dashboards not authorized, known); posting window format mismatch (pre-existing); FB posts not parsed by postplanner export (pre-existing)
+
+---
+
 ## Current Run: 2026-12-12
 
 | Step | Status | Notes |

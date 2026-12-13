@@ -2,6 +2,16 @@
 
 ---
 
+## December 13, 2026
+
+| 2026-12-13 | Multiple LED Finger Light Toy Brands Recalled Over Battery Ingestion Hazard — CPSC recall; button-cell battery ingestion hazard; nearly 180,000 units; brands: Oitnlaughter, POPOOO, Bamamon, California Cade Electronic; sold on Amazon; remedy: stop use, return for refund via Amazon; sources cpsc.gov official | T1 | X×2, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-13 | Cheyenne Mountain Zoo Electric Safari 2026 — 35th season; Dec 4–23 & Dec 25–Jan 1 2027; closed Dec 24; 5–8:30 PM nightly; Centennial Drone Show 7:30 PM; advance tickets required, no walk-ups; $19.75–$24.75; sources cmzoo.org official | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-13 | Old Colorado City Christkindlmarket Dec 16–23 with Free Shuttle — Bancroft Park, 2408 W Colorado Ave; noon–8 PM daily; free admission; doubled in size this year; free shuttle from C.A.B. Garage 130 S Nevada Ave on Dec 19 & 20; sources fox21news.com, springsmag.com, shopoldcoloradocity.com | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-13 | D49 Opens Two New Preschool Classrooms at Student Success Center — former Falcon Elementary now Student Success Center; two new ECE classrooms opened; also hub for specialized learning and Base49; D49 now largest district in El Paso County; Education Benefits for Families applications open at d49.org; sources d49.org official | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-13 | Flu Vaccine Cuts Kids' Death Risk by 80%, Major Study Finds — Pediatrics study doi 10.1542/peds.2026-076453; analyzed 1,086 pediatric flu deaths over 9 seasons; 82% unvaccinated; vaccine effectiveness 80% overall (77% high-risk, 87% healthy kids); flu season active December 2026; sources publications.aap.org, cdc.gov, chestphysician.org, medscape.com | T1 | X×2, FB, Article | Jamie Rivera; NEW STORY |
+
+---
+
 ## December 12, 2026
 
 | 2026-12-12 | SHEIN Magnetic Sensory Fidget Ball Recall — CPSC recall for magnetic fidget ball sets; magnet ingestion hazard (can attract through intestinal walls, fatal risk); 8 silicone purple balls, black zippered case; sold on SHEIN.com; remedy: stop use, contact SHEIN for refund, confirm disposal; CPSC hotline 1-800-638-2772; distinct from Pishuw DreamCradle. Sources: cpsc.gov recall and warning URLs | T1 | X×2, FB, Article | Jamie Rivera; NEW STORY |
