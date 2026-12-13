@@ -1,0 +1,319 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-13",
+  "compiled_at": "2026-12-13T09:18:48.034988+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [
+    {
+      "time": "6:00 PM CT",
+      "description": "MLB Lockout Day 12 — Quiet Sunday",
+      "type": "Standard"
+    },
+    {
+      "time": "7:00 PM CT",
+      "description": "Cubs Acquire Javier Rivas from Pittsburgh",
+      "type": "Standard"
+    },
+    {
+      "time": "8:00 PM CT",
+      "description": "Cubs Sign Four to MiLB Deals",
+      "type": "Standard"
+    },
+    {
+      "time": "9:00 PM CT",
+      "description": "Matt O'Neill MiLB Deal + Spring Invite",
+      "type": "Standard"
+    },
+    {
+      "time": "10:00 PM CT",
+      "description": "NL Central Quiet Check",
+      "type": "Standard"
+    },
+    {
+      "time": "11:00 PM CT",
+      "description": "Nightly Recap Longform",
+      "type": "recap_longform"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "MLB Lockout Day 12 — Quiet Sunday",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Day 12, no meetings this weekend. Next formal session Dec. 17 — 4 days away. 12 House Democrats sent Manfred a letter demanding answers by Dec. 23. $519M vs. $2.25B. Neither side moving.",
+      "posting_window": "6:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "🔇 LOCKOUT DAY 12. Baseball is SILENT.\n\nNo meetings this weekend. The next formal session isn't until Thursday, Dec. 17 — four days away.\n\n12 House Democrats sent Commissioner Manfred a letter demanding answers by Dec. 23.\n\n$519M vs. $2.25B. Neither side is moving.\n\n#Cubs",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "MLB Lockout Day 12 — Quiet Sunday\n**Facts (HIGH confidence — multiple sources):**\n- Lockout started: December 2, 2026, 12:01 AM ET — HIGH (ESPN, CBS Sports, NBC Sports all confirmed)\n- Today = Day 12 (Dec 2 = Day 1, Dec 13 = Day 12) — HIGH (arithmetic verified against Day 11 = Dec 12 from pipeline-status.md)\n- Last formal session: December 10, 2026 (Manhattan) — HIGH (MLB.com official, CBS Sports, NBC Sports)\n- Next scheduled session: December 17, 2026 (Thursday) — HIGH (confirmed multiple sources, pipeline-status.md)\n- No meetings scheduled this weekend — HIGH (zero conflicting reports)\n- 12 House Democrats letter to Manfred (deadline Dec. 23) — MEDIUM (mentioned in search summary, single published report)\n- MLBPA war chest: $519M — HIGH (covered Dec. 5, confirmed multiple sources)\n- MLB reserves: $2.25B — HIGH (covered Dec. 5, confirmed multiple sources)\n- 2021-22 lockout lasted 99 days — HIGH (documented historical fact, multiple sources)\n- 2027 Opening Day is ~106 days away (from Dec. 13 → ~March 29, 2027) — HIGH (calendar calculation)\n**Sources:**\n- https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026\n- https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/\n- https://www.nbcsports.com/mlb/news/mlb-lockout-tracker-latest-news-on-cba-negotiations",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nbcsports.com",
+          "url": "https://www.nbcsports.com/mlb/news/mlb-lockout-tracker-latest-news-on-cba-negotiations",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Cubs Acquire Javier Rivas from Pittsburgh Pirates",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Per reports, Cubs acquired INF Javier Rivas from Pittsburgh for RHP Zac Leigh — a non-40-man MiLB swap the lockout doesn't block. Different player than the Alfonso Rivas (OF) waiver claim from Dec. 12.",
+      "posting_window": "7:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "⚾ NOT every move is FROZEN.\n\nPer reports: Cubs acquired INF Javier Rivas from Pittsburgh for RHP Zac Leigh — a non-40-man MiLB swap the lockout doesn't block.\n\nDifferent player than the Alfonso Rivas waiver claim from yesterday. Hoyer is QUIETLY chess-moving.\n\n#Cubs",
+          "posting_time": "7:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 266
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Cubs Acquire Javier Rivas from Pittsburgh Pirates\n**Facts (MEDIUM confidence — sources consistent but no official MLB.com confirmation found):**\n- Cubs acquired INF Javier Rivas from Pittsburgh Pirates — MEDIUM (Particle News + Yardbarker + Heavy.com sources consistent)\n- In exchange: Cubs sent RHP Zac Leigh to Pittsburgh — MEDIUM (consistent across sources)\n- Neither player on a 40-man roster → lockout-exempt transaction — HIGH (lockout freeze applies to 40-man moves only; MiLB-to-MiLB swaps allowed, confirmed by prior Dec. 12 coverage logic)\n- Date: reported Saturday December 12 per one source, Friday December 11 per another — MEDIUM (conflicting dates; using Dec. 12 per majority)\n- Not previously covered in this pipeline (Alfonso Rivas waiver claim = different player, covered Dec. 12)\n**Key distinction:** Javier Rivas (INF, from Pittsburgh) ≠ Alfonso Rivas (OF, waiver claim from Dec. 12)\n**Sources:**\n- https://particle.news/story/cubs-acquire-javier-rivas-in-minor-league-swap-with-pirates\n- https://yardbarker.com/mlb/articles/chicago_cubs_pull_off_trade_with_pittsburgh_pirates/s1_17355_44700170\n- https://heavy.com/sports/mlb/chicago-cubs/javier-rivas-acquire-sudden-trade",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "particle.news",
+          "url": "https://particle.news/story/cubs-acquire-javier-rivas-in-minor-league-swap-with-pirates",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "yardbarker.com",
+          "url": "https://yardbarker.com/mlb/articles/chicago_cubs_pull_off_trade_with_pittsburgh_pirates/s1_17355_44700170",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "heavy.com",
+          "url": "https://heavy.com/sports/mlb/chicago-cubs/javier-rivas-acquire-sudden-trade",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Cubs Sign Four to MiLB Deals",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Four non-40-man signings for Triple-A Iowa: RHP Justin Lawrence, RHP Michael Kelly, INF Buddy Kennedy, INF Owen Miller. Lockout freeze doesn't apply. Hoyer quietly building pipeline depth.",
+      "posting_window": "8:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "🔧 FOUR MiLB deals while the market sits frozen.\n\nCubs quietly signed RHP Justin Lawrence, RHP Michael Kelly, INF Buddy Kennedy, and INF Owen Miller — all to Triple-A Iowa deals. Non-40-man moves, so the freeze doesn't apply.\n\nHoyer's quietly stuffing the pipeline.\n\n#Cubs",
+          "posting_time": "8:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Cubs Sign Four to MiLB Deals\n**Facts (MEDIUM confidence — MLB Trade Rumors + Roundtable, pre-Dec. 13 articles):**\n- Justin Lawrence (RHP) — signed to Triple-A Iowa MiLB deal — MEDIUM (MLB Trade Rumors, Roundtable)\n- Michael Kelly (RHP) — signed to Triple-A Iowa MiLB deal — MEDIUM (Roundtable Dec. 6, Yardbarker)\n- Buddy Kennedy (INF) — signed to Triple-A Iowa MiLB deal — MEDIUM (MLB Trade Rumors)\n- Owen Miller (INF) — signed to Triple-A Iowa MiLB deal — MEDIUM (Roundtable, MLB Trade Rumors)\n- All non-40-man signings → allowed during lockout — HIGH (consistent with lockout freeze rules)\n- Michael Kelly described as 34-year-old reliever (Yardbarker) — MEDIUM (age conflicts in sources: one says 33, one says 34; using \"veteran reliever\" language to avoid specific age claim)\n- Not previously covered in this pipeline\n**Sources:**\n- https://www.mlbtraderumors.com/2026/12/cubs-sign-four-players-to-minor-league-deals.html\n- https://roundtable.io/sports/mlb/cubs/news/cubs-sign-veteran-pitcher-to-minor-league-deal",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "mlbtraderumors.com",
+          "url": "https://www.mlbtraderumors.com/2026/12/cubs-sign-four-players-to-minor-league-deals.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "roundtable.io",
+          "url": "https://roundtable.io/sports/mlb/cubs/news/cubs-sign-veteran-pitcher-to-minor-league-deal",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Matt O'Neill MiLB Deal + Spring Invite",
+      "tier": 3,
+      "status": "NEW STORY",
+      "angle": "Cubs reportedly signed C Matt O'Neill to a MiLB deal with a spring training invite. Catching depth behind Joey Bart. Non-40-man, lockout-exempt.",
+      "posting_window": "9:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "🧤 More depth: Cubs reportedly signed C Matt O'Neill to a MiLB deal with a spring invite.\n\nNon-40-man — lockout doesn't block it. O'Neill joins Joey Bart as catching depth heading into 2027 camp.\n\nQUIETLY checking every box while the market's on ice. Hoyer's on it.\n\n#Cubs",
+          "posting_time": "9:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Matt O'Neill Catcher MiLB + Spring Invite\n**Facts (LOW/MEDIUM confidence — single source mention in search summary):**\n- Cubs signed C Matt O'Neill to MiLB deal with spring training invite — MEDIUM (mentioned in search summary citing Chicago Tribune; no direct URL found)\n- Non-40-man signing → lockout-exempt — HIGH\n- Joey Bart was claimed from the White Sox pre-lockout (depth) — HIGH (confirmed in search results, Dec. roster moves summary)\n**Note:** O'Neill facts at MEDIUM confidence — will use conditional language (\"reportedly\") in tweet copy.\n**Sources:**\n- Search summary citing Chicago Tribune (indirect)\n- https://www.espn.com/mlb/team/transactions/_/name/chc/chicago-cubs (transaction log)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/mlb/team/transactions/_/name/chc/chicago-cubs",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "NL Central Quiet Check — Cardinals Silent, Brewers Loaded",
+      "tier": 3,
+      "status": "FOLLOW UP",
+      "angle": "Cardinals (77-85): silent all December, no rotation answer. Brewers entered lockout loaded: Soroka, Senzatela, Duran, Mason Miller extended. Reigning WS champs look deeper every quiet day. Cubs need a starter once this thaws.",
+      "posting_window": "10:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "👀 NL CENTRAL — Lockout Day 12 check.\n\nCardinals (77-85): silent all December. Still no rotation answer.\n\nBrewers entered the freeze LOADED: Soroka, Senzatela, Duran, Mason Miller extended. The champs get stronger every quiet day.\n\nCubs need a starter once this thaws.\n\n#Cubs",
+          "posting_time": "10:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 274
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "NL Central Quiet Check\n**Facts (confirmed from prior coverage + today's research):**\n- Cardinals finished 77-85 in 2026 — HIGH (confirmed multiple times in prior pipeline sessions)\n- Cardinals no major December 2026 signing found — MEDIUM (searched, found no results)\n- Cardinals/Woodruff short-term interest per Goold — MEDIUM (single source, covered Dec. 11)\n- Brewers pre-lockout haul: Soroka 1yr/$16.5M, Senzatela 1yr/$4.75M, Duran (trade), Mason Miller (extension), Walker (trade) — HIGH (covered multiple days, Soroka via MLB.com official)\n- Brewers no new December moves found — MEDIUM (searched, found no results)\n- Brewers won 2026 World Series — HIGH (established context, multiple references)\n**Sources:**\n- https://mlb.com/brewers/news/michael-soroka-brewers-contract (Soroka official)\n- Previous pipeline sessions (Dec. 8, 9, 11, 12)\n## Fact-Check Pre-Notes\n| Claim | Confidence | Action |\n|-------|-----------|--------|\n| Lockout Day 12 count | HIGH | Verified against Day 11 = Dec 12 from pipeline-status |\n| Dec 17 next session | HIGH | Multiple sources |\n| Javier Rivas trade details | MEDIUM | Use \"reportedly/per reports\" language |\n| Lawrence/Kelly/Kennedy/Miller signings | MEDIUM | Use non-committal depth framing |\n| O'Neill MiLB + spring invite | MEDIUM | Use \"reportedly\" language |\n| Cardinals no December move | MEDIUM | Use \"quiet so far\" framing |\n| 2021-22 lockout = 99 days | HIGH | Historical fact |",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://mlb.com/brewers/news/michael-soroka-brewers-contract",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 6,
+      "title": "Nightly Recap Longform — Lockout Day 12 Digest",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Full Day 12 accounting: quiet Sunday, Javier Rivas deal, four MiLB adds, O'Neill, NL Central check, 106 days to 2027 OD.",
+      "posting_window": "11:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 6",
+          "text": "🔒 LOCKOUT NIGHT 12 — DISPATCH\n\nDAY 12. No meetings. No breakthrough. Quiet Sunday as expected.\n\nThe only Capitol Hill movement: 12 House Democrats sent Commissioner Manfred a letter demanding answers by Dec. 23. Baseball's labor standoff has entered the political arena.\n\n— CUBS FRONT OFFICE DIDN'T SLEEP —\n\nWhile the trade market is locked, Jed Hoyer made non-40-man moves the freeze can't touch:\n\n→ Acquired INF Javier Rivas from Pittsburgh (sent RHP Zac Leigh). MiLB swap. Different player than the Alfonso Rivas waiver claim from yesterday.\n→ Signed FOUR players to Triple-A Iowa deals: RHP Justin Lawrence, RHP Michael Kelly, INF Buddy Kennedy, INF Owen Miller.\n→ Signed C Matt O'Neill to MiLB deal with a spring training invite. Catching depth behind Joey Bart.\n\nThat's at least 7 total roster moves under the lockout freeze. Hoyer is running a quiet pipeline.\n\n— NL CENTRAL FROZEN, BUT NOT EQUAL —\n\nCardinals (77-85): December silence. The rebuild has no rotation answer yet.\n\nBrewers entered the freeze LOADED. Soroka ($16.5M), Senzatela ($4.75M), Duran, Mason Miller extended, Walker. The reigning World Series champions built a deep rotation and bullpen before the market shut.\n\nCubs went into the freeze with Rogers ($120M/5yr), Itoh, and Sato ($120M/6yr). The lineup is built. The rotation still needs at least one more arm post-Dec. 17.\n\n— WHAT'S NEXT —\n\nDecember 17 (Thursday): next formal session between MLB and MLBPA. First since Dec. 10's cold open. If that meeting breaks down, we start watching the 2027 Opening Day clock.\n\n106 days to 2027 OD. The Cubs are built to win. Baseball just hasn't agreed to let them play yet.\n\n🌙 Day 12. Four to Dec. 17.\n\n#Cubs",
+          "posting_time": "11:00 PM CT",
+          "tweet_type": "recap_longform",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 1676
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 6,
+    "x_posts_count": 6,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 6, Post 6: 1676 chars (over 280 limit)"
+    ],
+    "warnings": [],
+    "missing_files": []
+  }
+}

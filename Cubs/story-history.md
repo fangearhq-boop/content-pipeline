@@ -5,6 +5,56 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-13 (OFF DAY — Sunday. Offseason. MLB LOCKOUT DAY 12 — Quiet Sunday; no session. Next formal session Dec. 17. 12 House Democrats sent Manfred a letter. Cubs moves: Javier Rivas (INF) from Pittsburgh for Zac Leigh (MiLB swap); four MiLB deals (Lawrence/Kelly/Kennedy/Miller); Matt O'Neill catcher MiLB + spring invite. NL Central check: Cardinals silent, Brewers loaded. Insights: 11 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override Day 13) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER + has_emoji_first_line WINNER + has_stat WINNER (NEW).)
+
+### STORY 1: MLB Lockout Day 12 — Quiet Sunday
+- **Angle:** FOLLOW UP — Day 12, no meetings this weekend. Next session Dec. 17 — 4 days away. 12 House Democrats sent Manfred a letter demanding answers by Dec. 23. $519M vs. $2.25B in reserves. Neither side moving.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 271 chars)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session → next formal meeting coverage
+  - Any deal progress (or breakdown) → breaking news
+  - Lockout Day 13+ → continue countdown series
+
+### STORY 2: Cubs Acquire Javier Rivas from Pittsburgh Pirates
+- **Angle:** NEW STORY — Cubs sent RHP Zac Leigh to Pittsburgh for INF Javier Rivas in a non-40-man MiLB swap the lockout doesn't block. Different player than the Alfonso Rivas (OF) waiver claim from Dec. 12. Confidence: MEDIUM (per reports).
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 266 chars)
+- **Follow-Up Opportunities:**
+  - Rivas spring training performance → camp coverage
+  - Zac Leigh's Pittsburgh path → track prospect
+
+### STORY 3: Four MiLB Signings (Lawrence/Kelly/Kennedy/Miller)
+- **Angle:** NEW STORY — Cubs quietly signed FOUR non-40-man players to Triple-A Iowa deals: RHP Justin Lawrence, RHP Michael Kelly, INF Buddy Kennedy, INF Owen Miller. All lockout-exempt (non-40-man). Hoyer stuffing the pipeline while the market is frozen. Confidence: MEDIUM.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 271 chars)
+- **Follow-Up Opportunities:**
+  - Spring training → who makes the opening roster from this group
+
+### STORY 4: Matt O'Neill Catcher MiLB + Spring Invite
+- **Angle:** NEW STORY — Cubs reportedly signed C Matt O'Neill to a MiLB deal with a spring training invite. Catching depth behind Joey Bart. Non-40-man, lockout-exempt. Confidence: MEDIUM (single source).
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, 271 chars)
+- **Follow-Up Opportunities:**
+  - Spring camp battle → update on O'Neill vs Bart
+
+### STORY 5: NL Central Quiet Check
+- **Angle:** FOLLOW UP — Cardinals (77-85): silent all December, no rotation answer. Brewers entered lockout LOADED (Soroka $16.5M, Senzatela $4.75M, Duran, Mason Miller extended, Walker). Cubs need a rotation arm post-Dec. 17.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, 274 chars)
+- **Follow-Up Opportunities:**
+  - Cardinals move → breaking rival news
+  - Lockout ends → Brewers/Cubs move → division race analysis
+
+### STORY 6: Nightly Recap Longform — Lockout Day 12 Digest
+- **Angle:** RECAP LONGFORM — Day 12 digest: quiet Sunday, Javier Rivas deal, four MiLB adds, O'Neill, NL Central freeze snapshot, 106 days to 2027 OD.
+- **Tier:** recap
+- **Content Produced:** X Premium Long Post (1 post — 11:00 PM CT, 1676 chars, type=recap_longform)
+- **Follow-Up Opportunities:**
+  - Each day's events → continue nightly recap series
+
+---
+
 ## 2026-12-12 (OFF DAY — Saturday. Offseason. MLB LOCKOUT DAY 11 — Quiet Saturday; no session. Next formal session Dec. 17. Cubs minor moves: Rivas (waiver claim, MiLB depth) + Moncada (MiLB, rehab). Alcantara on trade radar (single source/reportedly). Sato swing-and-miss rebuttal (Fangraphs data HIGH confidence). NL Central scoreboard check. Insights: 10 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override Day 12) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER + has_emoji_first_line WINNER.)
 
 ### STORY 1: MLB Lockout Day 11 — Quiet Saturday, Next Session Dec. 17

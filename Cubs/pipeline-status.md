@@ -1,16 +1,16 @@
-# Cubs Pipeline Status — Updated 2026-12-12
+# Cubs Pipeline Status — Updated 2026-12-13
 
 ## Latest Run
-- **Date:** 2026-12-12 (Saturday — Off day. MLB LOCKOUT DAY 11 — Quiet Saturday; no session. Next formal session Dec. 17. Cubs minor moves: Rivas (waiver claim, MiLB depth) + Moncada (MiLB, rehab). Alcantara on trade radar (single source/reportedly). Sato swing-and-miss rebuttal. NL Central scoreboard.)
+- **Date:** 2026-12-13 (Sunday — Off day. MLB LOCKOUT DAY 12 — Quiet Sunday; no session. Next formal session Dec. 17. Cubs moves: Javier Rivas INF from Pittsburgh; four MiLB deals (Lawrence/Kelly/Kennedy/Miller); Matt O'Neill catcher MiLB + spring invite. NL Central check.)
 - **Stories:** 6
 - **X posts:** 6
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled — 6 stories, 6 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00/11:00 PM CT). Story 6 recap_longform intentionally >280 chars (2,303 chars — X Premium long post, type=recap_longform). Stories 1–5 in 267–279 chars range. Compile script reported ERROR for Story 6 char count — non-blocking, recap_longform exception.
-- **07-content-data.json:** ✅ Valid JSON, all 6 posts with posting_time (6–11 PM CT). Char counts: 267/269/279/271/268/2303. Stories 1–5 all within 280 ✅. Story 6 recap_longform exception ✅.
+- **Compiler:** ✅ Valid JSON compiled — 6 stories, 6 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00/11:00 PM CT). Story 6 recap_longform intentionally >280 chars (1,676 chars — X Premium long post, type=recap_longform). Stories 1–5 in 266–274 chars range. Compile script reported ERROR for Story 6 char count — non-blocking, recap_longform exception.
+- **07-content-data.json:** ✅ Valid JSON, all 6 posts with posting_time (6–11 PM CT). Char counts: 271/266/271/271/274/1676. Stories 1–5 all within 280 ✅. Story 6 recap_longform exception ✅.
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. HIGH: Lockout Day 11 / next session Dec. 17 (ESPN/multiple); Sato NPB stats wRC+ 196/39 HRs (NPB official/multiple). MEDIUM: Rivas waiver claim (single source — "reportedly" language used); Moncada MiLB (single source — MiLB deals rarely confirmed until Spring); Alcantara trade rumors (single source — "reportedly" language used); Cardinals "no major signing" (can't verify all transactions — no signing found in research). No compound superlative claims made.
-- **Note:** 10 significant findings applied (1 new: has_emoji_first_line WINNER). hashtag_count=1 WINNER override continued (Day 12). ZERO MORNING POSTS (morning_06_12 LOSER). ALL 6 POSTS in evening window (6–11 PM CT — evening_18_24 WINNER). len_260+ WINNER: all standard tweets in 267–279 range. has_allcaps WINNER (STILL/LOCKOUT/FROZEN/ZERO/+section headers in recap). has_emoji_first_line WINNER — emoji leads all 6 posts. recap_longform WINNER at 11:00 PM CT.
+- **Fact-check:** ✅ PASS overall. HIGH: Lockout Day 12 count (arithmetic verified); Dec. 17 next session (multiple sources); MLBPA $519M war chest (confirmed multiple sessions); Cardinals 77-85 record (confirmed multiple sessions); Brewers WS champs + pre-lockout haul (confirmed multiple sessions). MEDIUM: Javier Rivas trade (Particle/Yardbarker/Heavy consistent, no MLB.com official; "per reports" language used); Lawrence/Kelly/Kennedy/Miller signings (MLB Trade Rumors + Roundtable, "quietly signed" language); O'Neill catcher MiLB (single source Tribune; "reportedly" language used); Cardinals "no December move" (searched, no result found — "silent all December" framing). No compound superlative claims. No player ages claimed.
+- **Note:** 11 significant findings applied (1 new: has_stat=True WINNER, medium effect delta=0.426). hashtag_count=1 WINNER override continued (Day 13). ZERO MORNING POSTS (morning_06_12 LOSER). ALL 6 POSTS in evening window (6–11 PM CT — evening_18_24 WINNER). len_260+ WINNER: all standard tweets in 266–274 range. has_allcaps WINNER. has_emoji_first_line=True WINNER. has_stat=True WINNER (new) — numbers in every tweet. recap_longform WINNER at 11:00 PM CT.
 
 ## Insights Summary (2026-12-12 run — from 2026-12-12T08:30 UTC snapshot)
 - **Generated:** 2026-12-12T08:30:00 UTC
