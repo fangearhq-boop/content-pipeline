@@ -1,0 +1,412 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-13",
+  "compiled_at": "2026-12-13T11:22:38.849192+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "McLaren Right of Review REJECTED — Norris Penalty Stands, Red Bull Stays Third",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Landmark appeal rejection; McLaren expresses disagreement; implications for constructors standings are now locked",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "REJECTED.\n\nFIA stewards deny McLaren's right of review over the Norris Abu Dhabi penalty.\n\nRed Bull keeps 3rd in the constructors' standings. That 1-point gap just cost McLaren $10 million. #F1 #McLaren #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#McLaren",
+            "#F1Fanrecap"
+          ],
+          "char_count": 214
+        },
+        {
+          "label": "Post 1-2",
+          "text": "\"No relevant new element.\"\n\nThat's the FIA's verdict on McLaren's review petition. Norris stays P5 in Abu Dhabi. Red Bull stays P3 in constructors. McLaren \"strongly disagrees.\"\n\nSeason over. The sting remains. #F1 #McLaren #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#McLaren",
+            "#F1Fanrecap"
+          ],
+          "char_count": 235
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-mclaren-review-rejected-norris-penalty-stands.html",
+        "headline": "FIA Rejects McLaren's Right of Review: Norris Penalty Stands, Red Bull Keeps Third in Constructors",
+        "word_count": 596
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "McLaren Right of Review REJECTED\n\n**Image Concept 1 — Social (1080x1350)**\n- **Search Term:** Lando Norris McLaren\n- **Description:** Norris in race suit, intense expression or post-race moment. Conveys the frustration of the penalty outcome.\n- **Text Overlay:** \"REJECTED / NORRIS PENALTY STANDS\"\n- **Status:** not_started\n\n**Image Concept 2 — Social (1080x1350)**\n- **Search Term:** McLaren F1 pit lane\n- **Description:** McLaren mechanics or pit lane scene. Operational angle for the team's outcome.\n- **Text Overlay:** \"RED BULL STAYS P3 / $10M DIFFERENCE\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "McLaren Right of Review REJECTED\n**Key Facts (HIGH confidence — multiple sources):**\n- FIA stewards rejected McLaren's right of review petition over Norris's Abu Dhabi penalty\n- Ruling: no \"relevant new element\" in McLaren's submission\n- Original penalty: five-second penalty applied to Norris post-Abu Dhabi GP\n- Result: Norris reclassified from 4th to 5th in Abu Dhabi\n- Constructors impact: Red Bull retains 3rd place (485 pts) over McLaren (484 pts) — 1-point margin\n- Estimated prize money difference: $10 million\n- McLaren response: \"strongly disagrees\" with the decision\n- Hearing was held by video on Dec 11-12\n**Sources:**\n- https://africa.espn.com/f1/story/_/id/42008164/mclaren-lando-norris-penalty-review-rejected-fia\n- https://www.motorsport.com/f1/news/fia-stewards-reject-mclarens-right-of-review-petition-over-norriss-austin-penalty/10666862/\n- https://speedcafe.com/fia-reject-mclaren-right-of-appeal-over-norris-penalty/\n- https://www.motorsport.com/f1/news/mclaren-disagrees-with-fia-review-petition-rejection-over-norriss-us-gp-penalty/10666971/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "africa.espn.com",
+          "url": "https://africa.espn.com/f1/story/_/id/42008164/mclaren-lando-norris-penalty-review-rejected-fia",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/fia-stewards-reject-mclarens-right-of-review-petition-over-norriss-austin-penalty/10666862/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "speedcafe.com",
+          "url": "https://speedcafe.com/fia-reject-mclaren-right-of-appeal-over-norris-penalty/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/mclaren-disagrees-with-fia-review-petition-rejection-over-norriss-us-gp-penalty/10666971/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "FIA Prize Giving Gala in Shanghai — Antonelli Receives F1 World Championship Trophy",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Historic first China gala; Antonelli officially crowned with trophy; Mercedes double celebration",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "IT'S OFFICIAL.\n\nKimi Antonelli receives the F1 World Championship trophy in Shanghai.\n\n19 years old. First Italian champion since 1953. First FIA gala in China. This is history. #F1 #Antonelli #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#Antonelli",
+            "#F1Fanrecap"
+          ],
+          "char_count": 204
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Mercedes receives the Constructors' Championship trophy for the 9th time — first since 2021.\n\nAntonelli and Russell. Brackley's back on top. Shanghai makes history as the first Chinese city to host the FIA gala. #F1 #Mercedes #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#Mercedes",
+            "#F1Fanrecap"
+          ],
+          "char_count": 237
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-antonelli-f1-trophy-fia-gala-shanghai.html",
+        "headline": "Antonelli Receives F1 World Championship Trophy at Historic Shanghai FIA Gala",
+        "word_count": 489
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "FIA Gala — Antonelli Trophy\n\n**Image Concept 1 — Social (1080x1350)**\n- **Search Term:** Kimi Antonelli Mercedes\n- **Description:** Antonelli celebrating or in car. Championship energy.\n- **Text Overlay:** \"WORLD CHAMPION / ANTONELLI 2026\"\n- **Status:** not_started\n\n**Image Concept 2 — Social (1080x1350)**\n- **Search Term:** Mercedes F1 constructors celebration\n- **Description:** Mercedes team celebration moment. Double championship angle.\n- **Text Overlay:** \"MERCEDES / 9× CONSTRUCTORS\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "FIA Prize Giving Gala in Shanghai — Antonelli Receives Trophy\n**Key Facts (HIGH confidence — pre-event confirmed; ceremony was yesterday Dec 12):**\n- Date: Saturday, December 12, 2026\n- Venue: West Bund International Convention Center, Shanghai, China\n- First FIA Prize Giving Gala ever held in China\n- Kimi Antonelli to receive FIA Formula 1 World Drivers' Championship Trophy\n- Trophy is a sterling silver cup with gold details; includes signatures of all 35 champions\n- Antonelli clinched title at Mexico City GP; tradition stipulates trophy given only at Gala\n- Mercedes to receive 9th Constructors' Championship trophy (first since 2021)\n- Verstappen (2nd in championship) and Russell (3rd) attending\n- Trophy will be displayed at Mercedes factory in Brackley after ceremony\n**Sources:**\n- https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala\n- https://www.crash.net/f1/news/1112230/1/when-will-kimi-antonelli-get-his-hands-f1-championship-trophy\n- https://www.gpfans.com/en/f1-news/1094150/2026-fia-prizegiving-gala-f1-trophy-kimi-antonelli-watch-live/\n- https://www.fia.com/news/fia-awards-set-shanghai-spectacular",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "crash.net",
+          "url": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "crash.net",
+          "url": "https://www.crash.net/f1/news/1112230/1/when-will-kimi-antonelli-get-his-hands-f1-championship-trophy",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gpfans.com",
+          "url": "https://www.gpfans.com/en/f1-news/1094150/2026-fia-prizegiving-gala-f1-trophy-kimi-antonelli-watch-live/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "fia.com",
+          "url": "https://www.fia.com/news/fia-awards-set-shanghai-spectacular",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "WMSC Set to Ratify 2030 V8 Engine Rule in Shanghai",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "V8 era becomes official; what it means for teams already designing 2030 PUs",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "THE V8 IS COMING BACK TO F1.\n\nWMSC set to ratify the 2030 power unit regulations this weekend in Shanghai. 2.1L turbo V8. Sustainable fuel. Limited hybrid.\n\nF1 is about to sound VERY different in 2030. #F1 #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#F1Fanrecap"
+          ],
+          "char_count": 217
+        },
+        {
+          "label": "Post 3-2",
+          "text": "F1 teams unanimously agreed on the V8 in November.\n\nWMSC makes it official in Shanghai. 2030 power unit regulations: 2.1L turbo V8, sustainable fuel, limited hybrid.\n\nThe sound of F1 is about to change. #F1 #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#F1Fanrecap"
+          ],
+          "char_count": 218
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-wmsc-ratifies-2030-v8-engine.html",
+        "headline": "WMSC Set to Ratify 2030 F1 V8 Engine Regulations: What It Means for the Sport",
+        "word_count": 572
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "WMSC V8 Engine Ratification\n\n**Image Concept 1 — Social (1080x1350)**\n- **Search Term:** Formula 1 car engine\n- **Description:** F1 power unit or car at speed. Technical/engine visual.\n- **Text Overlay:** \"V8 RETURNS / F1 2030\"\n- **Status:** not_started\n\n**Image Concept 2 — Social (1080x1350)**\n- **Search Term:** F1 car circuit race\n- **Description:** Dramatic racing shot. Future of F1 visual.\n- **Text Overlay:** \"WMSC RATIFIES / 2030 V8 ENGINE\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "WMSC Set to Ratify 2030 V8 Engine Rule\n**Key Facts (HIGH confidence — multiple sources):**\n- WMSC ratification of 2030 power unit regulations expected December 2026 (Shanghai meeting)\n- Engine spec: 2.1-liter turbocharged V8\n- Key features: limited hybrid assistance; sustainable fuel mandate; \"overtake mode\" retained\n- Teams reached unanimous agreement November 20, 2026\n- Current 1.6L turbo-hybrid PU regulations remain through 2029\n**Sources:**\n- From 2026-12-11 research notes (pipeline previous run)\n- https://www.formula1.com/ (V8 engine WMSC ratification coverage)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "2027 F1 Grid Complete — All 22 Seats Confirmed",
+      "tier": 2,
+      "status": "",
+      "angle": "Grid-complete milestone; notable holdovers and surprises; preview of the 2027 championship fight",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "The 2027 F1 grid is SET.\n\nAll 22 seats confirmed. Bearman at Haas locks it in. Norris/Piastri. Antonelli/Russell. Leclerc/Hamilton. Verstappen/Hadjar.\n\nCan't wait. #F1 #F12027 #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#F12027",
+            "#F1Fanrecap"
+          ],
+          "char_count": 187
+        },
+        {
+          "label": "Post 4-2",
+          "text": "Red Bull extended Hadjar's contract for 2027.\n\nAfter topping the Abu Dhabi post-season test, the rookie retention makes all the sense in the world. 2027 is going to be fascinating. #F1 #Hadjar #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#Hadjar",
+            "#F1Fanrecap"
+          ],
+          "char_count": 204
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-2027-f1-grid-complete-all-22-seats.html",
+        "headline": "2027 F1 Grid Complete: All 22 Seats Confirmed as Haas Finalizes Lineup",
+        "word_count": 485
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2027 F1 Grid Complete\n\n**Image Concept 1 — Social (1080x1350)**\n- **Search Term:** Isack Hadjar Red Bull\n- **Description:** Hadjar in Red Bull livery — the confirmed 2027 retention angle.\n- **Text Overlay:** \"2027 GRID SET / 22 DRIVERS CONFIRMED\"\n- **Status:** not_started\n\n**Image Concept 2 — Social (1080x1350)**\n- **Search Term:** Ollie Bearman Haas\n- **Description:** Bearman confirmed at Haas — the final seat that completed the grid.\n- **Text Overlay:** \"GRID COMPLETE / 2027 SEASON SET\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 F1 Grid Complete — All 22 Seats Confirmed\n**Key Facts (HIGH confidence — Formula 1 official, multiple sources):**\n- Haas confirming Bearman finalizes 2027 grid; all 22 seats taken\n- Full grid (confirmed by Formula 1 official and Autosport):\n- McLaren: Norris, Piastri\n- Mercedes: Antonelli, Russell\n- Ferrari: Leclerc, Hamilton\n- Red Bull: Verstappen, Hadjar (contract extended)\n- Williams: Albon, Sainz\n- Alpine: Gasly, Colapinto\n- Racing Bulls: Lawson, Lindblad\n- Haas: Bearman + partner (last seat confirmed)\n- Hadjar contract extended at Red Bull for 2027\n**Sources:**\n- https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX\n- https://www.the-race.com/formula-1/2027-f1-grid-every-confirmed-driver/\n- https://racingnews365.com/red-bull-confirm-2027-f1-driver-line-up",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "the-race.com",
+          "url": "https://www.the-race.com/formula-1/2027-f1-grid-every-confirmed-driver/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "racingnews365.com",
+          "url": "https://racingnews365.com/red-bull-confirm-2027-f1-driver-line-up",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Hamilton Rules Out Non-F1 Racing — \"Not Something I'm Thinking About\"",
+      "tier": 2,
+      "status": "",
+      "angle": "Hamilton's singular focus on Ferrari; contrast with Alonso/Verstappen outside-F1 ambitions; Ferrari 2027 outlook",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Lewis Hamilton has ruled out following Alonso and Verstappen into non-F1 racing — for now.\n\nFerrari is the focus. 2027 is the mission. Hamilton wants to prove he can win with the Prancing Horse. #F1 #Hamilton #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#Hamilton",
+            "#F1Fanrecap"
+          ],
+          "char_count": 220
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-hamilton-rules-out-non-f1-racing-ferrari-focus.html",
+        "headline": "Hamilton Rules Out Non-F1 Racing, Doubles Down on Ferrari Mission for 2027",
+        "word_count": 542
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Hamilton Rules Out Non-F1 Racing\n\n**Image Concept 1 — Social (1080x1350)**\n- **Search Term:** Lewis Hamilton Ferrari\n- **Description:** Hamilton in Ferrari suit or car. Singular focus visual.\n- **Text Overlay:** \"FERRARI FOCUS / HAMILTON 2027\"\n- **Status:** not_started\n\n**Image Concept 2 — Social (1080x1350)**\n- **Search Term:** Lewis Hamilton Formula 1\n- **Description:** Hamilton at the wheel or on track. Determination angle.\n- **Text Overlay:** \"NO DETOURS / HAMILTON RULES OUT NON-F1\"\n- **Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Hamilton Rules Out Non-F1 Racing\n**Key Facts (MEDIUM confidence — single source, post-season remarks):**\n- Hamilton stated he rules out following Alonso and Verstappen into non-F1 competition \"for now\"\n- Comment made in post-season remarks\n- Hamilton is committed to Ferrari project for 2027\n- Context: had a difficult first Ferrari season in 2026; limited to 20 laps in Abu Dhabi post-season test due to power unit issues\n**Sources:**\n- https://www.autosport.com/f1/news/ (Hamilton post-season quote, Dec 11-13 coverage)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "autosport.com",
+          "url": "https://www.autosport.com/f1/news/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 9,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

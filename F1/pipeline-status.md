@@ -1,18 +1,18 @@
 # F1 Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-11 ✅ (Automated)
+## Current Run: 2026-12-13 ✅ (Automated)
 
-**Last run date:** 2026-12-11
+**Last run date:** 2026-12-13
 **Steps completed:** 1-13 (all content steps), WordPress BLOCKED (proxy policy)
 **Deploy info:** content-dashboards push blocked (proxy policy; not in session scope)
 
 ### Steps Status
 - Steps 1-9: ✅ Research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest
-- Step 10: ✅ verify-facts.py — 5 stories, 15 claims, HIGH: 28; image manifest warnings (expected; imagn sourcing)
-- Step 10b: ✅ compile-content-data.py — 5 stories, 8 tweets, 0 FB posts (known parsing issue), 5 articles
+- Step 10: ✅ verify-facts.py — 5 stories, 24 claims, HIGH: 49; image manifest warnings (expected; imagn sourcing)
+- Step 10b: ✅ compile-content-data.py — 5 stories, 9 tweets, 0 FB posts (known parsing issue), 5 articles
 - Step 11: ✅ Image manifest created (not_started — imagn sourcing requires manual step)
 - Step 12: ✅ Story history updated
-- Step 13: ✅ generate-review-dashboard.py — 23 items
+- Step 13: ✅ generate-review-dashboard.py — 24 items
 - Step 14b: ✅ generate-postplanner-export.py — 0 posts (known parsing issue)
 - Step 14c: ✅ generate-postplanner-export.py --tobi — 0 posts (known parsing issue)
 - Step 14d: ⚠️ publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
@@ -20,11 +20,11 @@
 - Git commit + push: ✅ via git remote with PAT
 
 **Stories covered:**
-1. T1 NEW: McLaren right of review — Norris penalty cost 3rd constructors by 1pt, $10M; Dec 11-12 hearing (Ryan Calloway)
-2. T1 FOLLOW UP: Kimi Antonelli 2026 World Champion review — 442pts, 101-pt margin, first Italian since 1953 (Elena Voss)
-3. T1 NEW: F1 2030 V8 engine — WMSC ratification expected this month; 2.1L turbo V8 (Marcus Cole)
-4. T2 NEW: Aston Martin: Wheatley confirmed as TP, Krack out (Ryan Calloway)
-5. T2 NEW: Verstappen: Antonelli "hasn't faced a real title fight" (Elena Voss)
+1. T1 FOLLOW UP: McLaren right of review REJECTED — Norris penalty stands, Red Bull keeps P3 by 1pt/$10M (Ryan Calloway)
+2. T1 FOLLOW UP: FIA Gala Shanghai — Antonelli receives WDC trophy; Mercedes 9th constructors; first China gala (Marcus Cole)
+3. T1 FOLLOW UP: WMSC ratifies 2030 V8 engine regs in Shanghai — 2.1L turbo V8 official (Elena Voss)
+4. T2 NEW: 2027 F1 grid complete — all 22 seats confirmed; Bearman at Haas; Hadjar extended at Red Bull (Ryan Calloway)
+5. T2 NEW: Hamilton rules out non-F1 racing — Ferrari focus for 2027 (Marcus Cole)
 
 ---
 

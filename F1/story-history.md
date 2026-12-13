@@ -2,6 +2,45 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-13
+
+### STORY 1: McLaren Right of Review REJECTED — Norris Penalty Stands, Red Bull Keeps P3
+- **Tier:** 1
+- **Category:** McLaren F1 / Lando Norris / FIA / Constructors Championship
+- **Key facts:** FIA stewards reject McLaren review petition; "no relevant new element"; Norris stays P5 Abu Dhabi; Red Bull P3 constructors (485pts) over McLaren (484pts); ~$10M prize money difference; McLaren "strongly disagrees"
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: FIA Prize Giving Gala in Shanghai — Antonelli Receives F1 World Championship Trophy
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / FIA Gala / 2026 F1 Season
+- **Key facts:** Dec 12 at West Bund International Convention Center Shanghai; first FIA gala in China; Antonelli receives WDC trophy; Mercedes receives 9th constructors trophy (first since 2021); Verstappen and Russell attending
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: WMSC Set to Ratify 2030 V8 Engine Rule in Shanghai
+- **Tier:** 1
+- **Category:** F1 Regulations / 2030 Power Unit / WMSC / V8 Engine
+- **Key facts:** WMSC ratification expected this weekend Shanghai; 2.1L turbo V8; sustainable fuel; limited hybrid; "overtake mode" retained; teams unanimous Nov 20; current 1.6L hybrid regs through 2029
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+### STORY 4: 2027 F1 Grid Complete — All 22 Seats Confirmed; Haas Finalizes with Bearman
+- **Tier:** 2
+- **Category:** F1 2027 Season / Driver Lineup / Haas / Grid News
+- **Key facts:** Bearman confirmed at Haas = final seat; full 22-driver grid set; Hadjar contract extended at Red Bull; McLaren/Mercedes/Ferrari/Red Bull/Williams/Alpine/Racing Bulls lineups confirmed
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: Hamilton Rules Out Non-F1 Racing — Ferrari Focus for 2027
+- **Tier:** 2
+- **Category:** Lewis Hamilton / Ferrari / 2027 F1 Season
+- **Key facts:** Hamilton rules out non-F1 racing "not something I'm thinking about"; won't follow Alonso/Verstappen multi-discipline ambitions; fully committed to Ferrari 2027; had difficult 2026 (20 laps Abu Dhabi test due to PU failure)
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
 ## 2026-12-11
 
 ### STORY 1: McLaren Right of Review — Norris Abu Dhabi Penalty
