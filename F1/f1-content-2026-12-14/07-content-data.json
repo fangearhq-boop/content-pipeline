@@ -1,0 +1,354 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-14",
+  "compiled_at": "2026-12-14T11:27:58.934836+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Red Bull Plans Near-Total 2027 Car Redesign — \"High-Risk\" Overhaul to Fix High-Speed Weakness",
+      "tier": 1,
+      "status": "",
+      "angle": "Dramatic 2027 reset at the team that dominated for years; Mekies' admission of weakness; risk/reward of a total redesign",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Red Bull is NOT building an evolution of their 2026 car.\n\nTP Laurent Mekies confirmed they're rethinking \"virtually all key design choices\" for 2027 — a full reset to fix high-speed weakness exposed at Qatar and Abu Dhabi.\n\nHe called it \"high-risk.\" That's how serious this is.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 277
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Red Bull dominated F1 for 4 straight years.\n\nIn 2026, Verstappen won 4 of the last 6 races — but Mercedes won the title by 101 points.\n\nThe team's answer? A near-total 2027 redesign targeting high-speed corners. The championship fight is on.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 241
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-red-bull-2027-near-total-redesign-high-risk.html",
+        "headline": "Red Bull Confirms Near-Total 2027 F1 Car Redesign to Fix High-Speed Weakness",
+        "word_count": 564
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Red Bull 2027 Near-Total Redesign\n\n**Image Concept 1A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Max Verstappen Red Bull Racing\n- **Concept:** Verstappen in the RB22 at Abu Dhabi or Qatar\n- **Text overlay:** \"HIGH-RISK REDESIGN — RED BULL STARTS OVER FOR 2027\"\n\n**Image Concept 1B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Max Verstappen Red Bull Racing\n- **Concept:** Verstappen on circuit, Red Bull branding visible\n- **Text overlay:** \"RB23: NEAR-TOTAL OVERHAUL\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Red Bull 2027 Near-Total Redesign\n**Facts (HIGH confidence — multiple trade press sources):**\n- Red Bull TP Laurent Mekies confirmed the team is rethinking \"virtually all key design choices\" for the RB23 (2027 car)\n- Primary target: high-speed corner performance — exposed at Qatar and Abu Dhabi GPs in 2026\n- Mekies described the approach as \"high-risk\"\n- Red Bull is NOT building an evolution of the RB22; it's a full reset\n- Context: Verstappen won 4 of the last 6 races in 2026, but Mercedes-Antonelli dominated the season overall\n- Red Bull took Abu Dhabi GP lessons directly into 2027 design process\n**Sources:**\n- https://racingnews365.com/red-bull-changes-course-for-2027-following-verstappens-frustrations\n- https://autosport.com/f1/news/the-lessons-abu-dhabi-can-give-red-bull-as-it-assesses-f1-2027-development/10879946/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "racingnews365.com",
+          "url": "https://racingnews365.com/red-bull-changes-course-for-2027-following-verstappens-frustrations",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "autosport.com",
+          "url": "https://autosport.com/f1/news/the-lessons-abu-dhabi-can-give-red-bull-as-it-assesses-f1-2027-development/10879946/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Ferrari Freezes SF-26, Commits Fully to \"Project 679\" — Hamilton Flags 40bhp Engine Gap",
+      "tier": 1,
+      "status": "",
+      "angle": "Ferrari's all-in 2027 bet; Hamilton's candid 40bhp gap assessment; Vasseur's confidence in the reset",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Lewis Hamilton told Ferrari:\n\nTheir engine is ~40 horsepower behind Mercedes.\n\nThe team has officially frozen the SF-26 and committed everything to their 2027 car (codename: Project 679). Hamilton's Ferrari era starts for real next year.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 237
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Ferrari's 2027 mission statement from Fred Vasseur:\n\n\"Quite obvious\" where they must improve: the power unit.\n\nSF-26 development is frozen. All hands on Project 679. Abu Dhabi practice was already a 2027 test session.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 217
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-ferrari-project-679-hamilton-40bhp-engine-gap.html",
+        "headline": "Ferrari Freezes SF-26, Goes All-In on Project 679 as Hamilton Flags 40bhp Engine Gap",
+        "word_count": 533
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Ferrari Project 679 / Hamilton 40bhp Gap\n\n**Image Concept 2A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Lewis Hamilton Ferrari\n- **Concept:** Hamilton in Ferrari red at Abu Dhabi or end of season\n- **Text overlay:** \"HAMILTON: 40BHP BEHIND MERCEDES — PROJECT 679 IS THE ANSWER\"\n\n**Image Concept 2B (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Fred Vasseur Ferrari\n- **Concept:** Vasseur on pit wall or at press conference\n- **Text overlay:** \"FERRARI ALL-IN: SF-26 FROZEN, PROJECT 679 BEGINS\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Ferrari \"Project 679\" / Hamilton 40bhp Gap\n**Facts (HIGH confidence — Autosport, Scuderia Fans):**\n- Ferrari has fully frozen SF-26 development\n- All resources redirected to \"Project 679\" (2027 car)\n- Fred Vasseur: \"Quite obvious\" where Ferrari must improve — primarily the power unit\n- Ferrari ran initial 2027 aerodynamic tests during Abu Dhabi Friday practice\n- Vasseur says the 2027 transition is simpler than 2026 (more stable regulations; 23 GPs + post-season test data)\n**Facts (MEDIUM confidence — single trade press source):**\n- Lewis Hamilton has reportedly told the team the Ferrari engine is around 40 brake horsepower behind Mercedes\n**Sources:**\n- https://autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/\n- https://scuderiafans.com/ferrari-makes-a-major-decision-on-2027-f1-car-development-with-three-races-remaining/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "autosport.com",
+          "url": "https://autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "scuderiafans.com",
+          "url": "https://scuderiafans.com/ferrari-makes-a-major-decision-on-2027-f1-car-development-with-three-races-remaining/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "2027 F1 Calendar Confirmed — 24 Races, 10 Sprint Weekends, Monaco Gets Sprint, Portugal and Turkey Return",
+      "tier": 1,
+      "status": "",
+      "angle": "Most sprint-heavy season ever; Monaco Sprint is a first; emotional returns for Portugal and Turkey",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "F1 2027 calendar confirmed.\n\n24 races. 10 Sprint weekends.\n\nMonaco gets its FIRST EVER Sprint race.\n\nPortugal and Turkey return.\n\nMost sprint-heavy season in F1 history. How do you feel about Monaco Sprint?",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 206
+        },
+        {
+          "label": "Post 3-2",
+          "text": "F1 is coming back to circuits the fans have been demanding.\n\nPortugal returns at Portimão.\nTurkey returns in October.\n\nBoth are back for the first time since 2021. 2027 looks like a great season to be an F1 fan.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 211
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-2027-f1-calendar-monaco-sprint-portugal-turkey.html",
+        "headline": "2027 F1 Calendar Unveiled: Monaco Gets First-Ever Sprint, Portugal and Turkey Return",
+        "word_count": 816
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2027 F1 Calendar\n\n**Image Concept 3A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Monaco Grand Prix circuit Formula 1\n- **Concept:** Monaco circuit from above or through barriers, iconic imagery\n- **Text overlay:** \"MONACO GETS A SPRINT — 2027 F1 CALENDAR CONFIRMED\"\n\n**Image Concept 3B (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Formula 1 Portimao Portugal circuit\n- **Concept:** Portimão circuit or racing action\n- **Text overlay:** \"PORTUGAL AND TURKEY RETURN — 10 SPRINT WEEKENDS IN 2027\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 F1 Calendar\n**Facts (HIGH confidence — official F1 and multiple outlets):**\n- 2027 F1 season: 24 Grands Prix, 22 countries\n- Record 10 Sprint weekends\n- Monaco GP gets its first-ever Sprint race\n- Portugal returns at Portimão (signed two-year deal)\n- Turkey returns in October (signed five-year contract in April)\n- Sprint rounds include: Bahrain, Australia, Japan, Canada, Monaco, Great Britain, Italy, Qatar, Abu Dhabi (plus one more not confirmed in sources)\n- Portugal is in June schedule\n- Turkey is in October (triple-header with Baku and Singapore)\n- Abu Dhabi season finale: December 12\n**Sources:**\n- https://www.formula1.com/en/latest/article/formula-1-reveals-calendar-for-2027-season-with-10-sprint-events.5J8ePLyjRuMyWEIDNUKgY4\n- https://www.espn.com/story/_/id/49955561 (Monaco Sprint, Portugal, Turkey)\n- https://racer.com/2026/09/16/f1-ramps-up-the-sprint-races-as-2027-calendar-is-unveiled",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/formula-1-reveals-calendar-for-2027-season-with-10-sprint-events.5J8ePLyjRuMyWEIDNUKgY4",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/story/_/id/49955561",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "racer.com",
+          "url": "https://racer.com/2026/09/16/f1-ramps-up-the-sprint-races-as-2027-calendar-is-unveiled",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "2026 Season By the Numbers — Antonelli's Dominant Title, Verstappen's Late Surge",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Season-in-review analysis; the two strongest cases (Antonelli's title vs Verstappen's second-half dominance); Hamilton's first Ferrari win buried in the stats",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "2026 F1 final standings:\n\nAntonelli: 442 pts, 10 wins (title by 101 pts)\nVerstappen: 341 pts\nRussell: 292 pts\nNorris: 286 pts\nHamilton: 283 pts\n\nVerstappen outscored Antonelli after the Catalan GP. The debate about who was best continues.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 238
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-2026-f1-season-review-antonelli-verstappen.html",
+        "headline": "2026 F1 Season Review: Antonelli's Dominant Title, Verstappen's Comeback, and Hamilton's Ferrari First",
+        "word_count": 857
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2026 Season Review\n\n**Image Concept 4A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Kimi Antonelli Mercedes Formula 1\n- **Concept:** Antonelli celebrating or on podium\n- **Text overlay:** \"2026 CHAMPION: 442 PTS, 10 WINS, YOUNGEST IN HISTORY\"\n\n**Image Concept 4B (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Max Verstappen Red Bull Formula 1 2026\n- **Concept:** Verstappen on-track late season\n- **Text overlay:** \"VERSTAPPEN: 298 PTS AFTER CATALAN GP — THE CASE FOR BEST OF 2026\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2026 Season Review / Stats\n**Facts (HIGH confidence — crash.net standings, GPFans, Motorsport Magazine):**\n- Final 2026 standings: Antonelli 442pts (10 wins, 101-pt margin); Verstappen 341; Russell 292; Norris 286; Hamilton 283\n- From Catalan GP onward: Verstappen 298 pts, 5 wins vs Antonelli 286 pts, 5 wins\n- Hamilton scored his first Ferrari win in 2026\n- Red Bull-Ford won Race Powertrain of the Year at World Motorsport Awards\n- Antonelli: 20 years, 2 months, 7 days — youngest champion ever (beats Vettel's 2010 record)\n- First Italian champion since 1953 (Alberto Ascari)\n**Sources:**\n- https://crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings\n- https://www.gpfans.com/en/f1-news/1093983/f1-driver-ratings-2026-kimi-antonelli-max-verstappen-lewis-hamilton/\n- https://www.motorsportmagazine.com/articles/single-seaters/f1/season-review-awards-best-f1-moments-of-2026/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "crash.net",
+          "url": "https://crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gpfans.com",
+          "url": "https://www.gpfans.com/en/f1-news/1093983/f1-driver-ratings-2026-kimi-antonelli-max-verstappen-lewis-hamilton/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "motorsportmagazine.com",
+          "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/season-review-awards-best-f1-moments-of-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Aston Martin's 2026 Horror Show — What Went Wrong and Can They Recover?",
+      "tier": 2,
+      "status": "",
+      "angle": "Deep-dive into what went wrong; Alonso's future; 2027 as a reset opportunity",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Aston Martin entered 2026 with big expectations and a massive budget.\n\nThey left 2026 as one of the most underperforming teams in the field.\n\nWhat went wrong? And can Fernando Alonso hold on long enough to see the 2027 reset?",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 225
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-aston-martin-2026-horror-2027-reset.html",
+        "headline": "Aston Martin's 2026 Horror Show: What Went Wrong and Why 2027 Is Their Reset",
+        "word_count": 929
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Aston Martin 2026 Analysis\n\n**Image Concept 5A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Fernando Alonso Aston Martin\n- **Concept:** Alonso in Aston Martin AMR26, intense expression\n- **Text overlay:** \"ASTON MARTIN'S 2026 HORROR — WHAT WENT WRONG?\"\n\n**Image Concept 5B (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Fernando Alonso Aston Martin F1 2026\n- **Concept:** Alonso in the car at a circuit\n- **Text overlay:** \"ALONSO STAYS. CAN ASTON MARTIN TURN IT AROUND FOR 2027?\""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Aston Martin 2026 Disappointment\n**Facts (MEDIUM confidence — analysis pieces, no official Aston Martin statement):**\n- Multiple end-of-season reviews single out Aston Martin as a major underperformer\n- Malaysia Mail's five 2026 F1 takeaways includes \"Aston Martin's horror\" season\n- Team invested heavily post-2024 but AMR26 failed to meet expectations\n- Fernando Alonso confirmed for 2027; Aston Martin grid for 2027 confirmed\n- 2027 regulatory reset seen as an opportunity for a turnaround\n**Sources:**\n- https://www.malaymail.com/news/sports/2026/12/07/antonellis-title-charge-russells-woe-and-aston-martins-horror-five-takeaways-from-the-2026-f1-season/246304",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "malaymail.com",
+          "url": "https://www.malaymail.com/news/sports/2026/12/07/antonellis-title-charge-russells-woe-and-aston-martins-horror-five-takeaways-from-the-2026-f1-season/246304",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

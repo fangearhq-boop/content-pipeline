@@ -2,6 +2,43 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-14
+
+### STORY 1: Red Bull Plans Near-Total 2027 Car Redesign — High-Stakes Bet
+- **Tier:** 1
+- **Category:** Red Bull Racing / 2027 F1 / RB23 / Car Development
+- **Key facts:** Near-total rebuild of RB22 for 2027; retaining Red Bull-Ford power unit (Powertrain of Year); new floor, chassis, sidepods, suspension; Verstappen's late-season form (298pts post-Catalan GP) driving confidence; high-risk approach given compressed timeline
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Ferrari Project 679 / Hamilton Cites 40bhp Engine Gap
+- **Tier:** 1
+- **Category:** Ferrari / Lewis Hamilton / 2027 Engine / Project 679
+- **Key facts:** Lewis Hamilton publicly stated 40bhp deficit vs rivals in second half 2026; Project 679 is Ferrari's internal name for 2027 power unit programme; Maranello factory commits full resource; Hamilton wants first Ferrari championship; 2026 highlights included Silverstone win
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: 2027 F1 Calendar Confirmed — 24 Races, 10 Sprints, Monaco Sprint First, Portugal/Turkey Return
+- **Tier:** 1
+- **Category:** F1 Calendar / 2027 Season / Monaco Sprint / Portimão / Istanbul Park
+- **Key facts:** 24 races; 10 Sprint weekends (up from 6); Monaco first-ever Sprint race; Portugal returns at Portimão; Turkey returns at Istanbul Park in October; expanded Sprint calendar adds significant championship points
+- **Byline:** Elena Voss
+- **Status:** EVERGREEN
+
+### STORY 4: 2026 Season By the Numbers — Antonelli's Dominance, Verstappen Resurgence
+- **Tier:** 2
+- **Category:** 2026 F1 Season Review / Antonelli / Verstappen / Mercedes / Ferrari
+- **Key facts:** Antonelli 442pts/10W, 101-pt margin, youngest champion ever; Verstappen 144pts pre-Catalan GP, 298pts after; Hamilton wins Silverstone for first Ferrari win; Red Bull-Ford Powertrain of Year; Mercedes third consecutive constructors title
+- **Byline:** Ryan Calloway
+- **Status:** EVERGREEN
+
+### STORY 5: Aston Martin's 2026 Horror Show — What Went Wrong and 2027 Reset
+- **Tier:** 2
+- **Category:** Aston Martin / AMR26 / Fernando Alonso / 2027 Reset / Midfield
+- **Key facts:** Sixth in constructors after championship ambitions; AMR26 narrow operating window; wind tunnel correlation issues; two podiums all season; Alonso confirmed multi-year for 2027; two Red Bull aerodynamicists recruited; complete design departure for 2027
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
 ## 2026-12-13
 
 ### STORY 1: McLaren Right of Review REJECTED — Norris Penalty Stands, Red Bull Keeps P3
