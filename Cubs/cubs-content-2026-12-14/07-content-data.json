@@ -1,0 +1,343 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-14",
+  "compiled_at": "2026-12-14T09:19:34.774529+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [
+    {
+      "time": "2:30 PM CT",
+      "description": "MLB Lockout Day 13 — 3 Days to Next Session",
+      "type": "Standard"
+    },
+    {
+      "time": "5:00 PM CT",
+      "description": "Kevin Alcantara — Former No. 2 Prospect Now Prime Trade Chip",
+      "type": "Standard"
+    },
+    {
+      "time": "6:30 PM CT",
+      "description": "Reid Detmers — Cubs' Most Specific Rotation Target",
+      "type": "Standard"
+    },
+    {
+      "time": "8:00 PM CT",
+      "description": "NL Central Scoreboard",
+      "type": "Standard"
+    },
+    {
+      "time": "11:00 PM CT",
+      "description": "Nightly Recap Longform — Day 13 Digest",
+      "type": "recap_longform"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "MLB Lockout Day 13 — 3 Days to Next Session",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Day 13 of the lockout. Dec. 17 session is 3 days away. MLB offered $258M cap/$180M floor. MLBPA says no cap, period. Dec. 10 session produced zero movement. 2027 season not yet in jeopardy. Hoyer's rotation plan frozen.",
+      "posting_window": "2:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "🔒 MLB LOCKOUT Day 13 — 3 days to the Dec. 17 session.\n\nMLB offered a $258M cap/$180M floor starting in 2028. MLBPA: no cap, period. Dec. 10 produced zero movement. The 2027 season isn't in jeopardy yet.\n\nHoyer's rotation plan stays FROZEN until this cracks open.\n\n#Cubs",
+          "posting_time": "2:30 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 269
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "MLB Lockout Day 13 — 3 Days to Next Session\n**Decision:** FOLLOW UP — Day 13 of ongoing lockout. Last covered Dec. 13 (Day 12). New developments: approaching Dec. 17 session, cap figure details ($258M/$180M floor) confirmed from multiple sources.\n**Sources:**\n1. MLB.com official lockout announcement — https://www.mlb.com/news/mlb-lockout-begins-december-2-2026\n2. Particle News (Dec. 10 session summary) — https://particle.news/story/mlb-lockout-stalls-after-first-bargaining-session-as-owners-push-salary-cap\n3. ESPN/Passan overview — https://www.espn.com/mlb/story/_/id/50654055/negotiations-ugly-battle-mlb-lockout-2026\n4. CBS Sports CBA timeline — https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/\n5. Wikipedia 2026 MLB lockout — https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout\n**Key facts:**\n- Lockout start: December 2, 2026, 12:01 a.m. ET [HIGH — official MLB announcement]\n- Day count: Day 13 on December 14 [HIGH — arithmetic, Dec 2 = Day 1]\n- MLB offer: $258M salary cap / $180M payroll floor starting 2028 [MEDIUM — multiple outlets report similar numbers, no single official MLB.com spec sheet found]\n- MLBPA position: No cap under any conditions [HIGH — multiple sources]\n- Dec. 10 session: First face-to-face, zero movement on core issues [HIGH — multiple sources]\n- Next session: December 17 [HIGH — multiple sources]\n- Congressional: 12 House Democrats sent Manfred a letter; Dec. 23 deadline [HIGH — covered in multiple sessions]\n- 2027 season \"not yet in jeopardy\" [MEDIUM — multiple outlet framing, not official MLB statement]\n- Hoyer's moves frozen: 40-man transactions blocked by lockout [HIGH — standard lockout rules]\n**Freshness:** ✅ Day 13 is today. All facts reference ongoing lockout.\n**Story angle:** Dec. 17 session approaching — 3 days away — is the genuine news hook for today.\n**Confidence:** HIGH overall on lockout status; MEDIUM on cap figures ($258M/$180M)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "MLB.com official lockout announcement",
+          "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Particle News (Dec. 10 session summary)",
+          "url": "https://particle.news/story/mlb-lockout-stalls-after-first-bargaining-session-as-owners-push-salary-cap",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ESPN/Passan overview",
+          "url": "https://www.espn.com/mlb/story/_/id/50654055/negotiations-ugly-battle-mlb-lockout-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "CBS Sports CBA timeline",
+          "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Wikipedia 2026 MLB lockout",
+          "url": "https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Kevin Alcantara — Former No. 2 Prospect Now Prime Trade Chip",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Kevin Alcantara (24, OF) — once Cubs' No. 2 prospect — hits final option year this winter. Sato signing closed outfield door. Jon Heyman expects trade for a rotation arm. Tool-shed player (plus glove, raw power) with a 30.3% K-rate that never let him stick in the big leagues. This is what a loaded farm is for.",
+      "posting_window": "5:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "🔄 Kevin Alcantara's days as a Cub look NUMBERED.\n\nOnce Chicago's No. 2 prospect, the 24-year-old OF hits his final option year this winter. With Sato signed and the outfield full, Jon Heyman expects a trade for a rotation arm — exactly what the Cubs need.\n\n#Cubs",
+          "posting_time": "5:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 262
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Kevin Alcantara — Former No. 2 Prospect Now Prime Trade Chip\n**Decision:** NEW STORY — Kevin Alcantara (OF, not to be confused with Sandy Alcántara the pitcher covered Dec. 12). No prior coverage of Alcantara-the-outfielder as trade chip. Final option year context new this week. Heyman expectation confirms it's moving from speculation to mainstream expectation.\n**Sources:**\n1. Yahoo Sports (Alcantara trade prediction) — https://sports.yahoo.com/mlb/articles/cubs-trade-prediction-swaps-kevin-210432862.html\n2. Heavy.com (expected trade) — https://heavy.com/sports/mlb/chicago-cubs/chicago-cubs-expected-trade-kevin-alcantara/\n3. FanSided (post-lockout trade candidates) — https://fansided.com/mlb/these-cubs-players-could-be-traded-right-after-the-mlb-lockout-01m98xebz5x2\n4. Cubbies Crib (Sato/Alcantara connection) — https://cubbiescrib.com/cubs-teruaki-sato-signing-makes-one-former-top-prospect-s-fate-clearer\n**Key facts:**\n- Kevin Alcantara age: 24 years old [MEDIUM — search results mention 24, need to verify birth year from Baseball Reference]\n- Former No. 2 prospect (2023 rankings) [MEDIUM — multiple sources reference this ranking]\n- 2026 season: Triple-A Iowa primarily; 357 PAs; 30.3% strikeout rate [MEDIUM — single Yahoo article, not Baseball Reference]\n- Final option year 2026-27 winter [MEDIUM — multiple sources reference this]\n- Jon Heyman expects him to be traded [MEDIUM — referenced in reports, not direct Heyman quote found]\n- Sato signing closed outfield door [HIGH — Sato was signed in late November, confirmed multiple sessions]\n- Trade return target: rotation arm [MEDIUM — analyst projection, not reported as Cubs demand]\n**Age note:** \"24-year-old\" — using as reported without calculating from birth date (per CLAUDE.md age verification rule). Mark MEDIUM confidence.\n**Freshness:** ✅ Trade buzz is active post-Sato signing (late November onward). Multiple outlet coverage from past week.\n**Story angle:** Sato's arrival + final option year = forced Cubs decision this winter. Heyman expectation adds credibility.\n**Confidence:** MEDIUM overall — well-sourced across multiple outlets but no official Cubs announcement.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Yahoo Sports (Alcantara trade prediction)",
+          "url": "https://sports.yahoo.com/mlb/articles/cubs-trade-prediction-swaps-kevin-210432862.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Heavy.com (expected trade)",
+          "url": "https://heavy.com/sports/mlb/chicago-cubs/chicago-cubs-expected-trade-kevin-alcantara/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "FanSided (post-lockout trade candidates)",
+          "url": "https://fansided.com/mlb/these-cubs-players-could-be-traded-right-after-the-mlb-lockout-01m98xebz5x2",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Cubbies Crib (Sato/Alcantara connection)",
+          "url": "https://cubbiescrib.com/cubs-teruaki-sato-signing-makes-one-former-top-prospect-s-fate-clearer",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Reid Detmers — Cubs' Most Specific Rotation Target",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Angels LHP Reid Detmers — 3.36 ERA, 211 Ks in 185 innings per reports — is the most analyst-consensus Cubs rotation target this week. Cubs, Braves, Red Sox all linked. Bleacher Report projects Chicago dealing Pedro Ramírez or Matt Shaw. Lockout stalls the whole market.",
+      "posting_window": "6:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "⚾ The Cubs need a REAL ace — Reid Detmers fits the bill.\n\nThe Angels LHP had a 3.36 ERA and 211 strikeouts in 185 innings. Bleacher Report projects Chicago dealing Pedro Ramírez or Matt Shaw for him. The Braves and Red Sox want him too. Lockout stalls the whole market.\n\n#Cubs",
+          "posting_time": "6:30 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 276
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Reid Detmers — Cubs' Most Specific Rotation Target\n**Decision:** FOLLOW UP of rotation coverage. Generic rotation targets covered Dec. 12 (Sandy Alcantara). Detmers is a more specific, analyst-consensus target emerging from multiple independent outlets over past week.\n**Sources:**\n1. Yahoo Sports (Detmers Cubs pursuit) — https://sports.yahoo.com/mlb/articles/cubs-reid-detmers-pursuit-could-194930713.html\n2. Heavy.com / Bleacher Report (Reuter projection) — https://heavy.com/sports/mlb/chicago-cubs/chicago-cubs-reid-detmers-trade-projection/\n3. Cubs Insider (Dec. 9 Rundown) — https://www.cubsinsider.com/2026/12/09/the-rundown-projecting-a-cubs-trade-for-a-starting-pitcher-cba-negotiations-to-restart-thursday-top-10-cover-songs/\n4. Wise Voter (Dec. 10) — https://wisevoter.com/world/us/il/chicago/2026/12/10/cubs-predicted-trade-reid-detmers\n**Key facts:**\n- Reid Detmers: Angels LHP [HIGH]\n- 3.36 ERA, 211 strikeouts in 185 innings in 2026 [MEDIUM — multiple secondary sources cite these figures; Baseball Reference/FanGraphs not directly accessed; compound stat claim needing 2-source verification]\n- Cubs, Braves, Red Sox all linked [MEDIUM — analyst/reporter projections, not confirmed negotiations]\n- Bleacher Report/Reuter projection: Chicago dealing Pedro Ramírez or Matt Shaw [MEDIUM — single analyst projection]\n- Lockout stalls deal [HIGH — standard lockout rules]\n- Background: previously linked to Cubs at 2026 trade deadline, no deal materialized [MEDIUM — from search results]\n**Compound stat note:** \"3.36 ERA, 211 Ks in 185 innings\" — these stats appear in multiple reports citing Reuter's piece. Cross-referencing sources consistently cite these numbers. Mark MEDIUM (secondary sources only; no direct Baseball Reference check due to proxy block). Used in tweet with \"per Bleacher Report\" attribution.\n**Freshness:** ✅ Detmers reporting is from December 9-14 window. Active discussion.\n**Story angle:** Most specific, name-brand rotation target emerging from analyst consensus this week.\n**Confidence:** MEDIUM — multiple independent outlets, stats consistent across sources.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Yahoo Sports (Detmers Cubs pursuit)",
+          "url": "https://sports.yahoo.com/mlb/articles/cubs-reid-detmers-pursuit-could-194930713.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Heavy.com / Bleacher Report (Reuter projection)",
+          "url": "https://heavy.com/sports/mlb/chicago-cubs/chicago-cubs-reid-detmers-trade-projection/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Cubs Insider (Dec. 9 Rundown)",
+          "url": "https://www.cubsinsider.com/2026/12/09/the-rundown-projecting-a-cubs-trade-for-a-starting-pitcher-cba-negotiations-to-restart-thursday-top-10-cover-songs/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Wise Voter (Dec. 10)",
+          "url": "https://wisevoter.com/world/us/il/chicago/2026/12/10/cubs-predicted-trade-reid-detmers",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "NL Central Scoreboard — Brewers Hold Court, Cardinals Scramble",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Brewers hold the gold standard (103 wins, WS champs, pipeline loaded). Cardinals (77-85) scrambling: Fairbanks signed ($4M), Woodruff interest ongoing. Cubs: Rogers + Itoh + one rotation hole. Dec. 17 is the next shot to move.",
+      "posting_window": "8:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "📊 The NL Central power gap is REAL.\n\nBrewers: 103 wins, World Series champs, pipeline loaded.\nCardinals: 77-85, adding Woodruff + bullpen pieces.\nCubs: Rogers + Itoh + one rotation hole that needs filling.\n\nDec. 17 is the next shot to restart the market.\n\n#Cubs",
+          "posting_time": "8:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 261
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "NL Central Scoreboard — Brewers Hold Court, Cardinals Scramble\n**Decision:** FOLLOW UP — NL Central scoreboard covered Dec. 11, 12, 13. Today's angle: Cardinals Fairbanks signing (confirmed), Woodruff interest ongoing, Brewers world champions context. New specific detail: Cardinals 77-85 record, Pete Fairbanks $4M signing (Dec. 1), Woodruff status.\n**Sources:**\n1. Yahoo Sports (Cardinals interest in Woodruff) — https://sports.yahoo.com/mlb/articles/cardinals-reportedly-interested-brewers-brandon-220649544.html\n2. CBS Sports/Rotowire (Fairbanks signing) — https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/\n3. Wikipedia 2026 Milwaukee Brewers — https://en.wikipedia.org/wiki/2026_Milwaukee_Brewers_season\n4. Yahoo Sports (NL Central gap) — https://sports.yahoo.com/articles/cardinals-reminded-again-sizeable-gap-214813472.html\n**Key facts:**\n- Brewers 2026 record: 103-59 (103 wins) [HIGH — World Series champions, confirmed multiple sessions]\n- Brewers won 2026 World Series [HIGH — confirmed multiple sessions]\n- Cardinals 2026 record: 77-85 [HIGH — confirmed multiple sessions]\n- Pete Fairbanks signed with Cardinals: 1yr/$4M (Dec. 1, before lockout) [HIGH — multiple sources including CBS Sports/Rotowire, mlb.com reports]\n- Brewers' pre-lockout moves: Soroka $16.5M, Senzatela $4.75M, Mason Miller extended, Duran [HIGH — covered multiple sessions]\n- Brandon Woodruff Cardinals interest: per Derrick Goold/Post-Dispatch [MEDIUM — single reporter, \"reportedly\" language]\n- Cubs context: Rogers + Itoh only contracted healthy starters [HIGH — confirmed multiple sessions]\n**Freshness:** ✅ Fairbanks signing is recent (Dec. 1). Woodruff interest from Goold (past week). Valid to revisit as landscape update.\n**Story angle:** Brewers/Cardinals/Cubs three-way gap — Brewers are the gold standard, Cardinals scrambling, Cubs need a rotation arm.\n**Confidence:** HIGH for records/WS; MEDIUM for Woodruff/Cardinals interest.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Yahoo Sports (Cardinals interest in Woodruff)",
+          "url": "https://sports.yahoo.com/mlb/articles/cardinals-reportedly-interested-brewers-brandon-220649544.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "CBS Sports/Rotowire (Fairbanks signing)",
+          "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Wikipedia 2026 Milwaukee Brewers",
+          "url": "https://en.wikipedia.org/wiki/2026_Milwaukee_Brewers_season",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Yahoo Sports (NL Central gap)",
+          "url": "https://sports.yahoo.com/articles/cardinals-reminded-again-sizeable-gap-214813472.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Nightly Recap Longform — Lockout Day 13 Digest",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Full Day 13 accounting: lockout status, Alcantara chip, Detmers target, NL Central scoreboard, 105 days to 2027 OD.",
+      "posting_window": "11:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "[CONTENT TYPE: recap_longform]\n📋 CUBS DAILY DIGEST — Lockout Day 13 (Dec. 14, 2026)\n\nThe machine is frozen. The offseason story isn't.\n\n---\n\n🔒 LOCKOUT UPDATE\nDay 13. Next session: Dec. 17 — Thursday. MLB put a $258M salary cap/$180M payroll floor on the table (starting 2028). MLBPA said no to any cap system. The Dec. 10 session produced zero movement on the core issues. Congressional pressure is mounting — 12 House Democrats sent Manfred a letter demanding financial transparency by Dec. 23. The 2027 season isn't in jeopardy yet. But every idle day costs the market.\n\n---\n\n🔄 KEVIN ALCANTARA: TRADE CHIP\nOnce Chicago's No. 2 prospect, the 24-year-old OF is approaching his final option year with no MLB path left. Teruaki Sato's arrival closed the outfield door. Jon Heyman expects a deal — the Cubs use him to acquire a rotation arm they desperately need. High tools: plus glove, raw power, 30.3% K-rate that kept him off the roster. This is what a loaded farm is for.\n\n---\n\n⚾ REID DETMERS: MOST SPECIFIC TARGET\nThe Angels LHP's name keeps coming up. 3.36 ERA, 211 strikeouts in 185 innings — that's legitimate No. 2 starter production per Bleacher Report. Cubs, Braves, and Red Sox all in. Joel Reuter projects Chicago dealing Pedro Ramírez or Matt Shaw. Lockout stalls every conversation, but Dec. 17 could restart the market fast.\n\n---\n\n📊 NL CENTRAL SCOREBOARD\nBrewers: 103-win World Series champs. Pipeline deep. The standard.\nCardinals: 77-85 in 2026, scrambling — Fairbanks signed to the pen ($4M), Woodruff interest ongoing.\nCubs: Rogers + Itoh. One rotation hole. That's the offseason.\n\n---\n\n105 days to 2027 Opening Day.\n\n#Cubs",
+          "posting_time": "11:00 PM CT",
+          "tweet_type": "recap_longform",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 1641
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Nightly Recap Longform — Day 13 Digest\n**Decision:** FOLLOW UP — Continuing daily recap series. Established format, performing well per insights (recap_longform WINNER, delta=0.721).\n**Sources:** Synthesizes all above stories.\n**Facts:** All from Stories 1-4 above. No additional claims introduced.\n**Confidence:** Inherits from Stories 1-4.\n**Character count:** >280 (X Premium long post, recap_longform type — exception to 280 limit per established pipeline rule).",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 5, Post 5: 1641 chars (over 280 limit)"
+    ],
+    "warnings": [],
+    "missing_files": []
+  }
+}

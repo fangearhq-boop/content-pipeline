@@ -5,6 +5,50 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-14 (OFF DAY — Sunday. Offseason. MLB LOCKOUT DAY 13 — 3 days to Dec. 17 session. Kevin Alcantara trade buzz (final option year, Jon Heyman expects trade). Reid Detmers emerging as most specific rotation target (3.36 ERA, 211 Ks per BR). NL Central check: Brewers WS champs (103 wins), Cardinals (77-85) with Fairbanks + Woodruff interest. Insights: 10 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override Day 14) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (3 of 5 posts) + recap_longform WINNER + has_allcaps WINNER + has_emoji_first_line WINNER + has_stat WINNER.)
+
+### STORY 1: MLB Lockout Day 13 — 3 Days to Next Session
+- **Angle:** FOLLOW UP — Day 13. Dec. 17 session is the next concrete moment. MLB offering $258M cap/$180M floor starting 2028. MLBPA says no to any cap. Dec. 10 session zero movement. 2027 season not yet in jeopardy. Hoyer's plan frozen.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 2:30 PM CT, 269 chars)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session → next formal meeting coverage
+  - Any deal progress (or breakdown) → breaking news
+  - Lockout Day 14+ → continue countdown series
+
+### STORY 2: Kevin Alcantara — Former No. 2 Prospect Now Prime Trade Chip
+- **Angle:** NEW STORY — Kevin Alcantara (24, OF, formerly Chicago's No. 2 prospect in 2023). Final option year this winter. Sato signing closed outfield door. Jon Heyman expects trade for a rotation arm. 30.3% K-rate kept him off big-league roster. Distinct from Sandy Alcantara (pitcher) covered Dec. 12.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 5:00 PM CT, 262 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Alcantara trade reported → breaking news
+  - Trade return: rotation arm acquisition → linked story
+
+### STORY 3: Reid Detmers — Cubs' Most Specific Rotation Target
+- **Angle:** FOLLOW UP of rotation coverage. Reid Detmers (Angels LHP) — 3.36 ERA, 211 Ks in 185 innings per reports. Cubs, Braves, Red Sox all linked. Bleacher Report projects Pedro Ramírez or Matt Shaw as trade cost. Lockout stalls all conversations.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 6:30 PM CT, 276 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Detmers trade market opens → update story
+  - Competing offers → Angels decision timeline
+
+### STORY 4: NL Central Scoreboard — Brewers Hold Court, Cardinals Scramble
+- **Angle:** FOLLOW UP — Weekly NL Central snapshot. Brewers (103-win WS champs), Cardinals (77-85, Fairbanks $4M signed, Woodruff interest ongoing), Cubs (Rogers + Itoh + one rotation hole). Dec. 17 is the next shot.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 261 chars)
+- **Follow-Up Opportunities:**
+  - Cardinals/Woodruff deal → update rival watch
+  - Lockout ends → division moves resume → updated scoreboard
+
+### STORY 5: Nightly Recap Longform — Lockout Day 13 Digest
+- **Angle:** RECAP LONGFORM — Day 13 digest: lockout update ($258M/$180M cap offer, Dec. 17 session), Alcantara trade chip, Detmers as specific target, NL Central scoreboard, 105 days to 2027 OD.
+- **Tier:** recap
+- **Content Produced:** X Premium Long Post (1 post — 11:00 PM CT, 1641 chars, type=brief/recap_longform)
+- **Follow-Up Opportunities:**
+  - Each day's events → continue nightly recap series
+
+---
+
 ## 2026-12-13 (OFF DAY — Sunday. Offseason. MLB LOCKOUT DAY 12 — Quiet Sunday; no session. Next formal session Dec. 17. 12 House Democrats sent Manfred a letter. Cubs moves: Javier Rivas (INF) from Pittsburgh for Zac Leigh (MiLB swap); four MiLB deals (Lawrence/Kelly/Kennedy/Miller); Matt O'Neill catcher MiLB + spring invite. NL Central check: Cardinals silent, Brewers loaded. Insights: 11 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override Day 13) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER + has_emoji_first_line WINNER + has_stat WINNER (NEW).)
 
 ### STORY 1: MLB Lockout Day 12 — Quiet Sunday

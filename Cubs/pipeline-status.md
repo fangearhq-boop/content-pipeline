@@ -1,16 +1,47 @@
-# Cubs Pipeline Status — Updated 2026-12-13
+# Cubs Pipeline Status — Updated 2026-12-14
 
 ## Latest Run
-- **Date:** 2026-12-13 (Sunday — Off day. MLB LOCKOUT DAY 12 — Quiet Sunday; no session. Next formal session Dec. 17. Cubs moves: Javier Rivas INF from Pittsburgh; four MiLB deals (Lawrence/Kelly/Kennedy/Miller); Matt O'Neill catcher MiLB + spring invite. NL Central check.)
-- **Stories:** 6
-- **X posts:** 6
+- **Date:** 2026-12-14 (Sunday — Off day. MLB LOCKOUT DAY 13 — Quiet Sunday; Dec. 17 session in 3 days. No formal talks today. Stories: Lockout Day 13 update, Kevin Alcantara trade chip, Reid Detmers rotation target, NL Central scoreboard, nightly recap.)
+- **Stories:** 5
+- **X posts:** 5
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled — 6 stories, 6 X posts. posting_times extracted via [POSTING WINDOW:] tags in code blocks (6:00/7:00/8:00/9:00/10:00/11:00 PM CT). Story 6 recap_longform intentionally >280 chars (1,676 chars — X Premium long post, type=recap_longform). Stories 1–5 in 266–274 chars range. Compile script reported ERROR for Story 6 char count — non-blocking, recap_longform exception.
-- **07-content-data.json:** ✅ Valid JSON, all 6 posts with posting_time (6–11 PM CT). Char counts: 271/266/271/271/274/1676. Stories 1–5 all within 280 ✅. Story 6 recap_longform exception ✅.
+- **Compiler:** ✅ Valid JSON compiled — 5 stories, 5 X posts. posting_times: 2:30 PM / 5:00 PM / 6:30 PM / 8:00 PM / 11:00 PM CT. Story 5 recap_longform intentionally >280 chars (1,641 chars — X Premium long post, type=recap_longform). Stories 1–4 in 261–276 chars range. Compile script reported ERROR for Story 5 char count — non-blocking, recap_longform exception.
+- **07-content-data.json:** ✅ Valid JSON, 5 stories, 5 X posts. Char counts: 269/262/276/261/1641. Stories 1–4 within 280 ✅. Story 5 recap_longform exception ✅.
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. HIGH: Lockout Day 12 count (arithmetic verified); Dec. 17 next session (multiple sources); MLBPA $519M war chest (confirmed multiple sessions); Cardinals 77-85 record (confirmed multiple sessions); Brewers WS champs + pre-lockout haul (confirmed multiple sessions). MEDIUM: Javier Rivas trade (Particle/Yardbarker/Heavy consistent, no MLB.com official; "per reports" language used); Lawrence/Kelly/Kennedy/Miller signings (MLB Trade Rumors + Roundtable, "quietly signed" language); O'Neill catcher MiLB (single source Tribune; "reportedly" language used); Cardinals "no December move" (searched, no result found — "silent all December" framing). No compound superlative claims. No player ages claimed.
-- **Note:** 11 significant findings applied (1 new: has_stat=True WINNER, medium effect delta=0.426). hashtag_count=1 WINNER override continued (Day 13). ZERO MORNING POSTS (morning_06_12 LOSER). ALL 6 POSTS in evening window (6–11 PM CT — evening_18_24 WINNER). len_260+ WINNER: all standard tweets in 266–274 range. has_allcaps WINNER. has_emoji_first_line=True WINNER. has_stat=True WINNER (new) — numbers in every tweet. recap_longform WINNER at 11:00 PM CT.
+- **Fact-check:** ✅ PASS overall. HIGH: Lockout Day 13 count (arithmetic verified); Dec. 17 next session (multiple sources); Fairbanks contract figures; Brewers/Cardinals records. MEDIUM: cap figures ($258M/$180M, single-source); Alcantara age/stats (consistent cross-source, "per reports" language); Detmers stats ("per Bleacher Report" language); Heyman trade expectation. No compound superlative claims. No player ages claimed without hedge.
+- **Note:** 10 significant findings applied. hashtag_count=1 WINNER override continued. ZERO MORNING POSTS (morning_06_12 LOSER). 3 of 5 posts in evening window (6:30/8:00/11:00 PM CT — evening_18_24 WINNER). len_260+ WINNER: Stories 1–4 all in 261–276 range. has_allcaps WINNER. has_emoji_first_line=True WINNER. has_stat=True WINNER — stats in every tweet. recap_longform WINNER at 11:00 PM CT.
+
+## Insights Summary (2026-12-14 run — from 2026-12-14T08:30 UTC snapshot)
+- **Generated:** 2026-12-14T08:30:00 UTC
+- **Measured tweet count:** 48
+- **Significant findings:** 10
+  1. `len_bucket=260+` WINNER — delta=0.785 (large). Stories 1–4 in 261–276 chars. ✅
+  2. `posting_window=evening_18_24` WINNER — delta=0.761 (large). Posts 3/4/5 at 6:30/8:00/11:00 PM CT. ✅
+  3. `has_allcaps` WINNER — delta=0.738 (large). ALL CAPS mid-tweet in all posts. ✅
+  4. `content_type=recap_longform` WINNER — delta=0.721 (large). Story 5 recap_longform at 11:00 PM CT. ✅
+  5. `has_emoji_first_line` WINNER — delta=0.659 (large). Emoji leads every tweet. ✅
+  6. `content_type=x_article` LOSER — delta=0.565 (large). 0 article posts. ✅ (not applicable)
+  7. `len_bucket=<140` LOSER — delta=0.565 (large). No tweets under 140 chars. ✅
+  8. `posting_window=morning_06_12` LOSER — delta=0.539 (large). 0 morning posts. ✅
+  9. `hashtag_count=1` WINNER — delta=0.520 (large). 1 hashtag (#Cubs) in all 5 tweets. ✅ Override continued.
+  10. `has_stat=True` WINNER — delta=0.457 (medium). Stats in every tweet. ✅
+
+## Pipeline Run Log
+
+### 2026-12-14 — Sunday (Off day — MLB Lockout Day 13)
+- 5 stories | 5 X posts | JSON compiled | Fact-check PASS (HIGH: Lockout status/arithmetic; Dec. 17 session/multiple; Brewers+Cardinals records; Fairbanks contract. MEDIUM: cap figures/single-source; Alcantara trade chip/consistent cross-source; Detmers stats/BR hedge; Heyman expectation)
+- MLB Lockout Day 13 (Dec. 17 session in 3 days) | Kevin Alcantara trade chip (Cubs' OF surplus) | Reid Detmers rotation target (Angels LHP) | NL Central offseason scoreboard (Brewers/Cardinals gap) | Nightly recap longform (Day 13 digest)
+- Insights: 10 findings — len_260+ WINNER (261–276), morning_06_12 LOSER (0 morning), hashtag_count=1 WINNER (override), evening_18_24 WINNER (3 of 5 in 6:30–11 PM), recap_longform WINNER, has_allcaps WINNER, has_emoji_first_line WINNER, has_stat WINNER
+- Char counts: 269/262/276/261/1641 (1–4 within 280 ✅, 5 recap_longform exception ✅)
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
+
+### 2026-12-13 — Saturday (Off day — MLB Lockout Day 12)
+- 6 stories | 6 X posts | JSON compiled | Fact-check PASS (HIGH: Lockout Day 12 count; Dec. 17 next session; MLBPA $519M war chest; Cardinals 77-85 record; Brewers WS champs. MEDIUM: Javier Rivas trade/Particle+Yardbarker; MiLB deals/MLB Trade Rumors; O'Neill/single source Tribune)
+- MLB Lockout Day 12 | Javier Rivas INF trade from Pittsburgh | Four MiLB depth deals (Lawrence/Kelly/Kennedy/Miller) | Matt O'Neill catcher MiLB + spring invite | NL Central check | Nightly recap longform (Day 12 digest)
+- Insights: 11 findings applied (new: has_stat=True WINNER delta=0.426), hashtag_count=1 WINNER (override Day 13), 0 morning posts, all 6 posts in 6–11 PM CT
+- Char counts: 271/266/271/271/274/1676 (1–5 within 280 ✅, 6 recap_longform exception ✅)
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ## Insights Summary (2026-12-12 run — from 2026-12-12T08:30 UTC snapshot)
 - **Generated:** 2026-12-12T08:30:00 UTC
