@@ -2,6 +2,45 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-12-14
+
+### STORY 1: Woad and Fitzpatrick Win Grant Thornton Invitational at 28-Under
+- **Tier:** 1
+- **Category:** Grant Thornton Invitational / Lottie Woad / Alex Fitzpatrick / LPGA / PGA Tour / Tiburón Naples / Esther Henseleit / Jacob Bridgeman
+- **Key facts:** Woad/Fitzpatrick -28, rounds 59-64-65; closing 65 (7-under); beat Henseleit/Bridgeman by 2; Yin/Bhatia third at -25; ties 2025 Novak/Coughlin tournament record; $515K each; Fitzpatrick sealed with long putt on 18
+- **Byline:** Ryan Calloway
+- **Status:** COMPLETE
+
+### STORY 2: 2027 PGA Tour Schedule — Hawaii Dropped for First Time in 56 Years, Sentry to Torrey Pines
+- **Tier:** 1
+- **Category:** PGA Tour / 2027 Schedule / The Sentry / Torrey Pines / Hawaii / Kapalua / American Express / Sony Open / PGA Tour Champions
+- **Key facts:** 36-event schedule; no Hawaii (first time since 1971); The Sentry relocates to Torrey Pines Jan 27-30; American Express opens season Jan 21-24; Sony Open becomes Champions Tour event; Sentry Insurance extends sponsorship
+- **Byline:** Jake Torres
+- **Status:** EVERGREEN
+
+### STORY 3: Scheffler Chasing Fifth Straight PGA Tour Player of the Year
+- **Tier:** 1
+- **Category:** Scottie Scheffler / PGA Tour POY / Tiger Woods / Matt Fitzpatrick / Cameron Young / Byron Nelson Award
+- **Key facts:** Ballot closed Dec 4; announcement imminent; 5th straight would match Tiger Woods record; Scheffler: 13 top-10s/20 starts/1 missed cut/Byron Nelson Award; Fitzpatrick 3 PGA Tour wins; Young won The Players; Scheffler overwhelming favourite
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: LIV Golf January Liquidation Plan — $45M+ Owed to Players, Pennies on Dollar Recovery
+- **Tier:** 2
+- **Category:** LIV Golf / Bankruptcy / Liquidation / PIF / New Jersey Court / Jon Rahm / Bryson DeChambeau / Talor Gooch
+- **Key facts:** Jan 7, 2027 disclosure statement hearing; $45M+ owed to 14 players (Rahm $7.5M, DeChambeau $5.7M, Gooch $25M claim); PIF holds $495M secured loan; unsecured creditors recover pennies on dollar; $15.6M exec retention pre-filing under scrutiny
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: DeChambeau and Garcia Lead Post-LIV Returns to European Tour
+- **Tier:** 2
+- **Category:** Bryson DeChambeau / Sergio Garcia / DP World Tour / European Tour / LIV Golf Collapse / post-LIV / Nedbank Challenge
+- **Key facts:** DeChambeau: first DP World Tour start in ~6 years at Nedbank Challenge, South Africa; opening 72, tied 38th; Garcia confirms DP World Tour 2027 return, open to PGA Tour; DeChambeau $5.7M LIV creditor claim
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+---
+
 ## 2026-12-13
 
 ### STORY 1: Grant Thornton Invitational Final Round — Woad and Fitzpatrick Lead at 21-Under

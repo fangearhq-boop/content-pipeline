@@ -1,0 +1,418 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-14",
+  "compiled_at": "2026-12-14T11:36:22.850319+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Woad and Fitzpatrick Win Grant Thornton Invitational at 28-Under",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "CHAMPIONS 🏆 Lottie Woad and Alex Fitzpatrick close with a 65 to win the Grant Thornton Invitational at 28-under — matching the tournament record. Fitzpatrick drained the clincher on 18. $515K each.\n\n#GolfFanrecap #GrantThorntonInvitational",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#GolfFanrecap",
+            "#GrantThorntonInvitational"
+          ],
+          "char_count": 239
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Final Grant Thornton Invitational leaderboard:\n\n🥇 Woad/Fitzpatrick -28 (record tie)\n🥈 Henseleit/Bridgeman -26\n🥉 Yin/Bhatia -25\n\n#GolfFanrecap #GrantThorntonInvitational",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#GolfFanrecap",
+            "#GrantThorntonInvitational"
+          ],
+          "char_count": 168
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-woad-fitzpatrick-grant-thornton-28-under.html",
+        "headline": "Woad and Fitzpatrick Win Grant Thornton Invitational at 28-Under, Matching Tournament Record",
+        "word_count": 684
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Woad and Fitzpatrick Win Grant Thornton Invitational at 28-Under\n\n**Primary search:** \"Lottie Woad\"\n**Secondary search:** \"Alex Fitzpatrick PGA Tour\"\n**Concept:** Celebratory moment — Woad/Fitzpatrick on the 18th green after final putt, or holding trophy\n**Overlay text:** \"CHAMPIONS | 28-UNDER | Woad & Fitzpatrick\"\n**Color scheme:** Navy / gold / white (tournament colors)\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "lpga.com",
+          "url": "https://www.lpga.com/news/2026/lottie-woad-alex-fitzpatrick-win-grant-thornton-invitational",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "grantthorntoninvitational.com",
+          "url": "https://grantthorntoninvitational.com/media/news/final-results-earnings-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "golfmagic.com",
+          "url": "https://www.golfmagic.com/tour/pga-tour/grant-thornton-invitational-final-scores-and-prize-money-fitzpatrick-and-woad-capture",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "news.bet365.com",
+          "url": "https://news.bet365.com/en-us/article/woad-fitzpatricks-birdie-run-seals-grant-thornton-invitational-victory/2026121321561355605",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "2027 PGA Tour Schedule — Hawaii Dropped for First Time in 56 Years, Sentry Moves to Torrey Pines",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "For the first time since 1971, the PGA Tour will not visit Hawaii in 2027.\n\nThe Sentry moves to Torrey Pines. The Sony Open becomes a Champions Tour event. A 56-year tradition ends.\n\n#GolfFanrecap #PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#GolfFanrecap",
+            "#PGATour"
+          ],
+          "char_count": 205
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-pga-tour-2027-schedule-hawaii-dropped-sentry-torrey.html",
+        "headline": "PGA Tour's 2027 Schedule Drops Hawaii for First Time Since 1971; The Sentry Moves to Torrey Pines",
+        "word_count": 777
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2027 PGA Tour Schedule — Hawaii Dropped for First Time in 56 Years\n\n**Primary search:** \"Torrey Pines PGA Tour\"\n**Secondary search:** \"PGA Tour Farmers Insurance\"\n**Concept:** Aerial or ocean-background shot of Torrey Pines Golf Course\n**Overlay text:** \"NEW OPENER | The Sentry at Torrey Pines | 2027\"\n**Color scheme:** Ocean blue / white\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "pgatour.com",
+          "url": "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "ticketnews.com",
+          "url": "https://www.ticketnews.com/2026/08/pga-tour-unveils-2027-schedule-drops-hawaii-swing-as-sentry-moves-to-torrey-pines/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "nbcsports.com",
+          "url": "https://www.nbcsports.com/golf/news/pga-tour-unveils-schedule-for-2027-season",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "golfchannel.com",
+          "url": "https://www.golfchannel.com/pga-tour/news/pga-tour-2027-schedule-36-events-two-at-pebble-more-signature-spacing",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Scheffler Chasing Fifth Straight PGA Tour Player of the Year — Would Match Tiger's Record",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "The PGA Tour POY ballot is closed. Scottie Scheffler stands one vote away from matching Tiger Woods' record of five consecutive Player of the Year awards.\n\nThe only question is: how close was it?\n\n#GolfFanrecap #PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#GolfFanrecap",
+            "#PGATour"
+          ],
+          "char_count": 219
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-scheffler-poy-fifth-straight-tiger-record.html",
+        "headline": "Scottie Scheffler Bidding for Fifth Straight PGA Tour Player of the Year, Which Would Match Tiger Woods",
+        "word_count": 841
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Scheffler Chasing Fifth Straight PGA Tour Player of the Year\n\n**Primary search:** \"Scottie Scheffler\"\n**Concept:** Scheffler in action — trophy celebration or walking fairway\n**Overlay text:** \"5TH STRAIGHT? | Player of the Year | Scheffler\"\n**Color scheme:** PGA Tour deep blue / gold\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "golfdigest.com",
+          "url": "https://www.golfdigest.com/story/scottie-scheffler-pga-tour-player-of-the-year-race-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "golfmonthly.com",
+          "url": "https://www.golfmonthly.com/news/scottie-scheffler-chasing-tiger-woods-pga-tour-player-of-the-year-award-shortlist",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "africa.espn.com",
+          "url": "https://africa.espn.com/golf/story/_/id/47314770/scottie-scheffler-wins-fourth-straight-pga-tour-player-year-award",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "LIV Golf Files January Liquidation Plan — $30M Pool vs $550M in Claims",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "LIV Golf's January 7 liquidation hearing is set. Players are owed $45M+. PIF holds a $495M secured loan on nearly all assets. Unsecured creditors — the players — are expected to recover pennies on the dollar.\n\n#GolfFanrecap #LIVGolf",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#GolfFanrecap",
+            "#LIVGolf"
+          ],
+          "char_count": 232
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-liv-golf-january-liquidation-player-claims.html",
+        "headline": "LIV Golf Sets January 7 Liquidation Hearing: Players Owed Millions Face Brutal Recovery Math",
+        "word_count": 871
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "LIV Golf Files January Liquidation Plan — $30M Pool vs $550M in Claims\n\n**Primary search:** \"LIV Golf\"\n**Secondary search:** \"Talor Gooch LIV Golf\"\n**Concept:** Generic LIV Golf branded imagery, or player in action at LIV event\n**Overlay text:** \"END OF AN ERA | LIV Golf Liquidation | January 2027\"\n**Color scheme:** Dark grey / white\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "lawreview.syr.edu",
+          "url": "https://lawreview.syr.edu/liv-golf-winds-down-where-do-creditors-stand/amp/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "bleacherreport.com",
+          "url": "https://bleacherreport.com/articles/25531890-liv-golf-files-bankruptcy-plan-and-sets-sight-january-liquidation",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "aljazeera.com",
+          "url": "https://www.aljazeera.com/sports/2026/9/9/troubled-league-liv-golf-files-for-bankruptcy-protection-in-us",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "adn.com",
+          "url": "https://www.adn.com/sports/national-sports/2026/11/05/liv-golf-winding-down-operations-lawyer-says-in-bankruptcy-hearing/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "DeChambeau and Garcia Lead Post-LIV Migration Back to European Tour",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5-1",
+          "text": "Bryson DeChambeau shot a 72 in his return to the DP World Tour at the Nedbank Challenge — his first European tour start in nearly 6 years.\n\nSergio Garcia is also coming back for 2027. Post-LIV golf is officially underway.\n\n#GolfFanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#GolfFanrecap"
+          ],
+          "char_count": 236
+        },
+        {
+          "label": "Post 5-2",
+          "text": "DeChambeau is a $5.7M creditor in LIV Golf's bankruptcy. Garcia is heading back to the DP World Tour. The Saudi-funded revolution in golf is over. The return to normalcy begins.\n\n#GolfFanrecap #LIVGolf",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#GolfFanrecap",
+            "#LIVGolf"
+          ],
+          "char_count": 201
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-dechambeau-garcia-post-liv-return.html",
+        "headline": "DeChambeau and Garcia Begin Post-LIV Returns — A Complicated Homecoming to Mainstream Golf",
+        "word_count": 911
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "DeChambeau and Garcia Lead Post-LIV Migration Back to European Tour\n\n**Primary search:** \"Bryson DeChambeau\"\n**Secondary search:** \"Sergio Garcia\"\n**Concept:** DeChambeau in action — swing or walking fairway\n**Overlay text:** \"RETURNING | DeChambeau & Garcia | Post-LIV Era\"\n**Color scheme:** Green / white"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "tsn.ca",
+          "url": "https://www.tsn.ca/golf/article/dechambeau-shoots-even-par-72-in-south-africa-on-return-to-european-tour-after-liv-golf-collapse/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "golfmonthly.com",
+          "url": "https://golfmonthly.com/news/sergio-garcia-rejoins-dp-world-tour",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "gulfnews.com",
+          "url": "https://gulfnews.com/sport/liv-golf-bankruptcy-rahm-dechambeau-among-players-owed-millions-1.500668129",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
