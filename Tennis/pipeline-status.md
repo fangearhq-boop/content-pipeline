@@ -1,6 +1,36 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-13
+## Current Run: 2026-12-14
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | NGAF result Landaluce 5-0 champion (atptour.com, tennishead.net, tennisuptodate.com HIGH); ATP year-end rankings Zverev No. 1 Jodar record 155 places (atptour.com official, yahoo sports HIGH); WTA year-end rankings Rybakina No. 1 Andreeva career-high No. 2 (wtatennis.com official, tennis365.com HIGH); Brisbane 2027 full field announced (tennis.com.au official HIGH); United Cup 2027 draw GB vs France/Australia ATP exit rumors (lta.org.uk official, wtatennis.com official HIGH/MEDIUM) |
+| Story History Check | COMPLETE | S1 FOLLOW-UP (Dec 13 NGAF final preview → confirmed result); S2 NEW STORY (ATP year-end rankings standalone); S3 NEW STORY (WTA year-end rankings standalone); S4 FOLLOW-UP (Dec 7 Brisbane initial → full official field); S5 NEW STORY (United Cup 2027 draw released) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 4 T2); bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; full https:// source URLs; atptour.com official for S1+S2; wtatennis.com official for S3+S5; tennis.com.au official for S4; lta.org.uk official for S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, ET posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×1, S3×1, S4×2, S5×1); all ≤280 chars |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; engagement questions |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 imagn concepts across 5 stories; player-name-only search terms |
+| Articles (5) | COMPLETE | article-01 NGAF result (Elena Voss T1 ~550w); article-02 ATP rankings Zverev/Jodar (Marcus Cole T2 ~600w); article-03 WTA rankings Rybakina/Andreeva (Ryan Calloway T2 ~570w); article-04 Brisbane 2027 field (Elena Voss T2 ~520w); article-05 United Cup 2027 draw (Marcus Cole T2 ~530w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — verify-facts.py ran; 14 claims, 27 HIGH; ⚠ image missing warnings (not_started, pre-existing) |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles, 10 images; ⚠ posting window format warnings (pre-existing) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, imagn source |
+| Review Dashboard | COMPLETE | review-dashboard.html — 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | tfr-postplanner-2026-12-14.xlsx (7 posts); tfr-postplanner-tobi-2026-12-14.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 14 section prepended to Tennis/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 4 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3])
+- **Key stories:** Landaluce NGAF champion 5-0 defeating Blanch (T1); Zverev ATP year-end No. 1 first career + Jodar breaks Agassi 28yr record (T2); Rybakina WTA year-end No. 1 Andreeva career-high No. 2 Swiatek drops No. 9 (T2); Brisbane 2027 full field both world No. 1s first time (T2); United Cup 2027 draw GB vs France/Australia ATP exit rumors (T2)
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); posting window format mismatch (pre-existing)
+
+---
+
+## Previous Run: 2026-12-13
 
 | Step | Status | Notes |
 |------|--------|-------|

@@ -1,0 +1,458 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-14",
+  "compiled_at": "2026-12-14T12:14:45.118930+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Landaluce Wins 2026 Next Gen ATP Finals Title — Blanch Runner-Up",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Martín Landaluce 🇪🇸 wins the 2026 Next Gen ATP Finals.\n\nBeats Darwin Blanch 4–0, 4–2, 3–4(4), 4–2. Goes 5-0 through the tournament.\n\nThe second Spaniard to win after Alcaraz. The next generation just officially arrived. #NextGenATPFinals #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NextGenATPFinals",
+            "#Tennis"
+          ],
+          "char_count": 245
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Darwin Blanch: 18 years old.\nLowest-ranked finalist in NGAF history.\nEarned $340,000 as runner-up.\n\nHe came to Reggio Calabria as an outsider and left as the story of the event. 🎾\n\nWatch this kid. #NextGenATPFinals #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NextGenATPFinals",
+            "#Tennis"
+          ],
+          "char_count": 222
+        }
+      ],
+      "facebook": {
+        "long_form": "Martín Landaluce is the 2026 Next Gen ATP Finals champion.\n\nThe 22-year-old Spaniard defeated Darwin Blanch of the USA 4–0, 4–2, 3–4(4), 4–2 in the final at PalaCalafiore in Reggio Calabria on Saturday evening. It capped a perfect 5-0 campaign through the tournament — the fewest games lost by any champion in the event's nine-year history.\n\nLandaluce becomes the second Spaniard to win the Next Gen title, joining Carlos Alcaraz who claimed it in 2021 and went on to win multiple Grand Slams. It's not an insignificant comparison. Landaluce is 22, ranked No. 71, and has the kind of game — aggressive baseline play, strong serve, tactical maturity — that projects to the very top.\n\nFor Blanch, there is no shame in the runner-up finish. The 18-year-old American came into the tournament as the lowest-ranked player in the draw — and the lowest-ranked finalist in NGAF history. He earned $340,000 and, more importantly, the attention of every tennis watcher heading into 2027.\n\nBoth players head toward Brisbane International in January and then the Australian Open. The next generation officially has a champion.\n\nWhat did you think of the tournament? Did Blanch surprise you?\n\n---",
+        "image_caption": "🏆 Landaluce wins the 2026 Next Gen ATP Finals 5-0 — the most dominant campaign in the event's history. The next generation has arrived. 🎾",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-ngaf-final-landaluce-wins-2026-next-gen-atp-finals-title.html",
+        "headline": "Landaluce Wins 2026 Next Gen ATP Finals Title — Defeats Blanch in Dominating Campaign",
+        "word_count": 571
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "A: Champion celebration",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 1",
+          "size_desc": "B: Runner-up portrait",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "ATP Tour official",
+          "url": "https://www.atptour.com/en/news/who-has-won-next-gen-atp-finals-title-december-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "TennisHead",
+          "url": "https://tennishead.net/martin-landaluce-has-a-prediction-hes-certain-will-come-true-about-darwin-blanch-after-winning-the-next-gen-finals/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "TennisUpToDate",
+          "url": "https://tennisuptodate.com/atp/who-needs-ranking-points-martin-landaluce-pockets-540000-after-flawless-next-gen-atp-finals-campaign",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "WHTC",
+          "url": "https://whtc.com/2026/12/13/tennis-landaluce-downs-blanch-to-clinch-next-gen-atp-finals-title/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Next_Gen_ATP_Finals",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "ATP 2026 Year-End Rankings — Zverev No. 1, Jodar Breaks Agassi Record",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "ATP 2026 year-end top 10 is confirmed.\n\nNo. 1: Alexander Zverev — his FIRST year-end No. 1.\nNo. 10: Rafael Jodar — rose 155 places from No. 165.\n\nThat Jodar stat just broke a 28-year-old Andre Agassi record. 🤯 #Tennis #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis",
+            "#ATP"
+          ],
+          "char_count": 222
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2026 ATP year-end top 10 is confirmed, and there are two stories worth talking about.\n\nThe first is Alexander Zverev at world No. 1. It's a milestone that has taken time to arrive — Zverev has been among the sport's best for nearly a decade, winning the ATP Finals, reaching Grand Slam finals, putting together seasons that placed him among the top two or three players in the world. But year-end No. 1 had eluded him until now. He finishes 2026 at the top.\n\nThe second story is Rafael Jodar at No. 10. He started the year ranked No. 165. He ends it in the year-end top 10 — a rise of 155 places that breaks Andre Agassi's 28-year-old record for the biggest year-end jump into the top 10. That is a remarkable statistic from any angle.\n\nThe full year-end top 10: Zverev, Sinner, Alcaraz, Shelton, Medvedev, Fils, Cobolli, Tiafoe, Fritz, Jodar.\n\nThree Americans in the top 10. Alcaraz at No. 3. Sinner at No. 2 despite being out since Wimbledon. It is a genuinely competitive top 10 heading into 2027.\n\nWhat do you make of the final rankings? Surprised by any of them?\n\n---",
+        "image_caption": "📊 ATP 2026 year-end No. 1: Alexander Zverev — his first. And Rafael Jodar went from No. 165 to No. 10, breaking a 28-year Agassi record. What a year it's been.",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-atp-2026-year-end-rankings-zverev-no-1-jodar-record-rise.html",
+        "headline": "ATP 2026 Year-End Rankings: Zverev No. 1, Jodar Breaks Agassi's 28-Year Record",
+        "word_count": 577
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2",
+          "size_desc": "A: Zverev action",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "B: Jodar action",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/articles/final-top-10-rankings-2026-150000688.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ATP Tour official",
+          "url": "https://www.atptour.com/en/news/jodar-year-end-top-10-record-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "TennisHead",
+          "url": "https://tennishead.net/how-the-atp-top-10-rankings-at-the-end-of-2026-compared-to-those-from-2016/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "WTA 2026 Year-End Rankings — Rybakina No. 1, Andreeva Career-High No. 2",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "WTA 2026 year-end top 10 is in.\n\nNo. 1: Rybakina (started the year No. 5)\nNo. 2: Andreeva (career high)\nNo. 3: Sabalenka\nNo. 9: Swiatek (her worst year-end since 2020)\n\nThe rankings have been reshuffled. 📊 #WTA #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#WTA",
+            "#Tennis"
+          ],
+          "char_count": 218
+        }
+      ],
+      "facebook": {
+        "long_form": "The WTA 2026 year-end rankings are in — and the tour looks very different from how it started the year.\n\nElena Rybakina closes as world No. 1. She began 2026 ranked No. 5 and had the best season of her career, eventually winning the WTA Finals to claim the top spot. Mirra Andreeva ends at a career-high No. 2 — the WTA Finals champion who turned a breakthrough year into a confirmed elite status at age 18 or 19.\n\nAryna Sabalenka is at No. 3. She started the year at No. 1.\n\nThen there's Iga Świątek at No. 9 — her worst year-end ranking since 2020. Down seven places from where she started. For a player who dominated the sport from 2022 to 2025, it's a significant drop.\n\nThe year's biggest individual riser is Alex Eala, up 38 spots — a great story for young Filipino tennis. Emma Raducanu falls 79 places after a shin fracture shortened her season, though she returns for 2027 on a protected ranking.\n\nThe WTA has been reshuffled. Melbourne in January will be a very interesting opening act.\n\nWho do you think emerges as the No. 1 player in 2027?\n\n---",
+        "image_caption": "Rybakina ends 2026 as WTA world No. 1 🎾 Andreeva career-high No. 2. Swiatek drops to No. 9 — her worst year-end since 2020. The rankings have been completely rewritten.",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-wta-2026-year-end-rankings-rybakina-no-1-andreeva-career-high.html",
+        "headline": "WTA 2026 Year-End Rankings: Rybakina No. 1, Andreeva Career-High No. 2, Swiatek Falls to No. 9",
+        "word_count": 605
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3",
+          "size_desc": "A: Rybakina action",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 3",
+          "size_desc": "B: Andreeva action",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "WTA official",
+          "url": "https://www.wtatennis.com/news/4609878/rankings-watch-andreeva-ends-year-at-no-2-andreescu-continues-resurgence",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/articles/wta-top-10-looks-end-130000469.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Tennis365",
+          "url": "https://www.tennis365.com/wta-tour/2026-wta-rankings-winners-losers-elena-rybakina-4-iga-swiatek-7-alex-eala-38-emma-raducanu-79",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Brisbane International 2027 Full Field Announced — Both World No. 1s Headline",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "Brisbane International 2027 field is confirmed. 🎾\n\nMen: Zverev (No. 1), Medvedev (defending champ), Fritz, Fonseca\nWomen: Rybakina (No. 1), Sabalenka (3-time champ, chasing history), Andreeva, Swiatek, Osaka\n\nBoth world No. 1s. Jan 3–10. #BrisbaneInternational",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#BrisbaneInternational"
+          ],
+          "char_count": 260
+        },
+        {
+          "label": "Post 4-2",
+          "text": "Sabalenka has won Brisbane twice. She's coming back for 2027.\n\nIf she wins, she becomes the first three-time Brisbane champion.\n\nThe AO build-up starts Jan 3 and it's already compelling. #BrisbaneInternational #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#BrisbaneInternational",
+            "#Tennis"
+          ],
+          "char_count": 217
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2027 Brisbane International is shaping up to be one of the best January warm-up events in recent memory.\n\nThe full field is confirmed for January 3–10 at Queensland Tennis Centre, and for the first time in the event's history, both the men's and women's world No. 1s — Alexander Zverev and Elena Rybakina — will compete in the same tournament.\n\nOn the women's side, the headline storyline beyond Rybakina defending her status is Aryna Sabalenka going for three. She's won Brisbane twice and comes back as the hungriest player in the field. Add Mirra Andreeva, Jessica Pegula, Iga Swiatek, and Naomi Osaka and you have a draw that wouldn't look out of place in a Grand Slam.\n\nThe men's field brings Daniil Medvedev back to defend his 2026 title. Joao Fonseca — one of the most exciting young players on tour — is in the draw. Taylor Fritz, De Minaur, Nakashima, and Tien round it out.\n\nLocal fans get Kimberly Birrell in the draw, earning direct entry after climbing to No. 47 in the world. That's a great story for Queensland tennis.\n\nWhich Brisbane match are you most looking forward to?\n\n---",
+        "image_caption": "🎾 Brisbane International 2027 — Zverev AND Rybakina both competing for the first time ever. Sabalenka chasing three in a row. Jan 3–10. The tennis year is almost back.",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-brisbane-international-2027-full-field-announced.html",
+        "headline": "Brisbane International 2027: Full Field Announced — Zverev and Rybakina Both Headline",
+        "word_count": 434
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4",
+          "size_desc": "A: Sabalenka action",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 4",
+          "size_desc": "B: Zverev action",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "Tennis Australia official",
+          "url": "https://www.tennis.com.au/brisbane-international/news/2026/12/brisbane-international-2027-full-field-announced",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "TennisTourTalk",
+          "url": "https://tennistourtalk.com/139782/brisbane-international-2027-full-field-announced",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "The First Serve",
+          "url": "https://www.thefirstserve.com.au/post/brisbane-international-2027-full-field-announced",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "United Cup 2027 Group Draw Released — GB Gets France, Raducanu Set to Feature",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "United Cup 2027 draw is out. 🎾\n\nGB (Raducanu) in Sydney Group D vs. France and Australia.\nUSA (Gauff) in Perth Group A vs. Croatia and Kazakhstan.\n\nAlso: ATP reportedly wants to EXIT the United Cup. 2027 may be the last men's edition. 👀 #UnitedCup",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#UnitedCup"
+          ],
+          "char_count": 247
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2027 United Cup draw is out — and there's both a compelling group stage and a significant cloud hanging over the event.\n\nGreat Britain drew Sydney Group D, where Emma Raducanu and Arthur Fery will face France and host nation Australia. It's a tough group. France has the depth; Australia has the home-crowd advantage. If Raducanu is fully fit after her shoulder fracture earlier in the year, GB has a genuine shot at advancing.\n\nUSA draw Perth Group A with Croatia and Kazakhstan, and with Coco Gauff headlining, they come in as group favourites.\n\nBut the news that is generating the most discussion isn't the draw itself — it's the reports that the ATP wants to withdraw from the United Cup, potentially making 2027 the final edition with men's competition. Tennis Australia has not confirmed the reports, but the rumor has been consistent enough to be taken seriously. If true, it would represent a significant loss for the event's long-term viability.\n\nWe'll keep an eye on this. In the meantime, the matches start January 1.\n\nDo you think the United Cup is worth saving — and what would you change about it?\n\n---",
+        "image_caption": "United Cup 2027 draw is out 🎾 GB (Raducanu) vs. France and Australia. USA (Gauff) in Perth. And ATP withdrawal rumors are circling — 2027 could be the last men's edition.",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-united-cup-2027-group-draw-raducanu-gauff-atp-exit-rumors.html",
+        "headline": "United Cup 2027 Groups Set: Raducanu Faces France and Australia; ATP Exit Rumors Surface",
+        "word_count": 512
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5",
+          "size_desc": "A: Raducanu action",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 5",
+          "size_desc": "B: Gauff action",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "LTA official",
+          "url": "https://www.lta.org.uk/fan-zone/united-cup/gb-drawn-against-france-and-australia-with-emma-raducanu-and-arthur-fery-set-to-star/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "WTA official",
+          "url": "https://www.wtatennis.com/news/4607952/united-cup-draw-coco-gauff-linda-noskova-maja-chwalinska-headline-2027-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "TooManyRackets",
+          "url": "https://toomanyrackets.com/united-cup-tennis/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 10
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

@@ -3,6 +3,17 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 14, 2026
+
+| 2026-12-14 | Landaluce wins 2026 Next Gen ATP Finals — defeated Blanch 4–0, 4–2, 3–4(4), 4–2; 5-0 campaign, fewest games lost in NGAF history; second Spaniard to win after Alcaraz 2021; $540,000 (undefeated bonus); Blanch $340,000 runner-up, lowest-ranked finalist in event history. Sources: atptour.com, tennishead.net, tennisuptodate.com, whtc.com | T1 | X×2, FB, Article | Elena Voss; FOLLOW-UP (Dec 13 NGAF final preview) |
+| 2026-12-14 | ATP 2026 year-end rankings — Zverev No. 1 (first year-end No. 1 career); Sinner No. 2; Alcaraz No. 3; Shelton No. 4; Medvedev No. 5; Fils No. 6; Cobolli No. 7; Tiafoe No. 8; Fritz No. 9; Jodar No. 10 (rose 155 places from No. 165, breaks Agassi 28-year record). Sources: atptour.com official, yahoo sports, tennishead.net | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-14 | WTA 2026 year-end rankings — Rybakina No. 1 (started year No. 5); Andreeva career-high No. 2 (WTA Finals champion); Sabalenka No. 3; Gauff No. 4; Pegula No. 5; Swiatek No. 9 (worst year-end since 2020, down 7); Eala +38 biggest riser; Raducanu -79 (shin fracture). Sources: wtatennis.com official, yahoo sports, tennis365.com | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-14 | Brisbane International 2027 full field announced — Jan 3–10 Queensland Tennis Centre; men: Zverev (No. 1), Medvedev (defending), Fritz, De Minaur, Fonseca, Nakashima, Tien; women: Rybakina (No. 1), Sabalenka (3-time champion, chasing three-peat), Andreeva, Pegula, Swiatek, Osaka; Birrell direct entry at No. 47; first time both world No. 1s compete simultaneously. Sources: tennis.com.au official, tennistourtalk.com | T2 | X×2, FB, Article | Elena Voss; FOLLOW-UP (Dec 7 Brisbane field build-up) |
+| 2026-12-14 | United Cup 2027 group draw — Jan 1–10 Perth and Sydney; GB (Raducanu, Fery) in Sydney Group D vs France and Australia; USA (Gauff) in Perth Group A vs Croatia and Kazakhstan; ATP withdrawal rumors reported (potentially final men's edition) — not confirmed by Tennis Australia. Sources: lta.org.uk official, wtatennis.com official, toomanyrackets.com | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
+
 ## December 13, 2026
 
 | 2026-12-13 | NGAF Final — Landaluce vs. Blanch at PalaCalafiore Reggio Calabria, 17:00 CET (11:00 AM ET); No. 1 seed Martín Landaluce (ESP, 22) beat Sakamoto 4-0, 3-4(4), 4-2, 4-3(4) in semis; Darwin Blanch (USA, 18) upset Kumstat 1-4, 4-1, 4-3(7), 4-2; Blanch = lowest-ranked finalist in event history; Blanch win would make him third American NGAF champion. Sources: atptour.com, tennismajors.com, tenniswatcher.com | T1 | X×2, FB, Article | Elena Voss; FOLLOW-UP (Dec 12 NGAF semifinals) |
