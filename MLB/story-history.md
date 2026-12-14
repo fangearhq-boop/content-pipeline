@@ -5,6 +5,65 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 14, 2026
+
+### Story 1: Lockout Day 13 — December 17 Is the Last Session Before the Holiday Break
+- **Date:** 2026-12-14
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (lockout Day 13; Dec 17 political pressure angle; holiday break risk)
+- **Angle:** Day 13 of lockout. 12 House Dems sent letter urging resolution. AZ Gov. Hobbs and Cactus League letter sent. MLBPA on board with re-seeding concept. Salary cap remains the central dispute. Dec 17 session is last before holiday break.
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 17 session outcome
+  - Holiday break — any progress or silence
+  - January CBA talks resumption date
+
+### Story 2: Mookie Betts, Bobby Witt Jr. Break Silence on the Lockout
+- **Date:** 2026-12-14
+- **Tier:** 2
+- **Classification:** PLAYER VOICES (Mookie Betts/Witt Jr. quotes; player-team contact ban)
+- **Angle:** Mookie Betts "I hope, I pray we do" re: not losing games; "above my pay grade" on specifics. Bobby Witt Jr. "obviously not normal." Max Muncy also quoted. Player-team contact ban in effect.
+- **Content Produced:** Article (article-02, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - More player quotes as lockout extends
+  - Impact on team-player relationships
+  - Player association solidarity angles
+
+### Story 3: Pete Crow-Armstrong — Unanimous NL MVP, Wild Card Exit
+- **Date:** 2026-12-14
+- **Tier:** 2
+- **Classification:** ANALYSIS (Crow-Armstrong MVP recap + Wild Card failure context)
+- **Angle:** Unanimous NL MVP (all 30 votes). 45 HR, 41 SB, .280/.372/.570, 10.6 fWAR (MLB leader). 40-40 club (7th ever, first Cubs). 2nd straight Gold Glove. Cubs swept in Wild Card by Padres. How do you build around a transcendent player who can't get past the first round?
+- **Content Produced:** Article (article-03, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Cubs offseason moves once lockout ends
+  - Crow-Armstrong extension discussions
+  - 40-40 club historical comparison pieces
+
+### Story 4: 2027 HOF Ballot — Buster Posey Leads 27-Name Class, Results January 19
+- **Date:** 2026-12-14
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (HOF ballot; Posey first-year candidacy; Veterans Committee Baker+Bochy)
+- **Angle:** 27 names on 2027 ballot (14 newcomers, 13 holdovers). Posey leads as first-year candidate (.302, 158 HR, 45 WAR, NL MVP 2012, 3x WS, OPS+ 129 — 2nd all-time catchers). Utley at 59.1%. A-Rod 6th year. Baker + Bochy elected Veterans Committee Dec 6 (unanimous). Results Jan 19 MLB Network. Induction July 25.
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Jan 19 results announcement
+  - Posey first-ballot analysis
+  - Utley trajectory tracking
+
+### Story 5: 46 Free Agents Frozen — Hot Stove Goes Cold, Winter Meetings Canceled
+- **Date:** 2026-12-14
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (free agents frozen; Winter Meetings canceled; Arozarena/Lowe updates)
+- **Angle:** Winter Meetings canceled for first time since 1994. 46 FAs frozen. Arozarena (26 HR, 5.7 WAR, 6 consecutive 20-20, declined $15.65M QO, $90-135M projection, BJ/PHI/BOS frontrunners) waiting. Lowe (35 HR, 4.9 fWAR) waiting. MLBPA $519M assets/$415M cash. Owners $2.25-2.5B reserves.
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Market movement when lockout ends
+  - Arozarena signing destination
+  - Impact on spring training roster construction
+
+---
+
 ## December 13, 2026
 
 ### Story 1: Lockout Day 12 — Four Days Until the Next Session
