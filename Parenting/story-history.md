@@ -2,6 +2,16 @@
 
 ---
 
+## December 14, 2026
+
+| 2026-12-14 | StreamerBrightz Lighted Tassels Recalled Over Coin Battery Hazard — CPSC Recall #27-135; BRIGHTZ LLC; ~83,615 units; models I2731 and I2731-AM; bike/scooter handlebar tassels; coin batteries easily accessible; violates Reese's Law; sold Target/Dick's/Academy March 2024–Oct 2026 ~$15; remedy: stop use, call 877-373-9156 or recall@brightz.com for full refund; no injuries reported; sources cpsc.gov official | T1 | X×2, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-14 | Teen Energy Drink Daily Use Up 65% — Journal of Adolescent Health study: 10th-grader daily use 13.2% (2021) → 21.8% (2026); 65% relative jump; 1 in 8 teens daily; AAP: under-18 avoid entirely, 100 mg/day max; preliminary AHA-linked study links energy drinks to cardiac arrest in young people; winter break hook; sources medicalxpress.com, parriva.com, elestoque.org | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-14 | COS Winter Break Starts Dec. 21 — D11 confirmed Dec. 21 – Jan. 5, 2027; D20/D49 unconfirmed (verify at d20.org / d49.org); one week away; COS activities: Sertich Ice Arena, CMZoo Electric Safari through Jan 1, PPLD storytimes, North Pole/Santa's Workshop through Dec 24, YMCA camps; sources i25brief.com, D11 official calendar PDF | T2 | X×2, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-14 | Free Bob Telmosse Foundation Christmas Giveaway Dec. 19 — annual free holiday giveaway; every child gets book, stuffed animal, toy + chance to win bike; food bags for families; Dec 19 9 AM–3 PM; children must attend in person; free; exact address unconfirmed (MEDIUM confidence — verify at bobtelmossefoundation.org); sources gazette.com, visitcos.com | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-14 | Colorado Springs Philharmonic Christmas Symphony Dec. 19–20 — Pikes Peak Center for the Performing Arts; Friday Dec 19 and Saturday Dec 20, 2026; family-friendly; ticket prices and times unconfirmed (MEDIUM confidence — verify at coloradospringsphilharmonic.org); sources gazette.com, axios.com | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
+---
+
 ## December 13, 2026
 
 | 2026-12-13 | Multiple LED Finger Light Toy Brands Recalled Over Battery Ingestion Hazard — CPSC recall; button-cell battery ingestion hazard; nearly 180,000 units; brands: Oitnlaughter, POPOOO, Bamamon, California Cade Electronic; sold on Amazon; remedy: stop use, return for refund via Amazon; sources cpsc.gov official | T1 | X×2, FB, Article | Jamie Rivera; NEW STORY |

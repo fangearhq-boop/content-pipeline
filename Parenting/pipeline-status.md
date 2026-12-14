@@ -1,5 +1,35 @@
 # COS Parenting — Pipeline Status
 
+## Current Run: 2026-12-14
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | StreamerBrightz recall CPSC #27-135 (cpsc.gov official HIGH); Teen energy drink 65% jump (Journal of Adolescent Health via medicalxpress/parriva MEDIUM; AAP guidance HIGH); COS winter break D11 Dec 21–Jan 5 (D11 official calendar HIGH; D20/D49 unconfirmed MEDIUM); Bob Telmosse Christmas Giveaway Dec 19 (Gazette listing MEDIUM; address unconfirmed LOW); COS Philharmonic Christmas Symphony Dec 19–20 (Gazette + Axios MEDIUM; ticket prices unconfirmed LOW) |
+| Story History Check | COMPLETE | S1 NEW STORY (StreamerBrightz recall not prev. covered; distinct from LED finger lights Dec 13 and SHEIN Dec 12); S2 NEW STORY (energy drink daily use study not prev. covered); S3 NEW STORY (winter break calendar/planning distinct from Dec 12 winter break events guide); S4 NEW STORY (Bob Telmosse giveaway not prev. covered); S5 NEW STORY (Philharmonic Christmas Symphony not prev. covered) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 4 T2); bylines: Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM/LOW confidence tags; cpsc.gov official URL for S1; full source URLs; confidence caveats for S4 and S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×1, S3×2, S4×1, S5×1); all ≤280 chars (fixed S4 from 290→260); 4 required hashtags each |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; 0 exclamation marks in body; contractions; engagement questions; no hashtags |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts across 5 stories; clean bottom third; no celebrity likenesses; gemini-2.5-flash-image |
+| Articles (5) | COMPLETE | article-01 StreamerBrightz recall (Jamie Rivera T1 ~620w); article-02 Teen energy drinks (Sarah Morales T2 ~590w); article-03 Winter break dates (Jamie Rivera T2 ~570w); article-04 Bob Telmosse giveaway (Sarah Morales T2 ~440w); article-05 Philharmonic (Jamie Rivera T2 ~490w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 82 claims; image missing warnings expected (images not generated); address unconfirmed S4 noted LOW |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles, 10 images; 2 official URL sources detected; posting window warnings (pre-existing format mismatch) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, gemini base_only, model gemini-2.5-flash-image |
+| Review Dashboard | COMPLETE | review-dashboard.html — 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-12-14.xlsx (7 posts); cosp-postplanner-tobi-2026-12-14.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 14 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 4 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4])
+- **Key stories:** StreamerBrightz lighted tassels recalled 83,615 units coin battery hazard CPSC #27-135 (T1); teen energy drink daily use up 65% AAP guidance for under-18 (T2); D11 winter break Dec 21–Jan 5 confirmed + COS activities guide (T2); Bob Telmosse Foundation free Christmas giveaway Dec 19 toys/food (T2); COS Philharmonic Christmas Symphony Dec 19–20 Pikes Peak Center (T2)
+- **Issues:** WordPress proxy 403 (known); dashboard push blocked (content-dashboards not authorized, known); posting window format mismatch (pre-existing); FB posts not parsed by postplanner export (pre-existing); S4 event address unconfirmed (verify at bobtelmossefoundation.org before publishing)
+
+---
+
 ## Current Run: 2026-12-13
 
 | Step | Status | Notes |
