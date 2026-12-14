@@ -2226,3 +2226,42 @@
 - **Key facts:** 13 games Dec. 11; Heat 139, Cavs 89; Mavs 129, Blazers 95 (Flagg 25 pts); Pistons 110, 76ers 93; Wizards 106, Pacers 105 (Young 26/12)
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-12-14
+
+### STORY 1: Wembanyama 46/15/8 — Spurs Overcome 24-Point Deficit in OT vs Clippers
+- **Tier:** 1
+- **Category:** San Antonio Spurs / Victor Wembanyama / Los Angeles Clippers / Game Recap / OT
+- **Key facts:** Spurs 111, Clippers 106 OT; Wembanyama 46pts 15reb 8ast; down 55-31 first half; 8th 40pt game of season; 20th fastest to 5,000 career pts; Spurs 21-5; hip contusion cleared pre-game
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Dec. 15 Trade Window — 77 Players Eligible; Porzingis, Sabonis, Harden in Play
+- **Tier:** 1
+- **Category:** NBA Trade Rumors / Dec. 15 Trade Eligibility / Golden State Warriors / Sacramento Kings
+- **Key facts:** 77 players eligible Dec 15; Warriors "determined" to trade Porzingis; Kings 3-20 (NBA worst); Christie fired Dec 3; Woodson interim HC; Sabonis reportedly available; Harden/Irving/Randle eligible; Pacers seeking deal (Shams)
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Michael Porter Jr. 28pts Pelicans Debut — Pelicans 122-110 Kings
+- **Tier:** 1
+- **Category:** New Orleans Pelicans / Michael Porter Jr. / Brooklyn Nets / Sacramento Kings / NBA Trades
+- **Key facts:** MPJ 28pts 7reb debut; Pelicans snap 3-game skid; Murphy III "shocked" by trade; Kings 3-20
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: SGA 32pts — Thunder 116-110 Raptors
+- **Tier:** 2
+- **Category:** Oklahoma City Thunder / Shai Gilgeous-Alexander / Toronto Raptors / NBA Results
+- **Key facts:** SGA 32pts; Thunder 4th-qtr rally; OKC without Jalen Williams (fractured fibula) + Cason Wallace all season
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Tatum 36/11 — Celtics 115-110 Nets (Post-Cup Return)
+- **Tier:** 2
+- **Category:** Boston Celtics / Jayson Tatum / Brooklyn Nets / NBA Cup / Game Recap
+- **Key facts:** Tatum 36pts 11ast; White 22pts off bench; Nets led 55-47 at half; Boston rallied; Murphy III + Poole "trade pending" in Nets injury report
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
