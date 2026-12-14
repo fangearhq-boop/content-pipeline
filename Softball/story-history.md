@@ -6101,3 +6101,57 @@ _This file tracks every story covered, the angle used, content produced, and fol
 - **Follow-Up Opportunities:**
   - Dec 15 portal close recap
   - Full sprint winners and losers analysis
+
+---
+
+## Pipeline Run: 2026-12-14
+
+### Story 1: Final 24 Hours — The Portal Window Closes Tomorrow
+- **Date:** 2026-12-14
+- **Tier:** 1
+- **Classification:** FOLLOW UP (portal Dec 1–15 window; last full day Dec 14; portal closes Dec 15)
+- **Angle:** Twenty-four hours remain. Coaches made first in-person contacts yesterday when dead period ended. Today is the last full recruiting day. 147 portal players; ~3–4 still uncommitted. Davis, Oklahoma, LSU all have 24 hours to close their open questions.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Portal close recap Dec 15
+  - Winners and losers analysis after window closes
+
+### Story 2: Saylor Davis — Day 14, Decision Arrives Today or Tomorrow
+- **Date:** 2026-12-14
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1 — Day 14; in-person visits underway since Dec 12; portal closes tomorrow)
+- **Angle:** Day 14. Portal closes tomorrow. Coaches arrived in person Dec 13. Arizona frontrunner. Ole Miss, Auburn, Texas A&M competing. Oklahoma State LHP with 3 years eligibility — decision today or tomorrow morning at latest.
+- **Content Produced:** Article (article-02, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected Dec 14-15)
+  - Portal close story — did she decide before window closed?
+
+### Story 3: Texas Tech Names Tara Archibald Co-Head Coach
+- **Date:** 2026-12-14
+- **Tier:** 2
+- **Classification:** NEW STORY (Glasco succession plan announced Nov 17, 2026 — not previously covered in this content cycle)
+- **Angle:** Texas Tech named Tara Archibald (Glasco's daughter, pitching coach since 2024) as co-head coach and successor Nov 17. No retirement timetable. Texas Tech was 2026 WCWS runner-up. Staff updated: Cottrill and Pendley in; Veach and Kowalick out.
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Glasco retirement announcement when it comes
+  - Archibald's first full season performance
+
+### Story 4: Texas's Three-Peat Roster Takes Shape
+- **Date:** 2026-12-14
+- **Tier:** 2
+- **Classification:** NEW STORY (Texas 2027 offseason building; 3-peat context; not previously covered this cycle)
+- **Angle:** Texas back-to-back WCWS champion (beat Texas Tech 2-0 in June; Teagan Kavan 4-1 1.47ERA closer). Atwood graduated + drafted 7th (Athletes Unlimited). Added Swan (ASU catcher, All-Big 12), Torres (FSU infielder), Lincoln (Texas Tech pitcher), Fremin (SLU) as associate HC. Three-peat machine reloading.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Texas 2027 preseason ranking
+  - Three-peat attempt narrative spring 2027
+
+### Story 5: Final Portal Report Card — Grades Before the Window Closes
+- **Date:** 2026-12-14
+- **Tier:** 2
+- **Classification:** FOLLOW UP (portal scoreboard tracking; prior grades Dec 10–13; final pre-close edition)
+- **Angle:** Final grades: Tennessee A, Florida A, Texas A (upgraded), Texas Tech B+, LSU B+ (needs pitcher), Arizona B (needs Davis), Oklahoma B (needs arm). Grades flip or hold Saturday. Texas upgraded to A with Swan + Torres + Lincoln additions.
+- **Content Produced:** Article (article-05, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Post-portal final grades Dec 15
+  - Winners/losers deep dive after window closes
