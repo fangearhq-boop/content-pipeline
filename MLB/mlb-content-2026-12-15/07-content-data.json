@@ -1,0 +1,257 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-15",
+  "compiled_at": "2026-12-15T10:19:58.622740+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Lockout Day 14 — Dec 17 Session Is the Last Before Christmas",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "The MLB lockout enters Day 14 with no deal and two days until the last scheduled session of the year. MLB and MLBPA meet Wednesday, December 17 — the final negotiating window before the Christmas and New Year's break. If nothing gets done Wednesday, the next serious negotiating push doesn't start until January. Meanwhile, Congress has set a December 23 deadline for Commissioner Manfred to answer nine questions from House Democrats. The antitrust exemption debate is growing louder. The salary cap is still the wall. Pitchers and catchers are still 60 days away.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "MLB lockout: Day 14.\n\nThe last session before Christmas is Wednesday, Dec. 17.\n\nAfter that, no talks until January.\n\nCongress has set a Dec. 23 deadline for Manfred to respond.\n\nThe salary cap is still the wall. Nothing has moved.",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 230
+        },
+        {
+          "label": "Post 1-2",
+          "text": "P&C is Feb. 13. Opening Day is March 25.\n\nIf this lockout matches 2021-22 (99 days), Spring Training would be threatened by mid-March.\n\nThat's 90 days away. #MLB",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 161
+        },
+        {
+          "label": "Post 1-3",
+          "text": "Congress gave Manfred until Dec. 23 to answer 9 questions.\n\nThey also raised the possibility of removing baseball's antitrust exemption.\n\nThe owners' leverage just got more complicated. #MLB",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 190
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-lockout-day-14-dec17-session.html",
+        "headline": "Lockout Day 14: The Last Session Before Christmas Arrives Wednesday",
+        "word_count": 687
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Lockout Day 14\n\n#### Concept 1A — Social Hero (1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"MLB stadium empty seats winter\"\n- **Use:** Story 1 social hero — lockout Day 14\n- **Art direction:** Empty ballpark in winter light. Quiet, cold, frozen. The locked-out vibe. No action, just stillness.\n\n#### Concept 1B — Facebook Image Caption (1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Rob Manfred MLB commissioner\"\n- **Use:** Story 1 FB image caption — commissioner, negotiations\n- **Art direction:** Manfred in formal setting, press conference or podium. Clean background.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Lockout Day 14\n- **[HIGH]** MLB lockout started December 2, 2026, 12:01 AM ET (mlb.com official)\n- **[HIGH]** Day 14 as of December 15, 2026\n- **[HIGH]** Last session: December 10, New York (MLBPA rejected 154-game season and best-of-7 DS)\n- **[HIGH]** No progress on salary cap: MLB proposes $258.2M ceiling, $180.2M floor; MLBPA refuses any cap\n- **[HIGH]** Next session: December 17 (last before holiday break)\n- **[HIGH]** 12 House Democrats sent letter to Manfred December 10 with 9 questions; deadline December 23\n- **[HIGH]** Arizona Gov. Katie Hobbs + Cactus League wrote letter about Spring Training fiscal concerns\n- **[HIGH]** P&C February 13, 2027; Opening Day March 25, 2027\n- **[HIGH]** MLBPA on board with playoff re-seeding concept (non-core economic issue)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Congress Puts MLB's Antitrust Exemption in the Crosshairs",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "House Democrats are asking pointed questions. Twelve lawmakers sent Commissioner Manfred a letter on December 10 with nine questions and a December 23 deadline for answers. Some are going further — a bill has been introduced that would remove MLB's century-old antitrust exemption by declaring that professional baseball is subject to federal antitrust laws. Sportico analysis notes that the exemption itself wouldn't directly affect the lockout (which is covered by labor law, not antitrust law). But Congressional pressure — and the threat that the exemption goes away — is a new variable owners have to weigh alongside the salary cap fight.",
+      "posting_window": "10:30 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "12 House Democrats sent Rob Manfred 9 questions about the lockout.\n\nDeadline: December 23.\n\nA separate bill would remove MLB's antitrust exemption entirely.\n\nThe salary cap fight just got political. #MLB",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 203
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-antitrust-exemption-congress.html",
+        "headline": "Baseball's Antitrust Exemption Is Under Fire — What It Means for the Lockout",
+        "word_count": 653
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Antitrust Exemption\n\n#### Concept 2A — Social / Article Hero (1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Congress Capitol baseball\"\n- **Use:** Story 2 social — antitrust exemption / Congressional angle\n- **Art direction:** Capitol building exterior or Congress in session with baseball imagery. Political/legal tension.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Antitrust Exemption\n- **[HIGH]** 12 House Dems led by Dave Min and Mark Pocan sent Manfred letter Dec 10 (thesource.com)\n- **[HIGH]** Congressional deadline: December 23 for written responses to 9 questions\n- **[HIGH]** Bill introduced: would subject organized professional baseball to federal antitrust laws\n- **[HIGH]** Sportico analysis: antitrust exemption doesn't directly cover the lockout; nonstatutory labor exemption is the actual legal shield\n- **[HIGH]** MLB filed antitrust lawsuit November 25, 2026 against MLBPA (seeking declaration lockout doesn't violate antitrust)\n- **[MEDIUM]** Congressional pressure is a political variable, not direct legal threat to this specific lockout",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Buster Posey and the 2027 HOF Ballot — January 19 Is the Verdict",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Ballots have been mailed. The 2027 BBWAA Hall of Fame vote is in progress, with results coming January 19 on MLB Network. Buster Posey leads the class of newcomers. The case: .302 career average, 158 HR, 45.0 WAR, NL MVP 2012, NL ROY 2010, three World Series titles (2010/2012/2014), six All-Star selections, OPS+ 129 (second all-time among catchers, behind only Mike Piazza). Chase Utley is at 59.1% — close, but needs 75% to get in. Alex Rodriguez is in his sixth year of eligibility. Dusty Baker and Bruce Bochy have already been elected through the Veterans Committee. January 19 settles the class.",
+      "posting_window": "12:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "2027 HOF ballot reminder:\n\nBuster Posey: .302 avg, 158 HR, 3 World Series, NL MVP 2012, OPS+ 129\n\nChase Utley: 59.1% last ballot (needs 75%)\n\nResults January 19 on MLB Network.",
+          "posting_time": "12:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 176
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-buster-posey-hof-ballot-january.html",
+        "headline": "Buster Posey and the 2027 Hall of Fame Ballot: The Case for January 19",
+        "word_count": 712
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "HOF Ballot — Buster Posey\n\n#### Concept 3A — Social / Article Hero (1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Buster Posey San Francisco Giants\"\n- **Use:** Story 3 social — HOF ballot feature\n- **Art direction:** Posey in Giants uniform, possibly catching or batting. Iconic pose. Clean stadium background.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "HOF Ballot\n- **[HIGH]** 2027 ballot released November 16, 2026 (mlb.com)\n- **[HIGH]** 27 names: 14 newcomers, 13 holdovers\n- **[HIGH]** Voting results announced January 19, 2027 on MLB Network\n- **[HIGH]** Induction ceremony: July 25, 2027 (Cooperstown)\n- **[HIGH]** Buster Posey: .302 career BA, .372 OBP, 158 HR, 729 RBI, ~45 WAR, NL MVP 2012, NL ROY 2010, 3x WS (2010/2012/2014), 6 All-Stars, OPS+ 129 (2nd all-time catchers behind Piazza) (baseball-reference.com)\n- **[HIGH]** Chase Utley: 59.1% last cycle (needs 75%)\n- **[HIGH]** Alex Rodriguez: 6th year on ballot\n- **[HIGH]** Dusty Baker + Bruce Bochy: elected Veterans Committee (Contemporary Era) December 6, 2026 — both unanimous 16/16",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Pete Crow-Armstrong — Baseball's Best Player in 2026",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "The 2026 season is over. Pete Crow-Armstrong was the best player in baseball. The 24-year-old Cubs outfielder won the NL MVP unanimously — all 30 first-place votes. He hit 45 home runs, stole 41 bases (the seventh player in MLB history to reach 40-40), posted a .280/.372/.570 slash line, and led the majors with 10.6 fWAR. He also won his second consecutive Gold Glove. And then the Cubs got swept by the Padres in the Wild Card round, in two games. Crow-Armstrong can't even talk to the Cubs about how to fix that — the lockout prohibits player-team contact. The best player in baseball sits idle, waiting for a deal that hasn't happened yet.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Pete Crow-Armstrong in 2026:\n— 45 HR, 41 SB (40-40 club, 7th ever)\n— Unanimous NL MVP, all 30 votes\n— 10.6 fWAR, MLB leader\n— Cubs swept in the Wild Card by San Diego\n\nBest player in baseball. Can't even talk to his coaches. #Cubs",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 230
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-crow-armstrong-best-player-2026.html",
+        "headline": "Pete Crow-Armstrong Was the Best Player in Baseball in 2026 — and He Can't Even Talk to His Team",
+        "word_count": 636
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Crow-Armstrong MVP\n\n#### Concept 4A — Social / Article Hero (1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Pete Crow-Armstrong Chicago Cubs\"\n- **Use:** Story 4 social — NL MVP feature\n- **Art direction:** Crow-Armstrong in Cubs uniform, outfield or batting. Dynamic shot. MVP energy, age 24.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Crow-Armstrong MVP\n- **[HIGH]** Pete Crow-Armstrong: unanimous 2026 NL MVP (all 30 first-place votes)\n- **[HIGH]** 2026 slash: .280/.372/.570, 45 HR, 41 SB, 107 RBI, 119 R, 31 2B, 8 3B, 162 G\n- **[HIGH]** 10.6 fWAR (MLB leader 2026)\n- **[HIGH]** 40-40 club: 7th player in MLB history; first Cubs player ever\n- **[HIGH]** 2nd straight Gold Glove Award\n- **[HIGH]** Born 2002; age 24\n- **[HIGH]** Cubs swept by Padres in Wild Card round (2026 postseason)\n- **[HIGH]** Player-team contact banned under lockout (player can't discuss with coaches)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Teams Turn to Minor League Signings While the Hot Stove Stays Frozen",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Teams can't sign MLB free agents. They can't make trades involving 40-man roster players. What they can do is sign players to minor league deals — and they are. The Boston Red Sox signed former All-Star reliever Alexis Díaz to a minor league deal with a spring training invite. While $3 billion in pre-lockout spending sits frozen and 46+ major league free agents wait, front offices are working the margins they're allowed to work. It is a workaround, not a solution. The real market remains locked. The real offseason begins when the CBA is done.",
+      "posting_window": "6:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Teams can't sign MLB free agents.\n\nThey can't make trades involving 40-man players.\n\nWhat they can do: sign players to minor league deals.\n\nThe Red Sox just signed Alexis Díaz to a MiLB deal.\n\nThe Hot Stove isn't totally off. #MLB",
+          "posting_time": "6:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 230
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-minor-league-signings-lockout-workaround.html",
+        "headline": "Teams Turn to Minor League Signings While the Hot Stove Stays Frozen",
+        "word_count": 645
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Minor League Signings\n\n#### Concept 5A — Social / Article Hero (1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"minor league baseball spring training\"\n- **Use:** Story 5 social — minor league signings, teams adapt\n- **Art direction:** Players in spring training facility, loose, informal. Minor league environment. The workaround vibe."
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Minor League Signings\n- **[HIGH]** MLB lockout prohibits: trades, MLB FA signings, waivers, arbitration, 40-man transactions\n- **[HIGH]** Minor league signings permitted during lockout\n- **[HIGH]** Red Sox signed Alexis Díaz to minor league deal with spring training invite (particle.news)\n- **[HIGH]** 46+ MLB FAs unsigned (mlbtraderumors.com tracker)\n- **[HIGH]** $3B+ in pre-lockout spending is frozen in MLB-level transactions\n- **[HIGH]** Rule 5 MLB phase postponed indefinitely (originally Dec 9)\n- **[MEDIUM]** Teams are actively working minor league signings to build depth while MLB market frozen\n## Story Classification Notes\n- Story 1: FOLLOW UP (ongoing lockout)\n- Story 2: NEW STORY (Congressional antitrust escalation is new as of Dec 14)\n- Story 3: FOLLOW UP (HOF ballot voting ongoing since Nov 16)\n- Story 4: FOLLOW UP (NL MVP awarded Nov; ongoing lockout context)\n- Story 5: NEW STORY (minor league signings emerging as front-office workaround)",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

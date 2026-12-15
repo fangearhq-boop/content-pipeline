@@ -5,6 +5,55 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 15, 2026
+
+### Story 1: Lockout Day 14 — Dec 17 Session Is the Last Before Christmas
+- **Tier:** 1
+- **Classification:** FOLLOW UP (CBA lockout started Dec 2; Day 14; Dec 17 last session before holiday)
+- **Angle:** Lockout Day 14. Dec 17 is last session before holiday. No progress on salary cap. Congress set Dec 23 deadline for Manfred responses. P&C Feb 13, OD March 25.
+- **Content Produced:** Article (article-01, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 17 session outcome
+  - Manfred response to Congressional questions Dec 23
+
+### Story 2: Congress Puts MLB's Antitrust Exemption in the Crosshairs
+- **Tier:** 2
+- **Classification:** NEW STORY (antitrust exemption bill introduced; Congressional pressure escalating Dec 14)
+- **Angle:** 12 House Dems + Dec 23 deadline + bill to remove antitrust exemption. Sportico: exemption doesn't cover the lockout directly but changes long-term risk calculus.
+- **Content Produced:** Article (article-02, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Manfred Dec 23 response
+  - Antitrust bill progress in Congress
+
+### Story 3: Buster Posey and the 2027 HOF Ballot — January 19 Is the Verdict
+- **Tier:** 2
+- **Classification:** FOLLOW UP (ballot released Nov 16; voting ongoing; results Jan 19)
+- **Angle:** Posey first-year candidate: .302, 158 HR, 45 WAR, NL MVP 2012, OPS+ 129 (2nd all-time catchers). Utley 59.1% last cycle. A-Rod 6th year. Results Jan 19.
+- **Content Produced:** Article (article-03, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - HOF results Jan 19
+  - Posey first-ballot or not analysis
+
+### Story 4: Pete Crow-Armstrong — Baseball's Best Player in 2026
+- **Tier:** 2
+- **Classification:** FOLLOW UP (NL MVP awarded Nov; Wild Card exit; lockout context)
+- **Angle:** Unanimous NL MVP, .280/.372/.570, 45 HR, 41 SB, 10.6 fWAR. Cubs swept in Wild Card. Can't talk to coaches (lockout). Best player in baseball sits idle.
+- **Content Produced:** Article (article-04, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Cubs offseason moves when lockout ends
+  - Crow-Armstrong 2027 season preview
+
+### Story 5: Teams Turn to Minor League Signings While the Hot Stove Stays Frozen
+- **Tier:** 2
+- **Classification:** NEW STORY (MiLB signings emerging as front-office workaround; Red Sox sign Díaz)
+- **Angle:** Lockout prohibits 40-man transactions but allows MiLB deals. Red Sox signed Alexis Díaz to MiLB deal. 46+ FAs frozen. Teams working margins available.
+- **Content Produced:** Article (article-05, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Volume of MiLB signings as lockout continues
+  - Post-lockout market explosion
+
+---
+
 ## December 14, 2026
 
 ### Story 1: Lockout Day 13 — December 17 Is the Last Session Before the Holiday Break
