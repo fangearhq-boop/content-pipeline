@@ -3,6 +3,60 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2026-12-15
+
+### Story 1: The Portal Closes Today — Midnight Ends the December Window
+- **Date:** 2026-12-15
+- **Tier:** 1
+- **Classification:** FOLLOW UP (portal Dec 1–15 window; TODAY is the final day; portal closes midnight)
+- **Angle:** Final day of the December portal window. 149 players entered. ~5 uncommitted. Coaches in person for last time. Arizona/OU/LSU have final-day open questions. Class of 2027 locks tonight.
+- **Content Produced:** Article (article-01, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Portal close recap — who committed in final hours
+  - Full December winners/losers post-mortem
+
+### Story 2: Saylor Davis — The 15-Day Wait Ends Today
+- **Date:** 2026-12-15
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1 — Day 15; portal closes midnight; Arizona frontrunner)
+- **Angle:** Fifteen days in the portal. Arizona frontrunner. Ole Miss/Auburn/Texas A&M competed in person since Dec 12. Portal closes tonight. Davis commits or window ends — story closes either way.
+- **Content Produced:** Article (article-02, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement location
+  - Impact on Arizona rotation for 2027
+
+### Story 3: Oklahoma Needs an Answer Before Midnight
+- **Date:** 2026-12-15
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU portal needs throughout December)
+- **Angle:** OU has the most impressive returning nucleus (Wells/Kavan/Hutchens/No.1 class) but needs a veteran arm. Final day push.
+- **Content Produced:** Article (article-03, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - OU rotation announcement post-portal
+  - Spring practice roster preview
+
+### Story 4: LSU's Final Portal Day — Does the Pitching Answer Arrive?
+- **Date:** 2026-12-15
+- **Tier:** 2
+- **Classification:** FOLLOW UP (LSU portal Dec; Heavener gone; needs pitcher)
+- **Angle:** LSU built well (Pickens twins, Winchell, No.1 class) but Heavener gap (2.81 ERA, 128K) unresolved. Final day.
+- **Content Produced:** Article (article-04, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - LSU pitching resolution post-portal
+  - SEC rotation comparison spring 2027
+
+### Story 5: Final Portal Grades — December Is Over
+- **Date:** 2026-12-15
+- **Tier:** 2
+- **Classification:** FOLLOW UP (portal scoreboard tracking through December; final post-close edition)
+- **Angle:** Final grades: Tennessee A, Florida A, Texas A, Texas Tech B+, LSU/Arizona/Oklahoma TBD (final-day dependent).
+- **Content Produced:** Article (article-05, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Post-close full grades with TBD resolved
+  - December winners/losers analysis
+
+---
+
 ## Pipeline Run: 2026-12-13
 
 ### Story 1: Final 48 Hours — The Portal Window Closes Saturday
