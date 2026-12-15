@@ -2265,3 +2265,42 @@
 - **Key facts:** Tatum 36pts 11ast; White 22pts off bench; Nets led 55-47 at half; Boston rallied; Murphy III + Poole "trade pending" in Nets injury report
 - **Byline:** Marcus Cole
 - **Status:** FOLLOW UP
+
+---
+
+## 2026-12-15
+
+### STORY 1: Dec. 15 Trade Window Opens — Anthony Davis Leads Blockbuster Targets
+- **Tier:** 1
+- **Category:** NBA Trade Rumors / Dec. 15 Trade Eligibility / Anthony Davis / Washington Wizards / Golden State Warriors / Boston Celtics
+- **Key facts:** 77 players eligible Dec 15; AD "likely traded before Feb. 11" per league sources; five suitors: Warriors, Raptors, Celtics, Hawks, Trail Blazers; AD 24.5ppg 10.8reb; Wizards 9-16; $58.5M contract; Trae Young, Harden, Draymond also eligible; Reaves/White locked until Jan 15; Curry blocked all season
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 2: Cedric Coward Career-High 44 — Grizzlies 135, Warriors 129
+- **Tier:** 1
+- **Category:** Memphis Grizzlies / Cedric Coward / Golden State Warriors / Stephen Curry / NBA Results
+- **Key facts:** Coward career-high 44pts; Memphis 135-129 over Golden State; Curry 40pts in losing effort
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Cooper Flagg 35/11/7 — Mavericks 119, Bucks 104
+- **Tier:** 1
+- **Category:** Dallas Mavericks / Cooper Flagg / Milwaukee Bucks / NBA Results
+- **Key facts:** Flagg 35pts 11ast 7reb; Dallas outscored Bucks 40-24 in Q3; 119-104 final
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Giannis Triple-Double (3rd This Season) — Heat 125, Bulls 120
+- **Tier:** 2
+- **Category:** Miami Heat / Giannis Antetokounmpo / Chicago Bulls / NBA Results
+- **Key facts:** Giannis 3rd triple-double of season; Heat 125-120 road win at Chicago; June 2026 trade from Milwaukee (Herro+Ware+Jaquez+Jakucionis+3 picks)
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Randle Buzzer-Beater — Nets 108, Pistons 106
+- **Tier:** 2
+- **Category:** Brooklyn Nets / Julius Randle / Detroit Pistons / NBA Results / NBA Trade Rumors
+- **Key facts:** Randle turnaround jumper at buzzer; Nets 108-106 Detroit; Randle becomes trade-eligible Dec 15
+- **Byline:** Marcus Cole
+- **Status:** NEW
