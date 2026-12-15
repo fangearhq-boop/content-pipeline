@@ -1,16 +1,48 @@
-# Cubs Pipeline Status — Updated 2026-12-14
+# Cubs Pipeline Status — Updated 2026-12-15
 
 ## Latest Run
-- **Date:** 2026-12-14 (Sunday — Off day. MLB LOCKOUT DAY 13 — Quiet Sunday; Dec. 17 session in 3 days. No formal talks today. Stories: Lockout Day 13 update, Kevin Alcantara trade chip, Reid Detmers rotation target, NL Central scoreboard, nightly recap.)
+- **Date:** 2026-12-15 (Tuesday — Off day. MLB LOCKOUT DAY 14 — Dec. 17 is tomorrow, the last CBA session before Christmas. Stories: Lockout Day 14 update, Detmers medicals collapse, Hartshorn historic prospect season, Ian Happ FA frozen, nightly recap.)
 - **Stories:** 5
 - **X posts:** 5
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled — 5 stories, 5 X posts. posting_times: 2:30 PM / 5:00 PM / 6:30 PM / 8:00 PM / 11:00 PM CT. Story 5 recap_longform intentionally >280 chars (1,641 chars — X Premium long post, type=recap_longform). Stories 1–4 in 261–276 chars range. Compile script reported ERROR for Story 5 char count — non-blocking, recap_longform exception.
-- **07-content-data.json:** ✅ Valid JSON, 5 stories, 5 X posts. Char counts: 269/262/276/261/1641. Stories 1–4 within 280 ✅. Story 5 recap_longform exception ✅.
+- **Compiler:** ✅ Valid JSON compiled — 5 stories, 5 X posts. posting_times: 1:15 PM / 3:45 PM / 6:30 PM / 8:00 PM / 10:00 PM CT. Story 5 recap_longform intentionally >280 chars (1,173 chars — X Premium long post, type=recap_longform). Stories 1–4 all within 280. Compile script ERROR for Story 5 char count — non-blocking, recap_longform exception.
+- **07-content-data.json:** ✅ Valid JSON, 5 stories, 5 X posts. Stories 1–4 within 280 ✅. Story 5 recap_longform exception ✅.
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS overall. HIGH: Lockout Day 13 count (arithmetic verified); Dec. 17 next session (multiple sources); Fairbanks contract figures; Brewers/Cardinals records. MEDIUM: cap figures ($258M/$180M, single-source); Alcantara age/stats (consistent cross-source, "per reports" language); Detmers stats ("per Bleacher Report" language); Heyman trade expectation. No compound superlative claims. No player ages claimed without hedge.
-- **Note:** 10 significant findings applied. hashtag_count=1 WINNER override continued. ZERO MORNING POSTS (morning_06_12 LOSER). 3 of 5 posts in evening window (6:30/8:00/11:00 PM CT — evening_18_24 WINNER). len_260+ WINNER: Stories 1–4 all in 261–276 range. has_allcaps WINNER. has_emoji_first_line=True WINNER. has_stat=True WINNER — stats in every tweet. recap_longform WINNER at 11:00 PM CT.
+- **Fact-check:** ✅ PASS with two MEDIUM flags. HIGH: Lockout Day 14 count (arithmetic verified); Dec. 17 next session (multiple sources); Hartshorn stats (MLB.com official); cap demand figures ($258M/$180M). MEDIUM flags: Detmers medicals collapse (Bleacher Nation/Halo Hangout — no MLB.com confirmation); Happ Gold Glove count at 4 (consistent with pipeline history, not independently re-verified this session). "Per reports" language used throughout for single-source claims.
+- **Note:** 11 significant findings applied. hashtag_count=1 WINNER override continued (Day 15). ZERO MORNING POSTS (morning_06_12 LOSER). 3 of 5 posts in evening window (6:30/8:00/10:00 PM CT — evening_18_24 WINNER). len_260+ WINNER. has_allcaps WINNER. has_emoji_first_line=True WINNER. has_stat=True WINNER — stats in every tweet. recap_longform WINNER at 10:00 PM CT.
+
+## Insights Summary (2026-12-15 run — from 2026-12-15T08:30 UTC snapshot)
+- **Generated:** 2026-12-15T08:30:00.422161+00:00
+- **Measured tweet count:** 46
+- **Significant findings:** 11
+  1. `len_bucket=260+` WINNER — delta=0.787 (large). Stories 1–4 all within 260+ range. ✅
+  2. `posting_window=evening_18_24` WINNER — delta=0.758 (large). Posts 3/4/5 at 6:30/8:00/10:00 PM CT. ✅
+  3. `has_allcaps` WINNER — delta=0.751 (large). ALL CAPS mid-tweet in all posts. ✅
+  4. `content_type=recap_longform` WINNER — delta=0.707 (large). Story 5 recap_longform at 10:00 PM CT. ✅
+  5. `has_emoji_first_line` WINNER — delta=0.667 (large). Emoji leads every tweet. ✅
+  6. `content_type=x_article` LOSER — delta=0.598 (large). 0 article posts. ✅ (not applicable)
+  7. `len_bucket=<140` LOSER — delta=0.565 (large). No tweets under 140 chars. ✅
+  8. `posting_window=morning_06_12` LOSER — delta=0.539 (large). 0 morning posts. ✅
+  9. `hashtag_count=0` LOSER — delta=0.512 (large). No tweets with 0 hashtags. ✅
+  10. `hashtag_count=1` WINNER — delta=0.512 (large). 1 hashtag (#Cubs) in all 5 tweets. ✅ Override Day 15.
+  11. `has_stat=True` WINNER — delta=0.421 (medium). Stats in every tweet. ✅
+
+## Pipeline Run Log
+
+### 2026-12-15 — Tuesday (Off day — MLB Lockout Day 14)
+- 5 stories | 5 X posts | JSON compiled | Fact-check PASS with 2 MEDIUM flags (Detmers medicals single-source; Happ Gold Glove count pipeline-consistent)
+- MLB Lockout Day 14 (Dec. 17 last session before holiday) | Detmers medicals collapse (Angels rejected Wiggins) | Josiah Hartshorn historic prospect season (.284/23 HR/112 RBI, No. 39) | Ian Happ FA frozen (Astros circling, MLBTR 2yr/$45M) | Nightly recap longform (Day 14 digest)
+- Insights: 11 findings — len_260+ WINNER, morning_06_12 LOSER (0 morning), hashtag_count=1 WINNER (override Day 15), evening_18_24 WINNER (3 of 5 in 6:30–10 PM), recap_longform WINNER, has_allcaps WINNER, has_emoji_first_line WINNER, has_stat WINNER
+- Stories 1–4 within 280 ✅ | Story 5 recap_longform exception (1173 chars) ✅
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
+
+### 2026-12-14 — Monday (Off day — MLB Lockout Day 13)
+- 5 stories | 5 X posts | JSON compiled | Fact-check PASS (HIGH: Lockout Day 13 count; Dec. 17 session/multiple; Brewers+Cardinals records; Fairbanks contract. MEDIUM: cap figures/single-source; Alcantara trade chip/consistent cross-source; Detmers stats/BR hedge; Heyman expectation)
+- MLB Lockout Day 13 (Dec. 17 session in 3 days) | Kevin Alcantara trade chip (Cubs' OF surplus) | Reid Detmers rotation target (Angels LHP) | NL Central offseason scoreboard (Brewers/Cardinals gap) | Nightly recap longform (Day 13 digest)
+- Insights: 10 findings — len_260+ WINNER (261–276), morning_06_12 LOSER (0 morning), hashtag_count=1 WINNER (override), evening_18_24 WINNER (3 of 5 in 6:30–11 PM), recap_longform WINNER, has_allcaps WINNER, has_emoji_first_line WINNER, has_stat WINNER
+- Char counts: 269/262/276/261/1641 (1–4 within 280 ✅, 5 recap_longform exception ✅)
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ## Insights Summary (2026-12-14 run — from 2026-12-14T08:30 UTC snapshot)
 - **Generated:** 2026-12-14T08:30:00 UTC

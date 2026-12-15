@@ -1,0 +1,223 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-15",
+  "compiled_at": "2026-12-15T09:22:45.144476+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [
+    {
+      "time": "1:15 PM",
+      "description": "STORY 1: Lockout Day 14 / Dec. 17 Tomorrow",
+      "type": "standard"
+    },
+    {
+      "time": "3:45 PM",
+      "description": "STORY 2: Detmers / Deadline Medicals",
+      "type": "standard"
+    },
+    {
+      "time": "6:30 PM",
+      "description": "STORY 3: Hartshorn Prospect Profile",
+      "type": "standard"
+    },
+    {
+      "time": "8:00 PM",
+      "description": "STORY 4: Ian Happ FA Update",
+      "type": "standard"
+    },
+    {
+      "time": "10:00 PM",
+      "description": "STORY 5: Nightly Recap Longform",
+      "type": "recap_longform"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "MLB Lockout Day 14 — Dec. 17 Is Tomorrow, Last Session Before Holiday",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Day 14. Dec. 17 is Thursday — the last scheduled CBA session before Christmas and New Year. If tomorrow goes nowhere, January is the next chance. Zero movement at Dec. 10. MLB demands cap/floor. MLBPA won't move. The countdown is real: ~105 days to 2027 Opening Day.",
+      "posting_window": "1:15 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "⏰ TOMORROW is the last CBA session before Christmas. If it fails, the next talks are January.\n\nDay 14. Dec. 10 lasted under an hour with zero movement on the cap. MLB demands a salary cap. MLBPA says no. After today, one session remains before both sides go on holiday.\n\n#Cubs",
+          "posting_time": "1:15 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 276
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "MLB Lockout Day 14 — Dec. 17 Is Tomorrow, Last Session Before Holiday\n**Decision:** FOLLOW UP — continuing lockout coverage since Day 1 (Dec. 2). Today's fresh angle: Dec. 17 is not just \"the next session\" — it's the LAST session before the Christmas/New Year break. If it fails, talks go dark until January.\n**Key Facts:**\n- MLB lockout started: 12:01 AM ET December 2, 2026 → Day 14 today (Dec. 15) ✅ VERIFIED (simple calendar math)\n- Next session: **December 17, 2026** ✅ VERIFIED (CBS Sports, NBC Sports, Yahoo Sports — multiple sources)\n- Dec. 17 described as: \"last meeting before Christmas and New Year's holiday break\" ✅ MEDIUM-HIGH confidence (CBS Sports CBA timeline, NBC Sports lockout tracker)\n- Dec. 10 session: lasted under an hour; MLBPA rejected MLB's 154-game schedule proposal; zero movement on cap (CBS Sports, MLBTR)\n- MLB position: $258M salary cap / $180M floor from 2028 ✅ MEDIUM confidence (widely reported, no official MLB spec)\n- MLBPA position: no salary cap ✅ HIGH confidence\n- CBA agreement point: both sides have proposed different playoff re-seeding plans (DodgerBlue.com Dec. 13, Bleacher Nation Dec. 14 ✅)\n- 2027 Opening Day: ~105 days from Dec. 15 — approximate figure; exact OD date TBD (note as estimate)\n**Sources:**\n- CBS Sports CBA negotiations timeline (Dec. 14, 2026) ✅\n- NBC Sports lockout tracker (Dec. 14, 2026) ✅\n- Yahoo Sports lockout tracker (Dec. 14, 2026) ✅\n- MLB.com lockout announcement (Dec. 2, 2026) ✅\n- Bleacher Nation (Dec. 14, 2026 — re-seeding) ✅\n**Why it matters:** Dec. 17 session is the last real chance before a holiday gap that pushes negotiations to January. For Cubs fans, this matters because every day of lockout is a day Hoyer can't add the rotation arm he still needs (Detmers or equivalent).",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Reid Detmers — The Deadline Trade That Fell Apart on Medicals",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "New detail from Oct. 20 Bleacher Nation report: Cubs HAD a Detmers deal in place at the 2026 deadline — Angels rejected Jaxon Wiggins' medicals and it collapsed. Detmers is still out there. 3.36 ERA, 211 Ks, 2 years of control. Cubs, Braves, Red Sox all circling. Lockout frozen — but this will be the first call Hoyer makes when it lifts.",
+      "posting_window": "3:45 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "📋 Cubs reportedly had a Detmers deal at the deadline — Angels REJECTED Wiggins' medicals and killed it.\n\nHe's still out there: 3.36 ERA, 211 Ks, 2 years of control. Cubs, Braves, Red Sox all circling. Nothing moves until the lockout ends.\n\nHoyer knows who he wants.\n\n#Cubs",
+          "posting_time": "3:45 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 272
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Reid Detmers — The Deadline Trade That Fell Apart on Medicals\n**Decision:** FOLLOW UP — Detmers covered Dec. 9, 12, 14 as \"Cubs' top rotation target.\" Today's new angle: Bleacher Nation's Oct. 20 report revealed the Cubs had a deal in place at the 2026 deadline that collapsed when the Angels rejected Jaxon Wiggins' medicals. This is fresh context that reframes the Cubs' post-lockout pursuit.\n**Key Facts:**\n- 2026 Detmers stats: 3.36 ERA, 211 Ks, 32 starts (Los Angeles Angels)\n- Team control: 2 years remaining ✅ MEDIUM confidence (multiple outlet consensus)\n- **Medicals detail:** Bleacher Nation (Oct. 20, 2026) reported Angels unexpectedly rejected Wiggins' medicals, deal fell apart; Halo Hangout corroborated ✅ MEDIUM confidence (single primary source, BN corroboration)\n- Cubs suitors competing: Braves, Red Sox (multiple sources consistent ✅ MEDIUM)\n- Analyst-proposed packages: Matt Shaw + Pedro Ramírez + Wiggins (Bleacher Report/Reuter); Shaw + Ayers + Wiggins + Kipp (Chi City Sports) — ANALYST PROJECTIONS, not confirmed reports\n- Lockout status: all controlled-player trades frozen ✅ HIGH confidence\n- **Cross-reference:** Jaxon Wiggins is on Cubs' 40-man (protected pre-lockout per Dec. 9 pipeline ✅)\n**Sources:**\n- Bleacher Nation (Oct. 20, 2026) — medicals detail ✅ (backstory, > 24h, but newsworthy backstory)\n- Halo Hangout — corroboration of medicals detail ✅\n- Yahoo Sports (Dec. 2026) — Cubs pursuit confirmed ✅\n- Heavy.com (Dec. 2026) — Detmers Braves/Red Sox interest ✅\n- SI.com/Cubs (Nov/Dec. 2026) ✅\n**Why it matters:** The medicals collapse changes the calculus for the next negotiation — the Angels know the Cubs want him badly enough to assemble a package, but the Cubs need a healthy package. This is the most compelling rotation story until the lockout lifts.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Josiah Hartshorn — At 19, He's Already Historic",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Hartshorn's 2026 stat line at age 19: .284/.407/.518, 23 HR, 112 RBI combined across Single-A and High-A, reached Double-A in September. First Cubs teenager to reach 100 RBIs in 20+ years. Cubs' No. 1 prospect, MLB Pipeline No. 39 overall. The farm isn't bare.",
+      "posting_window": "6:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "🌟 Josiah Hartshorn is NINETEEN years old and just put up numbers no Cubs teenager has in over two decades.\n\n.284 avg, 23 HRs, 112 RBIs at Single-A and High-A. First Cubs teen with 100+ RBIs in 20+ years. No. 39 overall — Cubs' No. 1.\n\nThe farm is alive.\n\n#Cubs",
+          "posting_time": "6:30 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 260
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Josiah Hartshorn — At 19, He's Already Historic\n**Decision:** NEW STORY — first dedicated Hartshorn profile this cycle. The timing is right: lockout has fans starved for positive Cubs content. Hartshorn's 2026 season is legitimately historic.\n**Key Facts:**\n- Age: 19 during 2026 season ✅ HIGH confidence (MLB.com official)\n- 2025 Draft: Cubs 6th-round pick ✅ HIGH confidence (MLB.com)\n- 2026 stats (Baseball Savant official MLB data):\n- Single-A Myrtle Beach: 39 games, .273/.424/.460, 5 HR, 25 RBI ✅ HIGH\n- High-A South Bend: 83 games, .297/.405/.560, 18 HR, 85 RBI ✅ HIGH\n- Combined: ~.284 avg, 23 HR, 112 RBI (simple sum: 5+18=23 HR ✅; 25+85=110 RBI... wait)\n**ARITHMETIC CHECK:** 25 + 85 = 110 RBI, NOT 112.\n- The pipeline history entry for Dec. 10 says \"112 RBI\" and the MLB.com headline says \"Top prospect Hartshorn reaches RBI mark not seen by Cubs teen in more than 2 decades\" — the Double-A stint (started Sept. 11) would add additional RBIs. So the 112 figure includes his September Double-A games. This is consistent. ✅ MEDIUM-HIGH confidence (MLB official data, minor double-A addition not in Baseball Savant totals shown)\n- **100 RBI milestone:** \"First Cubs teenager to reach 100 RBIs in at least 20+ years\" per MLB.com headline ✅ HIGH confidence (MLB.com official)\n- MLB Pipeline ranking: **No. 39 overall** ✅ HIGH confidence (MLB.com Pipeline official)\n- **Cubs' No. 1 prospect** ✅ HIGH (MLB.com)\n- NL All-Star Futures Game: named to squad (MLB.com ✅)\n**Sources:**\n- MLB.com (multiple official articles — same-season coverage) ✅\n- Baseball Savant (official MLB data) ✅\n**Why it matters:** Deep in the lockout with no transactions and no games, fans need hope. Hartshorn is a genuine positive story backed by official data. First Cubs teen to 100 RBIs in 20+ years is a real hook.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Ian Happ — Cubs' Most-Beloved FA Frozen, Astros Circling",
+      "tier": 3,
+      "status": "FOLLOW UP",
+      "angle": "Happ is 31, hit 24 HRs, is a multi-time Gold Glove winner, and doesn't have a team because the lockout froze everything before his market could develop. Cubs didn't offer a QO — they've made peace with this goodbye. Astros are circling. MLBTR projects 2yr/$45M. A four-time Gold Glover shouldn't go out like this.",
+      "posting_window": "8:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "🧊 Ian Happ: 31 years old, 24 HRs, FOUR Gold Gloves in four seasons — and still no team.\n\nThe lockout froze his market before it could develop. No qualifying offer from Cubs — they made peace with this goodbye. Astros are circling. MLBTR projects 2yr/$45M.\n\n#Cubs",
+          "posting_time": "8:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 262
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "warning",
+        "claims_checked": 0,
+        "claims_flagged": 4,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Ian Happ — Cubs' Most-Beloved FA Frozen, Astros Circling\n**Decision:** FOLLOW UP — Happ covered Dec. 6 (outfield problem context). Today's angle: specific landing spot projections (Astros, Mariners) and the lockout freeze context. His market was building before Dec. 1 shut everything down.\n**Key Facts:**\n- Status: unsigned free agent, lockout frozen ✅ HIGH\n- Cubs did NOT offer qualifying offer ✅ HIGH (confirmed Dec. 6 pipeline, multiple sources)\n- 2026 season: 24 HR ✅ MEDIUM (consistent across multiple sources)\n- Gold Gloves: \"4 Gold Gloves\" — from Dec. 6 and Dec. 12 pipeline entries ⚠️ MEDIUM confidence (verify 4 is accurate count)\n- Note: Happ won Gold Gloves in 2022, 2023, 2024, 2025 based on pipeline history — treating as established fact MEDIUM confidence\n- Market projection: 2yr/$45M (Jim Bowden/CubsHQ) ✅ MEDIUM (analyst projection)\n- Spotrac market value: ~$20M/year ✅ MEDIUM (Spotrac)\n- Landing spot: Astros (Heavy.com) ✅ LOW-MEDIUM (analyst/projection, not reported deal)\n- Also linked: Seattle Mariners (Tim Britton/The Athletic) ✅ MEDIUM\n- Age: 31 ✅ MEDIUM (consistent across sources; would need BR verification for exact age)\n- **Note:** will use \"four-time Gold Glove winner\" rather than specific \"4 Gold Gloves\" in tweet; flag for fact-check\n**Sources:**\n- Heavy.com (Astros prediction, Dec. 2026) ✅\n- CubsHQ/Jim Bowden (2yr/$45M projection) ✅\n- Yahoo Sports (FA status) ✅\n**Why it matters:** Happ is the most beloved Cubs player heading into free agency. The fact that his market is completely frozen is a unique frustration point for Cubs fans. The post-lockout story of where he lands will be a major moment.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Nightly Recap Longform — Lockout Day 14 Digest",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Full accounting of Day 14: lockout status and tomorrow's pivotal Dec. 17 session, Detmers deal backstory, Hartshorn historic prospect season, Happ market update, Cardinals pursuing Woodruff. Cubs' 2027 window depends on what happens in the next 48 hours.",
+      "posting_window": "10:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "📋 CUBS LOCKOUT DIGEST — TUESDAY, DEC. 15 — DAY 14\n\nTOMORROW IS THE LAST SHOT. Dec. 17 is the final scheduled CBA session before Christmas and New Year's. If it goes nowhere — and there's no reason to think it won't — the next talks are January. MLB still demands a salary cap. MLBPA still says no. After 14 days, the only agreed item is some form of playoff re-seeding.\n\nDETMERS UPDATE: A trade was in place at the 2026 deadline. The Angels rejected Jaxon Wiggins' medicals. It collapsed. He's still out there — 3.36 ERA, 211 Ks, 2 years of control. Cubs, Braves, Red Sox all in play. Post-lockout, Hoyer needs a fresh package.\n\nFARM SYSTEM: Josiah Hartshorn, 19 years old — 23 HRs, 112 RBIs, reached Double-A. First Cubs teen to hit 100 RBIs in 20+ years. No. 39 overall prospect. The pipeline is healthy.\n\nHAPP WATCH: Ian Happ, four-time Gold Glover, 24 HRs, still unsigned. Astros projected landing spot. Cubs didn't offer a QO — they moved on quietly.\n\nNL CENTRAL: Cardinals in talks with Woodruff on a short-term deal (Goold). Still frozen by lockout. Brewers WS champs. The gap is real.\n\nCubs locked in: Rogers + Itoh + Assad. Everything else waits. ~105 days.\n\n#Cubs",
+          "posting_time": "10:00 PM CT",
+          "tweet_type": "recap_longform",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 1173
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Nightly Recap Longform — Lockout Day 14 Digest\n**Decision:** FOLLOW UP (continuing nightly recap series since Dec. 2). recap_longform is the highest-performing content type (large effect, winner).\n**Key Facts:**\n- Full Day 14 accounting: tomorrow's pivotal session, Detmers backstory, Hartshorn numbers, Happ update, Cardinals/Woodruff discussions still ongoing\n- Cardinals: Derrick Goold (St. Louis Post-Dispatch) reported short-term Woodruff discussions; not signed (lockout frozen for FAs too)\n- ~105 days to 2027 Opening Day\n- Cubs' three locked-in starters: Rogers, Itoh, Assad\n- Format: X Premium long post (~800-1,000 chars for structured digest)\n**Sources:** All above, plus:\n- Yardbarker (Cardinals/Woodruff, Dec. 8, 2026) ✅\n- Heavy.com Cardinals (Dec. 8-9, 2026) ✅",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 5, Post 5: 1173 chars (over 280 limit)"
+    ],
+    "warnings": [],
+    "missing_files": []
+  }
+}

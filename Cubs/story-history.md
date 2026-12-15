@@ -5,6 +5,50 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-15 (OFF DAY — Tuesday. MLB LOCKOUT DAY 14 — Dec. 17 is tomorrow, the LAST CBA session before Christmas. Cubs prospects: Josiah Hartshorn historic 2026 season (.284/23 HR/112 RBI, No. 39 overall). Reid Detmers: Angels rejected Wiggins' medicals at deadline. Ian Happ FA frozen by lockout. Insights: 11 findings — len_260+ WINNER + posting_window=evening_18_24 WINNER + has_allcaps WINNER + recap_longform WINNER + has_emoji_first_line WINNER + content_type=x_article LOSER + len_bucket=<140 LOSER + morning_06_12 LOSER + hashtag_count=0 LOSER + hashtag_count=1 WINNER (override Day 15) + has_stat WINNER.)
+
+### STORY 1: MLB Lockout Day 14 — Dec. 17 Last Session Before Holiday
+- **Angle:** FOLLOW UP — Day 14. Dec. 17 is TOMORROW — the last scheduled CBA session before Christmas and New Year's. Zero movement since Dec. 10 (session lasted under an hour). MLB demands $258M salary cap. MLBPA says no cap. After today, one more chance before the holiday break.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 1:15 PM CT)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session → cover outcome immediately (breaking news if deal or breakdown)
+  - January talks → next concrete moment after holiday break
+  - Lockout Day 15+ → continue countdown series
+
+### STORY 2: Reid Detmers — Deadline Deal That Collapsed on Medicals
+- **Angle:** FOLLOW UP of rotation coverage. Reid Detmers trade was set at the 2026 trade deadline — Angels rejected Jaxon Wiggins' medicals and killed it. Still available: 3.36 ERA, 211 Ks, 2 years of control. Cubs, Braves, Red Sox all circling. Nothing moves until lockout ends.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 3:45 PM CT)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Detmers trade market opens → breaking news when deal happens
+  - Trade return package (Wiggins/Ramírez/Shaw) → linked story
+
+### STORY 3: Josiah Hartshorn — At 19, He's Already Historic
+- **Angle:** NEW STORY — Josiah Hartshorn (19 years old, OF) put up .284/.407/.518, 23 HRs, 112 RBIs combined at Single-A and High-A in 2026. First Cubs teenager to reach 100 RBIs in 20+ years. Reached Double-A in September. MLB Pipeline No. 39 overall, Cubs No. 1 prospect.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 6:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Spring Training invite → watch list
+  - 2027 minor league season opening → prospect tracker
+
+### STORY 4: Ian Happ — Cubs' Most-Beloved FA Frozen by Lockout
+- **Angle:** FOLLOW UP of FA/roster coverage. Ian Happ, 31 years old, 24 HRs, four Gold Gloves in four seasons, still unsigned. The lockout froze his market before it could develop. Cubs chose no qualifying offer — made peace with this departure. Astros circling. MLBTR projects 2yr/$45M.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Happ market re-opens → update if Astros sign him
+  - If another club signs Happ → reaction take
+
+### STORY 5: Nightly Recap Longform — Lockout Day 14 Digest
+- **Angle:** Recap — Day 14 digest. Covers lockout status (Dec. 17 last session), Detmers medicals collapse, Hartshorn farm highlights, Happ watch, NL Central (Cardinals/Woodruff, Brewers quiet), Cubs locked in (Rogers/Itoh/Assad). ~105 days to Opening Day.
+- **Tier:** recap_longform
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, 1173 chars — X Premium long post)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session outcome → Day 15/16 recap update
+
+---
+
 ## 2026-12-14 (OFF DAY — Sunday. Offseason. MLB LOCKOUT DAY 13 — 3 days to Dec. 17 session. Kevin Alcantara trade buzz (final option year, Jon Heyman expects trade). Reid Detmers emerging as most specific rotation target (3.36 ERA, 211 Ks per BR). NL Central check: Brewers WS champs (103 wins), Cardinals (77-85) with Fairbanks + Woodruff interest. Insights: 10 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override Day 14) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (3 of 5 posts) + recap_longform WINNER + has_allcaps WINNER + has_emoji_first_line WINNER + has_stat WINNER.)
 
 ### STORY 1: MLB Lockout Day 13 — 3 Days to Next Session
