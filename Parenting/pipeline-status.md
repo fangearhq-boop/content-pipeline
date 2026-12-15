@@ -1,5 +1,35 @@
 # COS Parenting — Pipeline Status
 
+## Current Run: 2026-12-15
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | AAP early MMR domestic travel (aap.org official, healthychildren.org official HIGH); D11 Space Force JROTC (Yahoo News/Gazette MEDIUM — entity conflation risk noted, school name unverified); Forest Bend Farm Dec 19–21 (visitcos.com, Gazette MEDIUM); CPSC holiday toy safety (cpsc.gov official HIGH); PPLD holiday hours/storytimes (ppld.org MEDIUM) |
+| Story History Check | COMPLETE | S1 NEW STORY (AAP MMR domestic travel not prev. covered; distinct from flu vaccine study Dec 13); S2 NEW STORY (Space Force JROTC not prev. covered); S3 NEW STORY (Forest Bend Farm not prev. covered); S4 NEW STORY (CPSC holiday roundup distinct from individual recalls Dec 12–14); S5 NEW STORY (PPLD holiday programming not prev. covered) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 4 T2); bylines: Jamie Rivera [S2,S4], Sarah Morales [S1,S3,S5] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM/LOW confidence tags; aap.org + healthychildren.org official URLs for S1; cpsc.gov official URLs for S4; S2 entity conflation risk flagged |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 6 posts across 5 stories (S1×2, S2×1, S3×1, S4×1, S5×1); all ≤280 chars; 4 required hashtags each |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; 0 exclamation marks; contractions; engagement questions |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts across 5 stories; clean bottom third; no celebrity likenesses; gemini-2.5-flash-image |
+| Articles (5) | COMPLETE | article-01 AAP MMR (Sarah Morales T1 ~600w); article-02 Space Force JROTC (Jamie Rivera T2 ~540w); article-03 Forest Bend Farm (Sarah Morales T2 ~530w); article-04 CPSC toy safety (Jamie Rivera T2 ~570w); article-05 PPLD hours (Sarah Morales T2 ~570w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 56 claims; 90 HIGH; S2 school name flagged MEDIUM; Forest Bend Farm hours/price LOW; PPLD specific times LOW |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 6 X posts, 5 FB posts, 5 articles, 5 images; 4/5 stories with cited URLs, 3 with official URL; posting window warnings (pre-existing) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, gemini base_only, model gemini-2.5-flash-image |
+| Review Dashboard | COMPLETE | review-dashboard.html — 26 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-12-15.xlsx (6 posts); cosp-postplanner-tobi-2026-12-15.xlsx (6 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 15 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 4 Tier 2)
+- **Posts:** 6 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Jamie Rivera [S2,S4], Sarah Morales [S1,S3,S5])
+- **Key stories:** AAP updates MMR guidance for domestic travel for babies 6–11 months (T1); COS area high school launches Space Force JROTC (T2); Forest Bend Farm holiday nights Dec 19–21 Black Forest (T2); CPSC holiday toy safety checklist one week to Christmas (T2); PPLD holiday hours and last storytimes before break (T2)
+- **Issues:** WordPress proxy 403 (known); dashboard push blocked (content-dashboards not authorized, known); posting window format mismatch (pre-existing); S2 specific school name unverified (verify at d11.org before publishing); Forest Bend Farm hours/price MEDIUM — verify at forestbendfarm.com; PPLD specific storytime times LOW — verify at ppld.org
+
+---
+
 ## Current Run: 2026-12-14
 
 | Step | Status | Notes |

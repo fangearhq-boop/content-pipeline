@@ -2,6 +2,16 @@
 
 ---
 
+## December 15, 2026
+
+| 2026-12-15 | AAP Updates MMR Guidance for Domestic Travel — Dec 9 update; infants 6–11 months can get "Dose 0" MMR before domestic travel (not just international); holiday travel hook; Dose 0 doesn't replace 2-dose series; CDC guidance still narrower; discuss with pediatrician; sources aap.org official, healthychildren.org official | T1 | X×2, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-15 | COS Area High School Launches Space Force JROTC — one of 12 nationwide; D11 Superintendent Gaal quoted; leadership + aerospace career pathways; Peterson/Schriever Space Force Bases + Space Command connection; MEDIUM confidence on specific school — verify at d11.org; sources Yahoo News/Gazette Dec 14 | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-15 | Forest Bend Farm Holiday Nights Dec 19–21 — Black Forest; timed entry advance reservations required; approx 3:30–7 PM; approx $22/person; verify at forestbendfarm.com; sources visitcos.com, Gazette holiday roundup | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-15 | CPSC Holiday Toy Safety Checklist — Dec 3 "Wrap Up the Holidays with Safety" advisory; coin/button batteries, small parts under-3, magnets; this week's recalls: StreamerBrightz (Dec 14) + LED toys (Dec 13); cpsc.gov/Recalls roundup; Christmas one week away; sources cpsc.gov official | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-15 | PPLD Holiday Hours and Last Storytimes Before Break — Paws to Read (Sand Creek, Cheyenne Mtn, Old Colorado City), toddler time, Baby Time at Library 21c; closes Dec 24–25; modified hours during winter break Dec 21–Jan 5; sources ppld.org | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+
+---
+
 ## December 14, 2026
 
 | 2026-12-14 | StreamerBrightz Lighted Tassels Recalled Over Coin Battery Hazard — CPSC Recall #27-135; BRIGHTZ LLC; ~83,615 units; models I2731 and I2731-AM; bike/scooter handlebar tassels; coin batteries easily accessible; violates Reese's Law; sold Target/Dick's/Academy March 2024–Oct 2026 ~$15; remedy: stop use, call 877-373-9156 or recall@brightz.com for full refund; no injuries reported; sources cpsc.gov official | T1 | X×2, FB, Article | Jamie Rivera; NEW STORY |
