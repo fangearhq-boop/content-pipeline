@@ -1,5 +1,35 @@
 # Tennis Fanrecap — Pipeline Status
 
+## Current Run: 2026-12-15
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | AO wildcards Cruz Hewitt/Popyrin/Hunter (ausopen.com official, abc.net.au, espn.com HIGH); Draper Nadal Academy AO uncertainty (tennisuptodate.com, tennis365.com HIGH); WTA Awards Rybakina POY + Eala controversy (tennisuptodate.com HIGH, athlonsports.com MEDIUM); Raducanu Kooyong confirmation + Kyrgios Frankston (tennisuptodate.com HIGH, flashscore.com MEDIUM); Cobolli staff changes + Ferrero/Shelton (tennis365.com HIGH, essentiallysports.com HIGH, tenniswatcher.com MEDIUM) |
+| Story History Check | COMPLETE | S1 NEW STORY (AO wildcards first batch); S2 NEW STORY (Draper Nadal Academy training); S3 NEW STORY (WTA Awards 2026); S4 FOLLOW-UP (Dec 13 Kyrgios/Raducanu wildcard story → confirmed schedule); S5 NEW STORY (Cobolli staff changes) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 4 T2); bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; ausopen.com official for S1; full source URLs |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, ET posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 6 posts across 5 stories (S1×2, S2×1, S3×1, S4×1, S5×1); all ≤280 chars |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; engagement questions |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 imagn concepts across 5 stories; player-name-only search terms |
+| Articles (5) | COMPLETE | article-01 Cruz Hewitt wildcards (Elena Voss T1 ~550w); article-02 Draper Nadal Academy (Marcus Cole T2 ~530w); article-03 WTA Awards Rybakina (Ryan Calloway T2 ~550w); article-04 Raducanu Kooyong/Kyrgios (Elena Voss T2 ~540w); article-05 Cobolli staff changes (Marcus Cole T2 ~560w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — verify-facts.py ran; 25 claims, 51 HIGH; ⚠ image missing warning (not_started, pre-existing) |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 6 X posts, 5 FB posts, 5 articles, 5 images; ⚠ posting window format warnings (pre-existing) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, imagn source |
+| Review Dashboard | COMPLETE | review-dashboard.html — 26 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | tfr-postplanner-2026-12-15.xlsx (6 posts); tfr-postplanner-tobi-2026-12-15.xlsx (6 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 15 section prepended to Tennis/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 4 Tier 2)
+- **Posts:** 6 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3])
+- **Key stories:** AO 2027 wildcards — Cruz Hewitt (18, Lleyton's son) Grand Slam debut (T1); Draper training Nadal Academy but AO return uncertain (T2); Rybakina 2026 WTA Player of the Year + Eala fan vote controversy (T2); Raducanu confirmed Kooyong Classic Jan 12–14 (T2); Cobolli axes 2 coaches after 7-match losing streak, Ferrero chose Shelton (T2)
+- **Issues:** WordPress proxy 403 (known); dashboard push blocked (content-dashboards not authorized, known); posting window format mismatch (pre-existing)
+
+---
+
 ## Current Run: 2026-12-14
 
 | Step | Status | Notes |

@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 15, 2026
+
+| 2026-12-15 | AO 2027 Wildcards — Cruz Hewitt, Popyrin, Hunter announced; Cruz Hewitt (18, son of Lleyton) to make Grand Slam main-draw debut; Popyrin returns from 4-month US Open injury absence; Storm Hunter (9/11 AO wins); 2–3 women's + 1–2 men's wildcards still pending; Kyrgios, Serena Williams, Venus Williams still awaiting decisions; draw Jan 14, main draw Jan 17. Sources: ausopen.com official, abc.net.au, espn.com, tennismajors.com | T1 | X×2, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-15 | Jack Draper training at Rafa Nadal Academy Manacor — alongside Casper Ruud; missed all four 2026 Grand Slams with left arm injury; ranking outside AO 2027 direct-entry cutoff; no wildcard announced yet; second consecutive season ended by same injury; AO 2027 return uncertain. Sources: tennisuptodate.com, tennis365.com | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-15 | WTA Awards 2026 — Rybakina named Player of the Year (2 Slams, No. 5 → No. 1); Zheng Qinwen and Marta Kostyuk also honored; Alex Eala fan vote controversy (millions of Fan Favorite votes allegedly disappeared; Eala videos = 9 of 10 most-watched WTA YouTube clips). Sources: tennisuptodate.com, athlonsports.com | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-15 | Raducanu confirmed for Kooyong Classic (Jan 12–14) — first competitive match since shin fracture Queen's Club June 2026; Kyrgios stepping up comeback in Frankston; both on AO 2027 wildcard short-list. Sources: tennisuptodate.com, flashscore.com | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 13 Kyrgios/Raducanu wildcard story) |
+| 2026-12-15 | Cobolli parts ways with assistant coach Alberto Cammarata + fitness trainer Giulio Rubini (both confirmed Instagram) — 7-match losing streak through Davis Cup; Stefano Cobolli (father) remains head coach; reportedly targeted Juan Carlos Ferrero (chose Ben Shelton instead). Sources: tennis365.com, essentiallysports.com, tenniswatcher.com | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
 ## December 14, 2026
 
 | 2026-12-14 | Landaluce wins 2026 Next Gen ATP Finals — defeated Blanch 4–0, 4–2, 3–4(4), 4–2; 5-0 campaign, fewest games lost in NGAF history; second Spaniard to win after Alcaraz 2021; $540,000 (undefeated bonus); Blanch $340,000 runner-up, lowest-ranked finalist in event history. Sources: atptour.com, tennishead.net, tennisuptodate.com, whtc.com | T1 | X×2, FB, Article | Elena Voss; FOLLOW-UP (Dec 13 NGAF final preview) |
