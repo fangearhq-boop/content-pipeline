@@ -1,0 +1,412 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-15",
+  "compiled_at": "2026-12-15T11:23:56.576977+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Fred Vasseur Resigns as Ferrari Team Principal",
+      "tier": 1,
+      "status": "",
+      "angle": "Ferrari in leadership upheaval heading into the Hamilton era — did he jump or was he pushed? Major off-season story with 2027 implications",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "BREAKING: Fred Vasseur has resigned as Ferrari team principal, effective immediately.\n\nCEO Benedetto Vigna takes over on an interim basis.\n\nFerrari is looking for a new TP before 2027. The Hamilton era at Maranello just got a lot more complicated. #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 251
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The timing matters.\n\nVasseur resigned one week after the Abu Dhabi season finale.\n\nFerrari finished 2nd in constructors' twice under him. Reports of tension between Hamilton and Leclerc in 2026.\n\nMartin Brundle is already asking if he 'jumped or was pushed.' #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 262
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-vasseur-resigns-ferrari-team-principal.html",
+        "headline": "Fred Vasseur Resigns as Ferrari Team Principal, Vigna Steps In as Interim",
+        "word_count": 484
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Fred Vasseur Resigns as Ferrari Team Principal\n\n**Image Concept 1A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Fred Vasseur Ferrari\n- **Concept:** Vasseur on the pitwall or in a press conference setting\n- **Text overlay:** \"VASSEUR OUT — FERRARI IN TURMOIL\" in Ferrari red treatment\n\n**Image Concept 1B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Fred Vasseur Ferrari\n- **Concept:** Vasseur pit lane or garage scene\n- **Text overlay:** \"FERRARI NEEDS A NEW LEADER\" headline treatment\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Fred Vasseur Resigns as Ferrari Team Principal\n**Source 1:** https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw\n- Vasseur resigned Monday December 14, 2026\n- Effective immediately; Ferrari accepted the resignation\n- CEO Benedetto Vigna takes over on interim basis\n- Successor to be appointed before 2027 season; internal and external candidates considered\n**Source 2:** https://racingnews365.com/ferrari-announce-departure-of-f1-team-principal-fred-vasseur\n- Vasseur served four years as Ferrari TP\n- Ferrari finished 2nd in constructors' twice under him\n**Source 3:** https://www.the-race.com/formula-1/vasseur-resigns-as-ferrari-team-principal/\n- Resigned one week after Abu Dhabi season finale\n**Source 4:** https://sports.yahoo.com/f1/articles/jumped-pushed-fred-vasseur-shock-090746907.html\n- Martin Brundle questioned whether Vasseur \"jumped or was pushed\"\n- Reports of tension between Hamilton and Leclerc during 2026 season\n**Confidence:** HIGH (official F1.com announcement; confirmed by multiple reputable F1 outlets)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://racingnews365.com/ferrari-announce-departure-of-f1-team-principal-fred-vasseur",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 3",
+          "url": "https://www.the-race.com/formula-1/vasseur-resigns-as-ferrari-team-principal/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 4",
+          "url": "https://sports.yahoo.com/f1/articles/jumped-pushed-fred-vasseur-shock-090746907.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "2026 F1 Season Final Standings — Antonelli World Champion",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Historic young champion; McLaren heartbreak losing constructors' P3 by one point; full season wrap and legacy assessment",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "The 2026 F1 season in final numbers:\n\nWDC: Antonelli 442 pts\nVerstappen: 341 pts\nRussell: 292 pts\nNorris: 286 pts\nHamilton: 283 pts\n\nConstructors: Mercedes 1st, Ferrari 2nd, Red Bull 3rd. McLaren lost P3 by 1 point. #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 219
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Kimi Antonelli. 2026 World Drivers' Champion.\n\nMercedes. 442 points. First title.\n\nHe's 20 years old. F1 may have found its next generational star. #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 151
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-antonelli-2026-f1-world-champion-final-standings.html",
+        "headline": "Kimi Antonelli Is the 2026 F1 World Champion: Final Standings and Season Verdict",
+        "word_count": 503
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2026 F1 Final Standings / Antonelli\n\n**Image Concept 2A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Kimi Antonelli Mercedes\n- **Concept:** Antonelli celebrating or in the cockpit, Mercedes colors\n- **Text overlay:** \"2026 WORLD CHAMPION — ANTONELLI\"\n\n**Image Concept 2B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Kimi Antonelli Mercedes\n- **Concept:** Antonelli on the podium or with the trophy\n- **Text overlay:** \"ANTONELLI: 442 POINTS — CHAMPION\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2026 F1 Final Standings\n**Source 1:** https://www.gpfans.com/en/f1-news/1093830/f1-standings-2026-abu-dhabi-grand-prix-hamilton-vs-leclerc/\n**Source 2:** https://racingnews365.com/final-2026-f1-championship-standings-after-abu-dhabi-grand-prix\n**Source 3:** https://crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings\n**Source 4:** https://www.formula1.com/en/results/2026/races/1302/abudhabil/race-result\n- WDC: Antonelli (Mercedes) 442 pts\n- Verstappen: 341 pts\n- Russell: 292 pts\n- Norris: 286 pts\n- Hamilton: 283 pts\n- Constructors: Mercedes 734, Ferrari 545, Red Bull 485, McLaren 486\n- McLaren lost P3 to Red Bull by 1 point (Norris penalty in Abu Dhabi finale)\n- Verstappen won the Abu Dhabi GP finale on December 6\n- Max overtook Piastri at Turn 9 on the penultimate lap to win Abu Dhabi\n**Confidence:** HIGH (from official F1.com results and multiple championship standings sources; note: exact point totals flagged for cross-check; McLaren 486 vs Red Bull 485 is 1-point differential per research)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.gpfans.com/en/f1-news/1093830/f1-standings-2026-abu-dhabi-grand-prix-hamilton-vs-leclerc/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://racingnews365.com/final-2026-f1-championship-standings-after-abu-dhabi-grand-prix",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 3",
+          "url": "https://crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 4",
+          "url": "https://www.formula1.com/en/results/2026/races/1302/abudhabil/race-result",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Jonathan Wheatley Named Aston Martin Team Principal for 2027",
+      "tier": 1,
+      "status": "",
+      "angle": "Wheatley-Newey reunion — can two of Red Bull's former pillars reverse Aston Martin's disastrous 2026 season?",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Jonathan Wheatley is the new Aston Martin team principal.\n\nStarts January 1, 2027. Reunites with Adrian Newey. Aston Martin finished 10th with just 7 points in 2026.\n\nThere's nowhere to go but up. #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 200
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Wheatley. Newey. Together again — but at Aston Martin, not Red Bull.\n\n~20 years at RBR for Wheatley. A short stay at Audi. Now this.\n\nCan two of the most important people in Red Bull's dynasty rebuild a team from 10th place? #F1 #AstonMartinF1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AstonMartinF1"
+          ],
+          "char_count": 243
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-wheatley-aston-martin-team-principal-2027.html",
+        "headline": "Jonathan Wheatley Named Aston Martin Team Principal: The Newey Reunion That Could Change Everything",
+        "word_count": 508
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Jonathan Wheatley — Aston Martin TP\n\n**Image Concept 3A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Jonathan Wheatley Red Bull Racing\n- **Concept:** Wheatley in a team operations setting, side profile\n- **Text overlay:** \"WHEATLEY TO ASTON MARTIN — NEWEY REUNION\"\n\n**Image Concept 3B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Adrian Newey Aston Martin\n- **Concept:** Newey at Aston Martin facility\n- **Text overlay:** \"THE REBUILD BEGINS\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Jonathan Wheatley Named Aston Martin Team Principal\n**Source 1:** https://formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV\n**Source 2:** https://racer.com/2026/12/10/aston-martin-appoints-wheatley-as-team-principal\n**Source 3:** https://www.crash.net/f1/news/1112257/1/jonathan-wheatley-joins-aston-martin-team-principal-f1-2027\n- Announced December 10, 2026\n- Starts January 1, 2027\n- Replaces/joins Adrian Newey who transitions to managing technical partner role\n- Wheatley spent ~20 years at Red Bull Racing\n- Left Audi in early 2026 after less than one year\n- Aston Martin finished 10th in 2026 Constructors' with just 7 points\n- Fourth team principal at Aston Martin in two years\n**Confidence:** HIGH (official F1.com announcement plus multiple corroborating sources)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://racer.com/2026/12/10/aston-martin-appoints-wheatley-as-team-principal",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 3",
+          "url": "https://www.crash.net/f1/news/1112257/1/jonathan-wheatley-joins-aston-martin-team-principal-f1-2027",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "FIA Confirms 2027 Regulation Changes — Race Distance Cut, Extra Test Day",
+      "tier": 2,
+      "status": "",
+      "angle": "Teams get more testing time heading into the new car era; shorter races could change strategic calculations",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The FIA has confirmed 2027 F1 regulation changes:\n\n- Race distance: 305km to 290km\n- Extra pre-season test day (4 days total)\n- Gearbox homologation rules dropped\n- Minor aero adjustments\n\nThe 2027 grid gets an extra day to figure out the new cars. #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 252
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-fia-2027-regulation-changes-race-distance-testing.html",
+        "headline": "FIA Confirms 2027 F1 Rule Changes: Shorter Races, Extra Test Day, Aero Tweaks",
+        "word_count": 428
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "FIA 2027 Regulation Changes\n\n**Image Concept 4A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Formula 1 FIA 2027\n- **Concept:** Generic F1 car in action on circuit\n- **Text overlay:** \"2027 F1: SHORTER RACES. MORE TESTING.\"\n\n**Image Concept 4B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Formula 1 2027\n- **Concept:** F1 car at speed, wide shot\n- **Text overlay:** \"FIA CONFIRMS 2027 RULE CHANGES\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "FIA 2027 Regulation Changes\n**Source 1:** https://www.formula1.com/en/latest/article/fias-wmsc-ratifies-f1-regulatory-changes-for-2027-and-2028.ACyRcPvBKo8LRiOleCSJU\n**Source 2:** https://www.gpblog.com/en/news/fia-confirms-major-f1-testing-changes-for-2027\n**Source 3:** https://www.planetf1.com/news/f1-2027-regulation-changes-technical-sporting\n- Max GP distance: 305km → 290km (2-hour limit unchanged)\n- Pre-season testing: 3 days → 4 days\n- Gearbox homologation rules dropped\n- Aero: floor edge, plank, rear wing adjustments (rear wing effectiveness reduced)\n- Wet weather \"boost mode\" rule change confirmed\n**Confidence:** HIGH (from official FIA/F1.com ratification announcement)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.formula1.com/en/latest/article/fias-wmsc-ratifies-f1-regulatory-changes-for-2027-and-2028.ACyRcPvBKo8LRiOleCSJU",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://www.gpblog.com/en/news/fia-confirms-major-f1-testing-changes-for-2027",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 3",
+          "url": "https://www.planetf1.com/news/f1-2027-regulation-changes-technical-sporting",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "FIA Pushes for GM to Take Cadillac F1 Majority Stake; Own PU from 2029",
+      "tier": 2,
+      "status": "",
+      "angle": "The American F1 project is building permanence — GM wants deeper control and their own engine by 2029",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The FIA wants General Motors to take a majority stake in Cadillac F1.\n\nCurrently GM holds about 30%.\n\nGM is also approved to build their own F1 power unit for 2029.\n\nThe American team is growing roots fast. #F1 #CadillacF1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#CadillacF1"
+          ],
+          "char_count": 222
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-cadillac-gm-f1-majority-stake-power-unit-2029.html",
+        "headline": "FIA Pushes GM for Cadillac F1 Majority Stake; Own Power Unit Coming in 2029",
+        "word_count": 474
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Cadillac/GM F1\n\n**Image Concept 5A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Cadillac F1 General Motors\n- **Concept:** Cadillac F1 car or team branding\n- **Text overlay:** \"GM TAKES CONTROL — CADILLAC F1 IS HERE TO STAY\"\n\n**Image Concept 5B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Cadillac F1 2026\n- **Concept:** Cadillac car on circuit\n- **Text overlay:** \"CADILLAC F1: OWN ENGINE BY 2029\""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Cadillac/GM F1 Ownership and 2029 Power Unit\n**Source 1:** https://the-race.com/business/fia-pushing-for-general-motors-to-take-cadillac-f1-majority-share\n**Source 2:** https://www.skysports.com/f1/news/12433/13354351/cadillac-f1-team-fia-approves-general-motors-as-new-formula-1-engine-supplier-from-2029\n- FIA pushing for GM to take majority stake in Cadillac F1\n- Current ownership: ~67% held by another group, GM 30%, CEO Dan Towriss 3%\n- GM has FIA approval to build own power unit from 2029\n- Cadillac entered F1 as 11th team for 2026 season\n**Confidence:** MEDIUM (from The Race and Sky Sports; GM ownership breakdown from search snippets; exact breakdown may need verification)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://the-race.com/business/fia-pushing-for-general-motors-to-take-cadillac-f1-majority-share",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://www.skysports.com/f1/news/12433/13354351/cadillac-f1-team-fia-approves-general-motors-as-new-formula-1-engine-supplier-from-2029",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

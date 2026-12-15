@@ -1869,3 +1869,42 @@
 - **Key facts:** 2027 grid fully confirmed; Verstappen at Red Bull (contract to 2030); Hadjar alongside; Bearman stays at Haas; Colapinto at Alpine with Gasly; Cadillac debuts with Pérez + Bottas
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-12-15
+
+### STORY 1: Fred Vasseur Resigns as Ferrari Team Principal
+- **Tier:** 1
+- **Category:** Ferrari / Fred Vasseur / Team Principal / Lewis Hamilton / Charles Leclerc / 2027 Season
+- **Key facts:** Vasseur resigned Dec 14 2026, effective immediately; Vigna interim CEO; successor before 2027; 4 years at Ferrari; 2x P2 constructors; tension between Hamilton and Leclerc reported; "jumped or was pushed" per Brundle
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: 2026 F1 Season Final Standings — Antonelli World Champion
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / 2026 F1 Championship / Max Verstappen / McLaren / Constructors' Championship
+- **Key facts:** Antonelli WDC 442pts; Verstappen 341; Russell 292; Norris 286; Hamilton 283; Mercedes constructors 734pts; Ferrari 2nd 545pts; Red Bull 3rd 485pts; McLaren 4th 486pts (lost P3 by 1pt); Verstappen won Abu Dhabi GP (overtook Piastri at Turn 9 penultimate lap)
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Jonathan Wheatley Named Aston Martin Team Principal for 2027
+- **Tier:** 1
+- **Category:** Aston Martin / Jonathan Wheatley / Team Principal / Adrian Newey / 2027 Season
+- **Key facts:** Announced Dec 10; starts Jan 1 2027; ~20 years at Red Bull; left Audi in early 2026; reunites with Newey; Aston Martin 10th in 2026 constructors' (7 pts); 4th TP in 2 years
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: FIA Confirms 2027 Regulation Changes
+- **Tier:** 2
+- **Category:** FIA / 2027 F1 Regulations / Testing / Race Format / Technical Changes
+- **Key facts:** Max GP distance 305km → 290km; pre-season testing 3 → 4 days; gearbox homologation dropped; minor aero: floor edge/plank/rear wing; wet weather boost mode rule
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: FIA Pushes GM for Cadillac F1 Majority Stake; Own PU 2029
+- **Tier:** 2
+- **Category:** Cadillac F1 / General Motors / FIA / F1 Expansion / Power Unit / 2029
+- **Key facts:** FIA pushing GM to take majority stake; GM currently ~30%; CEO Dan Towriss ~3%; GM approved for own F1 PU from 2029; Cadillac entered F1 as 11th team for 2026 season
+- **Byline:** Marcus Cole
+- **Status:** NEW
