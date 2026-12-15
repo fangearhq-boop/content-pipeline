@@ -2,6 +2,43 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-12-15
+
+### STORY 1: PNC Championship Preview — Koepka Debuts, Tiger Woods Out
+- **Tier:** 1
+- **Category:** PNC Championship / Brooks Koepka / Bob Koepka / Tiger Woods / Charlie Woods / Ritz-Carlton Golf Club / Orlando
+- **Key facts:** Dec 19-20 at Ritz-Carlton Golf Club Orlando; Koepka plays with father Bob first time; Tiger/Charlie Woods sit out (foot injury); 36-hole shotgun format; 20 teams; defending champs Mike/Shaun Weir
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: LIV Golf Bankruptcy Jan. 7 Hearing — Creditor Vote Dec 28, DJ Seeks $42M+
+- **Tier:** 1
+- **Category:** LIV Golf / Bankruptcy / Jon Rahm / Dustin Johnson / Talor Gooch / New Jersey Court / PIF / Creditors
+- **Key facts:** Jan. 7 liquidation confirmation hearing NJ; creditor plan vote Dec 28; DJ claims $42M+; Talor Gooch $25M+; $30M settlement pool from Saudi PIF; PIF holds $495M secured debt; pennies-on-dollar recovery
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: Scheffler Poised for Record 5th Straight PGA Tour POY
+- **Tier:** 1
+- **Category:** Scottie Scheffler / PGA Tour POY / Byron Nelson Award / Tiger Woods / Matt Fitzpatrick / Cameron Young
+- **Key facts:** Announcement imminent (ballot closed Dec 4); 5th straight would tie Tiger Woods record (2001-2003); Scheffler won Byron Nelson Award (67.86 scoring average); 13 top-10s; 20 starts; 1 missed cut
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Rahm Wins Abu Dhabi Championship; DeChambeau and Garcia Also Back
+- **Tier:** 2
+- **Category:** Jon Rahm / Bryson DeChambeau / Sergio Garcia / Abu Dhabi Championship / DP World Tour / LIV Golf returns
+- **Key facts:** Rahm wins Abu Dhabi (first post-LIV DP World Tour start); beats Hatton by 2 shots; McIlroy third at Yas Links; DeChambeau rejoined DP World Tour (US Open exemption); Garcia rejoining 2027 PGA Tour circuit
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Jeeno Thitikul's CME Three-Peat — LPGA History at Tiburon
+- **Tier:** 2
+- **Category:** Jeeno Thitikul / CME Group Tour Championship / LPGA / Nelly Korda / Sorenstam career earnings
+- **Key facts:** Thitikul won 2024, 2025, 2026 CME (three-peat first ever); 65 final round; 2-shot win; surpassed Sorenstam on LPGA career money list ($24.29M); 5th LPGA title in 2026
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
 ## 2026-12-14
 
 ### STORY 1: Woad and Fitzpatrick Win Grant Thornton Invitational at 28-Under

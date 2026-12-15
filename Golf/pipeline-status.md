@@ -1,5 +1,32 @@
 # Golf Fanrecap — Pipeline Status
 
+## Last Run: 2026-12-15
+
+**Status:** COMPLETE (with known proxy limitations)
+
+## Pipeline Run Log
+
+### 2026-12-15 ✅ (Automated)
+- Steps 1-9: Complete (research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest)
+- Step 10: verify-facts.py — 5 stories, 27 claims, HIGH: 64; image manifest warnings (expected; imagn sourcing)
+- Step 10b: compile-content-data.py — 5 stories, 8 tweets, 0 FB posts (known parsing issue), 5 articles; posting window warnings (non-blocking)
+- Step 11: Image manifest created (not_started — imagn sourcing requires manual step)
+- Step 12: Story history updated
+- Step 13: generate-review-dashboard.py — dashboard generated (23 items)
+- Step 14b/c: generate-postplanner-export.py — 0 posts (known parsing issue)
+- Step 14d: publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
+- Step 15: publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
+- Git commit + push: via git remote with PAT
+
+**Stories covered (2026-12-15):**
+1. T1 NEW: PNC Championship preview — Koepka/Bob debut; Tiger/Charlie Woods sit out; Dec 19-20 Ritz-Carlton Orlando (Ryan Calloway)
+2. T1 FOLLOW UP: LIV Golf bankruptcy — Jan. 7 confirmation hearing; DJ $42M+; creditor vote Dec 28; PIF $495M secured first (Jake Torres)
+3. T1 FOLLOW UP: Scheffler bids for 5th straight POY — would tie Tiger Woods record; ballot closed Dec 4; announcement imminent (Marcus Cole)
+4. T2 FOLLOW UP: Post-LIV returns — Rahm wins Abu Dhabi; DeChambeau/Garcia back via DP World Tour (Ryan Calloway)
+5. T2 FOLLOW UP: Thitikul CME three-peat — first ever; surpassed Sorenstam LPGA career earnings ($24.29M) (Jake Torres)
+
+---
+
 ## Last Run: 2026-12-14
 
 **Status:** COMPLETE (with known proxy limitations)
