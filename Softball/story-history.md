@@ -6209,3 +6209,58 @@ _This file tracks every story covered, the angle used, content produced, and fol
 - **Follow-Up Opportunities:**
   - Post-portal final grades Dec 15
   - Winners/losers deep dive after window closes
+
+---
+
+## Pipeline Run: 2026-12-16
+
+### Story 1: The Portal Is Closed — The 2027 Rosters Are Set
+- **Date:** 2026-12-16
+- **Tier:** 1
+- **Classification:** FOLLOW UP (portal Dec 1–15 window closed midnight Dec 15; recap day)
+- **Angle:** Portal closed. 149 entries, ~142 committed. The 2027 rosters are locked. Players already in portal can still commit — only new entries blocked. Programs that answered their questions won December.
+- **Content Produced:** Article (article-01, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Saylor Davis commitment announcement
+  - January signing day activity
+  - 2027 preseason rankings
+
+### Story 2: Saylor Davis — Portal Closed, No Announcement
+- **Date:** 2026-12-16
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; portal closed without commitment; still available)
+- **Angle:** Portal closed midnight Dec 15. Davis never announced. Still available — players in portal can commit post-window. Arizona frontrunner. Ole Miss, Auburn, Texas A&M competed in-person Dec 12–15. Decision still coming.
+- **Content Produced:** Article (article-02, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (can come at any time)
+  - Arizona rotation finalized when Davis decides
+
+### Story 3: Oklahoma's December Grade — The Class That Stands Alone
+- **Date:** 2026-12-16
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU December portal + recruiting cycle recap; post-portal grade)
+- **Angle:** No. 1 D1Softball class. Kavan + Wells returning. Berzon (LSU 2x All-American) + Guachino (Ole Miss, 16-11 3.43 ERA) committed. Deepest lineup in college softball. One pitching question still open.
+- **Content Produced:** Article (article-03, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Davis to Oklahoma announcement
+  - Oklahoma 2027 preseason ranking
+
+### Story 4: Arizona's December Rebuild — Pitching Question Addressed
+- **Date:** 2026-12-16
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Arizona pitching rebuild; post-portal outcome)
+- **Angle:** Ryley Harrison (South Alabama, 2.41 ERA, 204 K) + Kaylan Yoder (Liberty LHP) + Elizabeth Moffitt (North Texas) added. Shockey DPOY returning. 15-2 fall. Davis still the frontrunner — would push from contender to WCWS-caliber.
+- **Content Produced:** Article (article-04, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Davis to Arizona confirmation
+  - Arizona 2027 preseason ranking
+
+### Story 5: 2027 Power Rankings — Who Won December
+- **Date:** 2026-12-16
+- **Tier:** 2
+- **Classification:** NEW STORY (post-portal power rankings synthesis; first post-window grades)
+- **Angle:** Tennessee A, Texas A, Oklahoma A, Florida A, Arizona A-, Texas Tech B+, LSU B+. Synthesis of full December arc. Tennessee and Texas had no questions; Oklahoma deepest lineup; Florida retention model; Arizona rebuilt; Tech/LSU just behind.
+- **Content Produced:** Article (article-05, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - January preseason national rankings
+  - Davis announcement updating power rankings
