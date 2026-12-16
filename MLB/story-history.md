@@ -11415,3 +11415,60 @@ Each day's stories are appended at the top (newest first).
   - Dec 2 lockout confirmed
   - First post-lockout negotiations update
   - Spring training status
+
+---
+
+## Pipeline Run: 2026-12-16
+
+### Story 1: Day 14 — Second Meeting Tomorrow. Here's What's Changed Since Dec 10.
+- **Date:** 2026-12-16
+- **Tier:** 1
+- **Classification:** FOLLOW UP (lockout began Dec 2; first meeting Dec 10 failed; second meeting Dec 17 tomorrow)
+- **Angle:** Day 14. Dec 10 meeting lasted under 1hr, no salary cap progress. MLB proposed 154-game season + best-of-7 DS (both rejected). Dec 17 is last session before holiday break. Cap gap unchanged ($258.2M vs "nonstarter").
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 17 meeting outcome
+  - Holiday gap — any surprise talks scheduled?
+  - January reopening of negotiations
+
+### Story 2: Congress Sends 9 Questions to Manfred — Deadline December 23
+- **Date:** 2026-12-16
+- **Tier:** 1
+- **Classification:** NEW STORY (congressional letter Dec 10; deadline Dec 23; not covered in prior pipelines)
+- **Angle:** 12 House Democrats led by Rep. Dave Min sent letter Dec 10 with 9 questions and Dec 23 deadline. Requests 10 years of financial records from all 30 teams. Min: "pure greed," "anti-American." MLB says will respond. Antitrust exemption on the table.
+- **Content Produced:** Article (article-02, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - MLB response by Dec 23
+  - Congressional escalation (hearings, subpoenas) if MLB response insufficient
+  - Antitrust exemption legislation news
+
+### Story 3: San Diego Was Silent — The Winter Meetings That Never Happened
+- **Date:** 2026-12-16
+- **Tier:** 2
+- **Classification:** NEW STORY (Winter Meetings Dec 7–9 San Diego canceled; Rule 5 Draft off; not covered in Dec 5 pipeline)
+- **Angle:** Winter Meetings scheduled San Diego Dec 7–9 canceled by lockout (started Dec 2). Major-league portion off. Rule 5 Draft canceled. Minor-league portion proceeded in limited form. Hot Stove dark.
+- **Content Produced:** Article (article-03, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Rule 5 Draft rescheduling when lockout ends
+  - First post-lockout transactions when market unfreezes
+
+### Story 4: The Owners' 154-Game Proposal — What It Was and Why the Union Rejected It
+- **Date:** 2026-12-16
+- **Tier:** 2
+- **Classification:** NEW STORY (emerged at Dec 10 meeting; not covered in prior pipelines)
+- **Angle:** MLB proposed 154-game season + best-of-7 DS at Dec 10 meeting, tied to cap. MLBPA rejected: 162→154 eliminates ~2,000 IP and ~9,000 PA = less service time = suppressed salaries. For union, it's a compensation cut by another name.
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - League's withdrawal or modification of 154-game proposal
+  - MLBPA counter-proposal on season structure
+
+### Story 5: What Unlocks This Lockout — The Real Gap Between the Two Sides
+- **Date:** 2026-12-16
+- **Tier:** 2
+- **Classification:** NEW STORY (explainer framing; fresh synthesis after Dec 10 failure and Dec 17 preview)
+- **Angle:** Cap vs. no cap is structurally harder than 2021 (luxury tax level dispute). MLB: $258.2M cap + 154 games + revenue split. MLBPA: cap nonstarter + 162 games + higher luxury tax. Unrecoverable threshold April 26. Dec 17 is last meeting before holiday break.
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 17 meeting outcome
+  - Holiday break resumption date
+  - Any movement on cap vs. luxury tax framework
