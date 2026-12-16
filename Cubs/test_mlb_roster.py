@@ -728,6 +728,58 @@ def test_clearance_needs_a_source_cited_in_this_run_and_an_approver():
         shutil.rmtree(folder)
 
 
+def _cleared_and_open(copy, claim):
+    """Run the folder check with one cited, signed clearance; return (cleared, open) issue texts."""
+    clearance = {"clearances": [{"claim": claim, "source": ARTICLE, "approved_by": "Steve"}]}
+    folder = _folder_with({
+        "03-social-posts-x.md": copy + "\n",
+        "01-research-notes.md": f"- Yardbarker: {ARTICLE}\n",
+        roster_mod.CLEARANCE_FILE: json.dumps(clearance),
+    })
+    try:
+        report = roster_mod.check_content_folder(folder, "2026-11-28", fetch=_feed())
+    finally:
+        shutil.rmtree(folder)
+    cleared = [line for line in report["markdown"].splitlines() if "cleared by Steve" in line]
+    return cleared, report["issues"]
+
+
+# Round 2 R2-H1 (clearance-scope). One clearance clears only the claim it quotes,
+# never every other HOLD that shares its line. Expected counts are by hand.
+@pytest.mark.parametrize("copy, claim, n_cleared, still_open", [
+    # Verbatim Nov 28 recap line: clearing Horton's timeline must not clear Steele's
+    # "TJ rehab", Brown's "first half", Itoh or the Cabrera omission (5 HOLDs -> 1 cleared).
+    (NOV28_RECAP_LINE, "Horton (mid-2027)", 1,
+     ['"TJ rehab" for Justin Steele', '"first half" for Ben Brown', 'names "Itoh"', "leaves out"]),
+    # A count clearance on a line that also carries an injury claim.
+    ("That's SIX starters. Steele (TJ rehab).", "That's SIX starters", 1, ['"TJ rehab" for Justin Steele']),
+    # Nov 27 inline list: clearing Horton does not clear the Cabrera/Brown omission.
+    ("Rotation: Rogers + Assad + Horton (mid-2027)", "Horton (mid-2027)", 1, ["leaves out"]),
+    # Nov 28 heading block: a bare heading quote names no player and clears nothing.
+    (NOV28_STORY3, "RETURNING MID-2027", 0, ['"RETURNING MID-2027" for Justin Steele',
+                                             '"RETURNING MID-2027" for Cade Horton',
+                                             '"RETURNING MID-2027" for Ben Brown']),
+])
+def test_clearance_clears_only_the_claim_it_quotes(copy, claim, n_cleared, still_open):
+    cleared, open_issues = _cleared_and_open(copy, claim)
+    assert len(cleared) == n_cleared, cleared
+    for needle in still_open:
+        assert any(needle in i for i in open_issues), (needle, open_issues)
+
+
+def test_clearance_that_quotes_the_claim_still_clears_it():
+    # Earlier-round positives keep working: the departed count, a whole rotation list,
+    # and a heading block quoted with its rows (3 players, one quote).
+    cleared, open_issues = _cleared_and_open(
+        NOV27_STORY4, "FIVE STARTERS from the 2026 Cubs rotation — Imanaga, Gausman, Peterson, Boyd, Holmes")
+    assert len(cleared) == 1 and open_issues == []
+    cleared, open_issues = _cleared_and_open("Rotation: Rogers + Assad + Ben Brown", "Rotation: Rogers + Assad + Ben Brown")
+    assert len(cleared) == 1 and open_issues == []
+    cleared, _ = _cleared_and_open("RETURNING MID-2027\n▸ Steele · Horton · Ben Brown",
+                                   "RETURNING MID-2027 ▸ Steele · Horton · Ben Brown")
+    assert len(cleared) == 3
+
+
 def test_cli_exits_2_on_content_data(monkeypatch, capsys):
     folder = _folder_with({"07-content-data.json": _content_data(NOV28_STORY3)})
     try:

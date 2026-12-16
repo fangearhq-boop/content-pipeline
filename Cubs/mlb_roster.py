@@ -74,6 +74,8 @@ IL_LOOKBACK_SEASONS = 12
 #                  "approved_by": "<the human who checked it>",
 #                  "reason": "..."}]}
 # The pipeline model never writes this file. It is not publishable copy.
+# An entry clears only the issue whose anchors it quotes (phrase + player name,
+# count phrase, or every listed entry), never every issue on the same line.
 CLEARANCE_FILE = "roster-clearances.json"
 RESEARCH_FILES = ("00-research.md", "01-research-notes.md")
 
@@ -741,6 +743,10 @@ class InjuryClaim:
     negated: bool
     day_to_day: bool
     reports_activation: bool
+    # Per bound name: the copy from the phrase's line through that name's line
+    # (a heading and its row), and the name as written. A clearance must quote both.
+    hit_contexts: tuple[str, ...] = ()
+    hit_names: tuple[str, ...] = ()
 
 
 _SEPARATORS_ONLY = re.compile(r"^[\s,&+·/]*(?:and\s+)?[\s,&+·/]*$", re.IGNORECASE)
@@ -825,6 +831,11 @@ def injury_claims(label: str, text: str, players: list[Player]) -> list[InjuryCl
         clause_before = text[max(s_start, phrase.start - 60):phrase.start]
         negated = bool(NEGATION_RE.search(text[max(s_start, phrase.start - 25):phrase.start])) or \
             phrase.text.lower().startswith("off")
+        hit_contexts = []
+        for hit in bound:
+            span_start = _line_bounds(text, min(phrase.start, hit.start))[0]
+            span_end = _line_bounds(text, max(phrase.start, hit.start))[1]
+            hit_contexts.append(text[span_start:span_end])
         claims.append(InjuryClaim(
             label=label,
             phrase=phrase,
@@ -835,6 +846,8 @@ def injury_claims(label: str, text: str, players: list[Player]) -> list[InjuryCl
             negated=negated,
             day_to_day=bool(DAY_TO_DAY_RE.search(sentence)),
             reports_activation=bool(ACTIVATION_RE.search(sentence)),
+            hit_contexts=tuple(hit_contexts),
+            hit_names=tuple(text[hit.start:hit.end] for hit in bound),
         ))
     return claims
 
@@ -957,8 +970,12 @@ def roster_claims_present(items: list[tuple[str, str]]) -> bool:
 @dataclass(frozen=True)
 class Issue:
     text: str
-    context: str  # the full copy the issue quotes (for clearance matching)
+    context: str  # the copy the issue quotes (a clearance's claim must be inside it)
     clearable: bool = True
+    # What this one issue is about: the phrase and the player's name as written,
+    # the count phrase, or the listed entries. A clearance's claim must contain
+    # every anchor, so clearing one claim never clears another on the same line.
+    anchors: tuple[str, ...] = ()
 
 
 _BODY_PART_RE = re.compile(
@@ -1002,10 +1019,10 @@ def check_items(
     issues: list[Issue] = []
     seen: set[str] = set()
 
-    def add(text: str, context: str, clearable: bool = True) -> None:
+    def add(text: str, context: str, clearable: bool = True, anchors: tuple[str, ...] = ()) -> None:
         if text not in seen:
             seen.add(text)
-            issues.append(Issue(text, context, clearable))
+            issues.append(Issue(text, context, clearable, tuple(a for a in anchors if a)))
 
     as_of = _parse_date(roster.as_of)
     ref_year = reference_year(as_of)
@@ -1036,67 +1053,76 @@ def check_items(
         # a. Counts.
         for claim in count_claims(label, text, ref_year):
             quote = f"{label}: \"{claim.snippet}\""
+            count_anchor = (claim.phrase,)
             if claim.kind == "departed":
                 add(f"{quote} counts starters who left or are gone. The 40-man feed cannot "
-                    f"compute that. HOLD. {CLEAR_HINT}", claim.snippet)
+                    f"compute that. HOLD. {CLEAR_HINT}", claim.snippet, anchors=count_anchor)
             elif claim.kind == "range":
                 add(f"{quote} gives a range of starters. A range cannot be checked against the "
-                    f"feed. HOLD. {backed}. {CLEAR_HINT}", claim.snippet)
+                    f"feed. HOLD. {backed}. {CLEAR_HINT}", claim.snippet, anchors=count_anchor)
             elif season_on:
                 add(f"{quote} states a starter count in season, when rotations move weekly and "
-                    f"the feed cannot compute it. HOLD. {CLEAR_HINT}", claim.snippet)
+                    f"the feed cannot compute it. HOLD. {CLEAR_HINT}", claim.snippet, anchors=count_anchor)
             elif claim.kind == "projection":
                 add(f"{quote} counts {claim.value} healthy/confirmed/projected starters. Off the IL "
                     f"is not healthy, so the feed cannot compute that count. HOLD. {backed}. "
-                    f"{CLEAR_HINT}", claim.snippet)
+                    f"{CLEAR_HINT}", claim.snippet, anchors=count_anchor)
             elif claim.value is not None and claim.value != len(available):
                 direction = "over-count" if claim.value > len(available) else "under-count"
                 add(f"{quote} claims {claim.value} starters ({direction}). {backed}. HOLD.",
-                    claim.snippet)
+                    claim.snippet, anchors=count_anchor)
 
         # b. Injury / return wording.
         for claim in injury_claims(label, text, players):
             quote = f"{label}: \"{claim.snippet}\""
             phrase = claim.phrase
-            for hit in claim.players:
+            for index, hit in enumerate(claim.players):
+                # Clearance scope for this one (phrase, player) pair.
+                hit_context = claim.hit_contexts[index] if index < len(claim.hit_contexts) else claim.context
+                hit_name = claim.hit_names[index] if index < len(claim.hit_names) else ""
+                pair = (phrase.text, hit_name) if hit_name else ()
+
+                def add_injury(message: str, clearable: bool = True) -> None:
+                    add(message, hit_context, clearable, pair)
+
                 if len(hit.players) > 1:
-                    add(f"{quote} puts \"{phrase.text}\" next to an ambiguous name ({hit.text_label} "
-                        f"are all on the 40-man). Unverifiable. HOLD: use the full name.", claim.context)
+                    add_injury(f"{quote} puts \"{phrase.text}\" next to an ambiguous name ({hit.text_label} "
+                               f"are all on the 40-man). Unverifiable. HOLD: use the full name.")
                     continue
                 player = hit.players[0]
                 status = f"{player.status_desc or player.status_code} ({player.status_code})"
                 if player.on_il:
                     stated = IL_DAYS_RE.search(phrase.text)
                     if claim.negated and phrase.kind == "status":
-                        add(f"{quote} says {player.full_name} is not on the IL; the 40-man on "
-                            f"{roster.as_of} lists him {status}. HOLD.", claim.context)
+                        add_injury(f"{quote} says {player.full_name} is not on the IL; the 40-man on "
+                                   f"{roster.as_of} lists him {status}. HOLD.")
                         continue
                     if stated and f"D{stated.group(1)}" != player.status_code:
-                        add(f"{quote} says \"{phrase.text}\" for {player.full_name}; the 40-man on "
-                            f"{roster.as_of} lists him {status}. HOLD.", claim.context)
+                        add_injury(f"{quote} says \"{phrase.text}\" for {player.full_name}; the 40-man on "
+                                   f"{roster.as_of} lists him {status}. HOLD.")
                         continue
                     if phrase.kind == "status":
                         continue  # IL status is what the feed shows
                     record = il_record(player)
                     if isinstance(record, RosterUnavailable):
-                        add(f"{quote}: could not read {player.full_name}'s IL transactions ({record}). "
-                            f"Unverifiable. HOLD.", claim.context, clearable=False)
+                        add_injury(f"{quote}: could not read {player.full_name}'s IL transactions ({record}). "
+                                   f"Unverifiable. HOLD.", clearable=False)
                         continue
                     if phrase.kind == "diagnosis" and _diagnosis_backed(phrase.text, record):
                         continue  # "oblique strain" named in his IL placement; rehab assignment on file
                     placement = record.placement.description.rstrip(".") if record.placement else "none found"
-                    add(f"{quote} says \"{phrase.text}\" for {player.full_name}. The 40-man on "
-                        f"{roster.as_of} confirms he is on the IL ({player.status_code}), but the feed "
-                        f"does not show this return timeline or diagnosis (his IL placement: "
-                        f"{placement}). HOLD. {CLEAR_HINT}", claim.context)
+                    add_injury(f"{quote} says \"{phrase.text}\" for {player.full_name}. The 40-man on "
+                               f"{roster.as_of} confirms he is on the IL ({player.status_code}), but the feed "
+                               f"does not show this return timeline or diagnosis (his IL placement: "
+                               f"{placement}). HOLD. {CLEAR_HINT}")
                     continue
                 # Not on the IL.
                 if claim.negated or (claim.day_to_day and phrase.kind != "timeline"):
                     continue  # "not on the injured list" / a day-to-day knock agree with the feed
                 record = il_record(player)
                 if isinstance(record, RosterUnavailable):
-                    add(f"{quote}: could not read {player.full_name}'s IL transactions ({record}). "
-                        f"Unverifiable. HOLD.", claim.context, clearable=False)
+                    add_injury(f"{quote}: could not read {player.full_name}'s IL transactions ({record}). "
+                               f"Unverifiable. HOLD.", clearable=False)
                     continue
                 tx = record.latest
                 stated = IL_DAYS_RE.search(phrase.text)
@@ -1113,9 +1139,9 @@ def check_items(
                 if tx and tx.is_activation and "60-day" in tx.description and tx.date[5:7] in {"10", "11", "12"}:
                     routine = (" An offseason activation from the 60-day IL is routine and does not "
                                "prove health, so a return timeline still needs this run's article.")
-                add(f"{quote} says \"{phrase.text}\" for {player.full_name}, but the 40-man on "
-                    f"{roster.as_of} lists him {status}, not on the injured list. Latest IL "
-                    f"transaction: {latest}. HOLD.{routine} {CLEAR_HINT}", claim.context)
+                add_injury(f"{quote} says \"{phrase.text}\" for {player.full_name}, but the 40-man on "
+                           f"{roster.as_of} lists him {status}, not on the injured list. Latest IL "
+                           f"transaction: {latest}. HOLD.{routine} {CLEAR_HINT}")
 
         # c. Rotation lists.
         required = [p for p in established if p.active]
@@ -1126,26 +1152,27 @@ def check_items(
                 hits = find_names(entry, players)
                 if not hits:
                     add(f"{quote} names \"{entry}\", who is not on the Cubs 40-man on {roster.as_of}. "
-                        f"HOLD. {CLEAR_HINT}", rotation.snippet)
+                        f"HOLD. {CLEAR_HINT}", rotation.snippet, anchors=(entry,))
                     continue
                 for hit in hits:
                     if len(hit.players) > 1:
                         add(f"{quote} names \"{entry}\", which matches {hit.text_label}. "
-                            f"Ambiguous. HOLD: use the full name.", rotation.snippet)
+                            f"Ambiguous. HOLD: use the full name.", rotation.snippet, anchors=(entry,))
                         continue
                     player = hit.players[0]
                     listed.add(player.person_id)
                     if not player.is_pitcher:
                         add(f"{quote} lists {player.full_name}, who is not a pitcher on the 40-man "
-                            f"({player.position}). HOLD.", rotation.snippet)
+                            f"({player.position}). HOLD.", rotation.snippet, anchors=(entry,))
             if season_on:
                 continue  # in season the omission set cannot be computed from the feed
             missing = [p for p in required if p.person_id not in listed]
             if missing:
+                # An omission is about the whole list: the clearance must quote every entry.
                 add(f"{quote} leaves out {_names(missing)}: 40-man pitchers with Active status and "
                     f"{ESTABLISHED_STARTS}+ starts in {roster.stats_season} (MLB Stats API, "
                     f"{roster.as_of}). HOLD: add them, or {CLEAR_HINT[0].lower() + CLEAR_HINT[1:]}",
-                    rotation.snippet)
+                    rotation.snippet, anchors=rotation.entries)
     return issues
 
 
@@ -1196,12 +1223,23 @@ def load_clearances(content_folder: str) -> tuple[list[dict], list[str]]:
     return valid, notes
 
 
+def _clears(clearance: dict, issue: Issue) -> bool:
+    """A clearance clears an issue only when its claim is copy from that issue's
+    context AND quotes every anchor of that issue (the phrase and the player's
+    name, the count phrase, or every listed entry). Clearing "Horton (mid-2027)"
+    therefore never clears "Steele (TJ rehab)" on the same line. An issue with no
+    anchors cannot be cleared (fail closed)."""
+    if not issue.clearable or not issue.anchors:
+        return False
+    claim = clearance["claim"]
+    return claim in _norm(issue.context) and all(_norm(anchor) in claim for anchor in issue.anchors)
+
+
 def apply_clearances(issues: list[Issue], clearances: list[dict]) -> tuple[list[Issue], list[str]]:
     open_issues: list[Issue] = []
     cleared: list[str] = []
     for issue in issues:
-        context = _norm(issue.context)
-        match = next((c for c in clearances if issue.clearable and c["claim"] in context), None)
+        match = next((c for c in clearances if _clears(c, issue)), None)
         if match:
             cleared.append(f"{issue.text} — cleared by {match['approved_by']} against {match['source']}")
         else:
