@@ -1732,3 +1732,42 @@ Tracking published stories to avoid repeats and maintain coverage breadth.
 - **Key facts:** Saudi PIF ending LIV funding after 2026; invested $1B+/year since 2022; LIV seeking new investors; LIV claims 40% sponsorship growth, doubled ticket sales in 2026; 2026 format: 54→72 holes, 54→57 field, $30M purse
 - **Byline:** Jake Torres
 - **Status:** NEW
+
+---
+
+## 2026-12-16
+
+### STORY 1: LIV Golf Folds — Koepka, DeChambeau, Rahm, Smith Get PGA Tour Path
+- **Tier:** 1
+- **Category:** LIV Golf / Brooks Koepka / Bryson DeChambeau / Jon Rahm / Cam Smith / PGA Tour
+- **Key facts:** LIV Golf folded Nov. 5, 2026 (bankrupt); Koepka back Jan. 2026 at Farmers Insurance Open via Returning Member Program; $5M charity donation; no FedEx Cup bonus in 2026; no sig. event access in 2026; DeChambeau/Rahm/Smith offered same exemption; DP World Tour ban + 2027 pathway; $182M+ claims filed
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: PNC Championship Preview — Koepka Debuts, Tiger Sits Out
+- **Tier:** 1
+- **Category:** PNC Championship / Brooks Koepka / Bob Koepka / Tiger Woods / Charlie Woods / Orlando / Dec. 19-20
+- **Key facts:** Dec. 19-20 at Ritz-Carlton GC Orlando; Koepka debuts with dad Bob; Tiger confirmed not playing Dec. 1 ("Just not playing"); 2nd straight Tiger/Charlie absence; Hero World Challenge was Tiger's return; field: Trevino, Korda, Young, Gary Player, Sorenstam, Langer, Stricker; 20-team scramble no-cut
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: Fitzpatrick and Lottie Woad Win Grant Thornton Invitational
+- **Tier:** 2
+- **Category:** Grant Thornton Invitational / Matt Fitzpatrick / Lottie Woad / Tiburón
+- **Key facts:** Won at Tiburón; $1.03M prize; mixed PGA Tour/LPGA team format
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: Q-School — Greyson Sigg Secures Last 2027 PGA Tour Card
+- **Tier:** 2
+- **Category:** PGA Tour Q-School / Greyson Sigg / 2027 Tour Card
+- **Key facts:** Sigg secured final 2027 Tour card at Q-School final stage
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: LPGA 2027 Prize Fund Rises to $147 Million
+- **Tier:** 2
+- **Category:** LPGA Tour / 2027 Season / Prize Money / Women's Golf
+- **Key facts:** $147M total prize fund for 2027; up $10M from 2026
+- **Byline:** Jake Torres
+- **Status:** NEW

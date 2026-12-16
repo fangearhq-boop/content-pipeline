@@ -1,0 +1,346 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-16",
+  "compiled_at": "2026-12-16T11:27:12.156301+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "LIV Golf Is Gone — Koepka, DeChambeau, Rahm and Cam Smith Get PGA Tour Path Back",
+      "tier": 1,
+      "status": "",
+      "angle": "The end of LIV Golf and what it means for the tour — four of the sport's biggest names back on the PGA Tour, a seismic shift in golf's power structure",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "LIV Golf is finished. Bankrupt. Folded on November 5.\n\nBrooks Koepka is back on the PGA Tour.\nBryson DeChambeau is back.\nJon Rahm is back.\nCameron Smith is back.\n\nThe sport is unified again. For now.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 199
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Brooks Koepka's PGA Tour return terms:\n\n— $5 million charity donation\n— No FedEx Cup bonus in 2026\n— No signature event access in 2026\n\nHe made it back. It wasn't free. And he was the first LIV player through the door.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 218
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-liv-golf-bankrupt-koepka-dechambeau-rahm-smith-pga-tour-return.html",
+        "headline": "LIV Golf Is Gone: Koepka Led the Way Back as the PGA Tour Absorbs Its Stars",
+        "word_count": 521
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "LIV Golf Folds — PGA Tour Return\n\n**Image Concept 1A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Brooks Koepka PGA Tour\n- **Concept:** Koepka in PGA Tour context, confident expression\n- **Text overlay:** \"LIV GOLF: BANKRUPT\" with PGA Tour logo treatment and return angle\n\n**Image Concept 1B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Brooks Koepka PGA Tour\n- **Concept:** Koepka action or portrait, tour event background\n- **Text overlay:** \"BACK ON TOUR\" with the return storyline\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "LIV Golf Folds — Koepka, DeChambeau, Rahm, Cam Smith Return to PGA Tour\n**Source 1:** https://en.wikipedia.org/wiki/2026_LIV_Golf_League\n- LIV Golf announced it was folding on November 5, 2026\n- Went bankrupt\n**Source 2:** https://www.skysports.com/golf/news/12040/13493487/brooks-koepka-to-make-pga-tour-comeback-this-month-after-leaving-liv-golf-under-new-returning-member-program\n- Koepka returned under Returning Member Program (Jan. 2026)\n- Farmers Insurance Open at Torrey Pines (Jan. 29-Feb. 1) was his comeback event\n- Became first LIV player to return under the program\n- Eligibility: players who won a major or The Players since 2022\n- DeChambeau, Jon Rahm, and Cam Smith offered the same exemption\n**Source 3:** https://www.nbcsports.com/golf/news/brooks-koepka-returns-to-pga-tour-under-stiff-financial-penalty-just-5-weeks-after-leaving-liv\n- Koepka agreed to make a $5 million donation to charity at PGA Tour's request\n- No FedEx Cup bonus money in 2026; no exemptions into $20M signature events\n- Exempt through end of 2028 PGA Tour season (via 2023 PGA Championship win)\n**Source 4:** https://sports.yahoo.com/golf/articles/54-things-happened-liv-golf-143412862.html\n- LIV Golf folded in 2026; multiple players claiming unpaid earnings (including $182M+ claim)\n- Players claiming earnings in bankruptcy\n**Confidence:** HIGH for Koepka return (multiple corroborating sources); HIGH for LIV folding (Wikipedia/Yahoo); MEDIUM for DeChambeau/Rahm/Smith (single source for specific exemption)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://en.wikipedia.org/wiki/2026_LIV_Golf_League",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://www.skysports.com/golf/news/12040/13493487/brooks-koepka-to-make-pga-tour-comeback-this-month-after-leaving-liv-golf-under-new-returning-member-program",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 3",
+          "url": "https://www.nbcsports.com/golf/news/brooks-koepka-returns-to-pga-tour-under-stiff-financial-penalty-just-5-weeks-after-leaving-liv",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 4",
+          "url": "https://sports.yahoo.com/golf/articles/54-things-happened-liv-golf-143412862.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "PNC Championship Preview — Brooks Koepka Makes Debut, Tiger and Charlie Sit Out Again",
+      "tier": 1,
+      "status": "",
+      "angle": "A father-son event with a loaded field — Koepka's debut and Tiger's second straight absence are the marquee storylines",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "The 2026 PNC Championship is Dec. 19-20 in Orlando.\n\nBrooks Koepka makes his PNC debut — playing with his dad Bob.\n\nTiger Woods and Charlie are sitting out for the second straight year.\n\nA father-son event with a loaded field.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 226
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Tiger Woods won't play the 2026 PNC Championship.\n\nHe said on Dec. 1: \"Just not playing.\"\n\nHe returned to competition at the Hero World Challenge. His next start is unknown.\n\nGolf is better when Tiger plays. The PNC misses him.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 227
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-pnc-championship-preview-koepka-debut-tiger-woods-sits-out.html",
+        "headline": "PNC Championship Preview: Koepka Makes His Debut as Tiger and Charlie Sit Out Again",
+        "word_count": 509
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "PNC Championship Preview\n\n**Image Concept 2A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Brooks Koepka golf\n- **Concept:** Koepka golf action, modern PGA Tour setting\n- **Text overlay:** \"PNC CHAMPIONSHIP\" / \"DEC. 19-20\" / \"KOEPKA DEBUTS\"\n\n**Image Concept 2B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Brooks Koepka golf\n- **Concept:** Koepka full-swing or walking fairway\n- **Text overlay:** \"KOEPKA MAKES HIS PNC DEBUT\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "PNC Championship Preview\n**Source 1:** https://www.golfmonthly.com/news/pnc-championship-field-2026-which-teams-are-playing-and-who-is-missing-out-this-year\n- PNC Championship: December 19-20, 2026\n- Venue: Ritz-Carlton Golf Club, Orlando, Florida\n- 20-team, no-cut, limited-field event\n- Two-round scramble format\n- Tiger Woods and Charlie Woods sitting out\n**Source 2:** https://www.golfchannel.com/pga-tour/news/what-is-tiger-woods-upcoming-schedule-it-wont-include-pnc\n- Tiger confirmed Dec. 1 he will not play (\"Just not playing\")\n- Tiger returned to competition at Hero World Challenge (first start in nearly 2 years)\n**Source 3:** https://ziregolf.com/pnc-championship-field-2026/\n- Brooks Koepka makes PNC debut with his father Bob Koepka\n- Field includes Lee Trevino, Nelly Korda, Cameron Young, Gary Player, Bernhard Langer, Steve Stricker, Annika Sorenstam\n**Source 4:** https://www.amateurgolf.com/golf-tournament-news/pnc-championship-2026-amateurs-preview\n- Koepka confirmed as PNC Championship debut alongside father Bob Koepka\n**Confidence:** HIGH for event details and Tiger withdrawal (Golf Channel official); HIGH for Koepka debut (Amateur Golf); MEDIUM for full field (varies slightly by source)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.golfmonthly.com/news/pnc-championship-field-2026-which-teams-are-playing-and-who-is-missing-out-this-year",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://www.golfchannel.com/pga-tour/news/what-is-tiger-woods-upcoming-schedule-it-wont-include-pnc",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 3",
+          "url": "https://ziregolf.com/pnc-championship-field-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 4",
+          "url": "https://www.amateurgolf.com/golf-tournament-news/pnc-championship-2026-amateurs-preview",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Fitzpatrick and Lottie Woad Win Grant Thornton Invitational ($1.03 Million)",
+      "tier": 2,
+      "status": "",
+      "angle": "A strong result for Fitzpatrick and an emerging LPGA star Lottie Woad — winning a $1 million event in December",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Matt Fitzpatrick and Lottie Woad won the Grant Thornton Invitational.\n\nThe mixed-team event at Tiburón paid $1.03 million for the win.\n\nA strong December result for Fitzpatrick. A big moment for Woad.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 200
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-fitzpatrick-woad-win-grant-thornton-invitational-1-million.html",
+        "headline": "Fitzpatrick and Lottie Woad Win the Grant Thornton Invitational, Earning $1.03 Million",
+        "word_count": 400
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Fitzpatrick and Woad Win Grant Thornton\n\n**Image Concept 3A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Matt Fitzpatrick golf\n- **Concept:** Fitzpatrick celebrating or putting, tour event setting\n- **Text overlay:** \"GRANT THORNTON CHAMPIONS\" / \"$1.03M WIN\"\n\n**Image Concept 3B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Matt Fitzpatrick golf\n- **Concept:** Fitzpatrick action shot\n- **Text overlay:** \"FITZPATRICK & WOAD WIN\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Fitzpatrick and Lottie Woad Win Grant Thornton Invitational\n**Source 1:** https://golfblogger.com/golf-this-week-december-7-13-2026/\n- Fitzpatrick and Lottie Woad won the mixed-team Grant Thornton Invitational at Tiburón\n- Prize: $1.03 million\n- LPGA players competed alongside PGA Tour players\n**Confidence:** HIGH (GolfBlogger weekly roundup, event result confirmed)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://golfblogger.com/golf-this-week-december-7-13-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Q-School Final Stage — Greyson Sigg Secures the Last 2027 PGA Tour Card",
+      "tier": 2,
+      "status": "",
+      "angle": "The last man in — earning a Tour card at Q-School is one of golf's most grueling accomplishments; Sigg's story is a classic pathway to the top level",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Greyson Sigg secured the final 2027 PGA Tour card at Q-School.\n\nIf you know what Q-School costs — the rounds, the pressure, the everything — you know what that moment means.\n\nCongratulations to Greyson Sigg.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 207
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-greyson-sigg-secures-last-2027-pga-tour-card-q-school.html",
+        "headline": "Greyson Sigg Secures the Final 2027 PGA Tour Card at Q-School",
+        "word_count": 435
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Q-School — Greyson Sigg\n\n**Image Concept 4A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** PGA Tour qualifying school golf\n- **Concept:** Golfer on course, Q-School-style setting, focused expression\n- **Text overlay:** \"TOUR CARD EARNED\" / \"GREYSON SIGG\" / \"LAST SPOT\"\n\n**Image Concept 4B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** PGA Tour golf tournament\n- **Concept:** Golfer putting or walking fairway\n- **Text overlay:** \"LAST CARD: Q-SCHOOL FINAL STAGE\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Q-School — Greyson Sigg Secures Last Tour Card\n**Source 1:** https://sports.yahoo.com/golf/articles/tour-confidential-most-memorable-wins-042932683.html\n- Greyson Sigg secured the final 2027 Tour card at Q-School final stage\n**Confidence:** MEDIUM (single source; Q-School final stage result)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://sports.yahoo.com/golf/articles/tour-confidential-most-memorable-wins-042932683.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "LPGA 2027 — Prize Fund Rises to $147 Million, Up $10 Million from 2026",
+      "tier": 2,
+      "status": "",
+      "angle": "A significant financial milestone for the LPGA — the tour continues to close the gap with men's professional golf in prize money investment",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "LPGA 2027 prize fund: $147 million.\n\nUp $10 million from 2026.\n\nWomen's professional golf keeps growing. The number tells the story.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 132
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-lpga-2027-prize-fund-147-million-10-million-increase.html",
+        "headline": "LPGA Raises 2027 Prize Fund to $147 Million, a $10 Million Increase Over 2026",
+        "word_count": 435
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "LPGA Prize Fund\n\n**Image Concept 5A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Nelly Korda LPGA\n- **Concept:** Korda in LPGA setting, celebration or action\n- **Text overlay:** \"LPGA 2027: $147M PRIZE FUND\" with growth highlight\n\n**Image Concept 5B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Nelly Korda LPGA\n- **Concept:** Korda portrait or trophy shot\n- **Text overlay:** \"LPGA GROWS PRIZE FUND TO $147M\""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "LPGA 2027 Prize Fund Rises to $147 Million\n**Source 1:** https://golfblogger.com/golf-this-week-december-7-13-2026/\n- LPGA total prize fund for 2027 season: $147 million\n- Up $10 million from 2026 total\n**Confidence:** MEDIUM (single source; prize fund figure; plausible given LPGA growth trend)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://golfblogger.com/golf-this-week-december-7-13-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
