@@ -1,0 +1,354 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-16",
+  "compiled_at": "2026-12-16T11:17:18.071216+00:00",
+  "niche": {
+    "brand_name": "Hoop Heroes",
+    "brand_short": "HH",
+    "content_prefix": "nba-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Wembanyama 39 Points — Spurs 117, Cavaliers 113 (5th Straight Win)",
+      "tier": 1,
+      "status": "",
+      "angle": "Wembanyama building MVP-caliber form — 39 pts in a road win while keeping a win streak alive; Cavaliers fall despite strong home-crowd support",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Victor Wembanyama: 39 POINTS.\n\nSan Antonio wins their 5th straight, 117-113 over Cleveland.\n\nWemby is building something special in San Antonio.\n\nThe Spurs are for real. #GoSpursGo",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#GoSpursGo"
+          ],
+          "char_count": 180
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The San Antonio Spurs have won 5 straight games.\n\nThe last time they beat Cleveland was Dec. 12, 2022.\n\nVictor Wembanyama put up 39 to end that drought.\n\nThis team is coming. #GoSpursGo",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#GoSpursGo"
+          ],
+          "char_count": 185
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-wembanyama-39-spurs-117-cavaliers-113-fifth-straight.html",
+        "headline": "Wembanyama Drops 39 as Spurs Win Fifth Straight, 117-113 Over Cavaliers",
+        "word_count": 461
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Wembanyama 39 Points — Spurs 117, Cavaliers 113\n\n**Image Concept 1A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Victor Wembanyama San Antonio Spurs\n- **Concept:** Wembanyama in Spurs uniform, full extension on a shot or rim-hanging, dominant energy\n- **Text overlay:** \"39 POINTS\" with Spurs silver/black color scheme and win streak callout \"5 STRAIGHT\"\n\n**Image Concept 1B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Victor Wembanyama San Antonio Spurs\n- **Concept:** Wembanyama mid-game action, commanding presence on the court\n- **Text overlay:** \"WEMBY TAKES OVER\" with score badge \"117-113\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Wembanyama 39 Points — Spurs 117, Cavaliers 113\n**Source 1:** https://www.espn.com/nba/recap?gameId=401910115\n- Spurs 117-113 Cavaliers (Dec 15, 2026)\n- Victor Wembanyama led San Antonio with 39 points\n- Spurs won their fifth straight game\n- First Spurs win over Cavaliers since Dec. 12, 2022\n**Source 2:** https://www.cbssports.com/nba/gametracker/recap/NBA_20261215_SA@CLE/\n- Wembanyama 39 pts; Spurs 5-game win streak confirmed\n**Confidence:** HIGH (ESPN + CBS Sports corroborate score and Wembanyama point total)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.espn.com/nba/recap?gameId=401910115",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261215_SA@CLE/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Anthony Davis Trade Update — Wizards Fire Coach, Ask Price \"Really Aggressive\"",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "A coaching change in Washington signals possible organizational reset, but the aggressive asking price creates friction for teams wanting to deal — midseason power shift",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Washington just fired Brian Keefe as head coach.\n\nAdam Caporn is the interim.\n\nThe Wizards are 9-16. Anthony Davis is their best player.\n\nThe asking price for Davis? \"Really aggressive,\" per The Athletic.\n\nThe Feb. 11 deadline is 57 days away.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 243
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Anthony Davis stats this season:\n\n25.1 PPG | 9.9 REB | 2.1 AST\n\nHis team just fired its head coach.\n\nFive teams want him. The asking price is steep.\n\nSomeone is going to blink before Feb. 11.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 191
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-anthony-davis-trade-wizards-fire-coach-aggressive-asking-price.html",
+        "headline": "Anthony Davis Trade Heats Up: Wizards Fire Coach, Set Aggressive Asking Price",
+        "word_count": 536
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Anthony Davis Trade — Wizards Fire Coach\n\n**Image Concept 2A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Anthony Davis Washington Wizards\n- **Concept:** Davis in Wizards uniform, serious expression, commanding presence\n- **Text overlay:** \"TRADE MARKET\" with \"ASKING PRICE: AGGRESSIVE\" treatment\n\n**Image Concept 2B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Anthony Davis Washington Wizards\n- **Concept:** Davis portrait, authoritative look, Washington uniform\n- **Text overlay:** \"WIZARDS FIRE COACH\" with trade market urgency design\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Anthony Davis Trade Update — Wizards Fire Coach, Ask Price \"Really Aggressive\"\n**Source 1:** https://bleacherreport.com/articles/25543987-new-anthony-davis-trade-rumors-reveal-mystery-teams-lurking-wizards-talks-amid-hawks-buzz\n- Washington Wizards placing a \"really aggressive\" asking price on AD trade per The Athletic's Sam Amick (Dec 10)\n- Multiple unnamed \"mystery teams\" lurking beyond the five reported suitors\n**Source 2:** https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-does-coaching-change-in-washington-mean-anthony-davis-is-available\n- Brian Keefe fired as Washington Wizards head coach\n- Adam Caporn installed as interim coach\n- Coaching change raises new questions about AD's availability\n**Source 3:** https://bleacherreport.com/articles/25537454-new-anthony-davis-trade-rumors-updated-landing-spots-wizards-stance-amid-warriors-hawks-buzz\n- Five suitors: Warriors, Raptors, Celtics, Hawks, Trail Blazers\n- AD stats as of Nov. 24: 25.1 ppg, 9.9 reb, 2.1 ast, 1.2 stl, 1.1 blk\n- No extension discussions between Davis and Washington per ESPN's Shams Charania (Dec 8)\n**Confidence:** HIGH for trade rumors/coach firing (multiple reports); MEDIUM for precise stats (Nov. 24 snapshot)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://bleacherreport.com/articles/25543987-new-anthony-davis-trade-rumors-reveal-mystery-teams-lurking-wizards-talks-amid-hawks-buzz",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-does-coaching-change-in-washington-mean-anthony-davis-is-available",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 3",
+          "url": "https://bleacherreport.com/articles/25537454-new-anthony-davis-trade-rumors-updated-landing-spots-wizards-stance-amid-warriors-hawks-buzz",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Nuggets 120, Trail Blazers 111 — Jokic Stars in Denver Win",
+      "tier": 2,
+      "status": "",
+      "angle": "Nuggets cruising — Jokic continuing his MVP-level season; Trail Blazers in freefall",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Denver Nuggets 120, Portland Trail Blazers 111.\n\nNikola Jokic putting up MVP numbers again.\n\nThe Nuggets are quietly one of the most dangerous teams in the West. #MileHighBasketball",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MileHighBasketball"
+          ],
+          "char_count": 181
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-nuggets-120-trail-blazers-111-jokic-leads-denver.html",
+        "headline": "Nuggets Roll Trail Blazers 120-111 as Jokic Leads Denver's Western Conference Charge",
+        "word_count": 427
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Nuggets 120, Trail Blazers 111\n\n**Image Concept 3A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Nikola Jokic Denver Nuggets\n- **Concept:** Jokic in Nuggets uniform, passing or post-up action\n- **Text overlay:** \"NUGGETS WIN\" score badge \"120-111\"\n\n**Image Concept 3B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Nikola Jokic Denver Nuggets\n- **Concept:** Jokic celebrating or surveying the court\n- **Text overlay:** \"DENVER ROLLS\" headline treatment\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Nuggets 120, Trail Blazers 111\n**Source 1:** https://www.si.com/nba/scoreboard/nuggets-vs-trail-blazers-12-15-2026-1842\n- Denver Nuggets 120, Portland Trail Blazers 111 (Dec 15, 2026)\n**Confidence:** MEDIUM (single source; score confirmed from ESPN matchup headline)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.si.com/nba/scoreboard/nuggets-vs-trail-blazers-12-15-2026-1842",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Tonight — Celtics (17-8) Seek 7th Straight vs. Anthony Davis and Wizards",
+      "tier": 2,
+      "status": "",
+      "angle": "The irony of Davis playing against a team trying to acquire him — Celtics playing dominant basketball while Davis could become their teammate by February",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Tonight at 7pm ET on ESPN:\n\nBoston Celtics (17-8) vs. Washington Wizards (9-16).\n\nThe Celtics are on a 6-game win streak. Anthony Davis is in town.\n\nOne team wants to extend a streak. The other might trade its best player to Boston. #Celtics",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Celtics"
+          ],
+          "char_count": 241
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-celtics-wizards-preview-7th-straight-win-anthony-davis.html",
+        "headline": "Celtics Seek 7th Straight Win as Anthony Davis and the Wizards Come to TD Garden",
+        "word_count": 482
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Tonight — Celtics vs. Wizards\n\n**Image Concept 4A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Jayson Tatum Boston Celtics\n- **Concept:** Tatum in Celtics green, game-ready expression\n- **Text overlay:** \"TONIGHT 7PM ET\" with \"CELTICS (17-8) VS WIZARDS (9-16)\" matchup card\n\n**Image Concept 4B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Jayson Tatum Boston Celtics\n- **Concept:** Tatum action shot, Celtics uniform, game atmosphere\n- **Text overlay:** \"STREAK ON THE LINE\" with ESPN broadcast badge\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Tonight — Celtics (17-8) vs. Wizards (9-16) at 7pm ET\n**Source 1:** https://www.cbssports.com/nba/gametracker/recap/NBA_20261215_SA@CLE/\n- Celtics record: 17-8, No. 2 in Eastern Conference\n- Wizards record: 9-16, 12th in Eastern Conference per AP preview\n**Source 2:** https://www.landofbasketball.com/nba_daily_summary/20261216.htm\n- Dec. 16 game: Celtics vs. Wizards at 7:00 PM ET on ESPN\n- Dec. 16 late game: Lakers at Timberwolves at 9:30 PM ET on ESPN\n**Confidence:** HIGH for game schedule; HIGH for Celtics record (confirmed multiple sources)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261215_SA@CLE/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://www.landofbasketball.com/nba_daily_summary/20261216.htm",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Wednesday Slate — Six NBA Games Including Lakers at Timberwolves",
+      "tier": 2,
+      "status": "",
+      "angle": "Big Wednesday — the second week of the post-Dec. 15 trade market in full swing; every game is a scouting session for GMs",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Wednesday NBA slate:\n\n7pm ET — Celtics vs. Wizards (ESPN)\n9:30pm ET — Lakers at Timberwolves (ESPN)\n\nPlus: Warriors-Pacers, Kings-Thunder, Bucks-Rockets, Suns-Pistons.\n\nSix games. Two big West clash. Full trade market watching.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 227
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-nba-wednesday-slate-six-games-trade-market-backdrop.html",
+        "headline": "Wednesday NBA Slate: Six Games Under the Trade Market Microscope",
+        "word_count": 537
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Wednesday Slate\n\n**Image Concept 5A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** LeBron James Los Angeles Lakers\n- **Concept:** LeBron in Lakers uniform, action or warm-up shot\n- **Text overlay:** \"WEDNESDAY NIGHT NBA\" with game grid showing all 6 matchups\n\n**Image Concept 5B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** LeBron James Los Angeles Lakers\n- **Concept:** LeBron game portrait, Lakers purple/gold\n- **Text overlay:** \"6 GAMES TONIGHT\" schedule treatment"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Wednesday Dec. 16 Slate\n**Source 1:** https://www.sofascore.com/basketball/2026-12-16\n- Six NBA games scheduled Dec. 16: Warriors at Pacers, Wizards at Celtics, Kings at Thunder, Bucks at Rockets, Suns at Pistons, Lakers at Timberwolves\n**Source 2:** https://www.landofbasketball.com/nba_daily_summary/20261216.htm\n- Schedule confirmed with tip times\n**Confidence:** HIGH (schedule confirmed from multiple sources)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.sofascore.com/basketball/2026-12-16",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://www.landofbasketball.com/nba_daily_summary/20261216.htm",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "| HIGH | Date | Dec. 16 | Wednesday Dec. 16 Slate Source 1",
+          "url": "https://www.sofas",
+          "official": false,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

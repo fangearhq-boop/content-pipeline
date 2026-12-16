@@ -2304,3 +2304,42 @@
 - **Key facts:** Randle turnaround jumper at buzzer; Nets 108-106 Detroit; Randle becomes trade-eligible Dec 15
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-12-16
+
+### STORY 1: Wembanyama 39 Points — Spurs 117, Cavaliers 113 (5th Straight Win)
+- **Tier:** 1
+- **Category:** San Antonio Spurs / Victor Wembanyama / Cleveland Cavaliers / NBA Results / Win Streak
+- **Key facts:** Wembanyama 39pts; Spurs 117-113 Cavaliers; 5-game win streak; first Spurs win over Cavs since Dec. 12, 2022
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Anthony Davis Trade Update — Wizards Fire Coach, Asking Price "Really Aggressive"
+- **Tier:** 1
+- **Category:** Anthony Davis / Washington Wizards / NBA Trade Rumors / Brian Keefe fired / Adam Caporn interim
+- **Key facts:** Keefe fired, Caporn interim; Wizards "really aggressive" asking price per The Athletic/Amick; AD 25.1ppg 9.9reb; no extension talks per Shams; 5 suitors: Warriors, Raptors, Celtics, Hawks, Blazers; multiple mystery teams lurking
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Nuggets 120, Trail Blazers 111
+- **Tier:** 2
+- **Category:** Denver Nuggets / Nikola Jokic / Portland Trail Blazers / NBA Results
+- **Key facts:** Denver 120-111 Portland; Jokic dominant; Nuggets building West resume
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Tonight — Celtics (17-8) Seek 7th Straight vs. Wizards (9-16)
+- **Tier:** 2
+- **Category:** Boston Celtics / Washington Wizards / Anthony Davis / NBA Preview / Eastern Conference
+- **Key facts:** Celtics 17-8 No. 2 East; Wizards 9-16; 7pm ET ESPN; Celtics on 6-game win streak; Davis faces possible trade suitor
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Wednesday Slate — Six NBA Games
+- **Tier:** 2
+- **Category:** NBA Preview / Los Angeles Lakers / Minnesota Timberwolves / Golden State Warriors / Indiana Pacers
+- **Key facts:** 6 games Dec. 16; Celtics-Wizards 7pm ET; Lakers-Timberwolves 9:30pm ET; Warriors-Pacers, Kings-Thunder, Bucks-Rockets, Suns-Pistons
+- **Byline:** Marcus Cole
+- **Status:** NEW
