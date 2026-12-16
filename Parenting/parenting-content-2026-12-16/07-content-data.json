@@ -1,0 +1,417 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-16",
+  "compiled_at": "2026-12-16T12:26:17.839819+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Colorado Universal Preschool 2027-28 Enrollment Is Open — Don't Miss the Window",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "COS families: Colorado's free preschool program just opened enrollment for 2027-28.\n\nYour 4-year-old (born by Oct 1, 2027) qualifies. Apply at UPK.Colorado.Gov — first-round matches out Feb 25.\n\nDon't wait on this one.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 279
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Colorado UPK 2027-28 enrollment is open. 2,000+ providers statewide. Apply at UPK.Colorado.Gov.\n\nMatches released Feb–March 2027. 4-year-olds by Oct 1, 2027 qualify.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 226
+        }
+      ],
+      "facebook": {
+        "long_form": "COS families, this one's time-sensitive: Colorado's Universal Preschool program just opened general enrollment for the 2027-28 school year, and the first placement matches go out in late February — which means the earlier you apply, the better your choices.\n\nHere's what you need to know:\n\nYour child must be 4 years old on or before October 1, 2027, to qualify. The program is completely free — no tuition, no fees — and includes more than 2,000 licensed providers across Colorado. You apply at UPK.Colorado.Gov and pick your preferred providers from the list.\n\nPre-registration for returning families opened December 1. General enrollment opened December 8. The timeline from here: pre-registration matches go out February 1, first-round matches February 25, and second-round matches March 23.\n\nA reminder from CDEC: don't submit multiple applications — it can actually hurt your placement chances. If your child has an IEP, you can apply at any time.\n\nSince 2023, the program has saved Colorado families more than $815 million. If you've been thinking about enrolling your 4-year-old, this week is the time to do it.\n\nDo you have a kiddo who's already done UPK? Share your experience below — it helps other COS parents decide.\n\n---",
+        "image_caption": "Colorado UPK: free preschool for 4-year-olds is open for enrollment now. Apply at UPK.Colorado.Gov — first-round matches go out February 25.",
+        "posting_time": "8:00 AM MT"
+      },
+      "article": {
+        "filename": "article-01-colorado-upk-2027-28-enrollment-open.html",
+        "headline": "Free Preschool for Your 4-Year-Old — Colorado UPK 2027-28 Enrollment Is Open Right Now",
+        "word_count": 736
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Colorado UPK 2027-28 Enrollment Open\n\n#### Image 1 — Social 1200x675 (X/Twitter)\n**Prompt:** A warm, inviting scene of a preschool classroom in the morning light. Small wooden chairs and tables arranged in a circle, colorful alphabet blocks and art supplies visible. Bright mountain landscape visible through large windows — subtle Colorado reference. Soft natural lighting with warm golden tones. No text, no people, clean visual space in the bottom third for text overlay. Art style: realistic, warm, editorial photography style. Color palette: soft yellows, warm oranges, light blues.\n**Mode:** base_only\n**Use:** X post\n\n#### Image 2 — Social 1200x630 (Facebook)\n**Prompt:** A cheerful young child (approximately 4 years old, back turned or partial view, no recognizable face) sitting at a small table in a bright classroom, looking at colorful picture books. Soft daylight through windows, indoor plants visible. Clean, uncluttered background in soft teal and warm white. Clean visual space in the bottom third. Art style: editorial, realistic but warm. No text, no logos, no watermarks.\n**Mode:** base_only\n**Use:** FB image caption\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Colorado Universal Preschool 2027-28 Enrollment Open\n**Sources:**\n- koaa.com: \"Colorado UPK applications now open for 2027-28 school year — parents say the program is a lifesaver\" — https://www.koaa.com/news/local-news/in-your-community/central-springs/colorado-upk-applications-now-open-for-2027-28-school-year-parents-say-the-program-is-a-lifesaver\n- kiowacountypress.net: \"Colorado Universal Preschool opens 2027-28 registration, saving families more than $815.6 million since 2023\" — https://kiowacountypress.net/content/colorado-universal-preschool-opens-2027-28-registration-saving-families-more-8156-million\n- yellowscene.com: \"Colorado's Universal Preschool Program Opens Registration for 2027-28\" — https://yellowscene.com/2026/12/09/colorado-universal-preschool-program-registration-opens/\n- cdec.colorado.gov official: \"Universal Preschool Family Information\" — https://cdec.colorado.gov/universal-preschool-family-information\n- upk.colorado.gov official: https://upk.colorado.gov/\n**Key Facts (confidence tags):**\n- General enrollment opened December 8, 2026 — HIGH (kiowacountypress.net + krdo.com both confirm; pre-registration for returning families Dec 1)\n- Eligibility: child must be 4 years old on or before October 1, 2027 — HIGH (cdec.colorado.gov official)\n- Apply at UPK.Colorado.Gov — HIGH (official site)\n- More than 2,000 licensed providers statewide — HIGH (kiowacountypress.net)\n- Savings since 2023: $815.6 million for Colorado families — HIGH (kiowacountypress.net, state announcement)\n- Pre-registration matches shared with families: February 1, 2027 — HIGH (particle.news + cdec official; some sources say Feb 2)\n- First-round matches: February 25, 2027 — HIGH (cdec official)\n- Second-round matches: March 23, 2027 — HIGH (cdec official)\n- Help line: 303-866-5223 — HIGH (cdec official)\n- Help site: Help.UPK.Colorado.Gov — HIGH (official)\n- Children with IEPs can apply at any time — HIGH (cdec official)\n- Do not submit multiple applications (can hinder placement) — HIGH (cdec official)\n**Flags:** No COS-specific enrollment numbers confirmed from these sources — MEDIUM. Describe as statewide program available to COS families. koaa.com is COS-focused local coverage which confirms local relevance.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Universal Preschool Family Information",
+          "url": "https://cdec.colorado.gov/universal-preschool-family-information",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "cdec.colorado.gov official"
+        },
+        {
+          "name": "upk.colorado.gov official",
+          "url": "https://upk.colorado.gov/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "articles/article-01-colorado-upk-2027-28-enrollment-open.html"
+          ]
+        },
+        {
+          "name": "Colorado UPK applications now open for 2027-28 school year — parents say the program is a lifesaver",
+          "url": "https://www.koaa.com/news/local-news/in-your-community/central-springs/colorado-upk-applications-now-open-for-2027-28-school-year-parents-say-the-program-is-a-lifesaver",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "koaa.com"
+        },
+        {
+          "name": "Colorado Universal Preschool opens 2027-28 registration, saving families more than $815.6 million since 2023",
+          "url": "https://kiowacountypress.net/content/colorado-universal-preschool-opens-2027-28-registration-saving-families-more-8156-million",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "kiowacountypress.net"
+        },
+        {
+          "name": "Colorado's Universal Preschool Program Opens Registration for 2027-28",
+          "url": "https://yellowscene.com/2026/12/09/colorado-universal-preschool-program-registration-opens/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "yellowscene.com"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "AAP Issues New Guidance on Helping Kids Through Divorce and Separation",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "New AAP guidance in Pediatrics: high parental conflict strongly predicts poorer outcomes for kids.\n\nThe updated report gives pediatricians — and separating parents — a clear roadmap.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 243
+        }
+      ],
+      "facebook": {
+        "long_form": "Here's something worth bookmarking: the American Academy of Pediatrics just released updated guidance on helping kids navigate separation and divorce — and it's one of the most practical things they've put out in a while.\n\nThe clinical report, published in the December 2026 issue of Pediatrics, makes a few things very clear: high parental conflict is one of the strongest predictors of poor outcomes for children going through a family transition. It's not the divorce itself that tends to do the most damage — it's what kids see and hear when parents are fighting.\n\nThe guidance asks parents and pediatricians to think about a comprehensive parenting plan that covers a child's emotional needs, physical care, academics, cultural connections, and spiritual life. It also gives pediatricians a framework for raising these concerns during routine well-child visits — so if your kid's doctor brings it up at their next appointment, that's why.\n\nThe AAP's approach here is nonjudgmental. They understand that families look different, and that separation can sometimes be the healthiest outcome for everyone. The goal is to protect kids through the process, not add to the guilt parents already carry.\n\nIf this is relevant to your family right now, check healthychildren.org for the full guidance. And know that your pediatrician is a resource here, not just someone who does checkups.\n\nWhat questions do you wish someone had answered for you during a family transition? Share below — your experience might help another parent.\n\n---",
+        "image_caption": "New AAP guidance: how to protect your kids through separation and divorce. High parental conflict is the biggest predictor of poor outcomes — and there's a roadmap for doing better.",
+        "posting_time": "12:00 PM MT"
+      },
+      "article": {
+        "filename": "article-02-aap-guidance-children-separation-divorce.html",
+        "headline": "AAP's New Guidance on Kids and Divorce: What Colorado Springs Parents Need to Know",
+        "word_count": 857
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "AAP Guidance — Children and Divorce\n\n#### Image 1 — Social 1200x675 (X/Twitter)\n**Prompt:** A peaceful, contemplative scene showing two adult hands gently holding a small child's hand in the middle. Soft, warm indoor lighting. Blurred background of a living room with natural light. Mood: calm, supportive, hopeful — not sad or clinical. Color palette: warm beige, soft sage green, gentle gold. Clean visual space in the bottom third. Art style: editorial photography style, intimate.\n**Mode:** base_only\n**Use:** X post\n\n#### Image 2 — Social 1200x630 (Facebook)\n**Prompt:** A child sitting quietly on a cozy window seat, reading a book, with warm afternoon light streaming in. Soft, cozy indoor setting — blanket, pillow, house plants visible. The scene conveys calm and resilience, not sadness. Color palette: warm amber, sage green, soft white. Clean visual space in the bottom third for text overlay. Art style: realistic editorial.\n**Mode:** base_only\n**Use:** FB image caption\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "AAP Guidance on Children Through Separation and Divorce\n**Sources:**\n- aap.org official: \"American Academy of Pediatrics Offers Guidance to Help Children Build Resilience During Separation and Divorce\" — https://www.aap.org/en/news-room/news-releases/aap/2026/american-academy-of-pediatrics-offers-guidance-to-help-children-build-resilience-during-separation-and-divorce/\n- healthychildren.org official: \"AAP Guidance to Help Children Build Resilience During Separation and Divorce\" — https://www.healthychildren.org/English/news/Pages/aap-guidance-to-help-children-build-resilience-during-separation-and-divorce.aspx\n**Key Facts:**\n- Published: December 2026 issue of Pediatrics — HIGH (aap.org official)\n- Key finding: high parental conflict strongly predicts poorer child adjustment — HIGH (aap.org official)\n- Guidance includes: developing a comprehensive parenting plan covering child's emotional, physical, academic, cultural, religious, and spiritual needs — HIGH (healthychildren.org official)\n- Role for pediatricians: framework for addressing separation/divorce concerns at routine well-child visits — HIGH (aap.org official)\n- Approach: nonjudgmental, built on trusting relationships — HIGH (aap.org official)\n- Companion guidance on healthychildren.org — HIGH (confirmed page)\n**Flags:** Exact publication date within December 2026 not precisely confirmed (may have been published online in November 2026 for the December issue) — MEDIUM. Use \"December 2026 issue of Pediatrics.\" Specific author names not available from summaries — do not name.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "American Academy of Pediatrics Offers Guidance to Help Children Build Resilience During Separation and Divorce",
+          "url": "https://www.aap.org/en/news-room/news-releases/aap/2026/american-academy-of-pediatrics-offers-guidance-to-help-children-build-resilience-during-separation-and-divorce/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "aap.org official"
+        },
+        {
+          "name": "AAP Guidance to Help Children Build Resilience During Separation and Divorce",
+          "url": "https://www.healthychildren.org/English/news/Pages/aap-guidance-to-help-children-build-resilience-during-separation-and-divorce.aspx",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "healthychildren.org official"
+        },
+        {
+          "name": "American Academy of Pediatrics (HealthyChildren.org)",
+          "url": "https://www.healthychildren.org",
+          "official": true,
+          "found_in": [
+            "articles/article-02-aap-guidance-children-separation-divorce.html"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "A Colorado Nutcracker — Monument Dad Dances Onstage with Three Daughters",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "A Monument dad is dancing in A Colorado Nutcracker at Pikes Peak Center — alongside three of his daughters.\n\nMultiple COS families sharing the stage Dec. 22–23.\n\nThis is what holiday memories look like. 🎭\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 265
+        }
+      ],
+      "facebook": {
+        "long_form": "This is exactly the kind of story we love sharing with you: a Monument dad is taking the stage in A Colorado Nutcracker at Pikes Peak Center this December — alongside three of his daughters.\n\nHe's one of several multi-generational family stories happening at this production, which features Colorado Springs families performing together. Multiple generations sharing a stage, holiday music, tutus, and what will almost certainly be an unforgettable December memory for everyone involved.\n\nA Colorado Nutcracker runs December 22 and 23 at Pikes Peak Center for the Performing Arts. It's a production that features Colorado-themed scenes and local talent, with professional dancers alongside community cast members. If you've been looking for a truly local holiday show, this is it.\n\nTickets and showtimes are available at pikespeakcenter.com.\n\nHave your kids ever been in a holiday performance? This thread is a great place to share those memories.\n\n---",
+        "image_caption": "A Monument dad dancing onstage with his three daughters at Pikes Peak Center. A Colorado Nutcracker runs Dec. 22–23 — this is what COS holiday traditions look like.",
+        "posting_time": "3:00 PM MT"
+      },
+      "article": {
+        "filename": "article-03-colorado-nutcracker-monument-family-cast.html",
+        "headline": "Monument Dad Dances in A Colorado Nutcracker with His Three Daughters — Shows Dec. 22–23 at Pikes Peak Center",
+        "word_count": 829
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Colorado Nutcracker Family Cast\n\n#### Image 1 — Social 1200x675 (X/Twitter)\n**Prompt:** A festive theater stage scene showing ballet dancer silhouettes in graceful poses, with warm stage lighting and deep red velvet curtains in the background. No recognizable faces — silhouettes only. Warm holiday atmosphere with soft gold and red stage lighting. Stars or snowflake backdrop design visible. Clean visual space in the bottom third. Art style: elegant, theatrical.\n**Mode:** base_only\n**Use:** X post\n\n#### Image 2 — Social 1200x630 (Facebook)\n**Prompt:** Close-up of ballet shoes on a wooden stage floor — classic pink satin pointe shoes and one pair of black leather ballet shoes side by side, suggesting a parent and child. Warm stage lighting, soft focus background of holiday decorations. Color palette: rose pink, cream, warm gold, dark wood. Clean visual space in the bottom third. No text, no logos.\n**Mode:** base_only\n**Use:** FB image caption\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Colorado Nutcracker Family Cast\n**Sources:**\n- Yahoo News / original source: \"A Colorado Dad Will Dance Onstage with His Three Daughters in 'The Nutcracker'\" — https://yahoo.com/entertainment/tv/articles/colorado-dad-dance-onstage-three-033713957.html\n**Key Facts:**\n- Father from Monument, CO to dance in A Colorado Nutcracker at Pikes Peak Center — HIGH (Yahoo News Dec 16, 2026)\n- Performance alongside three daughters — HIGH (Yahoo News)\n- Multiple other COS families have multi-generational cast members — HIGH (Yahoo News feature)\n- Venue: Pikes Peak Center for the Performing Arts, Colorado Springs — HIGH\n- Show dates: December 22-23 — HIGH (Pikes Peak Center listing pikespeakcenter.com)\n**Flags:** Exact showtimes not confirmed from summaries — MEDIUM (verify at pikespeakcenter.com). Dad's name and daughters' names not confirmed from summary — MEDIUM (describe without names). Ticket prices MEDIUM — not confirmed from search results.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "A Colorado Dad Will Dance Onstage with His Three Daughters in 'The Nutcracker'",
+          "url": "https://yahoo.com/entertainment/tv/articles/colorado-dad-dance-onstage-three-033713957.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Yahoo News / original source"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Children's Pajama Sets Recalled for Fire Hazard — Holiday Safety Reminder",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "Holiday pajama alert: two brands recalled for failing fire safety standards.\n\nQpancy (Nov 19) and Fashion Brand QZH.DUAO (Oct 29) are on the CPSC list.\n\nCheck cpsc.gov/Recalls before gifting.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 252
+        },
+        {
+          "label": "Post 4-2",
+          "text": "Quick check before wrapping gifts: kids' pajamas on the CPSC recall list include Qpancy and Fashion Brand QZH.DUAO sets.\n\nBoth failed flammability standards. Burn risk.\n\nFull details at cpsc.gov/Recalls.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 264
+        }
+      ],
+      "facebook": {
+        "long_form": "If pajamas are on your holiday gift list this year — and let's be honest, they almost always are — take 30 seconds to check the CPSC recall list before you buy.\n\nTwo children's pajama brands were recalled this fall for failing federal fire safety standards:\n\nQpancy children's pajama sets were recalled on November 19, 2026. Fashion Brand Apparel QZH.DUAO pajama sets were recalled October 29, 2026. Both violate the mandatory federal standards for children's sleepwear, which exist specifically to prevent burn injuries.\n\nThe recall requirements apply to sleepwear for kids ages 9 months through 14 years. Items that don't meet the flammability standards can ignite and burn faster than compliant sleepwear — which matters a lot when kids are sleeping near holiday decorations, candles, or fireplaces.\n\nIf you've already purchased either brand: stop using them and check cpsc.gov/Recalls for the specific models and instructions for a remedy. If you're still shopping: stick with brands from established retailers, check that the packaging says they meet federal standards, and when in doubt, search the CPSC recall database.\n\n9 days until Christmas — plenty of time to verify your gift list.\n\nWhat's the first thing you check when buying holiday gifts for kids? Share below.\n\n---",
+        "image_caption": "Before you wrap: Qpancy and Fashion Brand QZH.DUAO children's pajama sets recalled for fire safety violations. Check cpsc.gov/Recalls — 9 days until Christmas.",
+        "posting_time": "10:00 AM MT"
+      },
+      "article": {
+        "filename": "article-04-childrens-pajama-recalls-fire-hazard.html",
+        "headline": "Holiday Gift Alert: Two Children's Pajama Brands Recalled for Fire Hazard — Check Your List Before You Buy",
+        "word_count": 852
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Children's Pajama Recalls\n\n#### Image 1 — Social 1200x675 (X/Twitter)\n**Prompt:** A neatly folded pair of children's pajamas on a soft white surface with a subtle safety checklist graphic nearby — no specific brand markings. Soft product photography style with natural lighting. Color palette: soft white, pale yellow, light gray. Clean visual space in the bottom third for text overlay. Mood: informational, safety-focused but not alarming.\n**Mode:** base_only\n**Use:** X post\n\n#### Image 2 — Social 1200x630 (Facebook)\n**Prompt:** A warm holiday gift-wrapping scene on a wooden table: wrapping paper, ribbons, and a small children's clothing item (generic, no brand visible) alongside a smartphone showing a checklist. Soft warm lighting, holiday feeling without being over-decorated. Color palette: warm red, forest green, cream, gold. Clean visual space in the bottom third. Art style: editorial product photography.\n**Mode:** base_only\n**Use:** FB image caption\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Children's Pajama Recalls — Fire Hazard\n**Sources:**\n- cpsc.gov official: Qpancy children's pajama sets recall (Nov 19, 2026) — https://www.cpsc.gov/Recalls (search Qpancy)\n- cpsc.gov official: Fashion Brand Apparel QZH.DUAO pajama sets recall (Oct 29, 2026) — https://www.cpsc.gov/Recalls (search QZH.DUAO)\n- recallbench.com (CPSC database mirror, Dec 14, 2026 update) — https://recallbench.com/product-recalls/\n**Key Facts:**\n- Qpancy children's pajama sets recalled Nov 19, 2026 — HIGH (recallbench.com CPSC mirror)\n- Violation: mandatory safety standards for children's sleepwear — HIGH (recallbench.com)\n- Risk: burn risk — HIGH (recallbench.com + standard for sleepwear recalls)\n- Fashion Brand Apparel QZH.DUAO pajama sets recalled Oct 29, 2026 — HIGH (recallbench.com)\n- Same violation: mandatory safety standards for children's sleepwear, risk of serious burn injuries — HIGH (recallbench.com)\n- General CPSC guidance: children's sleepwear ages 9 months to 14 years must meet flammability standards — HIGH (established CPSC rule)\n**Flags:** Exact unit counts, model numbers, and retailer info for both recalls NOT confirmed from search summaries — MEDIUM. Describe generally (\"violated federal sleepwear flammability standards\") and direct readers to cpsc.gov for model numbers. Do not state specific numbers without primary source verification.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Qpancy children's pajama sets recall (Nov 19, 2026)",
+          "url": "https://www.cpsc.gov/Recalls",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "articles/article-04-childrens-pajama-recalls-fire-hazard.html"
+          ],
+          "publisher": "cpsc.gov official"
+        },
+        {
+          "name": "recallbench.com (CPSC database mirror, Dec 14, 2026 update)",
+          "url": "https://recallbench.com/product-recalls/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "COS Families: 5 Events Still Running in the Final Week Before Winter Break",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Winter break starts Dec. 21 — 5 days away.\n\nStill running in COS: Christkindlmarket (free, Dec. 23), Electric Safari at CMZoo, Flying W Jubilee, CS Philharmonic (Dec. 19–20), White Christmas at FAC.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 259
+        }
+      ],
+      "facebook": {
+        "long_form": "Winter break is 5 days away — and there's still time to squeeze in some real COS holiday memories before December 21 arrives.\n\nHere's what's still running this week (and into next week) for Colorado Springs families:\n\n**Christkindlmarket at Bancroft Park** (2408 W Colorado Ave) is open daily through December 23, noon to 8 PM, free admission. Free shuttles run from C.A.B. Garage (130 S Nevada Ave) on December 19 and 20 — perfect if parking is a headache.\n\n**Electric Safari at Cheyenne Mountain Zoo** runs through January 1 (closed December 24), 5–7:30 PM nightly. Advance tickets required at cmzoo.org — no walk-ups. Tickets are $19.75–$24.75. The Centennial Drone Show starts at 7:30 PM.\n\n**Flying W Ranch Christmas Jubilee** continues through December 23. Check flyingw.com for show times and tickets.\n\n**Colorado Springs Philharmonic Christmas Symphony** at Pikes Peak Center: December 19 and 20. Check coloradospringsphilharmonic.org for times and tickets.\n\n**Irving Berlin's White Christmas** at the Fine Arts Center at Colorado College runs through December 27 — which means it's one of the few options that extends into winter break itself.\n\nWe're in the final push, COS families. Which of these are you still planning to do?\n\n---",
+        "image_caption": "5 days until winter break — Christkindlmarket, Electric Safari, Flying W, Philharmonic, and White Christmas are all still running. What's left on your COS holiday to-do list?",
+        "posting_time": "5:00 PM MT"
+      },
+      "article": {
+        "filename": "article-05-cos-final-holiday-week-events.html",
+        "headline": "5 Days Until Winter Break — 5 Colorado Springs Events Families Can Still Hit This Week",
+        "word_count": 966
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "COS Final Holiday Week Events\n\n#### Image 1 — Social 1200x675 (X/Twitter)\n**Prompt:** A festive outdoor winter market at night — rows of wooden vendor stalls with warm string lights, snow dusting the ground, families browsing in winter coats. Mountains faintly visible in the dark background, suggesting a Colorado setting. No text, no logos. Warm golden light from the stalls contrasts with the cool blue night sky. Clean visual space in the bottom third. Art style: editorial, atmospheric winter photography.\n**Mode:** base_only\n**Use:** X post\n\n#### Image 2 — Social 1200x630 (Facebook)\n**Prompt:** A family of four (parents and two young children, viewed from behind, faces not shown) walking through a festive outdoor event at dusk — string lights overhead, decorated evergreen trees, light snow on the ground. Colorado mountain skyline silhouette visible in the background. Warm, cozy holiday atmosphere. Color palette: warm gold, deep teal, snow white. Clean visual space in the bottom third. Art style: editorial, warm and cinematic.\n**Mode:** base_only\n**Use:** FB image caption"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "COS Final Holiday Week Events\n**Sources:**\n- visitcos.com: Christkindlmarket schedule — https://www.visitcos.com/events/old-colorado-city-christkindlmarket1\n- visitcos.com: Top Winter Holiday Events 2026 — https://www.visitcos.com/events/holidays/christmas/\n- Axios COS holiday guide (Nov 29, 2026) — https://www.axios.com/local/colorado-springs/2026/11/29/colorado-springs-holiday-guide-2026-christmas-hanukkah-holiday-events\n- cmzoo.org official: Electric Safari Dec 4–23 & Dec 25–Jan 1 (confirmed from Dec 13 pipeline coverage)\n**Key Facts:**\n- Christkindlmarket Bancroft Park: noon–8 PM daily Dec 16–23, free admission, 2408 W Colorado Ave — HIGH (visitcos.com + Dec 13 pipeline research confirmed)\n- Christkindlmarket free shuttle from C.A.B. Garage 130 S Nevada Ave on Dec 19 & 20 — HIGH (Dec 13 pipeline confirmed)\n- Electric Safari CMZoo: Dec 4–23 & Dec 25–Jan 1 2027, 5–7:30 PM (closed Dec 24), advance tickets required, $19.75–$24.75 — HIGH (Dec 13 pipeline cmzoo.org official)\n- Flying W Ranch Christmas Jubilee through Dec. 23 — HIGH (visitcos.com)\n- Irving Berlin's White Christmas at Fine Arts Center through Dec. 27 — HIGH (Axios Nov 29 guide)\n- Colorado Springs Philharmonic Christmas Symphony Dec. 19–20 at Pikes Peak Center — MEDIUM (confirmed Dec 14 pipeline but times/prices MEDIUM)\n- Winter break starts: D11 Dec 21; D49 Dec 21 — HIGH (confirmed from Dec 14 pipeline + i25brief.com)\n**Flags:** Flying W specific showtimes MEDIUM — not confirmed precisely this run; direct readers to flyingw.com. Philharmonic times MEDIUM — verify at coloradospringsphilharmonic.org. White Christmas times MEDIUM — verify at fac.coloradocollege.edu.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Christkindlmarket schedule",
+          "url": "https://www.visitcos.com/events/old-colorado-city-christkindlmarket1",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "visitcos.com"
+        },
+        {
+          "name": "Top Winter Holiday Events 2026",
+          "url": "https://www.visitcos.com/events/holidays/christmas/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "visitcos.com"
+        },
+        {
+          "name": "Axios COS holiday guide (Nov 29, 2026)",
+          "url": "https://www.axios.com/local/colorado-springs/2026/11/29/colorado-springs-holiday-guide-2026-christmas-hanukkah-holiday-events",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

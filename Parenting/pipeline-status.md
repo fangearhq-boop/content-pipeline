@@ -1,6 +1,36 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-15
+## Current Run: 2026-12-16
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Colorado UPK 2027-28 enrollment open Dec 8 (koaa.com, cdec.colorado.gov official, upk.colorado.gov official HIGH); AAP Dec 2026 Pediatrics divorce/separation guidance (aap.org official, healthychildren.org official HIGH); Colorado Nutcracker Monument dad + 3 daughters at Pikes Peak Center Dec 22–23 (Yahoo News Dec 16, 2026 MEDIUM); Qpancy + Fashion Brand QZH.DUAO pajama recalls fire hazard (cpsc.gov official both recalls HIGH); COS final holiday week events (visitcos.com, Axios Nov 29, gazette.com MEDIUM) |
+| Story History Check | COMPLETE | S1 NEW STORY (Dec 7 UPK article was about Dec 8 registration launch; this is follow-up enrollment action piece — distinct angle); S2 NEW STORY (AAP Dec 2026 divorce guidance distinct from Dec 6 coverage which was same AAP guidance but different report/publication); S3 NEW STORY (Nutcracker family cast human interest not prev. covered); S4 NEW STORY (Qpancy and Fashion Brand QZH.DUAO pajama recalls — Qpancy #27-094 from Dec 8 was different recall/product; these are Nov recalls not prev. covered); S5 NEW STORY (final holiday week events distinct from Dec 12 winter break events guide which was more activity/recreation focus) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 4 T2); bylines: Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4] |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; cdec.colorado.gov + upk.colorado.gov + koaa.com official URLs for S1; aap.org + healthychildren.org official URLs for S2; Yahoo News for S3; cpsc.gov official URLs for S4; visitcos.com + Axios + gazette.com for S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 7 posts across 5 stories (S1×2, S2×1, S3×1, S4×2, S5×1); fixed 6 char-count violations on 2nd verify-facts pass; all ≤280 chars; 4 required hashtags each |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; 0 exclamation marks; contractions; engagement questions; no hashtags |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts across 5 stories; clean bottom third; no celebrity likenesses; gemini-2.5-flash-image |
+| Articles (5) | COMPLETE | article-01 Colorado UPK enrollment (Jamie Rivera T2 ~570w); article-02 AAP divorce guidance (Sarah Morales T2 ~700w); article-03 Colorado Nutcracker family cast (Jamie Rivera T2 ~610w); article-04 children's pajama recalls (Sarah Morales T1 ~660w); article-05 COS final holiday week events (Jamie Rivera T2 ~760w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 92 claims; majority HIGH; fact-check log format mismatch (pre-existing: ## Story vs. ### STORY); no char violations on 2nd run |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 7 X posts, 5 FB posts, 5 articles, 5 images; 3 official URL sources detected; posting window warnings (pre-existing format mismatch) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, gemini base_only, model gemini-2.5-flash-image |
+| Review Dashboard | COMPLETE | review-dashboard.html — 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-12-16.xlsx (7 posts); cosp-postplanner-tobi-2026-12-16.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 16 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 4 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4])
+- **Key stories:** Colorado UPK 2027-28 enrollment open now at UPK.Colorado.Gov — 4-year-olds by Oct 1, 2027, matches Feb-March 2027 (T2); AAP Dec 2026 Pediatrics — high parental conflict strongest predictor of poor child outcomes in divorce (T2); Monument dad + 3 daughters in A Colorado Nutcracker at Pikes Peak Center Dec 22–23 (T2); Qpancy (Nov 19) + Fashion Brand QZH.DUAO (Oct 29) pajama recalls — fire hazard, holiday safety check (T1); 5 COS holiday events still running this week before Dec 21 winter break (T2)
+- **Issues:** WordPress proxy 403 (known); dashboard push blocked (content-dashboards not authorized, known); posting window format mismatch (pre-existing); fact-check log header format mismatch (pre-existing: ## Story vs. ### STORY)
+
+---
+
+## Previous Run: 2026-12-15
 
 | Step | Status | Notes |
 |------|--------|-------|

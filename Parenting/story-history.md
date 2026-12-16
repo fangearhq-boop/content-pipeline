@@ -2,6 +2,16 @@
 
 ---
 
+## December 16, 2026
+
+| 2026-12-16 | Colorado UPK 2027-28 Enrollment Open — general enrollment opened Dec 8; 4-year-olds by Oct 1, 2027 qualify; apply at UPK.Colorado.Gov; first-round matches Feb 2027; second-round March 2027; 2,000+ statewide providers; COS families heavy users; sources koaa.com, kiowacountypress.net, cdec.colorado.gov official, upk.colorado.gov official | T2 | X×2, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-16 | AAP New Guidance on Children Through Divorce/Separation — updated clinical report Dec 2026 Pediatrics; high parental conflict strongest predictor of poor child outcomes; comprehensive parenting plan covering emotional/physical/academic/cultural/spiritual needs; pediatricians to raise during well-child visits; sources aap.org official, healthychildren.org official | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-16 | Colorado Nutcracker — Monument Dad Dances with Three Daughters at Pikes Peak Center — Dec 22–23 at Pikes Peak Center for the Performing Arts; multi-generational family cast; sources Yahoo News Dec 16 2026 feature | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-16 | Children's Pajama Recalls for Fire Hazard — Qpancy recalled Nov 19 and Fashion Brand QZH.DUAO recalled Oct 29 for violating federal sleepwear flammability standards; holiday gift safety check; sources cpsc.gov official (both recalls), recallbench.com Dec 14 | T1 | X×2, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-16 | COS Final Holiday Week Events — 5 events still running before winter break Dec 21: Christkindlmarket (free, through Dec. 23 noon–8 PM); Electric Safari at CMZoo (through Jan. 1, 5–7:30 PM, closed Dec. 24); Flying W Christmas Jubilee (through Dec. 23); CS Philharmonic (Dec. 19–20); White Christmas at FAC (through Dec. 27); sources visitcos.com, Axios COS Nov 29 2026, gazette.com | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
+---
+
 ## December 15, 2026
 
 | 2026-12-15 | AAP Updates MMR Guidance for Domestic Travel — Dec 9 update; infants 6–11 months can get "Dose 0" MMR before domestic travel (not just international); holiday travel hook; Dose 0 doesn't replace 2-dose series; CDC guidance still narrower; discuss with pediatrician; sources aap.org official, healthychildren.org official | T1 | X×2, FB, Article | Sarah Morales; NEW STORY |
