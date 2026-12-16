@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 16, 2026
+
+| 2026-12-16 | Former Croatian Tennis Federation CEO handed 18-year ban (ITIA) for allocating wildcards to facilitate match-fixing; Croatian coach also sanctioned; CTA president Zdravko Maric: "surprised and disappointed". Sources: tennisuptodate.com (Dec 16), Yahoo Sports/BBC (Dec 16) | T2 | X×2, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-16 | WTA Adelaide International 2027 entry list — Mirra Andreeva (reigning champion, No. 2) headlines; 10 top-20 WTA players confirmed; Muchova, Kostyuk, Shnaider, Jovic, Bencic, Fernandez, Cirstea, Mertens, Anisimova; Jan 11–16 The Drive Adelaide; 30-player draw, top 2 seeds get bye. Sources: tennis365.com (Dec 16), tennis.com.au official | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-16 | Ons Jabeur 2026 season review — describes year as "new chapter"; two Wimbledon finals (2022/2023), US Open final (2023), still chasing first Slam; Mayar Sherif revival also covered; Arab tennis 2026 year-end feature. Sources: thenationalnews.com (Dec 16, 2026) | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-16 | Six Kings Slam 2026 preview — Dec 27–30 ANB Arena Riyadh; field: Alcaraz/Djokovic/Zverev/Fritz/de Minaur/Medvedev (Sinner replaced due to knee surgery); 3.5M prize pool, M to winner; QF Dec 27, SF Dec 28, Final Dec 30; Netflix broadcast; no ATP ranking points. Sources: tennismajors.com, goal.com, adigitalboom.com, arenahub.sa | T2 | X×2, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-16 | AO 2027 wildcard watch — Kyrgios/Serena Williams/Venus Williams/Draper still awaiting decisions; 2–3 women'''s spots + 1–2 men'''s spots remaining after Dec 15 Cruz Hewitt/Popyrin/Hunter announcement; Kyrgios/Serena "in consideration" (Abdo confirmed); draw Jan 14, main draw Jan 17. Sources: tennisuptodate.com (Dec 16), Yahoo Sports, ausopen.com official | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 15 Cruz Hewitt/Popyrin/Hunter announcement) |
+
+---
+
 ## December 15, 2026
 
 | 2026-12-15 | AO 2027 Wildcards — Cruz Hewitt, Popyrin, Hunter announced; Cruz Hewitt (18, son of Lleyton) to make Grand Slam main-draw debut; Popyrin returns from 4-month US Open injury absence; Storm Hunter (9/11 AO wins); 2–3 women's + 1–2 men's wildcards still pending; Kyrgios, Serena Williams, Venus Williams still awaiting decisions; draw Jan 14, main draw Jan 17. Sources: ausopen.com official, abc.net.au, espn.com, tennismajors.com | T1 | X×2, FB, Article | Elena Voss; NEW STORY |

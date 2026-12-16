@@ -1,6 +1,37 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-15
+## Current Run: 2026-12-16
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Croatian ITIA ban (tennisuptodate+BBC Dec 16) HIGH; Adelaide WTA 2027 entry (tennis365.com official Dec 16) HIGH; Jabeur 2026 review (The National Dec 16) HIGH; Six Kings Slam preview (tennismajors+arenahub Dec 2026) HIGH; AO wildcard watch (tennisuptodate+ausopen.com Dec 16) HIGH |
+| Story History Check | COMPLETE | S1 NEW STORY; S2 NEW STORY; S3 NEW STORY; S4 NEW STORY; S5 FOLLOW-UP (Dec 15 Cruz Hewitt announcement) |
+| Daily Brief | COMPLETE | 00-daily-brief.md -- 5 stories (0 T1, 5 T2); bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3] |
+| Research Notes | COMPLETE | 01-research-notes.md -- HIGH/MEDIUM confidence tags; ITIA+BBC for S1; tennis365+tennis.com.au for S2; The National for S3; multiple for S4; tennisuptodate+ausopen.com official for S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md -- tier assignments, ET posting windows, 3 headline options per story |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md -- 7 posts across 5 stories (S1x2, S2x1, S3x1, S4x2, S5x1); all under 280 chars |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md -- 5 Long-Form + 5 Image Captions; engagement questions |
+| Image Concepts | COMPLETE | 05-image-concepts.md -- 10 imagn concepts; player-name-only search terms |
+| Articles (5) | COMPLETE | article-01 Croatian ban (Elena Voss T2); article-02 Adelaide WTA entry (Marcus Cole T2); article-03 Jabeur review (Ryan Calloway T2); article-04 Six Kings Slam (Elena Voss T2); article-05 AO wildcard watch (Marcus Cole T2) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md -- 37 claims, 80% HIGH; log format mismatch with compile (pre-existing) |
+| Compile Content Data | COMPLETE | 07-content-data.json -- 5 stories, 7 X posts, 5 FB posts, 5 articles, 5 images; posting window warnings (pre-existing) |
+| Image Manifest | COMPLETE | 07-image-manifest.md -- 10 entries, all not_started, imagn source |
+| Review Dashboard | COMPLETE | review-dashboard.html -- 27 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set -- proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | tfr-postplanner-2026-12-16.xlsx (7 posts); tfr-postplanner-tobi-2026-12-16.xlsx (7 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 16 section prepended to Tennis/story-history.md |
+
+- **Stories:** 5 stories (0 Tier 1, 5 Tier 2)
+- **Posts:** 7 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3])
+- **Key stories:** Croatian ITIA 18-year match-fixing ban; WTA Adelaide 2027 entry Andreeva leads 10 top-20; Jabeur 2026 review; Six Kings Slam Dec 27-30 Riyadh preview; AO wildcard watch Kyrgios/Serena/Venus/Draper
+- **Issues:** WordPress proxy 403 (known); dashboard push proxy 403 (known); posting window format mismatch (pre-existing)
+
+---
+
+
+## Previous Run: 2026-12-15
 
 | Step | Status | Notes |
 |------|--------|-------|
