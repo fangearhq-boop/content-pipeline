@@ -1908,3 +1908,42 @@
 - **Key facts:** FIA pushing GM to take majority stake; GM currently ~30%; CEO Dan Towriss ~3%; GM approved for own F1 PU from 2029; Cadillac entered F1 as 11th team for 2026 season
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-12-16
+
+### STORY 1: Fred Vasseur Resigns as Ferrari Team Principal with Immediate Effect
+- **Tier:** 1
+- **Category:** Ferrari / Fred Vasseur / Team Principal / F1 Leadership / 2027 Season
+- **Key facts:** Resigned Dec. 14 with immediate effect; personal reasons; Vigna interim; selection starts immediately; 4-year tenure; 2 P2 constructors' finishes; no successor named
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Kimi Antonelli — 2026 World Champion Numbers
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / F1 World Championship / 2026 Season Review
+- **Key facts:** Clinched at Mexico City GP; 20 years 68 days (youngest ever, beats Vettel's 16-yr record); 10 wins; 18 podiums; 442 pts; 148pts clear of Russell; first born in 21st century; Italy's 3rd champion (73yr wait); official trophy at FIA gala Shanghai Dec. 13
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Abu Dhabi Finale — Verstappen Wins, Norris Penalized
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / Max Verstappen / Lando Norris / Red Bull / McLaren / 2026 Season
+- **Key facts:** Verstappen wins from pole; passes Piastri penultimate lap; Norris 5-sec penalty for leaving track; Norris drops to 5th; Red Bull beats McLaren in constructors'
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: Aston Martin Ends Ondas Sponsorship After 26 Days
+- **Tier:** 2
+- **Category:** Aston Martin / Ondas / F1 Sponsorship / Staff Walkout
+- **Key facts:** Deal announced Nov. 18; terminated Dec. 13 (26 days); staff refused to promote drone-maker; Guardian broke story; Ondas builds Israeli military tactical attack drones
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: 2027 F1 Preview — New Engine Rules, Permanent Stewards
+- **Tier:** 2
+- **Category:** F1 2027 / New Regulations / Engine Rules / Stewards
+- **Key facts:** 2027 power split: 58% engine / 42% battery (from near-50/50 in 2026); FIA phased rollout permanent stewards; Mercedes Imola run Dec. 19; Ferrari without team principal
+- **Byline:** Marcus Cole
+- **Status:** NEW
