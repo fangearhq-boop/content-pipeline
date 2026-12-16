@@ -5,6 +5,52 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-16 (OFF DAY — Wednesday. MLB LOCKOUT DAY 15 — Dec. 17 is THE SESSION, last before Christmas. CBA math: $258M cap/$180M floor, MLBPA won't negotiate any cap proposal. Daniel Palencia (2.91 ERA, 22 saves) locked as 2027 closer. Cardinals pursuing Brandon Woodruff per Goold. Spring Training 15,000+ AZ jobs at risk. Insights: 11 findings — len_260+ WINNER + evening_18_24 WINNER + has_allcaps WINNER + recap_longform WINNER + has_emoji_first_line WINNER + has_stat WINNER + morning_06_12 LOSER + hashtag_count=1 WINNER (override Day 16).)
+
+### STORY 1: CBA Day 15 — The Salary Cap Math No One Is Moving On
+- **Angle:** FOLLOW UP — Day 15. Dec. 17 is TOMORROW — the last scheduled CBA session before Christmas. MLB offering $258M cap/$180M floor starting 2028. MLBPA position: no cap proposal, full stop. After 15 days, neither side has budged. Congressional pressure (12 House Democrats, Dec. 23 deadline). Arizona Gov. Hobbs letter on 15,000+ Spring Training jobs.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 278 chars)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session outcome → breaking post if deal or hard breakdown
+  - January talks → next concrete window after holidays
+  - Lockout Day 16+ → continue countdown coverage
+
+### STORY 2: Daniel Palencia — LOCKED In as the 2027 Cubs Closer
+- **Angle:** ANALYSIS — Palencia owns the 2027 closer job: 2.91 ERA and 22 saves in his prior full closer season. Zeferjahn posted 8.44 ERA in 5⅓ IP after the trade. Palencia is the answer; at least one high-leverage FA arm still needed but the market is frozen until CBA.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 12:00 PM CT, 272 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → FA closer market opens (names like Pressly, Kennedy)
+  - Palencia spring stats → status update
+
+### STORY 3: Cardinals Chasing Woodruff — NL Central Rival Watch
+- **Angle:** RIVAL WATCH — Cardinals in discussions with Brandon Woodruff on a short-term deal, per Derrick Goold (Post-Dispatch). Woodruff is a free agent after pitching for the 2026 champion Brewers. St. Louis 77-85 rebuild needs pitching badly. Cubs fans: watch the NL Central this winter.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 3:45 PM CT, 275 chars)
+- **Follow-Up Opportunities:**
+  - Woodruff signs with Cardinals → Tier 1 NL Central reaction take
+  - Woodruff signs elsewhere → update Cardinal rebuild status
+  - Lockout ends → Cardinals pursuit becomes public
+
+### STORY 4: Spring Training Is on the Clock — What Dec. 17 Failure Really Means
+- **Angle:** ANALYSIS — Arizona Governor Katie Hobbs wrote to Manfred about Spring Training economic risk: 15,000+ jobs in Phoenix metro (Scottsdale, Mesa, Tempe, Goodyear). If Dec. 17 fails: silence until January, February camps at risk. Stakes beyond the baseball field.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 5:30 PM CT, 275 chars)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session fails → Spring Training threat becomes real, follow up with economic angle
+  - January breakthrough → ST saved, angle pivots to positive
+
+### STORY 5: Nightly Recap Longform — Lockout Day 15
+- **Angle:** RECAP LONGFORM — Full digest: CBA math ($258M/$180M), Dec. 17 last session, Palencia closer (2.91 ERA/22 saves/Zeferjahn 8.44 ERA), Cardinals/Woodruff per Goold, Happ watch ($20.3M AAV projection, Astros/Mariners), Cubs locked (Rogers+Itoh+Assad). 1,279 chars. X Premium long post.
+- **Tier:** 1 (recap)
+- **Content Type:** recap_longform (X Premium long post, 1,279 chars)
+- **Content Produced:** X Text Post (1 post — 9:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session outcome → Day 16 recap angle shifts completely
+
+---
+
 ## 2026-12-15 (OFF DAY — Tuesday. MLB LOCKOUT DAY 14 — Dec. 17 is tomorrow, the LAST CBA session before Christmas. Cubs prospects: Josiah Hartshorn historic 2026 season (.284/23 HR/112 RBI, No. 39 overall). Reid Detmers: Angels rejected Wiggins' medicals at deadline. Ian Happ FA frozen by lockout. Insights: 11 findings — len_260+ WINNER + posting_window=evening_18_24 WINNER + has_allcaps WINNER + recap_longform WINNER + has_emoji_first_line WINNER + content_type=x_article LOSER + len_bucket=<140 LOSER + morning_06_12 LOSER + hashtag_count=0 LOSER + hashtag_count=1 WINNER (override Day 15) + has_stat WINNER.)
 
 ### STORY 1: MLB Lockout Day 14 — Dec. 17 Last Session Before Holiday

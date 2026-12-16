@@ -1,16 +1,38 @@
-# Cubs Pipeline Status — Updated 2026-12-15
+# Cubs Pipeline Status — Updated 2026-12-16
 
 ## Latest Run
-- **Date:** 2026-12-15 (Tuesday — Off day. MLB LOCKOUT DAY 14 — Dec. 17 is tomorrow, the last CBA session before Christmas. Stories: Lockout Day 14 update, Detmers medicals collapse, Hartshorn historic prospect season, Ian Happ FA frozen, nightly recap.)
+- **Date:** 2026-12-16 (Wednesday — Off day. MLB LOCKOUT DAY 15 — Dec. 17 is THE SESSION, last before Christmas. Stories: CBA salary cap math breakdown, Palencia 2027 closer analysis, Cardinals/Woodruff rival watch, Spring Training economic stakes, nightly recap.)
 - **Stories:** 5
 - **X posts:** 5
 - **Platforms:** X/Twitter only
 - **Status:** ✅ Complete
-- **Compiler:** ✅ Valid JSON compiled — 5 stories, 5 X posts. posting_times: 1:15 PM / 3:45 PM / 6:30 PM / 8:00 PM / 10:00 PM CT. Story 5 recap_longform intentionally >280 chars (1,173 chars — X Premium long post, type=recap_longform). Stories 1–4 all within 280. Compile script ERROR for Story 5 char count — non-blocking, recap_longform exception.
+- **Compiler:** ✅ Valid JSON compiled — 5 stories, 5 X posts. posting_times: 12:00 PM / 3:45 PM / 5:30 PM / 7:00 PM / 9:30 PM CT. Story 5 recap_longform intentionally >280 chars (1,279 chars — X Premium long post, type=recap_longform). Stories 1–4 all within 280 (278/272/275/275). Compile script ERROR for Story 5 char count — non-blocking, recap_longform exception consistent with all prior Dec pipeline days.
 - **07-content-data.json:** ✅ Valid JSON, 5 stories, 5 X posts. Stories 1–4 within 280 ✅. Story 5 recap_longform exception ✅.
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped (content-pipeline push succeeding, cubs-x-bot reads from content-pipeline)
-- **Fact-check:** ✅ PASS with two MEDIUM flags. HIGH: Lockout Day 14 count (arithmetic verified); Dec. 17 next session (multiple sources); Hartshorn stats (MLB.com official); cap demand figures ($258M/$180M). MEDIUM flags: Detmers medicals collapse (Bleacher Nation/Halo Hangout — no MLB.com confirmation); Happ Gold Glove count at 4 (consistent with pipeline history, not independently re-verified this session). "Per reports" language used throughout for single-source claims.
-- **Note:** 11 significant findings applied. hashtag_count=1 WINNER override continued (Day 15). ZERO MORNING POSTS (morning_06_12 LOSER). 3 of 5 posts in evening window (6:30/8:00/10:00 PM CT — evening_18_24 WINNER). len_260+ WINNER. has_allcaps WINNER. has_emoji_first_line=True WINNER. has_stat=True WINNER — stats in every tweet. recap_longform WINNER at 10:00 PM CT.
+- **Fact-check:** ✅ PASS with two MEDIUM flags. HIGH: Lockout Day 15 count (arithmetic verified: Dec 2 Day 1 → Dec 16 Day 15); Dec. 17 last session before holidays (multiple sources confirmed); $258M/$180M cap figures (ESPN + multiple); Cardinals/Woodruff per Derrick Goold/Post-Dispatch (named reporter, specific outlet). MEDIUM flags: Palencia 2.91 ERA and 22 saves (single-game-monitor source, no second MLB.com cross-ref this session); Arizona Gov. Hobbs letter/15,000+ jobs (reported via pipeline research, no original press release confirmed). "Per reports" language used for single-source claims.
+- **Note:** 11 significant findings applied. hashtag_count=1 WINNER override continued (Day 16). ZERO MORNING POSTS (morning_06_12 LOSER). 2 of 5 posts in evening_18_24 window (7:00 PM/9:30 PM CT — evening_18_24 WINNER). Story 2 at 12:00 PM is the only midday post — genuine newsworthy content (closer analysis). len_260+ WINNER. has_allcaps WINNER. has_emoji_first_line=True WINNER. has_stat=True WINNER — stats in every tweet. recap_longform WINNER at 9:30 PM CT.
+
+## Insights Summary (2026-12-16 run — from 2026-12-16T08:30 UTC snapshot)
+- **Generated:** 2026-12-16T08:30:00Z
+- **Measured tweet count:** 51
+- **Significant findings:** 11
+  1. `len_bucket=260+` WINNER — delta=0.782 (large). Stories 1–4: 278/272/275/275 chars. ✅
+  2. `posting_window=evening_18_24` WINNER — delta=0.757 (large). Stories 1 and 5 at 7:00 PM/9:30 PM CT. ✅
+  3. `has_allcaps` WINNER — delta=0.746 (large). ALL CAPS mid-tweet in all posts (KILLING/ONE+LOCKED/PROBLEM/CLOCK). ✅
+  4. `content_type=recap_longform` WINNER — delta=0.698 (large). Story 5 recap_longform at 9:30 PM CT. ✅
+  5. `has_emoji_first_line` WINNER — delta=0.698 (large). Emoji leads every tweet. ✅
+  6. `has_stat` WINNER — delta=0.453 (medium). Stats in every tweet. ✅
+  7. `posting_window=morning_06_12` LOSER — delta=0.495 (large). 0 morning posts. ✅
+  8. `hashtag_count=1` WINNER — delta=0.504 (large). 1 hashtag (#Cubs) in all 5 tweets. ✅ Override Day 16.
+
+## Pipeline Run Log
+
+### 2026-12-16 — Wednesday (Off day — MLB Lockout Day 15)
+- 5 stories | 5 X posts | JSON compiled | Fact-check PASS with 2 MEDIUM flags (Palencia stats single-source; AZ Gov letter/jobs figure not re-verified to press release)
+- CBA salary cap math ($258M cap/$180M floor, MLBPA: no cap) | Daniel Palencia 2027 closer (2.91 ERA, 22 saves) | Cardinals/Woodruff per Goold (rival watch) | Spring Training economic stakes (15,000+ AZ jobs, Dec. 17 risk) | Nightly recap longform (Day 15 digest, 1,279 chars)
+- Insights: 11 findings — len_260+ WINNER (278/272/275/275), morning_06_12 LOSER (0 morning), hashtag_count=1 WINNER (override Day 16), evening_18_24 WINNER (7:00/9:30 PM CT), recap_longform WINNER, has_allcaps WINNER, has_emoji_first_line WINNER, has_stat WINNER
+- Char counts: 278/272/275/275/1279 (1–4 within 280 ✅, 5 recap_longform exception ✅)
+- Push: content-pipeline ✅ | content-dashboards ⚠️ (out of session scope)
 
 ## Insights Summary (2026-12-15 run — from 2026-12-15T08:30 UTC snapshot)
 - **Generated:** 2026-12-15T08:30:00.422161+00:00
