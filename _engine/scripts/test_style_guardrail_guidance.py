@@ -14,6 +14,17 @@ BRAND_VOICE = ROOT / "Cubs" / "brand-voice.md"
 BRAND_GUIDE = ROOT / "Cubs" / "brand-guide.md"
 STORY_ANALYSIS = ROOT / "_engine" / "references" / "format-story-analysis.md"
 PIPELINE_STATUS = ROOT / "Cubs" / "pipeline-status.md"
+RESEARCH_PLAYBOOK = ROOT / "Cubs" / "research-playbook.md"
+# Counts written as digits or as words (literal list, not imported).
+_N = (r"(?:\d+\+?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|"
+      r"twelve|a few|several)")
+# has_stat precedents must not be deadline day/hour counts or roster counts.
+DEADLINE_OR_ROSTER_COUNT = re.compile(
+    rf"\b{_N}[- ](?:days?|hours?)\b|\b{_N} starters\b", re.I)
+# Countdown hook in a recommended example: "N days/hours/weeks until/left/away".
+COUNTDOWN_HOOK = re.compile(
+    rf"\b{_N} (?:days?|hours?|weeks?|months?) (?:until|till|to go|left|away)\b",
+    re.I)
 
 # Caps allowed inside recommended examples: claim-free label, league and stat
 # abbreviations, and the CT time-format example. Literal, not imported.
@@ -29,7 +40,8 @@ def _read(path):
 def _example_texts(text):
     """Every recommended example: fenced blocks and double-quoted strings,
     except on lines marked as negative examples."""
-    out = re.findall(r"```\n(.*?)```", text, flags=re.S)
+    # Plain and language-tagged fences (```text, ```markdown, ...).
+    out = re.findall(r"```[^\n`]*\n(.*?)```", text, flags=re.S)
     for line in text.splitlines():
         if any(m in line for m in NEGATIVE_MARKERS):
             continue
@@ -69,6 +81,36 @@ def test_no_countdown_hook_allowance():
     assert "**No countdown or deadline hooks**" in text
 
 
+# C2 / Codex F2 (research playbook): countdowns are banned outright, no
+# news-hook exception.
+def test_research_playbook_bans_countdowns_without_exception():
+    text = _read(RESEARCH_PLAYBOOK)
+    assert "without a real news hook" not in text
+    assert "even with a news hook (d468)" in text
+
+
+# N2: recommended examples never carry a countdown hook.
+def test_cubs_examples_have_no_countdown_hook():
+    for path in (BRAND_VOICE, BRAND_GUIDE):
+        for example in _example_texts(_read(path)):
+            assert not COUNTDOWN_HOOK.search(example), (path.name, example)
+
+
+def test_example_scanner_catches_tagged_fences_and_countdowns():
+    # Oracle: a language-tagged fence is scanned, and a plain fenced
+    # countdown is caught. Literal expected values.
+    text = "```text\nHis FIRST outing\n```\n```\nThree days until Opening Day\n```\n"
+    examples = _example_texts(text)
+    found = set().union(*(set(CAPS.findall(e)) for e in examples))
+    assert found == {"FIRST"}
+    assert [bool(COUNTDOWN_HOOK.search(e)) for e in examples] == [False, True]
+    for hook in ("12 days until pitchers report", "24 hours left to sign",
+                 "Two weeks away from Opening Day"):
+        assert COUNTDOWN_HOOK.search(hook), hook
+    for ok in ("He threw 7 shutout innings", "a 3.21 ERA over 185 IP"):
+        assert not COUNTDOWN_HOOK.search(ok), ok
+
+
 # C3
 def test_story_analysis_guardrail_present():
     text = _read(STORY_ANALYSIS)
@@ -99,4 +141,15 @@ def test_pipeline_status_has_no_applied_caps_winner():
     assert "ALL CAPS MID-TWEET" not in text
     for line in text.splitlines():
         if "has_stat=True" in line:
-            assert not re.search(r"\d+\+? days|\d starters", line), line
+            assert not DEADLINE_OR_ROSTER_COUNT.search(line), line
+
+
+# N1: the has_stat precedent check catches hour counts, hyphenated day
+# counts and spelled-out roster counts, not just "N days" / "N starters".
+def test_deadline_or_roster_count_oracle():
+    for bad in ("12 days", "99+ days", "3 starters", "24 hours left",
+                "45-day window", "five starters", "Five Starters"):
+        assert DEADLINE_OR_ROSTER_COUNT.search(bad), bad
+    for ok in ("Stats in every tweet.", "12-10, 3.21 ERA, 185 IP",
+               "$75-90M", "day or hour counts to a deadline and roster counts"):
+        assert not DEADLINE_OR_ROSTER_COUNT.search(ok), ok
