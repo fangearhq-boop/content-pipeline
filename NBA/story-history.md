@@ -2343,3 +2343,42 @@
 - **Key facts:** 6 games Dec. 16; Celtics-Wizards 7pm ET; Lakers-Timberwolves 9:30pm ET; Warriors-Pacers, Kings-Thunder, Bucks-Rockets, Suns-Pistons
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-12-17
+
+### STORY 1: Wembanyama 100th Consecutive Game With a Block — Spurs 106, Raptors 93
+- **Tier:** 1
+- **Category:** San Antonio Spurs / Victor Wembanyama / Toronto Raptors / NBA Milestone / Block Streak
+- **Key facts:** Wembanyama 26pts 16reb 8blk; 100th straight game with a block; Spurs 106-93 Toronto; 6-game win streak; NBA-best 23-5 record
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 2: Cooper Flagg 35 Points — Mavericks 124, Nets 118 (3rd Straight Win)
+- **Tier:** 1
+- **Category:** Dallas Mavericks / Cooper Flagg / Brooklyn Nets / NBA Results / Rookies
+- **Key facts:** Flagg 35pts 7reb 4stl; career-high 18 FTM on 20 attempts; Naji Marshall 24 off bench; Randle 28 for Nets; Dallas 3rd straight win
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: Luka Doncic Sets Lakers First-Quarter Record — L.A. 121, Wolves 118
+- **Tier:** 2
+- **Category:** Los Angeles Lakers / Luka Doncic / Minnesota Timberwolves / NBA Results / Records
+- **Key facts:** Doncic 31 first-quarter points (Lakers franchise record); Lakers 121-118 at Minnesota
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Rockets 20-7 — Houston Rolls Bucks 122-111 (5th Bucks Straight Loss)
+- **Tier:** 2
+- **Category:** Houston Rockets / Kevin Durant / Milwaukee Bucks / NBA Results / Western Conference
+- **Key facts:** KD 21pts in 29 min; Rockets 122-111; Houston 20-7; Bucks 5-23, 5 straight losses
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Thursday Slate — Mavericks at 76ers (Flagg Sequel)
+- **Tier:** 2
+- **Category:** NBA Preview / Dallas Mavericks / Philadelphia 76ers / Cooper Flagg
+- **Key facts:** Mavs at Sixers 7:30pm ET; Flagg coming off 35pts; 76ers 1st in Atlantic Division; Dallas 3-game streak
+- **Byline:** Marcus Cole
+- **Status:** NEW
