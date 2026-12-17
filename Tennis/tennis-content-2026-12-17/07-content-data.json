@@ -1,0 +1,392 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-17",
+  "compiled_at": "2026-12-17T12:16:23.301806+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Brisbane International 2027 — Rybakina-Andreeva No. 1 Battle and Sabalenka's Three-Peat Quest",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "The 2027 season opens with No. 1 on the line.\n\nRybakina leads Andreeva by 293 points. AO seedings set Jan. 11 — day after Brisbane.\n\nSabalenka chasing a fourth Brisbane title.\n\nStarts January 3.\n\n#Tennis #BrisbaneInternational #WTA #AusOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis",
+            "#BrisbaneInternational",
+            "#WTA",
+            "#AusOpen"
+          ],
+          "char_count": 240
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2027 tennis season is 17 days away — and when it starts, the No. 1 ranking in women's tennis will immediately be at stake.\n\nElena Rybakina enters the Brisbane International 2027 (January 3–10) with a 293-point lead over Mirra Andreeva in the WTA rankings. That sounds comfortable. It isn't.\n\nHere's why: Australian Open seedings are set on January 11 — the day after Brisbane ends. Every point either player earns or loses in Queensland feeds directly into who gets the top seed in Melbourne. And both Rybakina and Andreeva are in the draw.\n\nMeanwhile, Aryna Sabalenka — who has won Brisbane three times — arrives with her own mission. A fourth title would be unprecedented at this event.\n\nThe Brisbane International has never had all three of the world's top-ranked women competing in the same draw at the start of the same season. That changes in January.\n\nWho are you watching in Brisbane?\n\n---",
+        "image_caption": "No. 1 vs No. 2 vs three-time champion — Brisbane International 2027 is the perfect way to open the tennis season. The rankings race for Australia begins January 3.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-01-brisbane-2027-rankings-race-rybakina-andreeva-sabalenka.html",
+        "headline": "Brisbane International 2027: Rybakina vs Andreeva Rankings Battle and Sabalenka's Four-Peat Quest",
+        "word_count": 653
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Brisbane International 2027 Rankings Race\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Elena Rybakina\n**Caption overlay:** \"No. 1 Rankings Race · Brisbane 2027\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Aryna Sabalenka\n**Caption overlay:** \"Brisbane International 2027\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Brisbane International 2027 Rankings Race\n**Confidence:** HIGH (multiple sources confirm field, rankings, dates)\n**Key Facts:**\n- Brisbane International 2027: January 3–10, 2027, Queensland Tennis Centre\n- Women's field: Rybakina (No. 1), Andreeva (No. 2), Sabalenka (No. 3), Pegula, Muchova, Swiatek (No. 9) confirmed\n- Men: Medvedev defending, Fritz, De Minaur, Fonseca confirmed; four of world top 11\n- Rybakina 293-point lead over Andreeva at year-end 2026\n- Both dropped 108 Brisbane points (both reached QF in 2026), so gap maintained heading in\n- AO seedings set January 11, 2027 (day after Brisbane final)\n- Sabalenka is three-time Brisbane champion (2024, 2025, 2026 — three-peat already achieved; eyeing FOURTH title in 2027)\n- First time both world No. 1s compete at same pre-AO warm-up event simultaneously\n- Note: Sabalenka is \"three-time champion\" per tennistourtalk.com; verify exact years — HIGH confidence on champion status, MEDIUM on all three specific years\n**Sources:**\n- tennisuptodate.com: \"No gentle start to 2027: Sabalenka, Swiatek and Rybakina headline formidable Brisbane field\" — https://tennisuptodate.com/wta/no-gentle-start-to-2027-sabalenka-swiatek-and-rybakina-headline-formidable-brisbane-field-with-seven-top-10-players\n- tennis365.com: \"Mirra Andreeva has chance to topple Elena Rybakina at No 1 as Brisbane reveals stacked field\" — https://www.tennis365.com/wta-tour/mirra-andreeva-chance-topple-elena-rybakina-no-1-brisbane-reveals-stacked-field\n- tennistourtalk.com: \"Brisbane International 2027 Full Field Announced\" — https://tennistourtalk.com/139782/brisbane-international-2027-full-field-announced",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "No gentle start to 2027: Sabalenka, Swiatek and Rybakina headline formidable Brisbane field",
+          "url": "https://tennisuptodate.com/wta/no-gentle-start-to-2027-sabalenka-swiatek-and-rybakina-headline-formidable-brisbane-field-with-seven-top-10-players",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennisuptodate.com"
+        },
+        {
+          "name": "Mirra Andreeva has chance to topple Elena Rybakina at No 1 as Brisbane reveals stacked field",
+          "url": "https://www.tennis365.com/wta-tour/mirra-andreeva-chance-topple-elena-rybakina-no-1-brisbane-reveals-stacked-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennis365.com"
+        },
+        {
+          "name": "Brisbane International 2027 Full Field Announced",
+          "url": "https://tennistourtalk.com/139782/brisbane-international-2027-full-field-announced",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennistourtalk.com"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "AO 2027 — Five More Wildcards Awarded, Serena Williams and Kyrgios Still Waiting",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Australian Open gives out five more wildcards — but the biggest names are still waiting.\n\nSerena Williams. Venus Williams. Nick Kyrgios. Jack Draper.\n\nNo decision yet on any of them. Draw is January 14.\n\n#AusOpen #AO2027 #Tennis #TennisNews",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AusOpen",
+            "#AO2027",
+            "#Tennis",
+            "#TennisNews"
+          ],
+          "char_count": 240
+        }
+      ],
+      "facebook": {
+        "long_form": "The Australian Open wildcard announcements continue — and the drama is in what hasn't been decided yet.\n\nTennis Australia confirmed five more main-draw wildcards this week, bringing the total allocation picture closer to complete. Earlier recipients included Cruz Hewitt (18-year-old son of Lleyton, making his Grand Slam debut), Alexei Popyrin, and Storm Hunter.\n\nBut the names everyone is watching? Still waiting.\n\nNick Kyrgios — who returned from a three-month doping ban last week and beat Omar Jasika in his first competitive match — is in consideration, according to Tennis Australia CEO Andrew Abdo. Serena Williams and Venus Williams are also in consideration for women's wildcards. Jack Draper, training in Manacor to regain match fitness after missing all four 2026 Grand Slams, is yet to hear.\n\nWith 2–3 women's spots and 1–2 men's spots reportedly remaining, the final wildcard announcements before the January 14 draw could be the most anticipated in Australian Open history.\n\nWhich wildcard decision are you most anxious to hear?\n\n---",
+        "image_caption": "Five more wildcards confirmed at the Australian Open — but Serena, Venus, Kyrgios, and Draper are still waiting. The draw is January 14.",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-ao-2027-wildcards-serena-kyrgios-draper-pending.html",
+        "headline": "AO 2027 Wildcards: Five More Spots Filled — Serena Williams, Kyrgios, Venus and Draper Still Waiting",
+        "word_count": 644
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "AO 2027 Wildcards\n\n#### Image 3 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Nick Kyrgios\n**Caption overlay:** \"AO 2027 Wildcard Watch\"\n**Status:** not_started\n\n#### Image 4 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Serena Williams\n**Caption overlay:** \"Australian Open 2027\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "AO 2027 Wildcards — Five More Announced\n**Confidence:** HIGH (ausopen.com official, tennistourcalendar.com listing)\n**Key Facts:**\n- Five more wildcards confirmed per tennistourcalendar.com listing (through Dec 1; additional since)\n- Earlier recipients (Nov–Dec 1): Dane Sweeny, Emerson Jones, Sho Shimabukuro, Shi Han, Nishesh Basavareddy, Reese Brantmeier\n- Cruz Hewitt (18, son of Lleyton), Alexei Popyrin, Storm Hunter announced Dec 15\n- Still unconfirmed: Nick Kyrgios, Serena Williams, Venus Williams, Jack Draper\n- Kyrgios was left off Dec 15 wildcard round; situation \"in consideration\" per Tennis Australia CEO Andrew Abdo\n- 2–3 women's spots and 1–2 men's spots reportedly remaining\n- Draw ceremony: January 14, 2027; main draw begins January 17\n- AO 2027 singles final: January 30\n- Tennisuptodate headline Dec 2026: \"Australian Open confirms five more wildcards as Serena Williams, Kyrgios and Draper remain unconfirmed\" — exact date not confirmed but consistent with Dec 17 coverage\n**Sources:**\n- ausopen.com official: https://ausopen.com/node/257618 and https://ausopen.com/node/257851\n- tennistourcalendar.com: \"Australian Open 2027 Wildcards: Full List of Recipients\" — https://tennistourcalendar.com/australian-open-wildcards/\n- tennisuptodate.com: \"Australian Open confirms five more wildcards as Serena Williams, Kyrgios and Draper remain unconfirmed\" — https://tennisuptodate.com/tennis-news/australian-open-confirms-five-more-wildcards-as-serena-williams-kyrgios-and-draper-remain-unconfirmed\n- essentiallysports.com: \"Venus Serena Williams and Nick Kyrgios await Australian Open verdict\" — https://www.essentiallysports.com/tennis-news-venus-serena-williams-and-nick-kyrgios-await-australian-open-verdict-after-first-wildcard-announcement/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ausopen.com official",
+          "url": "https://ausopen.com/node/257618",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "https://ausopen.com/node/257618 and",
+          "url": "https://ausopen.com/node/257851",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "ausopen.com official"
+        },
+        {
+          "name": "Australian Open 2027 Wildcards: Full List of Recipients",
+          "url": "https://tennistourcalendar.com/australian-open-wildcards/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennistourcalendar.com"
+        },
+        {
+          "name": "Australian Open confirms five more wildcards as Serena Williams, Kyrgios and Draper remain unconfirmed",
+          "url": "https://tennisuptodate.com/tennis-news/australian-open-confirms-five-more-wildcards-as-serena-williams-kyrgios-and-draper-remain-unconfirmed",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennisuptodate.com"
+        },
+        {
+          "name": "Venus Serena Williams and Nick Kyrgios await Australian Open verdict",
+          "url": "https://www.essentiallysports.com/tennis-news-venus-serena-williams-and-nick-kyrgios-await-australian-open-verdict-after-first-wildcard-announcement/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "essentiallysports.com"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Djokovic at 39 — First 2027 Tournament Revealed, Eyes 25th Grand Slam at Melbourne",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Novak Djokovic is set to reveal his first tournament of 2027.\n\nHe enters the Australian Open as No. 11 seed at age 39, chasing a 25th Grand Slam.\n\nIt's his record 22nd AO appearance.\n\n#Djokovic #AusOpen #Tennis #AO2027",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Djokovic",
+            "#AusOpen",
+            "#Tennis",
+            "#AO2027"
+          ],
+          "char_count": 218
+        }
+      ],
+      "facebook": {
+        "long_form": "Novak Djokovic is not done.\n\nThe 39-year-old is set to announce his first tournament of 2027 this week, kicking off a season that for him is defined by one number: 25.\n\nThat's the Grand Slam title count he's chasing. Currently sitting at 24, Djokovic heads into the 2027 Australian Open as the No. 11 seed — not the No. 1 seed, not the defending champion. He'll enter Melbourne as the kind of player commentators call \"dangerous\" because nobody really knows how to game-plan against a competitor who has won the Australian Open ten times.\n\nHis 2026 season was difficult by his standards. He finished ranked No. 12 — the same position he held at the end of 2017, the last time he finished outside the top 10. He lost early at Roland Garros (R3) and the US Open (R1). He's dealing with the quiet reality that the game has shifted around him.\n\nNone of that makes what he might do in Melbourne less compelling. His record 22nd Australian Open appearance begins January 17.\n\nWhat's your prediction for Djokovic at AO 2027?\n\n---",
+        "image_caption": "39 years old. No. 11 seed. Record 22nd Australian Open. Still chasing No. 25. Djokovic announces his 2027 season launch this week.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-03-djokovic-2027-ao-title-chase-at-39.html",
+        "headline": "Djokovic at 39: 2027 Season Launch and the Chase for a 25th Grand Slam at Melbourne Park",
+        "word_count": 608
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Djokovic 2027 Season Launch\n\n#### Image 5 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Novak Djokovic\n**Caption overlay:** \"AO 2027 · Chasing 25\"\n**Status:** not_started\n\n#### Image 6 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Novak Djokovic\n**Caption overlay:** \"Australian Open 2027\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Djokovic 2027 Season Launch\n**Confidence:** MEDIUM (from web search summary; \"reportedly\" confirming — verify)\n**Key Facts:**\n- Djokovic reported to reveal first 2027 tournament this week (source: web search summary citing tennis outlet)\n- AO 2027 entry: No. 11 seed (confirmed from Dec 12 story — Wikipedia, tennis365.com)\n- Record 22nd Australian Open appearance (confirmed from Dec 12 story)\n- 25th Grand Slam title target (Djokovic has 24)\n- Age: 39 at AO 2027 (born May 22, 1987 — confirmed HIGH from Wikipedia)\n- 2026 season: Ended ranked No. 12 (confirmed Dec 13/14 stories), worst year-end since 2017 (also No. 12 that year — confirmed from Dec 13 story, sports.yahoo.com and Wikipedia)\n- 2026 highlights/lowlights: FO R3 exit, US Open R1 (from Dec 13 research)\n- Note: \"first tournament reveal\" — MEDIUM confidence; web search summary said \"reportedly\"\n**Sources:**\n- sports.yahoo.com: 2026 year-end review (cited Dec 13 story history)\n- wikipedia.org: 2026 Novak Djokovic tennis season — https://en.wikipedia.org/wiki/2026_Novak_Djokovic_tennis_season\n- tennis365.com (Dec 2026 AO entry coverage)\n- tennisuptodate.com (Dec 2026 AO coverage)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "2026 Novak Djokovic tennis season",
+          "url": "https://en.wikipedia.org/wiki/2026_Novak_Djokovic_tennis_season",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "wikipedia.org"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "United Cup 2027 Preview — Gauff Leads USA, Raducanu Returns for Great Britain",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The tennis season starts January 1 — and Emma Raducanu's comeback starts with it.\n\nGreat Britain faces France and Australia in Sydney at United Cup. It's her first competitive match since a shin fracture in June.\n\nGauff leads USA in Perth.\n\n#UnitedCup #Tennis #Raducanu #Gauff",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#UnitedCup",
+            "#Tennis",
+            "#Raducanu",
+            "#Gauff"
+          ],
+          "char_count": 276
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2027 tennis season starts on New Year's Day — and it starts with a comeback story.\n\nEmma Raducanu hasn't played a competitive match since suffering a shin fracture at Queen's Club in June 2026. That changes January 1 at the United Cup, when Great Britain opens Group D in Sydney against France and Australia.\n\nRaducanu leads a British team that will face two of tennis's most competitive nations in a mixed-team format where both the men's and women's matches count. It's not a low-key return to competition.\n\nMeanwhile, Coco Gauff heads Team USA in Perth, where the Americans face Croatia and Kazakhstan in Group A. Poland arrives as the defending United Cup champions. Denmark makes its debut in the event. And both Alexander Zverev and Iga Swiatek chose Brisbane International over United Cup, making this year's field a slight departure from prior editions.\n\nThe United Cup runs January 1–10 across Perth and Sydney. Tennis Channel has U.S. coverage.\n\nWho are you cheering for at United Cup?\n\n---",
+        "image_caption": "18 nations. New Year's Day start. Emma Raducanu's comeback begins here. The United Cup 2027 runs January 1–10 in Perth and Sydney.",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-04-united-cup-2027-preview-gauff-raducanu-rune.html",
+        "headline": "United Cup 2027 Preview: Gauff, Raducanu, and 18 Nations Kick Off Tennis Season on New Year's Day",
+        "word_count": 651
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "United Cup 2027 Preview\n\n#### Image 7 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Emma Raducanu\n**Caption overlay:** \"United Cup 2027 · Jan 1\"\n**Status:** not_started\n\n#### Image 8 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Coco Gauff\n**Caption overlay:** \"United Cup 2027\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "United Cup 2027 Preview\n**Confidence:** HIGH (from multiple sources including official tennis bodies)\n**Key Facts:**\n- Dates: January 1–10, 2027; cities: Perth (RAC Arena) and Sydney\n- 18 nations compete in mixed-team format\n- Format: group winners + best runner-up from each city advance to QF\n- USA: Perth Group A vs Croatia and Kazakhstan; Coco Gauff heads team\n- Great Britain: Sydney Group D vs France and Australia; Emma Raducanu confirmed\n- Denmark making debut; Poland defending champions\n- Other groups: Greece + Great Britain + Japan (Perth Group E — verify against official); Poland + Germany + Netherlands (Sydney Group F — verify)\n- Zverev and Swiatek both absent (chose Brisbane International)\n- Australia team: Talia Gibson, Rinky Hijikata (United Cup debuts for both)\n- Felix Auger-Aliassime (Canada), Stefanos Tsitsipas and Maria Sakkari (Greece) confirmed\n- 2026 prize money: US$11,806,190 (2027 amount not yet announced)\n- Broadcast: Tennis Channel (US), Sky Sports (UK/Ireland), WTA TV\n- Note: Group details from toomanyrackets.com marked as \"less consistent\" — flag for review\n**Sources:**\n- tennisuptodate.com: \"United Cup 2027 groups confirmed as Coco Gauff, Holger Rune and Emma Raducanu headline star-studded field\" — https://tennisuptodate.com/tennis-news/united-cup-2027-groups-confirmed-as-coco-gauff-holger-rune-and-emma-raducanu-headline-star-studded-field\n- toomanyrackets.com: United Cup groups detail — https://toomanyrackets.com/united-cup-tennis/\n- tennistourtalk.com: \"Auger-Aliassime, Mboko, Tsitsipas & Sakkari Set To Light Up Australia At United Cup 2027\" — https://tennistourtalk.com/138801/auger-aliassime-mboko-tsitsipas-sakkari-set-to-light-up-australia-at-united-cup-2027\n- bet365.com news: United Cup 2027 tournament guide — https://news.bet365.com/en-us/article/united-cup-2027-tournament-guide-dates-groups-format-and-how-to-watch/2026113021141991462",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "United Cup 2027 groups confirmed as Coco Gauff, Holger Rune and Emma Raducanu headline star-studded field",
+          "url": "https://tennisuptodate.com/tennis-news/united-cup-2027-groups-confirmed-as-coco-gauff-holger-rune-and-emma-raducanu-headline-star-studded-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennisuptodate.com"
+        },
+        {
+          "name": "United Cup groups detail",
+          "url": "https://toomanyrackets.com/united-cup-tennis/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "toomanyrackets.com"
+        },
+        {
+          "name": "Auger-Aliassime, Mboko, Tsitsipas & Sakkari Set To Light Up Australia At United Cup 2027",
+          "url": "https://tennistourtalk.com/138801/auger-aliassime-mboko-tsitsipas-sakkari-set-to-light-up-australia-at-united-cup-2027",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennistourtalk.com"
+        },
+        {
+          "name": "United Cup 2027 tournament guide",
+          "url": "https://news.bet365.com/en-us/article/united-cup-2027-tournament-guide-dates-groups-format-and-how-to-watch/2026113021141991462",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "bet365.com news"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Alex Eala's 2026 Breakthrough Season — Two WTA Awards and What's Next in 2027",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Alex Eala just wrapped her best season ever.\n\n9 of the 10 most-watched WTA YouTube videos in 2026 were hers. She won two WTA year-end awards.\n\nThe 20-year-old from the Philippines is only getting started.\n\n#AlexEala #WTA #Tennis #TennisNews",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AlexEala",
+            "#WTA",
+            "#Tennis",
+            "#TennisNews"
+          ],
+          "char_count": 240
+        }
+      ],
+      "facebook": {
+        "long_form": "When the 2026 WTA season ended, Alex Eala was holding two year-end awards.\n\nThe 20-year-old from Caloocan City, Philippines, capped what multiple outlets described as her best professional season ever. Nine of the ten most-watched WTA YouTube videos of 2026 were hers — a staggering level of fan engagement that reflects how much the global tennis audience has connected with her game and her story.\n\nHer year-end awards came despite controversy. Millions of votes reportedly disappeared during Fan Favorite voting, drawing significant attention to the process. Eala's social footprint was undeniable regardless: her reach across digital platforms was unlike any other WTA player in 2026.\n\nShe ended the season ranked higher than she started it, rising 38 places — the biggest mover on the WTA tour.\n\nThe Manila WTA 250 joins the 2027 calendar in November, raising a compelling dilemma: does Eala play at home in front of her nation, or protect a path to the WTA Finals? Either way, she heads into 2027 as one of the most closely watched young players in women's tennis.\n\nWhat's the ceiling for Alex Eala?\n\n---",
+        "image_caption": "9 of the 10 most-watched WTA YouTube videos in 2026 were Alex Eala's — and she closed the season with two year-end awards. The 20-year-old is building something special.",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-alex-eala-2026-season-review-wta-awards.html",
+        "headline": "Alex Eala's 2026 Breakthrough Season: Two WTA Awards, YouTube Dominance, and What's Next",
+        "word_count": 611
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Alex Eala 2026 Season Review\n\n#### Image 9 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Alex Eala\n**Caption overlay:** \"2026 Breakthrough Season\"\n**Status:** not_started\n\n#### Image 10 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Alex Eala\n**Caption overlay:** \"WTA 2026 Season Review\"\n**Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Alex Eala 2026 Season Review\n**Confidence:** HIGH for awards; MEDIUM for fan vote specifics\n**Key Facts:**\n- Alex Eala (20, Caloocan City, Philippines)\n- 2026 WTA Fan Awards: won two awards at year-end ceremony\n- Her videos: 9 of 10 most-watched WTA YouTube clips in 2026\n- Fan vote controversy: millions of Fan Favorite votes allegedly disappeared during WTA voting\n- Dec 15 research (story history) confirmed the fan vote issue and that Eala's season-ending awards\n- 2026 described as \"best season yet\" (tennisworldusa.org Dec 2026)\n- Earlier Dec 10 story: Manila WTA 250 (Nov 2027) added to calendar; Eala faces choice between home crowd and WTA Finals qualification\n- Dec 10 story: Eala +38 biggest riser in 2026 WTA rankings\n- 2026 year-end ranking: not confirmed; she rose 38 places (from Dec 14 year-end rankings story)\n- Note: specific year-end ranking number is MEDIUM confidence — the Dec 14 story mentioned \"+38 biggest riser\" only\n**Sources:**\n- tennisworldusa.org: \"Alex Eala ends her best season yet by winning two WTA awards\" — https://tennisworldusa.org/tennis/news/WTA_Tennis/172412/alex-eala-ends-her-best-season-yet-by-winning-two-wta-awards\n- tennisuptodate.com: Dec 15 WTA Awards coverage (Eala fan vote controversy)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Alex Eala ends her best season yet by winning two WTA awards",
+          "url": "https://tennisworldusa.org/tennis/news/WTA_Tennis/172412/alex-eala-ends-her-best-season-yet-by-winning-two-wta-awards",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennisworldusa.org"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

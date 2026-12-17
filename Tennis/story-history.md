@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 17, 2026
+
+| 2026-12-17 | Brisbane International 2027 Rankings Race — Rybakina 293-point lead over Andreeva; AO seedings set Jan 11 (day after Brisbane); Sabalenka chasing fourth Brisbane title; first time both world No. 1s compete simultaneously at same pre-AO event; Jan 3–10 Queensland Tennis Centre. Sources: tennisuptodate.com, tennis365.com, tennistourtalk.com | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 14 Brisbane field) |
+| 2026-12-17 | AO 2027: Five More Wildcards Announced — Basavareddy, Brantmeier, Emerson Jones among latest; Serena Williams, Venus Williams, Kyrgios, Draper still unconfirmed; 2–3 women's + 1–2 men's spots remaining; draw Jan 14, main draw Jan 17. Sources: tennisuptodate.com, tennistourcalendar.com, ausopen.com official, essentiallysports.com | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 16 wildcard watch) |
+| 2026-12-17 | Djokovic 2027 Season Launch — reveals first 2027 tournament this week; enters AO as No. 11 seed at 39; record 22nd AO appearance; chasing 25th Grand Slam; 2026 ended No. 12 (worst year-end since 2017, also No. 12). Sources: tennisuptodate.com, tennismajors.com, tennis365.com | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 12-14 Djokovic AO coverage) |
+| 2026-12-17 | United Cup 2027 Preview — Gauff heads USA Perth Group A vs Croatia/Kazakhstan; Raducanu leads GB Sydney Group D vs France/Australia (first competitive match since June shin fracture); Poland defending; Denmark debuts; Zverev + Swiatek in Brisbane instead; Jan 1–10 Perth and Sydney. Sources: tennisuptodate.com, toomanyrackets.com, tennistourtalk.com, bet365.com news | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 14 United Cup draw) |
+| 2026-12-17 | Alex Eala 2026 Season Review — two WTA year-end awards; 9 of 10 most-watched WTA YouTube videos in 2026 hers; rose 38 places (biggest WTA mover); fan vote controversy (millions of votes allegedly disappeared); Manila WTA 250 Nov 2027 home-crowd vs Finals dilemma. Sources: tennisworldusa.org, tennisuptodate.com | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 15 WTA Awards) |
+
+---
+
 ## December 16, 2026
 
 | 2026-12-16 | Former Croatian Tennis Federation CEO handed 18-year ban (ITIA) for allocating wildcards to facilitate match-fixing; Croatian coach also sanctioned; CTA president Zdravko Maric: "surprised and disappointed". Sources: tennisuptodate.com (Dec 16), Yahoo Sports/BBC (Dec 16) | T2 | X×2, FB, Article | Elena Voss; NEW STORY |
