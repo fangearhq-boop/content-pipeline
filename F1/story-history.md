@@ -1947,3 +1947,42 @@
 - **Key facts:** 2027 power split: 58% engine / 42% battery (from near-50/50 in 2026); FIA phased rollout permanent stewards; Mercedes Imola run Dec. 19; Ferrari without team principal
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-12-17
+
+### STORY 1: Fred Vasseur Resigns as Ferrari Team Principal
+- **Tier:** 1
+- **Category:** Ferrari / Fred Vasseur / Benedetto Vigna / F1 Team Principal / Off-Season
+- **Key facts:** Resigned Dec 14 2026 with immediate effect; "personal reasons"; Vigna interim; replacement before 2027 season; Horner, D'Ambrosio mentioned as candidates
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Kimi Antonelli Officially Crowned F1 World Champion at FIA Gala (Shanghai)
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / FIA Gala / F1 World Champion / Youngest Champion
+- **Key facts:** 20 years old, youngest F1 champion; FIA Gala Dec 12 Shanghai; 10 wins 18 podiums in 2026; Verstappen absent; Mercedes 9th constructors' title
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Lambiase Confirmed at McLaren July 1, 2027 — Tom Hart Named Verstappen's Race Engineer
+- **Tier:** 1
+- **Category:** Gianpiero Lambiase / McLaren / Tom Hart / Max Verstappen / Red Bull / F1 Personnel
+- **Key facts:** Lambiase left Red Bull Dec 15; joins McLaren July 1 2027 as CRO; Hart takes over Jan 2027; McCullough joins Red Bull from Aston Martin
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: Abu Dhabi Grand Prix Extended to 2040
+- **Tier:** 2
+- **Category:** Abu Dhabi Grand Prix / Yas Marina / F1 Calendar / Contract Extension
+- **Key facts:** 10-year extension signed Dec 6 2026; Ethara counterparty; previous contract to 2030; now runs to 2040
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: 2027 F1 Season Preview
+- **Tier:** 2
+- **Category:** F1 2027 / Off-Season Preview / Antonelli / Ferrari / McLaren / Red Bull
+- **Key facts:** Antonelli defends at 20; Ferrari TBD TP; Lambiase to McLaren mid-2027; Hart with Verstappen; McCullough to Red Bull
+- **Byline:** Marcus Cole
+- **Status:** NEW
