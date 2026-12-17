@@ -1,6 +1,36 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-16
+## Current Run: 2026-12-17
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Christkindlmarket Dec 19–21 free noon–8 PM (visitcos.com HIGH); CMZoo Electric Safari $19.75–24.75 (cmzoo.org HIGH); North Pole through Dec 24 (HIGH); D11 $775M bond CBOC — any resident eligible, Feb 2027 meetings (gazette.com Dec 4, d11.org official HIGH); AAP Dec 2026 SUD guidance — 1 in 4 children, nonjudgmental screening (aap.org official, healthychildren.org official HIGH); TooyBing ~21,758 units Amazon recall; Mommy's Baby Temu recall (cpsc.gov official HIGH); PPLD storytimes, Pioneers Museum free Sundays, ARC rec centers, CityRock, YMCA (ppld.org, cspm.coloradosprings.gov HIGH) |
+| Story History Check | COMPLETE | S1 MANDATORY Thursday Weekend Roundup Dec 19–21 (not covered this week); S2 NEW STORY (D11 bond CBOC not in story history); S3 NEW STORY (AAP Dec 2026 SUD guidance distinct from Dec 16 AAP divorce guidance); S4 NEW STORY (TooyBing + Mommy's Baby recalls not in story history; distinct from Dec 15 CPSC toy safety checklist and Dec 14 StreamerBrightz recall); S5 NEW STORY (free indoor activities evergreen guide distinct from Dec 12 paid events guide and Dec 15 PPLD holiday hours) |
+| Daily Brief | COMPLETE | 00-daily-brief.md — 5 stories (1 T1, 3 T2, 1 T3); bylines: Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4]; Thursday Weekend Roundup in S1 slot |
+| Research Notes | COMPLETE | 01-research-notes.md — HIGH/MEDIUM confidence tags; d11.org official for S2; aap.org + healthychildren.org official for S3; cpsc.gov official for S4; ppld.org + cspm.coloradosprings.gov for S5 |
+| Story Analysis | COMPLETE | 02-story-analysis.md — tier assignments, MT posting windows, angle selection rationale |
+| X/Twitter Posts | COMPLETE | 03-social-posts-x.md — 5 posts across 5 stories; rewritten with backtick code-fence format; all ≤280 chars (240/216/261/239/236); 4 required hashtags each |
+| Facebook Posts | COMPLETE | 04-social-posts-facebook.md — 5 Long-Form + 5 Image Captions; 0 exclamation marks; contractions; engagement questions; no hashtags; correct MT timezone format |
+| Image Concepts | COMPLETE | 05-image-concepts.md — 10 Gemini base_only prompts across 5 stories; clean bottom third; no celebrity likenesses; gemini-2.5-flash-image |
+| Articles (5) | COMPLETE | article-01 Weekend Roundup Dec 19–21 (Jamie Rivera T2 ~600w, 3 required springsdaily.com internal links); article-02 D11 Bond CBOC (Sarah Morales T2 ~590w); article-03 AAP Parental SUD guidance (Jamie Rivera T2 ~720w); article-04 Holiday toy recalls TooyBing + Mommy's Baby (Sarah Morales T1 ~650w); article-05 Free indoor COS winter activities (Jamie Rivera T3 ~680w) |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 100 claims; HIGH confidence majority; no char violations detected on first verify-facts run |
+| Compile Content Data | COMPLETE | 07-content-data.json — 5 stories, 5 X posts, 5 FB posts, 5 articles, 5 images; 4 official URL sources detected; posting window warnings (non-fatal, known format) |
+| Image Manifest | COMPLETE | 07-image-manifest.md — 10 entries, all not_started, gemini base_only, model gemini-2.5-flash-image |
+| Review Dashboard | COMPLETE | review-dashboard.html — 25 items |
+| Publish Dashboard | BLOCKED | content-dashboards repo not in authorized session set — proxy 403 (known recurring issue) |
+| PostPlanner Export | COMPLETE | cosp-postplanner-2026-12-17.xlsx (5 posts); cosp-postplanner-tobi-2026-12-17.xlsx (5 TOBI posts) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 (known recurring issue); articles ready as drafts |
+| Story History | COMPLETE | Dec 17 section prepended to Parenting/story-history.md |
+
+- **Stories:** 5 stories (1 Tier 1, 3 Tier 2, 1 Tier 3)
+- **Posts:** 5 X posts + 5 FB long-form + 5 FB image captions
+- **Articles:** 5 (bylines: Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4])
+- **Key stories:** Weekend Roundup Dec 19–21 (Christkindlmarket free, CMZoo Electric Safari, North Pole, Flying W) [MANDATORY THURSDAY]; D11 $775M bond CBOC open to all residents, monthly meetings Feb 2027 (T2); AAP Dec 2026 — 1 in 4 kids lives with parent affected by SUD, nonjudgmental screening guidance (T2); TooyBing + Mommy's Baby holiday toy recalls — small parts hazard (T1); Free + low-cost indoor COS winter activities guide (T3)
+- **Issues:** WordPress proxy 403 (known); dashboard push blocked (content-dashboards not authorized, known); posting window warnings (non-fatal)
+
+---
+
+## Previous Run: 2026-12-16
 
 | Step | Status | Notes |
 |------|--------|-------|

@@ -2,6 +2,16 @@
 
 ---
 
+## December 17, 2026
+
+| 2026-12-17 | Things to Do with Kids in COS This Weekend (Dec 19–21) — MANDATORY Thursday Weekend Roundup; Christkindlmarket free noon–8 PM; CMZoo Electric Safari Dec 19–21 $19.75–$24.75; North Pole through Dec 24; Flying W Ranch Christmas Show through Dec 23; Santa Express 4x daily; Broadmoor 12 Days starts Dec 21; sources visitcos.com, cmzoo.org | T2 | X×1, FB, Article | Jamie Rivera; MANDATORY THURSDAY ROUNDUP |
+| 2026-12-17 | D11 $775M Bond Citizens' Oversight Committee (CBOC) — any D11 resident can apply; monthly meetings start Feb 2027; covers Coronado/Mitchell/Palmer renovations; apply at d11.org; sources gazette.com Dec 4 2026, d11.org official | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-17 | AAP Dec 2026 Guidance — Parental Substance Use Disorder — 1 in 4 children lives with parent affected by SUD; nonjudgmental screening; naloxone education; prenatal discussion; DOI 10.1542/peds.2026-079038; sources aap.org official, healthychildren.org official | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-17 | Holiday Toy Recalls — TooyBing Stacking Toys + Mommy's Baby Doll Playsets — TooyBing ~21,758 units sold Amazon (small parts hazard); Mommy's Baby sold Temu by TOYHW (small parts hazard); sources cpsc.gov official (both recalls) | T1 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-17 | Free + Low-Cost Indoor COS Winter Activities — PPLD storytimes (free), Pioneers Museum (free Sundays), ARC rec centers (drop-in), CityRock climbing, YMCA family memberships; evergreen guide for winter break; sources ppld.org, cspm.coloradosprings.gov | T3 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
+---
+
 ## December 16, 2026
 
 | 2026-12-16 | Colorado UPK 2027-28 Enrollment Open — general enrollment opened Dec 8; 4-year-olds by Oct 1, 2027 qualify; apply at UPK.Colorado.Gov; first-round matches Feb 2027; second-round March 2027; 2,000+ statewide providers; COS families heavy users; sources koaa.com, kiowacountypress.net, cdec.colorado.gov official, upk.colorado.gov official | T2 | X×2, FB, Article | Jamie Rivera; NEW STORY |
