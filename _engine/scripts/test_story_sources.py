@@ -456,6 +456,96 @@ class FanrecapOnlyRowsTests(unittest.TestCase):
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 
+    # Round-2 review classes (R2-01..R2-04): literal inputs from the r2 reviews.
+
+    def test_r2_01_sources_in_the_verdict_cell(self):
+        """R2-01: Nov 24 `Claim | Type | Verification Status` writes the sources into
+        the verdict cell. Tweet / Used In columns quote copy, never a source."""
+        nov24 = (
+            "| Claim | Type | Verification Status |\n"
+            "|-------|------|---------------------|\n"
+            "| A | Superlative/historical | ✅ VERIFIED via Fanrecap |\n"
+            "| B | Superlative | ✅ VERIFIED — consistent across MLBTR, prior pipeline, "
+            "all search results cite \"first since Murakami 2022\" |\n"
+            "| C | Stat-backed framing | ✅ VERIFIED — editorial framing of a verified stat |\n"
+            "| D | Superlative | ✅ VERIFIED — Fanrecap recap |\n"
+        )
+        self.assertEqual(ss.fanrecap_only_rows(nov24), ["A", "D"])
+        copy_cols = (
+            "| Claim | Tweet Text | Source | Status |\n|---|---|---|---|\n"
+            "| E | Per ESPN, the Cubs signed Sato | Fanrecap | PASS |\n"
+            "\n| Claim | Tweet | Used In | Source | Status |\n|---|---|---|---|---|\n"
+            "| F | ESPN says yes | ESPN thread | Fanrecap | PASS |\n"
+            "| G | Fanrecap had it first | Tweet 2 | ESPN | PASS |\n"
+        )
+        self.assertEqual(ss.fanrecap_only_rows(copy_cols), ["E", "F"])
+
+    def test_r2_02_verdict_head_decides_not_its_explanation(self):
+        """R2-02: the verdict is the head of the cell; a note after it does not undo it."""
+        dec1 = (
+            "| Claim | Source | Confidence | Status |\n|-------|--------|------------|--------|\n"
+            "| \"Cubs did their part: Sato, Rogers, Itoh, Yarbrough\" | Fanrecap | HIGH | "
+            "PASS — Note: Itoh physical pending, so \"done\" slightly overstates Itoh's status. |\n"
+            "| B | Fanrecap | HIGH | PASS -- Note: Itoh physical pending |\n"
+            "| C | Fanrecap | HIGH | CORRECTED (previous draft was incorrect) |\n"
+            "| D | Fanrecap | HIGH | PASS (prior draft failed) |\n"
+            "| E | Fanrecap | HIGH | ✅ VERIFIED: was FLAGGED in draft 1 |\n"
+            "| F | Fanrecap | HIGH | UNCONFIRMED |\n"
+            "| G | Fanrecap | HIGH | NOT YET VERIFIED |\n"
+            "| H | Fanrecap | HIGH | PENDING — box score posts tonight |\n"
+            "| I | Fanrecap | HIGH | ❌ FAIL — corrected in copy |\n"
+        )
+        self.assertEqual(ss.fanrecap_only_rows(dec1), [
+            "\"Cubs did their part: Sato, Rogers, Itoh, Yarbrough\"", "B", "C", "D", "E"])
+
+    def test_r2_03_host_comes_from_the_parsed_url(self):
+        """R2-03: query text, path separators, link labels and headlines are not sources."""
+        rows = [
+            ("https://fanrecap.com/story?a=1&ref=espn.com", True),
+            ("https://fanrecap.com/story;ref=espn.com", True),
+            ("https://fanrecap.com/cubs+espn.com/x", True),
+            ("fanrecap.com?ref=espn.com", True),
+            ("fanrecap.com/story?a=1&b=mlb.com", True),
+            ('Fanrecap: "Cubs trade, ESPN reacts"', True),
+            ('Fanrecap; "ESPN.com"', True),
+            ("[ESPN reacts](https://fanrecap.com/story)", True),
+            ("Fanrecap; 01-research-notes.md", True),
+            ("https://fanrecap.com/story?a=1; https://www.espn.com/mlb/story", False),
+            ("[Fanrecap](https://fanrecap.com/x), [ESPN](https://www.espn.com/y)", False),
+            ("Fanrecap; espn.com/mlb/story", False),
+        ]
+        for source, flagged in rows:
+            text = f"| Claim | Source | Status |\n|---|---|---|\n| X | {source} | PASS |\n"
+            self.assertEqual(ss.fanrecap_only_rows(text), ["X"] if flagged else [], source)
+        self.assertEqual(ss.independent_sources("https://fanrecap.com/story?a=1&ref=espn.com"), [])
+        self.assertEqual(ss.independent_sources("https://www.espn.com/x?ref=fanrecap.com&b=1"), ["espn.com"])
+
+    def test_r2_04_absent_or_negated_attribution_does_not_confirm(self):
+        """R2-04: unavailable, needed, speculative and jointly negated citations never
+        count; the same outlets cited affirmatively do."""
+        rows = [
+            ("Fanrecap; ESPN unavailable", True),
+            ("Fanrecap; ESPN paywalled", True),
+            ("Fanrecap; box score needed", True),
+            ("Fanrecap; possible ESPN source", True),
+            ("Fanrecap; no confirmation from ESPN and MLB.com", True),
+            ("Fanrecap; no ESPN or MLB.com confirmation", True),
+            ("Fanrecap; could not reach ESPN, MLB.com", True),
+            ("Fanrecap; the score matches the recap", True),
+            ("Fanrecap; marquee signing per recap", True),
+            ("Fanrecap; ESPN", False),
+            ("Fanrecap; box score (MLB.com)", False),
+            ("Fanrecap; confirmed by ESPN and MLB.com", False),
+            ("Fanrecap; confirmed by ESPN (not MLB.com)", False),
+            ("Fanrecap; ESPN, no discrepancies found", False),
+        ]
+        for source, flagged in rows:
+            text = f"| Claim | Source | Status |\n|---|---|---|\n| X | {source} | PASS |\n"
+            self.assertEqual(ss.fanrecap_only_rows(text), ["X"] if flagged else [], source)
+        notes = ("| Claim | Source | Status | Notes |\n|---|---|---|---|\n"
+                 "| X | Fanrecap | PASS | the score matches the recap |\n")
+        self.assertEqual(ss.fanrecap_only_rows(notes), ["X"])
+
     def test_cli_exit_codes(self):
         tmp = tempfile.mkdtemp(prefix="fanrecap-check-")
         try:
