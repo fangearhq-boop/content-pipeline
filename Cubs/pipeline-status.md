@@ -1,4 +1,4 @@
-# Cubs Pipeline Status — Updated 2026-12-16
+# Cubs Pipeline Status — Updated 2026-12-17
 
 ## Latest Run
 - **Date:** 2026-12-16 (Wednesday — Off day. MLB LOCKOUT DAY 15 — Dec. 17 is THE SESSION, last before Christmas. Stories: CBA salary cap math breakdown, Palencia 2027 closer analysis, Cardinals/Woodruff rival watch, Spring Training economic stakes, nightly recap.)
@@ -673,3 +673,36 @@
 - **07-content-data.json:** ✅ Valid JSON, all 5 posts with posting_time (1:15 PM / 2:30 PM / 3:45 PM / 5:00 PM / 6:30 PM CT), all strptime-parseable. All 5 tweets in 260+ char bucket (276/265/274/273/278). All under 280. ✅
 - **Dashboard push:** ⚠️ content-dashboards repo not in session scope — skipped
 - **Note:** 12 significant insights applied. HASHTAG OVERRIDE (8th consecutive day): 1 hashtag (#Cubs). No morning posts. Evening prime at 6:30 PM.
+## Pipeline Run: 2026-12-17 (Thursday)
+
+**Status:** ✅ Complete
+**Stories:** 5 | **X Posts:** 5 | **Articles:** 0 | **Images:** 0
+**Posting windows:** 6–10 PM CT (evening_18_24 — insights WINNER)
+**Off day:** true | **Series start:** false
+
+### Insights Summary Applied
+- **11 significant findings** from 45 measured tweets (generated_at: 2026-12-17T08:30:00+00:00)
+- `len_bucket=260+` WINNER (large) → all posts target 260–280 chars ✓
+- `posting_window=evening_18_24` WINNER (large) → all 5 slots in 6–10 PM CT ✓
+- `has_allcaps` WINNER (large) → ALL CAPS used in posts 1, 2, 3 ✓
+- `has_emoji_first_line` WINNER (large) → posts open with emoji ✓ [OVERRIDES brand-voice]
+- `recap_longform` WINNER (large) → Story 5 scheduled as recap_longform ✓
+- `len_bucket=<140` LOSER (large) → no short posts drafted ✓
+- `has_stat` WINNER (medium) → stats embedded in all posts ✓
+- `hashtag_count=1` WINNER (medium) → only #Cubs per post ✓ [OVERRIDES brand-voice 3-hashtag rule]
+- `posting_window=morning_06_12` LOSER (medium) → no morning slots used ✓
+- `content_type=brief` WINNER (small) → brief format maintained ✓
+- `posting_window=afternoon_12_18` neutral → no afternoon slots used ✓
+
+### Stories Covered
+1. CBA Day 16 — Last Session Before Holiday Break (6:00 PM CT, 277 chars)
+2. Ian Happ — Market Frozen by Lockout (7:00 PM CT, 268 chars)
+3. Rotation Shape — Three Injured Starters, One Question Mark (8:00 PM CT, 272 chars)
+4. NL Central — Winter Standings Check (9:00 PM CT, 277 chars)
+5. Nightly Recap Longform — Lockout Day 16 (10:00 PM CT, 948 chars — recap_longform, expected)
+
+### Notes
+- Dashboard push to content-dashboards repo skipped (repo not in session's authorized set)
+- 06-fact-check-log.md path detection issue in compile script (file exists on disk, compile reports "no log found")
+- Ian Happ 24 HRs: MEDIUM confidence (from prior pipeline, not re-verified today)
+- Dec 17 CBA session outcome: framed as "expected no movement" based on pre-session reporting

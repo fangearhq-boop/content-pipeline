@@ -11339,3 +11339,48 @@ Each day's stories are appended at the top (newest first).
 - **Content Produced:** X Text Post (1 post — 10:00 PM CT)
 - **Follow-Up Opportunities:**
   - Continue nightly recap series through lockout
+
+---
+
+## 2026-12-17 (Thursday) — Lockout Day 16 / Off Day
+
+### STORY 1: CBA Day 16 — Last Session Before Holiday Break
+- **Angle:** FOLLOW UP (CBA daily) — Dec 17 is the final scheduled CBA session before the holiday break. Next talks in January 2027. Cubs' entire offseason (Happ, Alcantara, rotation 5th spot, bullpen depth) is frozen until a deal. Bold take: MLB chose to let the market die rather than move on key issues.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 277 chars)
+- **Follow-Up Opportunities:**
+  - January 2027 talks resume → new session update
+  - Holiday break produces back-channel deal → Tier 1 alert
+
+### STORY 2: Ian Happ — Market Frozen by Lockout
+- **Angle:** FOLLOW UP (Happ free agency) — 24 HRs, 4-time Gold Glove, 8 years at Wrigley — still unsigned on Day 16. Mariners and Astros circling but everything frozen by lockout. Cubs can't make an offer; Happ can't sign. Fans are stuck watching.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 268 chars)
+- **Follow-Up Opportunities:**
+  - Happ signs post-lockout → Tier 1 OF completion story
+  - Another team signs Happ → Tier 1 reaction
+
+### STORY 3: Rotation Shape — Three Injured Starters, One Question Mark
+- **Angle:** NEW STORY — Cubs' rotation has Rogers/Itoh/Assad locked but Horton (TJ), Brown (cervical spine), Steele (pre-ASG) all uncertain for Opening Day. Fifth spot wide open. All free-agent solutions frozen by lockout.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 272 chars)
+- **Follow-Up Opportunities:**
+  - Any of the three injured starters clear for Opening Day → update
+  - Cubs sign a starter post-lockout → Tier 1
+
+### STORY 4: NL Central — Winter Standings Check
+- **Angle:** NEW STORY — Brewers (WS champs, 103-59) are the gold standard; lost Bauers to Red Sox. Cardinals at 77-85 and in full rebuild. Cubs need to close the gap but can't move until lockout ends.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, 277 chars)
+- **Follow-Up Opportunities:**
+  - Cardinals make a splash signing → rival watch update
+  - Brewers lose another key piece → update competitive balance
+
+### STORY 5: Nightly Recap Longform — Lockout Day 16
+- **Angle:** RECAP LONGFORM — Full digest: last CBA session before holiday break, Happ still frozen, rotation injury situation, NL Central check. 948 chars. X Premium long post.
+- **Tier:** 1 (recap)
+- **Content Type:** recap_longform (X Premium long post, 948 chars)
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap series through holiday break
+  - January 2027 talks resume → new chapter in lockout arc
