@@ -1,0 +1,468 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-09",
+  "compiled_at": "2026-12-09T11:22:50.018900+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "8:00 AM",
+      "description": "Story 1 — Hadjar test tops / Ferrari trouble",
+      "type": "X + FB"
+    },
+    {
+      "time": "10:00 AM",
+      "description": "Story 2 — Verstappen farewell to RB22",
+      "type": "X + FB"
+    },
+    {
+      "time": "12:00 PM",
+      "description": "Story 3 — Lawson season review",
+      "type": "X + FB"
+    },
+    {
+      "time": "2:00 PM",
+      "description": "Story 4 — McLaren 2027 car changes",
+      "type": "X + FB"
+    },
+    {
+      "time": "5:00 PM",
+      "description": "Story 5 — Driver season ratings",
+      "type": "X + FB"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Post-Season Test: Hadjar Fastest, Ferrari Hit by Engine Trouble",
+      "tier": 1,
+      "status": "",
+      "angle": "Hadjar tops full Abu Dhabi test (1:24.870, 113 laps), Norris 2nd (-0.582s); Ferrari power unit failures sideline Hamilton (20 laps, 27th) and Leclerc (11th)",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Isack Hadjar tops the Abu Dhabi post-season test.\n\n1:24.870. 113 laps. Red Bull look dangerous for 2027.\n\nNorris 2nd (-0.582s). Ferrari had a nightmare — Hamilton managed just 20 laps. #F1 #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#F1Fanrecap"
+          ],
+          "char_count": 200
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Ferrari's post-season test was a disaster.\n\nLewis Hamilton: 20 laps, power unit issue, 27th and last.\nCharles Leclerc: power unit issue, 11th.\n\nNot the note Ferrari wanted to end 2026 on. #F1 #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#F1Fanrecap"
+          ],
+          "char_count": 203
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-hadjar-tops-abu-dhabi-test-ferrari-engine-issues.html",
+        "headline": "Hadjar Tops Abu Dhabi Post-Season Test as Ferrari Suffer Power Unit Nightmare",
+        "word_count": 492
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Isack Hadjar Red Bull Racing"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 1B",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [
+            "Lewis Hamilton Ferrari"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Post-Season Test — Hadjar Tops, Ferrari Engine Issues\n**Sources:**\n- https://racingnews365.com/f1-abu-dhabi-post-season-test-results-as-red-bull-driver-ends-2026-fastest\n- https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/\n- https://www.skysports.com/f1/news/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues\n- https://www.planetf1.com/news/f1-results-abu-dhabi-test-2026\n**Key Facts (confidence):**\n- Hadjar fastest: 1:24.870 (C5 compound), 113 laps — HIGH (Racing News 365, Autosport, Sky Sports agree)\n- Norris 2nd (-0.582s), Vesti (Mercedes) 3rd, Iwasa (Red Bull) 4th, Piastri 5th — HIGH (multiple sources)\n- Hamilton: power unit issue, 20 laps only, 27th and last — HIGH (Sky Sports)\n- Leclerc: power unit issue, 11th — HIGH (Sky Sports, Autosport)\n- Piastri led morning session (1:25.568) — HIGH (from Dec 8 research, confirmed)\n**Freshness:** Overnight results (test ran Dec 8-9 Abu Dhabi time), top story of the day",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "racingnews365.com",
+          "url": "https://racingnews365.com/f1-abu-dhabi-post-season-test-results-as-red-bull-driver-ends-2026-fastest",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "autosport.com",
+          "url": "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "skysports.com",
+          "url": "https://www.skysports.com/f1/news/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "planetf1.com",
+          "url": "https://www.planetf1.com/news/f1-results-abu-dhabi-test-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Verstappen Skips Post-Season Test, Says Goodbye to Unloved RB22",
+      "tier": 1,
+      "status": "",
+      "angle": "Verstappen asked to be excused from post-season testing; called the RB22 \"anti-racing\"; won the finale; closing chapter on a frustrating car era",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Max Verstappen won the Abu Dhabi GP finale from P4.\n\nThen he told Red Bull to run the post-season test without him.\n\n\"I'm not going to miss this car at all.\" \n\nRB22 era is over. #F1 #Verstappen #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#Verstappen",
+            "#F1Fanrecap"
+          ],
+          "char_count": 205
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Verstappen in 2026:\n\n— Called the RB22 \"anti-racing\"\n— Still won 5 races\n— Ended 2nd in Drivers' (341 pts, 101 behind Antonelli)\n— Won the finale in Abu Dhabi\n\nTough year. Great season. #F1 #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#F1Fanrecap"
+          ],
+          "char_count": 201
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-verstappen-farewell-rb22-skips-test.html",
+        "headline": "Verstappen's Perfect Exit: Win the Race, Skip the Test, Say Goodbye to the RB22",
+        "word_count": 460
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Max Verstappen Red Bull Racing"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Verstappen Skips Test, Farewell to RB22\n**Sources:**\n- https://www.silverstone.co.uk/news/f1-2026-abu-dhabi-grand-prix-results-verstappen-takes-emotional-win-season-finale\n- https://www.clickondetroit.com/sports/2026/12/07/im-not-going-to-miss-this-car-f1-drivers-bid-good-riddance-to-unloved-2026-regulations/\n- https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW\n**Key Facts (confidence):**\n- Verstappen asked Red Bull to excuse him from post-season testing — HIGH (search result)\n- He won the Abu Dhabi GP (5th win of 2026 season) — HIGH (multiple sources, Dec 8 coverage)\n- Verstappen said he won't miss the RB22 at all — HIGH (search result, direct quote)\n- He called the 2026 cars \"anti-racing\" (noted in Dec 8 coverage) — HIGH\n- Finished 2nd in Drivers' Championship: 341 pts (Antonelli 442) — HIGH\n**Freshness:** Follow-up to Abu Dhabi season finale; testing absence confirms previous intent",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "silverstone.co.uk",
+          "url": "https://www.silverstone.co.uk/news/f1-2026-abu-dhabi-grand-prix-results-verstappen-takes-emotional-win-season-finale",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "clickondetroit.com",
+          "url": "https://www.clickondetroit.com/sports/2026/12/07/im-not-going-to-miss-this-car-f1-drivers-bid-good-riddance-to-unloved-2026-regulations/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Liam Lawson's Career-Best Season — Racing Bulls' Quiet Standout",
+      "tier": 2,
+      "status": "",
+      "angle": "Lawson's 2026 described as his strongest season yet; established himself as top midfield driver; Racing Bulls headed for best-ever team result; retained for 2027",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Liam Lawson had the best season of his F1 career in 2026.\n\nNo hype. No headlines. Just consistent, top-level midfield racing at Racing Bulls.\n\nHe's locked in for 2027 and deserves more recognition. #F1 #Lawson #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#Lawson",
+            "#F1Fanrecap"
+          ],
+          "char_count": 221
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-liam-lawson-career-best-2026-season.html",
+        "headline": "Liam Lawson's Career-Best 2026: Racing Bulls' Quiet Standout Earns His 2027 Seat",
+        "word_count": 406
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Liam Lawson Racing Bulls"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Liam Lawson's Career-Best Season\n**Sources:**\n- https://racingnews365.com/liam-lawson-ends-2026-season-as-only-driver-to-match-max-verstappen-achievement\n- https://www.autosport.com/f1/news/retaining-lawson-isnt-enough-red-bull-must-stop-treating-him-like-a-failure/10874666/\n**Key Facts (confidence):**\n- Lawson's 2026 described as strongest F1 season to date — HIGH (Autosport)\n- Racing Bulls on course for best team result in team history — HIGH (Autosport)\n- Lawson ranked 9th (91 pts) — MEDIUM (Racing News 365 profile; couldn't cross-verify exact season total)\n- Lawson retained for 2027 at Racing Bulls — HIGH (confirmed in multiple F1 2027 lineup pieces)\n- He matched a Max Verstappen achievement (the specific achievement needs care — the headline claim but specific detail LOW — will note in article)\n**Freshness:** End-of-season review angle; relevant post-Abu Dhabi",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "racingnews365.com",
+          "url": "https://racingnews365.com/liam-lawson-ends-2026-season-as-only-driver-to-match-max-verstappen-achievement",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "autosport.com",
+          "url": "https://www.autosport.com/f1/news/retaining-lawson-isnt-enough-red-bull-must-stop-treating-him-like-a-failure/10874666/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "McLaren Abandons 2026 Car Philosophy for 2027 — Longer Wheelbase Design Change",
+      "tier": 2,
+      "status": "",
+      "angle": "McLaren confirms it will drop short wheelbase in favor of longer car for 2027; design change acknowledges the 2026 car hampered Piastri; also switching to Mercedes power unit",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Big news from McLaren.\n\nThey're dropping the shorter wheelbase that hampered Piastri all season and switching to a longer car for 2027. Mercedes power unit too.\n\nIt's a full reset. The 2026 car is done. #McLaren #F1 #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#McLaren",
+            "#F1",
+            "#F1Fanrecap"
+          ],
+          "char_count": 227
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-mclaren-2027-wheelbase-change.html",
+        "headline": "McLaren's Bold 2027 Reset: Longer Wheelbase, Mercedes Power, New Philosophy",
+        "word_count": 411
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Oscar Piastri McLaren"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "McLaren 2027 Wheelbase Change\n**Sources:**\n- https://www.autosport.com/f1/news/the-subtle-but-significant-changes-mclaren-will-make-for-its-2027-f1-car/10845890/\n- https://www.f1oversteer.com/news/mclaren-confirm-car-philosophy-that-has-hindered-oscar-piastri-all-year-will-be-abandoned-for-2027/\n- https://www.planetf1.com/news/mclaren-sets-f1-2027-mission-with-mercedes-power-unit-plan-set\n**Key Facts (confidence):**\n- McLaren will drop shorter wheelbase in favor of longer car for 2027 — HIGH (Autosport, F1 Oversteer)\n- The shorter wheelbase was acknowledged as hampering Piastri throughout 2026 — HIGH (F1 Oversteer)\n- Neil Houldey (McLaren director) confirmed the change — HIGH (Autosport)\n- McLaren switching to Mercedes power unit for 2027 — HIGH (Planet F1)\n- Piastri finished 2nd in Abu Dhabi GP, Norris 5th (after penalty) — HIGH (from race coverage)\n**Freshness:** End-of-season technical confirmation; timely post-season story",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "autosport.com",
+          "url": "https://www.autosport.com/f1/news/the-subtle-but-significant-changes-mclaren-will-make-for-its-2027-f1-car/10845890/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "f1oversteer.com",
+          "url": "https://www.f1oversteer.com/news/mclaren-confirm-car-philosophy-that-has-hindered-oscar-piastri-all-year-will-be-abandoned-for-2027/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "planetf1.com",
+          "url": "https://www.planetf1.com/news/mclaren-sets-f1-2027-mission-with-mercedes-power-unit-plan-set",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "F1 2026 Driver Season Ratings — From Antonelli's Historic Run to Stroll's Struggles",
+      "tier": 2,
+      "status": "",
+      "angle": "Sky Sports season ratings roundup; Antonelli top marks; Stroll holds 14-DNF record (worst in history); Hamilton and Norris both rated positively despite championship shortfalls",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "F1 2026 final report card:\n\nAntonelli: 10 wins, 442 pts, champion at 20 ✅\nStroll: 14 DNFs (joint F1 record for worst in a season) ❌\nHamilton: 6th in standings, Ferrari year had highs and lows\n\nSeason over. #F1 #F1Fanrecap",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#F1Fanrecap"
+          ],
+          "char_count": 221
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-f1-2026-driver-season-ratings.html",
+        "headline": "F1 2026 Driver Season Ratings: Antonelli at the Top, Stroll's Record-Breaking Nightmare",
+        "word_count": 568
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Kimi Antonelli Mercedes"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "F1 2026 Driver Season Ratings\n**Sources:**\n- https://www.skysports.com/f1/news/13621461/f1-driver-ratings-kimi-antonelli-max-verstappen-lando-norris-lewis-hamilton-and-rest-of-2026-formula-1-grid-rated\n- https://crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings\n- https://news.jkn.co.kr/editions/english/post/1119837 (Stroll DNF record)\n**Key Facts (confidence):**\n- Antonelli: 10 wins, 442 pts, youngest champion at 20 — HIGH (multiple sources)\n- Russell: 3 wins, 292-294 pts, finished 3rd — HIGH\n- Norris: 284 pts, 5th in Drivers' — HIGH\n- Hamilton: 283 pts, 6th — HIGH\n- Leclerc: 262 pts, 7th — HIGH\n- Lance Stroll: 14 DNFs (joins list of 5 drivers with most DNFs in a season in F1 history) — HIGH (search result)\n- Hamilton's Ferrari year: mixed results (DNF in test, 6th in standings) — MEDIUM\n**Freshness:** End-of-season retrospective; appropriate day-after-season-ends timing",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "skysports.com",
+          "url": "https://www.skysports.com/f1/news/13621461/f1-driver-ratings-kimi-antonelli-max-verstappen-lando-norris-lewis-hamilton-and-rest-of-2026-formula-1-grid-rated",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "crash.net",
+          "url": "https://crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "news.jkn.co.kr",
+          "url": "https://news.jkn.co.kr/editions/english/post/1119837",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 6
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

@@ -2,6 +2,351 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-14
+
+### STORY 1: Red Bull Plans Near-Total 2027 Car Redesign — High-Stakes Bet
+- **Tier:** 1
+- **Category:** Red Bull Racing / 2027 F1 / RB23 / Car Development
+- **Key facts:** Near-total rebuild of RB22 for 2027; retaining Red Bull-Ford power unit (Powertrain of Year); new floor, chassis, sidepods, suspension; Verstappen's late-season form (298pts post-Catalan GP) driving confidence; high-risk approach given compressed timeline
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Ferrari Project 679 / Hamilton Cites 40bhp Engine Gap
+- **Tier:** 1
+- **Category:** Ferrari / Lewis Hamilton / 2027 Engine / Project 679
+- **Key facts:** Lewis Hamilton publicly stated 40bhp deficit vs rivals in second half 2026; Project 679 is Ferrari's internal name for 2027 power unit programme; Maranello factory commits full resource; Hamilton wants first Ferrari championship; 2026 highlights included Silverstone win
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: 2027 F1 Calendar Confirmed — 24 Races, 10 Sprints, Monaco Sprint First, Portugal/Turkey Return
+- **Tier:** 1
+- **Category:** F1 Calendar / 2027 Season / Monaco Sprint / Portimão / Istanbul Park
+- **Key facts:** 24 races; 10 Sprint weekends (up from 6); Monaco first-ever Sprint race; Portugal returns at Portimão; Turkey returns at Istanbul Park in October; expanded Sprint calendar adds significant championship points
+- **Byline:** Elena Voss
+- **Status:** EVERGREEN
+
+### STORY 4: 2026 Season By the Numbers — Antonelli's Dominance, Verstappen Resurgence
+- **Tier:** 2
+- **Category:** 2026 F1 Season Review / Antonelli / Verstappen / Mercedes / Ferrari
+- **Key facts:** Antonelli 442pts/10W, 101-pt margin, youngest champion ever; Verstappen 144pts pre-Catalan GP, 298pts after; Hamilton wins Silverstone for first Ferrari win; Red Bull-Ford Powertrain of Year; Mercedes third consecutive constructors title
+- **Byline:** Ryan Calloway
+- **Status:** EVERGREEN
+
+### STORY 5: Aston Martin's 2026 Horror Show — What Went Wrong and 2027 Reset
+- **Tier:** 2
+- **Category:** Aston Martin / AMR26 / Fernando Alonso / 2027 Reset / Midfield
+- **Key facts:** Sixth in constructors after championship ambitions; AMR26 narrow operating window; wind tunnel correlation issues; two podiums all season; Alonso confirmed multi-year for 2027; two Red Bull aerodynamicists recruited; complete design departure for 2027
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+## 2026-12-13
+
+### STORY 1: McLaren Right of Review REJECTED — Norris Penalty Stands, Red Bull Keeps P3
+- **Tier:** 1
+- **Category:** McLaren F1 / Lando Norris / FIA / Constructors Championship
+- **Key facts:** FIA stewards reject McLaren review petition; "no relevant new element"; Norris stays P5 Abu Dhabi; Red Bull P3 constructors (485pts) over McLaren (484pts); ~$10M prize money difference; McLaren "strongly disagrees"
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: FIA Prize Giving Gala in Shanghai — Antonelli Receives F1 World Championship Trophy
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / FIA Gala / 2026 F1 Season
+- **Key facts:** Dec 12 at West Bund International Convention Center Shanghai; first FIA gala in China; Antonelli receives WDC trophy; Mercedes receives 9th constructors trophy (first since 2021); Verstappen and Russell attending
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: WMSC Set to Ratify 2030 V8 Engine Rule in Shanghai
+- **Tier:** 1
+- **Category:** F1 Regulations / 2030 Power Unit / WMSC / V8 Engine
+- **Key facts:** WMSC ratification expected this weekend Shanghai; 2.1L turbo V8; sustainable fuel; limited hybrid; "overtake mode" retained; teams unanimous Nov 20; current 1.6L hybrid regs through 2029
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+### STORY 4: 2027 F1 Grid Complete — All 22 Seats Confirmed; Haas Finalizes with Bearman
+- **Tier:** 2
+- **Category:** F1 2027 Season / Driver Lineup / Haas / Grid News
+- **Key facts:** Bearman confirmed at Haas = final seat; full 22-driver grid set; Hadjar contract extended at Red Bull; McLaren/Mercedes/Ferrari/Red Bull/Williams/Alpine/Racing Bulls lineups confirmed
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: Hamilton Rules Out Non-F1 Racing — Ferrari Focus for 2027
+- **Tier:** 2
+- **Category:** Lewis Hamilton / Ferrari / 2027 F1 Season
+- **Key facts:** Hamilton rules out non-F1 racing "not something I'm thinking about"; won't follow Alonso/Verstappen multi-discipline ambitions; fully committed to Ferrari 2027; had difficult 2026 (20 laps Abu Dhabi test due to PU failure)
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-11
+
+### STORY 1: McLaren Right of Review — Norris Abu Dhabi Penalty
+- **Tier:** 1
+- **Category:** McLaren F1 / Lando Norris / FIA / Abu Dhabi GP / Constructors Championship
+- **Key facts:** 5-sec penalty applied post-race Abu Dhabi; Norris 4th→5th; McLaren lost 3rd constructors by 1pt (Red Bull 485, McLaren 484); right of review Article 14 ISC; 360° camera evidence; $10M prize difference; hearing Dec 11-12
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Kimi Antonelli 2026 World Champion Review
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / F1 World Championship
+- **Key facts:** Antonelli 442pts; Verstappen 341pts; Russell ~292-294pts; 101-pt margin; first Italian champion since Ascari 1953; youngest-ever WDC; Mercedes constructors ~736pts; second F1 season
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+### STORY 3: F1 2030 V8 Engine — WMSC Ratification Expected
+- **Tier:** 1
+- **Category:** F1 Regulations / 2030 Power Unit / V8 Engine
+- **Key facts:** Unanimous agreement Nov 20 2026; 2.1L turbo V8; limited hybrid + overtake mode; sustainable fuel; WMSC ratification expected Dec 2026 Shanghai
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: Aston Martin Names Wheatley as Team Principal, Krack Out
+- **Tier:** 2
+- **Category:** Aston Martin F1 / Jonathan Wheatley / Mike Krack
+- **Key facts:** Wheatley confirmed as new TP; Krack departed after 3 seasons; Wheatley ~20 yrs Red Bull sporting director
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: Verstappen Says Antonelli "Hasn't Faced a Real Title Fight"
+- **Tier:** 2
+- **Category:** Max Verstappen / Kimi Antonelli / George Russell
+- **Key facts:** Verstappen quote: Antonelli "hasn't faced a real title fight"; called Russell "not much of a competitor"; post-season remarks
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+---
+
+## 2026-12-09
+
+### STORY 1: Post-Season Test — Hadjar Tops, Ferrari Power Unit Nightmare
+- **Tier:** 1
+- **Category:** F1 Testing / Isack Hadjar / Red Bull / Ferrari / Lewis Hamilton / Charles Leclerc
+- **Key facts:** Hadjar fastest 1:24.870 (C5, 113 laps); Norris 2nd (-0.582s); Vesti 3rd; Ferrari PU failures: Hamilton 20 laps (27th), Leclerc 11th
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Verstappen Skips Post-Season Test, Bids Farewell to RB22
+- **Tier:** 1
+- **Category:** Max Verstappen / Red Bull / Abu Dhabi / 2026 Season Finale
+- **Key facts:** Verstappen excused from test at own request; won Abu Dhabi GP from P4 (5th win of season); "not going to miss this car"; 341 pts, 2nd in championship
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+### STORY 3: Liam Lawson — Career-Best 2026 Season at Racing Bulls
+- **Tier:** 2
+- **Category:** Liam Lawson / Racing Bulls / 2026 Season Review
+- **Key facts:** Autosport called it strongest F1 season to date; Racing Bulls toward best-ever team result; Lawson retained for 2027; 9th in standings
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: McLaren 2027 Reset — Longer Wheelbase, Mercedes Power Unit
+- **Tier:** 2
+- **Category:** McLaren / Oscar Piastri / 2027 technical development
+- **Key facts:** Dropping short wheelbase (confirmed by Neil Houldey); acknowledged it hampered Piastri in 2026; switching to Mercedes PU; both changes for 2027
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: F1 2026 Driver Season Ratings
+- **Tier:** 2
+- **Category:** F1 Season Review / Driver Ratings / 2026 season
+- **Key facts:** Antonelli: 10 wins, 442 pts, youngest champion; Stroll: 14 DNFs (joint F1 record); Hamilton 6th (283 pts); Russell 3rd (3 wins); Norris 5th (after Abu Dhabi penalty)
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+---
+
+## 2026-12-07
+
+### STORY 1: Abu Dhabi GP Race Result — Verstappen Wins Season Finale; Piastri P2, Antonelli P3
+- **Tier:** 1
+- **Category:** Max Verstappen / Red Bull / Oscar Piastri / McLaren / Kimi Antonelli / Mercedes / Abu Dhabi GP
+- **Key facts:** Verstappen wins (5th of 2026 season); passes Piastri on penultimate lap; Antonelli P3 (2026 champion); chaotic season finale at Yas Marina
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Final 2026 F1 Championship Standings — Antonelli 442 pts, Youngest World Champion
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / George Russell / Max Verstappen / 2026 F1 Championship
+- **Key facts:** Antonelli 442 pts; Verstappen 341 (101 behind); Russell 294; Mercedes constructors P1 (736 pts); youngest champion in F1 history (breaking Vettel record); Italy's first champion since Ascari 1953
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: McLaren Penalty Drama — Norris Penalized; McLaren Drops P3 Constructors to Red Bull
+- **Tier:** 1
+- **Category:** Lando Norris / McLaren / Red Bull / FIA / 2026 Constructors' Championship
+- **Key facts:** Norris receives post-race penalty in Abu Dhabi; McLaren drops from P3 to P4 constructors; Red Bull moves to P3; McLaren considering right of review
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: Drivers Farewell 2026 Cars — Verstappen Skips Post-Season Pirelli Test
+- **Tier:** 2
+- **Category:** Max Verstappen / Red Bull / 2026 F1 Regulations / Post-Season
+- **Key facts:** Verstappen calls cars "not fun to drive" and "FE on steroids"; skips post-season Pirelli test; retirement after 2026 hinted; broad driver dissatisfaction with 2026 regs
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: 2027 F1 Outlook — Abu Dhabi Extended to 2040; New Pirelli Tyres
+- **Tier:** 2
+- **Category:** 2027 F1 Season / Abu Dhabi GP / Pirelli
+- **Key facts:** Abu Dhabi contract extended to 2040; Pirelli new tyre compounds for 2027; same 22-driver grid returns; Antonelli defending champion
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-05
+
+### STORY 1: Abu Dhabi Qualifying Day — Norris P1 FP2 (1:25.178), Verstappen P2, Russell P3
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / Lando Norris / Max Verstappen / George Russell / Qualifying / Season Finale
+- **Key facts:** FP2: Norris 1:25.178, Verstappen +0.141s, Russell P3 (+0.592s), Leclerc P4; FP1: Verstappen fastest; Russell: "I don't think we'll be in running" for pole; last 11 Abu Dhabi GP won from pole; Quali Dec 5; Race Dec 6
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: P3 Drivers Championship — Russell 282, Hamilton 275, Norris 274
+- **Tier:** 1
+- **Category:** Drivers Championship / George Russell / Lewis Hamilton / Lando Norris / Abu Dhabi Grand Prix
+- **Key facts:** Russell leads P3 by 7 over Hamilton and 8 over Norris; 25 pts available; all three can still finish P3; Antonelli WC, Verstappen P2 secured
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: McLaren vs Red Bull Constructors P3 — Tied at 456 Pts, $11M on Line
+- **Tier:** 1
+- **Category:** McLaren / Red Bull / Constructors Championship / Abu Dhabi Grand Prix
+- **Key facts:** McLaren 456 pts = Red Bull 456 pts; $11M prize difference; Ferrari P2 locked; Norris FP2 fastest gives McLaren edge; Piastri also factors in
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+### STORY 4: Stroll Abu Dhabi Doubt — Back Pain, 14 DNFs, Crawford Standby
+- **Tier:** 2
+- **Category:** Lance Stroll / Jak Crawford / Aston Martin / Abu Dhabi Grand Prix / Injuries
+- **Key facts:** Stroll retired Qatar GP with back pain; 14th DNF (record-equaling); Crawford replacement if needed; Crawford 8 FP sessions; Krack "no concerns"; Aston "not relaxed"
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Antonelli Historic 2026 Season — Youngest WC, 10 Wins, First Italian Since Ascari 1953
+- **Tier:** 2
+- **Category:** Kimi Antonelli / Mercedes / World Championship / Season Review
+- **Key facts:** Youngest F1 champion ever; 10 wins; clinched Mexico City; 10th win Qatar GP; first Italian champion since Alberto Ascari 1953; second F1 season
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+---
+
+## 2026-12-04
+
+### STORY 1: Verstappen Tops Abu Dhabi FP1 (1:26.381) from Leclerc and Hamilton
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / Max Verstappen / Charles Leclerc / Lewis Hamilton / Free Practice
+- **Key facts:** FP1 Dec 4; Verstappen 1:26.381 (mediums), Leclerc P2 -0.254s (softs), Hamilton P3 -0.292s, Piastri P4 -0.326s; Norris P8 (lap deleted, track limits); Race Sun Dec 6
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: P3 Driver Battle — Russell 282, Hamilton 275, Norris 274 — 8 Points Between All Three
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / George Russell / Lewis Hamilton / Lando Norris / Drivers Championship
+- **Key facts:** Russell 282, Hamilton 275, Norris 274; all three can finish P3; Russell best path is P1 or P2 regardless of rivals; Hamilton needs win with Russell outside top 2; ties broken by wins count
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: McLaren vs Red Bull Constructors — TIED at 456 Pts, $11M at Stake
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / McLaren / Red Bull / Constructors Championship
+- **Key facts:** McLaren 456 pts, Red Bull 456 pts — perfectly tied; $11M prize difference; Mercedes P1 (709), Ferrari P2 (531); Racing Bulls 116, Alpine 87, Haas 31, Audi 29
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+### STORY 4: Stroll Misses FP1 with Back Pain — Race in Doubt
+- **Tier:** 2
+- **Category:** Abu Dhabi Grand Prix / Lance Stroll / Aston Martin / Jak Crawford
+- **Key facts:** Stroll retired Qatar GP with back pain; missed FP1 Abu Dhabi; Crawford substituted; Stroll described pain as "bothering me a lot"; race participation uncertain; fitness assessment Saturday
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Antonelli's Historic 2026 Season — Youngest F1 Champion Ever
+- **Tier:** 2
+- **Category:** Kimi Antonelli / Mercedes / 2026 F1 Season / World Championship
+- **Key facts:** Antonelli 427 pts, 10 wins, youngest WC in F1 history; clinched Mexico City; Monza masterpiece; five consecutive wins; Verstappen P2 (316 pts), 111 pts behind
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+## 2026-12-03
+
+### STORY 1: Abu Dhabi GP Race Weekend Preview — Season Finale
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / Yas Marina / 2026 Season Finale
+- **Key facts:** Final race of 2026 F1 season; FP1/FP2 Friday Dec 4 (09:30 UTC, 13:00 UTC), Qualifying Sat Dec 5, Race Sun Dec 6; Antonelli WC with 427 pts; Verstappen confirmed P2; multiple championships still to be decided
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: P3 Drivers' Championship — Russell vs Hamilton vs Norris
+- **Tier:** 1
+- **Category:** Drivers' Championship / George Russell / Lewis Hamilton / Lando Norris
+- **Key facts:** Russell 282 pts, Hamilton 275 pts, Norris 274 pts; 8-pt spread across all three; 25 pts available in Abu Dhabi; any of the three can finish P3 in the world
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: McLaren vs Red Bull — Constructors P3 Worth $11M
+- **Tier:** 1
+- **Category:** Constructors' Championship / McLaren / Red Bull Racing
+- **Key facts:** McLaren and Red Bull tied in constructors standings; P3 vs P4 worth approx $11M (nearly €10M per Gulf News); McLaren brings Norris/Piastri; Red Bull brings Verstappen
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: Antonelli's Historic 2026 Title Campaign
+- **Tier:** 2
+- **Category:** Kimi Antonelli / Mercedes / 2026 Drivers' Champion
+- **Key facts:** Clinched title at Mexico City GP; 10 wins; F1's youngest-ever WC; Monza masterpiece; five straight wins mid-season; difficult 2025 preceded breakout 2026
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: FP1 Driver Swaps — Vesti, Crawford, Vandoorne
+- **Tier:** 2
+- **Category:** FIA Young Driver Rule / Frederik Vesti / Jak Crawford / Stoffel Vandoorne
+- **Key facts:** Vesti in Russell's Mercedes (4th FP1 of season); Crawford in Alonso's Aston Martin; Vandoorne in Stroll's Aston Martin; FIA young driver mandate; all regular drivers return FP2
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+---
+
+## 2026-12-02
+
+### STORY 1: Vesti/Russell FP1 Swap
+- **Tier:** 1
+- **Category:** Fred Vesti / George Russell / Mercedes / Abu Dhabi FP1 / young driver programme
+- **Key facts:** Vesti replaces Russell in Abu Dhabi FP1 (W17); 4th FP1 outing for Vesti in 2026; FIA mandate requires teams to run young drivers in 2 FP1 sessions per season; Russell confirmed for FP2 onwards; Vesti is Mercedes junior
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: P3 Championship Math
+- **Tier:** 1
+- **Category:** George Russell / Lewis Hamilton / Lando Norris / drivers championship / P3
+- **Key facts:** Russell 282 pts (P3); Hamilton 275 pts (P4); Norris 274 pts (P5); 26 points available (25 for win + 1 fastest lap); Russell needs P2 or better to be mathematically safe; Hamilton/Norris need a win + fastest lap and Russell to finish P3 or lower
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Hamilton / Ferrari 2027
+- **Tier:** 1
+- **Category:** Lewis Hamilton / Ferrari / 2027 contract / exhaustion
+- **Key facts:** Hamilton "can't wait for it to end"; Ferrari TP Fred Vasseur confirmed Hamilton returns in 2027; Hamilton 275 pts (P4); post-race Pirelli tyre testing at Yas Marina after Abu Dhabi race; Hamilton suggests personnel changes needed to optimise teamwork
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: Alonso Absence
+- **Tier:** 2
+- **Category:** Fernando Alonso / Aston Martin / Abu Dhabi media day / contract expiry
+- **Key facts:** Alonso skips Abu Dhabi Thursday media day for "personal reasons"; 2nd consecutive media day miss in 2026 (also missed Japan in March); Japan absence tied to birth of first child with Melissa Jimenez; expected back Friday for FP1; Aston Martin contract expires end of 2026; retirement possibility noted by commentators
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: What's at Stake
+- **Tier:** 2
+- **Category:** Abu Dhabi GP / constructors championship / McLaren / Red Bull / Racing Bulls / Alpine / Haas / Audi
+- **Key facts:** McLaren = Red Bull = 456 constructors pts (P3 TBD); Racing Bulls 114 pts vs Alpine 69 pts (P5); Haas vs Audi battle for P7; race Dec 6 13:00 GMT at Yas Marina; Antonelli champion, Mercedes constructors champion
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
 ## 2026-12-01
 
 ### STORY 1: Abu Dhabi GP Race Week — Season Finale Dec. 4-6 at Yas Marina
@@ -1368,3 +1713,237 @@
 - **Key facts:** 6 Q1 eliminations; Perez has struggled all season; mandatory 2-stop offers strategy opportunity from back
 - **Byline:** Marcus Cole
 - **Status:** FOLLOW UP
+
+---
+
+## 2026-12-06
+
+### STORY 1: Hadjar Storms to Maiden Pole for Abu Dhabi GP Season Finale
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / qualifying / Isack Hadjar / Red Bull / Kimi Antonelli
+- **Key facts:** Hadjar P1 1:23.956 (first F1 pole); Antonelli P2 1:24.073; Russell P3; Verstappen P4; first non-Verstappen Red Bull pole since 2023
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Kimi Antonelli — The Youngest World Champion in F1 History
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / 2026 Drivers' Championship / youngest champion
+- **Key facts:** Clinched at Mexico City Nov 1; 20 years old; broke Vettel's record; first Italian champion in 73 years
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Abu Dhabi GP Race-Day Preview
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / race preview / Red Bull / McLaren / Constructors' Championship
+- **Key facts:** Race Sunday Dec 7 ~1:00 PM ET; Hadjar on pole for first win; Red Bull-McLaren level in Constructors'; P3/P4/P5 Drivers' battle (Russell, Hamilton, Norris) going to wire
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: P3 Drivers' Battle — Russell, Hamilton, Norris to the Wire
+- **Tier:** 2
+- **Category:** George Russell / Lewis Hamilton / Lando Norris / Drivers' Championship P3 / Abu Dhabi
+- **Key facts:** Russell P3, Hamilton P4, Norris P5 in standings; separated by few points; also Bortoleto one pt ahead of Hülkenberg (Audi)
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: 2027 F1 Grid — All 22 Drivers Confirmed
+- **Tier:** 2
+- **Category:** 2027 F1 season / driver lineup / Haas / Cadillac
+- **Key facts:** All 11 teams/22 drivers confirmed; Câmara replaces Ocon at Haas alongside Bearman; Cadillac: Pérez + Bottas; top 5 teams unchanged
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-08
+
+### STORY 1: Abu Dhabi Grand Prix — Verstappen Wins Season Finale
+- **Tier:** 1
+- **Category:** Max Verstappen / Red Bull Racing / Abu Dhabi Grand Prix / Season Finale
+- **Key facts:** Verstappen passed Piastri at Turn 9 on penultimate lap; 5th win of 2026; 58 laps Yas Marina; Podium: Verstappen, Piastri, Antonelli; Norris penalized 5s (track limits), dropped to 5th
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Kimi Antonelli 2026 World Champion — Youngest in History
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / 2026 F1 Drivers Championship
+- **Key facts:** Antonelli 20 years old, youngest F1 champion ever (beat Vettel's 23); Italy's first champion in 73 years; 10 wins; 442 pts; clinched at Mexico City; led after Japanese GP; Russell won Australian GP opener; Final: Antonelli 442, Verstappen 341, Russell 292-294, Norris 284, Hamilton 283, Leclerc 262
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: F1 Post-Season Testing — Piastri Leads Yas Marina Morning
+- **Tier:** 2
+- **Category:** F1 Testing / Oscar Piastri / McLaren / Abu Dhabi / 2027 Tyre Development
+- **Key facts:** Piastri 1:25.568 morning best; Leclerc 2nd (-0.912s); Fornaroli 3rd; Colapinto 4th Alpine; Sainz 6th (63 laps, Williams); Verstappen absent; teams split 2027 tyre dev + young drivers
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: Drivers Bid Farewell to Unloved 2026 Cars
+- **Tier:** 2
+- **Category:** F1 Regulations / Driver Opinions / 2026 Technical Rules
+- **Key facts:** Verstappen "anti-racing"; Norris "the worst"; "science project" label; Washington Post Dec 7 article confirmed; near-equal ICE/electric split criticized; Russell more positive; season still produced historic champion
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: 2027 F1 Rule Changes — Engine Shift, 10 Sprints, Shorter Races
+- **Tier:** 2
+- **Category:** F1 2027 Regulations / FIA / Rule Changes
+- **Key facts:** ICE/electric split 58/42 (up from 50/50); max ICE output 400kW→420kW; electrical deployment 350kW→300kW; race distance 305km→290km; sprints 6→10; pre-season testing 3→4 days; gearbox homologation removed; new aero package
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+---
+
+## 2026-12-10
+
+### STORY 1: Abu Dhabi Post-Season Test Wrap — Hadjar Leads, Ferrari PU Concerns
+- **Tier:** 1
+- **Category:** F1 Testing / Red Bull Racing / Isack Hadjar / Ferrari / Abu Dhabi
+- **Key facts:** Hadjar fastest 1:24.870 / 113 laps; Ferrari PU failures (Hamilton 20 laps); Verstappen/Alonso/Stroll absent; Lindblad ran for Racing Bulls; focus on 2027 Pirelli proto tyres
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: 2027 F1 Grid Complete — 22 Drivers 11 Teams
+- **Tier:** 1
+- **Category:** F1 2027 Driver Lineup / All Teams / Cadillac
+- **Key facts:** Bearman/Haas confirmed Nov 26 completed grid; full grid: Merc (Antonelli/Russell), Ferrari (Hamilton/Leclerc), RBR (Verstappen/Hadjar), McLaren (Norris/Piastri), Racing Bulls (Lawson/Lindblad), Alpine (Gasly/Colapinto), Audi (Hulk/Bortoleto), Williams (Sainz/Albon), Cadillac (Perez/Bottas), AM (Alonso/Stroll), Haas (Bearman/Camara); only Haas changed
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 3: F1 2027 Rule Changes — PU Split 60/40, Exhaust Wings Banned
+- **Tier:** 1
+- **Category:** F1 Regulations / 2027 Season
+- **Key facts:** FIA WMSC approved; PU split → 58/42 (2027) → 60/40 (2028); combustion 400kW→420kW via fuel flow; ERS deployment drops equivalent; exhaust wings banned; 4-day pre-season testing
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: McLaren Extends Mercedes PU Deal to 2030
+- **Tier:** 2
+- **Category:** McLaren F1 / Mercedes Power Unit
+- **Key facts:** Deal extended to 2030; 2026 problems (China double DNF, Norris 10pl penalty Spa); Stella optimistic 2027; McLaren extracts less from same PU than works team
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: Mercedes "Macarena Wing" Abu Dhabi + 4-Day Testing
+- **Tier:** 2
+- **Category:** Mercedes F1 / 2027 Aerodynamics / Pre-Season Testing
+- **Key facts:** Mercedes ran experimental "Macarena wing" aero config at post-season test (German press report Dec 4); 4-day pre-season testing FIA-confirmed for 2027
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+---
+
+## 2026-12-12
+
+### STORY 1: Kimi Antonelli — Youngest F1 World Champion in History
+- **Tier:** 1
+- **Category:** Mercedes / Kimi Antonelli / 2026 F1 Championship / World Champion
+- **Key facts:** Antonelli (Mercedes) wins 2026 F1 title; 20 years, 2 months, 7 days — youngest champion ever; breaks Vettel 2010 record; 442 pts, 10 wins, 101-pt margin over Verstappen; first Italian champion in 73 years; clinched before Abu Dhabi
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Verstappen Wins Abu Dhabi GP, Pips Piastri on Penultimate Lap
+- **Tier:** 1
+- **Category:** Max Verstappen / Red Bull / Abu Dhabi Grand Prix / Oscar Piastri / McLaren
+- **Key facts:** Verstappen won Abu Dhabi GP Dec. 6; P4 to P1; passed Piastri at Turn 9 penultimate lap; result: Verstappen, Piastri +1.672s, Antonelli +2.315s, Norris +8.790s; Red Bull edged McLaren for P3 constructors' by 1 point
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: McLaren Files FIA Review Over Norris Penalty
+- **Tier:** 1
+- **Category:** McLaren / Lando Norris / FIA / Abu Dhabi GP / Constructors' Championship / Red Bull
+- **Key facts:** McLaren filed Right of Review Article 14 on Dec. 8; Norris 5-sec penalty for leaving track vs Russell; dropped McLaren from P3 to P4 constructors' (1 pt behind Red Bull); $95M prize money at stake; FIA hearing date confirmed
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: Hadjar Tops Abu Dhabi Post-Season Test as Ferrari Struggles
+- **Tier:** 2
+- **Category:** Isack Hadjar / Red Bull / Abu Dhabi Test / Lewis Hamilton / Ferrari / Post-Season Test
+- **Key facts:** Test Dec. 8 Yas Marina; Hadjar fastest 1:24.870, 113 laps; Norris P2 +0.582s; Vesti P3 +0.606s; Hamilton limited to 20 laps (Ferrari technical problems); Hamilton classified P27 (last)
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: 2027 F1 Driver Lineup Confirmed
+- **Tier:** 2
+- **Category:** F1 2027 / Driver Lineup / Haas / Ollie Bearman / Franco Colapinto / Alpine / Cadillac
+- **Key facts:** 2027 grid fully confirmed; Verstappen at Red Bull (contract to 2030); Hadjar alongside; Bearman stays at Haas; Colapinto at Alpine with Gasly; Cadillac debuts with Pérez + Bottas
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-15
+
+### STORY 1: Fred Vasseur Resigns as Ferrari Team Principal
+- **Tier:** 1
+- **Category:** Ferrari / Fred Vasseur / Team Principal / Lewis Hamilton / Charles Leclerc / 2027 Season
+- **Key facts:** Vasseur resigned Dec 14 2026, effective immediately; Vigna interim CEO; successor before 2027; 4 years at Ferrari; 2x P2 constructors; tension between Hamilton and Leclerc reported; "jumped or was pushed" per Brundle
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: 2026 F1 Season Final Standings — Antonelli World Champion
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / 2026 F1 Championship / Max Verstappen / McLaren / Constructors' Championship
+- **Key facts:** Antonelli WDC 442pts; Verstappen 341; Russell 292; Norris 286; Hamilton 283; Mercedes constructors 734pts; Ferrari 2nd 545pts; Red Bull 3rd 485pts; McLaren 4th 486pts (lost P3 by 1pt); Verstappen won Abu Dhabi GP (overtook Piastri at Turn 9 penultimate lap)
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Jonathan Wheatley Named Aston Martin Team Principal for 2027
+- **Tier:** 1
+- **Category:** Aston Martin / Jonathan Wheatley / Team Principal / Adrian Newey / 2027 Season
+- **Key facts:** Announced Dec 10; starts Jan 1 2027; ~20 years at Red Bull; left Audi in early 2026; reunites with Newey; Aston Martin 10th in 2026 constructors' (7 pts); 4th TP in 2 years
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: FIA Confirms 2027 Regulation Changes
+- **Tier:** 2
+- **Category:** FIA / 2027 F1 Regulations / Testing / Race Format / Technical Changes
+- **Key facts:** Max GP distance 305km → 290km; pre-season testing 3 → 4 days; gearbox homologation dropped; minor aero: floor edge/plank/rear wing; wet weather boost mode rule
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: FIA Pushes GM for Cadillac F1 Majority Stake; Own PU 2029
+- **Tier:** 2
+- **Category:** Cadillac F1 / General Motors / FIA / F1 Expansion / Power Unit / 2029
+- **Key facts:** FIA pushing GM to take majority stake; GM currently ~30%; CEO Dan Towriss ~3%; GM approved for own F1 PU from 2029; Cadillac entered F1 as 11th team for 2026 season
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-16
+
+### STORY 1: Fred Vasseur Resigns as Ferrari Team Principal with Immediate Effect
+- **Tier:** 1
+- **Category:** Ferrari / Fred Vasseur / Team Principal / F1 Leadership / 2027 Season
+- **Key facts:** Resigned Dec. 14 with immediate effect; personal reasons; Vigna interim; selection starts immediately; 4-year tenure; 2 P2 constructors' finishes; no successor named
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Kimi Antonelli — 2026 World Champion Numbers
+- **Tier:** 1
+- **Category:** Kimi Antonelli / Mercedes / F1 World Championship / 2026 Season Review
+- **Key facts:** Clinched at Mexico City GP; 20 years 68 days (youngest ever, beats Vettel's 16-yr record); 10 wins; 18 podiums; 442 pts; 148pts clear of Russell; first born in 21st century; Italy's 3rd champion (73yr wait); official trophy at FIA gala Shanghai Dec. 13
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Abu Dhabi Finale — Verstappen Wins, Norris Penalized
+- **Tier:** 1
+- **Category:** Abu Dhabi Grand Prix / Max Verstappen / Lando Norris / Red Bull / McLaren / 2026 Season
+- **Key facts:** Verstappen wins from pole; passes Piastri penultimate lap; Norris 5-sec penalty for leaving track; Norris drops to 5th; Red Bull beats McLaren in constructors'
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: Aston Martin Ends Ondas Sponsorship After 26 Days
+- **Tier:** 2
+- **Category:** Aston Martin / Ondas / F1 Sponsorship / Staff Walkout
+- **Key facts:** Deal announced Nov. 18; terminated Dec. 13 (26 days); staff refused to promote drone-maker; Guardian broke story; Ondas builds Israeli military tactical attack drones
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: 2027 F1 Preview — New Engine Rules, Permanent Stewards
+- **Tier:** 2
+- **Category:** F1 2027 / New Regulations / Engine Rules / Stewards
+- **Key facts:** 2027 power split: 58% engine / 42% battery (from near-50/50 in 2026); FIA phased rollout permanent stewards; Mercedes Imola run Dec. 19; Ferrari without team principal
+- **Byline:** Marcus Cole
+- **Status:** NEW

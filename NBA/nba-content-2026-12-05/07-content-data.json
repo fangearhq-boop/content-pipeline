@@ -1,0 +1,472 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-05",
+  "compiled_at": "2026-12-05T11:16:42.577511+00:00",
+  "niche": {
+    "brand_name": "Hoop Heroes",
+    "brand_short": "HH",
+    "content_prefix": "nba-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Spurs 129, Mavericks 122 — Wembanyama 40, Harper 31, San Antonio Advances to Cup Semis",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Victor Wembanyama: 40 points. 6 rebounds. 2 blocks.\n\nThe Spurs are going to the NBA Cup Semifinals. 🏆\n\nFlagg had 38. Wemby was better. #GoSpursGo",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#GoSpursGo"
+          ],
+          "char_count": 145
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Dallas tied it in the fourth.\n\nThen Wembanyama went on a 17-4 run personally.\n\nSpurs 129, Mavs 122. San Antonio is dangerous. #GoSpursGo #NBATwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#GoSpursGo",
+            "#NBATwitter"
+          ],
+          "char_count": 148
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-wembanyama-40-spurs-129-mavericks-122-cup-qf.html",
+        "headline": "Wembanyama Drops 40 as Spurs Beat Mavericks 129-122 to Reach NBA Cup Semifinals",
+        "word_count": 542
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 1B",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Spurs 129, Mavericks 122 — NBA Cup QF (Dec 4)\n**Sources consulted:**\n- https://www.nba.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game\n- https://www.espn.com/nba/recap?gameId=401909451\n- https://nerdsports.com/2026/12/04/spurs-mavericks-wembanyama-nba-cup-recap/\n- https://eurohoops.net/en/nba-news/2045068/victor-wembanyama-scores-40-points-nba-european-recap\n- https://www.archyde.com/victor-wembanyama-scores-40-as-spurs-beat-mavericks-129-122-to-reach-nba-cup-semifinals/\n**Key facts (confidence):**\n- Final score: Spurs 129, Mavericks 122 — HIGH (multiple sources agree)\n- Victor Wembanyama: 40 points, 6 rebounds, 2 blocks — HIGH (NBA.com, ESPN, multiple outlets)\n- Wembanyama FG: 13-of-21 — MEDIUM (ESPN recap; corroborated by knup.com)\n- Dylan Harper: 31 points — HIGH (multiple sources)\n- De'Aaron Fox: triple-double (19 pts, 13 ast, 10 reb) — MEDIUM (Eurohoops recap; single detailed source)\n- Cooper Flagg (Mavs): 38 points — HIGH (multiple sources including NerdSports, Archyde, Eurohoops)\n- Daniel Gafford (Mavs): 32 points — MEDIUM (one source says 32, another says 30; use 30 to be conservative, or note uncertainty)\n- Spurs led 100-86 entering fourth quarter — MEDIUM (Archyde recap)\n- Dallas rallied to tie midway through fourth quarter — MEDIUM (Archyde recap)\n- Spurs sealed with 17-4 run, capped by Wembanyama three — MEDIUM (Archyde recap)\n- Wembanyama postgame: said he is shooting worse than ever in his career, expects numbers to rise — MEDIUM (basketnews.com)\n- Game location: American Airlines Center (Dallas) — HIGH\n- Spurs record after win: 19-5 (West-leading) — HIGH (standings sources)\n**Story type:** NEW",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "nba.com",
+          "url": "https://www.nba.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/nba/recap?gameId=401909451",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nerdsports.com",
+          "url": "https://nerdsports.com/2026/12/04/spurs-mavericks-wembanyama-nba-cup-recap/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "eurohoops.net",
+          "url": "https://eurohoops.net/en/nba-news/2045068/victor-wembanyama-scores-40-points-nba-european-recap",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "archyde.com",
+          "url": "https://www.archyde.com/victor-wembanyama-scores-40-as-spurs-beat-mavericks-129-122-to-reach-nba-cup-semifinals/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Hawks 107, 76ers 98 — LeBron Season-High 28 Not Enough; Philly Collapses in Second Half",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "LeBron James: season-high 28 points. 🔥\n\nStill not enough.\n\nHawks 107, 76ers 98. Philadelphia's Cup run is over. #PhilaUnite",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PhilaUnite"
+          ],
+          "char_count": 123
+        },
+        {
+          "label": "Post 2-2",
+          "text": "76ers led by 13 at halftime.\n\nThey scored 16 points in the fourth quarter.\n\nWiggins had 18 in Q4 alone. Hawks advance. #PhilaUnite #NBATwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PhilaUnite",
+            "#NBATwitter"
+          ],
+          "char_count": 142
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-hawks-107-76ers-98-lebron-season-high-cup-qf.html",
+        "headline": "Hawks Rally Past 76ers 107-98 as LeBron's Season-High 28 Goes to Waste",
+        "word_count": 543
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2B",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Hawks 107, 76ers 98 — NBA Cup QF (Dec 4)\n**Sources consulted:**\n- https://sports.yahoo.com/nba/article/hawks-rally-from-13-point-deficit-for-107-98-comeback-win-over-76ers-in-nba-cup-quarterfinals-024417889.html\n- https://www.washingtonpost.com/sports/nba/2026/12/04/76ers-hawks-score/031a1834-f058-11f1-9a60-dca748881cec_story.html\n- https://bleacherreport.com/articles/25541413-lebron-76ers-eliminated-hawks-nba-cup-box-score-stats-highlights-embiid-maxey-more\n- https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/tyrese-maxey-lebron-james-joel-embiid-sixers-vs-hawks-live-updates/771849/\n- https://nerdsports.com/2026/12/04/hawks-76ers-nba-cup-quarterfinal-recap/\n**Key facts (confidence):**\n- Final score: Hawks 107, 76ers 98 — HIGH (multiple sources agree)\n- LeBron James: season-high 28 points (losing effort) — HIGH (Bleacher Report, WashPost, multiple sources)\n- LeBron on the 76ers in 2026-27: HIGH (preseason debut coverage, multiple sources)\n- Jalen Johnson: 23 points, 9 rebounds, 6 assists — HIGH (multiple sources, AP wire)\n- Aaron Wiggins: 18 points in the fourth quarter — HIGH (WashPost, Yahoo Sports)\n- Philadelphia led at halftime: 59-51 — HIGH (multiple sources)\n- Atlanta outscored Philly 56-39 in second half — MEDIUM (single source breakdown)\n- 76ers scored 16 points in Q4 — MEDIUM (NBC Sports Philly, Yahoo Sports)\n- Lu Dort: left shoulder contusion in Q1 — MEDIUM (single source)\n- Game location: State Farm Arena (Atlanta) — HIGH\n- Atlanta advances to semifinals vs. Celtics/Pistons winner — HIGH (NBA.com bracket)\n- 76ers season record: 18-6 (East-leading) — HIGH (standings sources)\n- Atlanta's second consecutive Cup semifinal appearance — MEDIUM (from recap summary)\n**Story type:** NEW",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/nba/article/hawks-rally-from-13-point-deficit-for-107-98-comeback-win-over-76ers-in-nba-cup-quarterfinals-024417889.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "washingtonpost.com",
+          "url": "https://www.washingtonpost.com/sports/nba/2026/12/04/76ers-hawks-score/031a1834-f058-11f1-9a60-dca748881cec_story.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "bleacherreport.com",
+          "url": "https://bleacherreport.com/articles/25541413-lebron-76ers-eliminated-hawks-nba-cup-box-score-stats-highlights-embiid-maxey-more",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nbcsportsphiladelphia.com",
+          "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/tyrese-maxey-lebron-james-joel-embiid-sixers-vs-hawks-live-updates/771849/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nerdsports.com",
+          "url": "https://nerdsports.com/2026/12/04/hawks-76ers-nba-cup-quarterfinal-recap/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Tonight's NBA Cup QF — Celtics at Pistons 7:30 PM, Grizzlies at Blazers 10 PM",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "NBA Cup QF tonight on Prime Video 🏆\n\n7:30 PM ET: No. 1 Pistons vs. Celtics (Cade out)\n10 PM ET: Grizzlies at Blazers\n\nJa Morant vs. his former team. Must-watch. #NBATwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NBATwitter"
+          ],
+          "char_count": 172
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Ja Morant faces Memphis tonight in the NBA Cup QF.\n\nHis first high-stakes game against the team that traded him.\n\n10 PM ET on Prime Video. #RipCity #NBATwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#RipCity",
+            "#NBATwitter"
+          ],
+          "char_count": 159
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-nba-cup-qf-celtics-pistons-grizzlies-blazers-preview.html",
+        "headline": "NBA Cup QF Tonight: Celtics at Pistons 7:30 PM, Grizzlies at Blazers With Ja Morant 10 PM",
+        "word_count": 524
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 3B",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Tonight's Cup QF — Celtics@Pistons, Grizzlies@Blazers\n**Sources consulted:**\n- https://www.cbssports.com/nba/news/top-seeded-pistons-host-celtics-in-nba-cup-quarterfinals/\n- https://sports.yahoo.com/nba/articles/boston-celtics-detroit-pistons-stream-210726173.html\n- https://sports.yahoo.com/nba/articles/detroit-pistons-major-decision-cade-232907370.html\n- https://yardbarker.com/nba/articles/grizzlies_blazers_collide_as_unlikely_nba_cup_quarterfinalists/s1_17045_44665842\n**Key facts (confidence):**\n- Celtics at Pistons: 7:30 PM ET, Little Caesars Arena, Prime Video — HIGH\n- Grizzlies at Trail Blazers: 10:00 PM ET, Prime Video — HIGH\n- Cade Cunningham out for Pistons (knee) — HIGH (multiple sources including CBS Sports, Yahoo Sports, Yahoo Sports prev source from NBA pipeline)\n- Ja Morant traded to Portland from Memphis, June 29, 2026 — HIGH (ESPN, Fox Sports, AP, multiple outlets)\n- Morant trade: Portland got Morant; Memphis received Jerami Grant and Kris Murray — HIGH (ESPN)\n- Pistons beat Celtics in regular season meeting this season, 121-113 on Oct. 20 — MEDIUM (single preview source)\n- Pistons are East Group A No. 1 seed in Cup — HIGH (multiple sources)\n- Memphis won West Group B (3-1); Portland won West Group C (3-1) — HIGH (multiple sources)\n**Story type:** NEW",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/nba/news/top-seeded-pistons-host-celtics-in-nba-cup-quarterfinals/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/nba/articles/boston-celtics-detroit-pistons-stream-210726173.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/nba/articles/detroit-pistons-major-decision-cade-232907370.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "yardbarker.com",
+          "url": "https://yardbarker.com/nba/articles/grizzlies_blazers_collide_as_unlikely_nba_cup_quarterfinalists/s1_17045_44665842",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "NBA Cup Semifinal Matchups Set After Tonight",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "NBA Cup Semifinal picture is almost complete.\n\nHawks await the Celtics-Pistons winner.\nSpurs await tonight's Grizzlies-Blazers winner.\n\nFinal: Dec 11, Indianapolis. #NBATwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NBATwitter"
+          ],
+          "char_count": 176
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-nba-cup-semifinals-preview-hawks-spurs.html",
+        "headline": "NBA Cup Semifinals Preview: Hawks, Spurs Await Tonight's Winners; Final Set for Dec. 11 Indianapolis",
+        "word_count": 468
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Cup Semifinal Matchups Set After Tonight\n**Key facts (confidence):**\n- Cup Semis scheduled Dec 8-9 — HIGH (NBA.com)\n- Cup Final Dec 11, Hinkle Fieldhouse, Indianapolis — HIGH (multiple sources)\n- Hawks await Celtics/Pistons winner — HIGH\n- Spurs await Grizzlies/Blazers winner — HIGH\n**Story type:** NEW",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Ja Morant vs. His Former Team — The Narrative Behind Tonight's Portland-Memphis Cup QF",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Seven seasons in Memphis. One trade this past June.\n\nTonight Ja Morant plays his former team in the NBA Cup QF.\n\nPortland. Memphis. It doesn't get more personal. #RipCity",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#RipCity"
+          ],
+          "char_count": 170
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-ja-morant-portland-memphis-cup-qf-narrative.html",
+        "headline": "Ja Morant Faces Memphis in NBA Cup QF — The Most Personal Game of the 2026-27 Season",
+        "word_count": 522
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 5B",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Ja Morant vs. Memphis Narrative\n**Sources consulted:**\n- https://www.espn.com/nba/story/_/id/49218970 (trade)\n- https://www.foxsports.com/articles/nba/ja-morant-is-headed-to-portland-after-the-memphis-grizzlies-trade-the-2time-allstar\n- https://www.flashscore.com/news/grizzlies-trade-ja-morant-to-the-trail-blazers-after-seven-seasons/AF3FvRhC/\n**Key facts (confidence):**\n- Morant traded to Portland June 29, 2026 — HIGH (multiple sources)\n- Trade: Morant to Portland for Jerami Grant + Kris Murray — HIGH (ESPN)\n- Morant spent seven seasons with Memphis — HIGH (multiple sources)\n- 2025-26 Morant stats (Memphis): 19.5 PPG, 8.1 APG (20 games) — MEDIUM (ESPN player page)\n- Portland roster includes Deni Avdija, Scoot Henderson alongside Morant — HIGH (from team coverage)\n- Memphis entering without its longtime franchise player — HIGH (contextual)\n**Story type:** NEW",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/nba/story/_/id/49218970",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "foxsports.com",
+          "url": "https://www.foxsports.com/articles/nba/ja-morant-is-headed-to-portland-after-the-memphis-grizzlies-trade-the-2time-allstar",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "flashscore.com",
+          "url": "https://www.flashscore.com/news/grizzlies-trade-ja-morant-to-the-trail-blazers-after-seven-seasons/AF3FvRhC/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 9
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-02",
+  "compiled_at": "2026-12-02T09:23:45.818966+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [
+    {
+      "time": "7:00 AM",
+      "description": "STORY 1: Itoh OFFICIAL — physical cleared, deal done",
+      "type": "Tier 1"
+    },
+    {
+      "time": "9:30 AM",
+      "description": "STORY 2: MLB Lockout Day 1 — baseball frozen",
+      "type": "Tier 1"
+    },
+    {
+      "time": "6:30 PM",
+      "description": "STORY 3: Pre-lockout offseason report card",
+      "type": "Tier 2"
+    },
+    {
+      "time": "8:00 PM",
+      "description": "STORY 4: NL Central bold take — pause button",
+      "type": "Tier 2"
+    },
+    {
+      "time": "9:30 PM",
+      "description": "STORY 5: Nightly recap longform",
+      "type": "Tier 2 (recap)"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Hiromi Itoh — Officially a Cub (Physical Cleared Before the Lockout)",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "7:00 AM CT",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Hiromi Itoh is officially a Cub — physical cleared, deal done before the lockout.\n\n2026 SAWAMURA AWARD winner: 3.18 ERA, 172 IP, 159 K for Nippon-Ham. 1yr/$8M guarantee, $11M club option for 2028.\n\nRogers + Sato + Itoh. ALL THREE new starters locked in before the freeze.\n\n#Cubs",
+          "posting_time": "7:00 AM CT",
+          "tweet_type": "FOLLOW UP — NEW DEVELOPMENT (physical cleared, deal officially announced Dec 1)",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 278
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Hiromi Itoh — Officially a Cub\n**Status:** FOLLOW UP — NEW DEVELOPMENT (official signing confirmed)\n**Key Facts (confidence-tagged):**\n- [HIGH] Itoh physically cleared and officially signed — NBC Sports Dec 1, 2026 URL confirms \"Cubs announce one-year deal with Hiromi Itoh\"\n- [HIGH] Contract terms: 1yr/$7M salary for 2027 with $11M club option for 2028 (or $1M buyout) = \"$8M guarantee\" shorthand (MLBTR / Chicago Tribune Meghan Montemurro)\n- [HIGH] Cubs also owe Nippon-Ham Fighters $1.6M posting fee\n- [HIGH] 2026 NPB stats: 3.18 ERA, 172.2 IP, 159 K — Nippon-Ham Fighters (AP/MLB.com confirmed)\n- [HIGH] 2026 Sawamura Award winner (Japan's equivalent of best pitcher award) — ESPN / AP confirmed\n- [HIGH] Age 29 entering 2027; RHP\n- [HIGH] Cubs secured all three NPB stars before lockout: Sato (Hanshin), Itoh (Nippon-Ham), Kaima Taira (Blue Jays — different team)\n**Sources:**\n- https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-01/cubs-announce-one-year-deal-with-hiromi-itoh (NBC Sports, Dec 1 2026)\n- https://www.espn.com/mlb/story/_/id/50618251/cubs-agree-terms-japanese-pitcher-hiromi-itoh (ESPN)\n- https://www.mlb.com/news/hiromi-itoh-deal-cubs (MLB.com)\n- https://mlbtraderumors.com/2026/12/cubs-to-sign-hiromi-itoh.html (MLB Trade Rumors Dec 2026)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "nbcsports.com",
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-01/cubs-announce-one-year-deal-with-hiromi-itoh",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/mlb/story/_/id/50618251/cubs-agree-terms-japanese-pitcher-hiromi-itoh",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/hiromi-itoh-deal-cubs",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlbtraderumors.com",
+          "url": "https://mlbtraderumors.com/2026/12/cubs-to-sign-hiromi-itoh.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "MLB Lockout Day 1 — Baseball Is Frozen",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "9:30 AM CT",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Baseball is locked out. The CBA expired at 11:59 PM ET on December 1 — MLB's 10th work stoppage.\n\nAll transactions FROZEN: free agency, trades, Rule 5. Winter Meetings (Dec. 7-9, San Diego) canceled.\n\nCubs are positioned — Sato, Rogers, Itoh all locked in before midnight.\n\n#Cubs",
+          "posting_time": "9:30 AM CT",
+          "tweet_type": "NEW STORY (lockout now in effect)",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 279
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "MLB Lockout Day 1\n**Status:** NEW STORY (lockout now in effect as of Dec 2, 2026)\n**Key Facts (confidence-tagged):**\n- [HIGH] CBA expired: 11:59 PM ET December 1, 2026 (10:59 PM CT) — MLB.com / Yahoo Sports confirmed\n- [HIGH] Lockout began: 12:01 AM ET December 2, 2026 — Commissioner Manfred announced beforehand\n- [HIGH] 10th work stoppage in MLB history — CBS Sports\n- [HIGH] Transactions frozen: free agency, trades, 40-man roster moves — MLB.com\n- [HIGH] Teams may still sign players to minor league deals — MLB.com\n- [HIGH] Winter Meetings (Dec. 7-9, San Diego) effectively canceled — multiple sources (Boston.com, Bleacher Nation, Yahoo Finance headline)\n- [HIGH] Major league Rule 5 Draft phase postponed (minor league phase likely proceeds) — 2021 precedent from Baseball America\n- [MEDIUM] No scheduled date for new talks at time of lockout — search result inference\n- [HIGH] Core dispute: MLB seeks salary cap ($258M) + floor ($180M); MLBPA calls cap \"a non-starter\" — CBS Sports\n- [HIGH] 2021-22 precedent: Lockout lasted 99 days, ended March 10, 2022, full season preserved — Wikipedia\n**Sources:**\n- https://www.mlb.com/news/mlb-lockout-begins-december-2-2026 (MLB.com Dec 2 2026)\n- https://sports.yahoo.com/mlb/article/mlb-lockout-with-baseball-officially-shut-down-heres-what-fans-need-to-know-045930863.html (Yahoo Sports)\n- https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/ (CBS Sports)\n- https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html (CNBC Dec 2 2026)\n- https://www.mlbtraderumors.com/2026/12/major-league-baseball-to-implement-lockout-when-cba-expires.html (MLBTR)\n- https://news.yahoo.com/mlb-lockout-cancels-winter-meetings-161324611.html (Yahoo Finance / Winter Meetings)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/mlb/article/mlb-lockout-with-baseball-officially-shut-down-heres-what-fans-need-to-know-045930863.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlbtraderumors.com",
+          "url": "https://www.mlbtraderumors.com/2026/12/major-league-baseball-to-implement-lockout-when-cba-expires.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "news.yahoo.com",
+          "url": "https://news.yahoo.com/mlb-lockout-cancels-winter-meetings-161324611.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Cubs Pre-Lockout Offseason Final Report Card",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "6:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Before the lockout, the Cubs stacked THREE new starters in four weeks.\n\nSato (6yr/$120M). Rogers (5yr/$120M). Itoh (1yr/$8M, SAWAMURA winner). Yarbrough + McDermott for depth.\n\nThat's $240M+ committed. Holes remain — but Hoyer did his work before the FREEZE.\n\n#Cubs",
+          "posting_time": "6:30 PM CT",
+          "tweet_type": "NEW SYNTHESIS (lockout now makes this the final pre-freeze summary)",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 265
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Cubs Pre-Lockout Offseason Final Report Card\n**Status:** NEW SYNTHESIS (all moves now finalized — lockout makes this definitive)\n**Key Facts (confidence-tagged):**\n- [HIGH] Sato: 6yr/$120M, NPB Triple Crown winner (.306/.383/.609, 39 HR, 106 RBI for Hanshin 2026), officially announced Nov 27\n- [HIGH] Rogers: 5yr/$120M, 2.90 ERA over final 20 starts (121 IP, 119 K in 2026), officially announced Nov 27-28\n- [HIGH] Itoh: 1yr/$8M guarantee ($7M + $11M option), 3.18 ERA/172.2 IP/159 K, Sawamura Award, officially Dec 1\n- [HIGH] Yarbrough: 1yr/$2.5M, 3.69 ERA, 38 appearances (2 starts) with Yankees 2026, signed late Nov\n- [HIGH] McDermott: Claimed off waivers from Mets — 28-year-old RHP (Yardbarker/Heavy.com confirmed)\n- [HIGH] Joey Bart: Claimed off waivers from White Sox — C, backup to Amaya (story history Nov 20)\n- [HIGH] Losses: Michael King (Padres 4yr/$108M), David Robertson Holmes (Dodgers 2yr/$34M)\n- [HIGH] Horton (TJ Apr 2026) + Brown (cervical spine surgery Nov 9) both out until mid-2027\n- [HIGH] Steele (TJ) also out until mid-2027\n- [MEDIUM] LF/RF depth unresolved — Happ/Suzuki status post-lockout TBD (not confirmed from Dec 2 search)\n- [HIGH] Total committed (Rogers + Sato + Itoh + Yarbrough): $242.5M+ (using $120M + $120M + $8M guarantee + $2.5M)\n- [MEDIUM] \"Opening Day rotation\": Rogers, Itoh, Assad as only healthy starters at start of 2027\n**Sources:**\n- https://mlbtraderumors.com/2026/12/cubs-to-sign-hiromi-itoh.html\n- https://www.yardbarker.com/mlb/articles/cubs_claim_chayce_mcdermott/s1_13237_44588304\n- Story history (confirmed facts from Dec 1, Nov 30, Nov 28 entries)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "mlbtraderumors.com",
+          "url": "https://mlbtraderumors.com/2026/12/cubs-to-sign-hiromi-itoh.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "yardbarker.com",
+          "url": "https://www.yardbarker.com/mlb/articles/cubs_claim_chayce_mcdermott/s1_13237_44588304",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "NL Central Balance of Power — The Lockout Hits the Pause Button",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "8:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The Brewers won the 2026 World Series — and walked into a lockout just like everyone else.\n\nBOTH clubs frozen equally. No new moves, no counterpunches. The lockout is the great equalizer.\n\nWhen it ends, it's a two-team NL Central. Cubs bet $240M they come out on top.\n\n#Cubs",
+          "posting_time": "8:00 PM CT",
+          "tweet_type": "FOLLOW UP — NEW ANGLE (lockout freezes the two-team NL Central race)",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 274
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "NL Central Balance of Power — The Lockout Pauses Everything\n**Status:** FOLLOW UP — NEW ANGLE (lockout context changes the division outlook)\n**Key Facts (confidence-tagged):**\n- [HIGH] Brewers won 2026 World Series — franchise first (confirmed story history)\n- [HIGH] Brewers lost NLCS MVP Jake Bauers to Boston Red Sox (4yr/$58M) — story history Nov 25\n- [HIGH] Cardinals in full rebuild; Nolan Gorman non-tendered — story history\n- [HIGH] Cubs committed $240M+ to close the gap — multiple confirmed sources\n- [HIGH] All clubs in MLB lockout equally — no one can improve their roster until deal reached\n- [MEDIUM] ESPN's Jesse Rogers (Nov 30): \"Chicago hasn't closed the gap\" — confirmed from Dec 1 pipeline\n- [HIGH] No new free agent moves possible from either Brewers or Cubs during lockout\n**Sources:**\n- Story history (Nov 25, Dec 1 entries)\n- https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Nightly Recap Longform — Lockout Day 1 and What It Means for Chicago",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "9:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Day 1 of the lockout. Here's where the Cubs stand.\n\nItoh OFFICIAL (1yr/$8M, Sawamura winner, 3.18 ERA). Rogers ($120M). Sato ($120M). THREE new starters before the freeze. Winter Meetings canceled.\n\nCubs bet $240M on unseating the Brewers. That race is on pause.\n\n#Cubs",
+          "posting_time": "9:30 PM CT",
+          "tweet_type": "RECAP LONGFORM — Day 1 nightly digest",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 269
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Nightly Recap Longform — Lockout Day 1\n**Status:** RECAP LONGFORM — All-day synthesis\n**Key Facts:** Synthesis of Stories 1-4 above. No new independent facts required.\n**Content type:** recap_longform (WINNER per significant_findings delta=0.81, large)",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

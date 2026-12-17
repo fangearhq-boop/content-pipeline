@@ -1,0 +1,268 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-08",
+  "compiled_at": "2026-12-08T10:30:50.210747+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Baker and Bochy Elected to Hall of Fame",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Dusty Baker and Bruce Bochy are going to Cooperstown.\n\nBoth elected unanimously (16-of-16 votes) by the Contemporary Era Committee on Sunday.\n\nBaker: first Black manager in the Hall.\nBochy: 3 rings with SF. Baker: 1 with Houston.\n\nInduction: July 25, 2027. ⚾\n#MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 263
+        },
+        {
+          "label": "Post 1-2",
+          "text": "History made.\n\nDusty Baker becomes the first Black manager elected to the Baseball Hall of Fame. All 16 voters said yes.\n\nBruce Bochy joins him — unanimous too.\n\nThe ceremony is July 25, 2027. BBWAA votes land January 19. ⚾\n#MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 228
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-baker-bochy-elected-hall-of-fame-unanimous-vote.html",
+        "headline": "Baker and Bochy Elected to Hall of Fame With Unanimous Vote",
+        "word_count": 625
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Baker and Bochy Elected to Hall of Fame\n\n#### Image Concept 1 — Social (1080x1350)\n- **Source:** imagn\n- **Search term:** Dusty Baker manager\n- **Text overlay:** HALL OF FAME | Baker & Bochy | Unanimously Elected\n- **Purpose:** Social share for HOF announcement\n\n#### Image Concept 2 — Article Hero (1200x630)\n- **Source:** imagn\n- **Search term:** Bruce Bochy San Francisco Giants\n- **Text overlay:** None (article hero)\n- **Purpose:** Featured image for article\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Baker and Bochy Elected to Hall of Fame\n**Sources:**\n- baseballhall.org: \"A perfect pair: Baker, Bochy react to Hall of Fame election\" — official HOF site confirming election\n- mlbtraderumors.com: \"Dusty Baker, Bruce Bochy Elected To Baseball Hall Of Fame\" — independent confirmation\n- sfgate.com: \"SF Giants legends Bruce Bochy, Dusty Baker elected to Baseball Hall of Fame\" — third independent source\n- tldrdailynews.com: \"Bochy, Baker Unanimously Elected to Baseball Hall of Fame\" — unanimous (16-of-16 votes) confirmed\n- wisevoter.com: \"Bochy and Baker Elected to Baseball Hall of Fame\" — ceremony July 25, 2027\n**Confidence tags:**\n- Baker and Bochy both elected: **HIGH** (3+ independent sources including official HOF site)\n- Unanimous 16-of-16 votes: **HIGH** (multiple sources)\n- Election date December 6, 2026: **HIGH** (consistent across sources; one says Dec 7, majority says Dec 6)\n- Baker = first Black manager in HOF: **HIGH** (multiple sources confirm)\n- Bochy: 3 WS titles (2010, 2012, 2014): **HIGH** (well-documented historical record)\n- Baker: 1 WS title (2022 Houston): **HIGH** (prior coverage)\n- Lou Piniella: 7 votes: **MEDIUM** (one source, archyde.com)\n- Induction July 25, 2027: **HIGH** (baseballhall.org)\n- BBWAA results January 19, 2027: **HIGH** (prior coverage)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Lockout Day 7 — One Week, Zero Progress",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "One week into the MLB lockout and nothing has moved.\n\nNo talks. No meetings. No plans to meet.\n\nMLB wants a salary cap. The union says no.\nWinter Meetings: canceled.\nRule 5 Draft: postponed.\n\nNext significant deadline: Pitchers & Catchers, Feb. 13. ⚾\n#MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 255
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Quick lockout math:\n\nDay 7 today.\nP&C is Feb. 13 → 67 days away.\nOpening Day is March 24 → 106 days.\n2021 lockout: 99 days.\n\nIf this one runs the same, games get missed.\nNo talks planned until 2027. ⚾\n#MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 205
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-lockout-day-7-one-week-zero-progress.html",
+        "headline": "Lockout Day 7: One Week In, Zero Progress Toward a New CBA",
+        "word_count": 613
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Lockout Day 7\n\n#### Image Concept 3 — Social (1080x1350)\n- **Source:** gemini\n- **Prompt:** Dark empty baseball stadium at night, locked gate with heavy chain in foreground, dramatic lighting. Text overlay area at bottom. Mode: base_only.\n- **Text overlay:** LOCKOUT DAY 7 | No Talks. No Timeline. | MLB Work Stoppage\n- **Purpose:** Lockout visual\n\n#### Image Concept 4 — Article Hero (1200x630)\n- **Source:** gemini\n- **Prompt:** MLB logo style graphic, calendar showing December 2026, red X marks on dates. Clean, news-graphic style. Mode: complete.\n- **Text overlay:** None (article hero)\n- **Purpose:** Featured image for lockout article\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Lockout Day 7 — One Week, Zero Progress\n**Sources:**\n- mlb.com: \"Without agreement on new CBA, MLB commences lockout\" — official start date Dec 2\n- yahoo.com: \"No additional CBA progress one week into MLB lockout\" — zero progress confirmed\n- cbssports.com: \"MLB CBA negotiations timeline: League locks out players\" — comprehensive timeline\n- deadline.com: \"MLB Lockout: Collective Bargaining Agreement Expires Amid Salary Cap Dispute\"\n- tldrdailynews.com: \"Baker, Bochy Elected to Hall of Fame; Winter Meetings Canceled by Lockout\"\n- thedailyscout.com: \"MLB lockout cancels Winter Meetings, Rule 5\"\n**Confidence tags:**\n- Lockout in effect Dec 2, 2026 (Day 7 on Dec 8): **HIGH** (official MLB.com)\n- Core dispute: cap vs. no cap: **HIGH** (3+ sources)\n- Cap proposal: $258.2M ceiling, $180.2M floor: **HIGH** (prior pipeline research; confirmed multiple sources)\n- No talks scheduled until new year: **HIGH** (yahoo.com, Dec 5 coverage)\n- Winter Meetings canceled (first since 1994): **HIGH** (multiple sources, prior coverage)\n- Rule 5 major-league phase postponed: **HIGH** (thedailyscout.com)\n- P&C February 13: **HIGH** (prior pipeline research)\n- Opening Day March 24: **HIGH** (prior pipeline research)\n- 2021 lockout lasted 99 days: **HIGH** (prior coverage, well-documented historical record)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Frozen FA Class — Arozarena and Lowe Waiting Out the Lockout",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Two of the best free agents in baseball are sitting on their hands.\n\nRandy Arozarena: 6 straight 20-20 seasons. 5.7 WAR in 2026. Can't sign anywhere.\nBrandon Lowe: 35 HR, 4.9 WAR for Pittsburgh. Can't sign anywhere.\n\nThe lockout froze everything. ⚾\n#MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 253
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-frozen-free-agents-arozarena-lowe-lockout-limbo.html",
+        "headline": "Frozen Free Agents: Arozarena, Lowe, and the Class That Can't Sign",
+        "word_count": 554
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Frozen FA Class\n\n#### Image Concept 5 — Social (1080x1350)\n- **Source:** imagn\n- **Search term:** Randy Arozarena Seattle Mariners\n- **Text overlay:** STILL WAITING | Arozarena & Lowe | Lockout Freezes Free Agency\n- **Purpose:** Frozen FA class visual\n\n#### Image Concept 6 — Article Hero (1200x630)\n- **Source:** imagn\n- **Search term:** Brandon Lowe Pittsburgh Pirates\n- **Text overlay:** None (article hero)\n- **Purpose:** Featured image for FA article\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Frozen FA Class — Arozarena and Lowe\n**Sources:**\n- sportsnewsreport.com: \"Randy Arozarena and Brandon Lowe among top free agents unsigned before lockout\"\n- yahoo.com: \"Top Free Agents Who Remain Unsigned With MLB Lockout Officially Underway\"\n- sportsnaut.com: \"Randy Arozarena and Brandon Lowe Highlight MLB Free Agents Waiting Out the Lockout\"\n- sureno.ai: \"Strengths, Flaws and Fits: Remaining MLB Free Agents\" (Dec 7, 2026)\n**Confidence tags:**\n- Arozarena stats (26 HR, 79 RBI, 113 runs, 5.7 WAR): **HIGH** (multiple sources; 5.7 WAR from sportsnaut.com)\n- Arozarena declined $15.65M QO: **HIGH** (prior pipeline research)\n- 6 consecutive 20-20 seasons: **HIGH** (multiple sources)\n- Arozarena team fits (Blue Jays, Cubs, Yankees): **MEDIUM** (single source, sureno.ai)\n- Brandon Lowe stats (35 HR, 96 RBI, 4.9 fWAR, Pittsburgh): **HIGH** (multiple sources from prior pipeline)\n- Also frozen: Happ, Springer, Flaherty, Mize, Ray, Suarez: **HIGH** (yahoo.com list)\n- Only minor-league deals allowed under lockout: **HIGH** (prior pipeline research)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Skubal's $450M Deal — What the Record Contract Means for the Market",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Before the lockout hit, Tarik Skubal agreed to 9 years, $450 million with the Mets.\n\n$50M a year. The richest deal ever given to a pitcher.\nPrevious record: Yamamoto, $325M.\n\nThe Hot Stove is frozen now — but Skubal's deal already set the floor. ⚾\n#Mets #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Mets",
+            "#MLB"
+          ],
+          "char_count": 258
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-skubal-450-million-mets-richest-pitcher-contract.html",
+        "headline": "Skubal's $450 Million Mets Deal: The Last Great Move Before the Freeze",
+        "word_count": 535
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Skubal $450M\n\n#### Image Concept 7 — Social (1080x1350)\n- **Source:** imagn\n- **Search term:** Tarik Skubal New York Mets\n- **Text overlay:** $450 MILLION | Richest Pitcher Deal Ever | Skubal & The Mets\n- **Purpose:** Contract announcement visual\n\n#### Image Concept 8 — Article Hero (1200x630)\n- **Source:** imagn\n- **Search term:** Tarik Skubal Detroit Tigers\n- **Text overlay:** None (article hero)\n- **Purpose:** Featured image for Skubal article\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Skubal $450M Deal\n**Sources:**\n- abcnews.com: \"Tarik Skubal and New York Mets finalize $450 million, 9-year contract, record for a pitcher\"\n- mlb.com: \"Tarik Skubal Mets contract: 9 years, $450 million\" — official\n- sportico.com: \"Tarik Skubal's Mets Contract: Details of Record $450 Million Deal\"\n- espn.com: \"Mets owners 'thrilled' to add 'impressive' Tarik Skubal to rotation\"\n**Confidence tags:**\n- Skubal: 9 years, $450 million: **HIGH** (multiple sources including mlb.com official)\n- $50M AAV, record for pitcher: **HIGH** (sportico.com, confirmed multiple)\n- Previous record: Yamamoto $325M/12yr with Dodgers: **HIGH** (prior knowledge, consistent with sources)\n- $40M signing bonus: **HIGH** (sportico.com, AP-cited in multiple)\n- $30M deferred money: **HIGH** (AP/sportico.com)\n- No opt-outs, no-trade clause: **HIGH** (multiple sources)\n- Mets + Carson Benge 8yr/$130M: **MEDIUM** (single source from first search result summary)\n- Mason Miller 6yr/$83M Oakland: **MEDIUM** (single source from first search result summary)\n- Pre-lockout spending $3 billion+: **HIGH** (tldrdailynews.com headline; Boston Globe)\n- 71 free agents signed before lockout: **HIGH** (Boston Globe)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "MLBPA Stipend — Players Bracing for a Long Fight",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The MLBPA approved a $225K stipend for every 40-man roster player.\n\n$15K/month Jan–Mar.\n$30K/month Apr–Sep.\n\nThe union has $415M in cash reserves. The owners have $2.25B+.\nBoth sides are dug in. No talks until 2027. ⚾\n#MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 222
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-mlbpa-stipend-players-bracing-for-long-lockout.html",
+        "headline": "MLBPA Activates $225K Stipend as Players Prepare for a Long Lockout",
+        "word_count": 573
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "MLBPA Stipend\n\n#### Image Concept 9 — Social (1080x1350)\n- **Source:** gemini\n- **Prompt:** Split graphic: MLB team jersey on left, MLBPA logo/union symbol on right, dollar signs between them. Clean, editorial graphic style. Mode: base_only.\n- **Text overlay:** $225K STIPEND | Players Ready for Long Fight | MLBPA Lockout Fund\n- **Purpose:** Union/labor dispute visual"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "MLBPA Stipend\n**Sources:**\n- tldrdailynews.com: \"MLBPA Approves $225K Stipend for Players Amid Ongoing Lockout\"\n- tldrdailynews.com: \"MLBPA Prepares for Two-Year Lockout with $225K Stipends Amid Salary Cap Dispute\"\n- forbes.com: \"Major League Baseball Player's Association Begins $225,000 Stipends\"\n- espn.com: \"MLBPA says it won't be bullied into salary cap amid lockout\"\n- wikipedia.org: \"2026 Major League Baseball lockout\" — comprehensive overview\n**Confidence tags:**\n- Stipend $225K per year: **HIGH** (multiple sources)\n- Payment structure ($15K/month Jan-Mar, $30K/month Apr-Sep): **HIGH** (forbes.com, multiple)\n- MLBPA assets $519M total ($415M cash/investments): **MEDIUM** (wikipedia; single-source for precise figure)\n- Owners reserves $2.25-2.5B: **LOW-MEDIUM** (tldrdailynews.com aggregator; sources differ on precise amount — use as \"reported\")\n- Median MLB salary ~$1.65M: **HIGH** (prior pipeline research)\n- MLB minimum $780K → $1M offer: **HIGH** (wikipedia, multiple sources)\n- Quote \"won't be bullied\": **HIGH** (ESPN, Bruce Meyer MLBPA)\n- No talks until 2027: **HIGH** (yahoo.com, confirmed multiple)",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

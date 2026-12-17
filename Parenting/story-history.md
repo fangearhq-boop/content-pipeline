@@ -2,6 +2,496 @@
 
 ---
 
+## December 16, 2026
+
+| 2026-12-16 | Colorado UPK 2027-28 Enrollment Open — general enrollment opened Dec 8; 4-year-olds by Oct 1, 2027 qualify; apply at UPK.Colorado.Gov; first-round matches Feb 2027; second-round March 2027; 2,000+ statewide providers; COS families heavy users; sources koaa.com, kiowacountypress.net, cdec.colorado.gov official, upk.colorado.gov official | T2 | X×2, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-16 | AAP New Guidance on Children Through Divorce/Separation — updated clinical report Dec 2026 Pediatrics; high parental conflict strongest predictor of poor child outcomes; comprehensive parenting plan covering emotional/physical/academic/cultural/spiritual needs; pediatricians to raise during well-child visits; sources aap.org official, healthychildren.org official | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-16 | Colorado Nutcracker — Monument Dad Dances with Three Daughters at Pikes Peak Center — Dec 22–23 at Pikes Peak Center for the Performing Arts; multi-generational family cast; sources Yahoo News Dec 16 2026 feature | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-16 | Children's Pajama Recalls for Fire Hazard — Qpancy recalled Nov 19 and Fashion Brand QZH.DUAO recalled Oct 29 for violating federal sleepwear flammability standards; holiday gift safety check; sources cpsc.gov official (both recalls), recallbench.com Dec 14 | T1 | X×2, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-16 | COS Final Holiday Week Events — 5 events still running before winter break Dec 21: Christkindlmarket (free, through Dec. 23 noon–8 PM); Electric Safari at CMZoo (through Jan. 1, 5–7:30 PM, closed Dec. 24); Flying W Christmas Jubilee (through Dec. 23); CS Philharmonic (Dec. 19–20); White Christmas at FAC (through Dec. 27); sources visitcos.com, Axios COS Nov 29 2026, gazette.com | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
+---
+
+## December 15, 2026
+
+| 2026-12-15 | AAP Updates MMR Guidance for Domestic Travel — Dec 9 update; infants 6–11 months can get "Dose 0" MMR before domestic travel (not just international); holiday travel hook; Dose 0 doesn't replace 2-dose series; CDC guidance still narrower; discuss with pediatrician; sources aap.org official, healthychildren.org official | T1 | X×2, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-15 | COS Area High School Launches Space Force JROTC — one of 12 nationwide; D11 Superintendent Gaal quoted; leadership + aerospace career pathways; Peterson/Schriever Space Force Bases + Space Command connection; MEDIUM confidence on specific school — verify at d11.org; sources Yahoo News/Gazette Dec 14 | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-15 | Forest Bend Farm Holiday Nights Dec 19–21 — Black Forest; timed entry advance reservations required; approx 3:30–7 PM; approx $22/person; verify at forestbendfarm.com; sources visitcos.com, Gazette holiday roundup | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-15 | CPSC Holiday Toy Safety Checklist — Dec 3 "Wrap Up the Holidays with Safety" advisory; coin/button batteries, small parts under-3, magnets; this week's recalls: StreamerBrightz (Dec 14) + LED toys (Dec 13); cpsc.gov/Recalls roundup; Christmas one week away; sources cpsc.gov official | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-15 | PPLD Holiday Hours and Last Storytimes Before Break — Paws to Read (Sand Creek, Cheyenne Mtn, Old Colorado City), toddler time, Baby Time at Library 21c; closes Dec 24–25; modified hours during winter break Dec 21–Jan 5; sources ppld.org | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+
+---
+
+## December 14, 2026
+
+| 2026-12-14 | StreamerBrightz Lighted Tassels Recalled Over Coin Battery Hazard — CPSC Recall #27-135; BRIGHTZ LLC; ~83,615 units; models I2731 and I2731-AM; bike/scooter handlebar tassels; coin batteries easily accessible; violates Reese's Law; sold Target/Dick's/Academy March 2024–Oct 2026 ~$15; remedy: stop use, call 877-373-9156 or recall@brightz.com for full refund; no injuries reported; sources cpsc.gov official | T1 | X×2, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-14 | Teen Energy Drink Daily Use Up 65% — Journal of Adolescent Health study: 10th-grader daily use 13.2% (2021) → 21.8% (2026); 65% relative jump; 1 in 8 teens daily; AAP: under-18 avoid entirely, 100 mg/day max; preliminary AHA-linked study links energy drinks to cardiac arrest in young people; winter break hook; sources medicalxpress.com, parriva.com, elestoque.org | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-14 | COS Winter Break Starts Dec. 21 — D11 confirmed Dec. 21 – Jan. 5, 2027; D20/D49 unconfirmed (verify at d20.org / d49.org); one week away; COS activities: Sertich Ice Arena, CMZoo Electric Safari through Jan 1, PPLD storytimes, North Pole/Santa's Workshop through Dec 24, YMCA camps; sources i25brief.com, D11 official calendar PDF | T2 | X×2, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-14 | Free Bob Telmosse Foundation Christmas Giveaway Dec. 19 — annual free holiday giveaway; every child gets book, stuffed animal, toy + chance to win bike; food bags for families; Dec 19 9 AM–3 PM; children must attend in person; free; exact address unconfirmed (MEDIUM confidence — verify at bobtelmossefoundation.org); sources gazette.com, visitcos.com | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-14 | Colorado Springs Philharmonic Christmas Symphony Dec. 19–20 — Pikes Peak Center for the Performing Arts; Friday Dec 19 and Saturday Dec 20, 2026; family-friendly; ticket prices and times unconfirmed (MEDIUM confidence — verify at coloradospringsphilharmonic.org); sources gazette.com, axios.com | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
+---
+
+## December 13, 2026
+
+| 2026-12-13 | Multiple LED Finger Light Toy Brands Recalled Over Battery Ingestion Hazard — CPSC recall; button-cell battery ingestion hazard; nearly 180,000 units; brands: Oitnlaughter, POPOOO, Bamamon, California Cade Electronic; sold on Amazon; remedy: stop use, return for refund via Amazon; sources cpsc.gov official | T1 | X×2, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-13 | Cheyenne Mountain Zoo Electric Safari 2026 — 35th season; Dec 4–23 & Dec 25–Jan 1 2027; closed Dec 24; 5–8:30 PM nightly; Centennial Drone Show 7:30 PM; advance tickets required, no walk-ups; $19.75–$24.75; sources cmzoo.org official | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-13 | Old Colorado City Christkindlmarket Dec 16–23 with Free Shuttle — Bancroft Park, 2408 W Colorado Ave; noon–8 PM daily; free admission; doubled in size this year; free shuttle from C.A.B. Garage 130 S Nevada Ave on Dec 19 & 20; sources fox21news.com, springsmag.com, shopoldcoloradocity.com | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-13 | D49 Opens Two New Preschool Classrooms at Student Success Center — former Falcon Elementary now Student Success Center; two new ECE classrooms opened; also hub for specialized learning and Base49; D49 now largest district in El Paso County; Education Benefits for Families applications open at d49.org; sources d49.org official | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-13 | Flu Vaccine Cuts Kids' Death Risk by 80%, Major Study Finds — Pediatrics study doi 10.1542/peds.2026-076453; analyzed 1,086 pediatric flu deaths over 9 seasons; 82% unvaccinated; vaccine effectiveness 80% overall (77% high-risk, 87% healthy kids); flu season active December 2026; sources publications.aap.org, cdc.gov, chestphysician.org, medscape.com | T1 | X×2, FB, Article | Jamie Rivera; NEW STORY |
+
+---
+
+## December 12, 2026
+
+| 2026-12-12 | SHEIN Magnetic Sensory Fidget Ball Recall — CPSC recall for magnetic fidget ball sets; magnet ingestion hazard (can attract through intestinal walls, fatal risk); 8 silicone purple balls, black zippered case; sold on SHEIN.com; remedy: stop use, contact SHEIN for refund, confirm disposal; CPSC hotline 1-800-638-2772; distinct from Pishuw DreamCradle. Sources: cpsc.gov recall and warning URLs | T1 | X×2, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-12 | T-Shirt Guys water bead squishy toy recall — water beads absorb liquid and expand inside the body; serious swallowing hazard for young children; flagged by KATU ahead of holiday season. Sources: katu.com | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-12 | D20 school start times postponed — proposed ~40-min shift driven by bus routing; parent petition launched; district postponed change after community feedback; town halls to be held before any change; Board President Amy Shandy resigned, Susan Payne assumed presidency. Sources: koaa.com (2 articles) | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-12 | Winter break events guide — COS families winter break Dec 21-Jan 2; Flying W Ranch Cowboy Christmas Jubilee (through Dec 23); A Colorado Nutcracker at Pikes Peak Center (Dec 22-23); USAFA Family Movie Series (Dec 15, 21, 22 @6pm/10am); Kids Holiday Baking Camp Dec 30 ages 7-14; Garden of the Gods (free year-round); Mueller State Park snowshoeing; CityRock indoor climbing. Sources: gazette.com, visitcos.com | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-12 | Winter outdoor safety guide — COS 6,035 ft altitude; altitude increases UV, cold effect; children lose heat faster; three-layer system (moisture-wicking base + insulating middle + wind shell); frostbite signs; altitude acclimatization note for Pikes Peak; evergreen safety guide. Sources: uchealth.org, springsmag.com, NWS Pueblo | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
+---
+
+## December 11, 2026
+
+### Story 1: Things to Do with Kids in Colorado Springs This Weekend (December 12–14)
+- **Date:** 2026-12-11
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Thursday mandatory Weekend Roundup; Dec 12–14 2026; 5 picks — YMCA Jingle Jog Dec 12 Ketring Park 8am free ages all; Second Saturday Science Dec 13 Western Museum 10am–4pm $7–10 ages 5+; Skate in the Park Dec 13 Colorado Springs Skate Park free ages all; Christmas Joy! First United Methodist Dec 13 7:30pm free family concert; PPLD Holiday Storytimes Library 21c / Old Colorado City / Fountain / Monument branches various times free
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (Thursday required piece)
+
+### Story 2: D11 May Close 11 Schools — What Colorado Springs Families Need to Know
+- **Date:** 2026-12-11
+- **Tier:** T2
+- **Pillar:** Local News
+- **Key Facts:** D11 Superintendent Gaal identified 11 underused schools; criteria: enrollment <40% building capacity; closures possible 2027–28; names not officially released Dec 11; community input meetings planned; enrollment shifted from closures toward charter schools and D20/D49; Gaal faced independent investigation; CSEA demanded public release
+- **Byline:** Sarah Morales
+- **Status:** FOLLOW-UP (D11 Gaal investigation covered Dec 10; underused school closures is new distinct angle)
+
+### Story 3: 1 in 4 Kids Lives with Parental Substance Use Disorder, AAP Report Finds
+- **Date:** 2026-12-11
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** AAP Clinical Report "Caring for Children in Families Affected by Substance Use Disorders" Dec 2026; 1 in 4 children (18.5M) lives with adult with SUD; 1 in 8 (8.7M) lives with adult with alcohol use disorder; children with SUD parent 4–7× more likely to develop SUD; ACE-based recommendations; SAMHSA National Helpline 1-800-662-4357; healthychildren.org resources
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 4: Puffy Coats and Car Seats — A Colorado Winter Safety Guide
+- **Date:** 2026-12-11
+- **Tier:** T2
+- **Pillar:** Evergreen
+- **Key Facts:** Puffy/bulky coats create gap between harness and child body; crash force compresses coat, child slides through harness; correct test: coat on → buckle + pinch chest clip → remove coat → buckle again; harness should not loosen; fleece/thin layers OK; NHTSA.gov/TheRightSeat; American Academy of Pediatrics and AAA both recommend; Car Seat Lady resources
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 5: Free PPLD Holiday Storytimes for Colorado Springs Families
+- **Date:** 2026-12-11
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Dec 12 Sensory Storytime 10:30am Library 21c (sensory-friendly); Dec 12 Toddler Time 10:30am Old Colorado City Library ages 0–12; Dec 14 Storytime 9:30am Library 21c ages 0–5; Dec 22 Storytimes Fountain Library + Monument Library 10:30am ages 0–12; all free, no registration; ppld.org for details
+- **Byline:** Jamie Rivera
+- **Status:** FOLLOW-UP (Dec 10 also covered PPLD storytimes; this is a distinct article focusing on the holiday/winter break schedule)
+
+---
+
+## December 10, 2026
+
+### Story 1: AAP Expands Early MMR Guidance to Domestic U.S. Travel
+- **Date:** 2026-12-10
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** AAP Red Book Online Emerging Issue Brief Dec 9, 2026; early MMR for infants 6–11 months now recommended for domestic U.S. travel (not just international); early dose does not count toward routine 2-dose schedule; ~7,000 U.S. measles cases, 17 deaths (9 children); U.S. lost measles elimination status Nov 2026; El Paso County cases confirmed in 2026
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 2: CPSC Warns Families to Stop Using Pishuw DreamCradle Infant Cushions
+- **Date:** 2026-12-10
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC Warning #27-114; U-shaped infant support cushion in light/dark gray with Velcro straps; $76–$117 on Pishuw.com; Pishuw Noxcho Ltd. (Hong Kong) did not respond to CPSC; hazard: strangulation and suffocation; violates mandatory standard; no recall/no refund; action: stop use, remove inserts, cut in half, dispose; report at SaferProducts.gov
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 3: Bob Telmosse Foundation Christmas Giveaway — December 19
+- **Date:** 2026-12-10
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Annual COS tradition since 1983; ~44th annual in 2026; Dec 19, 9 a.m.–3 p.m.; Colorado Springs Event Center (Norris-Penrose area); each child receives book, stuffed animal, age-appropriate toy, bike raffle chance; kids must be present; serves COS families experiencing financial hardship
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 4: Free PPLD Holiday Storytimes — December 2026
+- **Date:** 2026-12-10
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Dec 12 Sensory Storytime 10:30 a.m. Library 21c; Dec 12 Toddler Time 10:30 a.m. Old Colorado City Library (ages 0–12); Dec 14 Storytime 9:30 a.m. Library 21c (ages 0–5); Dec 22 Storytimes at Fountain Library and Monument Library 10:30 a.m. (ages 0–12); all free; verify at ppld.org
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 5: D11 Superintendent Investigation — What Parents Need to Know
+- **Date:** 2026-12-10
+- **Tier:** T2
+- **Pillar:** Local News
+- **Key Facts:** Independent third-party investigation involving Superintendent Michael Gaal and Deputy Superintendent Brandan Comfort; allegations not publicly specified; CSEA demanded public release of results; Nov 2026 "Message Mile" march on Uintah Street; 11 D11 schools meet state underused criteria but enrollment has increased; D11 pursuing co-location, not closures; 3 new board members seated after Nov 2025 election; investigation results expected Dec/Jan board meetings
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+---
+
+## December 9, 2026
+
+### Story 1: New Federal Car Seat Safety Standard FMVSS 213a Takes Effect
+- **Date:** 2026-12-09
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** FMVSS 213a effective Dec 5, 2026; side-impact testing required for new seats; covers seats rated to 40 lbs / 43.3 in; booster seats not covered; existing seats remain legal; no need to replace current seats; manufacturers must comply on all new production
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 2: D11's $775 Million Bond Passed — Now What?
+- **Date:** 2026-12-09
+- **Tier:** T2
+- **Pillar:** Local News
+- **Key Facts:** $775M bond approved Nov 2026 with 51.68% yes; first D11 bond in ~20 years; $800M in deferred maintenance; $49.8M/year cap on annual tax increase; citizens' oversight committee to be formed; projects to include school repairs, safety upgrades, technology
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 3: Holiday Events for COS Families: December 10–15
+- **Date:** 2026-12-09
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Flying W Ranch Christmas through Dec 23; Great Wolf Lodge Snowland; Dec 12 free community festival; USAFA holiday concert Dec 15; multiple free and low-cost options across COS
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 4: Colorado's Flu Season Is Running Early — First Child Death Confirmed
+- **Date:** 2026-12-09
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** Colorado confirmed first pediatric flu death of 2026-27 season (Oct 2026); early and active season; 2025-26 was record season; CDPHE ~600 free vaccine locations; Medicaid/CHP+ covers flu shots at no cost; CDPHE urges vaccination for all ages 6 months+
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 5: PIRG's 2026 Trouble in Toyland — AI Toys Raise New Safety Concerns
+- **Date:** 2026-12-09
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** PIRG annual Trouble in Toyland report 2026; AI-powered toys flagged (sexual content, Alilo Smart AI Bunny); squishies, water beads, magnets, button batteries flagged; eBay/Amazon response noted; checklist: choking hazards, magnets, button batteries, sharp edges, loud noise
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+---
+
+## December 8, 2026
+
+### Story 1: Qpancy Children's Pajamas Recalled — Burn Hazard (CPSC #27-094)
+- **Date:** 2026-12-08
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC recall #27-094; ~1,309 units; sold Amazon March–August 2026; ~$20; multicolored cat, pink bow, pink-and-white striped bow; sizes 4-5T through 10-11Y; fail federal flammability standards; burn hazard; no injuries; stop use, cut in half, email photo to qpancyrecall@outlook.com for full refund; CPSC hotline 800-638-2772
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 2: COS Family Events Dec 8–14
+- **Date:** 2026-12-08
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** COS Conservatory Holiday Extravaganza Thu Dec 11 7pm 420 N. Nevada Ave. $20; Skate in the Park Acacia Park through Jan 31 (downtowncs.com/skate); CMZoo Electric Safari through Jan 1 closed Dec 24; North Pole west of COS through Dec 24; Santa Express Train Cripple Creek select dates through Dec 27 $0–30; Christkindlmarket Bancroft Park through Dec 13 noon–8pm free
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 3: AAP Report — 1 in 4 Kids Live With a Parent With a Substance Use Disorder
+- **Date:** 2026-12-08
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** December 2026 Pediatrics; lead author Davida Schiff; ~1 in 4 U.S. children live with an adult who has a substance use disorder; nonjudgmental family-centered approach; positive drug test alone doesn't prove inability to parent; naloxone training for caregivers urged; equity lens — families of color disproportionately affected; updates 2016 guidance
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 4: PPLD December Programs for Young Kids
+- **Date:** 2026-12-08
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Sensory Storytime Sat Dec 12 10:30–11am Library 21c ages 0–5 (Sensory Accommodations Kit); Toddler Time Sat Dec 12 10:30–11:30am OCC ages 0–5; Movie Matinee Mon Dec 14 9:30–10:15am Library 21c ages 0–5; all free; full schedule ppld.org/events
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 5: Before You Buy — 5 Toy Safety Checks for Holiday Shoppers
+- **Date:** 2026-12-08
+- **Tier:** T2
+- **Pillar:** Evergreen
+- **Key Facts:** Check cpsc.gov/recalls; verify age labels (ASTM F963); check flammability label on sleepwear; no high-powered magnets under 14; look for ASTM F963 toy safety certification; CPSC hotline 800-638-2772; timely given multiple Dec 2026 Amazon children's product recalls
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (timely evergreen — Dec 2026 Amazon recall wave context)
+
+---
+
+## December 7, 2026
+
+### Story 1: Colorado UPK Registration 2027-28 Opens Dec 8
+- **Date:** 2026-12-07
+- **Tier:** T1
+- **Pillar:** Local News
+- **Key Facts:** General registration opens Dec 8, 2026 at UPK.Colorado.gov; 15 free hrs/week for 4-year-olds in year before kindergarten; pre-registration for returning families opened Dec 1; apply early — popular COS providers fill fast
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 2: LeMieux Junior Vector Balance Stirrups Recall CPSC #27-115
+- **Date:** 2026-12-07
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC recall #27-115, Dec 3, 2026; 752 units; sold Feb 2025–Nov 2026; ~$240; stirrups fail to release foot during fall even after release arm opens; 13 reports; no serious injuries confirmed; stop use, register at lemieux.com for full refund or gift voucher; deadline Nov 10, 2027; contact productrecall@lemieux.com
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 3: COS Family Events Dec 11–13
+- **Date:** 2026-12-07
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** USAFA Movie Night Nat'l Lampoon's Fri Dec 11 6pm; PPLD Storytime Library 21c Fri Dec 11 10:30am; PPLD Sensory Storytime Library 21c Sat Dec 12 10:30am; PPLD Toddler Time OCC Sat Dec 12 10:30am; LEGO Build Ute Pass Fri Dec 11 3:30pm; Winter Wonderland Deerfield Hills Sat Dec 12 11am; Flying W Ranch through Dec 23; Christkindlmarket through Dec 13
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 4: AAP Medical Neglect Clinical Report Dec 2026
+- **Date:** 2026-12-07
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** "Recognizing and Responding to Medical Neglect" in Dec 2026 Pediatrics (online Nov 16); first AAP guidance on this topic in several years; medical neglect = willful failure with knowledge and means; medical nonadherence = barriers/misunderstanding/different values; distinction matters for how pediatricians document and respond
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 5: 5 Free Holiday Traditions for COS Families
+- **Date:** 2026-12-07
+- **Tier:** T2
+- **Pillar:** Evergreen
+- **Key Facts:** Christkindlmarket Bancroft Park free admission Dec 9–13; PPLD holiday storytimes free all December; Acacia Park skating $15 w/ rentals ages 4 and under free; Pikes Peak drive; baking night at home
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY (evergreen holiday traditions piece)
+
+---
+
+## December 6, 2026
+
+### Story 1: Harppa High Chair Recall Expansion
+- **Date:** 2026-12-06
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** Harppa Model BHC001 4-in-1 Convertible High Chair; 13,299 units; sold Amazon Nov 2023–Mar 2025; $67–$110; missing restraint system + head entrapment gap between seat/tray; CPSC Dec 3 recall; no injuries; remedy: stop use, call (844) 796-8168 for free replacement
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 2: Christkindlmarket Dec 9–13 at Bancroft Park
+- **Date:** 2026-12-06
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Bancroft Park, 2408 W. Colorado Ave, Old Colorado City; Dec 9–13, noon–8pm; free admission; expanded 2026 edition; bratwurst/currywurst/goulash; final weekend Dec 16–23
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (2026 season, second weekend preview)
+
+### Story 3: AAP Guidance — Children and Divorce
+- **Date:** 2026-12-06
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** December 2026 Pediatrics; 75% of children NOT at long-term elevated risk after divorce; parental conflict is strongest predictor, not divorce itself; >20% of children will experience divorce before age 9; keep routines, keep kids out of adult disputes
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 4: CPSC Warnings — Three Infant Support Cushions
+- **Date:** 2026-12-06
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC Dec 3, 2026; Pishuw DreamCradle (27-114, $76–$117, pishuw.com); Baby Bliss Nest (27-118, $70–$116, baabybliss.com); The Original RestNest by Keesley (27-119, $70–$140, keesley.com, 10-degree incline, 1 incident no injury); all: suffocation hazard; stop use, cut up, dispose
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 5: Christmas at Flying W Ranch
+- **Date:** 2026-12-06
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** 3330 Chuckwagon Road, Colorado Springs; Dec 3–23, 2026; shows at 3:00, 6:00, 6:30, 7:00 PM; western-themed holiday dinner show; COS tradition
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (2026 season)
+
+---
+
+## December 5, 2026
+
+### Story 1: CHE-US Magnetic Robot Toys Recall
+- **Date:** 2026-12-05
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CHE-US brand; ~8,200 units; stick-figure magnetic robot toys; sold online Jan 2024–Oct 2026; $18–$45; small magnets detach, ingestion hazard; CPSC recall #27-089; remedy: stop use, return for refund
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 2: COS Schools Winter Break Dates 2026-27
+- **Date:** 2026-12-05
+- **Tier:** T2
+- **Pillar:** Local News
+- **Key Facts:** D11: Dec 21–31, students return Jan 6; D49: Dec 21–31, students return Jan 2; D20: estimated Dec 22–Jan 2, unconfirmed — verify at d20.org; 16 days off; childcare planning guidance; COS Rec + PPLD programs
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY (annual, 2026-27 dates)
+
+### Story 3: Electric Safari at CMZoo December 2026
+- **Date:** 2026-12-05
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Dec 2–Jan 1 (closed Dec 24); 25+ nights of lights; Sky Ride operates; nightly Santa at Safari Lodge; non-refundable all-weather tickets; free for CMZoo members; cmzoo.org for tickets
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY (annual event, 2026-27 season)
+
+### Story 4: Festival of Lights Family Fun Day at Pioneers Museum TODAY
+- **Date:** 2026-12-05
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** TODAY Dec 5, 10 AM–2 PM; 215 S. Tejon St; free, no tickets; crafts, face painting, live music; museum admission always free; cspm.org
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (annual day event)
+
+### Story 5: Winter Respiratory Virus Season — Flu, RSV, COVID Vaccines for Kids
+- **Date:** 2026-12-05
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** 2026-27 flu vaccine updated for H3N2 K subclade; 190+ pediatric flu deaths last season; under-9 first-timers need 2 doses 4 weeks apart; AAP Nov RSV guidance: nirsevimab + palivizumab options; COVID vaccine for 6-23 months; conflicting CDC/AAP guidance note; elpasocountyhealth.org, comaskvax.com, healthychildren.org
+- **Byline:** Sarah Morales
+- **Status:** NEW ANGLE (Dec 4 covered screen time; this covers vaccine/virus season)
+
+---
+
+## December 4, 2026
+
+### Story 1: Arlopu Slide Playset Recall (CPSC #27-066)
+- **Date:** 2026-12-04
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC #27-066; ~10,318 units; models KT-CS17 and LY-31; Amazon + Walmart Apr 2023–Aug 2026; $90–$130; head/neck entrapment hazard (both models); KT-CS17 basketball net also strangulation risk; 1 injury (neck abrasions); free repair kit remedy; arlopu_support@163.com; 800-657-9218
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 2: Skate in the Park Returns to Acacia Park
+- **Date:** 2026-12-04
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Acacia Park (115 E. Platte Ave), downtown COS; 2026-27 season opened November 2026; $15 includes skates; military/first responders discounted; young kids free with paying adult; on-site tickets only; season ~through Jan 31; check DowntownCS.com/Skate or 719-385-6521
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (annual event, 2026-27 season)
+
+### Story 3: What the AAP's 2026 Screen Time Update Means for Winter Break
+- **Date:** 2026-12-04
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** AAP updated digital media guidelines Feb 2026; dropped 2-hour daily limit; new focus on quality, context, conversations; Family Media Plan tool at healthychildren.org; under 18 months avoid screens except video chat; winter break framing; practical tips for school breaks
+- **Byline:** Jamie Rivera
+- **Status:** NEW ANGLE (Dec 3 covered toy physical safety; this covers digital/screen guidance)
+
+### Story 4: Kidsview Infant Bouncer Recall
+- **Date:** 2026-12-04
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC recall Nov 19, 2026; ~412 Kidsview infant bouncers; collapse while in use — impact injury risk to infants; remedy: full refund; cpsc.gov/Recalls/2027/Kidsview-Recalls-Infant-Bouncers-Due-to-Risk-of-Collapse-and-Impact-Injury-to-Infants
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 5: Holiday Giving with Kids in Colorado Springs
+- **Date:** 2026-12-04
+- **Tier:** T2
+- **Pillar:** Evergreen
+- **Key Facts:** Care and Share Food Bank (careandshare.org); Christmas Unlimited (COS-based holiday gifts/food boxes); Toys for Tots / CSPD partnership; Feed Colorado (Volunteers of America, 25th year, statewide 2026, feedcolorado.org); age-appropriate family participation guidance
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (seasonal evergreen, 2026 edition)
+
+---
+
+## December 3, 2026
+
+### Story 1: Weekend Family Roundup — Things to Do with Kids This Weekend (December 4–6)
+- **Date:** 2026-12-03
+- **Tier:** T1
+- **Pillar:** Local Events
+- **Key Facts:** Electric Safari opens Fri Dec 4 (through Jan 1, closed Dec 24, cmzoo.org tickets only ~$80+); Christkindlmarket Bancroft Park Dec 4–6 FREE noon–8pm; Festival of Lights Family Fun Day Pioneers Museum Dec 5 10am–2pm FREE; Festival of Lights Parade Dec 5 5:50pm Tejon Street FREE; Santa at Citadel Mall Sat Dec 5; Youth Symphony Holiday Pops Pikes Peak Center Sat 7:30pm; Children's Chorale 'Tis the Season Sun Dec 6 3pm $26; Sensory-Friendly Hour Citadel Sun 9:30–10:30am; Manitou Christmas Parade Sun Dec 6 6pm FREE
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY (recurring weekly roundup)
+
+### Story 2: Qpancy Children's Pajama Sets Recall (CPSC #27-094)
+- **Date:** 2026-12-03
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC #27-094, announced Nov 19, 2026; Qpancy; ~1,309 units; Amazon Mar–Aug 2026; ~$20; sizes 4-5T, 6-7Y, 8-9Y, 10-11Y; cat/pink bow/pink-and-white striped bow designs; matching doll pajamas also recalled; fails federal flammability standard — burn hazard; no injuries; stop use, cut in half, email photo for full refund
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 3: COS Winter Break 2026-27: What Families Need to Know
+- **Date:** 2026-12-03
+- **Tier:** T2
+- **Pillar:** Local News
+- **Key Facts:** D11 winter break Dec 21–31, return ~Jan 5–6; D20 starts Dec 21, return unclear (d20.org); D49 Dec 21–31, return Jan 5 (confirmed d49.org); approximately 16–17 days off for most families; break period crosses Christmas and New Year's through early January
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 4: Holiday Toy Safety Guide 2026 (AAP)
+- **Date:** 2026-12-03
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** AAP/CPSC guidance: button batteries (CR2032) cause burns in 2h if swallowed; high-powered magnets not for under 14; age labels are safety-based; small parts threshold 1.75in diameter; 100dB+ toys damage hearing; flammability standard (Qpancy recall current example)
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (annual evergreen, 2026 edition)
+
+### Story 5: Pikes Peak Library District December Events
+- **Date:** 2026-12-03
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** PPLD branches hosting free holiday story times, craft workshops, Maker space sessions through December; East Branch, Briargate, Penrose (Carnegie) most active; most programs drop-in free; check ppld.org/events; reduced hours possible Dec 24–31
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+---
+
+## December 2, 2026
+
+### Story 1: CHE-US Magnetic Stick Figure Toy Recall (CPSC #27-096)
+- **Date:** 2026-12-02
+- **Tier:** T1
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC #27-096, announced Nov 19, 2026; Guangzhou Shian Trading Co. (CHE-US/CHESLICR); ~101,282 units; Amazon Apr 2025–Aug 2026; $9–$18; arms/legs release high-powered magnets when pulled apart — intestinal perforation risk; no injuries; stop use, photo + email firm for full refund
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+### Story 2: D11 Bond 4A Passes — First in 20 Years
+- **Date:** 2026-12-02
+- **Tier:** T1
+- **Pillar:** Local News
+- **Key Facts:** Ballot Issue 4A, $775 million; November 2026 election; ~51% yes (Gazette: 51.31%, KKTV: 51.7%); first D11 bond to pass since 2004 (~20 years); funds school construction and renovation; total repayment ~$1.48 billion over 25-30 years
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY
+
+### Story 3: Cheyenne Mountain Zoo Electric Safari (Dec 4–Jan 1)
+- **Date:** 2026-12-02
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Dec 4, 2026–Jan 1, 2027; closed Dec 24; evening event; tickets online only at cmzoo.org; no walk-ups; starts ~$80/person; peak dates sell out; evening start ~5:30 PM
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY (annual event, 2026 edition)
+
+### Story 4: Old Colorado City Christkindlmarket
+- **Date:** 2026-12-02
+- **Tier:** T2
+- **Pillar:** Local Events
+- **Key Facts:** Bancroft Park, 2408 W. Colorado Ave, Old Colorado City; Dec 4–6, 9–13, 16–23; noon–8pm; FREE entry; free shuttle Dec 6, 12, 13, 19, 20 from downtown COS
+- **Byline:** Jamie Rivera
+- **Status:** NEW STORY (annual event, 2026 edition)
+
+### Story 5: SHEIN Baby Rattle & Teether Recall (CPSC #27-083)
+- **Date:** 2026-12-02
+- **Tier:** T2
+- **Pillar:** National Parenting
+- **Key Facts:** CPSC #27-083, announced Nov 12, 2026; SHEIN Distribution Corporation; ~2,657 units; US.Shein.com Nov 2025–Jul 2026; ~$10; SKU sk25070936134444119; purple and orange knobs detach — choking hazard for children under 3; no injuries; contact SHEIN for full refund
+- **Byline:** Sarah Morales
+- **Status:** NEW STORY
+
+---
+
 ## December 1, 2026
 
 ### Story 1: COS Festival of Lights — Family Fun Day and Parade This Saturday

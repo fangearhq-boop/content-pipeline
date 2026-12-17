@@ -1,0 +1,273 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-11",
+  "compiled_at": "2026-12-11T11:21:31.701321+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "McLaren Files Right of Review — Norris Penalty That Cost $10M and Third Place",
+      "tier": 1,
+      "status": "",
+      "angle": "Stakes, process, and what a successful appeal would mean for McLaren",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "McLaren has filed a right of review over Lando Norris's Abu Dhabi penalty.\n\nRed Bull leads the constructors by 1 point. $10M on the line.\n\nHearing expected today or tomorrow. #F1 #McLaren #LandoNorris",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#McLaren",
+            "#LandoNorris"
+          ],
+          "char_count": 200
+        },
+        {
+          "label": "Post 1-2",
+          "text": "One point. One penalty. $10 million.\n\nMcLaren lost 3rd in the constructors to Red Bull by a single point after a 5-second Norris penalty in Abu Dhabi.\n\nRight of review: 360° camera footage cited. #F1 #McLaren",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#McLaren"
+          ],
+          "char_count": 208
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-mclaren-right-of-review-norris-penalty.html",
+        "headline": "McLaren Files Right of Review: One Point, $10 Million, and a 360-Degree Camera",
+        "word_count": 644
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "McLaren Right of Review\n\n**Image Concept 1-1** | Social (1080x1350) | Mode: base_only\n- **Photo source:** imagn\n- **Search terms:** \"Lando Norris McLaren\"\n- **Canva overlay:** \"MCLAREN FILES APPEAL / NORRIS PENALTY CHALLENGED / 1 POINT. $10M. ON THE LINE.\"\n- **Mood:** Urgent/Legal Drama\n\n**Image Concept 1-2** | Article Hero (1200x630) | Mode: base_only\n- **Photo source:** imagn\n- **Search terms:** \"McLaren Formula 1 pit lane\"\n- **Canva overlay:** Appeal announcement graphic\n- **Mood:** High Stakes/F1 Drama\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Kimi Antonelli — 2026 World Champion in Review",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Historic achievement, season highlights, what the championship means for Mercedes' dynasty",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Kimi Antonelli: 2026 F1 World Champion.\n\n442 points. First Italian champion since 1953. Second F1 season.\n\nHistory made. #F1 #Antonelli #Mercedes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#Antonelli",
+            "#Mercedes"
+          ],
+          "char_count": 145
+        },
+        {
+          "label": "Post 2-2",
+          "text": "How dominant was Kimi Antonelli in 2026?\n\nHe finished 101 points clear of Max Verstappen.\n\nThe youngest F1 world champion in history. #F1 #Antonelli",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#Antonelli"
+          ],
+          "char_count": 148
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-antonelli-2026-world-champion-review.html",
+        "headline": "Kimi Antonelli's 2026 Season in Review: History Made, Dynasty Begun",
+        "word_count": 596
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Kimi Antonelli World Champion\n\n**Image Concept 2-1** | Social (1080x1350) | Mode: base_only\n- **Photo source:** imagn\n- **Search terms:** \"Kimi Antonelli Mercedes\"\n- **Canva overlay:** \"2026 WORLD CHAMPION / KIMI ANTONELLI / 442 POINTS · FIRST ITALIAN SINCE 1953\"\n- **Mood:** Celebration/Gold\n\n**Image Concept 2-2** | Social (1080x1350) | Mode: base_only\n- **Photo source:** imagn\n- **Search terms:** \"Kimi Antonelli podium celebration\"\n- **Canva overlay:** Championship confirmation graphic\n- **Mood:** Historic/Triumphant\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "F1 2030 V8 Engine — World Motor Sport Council Expected to Ratify Framework",
+      "tier": 1,
+      "status": "",
+      "angle": "Historic engine return, technical details, what it means for F1's identity",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "F1 is bringing back the V8.\n\n2.1L turbocharged V8 from 2030. Unanimous agreement. WMSC ratification expected this month.\n\nThe sound is coming back. 🔊 #F1 #V8 #Formula1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#V8",
+            "#Formula1"
+          ],
+          "char_count": 167
+        },
+        {
+          "label": "Post 3-2",
+          "text": "F1's 2030 engine: 2.1L turbo V8 + sustainable fuel + overtake mode.\n\nLess electric. More noise. Everyone agreed.\n\nThe sport reconnects with its DNA. #F1 #Formula1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#Formula1"
+          ],
+          "char_count": 162
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-f1-2030-v8-engine-framework.html",
+        "headline": "The V8 Is Coming Back to F1: 2030 Engine Framework Nears Final Approval",
+        "word_count": 619
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2030 V8 Engine\n\n**Image Concept 3-1** | Social (1080x1350) | Mode: complete\n- **Photo source:** gemini\n- **Prompt:** \"Formula 1 racing car cockpit with glowing V8 engine schematic overlay, dramatic studio lighting, blue and silver color palette, modern technical illustration style\"\n- **Canva overlay:** \"F1's V8 IS BACK / 2030: 2.1L TURBO V8 APPROVED\"\n- **Mood:** Technical/Exciting\n\n**Image Concept 3-2** | Social (1080x1350) | Mode: base_only\n- **Photo source:** imagn\n- **Search terms:** \"Formula 1 car engine exhaust\"\n- **Canva overlay:** V8 announcement graphic\n- **Mood:** Nostalgic/Future\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Aston Martin Names Wheatley as Team Principal — Krack Out",
+      "tier": 2,
+      "status": "",
+      "angle": "Leadership change, Wheatley's Red Bull credentials, what it means for 2027",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Jonathan Wheatley is now Aston Martin's Team Principal.\n\nMike Krack is out after three seasons.\n\nWheatley spent 20 years as Red Bull's sporting director. Big hire. #F1 #AstonMartin",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AstonMartin"
+          ],
+          "char_count": 180
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-aston-martin-wheatley-team-principal.html",
+        "headline": "Aston Martin Names Wheatley as Team Principal in Major Leadership Reset",
+        "word_count": 567
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Aston Martin Leadership Change\n\n**Image Concept 4-1** | Social (1080x1350) | Mode: base_only\n- **Photo source:** imagn\n- **Search terms:** \"Aston Martin F1 car\"\n- **Canva overlay:** \"WHEATLEY IN AS ASTON MARTIN TP / NEW ERA BEGINS\"\n- **Mood:** Corporate/Leadership\n\n**Image Concept 4-2** | Social (1080x1350) | Mode: base_only\n- **Photo source:** imagn\n- **Search terms:** \"Jonathan Wheatley Red Bull\"\n- **Canva overlay:** Leadership transition graphic\n- **Mood:** New Chapter\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Verstappen on Antonelli: \"Hasn't Faced a Real Title Fight\"",
+      "tier": 2,
+      "status": "",
+      "angle": "Verstappen's perspective, defending Antonelli's legacy, Russell reaction",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Max Verstappen on Kimi Antonelli's title:\n\n\"He hasn't faced a real title fight.\"\n\nVerstappen also called Russell \"not much of a competitor.\"\n\nSpicy post-season takes. 🌶️ #F1 #Verstappen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#Verstappen"
+          ],
+          "char_count": 185
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-verstappen-antonelli-championship-comments.html",
+        "headline": "Verstappen Says Antonelli \"Hasn't Faced a Real Title Fight\" — He Might Have a Point",
+        "word_count": 601
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Verstappen on Antonelli\n\n**Image Concept 5-1** | Social (1080x1350) | Mode: base_only\n- **Photo source:** imagn\n- **Search terms:** \"Max Verstappen Red Bull Racing\"\n- **Canva overlay:** Pull quote graphic: \"HASN'T FACED A REAL TITLE FIGHT\"\n- **Mood:** Provocative/Analysis\n\n**Image Concept 5-2** | Social (1080x1350) | Mode: base_only\n- **Photo source:** imagn\n- **Search terms:** \"Max Verstappen Kimi Antonelli\"\n- **Canva overlay:** Championship comparison graphic\n- **Mood:** Rivalry/Analysis"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

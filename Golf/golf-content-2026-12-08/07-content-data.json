@@ -1,0 +1,427 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-08",
+  "compiled_at": "2026-12-08T11:31:25.077701+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "8:00 AM",
+      "description": "Story 1 — Scheffler wins HWC",
+      "type": "X + FB"
+    },
+    {
+      "time": "10:30 AM",
+      "description": "Story 2 — Tiger finishes last",
+      "type": "X + FB"
+    },
+    {
+      "time": "1:00 PM",
+      "description": "Story 3 — Young No. 3 in world",
+      "type": "X + FB"
+    },
+    {
+      "time": "3:30 PM",
+      "description": "Story 4 — LIV Golf future",
+      "type": "X + FB"
+    },
+    {
+      "time": "6:00 PM",
+      "description": "Story 5 — Grant Thornton preview",
+      "type": "X + FB"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Scheffler Wins Hero World Challenge — Third Title at Albany",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Scottie Scheffler is the best player in the world.\n\nThird Hero World Challenge title. Closed with a 64 to win at 22-under. Two shots clear of Cameron Young.\n\nNo. 1 in the world. No. 1 on the leaderboard. Every. Single. Time.\n\n#PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour"
+          ],
+          "char_count": 234
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Scheffler wins the Hero World Challenge again.\n\n$1 million payday. 33 world ranking points. And one more trophy to end the year.\n\nWho stops him in 2027? 🏆\n\n#PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour"
+          ],
+          "char_count": 164
+        }
+      ],
+      "facebook": null,
+      "article": {
+        "filename": "article-01-scheffler-wins-hero-world-challenge-third-title.html",
+        "headline": "Scheffler Wins Hero World Challenge for Third Time, Closes 2026 at No. 1",
+        "word_count": 526
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Hero World Challenge — Scheffler Wins\n**Sources:**\n- https://tsn.ca/golf/article/scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last/\n- https://www.golfchannel.com/pga-tour/news/scottie-scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last\n- https://thegolfnewsnet.com/golfnewsnetteam/2026/12/06/2026-hero-world-challenge-final-results-prize-money-payout-pga-tour-leaderboard-and-how-much-each-golfer-won-145842/\n- https://www.pgatour.com/tournaments/2026/hero-world-challenge/R2026478/leaderboard\n- https://www.cbssports.com/golf/leaderboard/\n**Verified facts:**\n- Scheffler won the 2026 Hero World Challenge — HIGH (confirmed multiple sources including Golf Channel, TSN, PGA Tour leaderboard)\n- Final score: 22-under par (266 total) — HIGH (confirmed multiple sources)\n- Scheffler closed with 8-under 64 in final round — HIGH (AJC/TSN 2026 report)\n- Won by two strokes over Cameron Young — HIGH (confirmed multiple sources)\n- Young finished at 20-under (268) — HIGH (PGA Tour leaderboard, CBS Sports)\n- Scheffler-Sam Burns shared lead entering final round — HIGH (AJC/TSN report)\n- Winner's share: $1,000,000 from $5,000,000 purse — HIGH (thegolfnewsnet.com)\n- Event held at Albany Golf Club, Nassau, Bahamas — HIGH (all sources)\n- Scheffler won his third Hero World Challenge title — HIGH (TSN, Golf Channel)\n- He earned 33 Official World Golf Ranking points — HIGH (thegolfnewsnet.com)\n- Scheffler remains No. 1 in Official World Golf Rankings (Week 49: 652.36 pts) — HIGH (golftoday.co.uk OWGR Week 49 2026)\n- Ti for 3rd: Xander Schauffele, Si Woo Kim, Sam Burns at -14 — HIGH (PGA Tour leaderboard, CBS Sports)\n**Unknown/unverified:**\n- Scheffler's round-by-round scoring beyond final round — MEDIUM",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "tsn.ca",
+          "url": "https://tsn.ca/golf/article/scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "golfchannel.com",
+          "url": "https://www.golfchannel.com/pga-tour/news/scottie-scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "thegolfnewsnet.com",
+          "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/12/06/2026-hero-world-challenge-final-results-prize-money-payout-pga-tour-leaderboard-and-how-much-each-golfer-won-145842/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "pgatour.com",
+          "url": "https://www.pgatour.com/tournaments/2026/hero-world-challenge/R2026478/leaderboard",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/golf/leaderboard/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Tiger Woods Finishes 72 Holes for First Time Since 2024 Masters",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Tiger Woods completed all 72 holes at the Hero World Challenge.\n\nIt's the first time he's finished a 72-hole event since the 2024 Masters.\n\nHe finished last. He never broke par.\n\nBut he played all four rounds. And that matters.\n\n#TigerWoods",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TigerWoods"
+          ],
+          "char_count": 240
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Tiger on finishing last at the Hero: \"Patience will be key.\"\n\n72 holes. First full tournament in over two years.\n\nThat's not failure. That's a foundation.\n\n#TigerWoods",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TigerWoods"
+          ],
+          "char_count": 167
+        }
+      ],
+      "facebook": null,
+      "article": {
+        "filename": "article-02-tiger-woods-72-holes-hero-world-challenge.html",
+        "headline": "Tiger Woods Completes 72 Holes at Hero World Challenge, First Since 2024 Masters",
+        "word_count": 593
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Tiger Woods at Hero World Challenge\n**Sources:**\n- https://tsn.ca/golf/article/scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last/\n- https://www.ajc.com/news/2026/12/tiger-woods-finishes-72-holes-for-the-first-time-since-the-2024-masters-he-never-broke-par/\n- https://www.yourvalley.net/stories/tiger-woods-finishes-72-holes-for-the-first-time-since-the-2024-masters-he-never-broke-par,747245/\n- https://www.irishnews.com/sport/golf/tiger-woods-knows-patience-will-be-key-after-coming-last-at-hero-world-challenge-S5OVKWAQPVPSLDJVH5I27SDZDU/\n**Verified facts:**\n- Tiger Woods finished last in the 20-man Hero World Challenge field — HIGH (confirmed multiple sources including TSN, AJC, YourValley)\n- He finished the tournament at even par for 72 holes — HIGH (Sky Sports per earlier search, AJC confirms \"never broke par\")\n- First time completing a 72-hole event since the 2024 Masters — HIGH (AJC headline confirms directly)\n- He had five birdies in his final round but also double bogey and three more bogeys — HIGH (AJC/earlier search)\n- Woods is the host/founder of the Hero World Challenge — HIGH (golfmagic.com confirms \"Tiger Woods event\")\n- This was part of his ongoing return from physical setbacks — HIGH (IrishNews: \"patience will be key\")\n**Note on conflicting data:** One source (thescore.com) listed a different Tiger score at this event, but AJC and Sky Sports are consistent on \"never broke par\" / \"even par\" — using the AJC/mainstream AP-style reporting as authoritative.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "tsn.ca",
+          "url": "https://tsn.ca/golf/article/scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ajc.com",
+          "url": "https://www.ajc.com/news/2026/12/tiger-woods-finishes-72-holes-for-the-first-time-since-the-2024-masters-he-never-broke-par/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "yourvalley.net",
+          "url": "https://www.yourvalley.net/stories/tiger-woods-finishes-72-holes-for-the-first-time-since-the-2024-masters-he-never-broke-par,747245/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "irishnews.com",
+          "url": "https://www.irishnews.com/sport/golf/tiger-woods-knows-patience-will-be-key-after-coming-last-at-hero-world-challenge-S5OVKWAQPVPSLDJVH5I27SDZDU/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Cameron Young Finishes Runner-Up, Rises to World No. 3",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Cameron Young shot 64-65 on the weekend, finished 2nd at the Hero World Challenge.\n\nHe's now No. 3 in the Official World Golf Ranking.\n\nThe kid can play.\n\n#PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour"
+          ],
+          "char_count": 163
+        },
+        {
+          "label": "Post 3-2",
+          "text": "World Golf Rankings — Week 49:\n\nNo. 1: Scottie Scheffler\nNo. 2: Rory McIlroy\nNo. 3: Cameron Young ⬆️\n\nYoung just put himself in some elite company.\n\n#PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour"
+          ],
+          "char_count": 157
+        }
+      ],
+      "facebook": null,
+      "article": {
+        "filename": "article-03-cameron-young-world-no3-hero-world-challenge.html",
+        "headline": "Cameron Young Rises to World No. 3 After Runner-Up at Hero World Challenge",
+        "word_count": 481
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Cameron Young Rises to World No. 3\n**Sources:**\n- https://thegolfnewsnet.com/golfnewsnetteam/2026/12/06/2026-hero-world-challenge-final-results-prize-money-payout-pga-tour-leaderboard-and-how-much-each-golfer-won-145842/\n- https://golftoday.co.uk/official-world-golf-ranking-49-2026/\n- https://sports.yahoo.com/golf/articles/2026-hero-world-challenge-final-130140879.html\n**Verified facts:**\n- Cameron Young finished 2nd at Hero World Challenge, 20-under — HIGH (multiple sources)\n- He shot 64-65 on the weekend — HIGH (AJC/TSN report)\n- Young's result pushed him to No. 3 in OWGR — HIGH (golftoday.co.uk Week 49, confirmed: Young No. 3)\n- OWGR top 10 Week 49: Scheffler No. 1, McIlroy No. 2, Young No. 3 — HIGH (golftoday.co.uk)\n**Unknown/unverified:**\n- Young's specific ranking points total — MEDIUM",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "thegolfnewsnet.com",
+          "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/12/06/2026-hero-world-challenge-final-results-prize-money-payout-pga-tour-leaderboard-and-how-much-each-golfer-won-145842/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "golftoday.co.uk",
+          "url": "https://golftoday.co.uk/official-world-golf-ranking-49-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/golf/articles/2026-hero-world-challenge-final-130140879.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "LIV Golf's Future in Jeopardy After BC Partners Exit",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "LIV Golf filed for bankruptcy in September.\n\nBC Partners pledged $300M for a 2027 relaunch.\n\nThen BC Partners walked away.\n\nThe future of LIV Golf is now deeply uncertain. Players are looking at DP World Tour options.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 217
+        },
+        {
+          "label": "Post 4-2",
+          "text": "LIV Golf may not survive into 2027.\n\nWhat it did do: forced the PGA Tour to change. Changed the money. Changed the conversation.\n\nWhatever happens next, professional golf is different because of it.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 198
+        }
+      ],
+      "facebook": null,
+      "article": {
+        "filename": "article-04-liv-golf-uncertain-future-bc-partners-exit.html",
+        "headline": "LIV Golf's Future in Jeopardy After BC Partners Withdraws $300M Backing",
+        "word_count": 581
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "LIV Golf's Uncertain Future\n**Sources:**\n- https://frontofficesports.com/article/liv-golf-enters-limbo-as-2026-season-concludes-with-future-unclear/\n- https://www.golfdigest.com/story/bc-partners-dropping-bid-to-launch-liv-2-report\n- https://awfulannouncing.com/golf/liv-officially-dead-pe-firm-drops-investment.html\n- https://www.sportcal.com/news/liv-golf-enters-bankruptcy-to-emerge-in-2027-with-bc-partners-investment/\n- https://news.bloombergtax.com/bankruptcy-law/bc-partners-abandons-rescue-plan-for-liv-golf-ft\n**Verified facts:**\n- LIV Golf filed for Chapter 11 bankruptcy in September 2026 — HIGH (multiple sources)\n- Saudi Arabia's PIF pulled funding, triggering bankruptcy — HIGH (confirmed multiple sources)\n- BC Partners committed up to $300M for a \"LIV 2.0\" relaunch — HIGH (Sports Illustrated, Sportcal)\n- BC Partners later withdrew their bid (November 4, per Financial Times) — HIGH (Bloomberg Tax, Golf Digest confirm FT report)\n- Reason for withdrawal: not enough star power among players committed — HIGH (NBC Sports Bay Area)\n- LIV had 30+ players committed for 2027 but lacked marquee names — HIGH (NBC Sports Bay Area)\n- LIV canceled its New Orleans and Michigan events during 2026 season — HIGH (SI.com confirms)\n- Jon Rahm and Sergio Garcia had court-approved separations from LIV — HIGH (from earlier search)\n- Bryson DeChambeau's contract ended after final event — HIGH (from earlier search)\n- Players may head to DP World Tour for 2027 — HIGH (confirmed reporting)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "frontofficesports.com",
+          "url": "https://frontofficesports.com/article/liv-golf-enters-limbo-as-2026-season-concludes-with-future-unclear/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "golfdigest.com",
+          "url": "https://www.golfdigest.com/story/bc-partners-dropping-bid-to-launch-liv-2-report",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "awfulannouncing.com",
+          "url": "https://awfulannouncing.com/golf/liv-officially-dead-pe-firm-drops-investment.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sportcal.com",
+          "url": "https://www.sportcal.com/news/liv-golf-enters-bankruptcy-to-emerge-in-2027-with-bc-partners-investment/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "news.bloombergtax.com",
+          "url": "https://news.bloombergtax.com/bankruptcy-law/bc-partners-abandons-rescue-plan-for-liv-golf-ft",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Grant Thornton Invitational Preview — LPGA/PGA Event Dec. 11-13",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The Grant Thornton Invitational tees off Thursday.\n\n📍 Tiburón Golf Club, Naples, Florida\n🏆 $2.05 million purse\n📅 December 11-13\n\nMixed LPGA/PGA Tour teams. Defending champs: Lauren Coughlin and Andrew Novak at -28.\n\n#LPGA #PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#LPGA",
+            "#PGATour"
+          ],
+          "char_count": 230
+        }
+      ],
+      "facebook": null,
+      "article": {
+        "filename": "article-05-grant-thornton-invitational-preview-dec-11-13.html",
+        "headline": "Grant Thornton Invitational Preview: LPGA and PGA Tour Stars Tee It Up Dec. 11 in Naples",
+        "word_count": 482
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Grant Thornton Invitational Preview\n**Sources:**\n- https://www.skysports.com/golf/news/13472836/lpga-tour-2026-schedule-tournaments-dates-venues-womens-golf-majors-solheim-cup-and-more\n- https://www.lpga.com/tournaments\n**Verified facts:**\n- Grant Thornton Invitational: December 11-13, 2026 — HIGH (LPGA official schedule)\n- Venue: Tiburón Golf Club, Naples, Florida — HIGH (LPGA/Sky Sports)\n- Purse: $2.05 million — HIGH (confirmed from LPGA source)\n- Format: Mixed team (LPGA + PGA Tour stars) — HIGH (LPGA source)\n- 2025 winners: Lauren Coughlin and Andrew Novak at -28 — HIGH (LPGA.com results)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "skysports.com",
+          "url": "https://www.skysports.com/golf/news/13472836/lpga-tour-2026-schedule-tournaments-dates-venues-womens-golf-majors-solheim-cup-and-more",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "lpga.com",
+          "url": "https://www.lpga.com/tournaments",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 9,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No Facebook posts found",
+      "Story 1: No posting window specified",
+      "Story 2: No Facebook posts found",
+      "Story 2: No posting window specified",
+      "Story 3: No Facebook posts found",
+      "Story 3: No posting window specified",
+      "Story 4: No Facebook posts found",
+      "Story 4: No posting window specified",
+      "Story 5: No Facebook posts found",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

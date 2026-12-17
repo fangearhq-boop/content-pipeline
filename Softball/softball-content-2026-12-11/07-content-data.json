@@ -1,0 +1,250 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-11",
+  "compiled_at": "2026-12-11T10:16:30.456526+00:00",
+  "niche": {
+    "brand_name": "I Love Softball",
+    "brand_short": "ILS",
+    "content_prefix": "softball-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Dead Period Day 4 — Tomorrow the Sprint Begins",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "The NCAA dead period is in its fourth and final full day. Tomorrow — December 12 — in-person contact and campus visits resume, opening the most important 72-hour window of the offseason. Programs still chasing portal targets have been fighting blind all week: phone calls, texts, DMs, and nothing else. Tomorrow that changes. The portal closes December 15, so coaches who haven't closed their targets have exactly 72 hours of fully live recruiting left. Everything that happens between now and Saturday night decides who wins and loses the December window.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "NCAA softball dead period: Day 4 of 5.\n\nTonight at midnight it ends.\n\nFor the next 72 hours — until Dec 15 — coaches can visit recruits, fly in players, and close in person.\n\nThe phone-only era is almost over.\n\nSprint starts tomorrow. #CollegeSoftball",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#CollegeSoftball"
+          ],
+          "char_count": 251
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The dead period changed nothing about who's winning.\n\nIt just made the winning harder to do.\n\nTomorrow: in-person recruiting is back. Campus visits. Face-to-face closes.\n\n4 days until the portal closes. Last 72 hours of the offseason.\n\n#CollegeSoftball #SoftballPortal",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#CollegeSoftball",
+            "#SoftballPortal"
+          ],
+          "char_count": 268
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-dead-period-day-4-sprint-starts-tomorrow.html",
+        "headline": "Dead Period Day 4 — Tonight It Ends, Tomorrow the Sprint Begins",
+        "word_count": 675
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Dead Period Day 4\n\n#### Image Concept 1 — S1-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** gemini\n- **Mode:** base_only (clean background for Canva text overlay)\n- **Prompt:** A softball coach standing outside a stadium at night, looking at their phone, expression of anticipation. Stadium lights glow in background, cool night air feel. No text in image. Mood: waiting, the calm before action.\n- **Canva text overlay:** \"DAY 4 / DEAD PERIOD / SPRINT STARTS TOMORROW\"\n- **Status:** not_started\n\n#### Image Concept 2 — S1-Article Hero\n- **Type:** Article hero (1200x630, landscape)\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Clean editorial graphic: a large clock showing midnight, with a softball field visible through a window in the background. Dark navy tones, white clock face, gold hands pointing at 12:00. Text baked in: \"DEAD PERIOD ENDS TONIGHT\" in bold white, \"72-Hour Sprint Begins\" subtitle below in gold. Modern sports editorial style.\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Saylor Davis — Day 11, Tomorrow Everything Changes",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Saylor Davis has been in the portal for 11 days without a commitment. The Oklahoma State left-hander — three years of eligibility remaining, the most coveted arm in the December window — has spent the entire dead period fielding calls by phone. Tomorrow, the dead period lifts, and the final 72-hour recruiting sprint begins. Arizona remains the frontrunner. Ole Miss, Auburn, and Texas A&M are still competing. If Arizona wants to close Davis with a final visit, they have a narrow window: the portal closes December 15.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Saylor Davis: Day 11. Still uncommitted.\n\nTomorrow: dead period ends.\nSaturday: portal closes.\n\nArizona is the frontrunner. Ole Miss, Auburn, Texas A&M are still calling.\n\nOne decision. 4 days to make it. #SoftballPortal",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#SoftballPortal"
+          ],
+          "char_count": 220
+        },
+        {
+          "label": "Post 2-2",
+          "text": "LHP. 3 years eligible. Best arm uncommitted in December.\n\nSaylor Davis has been in the portal 11 days. Dead period kept coaches on the phone.\n\nTomorrow: Arizona can fly to The Woodlands. Ole Miss can visit.\n\nFinal push starts at midnight. #SoftballPortal #CollegeSoftball",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#SoftballPortal",
+            "#CollegeSoftball"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-02-saylor-davis-day-11.html",
+        "headline": "Saylor Davis — Day 11. Tomorrow the Final Push Starts.",
+        "word_count": 594
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Saylor Davis Day 11\n\n#### Image Concept 3 — S2-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** imagn\n- **Search terms:** Saylor Davis Oklahoma State\n- **Credit:** (USA TODAY Sports Images)\n- **Canva text overlay:** \"DAY 11 / STILL UNCOMMITTED / 4 DAYS LEFT\"\n- **Status:** not_started\n\n#### Image Concept 4 — S2-Article Hero\n- **Type:** Article hero (1200x630, landscape)\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Editorial countdown graphic. Large text: \"SAYLOR DAVIS\" in bold at top. Below: a stylized countdown bar showing \"Day 11 — 4 Days Remain.\" Dark maroon/gold background, white text, Arizona desert landscape silhouette faintly visible. Clean, urgent sports editorial aesthetic.\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Florida Built a Dynasty Without the Portal — Here's How",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "While Arizona and OU scramble through the December portal window, Florida is already done. All 14 eligible Gators are returning for 2027. Zero portal exits. The Gators hold the No. 4 Softball America recruiting class. Florida's model is the opposite of the portal frenzy: build through retention, develop from within, and let your program culture do the closing. It's a blueprint that head coach Tim Walton has executed with remarkable consistency.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Florida didn't add a single portal player this December.\n\nThey didn't need to.\n\nAll 14 eligible Gators are returning for 2027. Zero exits. No. 4 Softball America recruiting class.\n\nWhile Arizona and OU chase the portal, Tim Walton builds differently.\n\n#CollegeSoftball #Gators",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#CollegeSoftball",
+            "#Gators"
+          ],
+          "char_count": 276
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-03-florida-dynasty-without-portal.html",
+        "headline": "Florida Is Already Done — All 14 Returners, Zero Portal Exits",
+        "word_count": 623
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Florida Retention Model\n\n#### Image Concept 5 — S3-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** gemini\n- **Mode:** base_only\n- **Prompt:** A softball team huddle seen from above, 14 figures in a tight circle on a green field, blue sky overhead. Colors suggest Florida blue and orange. No text, no faces identifiable. Mood: unity, stability, together.\n- **Canva text overlay:** \"14 RETURNERS / ZERO EXITS / FLORIDA IS BUILT\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "LSU Has Four Days to Answer the Pitching Question",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "LSU made real moves in December: Pickens twins (Madison and Mackenzie), Mickey Winchell from Notre Dame. No. 1 Softball America recruiting class. Beth Torina has rebuilt the roster with offensive firepower. But the question that every LSU fan asks hasn't been answered yet: who replaces Ali Heavener? The 2026 ace (2.81 ERA, 128 K) left for Texas Tech. The dead period lifts tomorrow. LSU has four days to find an answer before the portal slams shut.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "LSU got Pickens twins. Got Mickey Winchell. No. 1 SA recruiting class.\n\nBut Ali Heavener (2.81 ERA, 128 K) is at Texas Tech.\n\nThe dead period lifts tomorrow. Portal closes Saturday.\n\nBeth Torina has 4 days to answer the one question that matters.\n\n#CollegeSoftball #LSUSoftball",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#CollegeSoftball",
+            "#LSUSoftball"
+          ],
+          "char_count": 277
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-lsu-four-days-pitching-question.html",
+        "headline": "LSU Has Four Days to Answer the Pitching Question",
+        "word_count": 585
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "LSU Pitching Question\n\n#### Image Concept 6 — S4-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** gemini\n- **Mode:** base_only\n- **Prompt:** A close-up of a softball pitcher's hand gripping a ball, releasing from the mound, motion blur on the ball. Dark purple/gold tones suggesting LSU colors. No text, clean dramatic sports image.\n- **Canva text overlay:** \"4 DAYS / ONE QUESTION / FIND THE ARM\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "The 72-Hour Sprint — What to Watch When the Dead Period Lifts Tomorrow",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "At midnight tonight, the dead period ends. For the next 72 hours — the final recruiting window before the portal closes December 15 — everything is live. Coaches can visit recruits. Players can take campus visits. The phone-only restrictions are gone. Here are the five things to watch in the sprint: Saylor Davis's decision, LSU's pitcher search, OU's final portal answer, Arizona's depth additions, and any surprise transfers from Power programs that haven't moved yet.",
+      "posting_window": "8:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Midnight tonight: dead period ends.\nDec 15: portal closes.\n\n72 hours.\n\nHere's what to watch:\n\n→ Saylor Davis (Arizona frontrunner)\n→ LSU pitching target\n→ OU veteran arm\n→ Arizona depth adds\n→ Wild cards still moving\n\nThe sprint starts at midnight. #CollegeSoftball",
+          "posting_time": "8:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#CollegeSoftball"
+          ],
+          "char_count": 265
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-72-hour-sprint-preview.html",
+        "headline": "The 72-Hour Sprint — What to Watch When the Dead Period Ends Tonight",
+        "word_count": 675
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "72-Hour Sprint Preview\n\n#### Image Concept 7 — S5-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** A clean five-item checklist graphic on a dark background. Each item has an icon: 1) softball pitcher (Davis), 2) LSU tiger paw (pitching), 3) Oklahoma \"O\" (arm), 4) Arizona wildcat (depth), 5) question mark (wild card). Bold white text for each item. Countdown \"72 HOURS\" at top in large gold. Modern sports editorial list format.\n- **Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

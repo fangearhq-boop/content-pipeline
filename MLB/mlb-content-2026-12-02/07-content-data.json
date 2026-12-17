@@ -1,0 +1,269 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-02",
+  "compiled_at": "2026-12-02T10:23:01.194761+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Lockout Is Official — Baseball's Second Work Stoppage in Five Years Begins [TIER 1]",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "It's December 2.\n\nThe MLB lockout is official.\n\nThe CBA expired at 11:59 PM. Commissioner Manfred imposed the lockout at 12:01 AM.\n\nAll transactions are frozen. No signings. No trades. No extensions.\n\nThe 2027 season is at risk. Baseball is shut down. #MLB #MLBLockout",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 268
+        },
+        {
+          "label": "Post 1-2",
+          "text": "MLB lockout Day 1 — what's frozen and what isn't:\n\nFROZEN: FA signings, trades, extensions, arbitration\nALLOWED: Minor league deals, NPB posting window\n\nMLBPA: \"Needless lockout.\"\nManfred: \"Committed to a deal without disrupting 2027.\"\n\nNo talks scheduled. #MLBLockout",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLBLockout"
+          ],
+          "char_count": 268
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-mlb-lockout-day-one-fans-guide.html",
+        "headline": "The Lockout Is Official: What MLB Fans Need to Know on Day 1",
+        "word_count": 564
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Lockout Is Official — Baseball's Second Work Stoppage in Five Years Begins\n\n**Image Concept 1**\n- **Usage:** X post + FB long-form header\n- **Platform:** Social (1080x1350 vertical)\n- **Concept:** Empty baseball stadium — representing the shutdown and frozen season\n- **Search Terms (imagn):** \"empty baseball stadium\"\n- **Alt Text:** Empty MLB stadium during the lockout\n\n**Image Concept 2**\n- **Usage:** FB image caption\n- **Platform:** Social (1080x1350 vertical)\n- **Concept:** MLB commissioner or labor negotiations imagery\n- **Search Terms (imagn):** \"Rob Manfred\"\n- **Alt Text:** MLB Commissioner Rob Manfred\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "MLB Lockout Begins — Day 1 Primer\n**Source:** MLB.com, Yahoo Sports, CNBC, TSN, tldrdailynews.com (Dec 2, 2026 coverage)\n**Classification:** FOLLOW UP\n**Confidence:** HIGH\n**Key Facts:**\n- CBA expired 11:59 PM ET December 1, 2026\n- Lockout effective 12:01 AM ET December 2, 2026\n- Commissioner Rob Manfred imposed lockout on behalf of 30 owners\n- All 40-man roster transactions frozen (signings, trades, extensions, arbitration)\n- Minor league signings still permitted\n- MLBPA: \"needless lockout, owners planned this for years\"\n- Manfred: \"remain committed to reaching agreement without disrupting 2027 season\"\n- No new negotiations scheduled as of Dec 2\n- Second work stoppage in five years; 10th in MLB history\n- 2027 season and spring training at risk if prolonged",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "46 Players Frozen — The Unsigned Free Agents Stuck in Limbo [TIER 1]",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "When the lockout hit midnight, 46 of 188 free agents were still unsigned.\n\nThey cannot negotiate with any team until a new CBA is reached.\n\nNo timeline. No certainty. Just waiting.\n\nIglesias. Fairbanks. 44 others. The frozen free agent class of 2026. #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 255
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Raisel Iglesias — elite closer, wanted $14-20M.\n\nPete Fairbanks — veteran reliever, 6.32 ERA in 2026.\n\nBoth unsigned. Both now frozen.\n\nThey chose not to take below-market deals before the lockout.\n\nNow they wait for a new CBA with no calendar in sight. #MLBLockout",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLBLockout"
+          ],
+          "char_count": 265
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-frozen-free-agents-46-players-limbo.html",
+        "headline": "46 Players in Limbo: The Frozen Free Agents Stuck in MLB's Deep Freeze",
+        "word_count": 626
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "46 Players Frozen — The Unsigned Free Agents Stuck in Limbo\n\n**Image Concept 1**\n- **Usage:** X post + FB long-form header\n- **Platform:** Social (1080x1350 vertical)\n- **Concept:** Raisel Iglesias pitching — the marquee unsigned closer\n- **Search Terms (imagn):** \"Raisel Iglesias Cincinnati Reds\"\n- **Alt Text:** Raisel Iglesias delivering a pitch\n\n**Image Concept 2**\n- **Usage:** FB image caption\n- **Platform:** Social (1080x1350 vertical)\n- **Concept:** Pete Fairbanks on the mound — another key unsigned reliever\n- **Search Terms (imagn):** \"Pete Fairbanks Tampa Bay Rays\"\n- **Alt Text:** Pete Fairbanks pitching for the Tampa Bay Rays\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "46 Players in Limbo\n**Source:** From Dec 1 pipeline research (HIGH) + Dec 2 search confirmation\n**Classification:** NEW STORY\n**Confidence:** HIGH (46 players figure confirmed from Dec 1 pipeline)\n**Key Facts:**\n- 46 of 188 free agents were unsigned when lockout began\n- Cannot sign with any MLB team until new CBA reached\n- Key unsigned players: Raisel Iglesias (closer, ~$14-20M ask), Pete Fairbanks (reliever, 6.32 ERA 2026)\n- Some players chose not to rush into below-market deals before freeze\n- Teams with roster needs are now equally frozen — cannot address needs until CBA resolution\n- NPB players like Teruaki Sato (already signed Cubs 6yr/$120M) are exceptions: NPB posting can proceed",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "MLB vs. MLBPA — The Salary Cap Fight That Shut Baseball Down [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "The MLB lockout in one line:\n\nMLB wants a $258.2M salary cap. The MLBPA refuses any cap.\n\nThat's it. That's the wall.\n\n30 owners voted unanimously for it. The union called it an existential threat.\n\nThere is no easy middle ground. #MLB #CBA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#CBA"
+          ],
+          "char_count": 240
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-salary-cap-fight-why-lockout-happened.html",
+        "headline": "The Salary Cap Fight: Why Baseball Is Shut Down and What Both Sides Want",
+        "word_count": 728
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "MLB vs. MLBPA — The Salary Cap Fight That Shut Baseball Down\n\n**Image Concept 1**\n- **Usage:** X post + FB long-form header\n- **Platform:** Social (1080x1350 vertical)\n- **Concept:** MLBPA president or player union meeting scene — representing the labor dispute\n- **Search Terms (imagn):** \"MLBPA baseball players union\"\n- **Alt Text:** MLBPA representatives at labor negotiations\n\n**Image Concept 2**\n- **Usage:** FB image caption\n- **Platform:** Social (1080x1350 vertical)\n- **Concept:** Baseball contract or document signing scene\n- **Search Terms (imagn):** \"baseball contract signing\"\n- **Alt Text:** Baseball executive reviewing a contract\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "The Salary Cap Fight Explained\n**Source:** Multiple sources across Nov-Dec 2026 pipeline research — HIGH\n**Classification:** NEW STORY (explainer)\n**Confidence:** HIGH\n**Key Facts:**\n- MLB proposal: $258.2M cap / $180.2M floor (delayed implementation to 2028)\n- MLBPA: refuses any salary cap, argues it suppresses payrolls generationally\n- MLB proposal also includes: Pre-Arb Bonus Pool increase from $50M to $65M (+30%); minimum salary increase to $1M\n- All 30 owners unanimous on wanting salary cap (Manfred confirmed)\n- MLBPA exec said lockout was \"virtually certain\" weeks ago\n- MLB filed preemptive federal lawsuit in SDNY Nov. 25 (called \"completely frivolous\" by MLBPA)\n- Talks began in May 2026; deteriorated through fall\n- 2021 lockout dispute: luxury tax, minimum salaries, pre-arb pool — resolved in 99 days",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Marte Stays, D-Backs Enter Lockout Intact [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Ketel Marte isn't going anywhere.\n\nHe used his 10-and-5 rights to block a trade before the midnight lockout deadline.\n\nBlue Jays were already out. Orioles, Padres, Rays couldn't close.\n\nThe D-backs enter the lockout with their franchise player intact. #Dbacks",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Dbacks"
+          ],
+          "char_count": 259
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-marte-stays-arizona-enters-lockout.html",
+        "headline": "Marte Stays: How the D-Backs Entered Baseball's Lockout With Their Franchise Player Intact",
+        "word_count": 734
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Marte Stays — D-Backs Enter Lockout Intact\n\n**Image Concept 1**\n- **Usage:** X post + FB long-form header\n- **Platform:** Social (1080x1350 vertical)\n- **Concept:** Ketel Marte batting for the Diamondbacks\n- **Search Terms (imagn):** \"Ketel Marte Arizona Diamondbacks\"\n- **Alt Text:** Ketel Marte batting for the Arizona Diamondbacks\n\n**Image Concept 2**\n- **Usage:** FB image caption\n- **Platform:** Social (1080x1350 vertical)\n- **Concept:** Chase Field — representing Arizona entering the lockout\n- **Search Terms (imagn):** \"Chase Field Arizona Diamondbacks\"\n- **Alt Text:** Chase Field, home of the Arizona Diamondbacks\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Marte Stays — Arizona Enters Lockout Intact\n**Source:** Dec 1 pipeline research (HIGH) + Dec 2 search results confirming Marte staying\n**Classification:** FOLLOW UP\n**Confidence:** HIGH\n**Key Facts:**\n- Marte blocked any trade using 10-and-5 rights (10 years MLB service, 5 with same team)\n- Remaining suitors: Orioles, Padres, Rays — none could complete deal before midnight\n- Blue Jays were out: had committed $215M+ to Chisholm/Taira/Morejon\n- Marte's extension: 6-year/$116.5M signed April 2025, through 2031\n- Multiple search results: \"D-backs not trading Ketel Marte,\" \"'I want to be here': Marte happy to still be with D-backs\"\n- Arizona enters lockout with franchise player intact\n- Arizona 2026: lost Corbin Carroll in trade deadline to Yankees (prior pipeline context)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "The 2027 Season Math — When Does a Deal HAVE to Happen? [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Is the 2027 MLB season actually in danger?\n\nHere's the math:\n\nOpening Day: March 25\nPitchers/catchers report: ~Feb. 13\nDays until P&C from today: 73\n\nThe 2021 lockout lasted 99 days. The season mostly survived.\n\nBaseball has time — but not forever. #MLBLockout",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLBLockout"
+          ],
+          "char_count": 260
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-2027-season-timeline-when-deal-needed.html",
+        "headline": "The 2027 Season Is at Risk. Here's the Math on When a Deal Has to Happen.",
+        "word_count": 744
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "The 2027 Season Math — When Does a Deal HAVE to Happen?\n\n**Image Concept 1**\n- **Usage:** X post + FB long-form header\n- **Platform:** Social (1080x1350 vertical)\n- **Concept:** Spring training field or empty ballpark — representing the season at risk\n- **Search Terms (imagn):** \"spring training baseball\"\n- **Alt Text:** Baseball spring training field\n\n**Image Concept 2**\n- **Usage:** FB image caption\n- **Platform:** Social (1080x1350 vertical)\n- **Concept:** Opening Day atmosphere — representing what's at stake\n- **Search Terms (imagn):** \"MLB Opening Day\"\n- **Alt Text:** MLB Opening Day ceremony at a stadium"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 Season Math\n**Source:** MLB calendar + prior pipeline research on Opening Day date + 2021 lockout precedent\n**Classification:** NEW STORY\n**Confidence:** HIGH\n**Key Facts:**\n- Opening Day 2027: March 25\n- Pitchers and catchers report: typically ~Feb 13-15\n- Days until P&C report from Dec 2: approximately 73 days\n- 2021 lockout: Dec 2, 2021 through Mar 10, 2022 = 99 days\n- If 99-day lockout matches: resolution around March 11, 2027 — spring training would be delayed but OD could be saved with adjustments\n- 2021 resolution: OD pushed back one week, season shortened by 2 games per team\n- 2026 MLB lockout: 115 days from Dec 2 to April 26 would be max before unrecoverable full-season losses\n- Manfred: \"disastrous outcome\" to lose regular-season games",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

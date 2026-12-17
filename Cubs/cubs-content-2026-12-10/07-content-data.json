@@ -1,0 +1,346 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-10",
+  "compiled_at": "2026-12-10T09:16:18.582445+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "MLB Lockout Day 9 — Talks Happen Today, Modest Progress (Tier 1)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Day 9. MLB and the MLBPA sat down in Manhattan today — FIRST formal talks since the lockout began Dec. 2.\n\nMLB's offer: $258.3M cap, $180.2M floor, start in 2028. Union's answer: no cap, period.\n\nModest progress. Fundamental impasse unchanged. Next session Dec. 17.\n\n#Cubs",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 272
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "MLB Lockout Day 9 — Talks Happen Today (Tier 1)\n**Core facts:**\n- TODAY: MLB and MLBPA met in Manhattan at the commissioner's office — FIRST formal talks since the lockout began Dec. 2\n- MLB's latest offer: salary cap at $258.3M, floor at $180.2M, starting in 2028 (recently updated)\n- MLBPA position: no salary cap, period — MLBPA executive director Bruce Meyer: \"We will not be bullied into a salary cap\"\n- One report: \"modest progress\" but fundamental salary cap impasse remains\n- Next session: December 17\n- Context: 2021-22 lockout didn't see a table for 43 days. We're 9 days in and already on the second session.\n- Lockout Day 9. ~109 days to 2027 Opening Day.\n**Sources:**\n- ESPN (Dec. 10): https://www.espn.com/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday\n- TLDRDailyNews (Dec. 10): https://tldrdailynews.com/news/sports/sports/mlb-and-mlbpa-to-resume-lockout-talks-thursday-amid-cap-dispute-mx9qxnmq1w\n- ESPN (Meyer quote): https://www.espn.com/mlb/story/_/id/50665111/mlbpa-says-bullied-salary-cap-amid-lockout\n**Confidence:** HIGH for talks/schedule/positions. MEDIUM for \"modest progress\" (single outlet).",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ESPN (Dec. 10)",
+          "url": "https://www.espn.com/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "TLDRDailyNews (Dec. 10)",
+          "url": "https://tldrdailynews.com/news/sports/sports/mlb-and-mlbpa-to-resume-lockout-talks-thursday-amid-cap-dispute-mx9qxnmq1w",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ESPN (Meyer quote)",
+          "url": "https://www.espn.com/mlb/story/_/id/50665111/mlbpa-says-bullied-salary-cap-amid-lockout",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Cubs Rotation Reckoning — FIVE Starters Gone (Tier 1)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "The Cubs' 2026 rotation: Imanaga, Gausman, Boyd, Holmes, Peterson. 2027 address?\n\nRangers. Tigers. Rays. Dodgers. Rockies.\n\nFIVE starters gone. Left standing: Steele (recovering), Horton, Rogers, Itoh. It's a construction zone — and the lockout froze the market.\n\n#Cubs",
+          "posting_time": "7:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 269
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Cubs Rotation Reckoning — FIVE Starters Gone (Tier 1)\n**Core facts:**\n- Shota Imanaga → Texas Rangers (3 years, $51 million, signed Nov. 30, 2026) [HIGH confidence — Wikipedia + multiple]\n- Kevin Gausman → Detroit Tigers (confirmed) [HIGH confidence — multiple sources]\n- Matthew Boyd → Tampa Bay Rays [MEDIUM confidence — single source (ChiSportsNation)]\n- Grant Holmes → Los Angeles Dodgers [MEDIUM confidence — single source]\n- Joey Peterson → Colorado Rockies [MEDIUM confidence — single source]\n- That's FIVE starting pitchers from the 2026 rotation, all gone\n- Cubs' replacements: Trevor Rogers (1yr deal), Hiromi Itoh (1yr deal signed pre-lockout)\n- Also present: Justin Steele (recovering from long layoff), Cade Horton (developing ace), Kyle Hendricks, Assad, Ben Brown\n- Lockout means no further rotation signings until CBA resolved\n**Sources:**\n- ChiSportsNation (Dec. 6): https://chisportsnation.com/2026/12/06/the-mlb-lockout-is-here-where-do-the-cubs-stand/\n- Wikipedia (Imanaga): https://en.wikipedia.org/wiki/Shota_Imanaga\n- Yahoo Sports (rotation scramble): https://sports.yahoo.com/mlb/articles/cubs-rotation-scramble-lockout-stops-231722180.html\n- MLB Trade Rumors (Itoh): https://www.mlbtraderumors.com/2026/12/cubs-to-sign-hiromi-itoh.html\n**Conflict to note:** ESPN listed a Gausman trade from Toronto on Aug. 2 — that conflicts with the Tigers report, so the ESPN entry may be outdated or misdated. Treating Gausman → Tigers as the accurate current destination per multiple Dec. sources.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ChiSportsNation (Dec. 6)",
+          "url": "https://chisportsnation.com/2026/12/06/the-mlb-lockout-is-here-where-do-the-cubs-stand/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Wikipedia (Imanaga)",
+          "url": "https://en.wikipedia.org/wiki/Shota_Imanaga",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Yahoo Sports (rotation scramble)",
+          "url": "https://sports.yahoo.com/mlb/articles/cubs-rotation-scramble-lockout-stops-231722180.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "MLB Trade Rumors (Itoh)",
+          "url": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-hiromi-itoh.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Teruaki Sato — NPB Triple Crown, the Cornerstone Locked In (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Your next Cubs cleanup hitter just won the NPB Triple Crown.\n\n.306 average. 39 home runs. 106 RBI. 196 wRC+.\n\nTeruaki Sato signed 6 years, $120M before the lockout. He's locked in while every rival in the NL Central is frozen. They have NO IDEA what's coming to Wrigley.\n\n#Cubs",
+          "posting_time": "8:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 277
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Teruaki Sato — NPB Triple Crown, the Cornerstone Locked In (Tier 2)\n**Core facts:**\n- Teruaki Sato: signed by Cubs on 6-year, $120M contract (reported Nov. 24, 2026) — pre-lockout, deal is done\n- 2026 NPB stats (Hanshin Tigers, Japan Central League):\n- .306/.383/.609 slash line\n- 39 home runs\n- 106 RBI\n- 196 wRC+\n- 143 games\n- Won 2026 NPB Triple Crown (avg, HR, RBI)\n- Won 2026 Central League MVP (second straight)\n- NPB career: 163 HRs, 518 RBI through 2026\n- 2025 season: 40 home runs (even better than 2026)\n- Cubs projection (via North Side Baseball): ~.247, 31 HR, 89 RBI in MLB debut year\n**Sources:**\n- UPI (Nov. 24): https://www.upi.com/Sports_News/MLB/2026/11/24/Cubs-120M-Teruaki-Sato-Japan-triple-crown/1001795534216\n- Yahoo Sports: https://sports.yahoo.com/articles/chicago-cubs-reach-120m-deal-161849600.html\n- Fantasy Alarm: https://www.fantasyalarm.com/articles/mlb/MLB-Transactions/teruaki-sato-signs-cubs-six-year-120-million-contract/199215\n**Confidence:** HIGH across all verified facts.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "UPI (Nov. 24)",
+          "url": "https://www.upi.com/Sports_News/MLB/2026/11/24/Cubs-120M-Teruaki-Sato-Japan-triple-crown/1001795534216",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/articles/chicago-cubs-reach-120m-deal-161849600.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Fantasy Alarm",
+          "url": "https://www.fantasyalarm.com/articles/mlb/MLB-Transactions/teruaki-sato-signs-cubs-six-year-120-million-contract/199215",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Josiah Hartshorn — The Farm Report (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Josiah Hartshorn is 19 years old. His 2026 stat line:\n\n.284/.407/.518. 23 home runs. 112 RBI. 17 stolen bases. Three levels.\n\nHe's the No. 1 Cubs prospect — and by the time the lockout ends, he'll be one game closer to Wrigley. The pipeline is VERY real.\n\n#Cubs",
+          "posting_time": "9:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 261
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Josiah Hartshorn — The No. 1 Prospect Just Had a Monster Year (Tier 2)\n**Core facts:**\n- Josiah Hartshorn: No. 1 Cubs prospect (top 35 overall, per MLB Pipeline)\n- 2026 season stats: .284/.407/.518, 23 HRs, 112 RBI, 17 SBs across 125 games at three levels (age 19)\n- 91 walks in the season (high walk rate supports the .407 OBP)\n- Also promoted to Triple-A Iowa late in the season\n- MLB.com: \"easily the Cubs' player of the year down on the farm in '26\"\n- Not MLB-ready until ~2028-2029 at earliest\n- Context: Cubs' pipeline also features Owen Ayers (No. 2 or 3), Ethan Conrad\n**Rule 5 note:** Ben Cowles (Cubs' Iowa 3B/IF) — 24 2B, 9 HR, 57 RBI, 15 SB in 2026 — was LOST to the Cardinals in the MiLB Rule 5 Draft (Dec. 9). Cubs added Connor Charping (C) and Naoel Mejia (RHP) in the same draft.\n**Sources:**\n- MLB.com prospects: https://www.mlb.com/cubs/news/cubs-prospects-who-stood-out-in-2026\n- MiLB.com (Hartshorn): https://www.milb.com/player/josiah-hartshorn-815824\n- Cubbie's Crib (Rule 5): https://cubbiescrib.com/cubs-rule-5-draft-haul-brings-catching-help-and-the-loss-of-former-yankees-prospect\n**Confidence:** HIGH for Hartshorn stats (MLB.com + MiLB.com agreement). HIGH for Cowles/Rule 5 (CubbiesCrib).",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "MLB.com prospects",
+          "url": "https://www.mlb.com/cubs/news/cubs-prospects-who-stood-out-in-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "MiLB.com (Hartshorn)",
+          "url": "https://www.milb.com/player/josiah-hartshorn-815824",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Cubbie's Crib (Rule 5)",
+          "url": "https://cubbiescrib.com/cubs-rule-5-draft-haul-brings-catching-help-and-the-loss-of-former-yankees-prospect",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "NL Central Rival Watch — Woodruff Derby (Tier 3)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Both the Cardinals AND the Brewers reportedly want Brandon Woodruff.\n\nCardinals land him = a 77-85 rebuild gets a rotation ace overnight. Brewers re-sign him = the Cubs' biggest 2027 rival gets stronger.\n\nEither outcome hurts. The lockout can't end fast enough.\n\n#Cubs",
+          "posting_time": "10:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 268
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "NL Central Rival Watch — Woodruff Derby (Tier 3)\n**Core facts:**\n- Brandon Woodruff: free agent SP (former Brewers ace), interest from both Cardinals and Brewers\n- Cardinals: Derrick Goold (St. Louis Post-Dispatch) reported Cardinals have interest in Woodruff\n- Brewers: Woodruff said \"I'm having talks with teams, the Brewers being one of them\"\n- Cardinals finished 2026: 77-85, full rebuild mode; \"big-name signings or blockbuster trade unlikely\" per The Athletic\n- Brewers pre-lockout moves: Soroka 1yr/$16.5M, Senzatela (1yr), Walker (trade/Giants)\n- Cardinals bullpen blew 30 save opportunities in 2026 (3rd-most in MLB) — rotation need is real\n- Note: All transactions frozen until lockout ends — Woodruff cannot sign anywhere yet\n**Sources:**\n- Yahoo Sports (Cardinals/Woodruff): https://sports.yahoo.com/mlb/articles/cardinals-reportedly-interested-brewers-brandon-220649544.html\n- Yahoo Sports (Cardinals unlikely to spend big): https://sports.yahoo.com/articles/cardinals-unlikely-big-spenders-offseason-194123664.html\n- MLB.com tracker: https://www.mlb.com/news/mlb-free-agents-trades-offseason-transaction-tracker\n**Confidence:** MEDIUM (single outlet for Woodruff/Cardinals connection). Brewers interest confirmed by Woodruff himself.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Yahoo Sports (Cardinals/Woodruff)",
+          "url": "https://sports.yahoo.com/mlb/articles/cardinals-reportedly-interested-brewers-brandon-220649544.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Yahoo Sports (Cardinals unlikely to spend big)",
+          "url": "https://sports.yahoo.com/articles/cardinals-unlikely-big-spenders-offseason-194123664.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "MLB.com tracker",
+          "url": "https://www.mlb.com/news/mlb-free-agents-trades-offseason-transaction-tracker",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 6,
+      "title": "Nightly Recap Longform — Lockout Day 9 Digest (Tier 2 recap)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 6",
+          "text": "🔒 LOCKOUT DAY 9 — They finally showed up. Here's the full picture:\n\nFIRST SESSION: MLB and the MLBPA met in Manhattan today — the FIRST formal talks since the lockout started Dec. 2. That's 9 days vs. 43 days in '21-22 before anyone sat down. MLB is offering a $258.3M cap, $180.2M floor, starting 2028. Union says no cap, period. One report says \"modest progress,\" but the wall is the same. Next session Dec. 17.\n\nROTATION RECKONING: Imanaga is in Texas. Gausman is in Detroit. Boyd went to Tampa. Holmes landed in LA. Peterson is in Colorado. That's FIVE starting pitchers from the 2026 rotation, gone in one offseason. The Cubs have Rogers, Itoh, and a recovering Steele — plus Horton developing and Assad + Ben Brown as backend depth. It's a rotation that needs at least one more arm. The lockout won't let them go get it.\n\nTHE LOCKED-IN ONE: Teruaki Sato signed 6 years, $120M before anyone shut the lights off. His 2026 NPB line: .306/.383/.609, 39 home runs, 106 RBI, 196 wRC+. Triple Crown winner. Two-time Central League MVP. He's the cleanup hitter Chicago has been missing for a decade — and he's already locked in while every rival is frozen.\n\nFARM IS GROWING: Josiah Hartshorn — 19 years old, No. 1 prospect — posted .284/.407/.518, 23 HRs, 112 RBI, and 17 stolen bases across three levels in 2026. He's not ready for 2027. But the pipeline behind the current roster is elite. The Cubs are building something deep.\n\nTHE RIVAL WATCH: Both the Cardinals and Brewers reportedly want Brandon Woodruff. Either way, the NL Central gets harder while Chicago waits. Cubs are frozen with the rest of baseball.\n\n109 days to Opening Day.\n\n#Cubs",
+          "posting_time": "11:00 PM CT",
+          "tweet_type": "recap_longform",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 1646
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Nightly Recap Longform — Lockout Day 9 Digest (Tier 2)\nSynthesis of Stories 1-5. See 03-social-posts-x.md for full text.",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 6,
+    "x_posts_count": 6,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 6, Post 6: 1646 chars (over 280 limit)"
+    ],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified",
+      "Story 6: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-11",
+  "compiled_at": "2026-12-11T10:26:14.680885+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "CBA Session Post-Game — MLBPA Rejected 154-Game Proposal, Next Meeting Dec 17",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "The first formal CBA bargaining session in New York (Dec 10) ended with no movement. The MLBPA flatly rejected MLB's 154-game season proposal and the accompanying expanded Division Series format. The two sides did not reach agreement on a salary cap framework, the central dispute of the lockout. Next scheduled session: December 17. With pitchers and catchers set to report February 13 (now 64 days away), the window for an agreement that preserves a full spring training is narrowing fast.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "MLBPA rejected MLB's 154-game season proposal in yesterday's CBA session.\n\nNo movement on a salary cap.\n\nNext meeting: December 17.\n\nThe lockout clock is running. P&C report in 64 days.\n\n#MLB",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 191
+        },
+        {
+          "label": "Post 1-2",
+          "text": "MLB also proposed an expanded best-of-7 Division Series yesterday.\n\nThe MLBPA rejected that too.\n\nThe gap between the two sides remains as wide as Day 1.\n\n#MLB",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 159
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-cba-session-post-game-154-game-rejected.html",
+        "headline": "First CBA Session Ends Without Progress — MLBPA Rejects 154-Game Proposal, Next Meeting Dec 17",
+        "word_count": 611
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Article Featured Image",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Social Graphic",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Buster Posey's Hall of Fame Case — The Perfect Backstop Built for October",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Buster Posey appears on the Baseball Hall of Fame ballot for the first time in 2027 voting. His case is straightforward: .302/.372 career average, NL MVP in 2012, three World Series titles (2010, 2012, 2014), Rookie of the Year 2010, six All-Star selections, approximately 45 WAR. His OPS+ of 129 is second all-time among catchers with at least 1,000 games, trailing only Mike Piazza. Posey retired after 2021 with 1,500+ hits and 158 home runs. He is widely considered a first-ballot lock.",
+      "posting_window": "10:30 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Buster Posey: first time on the 2027 HOF ballot.\n\n.302/.372. Three World Series rings. NL MVP. ROY. 6 All-Stars. ~45 WAR.\n\nOPS+ 129 — 2nd all-time among catchers with 1,000+ games. Behind only Piazza.\n\nThe case writes itself.\n\n#SFGiants",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#SFGiants"
+          ],
+          "char_count": 236
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-buster-posey-hall-of-fame-case.html",
+        "headline": "Buster Posey's Hall of Fame Case: The Perfect Backstop Built for October",
+        "word_count": 610
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3",
+          "size_desc": "Article Featured Image",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 4",
+          "size_desc": "Social Graphic",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "MLB's 154-Game Season Proposal — Why It Was Dead on Arrival",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "MLB's proposal to shorten the regular season from 162 to 154 games was rejected by the MLBPA in yesterday's bargaining session — and player agents had telegraphed as much for weeks. Eight fewer games per team means roughly $200M less in total player salary league-wide at current payroll levels. The union has historically protected game volume as a core salary driver. The proposal was paired with an expanded Division Series (best-of-7), which the union also rejected. The 162-game season has been standard since 1962.",
+      "posting_window": "12:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "8 fewer games = an estimated $200M less in total player salary league-wide.\n\nThat's the real reason the MLBPA rejected MLB's 154-game proposal.\n\nThis was never about the schedule.\n\n#MLB",
+          "posting_time": "12:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 185
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-154-game-proposal-dead-on-arrival.html",
+        "headline": "MLB's 154-Game Season Proposal: Why It Was Dead on Arrival",
+        "word_count": 581
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5",
+          "size_desc": "Article Featured Image",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Randy Arozarena and the Players Waiting Out the Lockout",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "With the lockout now in its 10th day and no deal before December 17, free agents like Randy Arozarena face an indefinite wait. Arozarena posted 26 HR, 79 RBI, 113 runs, and 5.7 WAR last season — his sixth consecutive 20-20 campaign — then declined a $15.65M qualifying offer. The Blue Jays have been reported as frontrunners for a deal projected above $100M. But until a CBA is in place, he cannot sign, trade rumors cannot become contracts, and his 2027 season hangs in legal limbo.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "Randy Arozarena: 26 HR, 79 RBI, 113 runs, 5.7 WAR.\n\n6 consecutive 20-20 seasons. Declined a $15.65M QO.\n\nBlue Jays frontrunner at $100M+.\n\nThe lockout has everything frozen.\n\n#MLB #BlueJays",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#BlueJays"
+          ],
+          "char_count": 189
+        },
+        {
+          "label": "Post 4-2",
+          "text": "Brandon Lowe: 35 HR, 4.9 fWAR last season. Declined his qualifying offer.\n\nAlso frozen in the lockout.\n\n46+ free agents are waiting for a deal that won't come until Dec 17 at the earliest.\n\n#MLB",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 194
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-arozarena-players-waiting-out-lockout.html",
+        "headline": "Randy Arozarena and the Players Waiting Out the Lockout",
+        "word_count": 568
+      },
+      "image_concepts": [
+        {
+          "label": "Image 6",
+          "size_desc": "Article Featured Image",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Finding the Middle Ground — What a CBA Deal Looks Like",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "With sides still far apart after the first bargaining session, what does a deal actually look like? The gap: MLB wants a hard salary cap; MLBPA refuses any cap. But there is a path. Competitive balance tax (luxury tax) threshold increases, expanded revenue sharing, minimum salary hikes, and a pre-arbitration bonus pool could all be on the table without crossing the cap line. The 2021-22 lockout lasted 99 days and ended with no regular-season games lost — but that required late-night sessions and a midnight deadline. This lockout may follow the same arc.",
+      "posting_window": "6:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The 2021-22 MLB lockout lasted 99 days.\n\nNo regular season games lost.\n\nThis lockout needs a deal by mid-January to protect spring training.\n\nNext CBA session: December 17.\n\n#MLB",
+          "posting_time": "6:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 178
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-finding-middle-ground-cba-deal.html",
+        "headline": "Finding the Middle Ground: What a CBA Deal Looks Like",
+        "word_count": 654
+      },
+      "image_concepts": [
+        {
+          "label": "Image 7",
+          "size_desc": "Article Featured Image",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 7
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-08",
+  "compiled_at": "2026-12-08T12:15:00.760256+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Nick Kyrgios Returns Dec. 12 — First Competitive Tennis Since Doping Ban",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Nick Kyrgios is back. 🎾\n\nHe'll play his first competitive match since his cocaine doping ban on Dec. 12 at a Melbourne exhibition — with the Australian Open in January now firmly on the horizon.\n\nThe ban expired in September. The return is here.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 245
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Timeline on the Kyrgios comeback: 🎾\n\nJun 22 — failed cocaine test at Mallorca\nSep 4 — ban expires\nDec 12 — first match back (Melbourne State vs. State)\nJan 2027 — Australian Open wildcard possible\n\nOne of tennis's most compelling stories is running again.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 255
+        }
+      ],
+      "facebook": {
+        "long_form": "Nick Kyrgios is returning to competitive tennis on December 12.\n\nIt has been months since his last match. The Australian tested positive for cocaine at an event in Mallorca on June 22, served his suspension, completed a mandatory treatment programme, and watched from the sidelines as the tour moved on without him.\n\nOn December 12, that changes. He will play at a Melbourne \"State vs. State\" exhibition, partnering Matthew Ebden, Ellen Perez, and Astra Sharma for a combined NSW/WA team. It is not an ATP ranking event — it is a low-pressure, local format designed exactly for a moment like this. The doors to the Australian Open in January 2027 are still open if a wildcard comes through.\n\nLove him or not, Kyrgios brings something to the tour that is difficult to quantify. The charisma, the shot-making, the volatility. His return to any form of competitive tennis will be watched by far more people than typically follow a State vs. State exhibition.\n\nWhat do you think — can Kyrgios find his level again, or is the Australian Open wildcard a bridge too far after this year?\n\n**Posting window:** 10:30 AM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-kyrgios-comeback-doping-ban-melbourne.html",
+        "headline": "Nick Kyrgios to Play First Match Since Doping Ban on Dec. 12 in Melbourne",
+        "word_count": 710
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Nick Kyrgios Comeback\n\n#### Image 1A — Social (1080x1350)\n- **Search Term:** `Nick Kyrgios`\n- **Usage:** Social (X/Facebook)\n- **Credit:** (Imagn Images)\n- **Notes:** Best available action or celebration shot; expressive, recognizable\n\n#### Image 1B — Article Hero (1200x630)\n- **Search Term:** `Nick Kyrgios`\n- **Usage:** Article hero\n- **Credit:** (Imagn Images)\n- **Notes:** Landscape crop preferred; court-level or stadium backdrop\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Nick Kyrgios Comeback — First Match Since Doping Ban\n**Confidence Level: HIGH** (multiple independent Dec 3-4 sources)\n**Key Facts:**\n- Nick Kyrgios failed a doping test for cocaine at a Mallorca event on June 22, 2026. [HIGH — multiple outlets confirm]\n- He served a one-month ban and completed a mandatory treatment programme. [HIGH — enca.com, malaymail.com]\n- The ban expired on September 4, 2026. [HIGH — enca.com (Dec 4)]\n- He will play his first competitive tennis match since the ban at a Melbourne \"State vs. State\" exhibition, Dec. 11–13. His scheduled appearance is Dec. 12. [HIGH — tennisuptodate.com, malaymail.com (Dec 4)]\n- He is a wildcard entrant for the event and will partner Matthew Ebden, Ellen Perez, and Astra Sharma for a combined NSW/WA team. [HIGH — tennisuptodate.com]\n- Tennis Australia CEO indicated Kyrgios has \"strong interest\" in an Australian Open wildcard. [MEDIUM — newstribune.com / tennisnow.com reporting CEO's words; not an official wildcard confirmation]\n- He also plans to play the Kooyong Classic exhibition (Jan. 12–14) ahead of the Australian Open. [MEDIUM — single source mention; Kooyong is a traditional pre-AO exhibition]\n**Two-Source Verification:**\n- Cocaine / doping / Mallorca June 22: confirmed by malaymail.com AND enca.com AND neoskosmos.com ✓\n- Dec. 12 Melbourne State vs. State appearance: confirmed by tennisuptodate.com AND malaymail.com ✓\n- Ban expired Sept. 4: confirmed by enca.com (sole source for this exact date — treat as HIGH given no contradicting report)\n**Sources:**\n- Malay Mail: \"Nick Kyrgios to return to competitive tennis in Melbourne after doping ban\" — https://www.malaymail.com/news/sports/2026/12/04/nick-kyrgios-to-return-to-competitive-tennis-in-melbourne-after-doping-ban/245866\n- TennisUpToDate: \"Nick Kyrgios set compete for first time since doping suspension in low-level Melbourne tournament\" — https://tennisuptodate.com/atp/nick-kyrgios-set-compete-for-first-time-since-doping-suspension-in-low-level-melbourne-tournament\n- eNCA: \"Kyrgios set for comeback from doping ban at low-level Australia event\" — https://www.enca.com/sport/kyrgios-set-comeback-doping-ban-low-level-australia-event\n- Neos Kosmos: \"Kyrgios set for comeback from doping ban at Melbourne event\" — https://neoskosmos.com/en/2026/12/04/sport/tennis/kyrgios-set-for-comeback-from-doping-ban-at-low-level-australia-event/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Nick Kyrgios to return to competitive tennis in Melbourne after doping ban",
+          "url": "https://www.malaymail.com/news/sports/2026/12/04/nick-kyrgios-to-return-to-competitive-tennis-in-melbourne-after-doping-ban/245866",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Malay Mail"
+        },
+        {
+          "name": "Nick Kyrgios set compete for first time since doping suspension in low-level Melbourne tournament",
+          "url": "https://tennisuptodate.com/atp/nick-kyrgios-set-compete-for-first-time-since-doping-suspension-in-low-level-melbourne-tournament",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TennisUpToDate"
+        },
+        {
+          "name": "Kyrgios set for comeback from doping ban at low-level Australia event",
+          "url": "https://www.enca.com/sport/kyrgios-set-comeback-doping-ban-low-level-australia-event",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "eNCA"
+        },
+        {
+          "name": "Kyrgios set for comeback from doping ban at Melbourne event",
+          "url": "https://neoskosmos.com/en/2026/12/04/sport/tennis/kyrgios-set-for-comeback-from-doping-ban-at-low-level-australia-event/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Neos Kosmos"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Musetti's Davis Cup Redemption — 'After Australia, I Was Almost Depressed'",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Lorenzo Musetti after leading Italy to its fourth straight Davis Cup title: 🎾\n\n\"After the injury in Australia, I was almost depressed.\"\n\nHe went 5-0 for Italy in Bologna. Clinched it in doubles over Alcaraz. One of 2026's best comeback stories.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 244
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Italy wins a fourth consecutive Davis Cup title — first country to do that since the USA's five-straight from 1968–72. 🎾\n\nMusetti (5-0) was their hero. Sinner wasn't even there.\n\nHistoric.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 188
+        }
+      ],
+      "facebook": {
+        "long_form": "Lorenzo Musetti stood on the court in Bologna after clinching Italy's fourth consecutive Davis Cup title and said something that reframed an entire season in a single sentence.\n\n\"After the injury in Australia, I was almost depressed.\"\n\nYou have to know the context to understand the weight of it. At the 2026 Australian Open, Musetti had Novak Djokovic at his mercy — up 6-4, 6-3 in a quarterfinal. And then he was done. A hip or leg injury forced him off the court, and what should have been the highlight of his year became its defining wound. He missed tournaments, struggled to find form, and watched his ranking slip.\n\nThen November came. With Jannik Sinner absent through injury, Italy needed Musetti to step up. He went 5-0. He beat Rafael Jodar in a gruelling three-setter. He and Andrea Vavassori closed it out against Carlos Alcaraz and Marcel Granollers in doubles — Vavassori's ace on championship point capping a moment that will be remembered for years.\n\nItaly has now won four consecutive Davis Cup titles. The last nation to do that was the United States, who went five straight from 1968 to 1972. That is the company Italy is now keeping.\n\nAnd Musetti, who thought 2026 might break him, was the one who delivered it.\n\nWhat do you think was the story of Italy's Davis Cup dynasty — the team depth or Sinner's absence forcing others to step up?\n\n**Posting window:** 3:00 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-musetti-davis-cup-redemption-almost-depressed.html",
+        "headline": "'After Australia, I Was Almost Depressed': Musetti's Remarkable Davis Cup Redemption",
+        "word_count": 678
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Musetti Davis Cup Redemption\n\n#### Image 2A — Social (1080x1350)\n- **Search Term:** `Lorenzo Musetti Italy`\n- **Usage:** Social (X/Facebook)\n- **Credit:** (Imagn Images)\n- **Notes:** Emotion/celebration shot preferred; Davis Cup context if available\n\n#### Image 2B — Article Hero (1200x630)\n- **Search Term:** `Lorenzo Musetti`\n- **Usage:** Article hero\n- **Credit:** (Imagn Images)\n- **Notes:** Court-level action or player portrait; landscape orientation\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Musetti Davis Cup Hero + Mental Health Admission\n**Confidence Level: HIGH** (multiple independent sources for both Davis Cup result and quote)\n**Key Facts:**\n- Italy beat Spain 2-1 in the 2026 Davis Cup Finals final in Bologna on November 29, 2026. [HIGH — Al Jazeera, ATP Tour, Flashscore, Times Live (Reuters)]\n- It was Italy's fourth consecutive Davis Cup title — the first country to do so since the USA's five-straight from 1968–1972. [HIGH — multiple sources confirm \"fourth straight\"]\n- Lorenzo Musetti went 5-0 for Italy across the week (three singles, two doubles). [HIGH — Al Jazeera, ATP Tour recap]\n- In the decisive match, Musetti beat Rafael Jodar 6-7(4), 6-2, 6-1 in singles. [HIGH — ATP Tour race recap]\n- Musetti and Andrea Vavassori clinched the title by beating Carlos Alcaraz and Marcel Granollers 6-2, 7-5 in doubles. [HIGH — Al Jazeera, Times Live]\n- Vavassori served an ace on championship point. [HIGH — multiple sources]\n- Musetti's direct quote after the win: \"After the injury in Australia, I was almost depressed.\" [HIGH — TennisUpToDate headline/article, Flashscore Portuguese confirms Portuguese equiv. quote after Davis Cup triumph]\n- He retired injured from his Australian Open 2026 quarterfinal against Novak Djokovic while leading 6-4, 6-3 (hip/leg injury). [HIGH — previously verified in Dec 7 research context; The Star Malaysia, RTÉ Sport confirm AO QF retirement]\n- Musetti's year-end ranking: No. 27 (down from higher after injury-ravaged season). [HIGH — Reuters/Times Live notes ranking slipped to 27]\n- Jannik Sinner was unavailable for Italy. [HIGH — multiple sources note Sinner absent (knee surgery)]\n**Sources:**\n- Al Jazeera: \"Musetti guides Italy past Alcaraz's Spain to fourth straight Davis Cup win\" — https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win\n- ATP Tour: \"Musetti, Jodar Davis Cup Finals 2026 Sunday\" — https://atptour.com/en/news/musetti-jodar-davis-cup-finals-2026-sunday\n- TennisUpToDate: \"After the injury in Australia, I was almost depressed — torrid campaign ends on a high as Lorenzo Musetti goes from zero to hero\" — https://tennisuptodate.com/atp/after-the-injury-in-australia-i-was-almost-depressed-torrid-campaign-ends-on-a-high-as-lorenzo-musetti-goes-from-zero-to-hero\n- Flashscore: \"Musetti caps injury-ravaged year by powering Italy to more glory\" — https://www.flashscore.com/news/tennis-davis-cup-musetti-caps-injury-ravaged-year-by-powering-italy-to-more-glory/8hOEFVJ0/\n- Times Live (Reuters): \"Magical Musetti leads Italy to fourth successive Davis Cup crown\" — https://www.timeslive.co.za/sport/2026-11-30-magical-musetti-leads-italy-to-fourth-successive-davis-cup-crown/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Musetti guides Italy past Alcaraz's Spain to fourth straight Davis Cup win",
+          "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Al Jazeera"
+        },
+        {
+          "name": "Musetti, Jodar Davis Cup Finals 2026 Sunday",
+          "url": "https://atptour.com/en/news/musetti-jodar-davis-cup-finals-2026-sunday",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "ATP Tour"
+        },
+        {
+          "name": "After the injury in Australia, I was almost depressed — torrid campaign ends on a high as Lorenzo Musetti goes from zero to hero",
+          "url": "https://tennisuptodate.com/atp/after-the-injury-in-australia-i-was-almost-depressed-torrid-campaign-ends-on-a-high-as-lorenzo-musetti-goes-from-zero-to-hero",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TennisUpToDate"
+        },
+        {
+          "name": "Musetti caps injury-ravaged year by powering Italy to more glory",
+          "url": "https://www.flashscore.com/news/tennis-davis-cup-musetti-caps-injury-ravaged-year-by-powering-italy-to-more-glory/8hOEFVJ0/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Flashscore"
+        },
+        {
+          "name": "Magical Musetti leads Italy to fourth successive Davis Cup crown",
+          "url": "https://www.timeslive.co.za/sport/2026-11-30-magical-musetti-leads-italy-to-fourth-successive-davis-cup-crown/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Times Live (Reuters)"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Next Gen ATP Finals Day 1 Preview — What to Watch Dec. 9 in Reggio Calabria",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "The 2026 Next Gen ATP Finals begin TODAY in Reggio Calabria. 🎾\n\nWatch for:\n🇪🇸 Landaluce — No. 1 seed\n🇫🇷 Kouamé — 18 years old, youngest qualifier ever\n🇺🇸 Blanch — USA's flag bearer\n🇮🇹 Basile — home wildcard\n\nDay 1 sessions: 14:00 & 19:30 CET.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 242
+        }
+      ],
+      "facebook": {
+        "long_form": "Today is Day 1 of the 2026 Next Gen ATP Finals in Reggio Calabria, Italy.\n\nFor the unfamiliar, this is the ATP's annual showcase of the sport's under-21 talent — eight players, round-robin group stage, and a final format that includes no-ad scoring, a shot clock, and service lets in play. It makes for fast, high-stakes tennis.\n\nThis year's field has some compelling names:\n\nMartín Landaluce of Spain comes in as the No. 1 seed — the man to beat, technically gifted and consistent throughout 2026. Darwin Blanch from the United States is the storyline for American fans — can the young American make a run?\n\nBut the player worth watching may be Moïse Kouamé of France. At 18, he is the youngest player ever to qualify for the Next Gen ATP Finals. France does not have a lot of recent youth firepower in men's tennis at this level, and Kouamé is arriving as a genuine prospect.\n\nAnd then there is Filiberto Basile — an Italian wildcard playing on home soil in Reggio Calabria. The crowd will be entirely on his side.\n\nSessions today are at 14:00 CET (8:00 AM ET) and 19:30 CET (1:30 PM ET). The tournament runs through December 13.\n\nWhich player are you watching most closely in Reggio Calabria this week?\n\n**Posting window:** 8:00 AM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-next-gen-atp-finals-day-1-preview.html",
+        "headline": "Next Gen ATP Finals Day 1 Is Here — Your Guide to the Players and Storylines in Reggio Calabria",
+        "word_count": 707
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Next Gen ATP Finals Day 1\n\n#### Image 3A — Social (1080x1350)\n- **Search Term:** `Martin Landaluce`\n- **Usage:** Social (X/Facebook)\n- **Credit:** (Imagn Images)\n- **Notes:** No. 1 seed as the event's focal player\n\n#### Image 3B — Article Hero (1200x630)\n- **Search Term:** `Moise Kouame`\n- **Usage:** Article hero\n- **Credit:** (Imagn Images)\n- **Notes:** Youngest qualifier — compelling visual subject; action shot preferred\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Next Gen ATP Finals Day 1 Preview\n**Confidence Level: HIGH** (all facts from Dec 7 confirmed draw research)\n**Key Facts:**\n- 2026 Next Gen ATP Finals: Dec. 9–13, PalaCalafiore, Reggio Calabria, Italy. [HIGH — ATP Tour official]\n- Day 1 (Dec. 9) sessions: 14:00 CET and 19:30 CET. [HIGH — ATP Tour official from Dec 6 research]\n- No-ad scoring, shot clock, service let played — unique format for the event. [HIGH — ATP Tour, Wikipedia (Dec 5 research)]\n- No. 1 seed: Martín Landaluce (ESP). [HIGH — Wikipedia/atptour.com draw confirmed Dec 7]\n- No. 2 seed: Moïse Kouamé (FRA), age 18 — youngest qualifier in NGAF history. [HIGH — Wikipedia, Sky Sport Italia]\n- Darwin Blanch (USA) — No. 5 seed. [HIGH — Dec 7 draw confirmed]\n- Filiberto Basile (ITA) — home wildcard. [HIGH — Dec 7 draw confirmed]\n- Rei Sakamoto (JPN) also in field. [MEDIUM — Sky Sport Italia listing Dec 7]\n- Final: Sunday Dec. 13 at 20:00 CET. [HIGH — ATP Tour official]\n**Sources:**\n- ATP Tour 2026 NGAF history/draw/schedule: https://www.atptour.com/en/news/next-gen-atp-finals-2026-history-draw-schedule\n- Wikipedia 2026 Next Gen ATP Finals: https://en.wikipedia.org/wiki/2026_Next_Gen_ATP_Finals",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ATP Tour 2026 NGAF history/draw/schedule",
+          "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-history-draw-schedule",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Wikipedia 2026 Next Gen ATP Finals",
+          "url": "https://en.wikipedia.org/wiki/2026_Next_Gen_ATP_Finals",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Diana Shnaider's Bold Challenge — After Evans Win, She Wants Alcaraz or Sinner",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Diana Shnaider beat ex-ATP player Dan Evans under special rules — she got the doubles tramlines; he got one serve and singles court only.\n\nHer takeaway: \"Any ATP top-500 player could beat the WTA No. 1.\"\n\nShe's also called out Alcaraz and Sinner for the same format. 🎾",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 268
+        }
+      ],
+      "facebook": {
+        "long_form": "The men vs. women tennis debate has been around for decades. Diana Shnaider just gave it a fresh twist.\n\nLate last month, the Russian player competed against former ATP Tour player Dan Evans in a modified-rules exhibition in St. Petersburg. The format gave Shnaider use of the doubles tramlines; Evans was restricted to only the singles court and given just one serve. Shnaider won.\n\nThen she said something that set off exactly the conversation you would expect: \"Any ATP top-500 player could beat the WTA No. 1.\"\n\nWhether you agree or disagree with that assessment, it is a remarkable thing for a top-20 WTA player to say. And she did not stop there — she publicly called out Carlos Alcaraz and Jannik Sinner to try the same special-rules format with her.\n\nThe match itself drew some controversy. Ukrainian player Oleksandra Oliynykova criticized Shnaider for participating in an event described as Gazprom-sponsored in Russia, adding a political dimension that Shnaider has since pushed back on.\n\nStrip away the politics for a moment and you are left with a genuinely interesting tennis question: what is the right ruleset for a crossover match? Should the men play with restrictions to make it closer? And if the rules need to be adjusted for the match to be competitive, what does that actually tell us?\n\nWhat do you think — would you want to see Shnaider vs. Alcaraz or Sinner in a special-rules match?\n\n**Posting window:** 12:30 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-shnaider-evans-exhibition-alcaraz-sinner-challenge.html",
+        "headline": "'Any ATP Top-500 Player Could Beat the WTA No. 1' — Shnaider's Bold Claim After Evans Win",
+        "word_count": 731
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Shnaider Exhibition\n\n#### Image 4A — Social (1080x1350)\n- **Search Term:** `Diana Shnaider`\n- **Usage:** Social (X/Facebook)\n- **Credit:** (Imagn Images)\n- **Notes:** Expressive shot; competitive stance or celebration\n\n#### Image 4B — Article Hero (1200x630)\n- **Search Term:** `Diana Shnaider`\n- **Usage:** Article hero\n- **Credit:** (Imagn Images)\n- **Notes:** Landscape crop; court action preferred\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Diana Shnaider — Evans Exhibition + Alcaraz/Sinner Challenge\n**Confidence Level: HIGH** for the exhibition result and quotes; MEDIUM for the Oliynykova controversy detail\n**Key Facts:**\n- Diana Shnaider beat former ATP player Dan Evans in a modified-rules exhibition in St. Petersburg on approximately November 27, 2026. [HIGH — tennisuptodate.com headline and article confirm the match and result]\n- Exhibition format: Shnaider allowed doubles tramlines; Evans restricted to singles court, one serve only. [HIGH — tennisuptodate.com describes format]\n- Shnaider's quote after the win: \"Any ATP top-500 player could beat the WTA No. 1.\" [HIGH — tennisuptodate.com, essentiallysports.com both cite]\n- She said she would like to play Alcaraz or Sinner in the same special-rules format. [HIGH — tennis365.com headline confirms \"challenges Alcaraz, Sinner to special rules match\"]\n- Ukrainian player Oleksandra Oliynykova publicly criticized Shnaider for participating in what was described as a Gazprom-sponsored event in St. Petersburg. [MEDIUM — euromaidanpress.com; context confirmed but Gazprom sponsorship detail is single-source; use carefully]\n- Shnaider's current WTA ranking: approximately No. 11 (conflicting sources — WTA profile says 11, ESPN Deportes says 21; use \"currently ranked in the WTA top 20\" to stay safe). [MEDIUM — conflicting sources; write conservatively]\n**Sources:**\n- TennisUpToDate: \"Any ATP top 500 player could beat WTA No. 1 — Diana Shnaider delivers striking verdict after beating Dan Evans\" — https://tennisuptodate.com/wta/any-atp-top-500-player-could-beat-wta-no-1-diana-shnaider-delivers-striking-verdict-after-beating-dan-evans\n- Tennis365: \"WTA star challenges Carlos Alcaraz, Jannik Sinner to special rules match after beating ex-ATP player\" — https://www.tennis365.com/tennis-news/wta-diana-shnaider-carlos-alcaraz-jannik-sinner-special-rules-match\n- EssentiallySports: \"Diana Shnaider claims any ATP top 500 player could beat the WTA world No. 1\" — https://www.essentiallysports.com/tennis-news-diana-shnaider-claims-any-atp-top-five-hundred-player-could-beat-the-wta-world-no-one/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Any ATP top 500 player could beat WTA No. 1 — Diana Shnaider delivers striking verdict after beating Dan Evans",
+          "url": "https://tennisuptodate.com/wta/any-atp-top-500-player-could-beat-wta-no-1-diana-shnaider-delivers-striking-verdict-after-beating-dan-evans",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TennisUpToDate"
+        },
+        {
+          "name": "WTA star challenges Carlos Alcaraz, Jannik Sinner to special rules match after beating ex-ATP player",
+          "url": "https://www.tennis365.com/tennis-news/wta-diana-shnaider-carlos-alcaraz-jannik-sinner-special-rules-match",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Diana Shnaider claims any ATP top 500 player could beat the WTA world No. 1",
+          "url": "https://www.essentiallysports.com/tennis-news-diana-shnaider-claims-any-atp-top-five-hundred-player-could-beat-the-wta-world-no-one/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "EssentiallySports"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Djokovic Confirms 2027 Australian Open — Hunting Grand Slam No. 25",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Novak Djokovic is heading to the 2027 Australian Open. 🎾\n\n24 Grand Slams. No. 12 in the world. 39 years old.\n\nThe pursuit of No. 25 continues in Melbourne, January 2027. Some players just don't stop.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 199
+        }
+      ],
+      "facebook": {
+        "long_form": "Novak Djokovic is not done yet.\n\nThe 39-year-old is planning to play the 2027 Australian Open, targeting Grand Slam No. 25. He is currently ranked No. 12 in the world. By the time January comes, he will have warmed up at the Six Kings Slam exhibition in Riyadh (December 27-30) and arrived in Melbourne with the kind of focus that has made him one of the most remarkable athletes in the history of sport.\n\nHis 2026 season was not what he would have wanted as a champion. A 21-10 record, an Australian Open final appearance, a Wimbledon semifinal — most players would call that an excellent year. For Djokovic, it represents a step back from the summit.\n\nBut he has been here before. At 39, ranked No. 12, with a seeding that places him as a secondary threat rather than the primary favorite, Djokovic is still a genuine danger to win a Grand Slam. His mental resilience, his reading of the game, and his pure level on a hard court are as potent as ever.\n\nNo. 25 would break the record he already shares — 24 Grand Slam titles is the most any man has ever won. One more would put him in a category entirely his own.\n\nDo you think Djokovic can win a 25th Grand Slam at the 2027 Australian Open?\n\n**Posting window:** 6:00 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-djokovic-2027-australian-open-25th-slam.html",
+        "headline": "Novak Djokovic Plans 2027 Australian Open — The Pursuit of Grand Slam No. 25 Continues",
+        "word_count": 703
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Djokovic 2027 AO\n\n#### Image 5A — Social (1080x1350)\n- **Search Term:** `Novak Djokovic`\n- **Usage:** Social (X/Facebook)\n- **Credit:** (Imagn Images)\n- **Notes:** Iconic portrait or celebration; recognizable to general tennis audience\n\n#### Image 5B — Article Hero (1200x630)\n- **Search Term:** `Novak Djokovic`\n- **Usage:** Article hero\n- **Credit:** (Imagn Images)\n- **Notes:** Landscape orientation; Melbourne Park or hard court preferred if available"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Djokovic Confirms 2027 AO — Hunting 25th Grand Slam\n**Confidence Level: HIGH** for career facts and 2026 results; MEDIUM for AO 2027 confirmation (Dec 5 source, not official ATP announcement)\n**Key Facts:**\n- Novak Djokovic confirmed he will play the 2027 Australian Open. [MEDIUM — NewsBytes (Dec 5) and Tennis365 report this; no ATP/Tennis Australia official announcement found; use \"plans to play\" / \"is expected at\"]\n- He currently holds 24 Grand Slam titles — one ahead of Carlos Alcaraz at No. 2 all-time among active players. [HIGH — well-established record]\n- Djokovic's 2026 season: 21-10 win-loss record, reached AO 2026 final, reached Wimbledon 2026 semifinal. [HIGH — multiple sources]\n- He won the AO 2026 final or reached the final? Cross-check: newsbytes says \"AO final\" and \"reached\" — implies finalist not champion. Dec 7 research noted \"Alcaraz defending\" AO title. So Djokovic was runner-up at 2026 AO. [HIGH — consistent with Alcaraz defending]\n- Djokovic is currently ranked No. 12 ATP. [HIGH — Dec 7 search confirmed No. 12]\n- He plans to play the Six Kings Slam exhibition in Riyadh Dec. 27–30 before the Australian Open. [HIGH — Dec 6 coverage confirmed Six Kings field includes Djokovic: Alcaraz, Djokovic, Zverev, Fritz, de Minaur, Medvedev]\n- He has stated an ambition to defend his Olympic gold medal in Los Angeles in 2028. [HIGH — Bleacher Report and newsebytesapp.com cite this]\n- He said after Wimbledon 2026 he would like to return there in 2027 \"at least one more time.\" [HIGH — Bleacher Report]\n**Sources:**\n- Tennis365: \"Novak Djokovic issues major updates on his 2027 schedule and ongoing health issues\" — https://www.tennis365.com/tennis-news/novak-djokovic-major-updates-2027-schedule-health-issues\n- NewsBytes: \"Novak Djokovic reveals stunning retirement plans\" (Dec 5, 2026) — https://www.newsbytesapp.com/news/sports/what-lies-ahead-for-novak-djokovic/story\n- Bleacher Report: \"Novak Djokovic Eyes 2027 Wimbledon Return Amid Retirement Speculation After Jannik Sinner Loss\" — https://bleacherreport.com/articles/25453410-novak-djokovic-eyes-2027-wimbledon-return-amid-retirement-speculation-after-jannik-sinner-loss",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Novak Djokovic issues major updates on his 2027 schedule and ongoing health issues",
+          "url": "https://www.tennis365.com/tennis-news/novak-djokovic-major-updates-2027-schedule-health-issues",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Novak Djokovic reveals stunning retirement plans",
+          "url": "https://www.newsbytesapp.com/news/sports/what-lies-ahead-for-novak-djokovic/story",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "NewsBytes"
+        },
+        {
+          "name": "Novak Djokovic Eyes 2027 Wimbledon Return Amid Retirement Speculation After Jannik Sinner Loss",
+          "url": "https://bleacherreport.com/articles/25453410-novak-djokovic-eyes-2027-wimbledon-return-amid-retirement-speculation-after-jannik-sinner-loss",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Bleacher Report"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

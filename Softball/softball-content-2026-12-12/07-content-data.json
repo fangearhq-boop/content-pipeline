@@ -1,0 +1,266 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-12",
+  "compiled_at": "2026-12-12T10:14:22.962181+00:00",
+  "niche": {
+    "brand_name": "I Love Softball",
+    "brand_short": "ILS",
+    "content_prefix": "softball-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "The 72-Hour Sprint Is Live — Dead Period Ends Today",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "The NCAA dead period is over. At midnight December 12, in-person contact and campus visits resumed. The final 72-hour window of the December transfer portal sprint is now live. Programs still chasing targets can fly to players' hometowns, host official visits, and sit across a table from a recruit they've been recruiting entirely by phone since December 8. The portal closes December 15 — Saturday. Everything that happens in the next 72 hours decides who wins and who loses the December window.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "The NCAA dead period is over.\n\nIn-person contact resumed at midnight. Coaches can fly to players. Campus visits are back. The portal closes Saturday.\n\n72 hours. The December window gets decided right now.\n\n#Softball #TransferPortal",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball",
+            "#TransferPortal"
+          ],
+          "char_count": 231
+        },
+        {
+          "label": "Post 1-2",
+          "text": "What matters in the next 72 hours of the softball portal:\n\n— Saylor Davis commitment\n— LSU's pitcher search\n— OU's final answer\n— Arizona's last move\n— Any Power program surprises\n\nPortal closes Saturday night.\n\n#Softball #TransferPortal",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball",
+            "#TransferPortal"
+          ],
+          "char_count": 237
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-72-hour-sprint-is-live.html",
+        "headline": "The 72-Hour Sprint Is Live — Dead Period Ends, Final Window Opens",
+        "word_count": 644
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "The 72-Hour Sprint Is Live\n\n#### Image Concept 1 (Social — 1080x1350)\n**Type:** gemini / complete\n**Prompt:** Bold countdown graphic on dark navy background. Large text: \"72 HOURS\" in white block letters centered. Below: \"THE SPRINT IS LIVE\" in gold. Bottom text: \"Portal Closes December 15\" in smaller white. Subtle softball seam arc pattern at top and bottom. Clean, urgent, editorial feel. Bright lighting.\n**Caption overlay:** \"72 hours. Everything gets decided now.\"\n**Usage:** Story 1 social posts\n\n#### Image Concept 2 (Article hero — 1200x630)\n**Type:** gemini / complete\n**Prompt:** Split-screen editorial graphic. Left half: dark navy with text \"DEAD PERIOD OVER\" in bold white. Right half: bright gold with text \"72-HOUR SPRINT BEGINS\" in dark navy. Center dividing line with softball graphic. Professional sports broadcast aesthetic.\n**Usage:** Story 1 article hero\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "The 72-Hour Sprint Is Live — Dead Period Ends Today\n**Sources consulted:**\n- commitbound.com/softball/recruiting-calendar/dead-period — Dead period Dec 8–12; in-person contact prohibited\n- nextcommit.ai/blog/ncaa-transfer-portal-windows-2026-27 — Portal window Dec 1–15, 2026\n- Prior pipeline research (Dec 8–11 runs) — dead period start/end confirmed\n**Key Facts (HIGH confidence — multiple sources):**\n- NCAA DI softball dead period: December 8–12, 2026 (consistent with prior pipeline runs)\n- Dead period ends at midnight December 12 → in-person contact resumes\n- Portal window: December 1–15, 2026 — closes Saturday Dec 15\n- 72-hour window: Dec 12 through Dec 15 — the final live recruiting stretch\n- 147 total portal entries this window; approximately 4 uncommitted as of Dec 8\n- During dead period: phone/email/text/DM permitted; in-person contact/campus visits prohibited\n**Story angle confirmed:** Dead period ends today. Final sprint begins. Everything in the next 72 hours matters.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Saylor Davis — Day 12, Decision Window Opens Now",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Saylor Davis spent 11 days fielding phone calls and DMs. Today, the dead period ends. The Oklahoma State left-hander — three years of eligibility, the most coveted arm in the December window — can now be visited in person or take an official visit to campus. Arizona remains the frontrunner. Ole Miss, Auburn, and Texas A&M are still competing. Davis has been patient. The window to close her is exactly 72 hours.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Saylor Davis: 12 days in the portal.\n\nDead period ended at midnight. Arizona can now visit in person. Ole Miss, Auburn, and Texas A&M still competing.\n\nThree years of eligibility. The most coveted arm in this window.\n\nPortal closes Saturday. #Softball",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 251
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Arizona has been the frontrunner for Saylor Davis all December.\n\nToday, Caitlin Lowe can make her case in person for the first time.\n\nOSU LHP, 3 years of eligibility. The piece that takes Arizona to WCWS caliber.\n\n72 hours left. #Softball #ArizonaSoftball",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball",
+            "#ArizonaSoftball"
+          ],
+          "char_count": 255
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-02-saylor-davis-day-12.html",
+        "headline": "Saylor Davis — Day 12: The Dead Period Ends and the Final Clock Starts",
+        "word_count": 528
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Saylor Davis — Day 12\n\n#### Image Concept 3 (Social — 1080x1350)\n**Type:** gemini / complete\n**Prompt:** Clean stat card design on deep maroon background. Top: \"SAYLOR DAVIS\" in bold white letters. Middle: large \"DAY 12\" in gold, below it \"STILL UNCOMMITTED\" in white. Stat row at bottom: \"LHP • 3 YRS ELIGIBILITY • DEC 15 DEADLINE\". Subtle softball texture background. Urgent, clean ESPN-style graphic.\n**Usage:** Story 2 social posts\n\n#### Image Concept 4 (Article hero — 1200x630)\n**Type:** gemini / complete\n**Prompt:** Decision-room editorial graphic. Dark background with single desk lamp illuminating a notepad. Text overlay: \"SAYLOR DAVIS — 72 HOURS LEFT\". Muted, cinematic, high-tension feel. Oklahoma State crimson and Arizona red/navy color hints in background.\n**Usage:** Story 2 article hero\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Saylor Davis — Day 12, Decision Window Opens Now\n**Sources consulted:**\n- okstate.com (prior pipeline research) — Davis confirmed portal entry Dec 1\n- d1softball.com (prior pipeline research) — Davis Oklahoma State LHP, 3 years eligibility\n- Prior pipeline runs Dec 1–11 — Davis uncommitted throughout; Arizona frontrunner confirmed multiple days\n- NCAA portal tracker — uncommitted status as of Dec 11\n**Key Facts (HIGH confidence — confirmed across multiple days):**\n- Saylor Davis: Oklahoma State LHP, left-handed, 3 years eligibility remaining\n- Entered portal December 1, 2026 (Day 1 confirmed)\n- Day 12 today — still uncommitted as of Dec 11 pipeline\n- Arizona frontrunner throughout the window\n- Ole Miss, Auburn, Texas A&M all competing by phone during dead period\n- In-person visits now permitted Dec 12 — final push possible\n- Portal closes Dec 15 — 3 days remaining\n- OSU went 35-20 in 2026, missed WCWS\n**Story angle confirmed:** Day 12, dead period just ended. Final push begins in person. Decision expected within days.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Arizona Can Close the Chapter Now",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Arizona has done real work this window. Ryley Harrison (South Alabama, 2.41 ERA, 204K) is in. Kaylan Yoder (Liberty LHP) is in. Regan Shockey, the Big 12 Defensive Player of the Year, is returning. That is a real pitching staff. But Saylor Davis is the difference between a good Arizona rotation and a WCWS-caliber one. With the dead period over, Caitlin Lowe can now make her final push in person. Three days to close.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Arizona's December checklist:\n\n✅ Ryley Harrison — South Alabama (2.41 ERA, 204K)\n✅ Kaylan Yoder — Liberty LHP\n✅ Regan Shockey — Big 12 DPOY returning\n⬜ Saylor Davis — still the target\n\nDead period ended. 3 days left.\n\n#Softball #ArizonaSoftball",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball",
+            "#ArizonaSoftball"
+          ],
+          "char_count": 244
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-03-arizona-can-close-now.html",
+        "headline": "Arizona Can Close the Chapter Now — Three Days to Complete the Rotation",
+        "word_count": 481
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Arizona Portal Update\n\n#### Image Concept 5 (Social — 1080x1350)\n**Type:** gemini / complete\n**Prompt:** Checklist graphic on Arizona red and navy background. Title: \"ARIZONA'S PORTAL CHECKLIST\" in white. Four line items with checkbox icons: green checkmark \"Ryley Harrison — IN\", green checkmark \"Kaylan Yoder — IN\", green checkmark \"Regan Shockey — RETURNING\", empty box \"Saylor Davis — ?\". Bold clean typography. Sports graphic style.\n**Usage:** Story 3 social post\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Arizona Can Close the Chapter Now\n**Sources consulted:**\n- azdesertswarm.com — Kaylan Yoder (Liberty LHP) commits to Arizona Wildcats\n- Prior pipeline research — Ryley Harrison (South Alabama, 2.41 ERA, 204K) confirmed\n- Prior pipeline research — Regan Shockey Big 12 DPOY returning, Caitlin Lowe HC\n- Prior pipeline research — Arizona fall record 15-2\n**Key Facts (HIGH confidence):**\n- Ryley Harrison: South Alabama transfer; 2.41 ERA; 204K in 2026 — CONFIRMED IN\n- Kaylan Yoder: Liberty LHP — CONFIRMED IN (azdesertswarm.com)\n- Regan Shockey: Big 12 Defensive Player of the Year, returning to Arizona\n- Caitlin Lowe: Head coach\n- Arizona fall record: 15-2\n- Saylor Davis: Still the target that makes Arizona WCWS-caliber\n- Dead period ended — in-person visit/campus visit now possible\n- Portal closes Dec 15\n**Story angle confirmed:** Arizona's checklist is real work. Davis is the capstone. 72 hours to close.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Oklahoma Has 72 Hours to Complete the Roster",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Oklahoma has the No. 1 D1Softball class. Grace Wells and Sydney Kavan are both returning. Julianna Hutchens is enrolled. The question that has followed OU all December — where is the veteran pitching arm? — is now entering its final 72 hours. Miali Guachino (Ole Miss, 16-11, 3.43 ERA, 3 years eligibility) and Megan Lowry are capable. But Patty Gasso has shown she wants a proven ace. The window to find one closes Saturday.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Oklahoma's situation with 72 hours left:\n\n✅ No. 1 D1Softball class\n✅ Grace Wells (39 HR) returning\n✅ Sydney Kavan (2x WCWS MOP) returning\n✅ Hutchens enrolled\n⬜ Veteran pitching arm — still searching\n\nPortal closes Saturday.\n\n#Softball #OUSoftball",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball",
+            "#OUSoftball"
+          ],
+          "char_count": 246
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-oklahoma-72-hours.html",
+        "headline": "Oklahoma Has 72 Hours to Complete the Roster — The Final Pitcher Search",
+        "word_count": 522
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Oklahoma Portal Update\n\n#### Image Concept 6 (Social — 1080x1350)\n**Type:** gemini / complete\n**Prompt:** \"MISSING PIECE\" jigsaw puzzle graphic on crimson background. Five puzzle pieces assembled forming an OU softball outline, with one piece missing. Text: \"OKLAHOMA SOFTBALL\" at top, \"72 HOURS TO FIND THE MISSING PIECE\" at bottom in white. Gold accent color. Bold editorial sports design.\n**Usage:** Story 4 social post\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Oklahoma Has 72 Hours to Complete the Roster\n**Sources consulted:**\n- 247sports.com — \"Is Oklahoma softball closing in on a transfer portal pitcher?\" (Dec 2026)\n- si.com/college/oklahoma — \"OU Softball: Oklahoma Adds Two-Time All-American Pitcher\" (Berzon from LSU)\n- Prior pipeline research — Wells/Kavan returning confirmed; Hutchens enrolled; No. 1 D1Softball class\n- Prior pipeline research — Miali Guachino (Ole Miss, 16-11, 3.43 ERA, 3yr eligible)\n**Key Facts (HIGH confidence):**\n- OU: No. 1 D1Softball class (D1Softball rankings)\n- Grace Wells: 39 HR, NFCA Freshman of the Year — returning\n- Sydney Kavan: 2x WCWS MOP — returning\n- Julianna Hutchens: No. 1 overall recruit, reclassified, already enrolled\n- Sydney Berzon (prior cycle): two-time All-American from LSU — now on OU staff (prior add)\n- Miali Guachino: Ole Miss, 16-11 record, 3.43 ERA, 3 years eligibility — available\n- Patty Gasso: Head coach\n- Portal closes Dec 15 — 72-hour window now live for in-person contact\n**Story angle confirmed:** OU's roster ceiling depends on what happens in the next 72 hours.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Final Portal Scoreboard — 3 Days Left",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "With 3 days left and the dead period just ended, here are the final grades: Tennessee A (done — Mardjetko 16-3 returns, 9 starters, nothing needed), Florida A (done — all 14 eligible returning, Walton retention model intact), LSU B+ (Pickens twins + Winchell in, still needs pitcher to replace Heavener), Texas B+ (solid class, stable), Arizona B (Harrison + Yoder in, Shockey returns, still needs Davis to reach A), Oklahoma B (No. 1 class + Wells/Kavan returning, still needs veteran arm). Portal closes Dec 15. Final grades written Saturday.",
+      "posting_window": "8:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "December portal with 3 days left:\n\nTennessee A — done\nFlorida A — done, 14 returners\nLSU B+ — needs a pitcher\nTexas B+ — stable\nArizona B — Harrison/Yoder in, needs Davis\nOklahoma B — No. 1 class, needs an arm\n\nFinal grades Saturday.\n\n#Softball",
+          "posting_time": "8:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 244
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-final-portal-scoreboard.html",
+        "headline": "Final Portal Scoreboard — 3 Days Left, Grades as They Stand",
+        "word_count": 644
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Final Portal Scoreboard\n\n#### Image Concept 7 (Social — 1080x1350)\n**Type:** gemini / complete\n**Prompt:** Report card / scoreboard graphic on dark slate background. Title: \"DECEMBER PORTAL GRADES\" in bold white. Six rows with team name and letter grade: \"Tennessee — A\" (green), \"Florida — A\" (green), \"LSU — B+\" (yellow-green), \"Texas — B+\" (yellow-green), \"Arizona — B\" (yellow), \"Oklahoma — B\" (yellow). Clean table design, sports analytics aesthetic, white text. Bottom: \"3 DAYS LEFT\" in red.\n**Usage:** Story 5 social post"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Final Portal Scoreboard — 3 Days Left\n**Sources consulted:**\n- Prior pipeline research (Dec 5–11 runs) — grade framework established\n- Multiple sources — LSU adds Pickens twins + Winchell; Ali Heavener to Texas Tech confirmed\n- Prior research — Florida: all 14 eligible returning; Tim Walton HC; No. 4 SA class\n- Prior research — Tennessee: Sage Mardjetko 16-3 1.26 ERA returns; 9 starters back; Karen Weekly through 2030\n**Key Facts (HIGH confidence):**\n- **Tennessee:** Mardjetko (16-3, 1.26 ERA, NFCA First Team AA) returns senior year; 9 starters returning; Karen Weekly extended through 2030; zero portal needs — GRADE: A\n- **Florida:** All 14 eligible players returning; zero portal exits; No. 4 SA class; Tim Walton HC — GRADE: A\n- **LSU:** Pickens twins (Madison + Mackenzie) in; Mickey Winchell (Notre Dame) in; No. 1 SA class; Ali Heavener gone (Texas Tech, 2.81 ERA 128K); Beth Torina backed through 2028 — GRADE: B+ (needs pitcher)\n- **Texas:** Stable; lost Torres (D1Softball POY) but No. 1 SA preseason entering portal — GRADE: B+\n- **Arizona:** Harrison + Yoder in; Shockey returns; needs Davis — GRADE: B (would be A with Davis)\n- **Oklahoma:** No. 1 D1Softball class; Wells/Kavan returning; needs veteran arm — GRADE: B (would be A with proven ace)\n**Story angle confirmed:** Final grades with 3 days remaining. Saturday night closes the window.",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

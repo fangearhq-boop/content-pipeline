@@ -1,0 +1,494 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-05",
+  "compiled_at": "2026-12-05T11:22:59.474749+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Abu Dhabi GP Qualifying Day — Norris Leads Practice, McLaren-Red Bull Battle to the Wire",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Norris topped FP2 in Abu Dhabi. +0.141s over Verstappen.\n\nRussell P3 — but already said he won't be in the pole fight.\n\nQualifying is TODAY. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 156
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The final qualifying session of the 2026 F1 season is here.\n\nNorris vs Verstappen for pole at Yas Marina.\n\nOne last chance to set the grid. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 155
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-abu-dhabi-qualifying-norris-fp2-fastest-season-finale.html",
+        "headline": "Abu Dhabi GP Qualifying: Norris Leads Practice as Season Finale Showdown Approaches",
+        "word_count": 440
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 1B",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Abu Dhabi GP Qualifying Day / FP2 Results\n**Sources consulted:**\n- https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1\n- https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/\n- https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-free-practice-2-results\n- https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-fp2-practice-results-mclaren-lando-norris-max-verstappen/\n- https://blog.f1livepulse.com/2026-abu-dhabi-gp-fp2-results-norris-verstappen\n- https://www.crash.net/f1/results/1111876/1/2026-f1-abu-dhabi-grand-prix-friday-practice-results\n**Key facts (confidence):**\n- FP2: Norris P1 (1:25.178) — HIGH (multiple sources agree)\n- FP2: Verstappen P2 (1:25.319, +0.141s) — HIGH (multiple sources agree)\n- FP2: Russell P3 (+0.592s) — HIGH (multiple sources)\n- FP2: Leclerc P4 — HIGH (multiple sources)\n- FP2: Antonelli P5 — MEDIUM (from race notes)\n- FP1: Verstappen fastest overall — HIGH (multiple sources)\n- Qualifying scheduled Dec 5; Race Dec 6 — HIGH\n- Russell quote: \"After today, I don't think we'll be in the running\" for pole — MEDIUM (speedweek.com)\n- Last 11 Abu Dhabi GP winners qualified on pole — MEDIUM (single source, historical claim)\n**Story type:** FOLLOW UP (FP1 covered Dec 4)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "autosport.com",
+          "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "racingnews365.com",
+          "url": "https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-free-practice-2-results",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "speedcafe.com",
+          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-fp2-practice-results-mclaren-lando-norris-max-verstappen/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "blog.f1livepulse.com",
+          "url": "https://blog.f1livepulse.com/2026-abu-dhabi-gp-fp2-results-norris-verstappen",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "crash.net",
+          "url": "https://www.crash.net/f1/results/1111876/1/2026-f1-abu-dhabi-grand-prix-friday-practice-results",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "P3 Drivers Championship — Russell 282, Hamilton 275, Norris 274; Any of Three Can Finish Third",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Going into the season finale:\n\nRussell: 282 pts\nHamilton: 275 pts\nNorris: 274 pts\n\nJust 8 points separate P3 from P5. All three can still finish third. #F1",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 155
+        },
+        {
+          "label": "Post 2-2",
+          "text": "George Russell holds the edge for P3 in the drivers standings.\n\nBut Hamilton is 7 back and Norris is 8 back.\n\n25 points are available tomorrow. The championship isn't over. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 188
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-p3-drivers-championship-russell-hamilton-norris.html",
+        "headline": "Russell, Hamilton, Norris: The Three-Way P3 Drivers Title Fight Going to the Abu Dhabi Wire",
+        "word_count": 554
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2B",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "P3 Drivers Championship\n**Sources consulted:**\n- https://www.washingtonpost.com/sports/auto-racing/2026/12/04/f1-abu-dhabi-preview/96e1be3c-efd1-11f1-9a60-dca748881cec_story.html\n- https://sports.yahoo.com/f1/article/abu-dhabi-grand-prix-where-to-watch-the-formula-1-season-finale-race-this-weekend-schedule-how-to-stream-and-more-130000219.html\n- https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP\n**Key facts (confidence):**\n- Russell P3 championship: 282 pts — HIGH (multiple sources)\n- Hamilton P4 championship: 275 pts — HIGH (multiple sources)\n- Norris P5 championship: 274 pts — HIGH (multiple sources)\n- 25 pts available for race win — HIGH\n- Russell-Hamilton gap: 7 pts — HIGH (derived from confirmed standings)\n- Russell-Norris gap: 8 pts — HIGH (derived from confirmed standings)\n- Antonelli champion, Verstappen P2 secured — HIGH (multiple sources)\n**Story type:** FOLLOW UP (covered Dec 3-4)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "washingtonpost.com",
+          "url": "https://www.washingtonpost.com/sports/auto-racing/2026/12/04/f1-abu-dhabi-preview/96e1be3c-efd1-11f1-9a60-dca748881cec_story.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/f1/article/abu-dhabi-grand-prix-where-to-watch-the-formula-1-season-finale-race-this-weekend-schedule-how-to-stream-and-more-130000219.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "McLaren vs Red Bull Constructors P3 — Tied at 456 Points, $11 Million at Stake",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "McLaren and Red Bull are TIED at 456 constructors points.\n\n$11 million is on the line for whoever finishes third.\n\nIt all comes down to Abu Dhabi. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 162
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Norris was fastest in Abu Dhabi FP2. Verstappen was P2.\n\nMcLaren vs Red Bull. Tied in the standings.\n\nThis constructors battle could not be tighter. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 164
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-mclaren-red-bull-constructors-p3-tied-456-abu-dhabi.html",
+        "headline": "McLaren and Red Bull Tied at 456 Constructors Points — $11 Million Decided in Abu Dhabi",
+        "word_count": 425
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 3B",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "McLaren vs Red Bull Constructors P3\n**Sources consulted:**\n- https://sports.yahoo.com/f1/articles/abu-dhabi-gp-notebook-norris-180000696.html\n- https://britbrief.co.uk/sports/motorsport/f1-abu-dhabi-gp-qualifying-live-updates-and-key-stories.html\n**Key facts (confidence):**\n- McLaren: 456 pts — HIGH\n- Red Bull: 456 pts — HIGH (tied confirmed by multiple sources)\n- $11M prize difference between P3 and P4 constructors — MEDIUM (single source from prior pipeline runs; credible)\n- Ferrari P2 constructors secured — HIGH (mentioned in search results)\n- Norris and Piastri (McLaren) vs Verstappen (Red Bull) — HIGH\n**Story type:** FOLLOW UP (covered Dec 3-4)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/f1/articles/abu-dhabi-gp-notebook-norris-180000696.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "britbrief.co.uk",
+          "url": "https://britbrief.co.uk/sports/motorsport/f1-abu-dhabi-gp-qualifying-live-updates-and-key-stories.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Stroll Update — Back Pain, Crawford on Standby for Potential Abu Dhabi Debut",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Lance Stroll's Abu Dhabi GP start is still in doubt.\n\nBack pain forced him out of Qatar. Jak Crawford is on standby for his grand prix debut.\n\n#F1 #AbuDhabiGP #AstonMartin",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP",
+            "#AstonMartin"
+          ],
+          "char_count": 171
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-stroll-back-injury-crawford-abu-dhabi-standby.html",
+        "headline": "Stroll's Abu Dhabi Start in Doubt as Crawford Prepares for Potential Grand Prix Debut",
+        "word_count": 404
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Stroll Injury / Crawford Standby\n**Sources consulted:**\n- https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/\n- https://www.crash.net/f1/news/1111553/1/lance-stroll-doubt-abu-dhabi-gp-after-back-injury-forces-qatar-retirement\n- https://www.gpfans.com/en/f1-news/1093616/aston-martin-replace-lance-stroll-abu-dhabi-grand-prix-back-injury-qatar-retirement/\n- https://racingnews365.com/lance-strolls-abu-dhabi-gp-participation-in-doubt-after-back-injury\n- https://www.planetf1.com/news/lance-stroll-injury-aston-martin-fitness-update\n**Key facts (confidence):**\n- Stroll: lower back pain, retired Qatar GP — HIGH (multiple sources)\n- Stroll: record-equaling 14 DNFs this season — MEDIUM (single source count claim)\n- Crawford as replacement: confirmed by Krack — HIGH (multiple sources)\n- Crawford: 8 FP appearances (6 in 2026) — MEDIUM (single source)\n- Krack quote: \"no concerns\" about Crawford — HIGH\n- Aston Martin \"not relaxed\" about Stroll — HIGH\n**Story type:** FOLLOW UP (covered Dec 4)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "autosport.com",
+          "url": "https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "crash.net",
+          "url": "https://www.crash.net/f1/news/1111553/1/lance-stroll-doubt-abu-dhabi-gp-after-back-injury-forces-qatar-retirement",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gpfans.com",
+          "url": "https://www.gpfans.com/en/f1-news/1093616/aston-martin-replace-lance-stroll-abu-dhabi-grand-prix-back-injury-qatar-retirement/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "racingnews365.com",
+          "url": "https://racingnews365.com/lance-strolls-abu-dhabi-gp-participation-in-doubt-after-back-injury",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "planetf1.com",
+          "url": "https://www.planetf1.com/news/lance-stroll-injury-aston-martin-fitness-update",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Antonelli's Historic 2026 Season — Youngest Champion, 10 Wins, First Italian Since Ascari",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Kimi Antonelli. Youngest world champion in F1 history.\n\n10 wins. First Italian champion since 1953.\n\nOne race left — and it's already a celebration. #F1 #AbuDhabiGP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#F1",
+            "#AbuDhabiGP"
+          ],
+          "char_count": 164
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-antonelli-historic-2026-season-youngest-champion.html",
+        "headline": "Kimi Antonelli's Historic 2026 Season: Youngest Champion, 10 Wins, First Italian Title Since Ascari",
+        "word_count": 447
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 5B",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Antonelli Historic Season Review\n**Sources consulted:**\n- https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship\n- https://www.washingtonpost.com/sports/auto-racing/2026/12/04/f1-abu-dhabi-preview/96e1be3c-efd1-11f1-9a60-dca748881cec_story.html\n- https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP\n**Key facts (confidence):**\n- Antonelli: youngest F1 champion ever — HIGH (Wikipedia, multiple outlets)\n- Antonelli: 10 wins in 2026 — HIGH (multiple sources)\n- Clinched title: Mexico City — MEDIUM (from prior pipeline research confirmed by WashPost \"over a month ago\" timing)\n- 10th win: Qatar GP last week — HIGH (WashPost: \"added his 10th win of the year last week in Qatar\")\n- First Italian champion since Alberto Ascari (1953) — HIGH (Wikipedia, multiple sources)\n- Antonelli: second season F1 — HIGH (multiple sources)\n- Antonelli: 427 championship points — MEDIUM (from prior pipeline; not re-confirmed this run)\n**Story type:** FOLLOW UP (covered Dec 3-4)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "washingtonpost.com",
+          "url": "https://www.washingtonpost.com/sports/auto-racing/2026/12/04/f1-abu-dhabi-preview/96e1be3c-efd1-11f1-9a60-dca748881cec_story.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 9
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

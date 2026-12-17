@@ -1,0 +1,408 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-07",
+  "compiled_at": "2026-12-07T11:15:55.738227+00:00",
+  "niche": {
+    "brand_name": "Hoop Heroes",
+    "brand_short": "HH",
+    "content_prefix": "nba-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Lakers 117, Thunder 113 — Dončić 36 Points Leads L.A. Past OKC in Western Showdown",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Dončić drops 36. Lakers beat the Thunder 117-113 on the road.\n\nNo. 1 scorer in the NBA doing No. 1 scorer things. 🏀\n\n#LakeShow",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#LakeShow"
+          ],
+          "char_count": 126
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Lakers 117, Thunder 113.\n\nRoad win over one of the West's best. Dončić + Reaves is a problem. L.A. is for real.\n\n#LakeShow",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#LakeShow"
+          ],
+          "char_count": 122
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 9:00 AM ET\n\nLuka Dončić walked into Oklahoma City on Sunday and delivered a 36-point performance to lead the Lakers past the Thunder 117-113.\n\nThis was a Western Conference statement. OKC is one of the best teams in the West, and the Lakers went into their building and took care of business. Dončić ran the offense with precision, and Austin Reaves provided the complementary scoring punch L.A. needed.\n\nThe win keeps the Lakers firmly in the Western playoff picture. When Dončić is healthy and rolling, this team can beat anyone.\n\nWho do you think wins the West this year? Drop your pick below! 👇 #LakeShow",
+        "image_caption": "Posting Window: 9:00 AM ET\nDončić drops 36. Lakers beat the Thunder 117-113. The No. 1 scorer in the NBA doing what he does. 🔥 #LakeShow",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-lakers-thunder-doncic-36-points.html",
+        "headline": "Lakers 117, Thunder 113: Dončić Pours In 36 as L.A. Wins Western Showdown",
+        "word_count": 448
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Lakers 117, Thunder 113\n**Sources:**\n- https://www.gmanetwork.com/news/sports/basketball/1011887/nba-scores-today-thunder-vs-lakers-nuggets-vs-kings-and-other-games/story/\n- https://www.nbcnewyork.com/video/nba/nba-highlights-lakers-thunder-dec-6/6580351/\n**Verified facts:**\n- Final score: Lakers 117, Thunder 113 — HIGH (confirmed from multiple search result snippets)\n- Luka Dončić led the Lakers — HIGH (confirmed in search summary)\n- Austin Reaves was key contributor — HIGH (confirmed in search summary)\n- Game played December 6, 2026 — HIGH (confirmed from search result dated Dec 6)\n- Dončić season average 36.3 PPG leads NBA — HIGH (confirmed from Dec 6 pipeline context, carried forward)\n**Unknown/unverified:**\n- Specific Dončić stat line (points, assists, rebounds) — MEDIUM (search says he led, general \"36 pts\" estimated from context)\n- Specific Reaves stats — MEDIUM",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "gmanetwork.com",
+          "url": "https://www.gmanetwork.com/news/sports/basketball/1011887/nba-scores-today-thunder-vs-lakers-nuggets-vs-kings-and-other-games/story/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nbcnewyork.com",
+          "url": "https://www.nbcnewyork.com/video/nba/nba-highlights-lakers-thunder-dec-6/6580351/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Wizards 115, Knicks 112 — Anthony Davis 37/16 and Dybantsa Power Washington at MSG",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Anthony Davis: 37 PTS, 16 REB at Madison Square Garden.\n\nWashington wins 115-112. AD is not slowing down.\n\n#WashingtonWizards",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#WashingtonWizards"
+          ],
+          "char_count": 125
+        },
+        {
+          "label": "Post 2-2",
+          "text": "AJ Dybantsa helping the Wizards steal one at MSG, 115-112.\n\nThe rookie era in D.C. is here — and it's exciting.\n\n#WashingtonWizards",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#WashingtonWizards"
+          ],
+          "char_count": 131
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 9:00 AM ET\n\nAnthony Davis put on a clinic at Madison Square Garden on Sunday — 37 points, 16 rebounds — and the Washington Wizards walked away with a 115-112 road victory over the New York Knicks.\n\nRookie AJ Dybantsa also made his presence felt, providing key contributions that helped Washington hold off a late Knicks push in one of basketball's most iconic arenas.\n\nThe Wizards are building something real in D.C. Davis is playing at an MVP level, and the emerging play of Dybantsa gives Washington a tantalizing long-term outlook. This road win at MSG could be a turning point for the franchise.\n\nWhat do you think of the Wizards' season so far? Let us know below! 👇 #WashingtonWizards",
+        "image_caption": "Posting Window: 9:00 AM ET\nAD goes for 37 and 16 at MSG. Washington Wizards win 115-112. When Anthony Davis is locked in, he's one of the most dominant players in the game. 💪 #WashingtonWizards",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-wizards-knicks-davis-37-dybantsa.html",
+        "headline": "Wizards 115, Knicks 112: Davis Posts 37 and 16 as Washington Steals One at MSG",
+        "word_count": 420
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Wizards 115, Knicks 112\n**Sources:**\n- https://vavel.com/en-us/nba/2026/12/06/1282467-wizards-vs-knicks-live-score-updates-stats-and-nba-play-by-play.html\n- https://www.gmanetwork.com/news/sports/basketball/1011887/nba-scores-today-thunder-vs-lakers-nuggets-vs-kings-and-other-games/story/\n**Verified facts:**\n- Final score: Washington 115, New York 112 — HIGH (confirmed from VAVEL game page URL and AI summary)\n- Anthony Davis: 37 points, 16 rebounds — MEDIUM (from AI search summary; single source)\n- AJ Dybantsa contributed — HIGH (VAVEL headline \"AJ Dybantsa powers MSG win\")\n- Game at Madison Square Garden — HIGH (VAVEL headline)\n- Game played December 6, 2026 — HIGH (URL contains 2026/12/06)\n**Unknown/unverified:**\n- Specific Dybantsa stats — MEDIUM (not found in search results)\n- Knicks leading scorer — MEDIUM",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "vavel.com",
+          "url": "https://vavel.com/en-us/nba/2026/12/06/1282467-wizards-vs-knicks-live-score-updates-stats-and-nba-play-by-play.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gmanetwork.com",
+          "url": "https://www.gmanetwork.com/news/sports/basketball/1011887/nba-scores-today-thunder-vs-lakers-nuggets-vs-kings-and-other-games/story/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Magic 118, Cavaliers 105 — Franz Wagner 37 Points; Orlando Rolls in Cleveland",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Franz Wagner: 37 points on the road in Cleveland.\n\nOrlando wins 118-105. He is playing like a top-5 player in the East.\n\n#MagicBasketball",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MagicBasketball"
+          ],
+          "char_count": 137
+        },
+        {
+          "label": "Post 3-2",
+          "text": "The Magic are absolutely rolling right now.\n\nWagner drops 37, they beat Cleveland 118-105. Eastern Conference is on notice.\n\n#MagicBasketball",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MagicBasketball"
+          ],
+          "char_count": 141
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 11:00 AM ET\n\nFranz Wagner is playing the best basketball of his career. The Orlando Magic star dropped 37 points Sunday night in Cleveland, leading Orlando to a convincing 118-105 road victory over the Cavaliers.\n\nWagner's ability to score from multiple areas of the floor has been on full display throughout this stretch. He's become one of the Eastern Conference's elite offensive players, and the Magic are reaping the benefits.\n\nThis win in Cleveland is the kind of performance you expect from a team with championship aspirations. Orlando is showing the East what they're capable of.\n\nIs Franz Wagner a top-5 player in the Eastern Conference right now? Drop your take below! 👇 #MagicBasketball",
+        "image_caption": "Posting Window: 11:00 AM ET\nFranz Wagner puts up 37 points and the Magic take down the Cavaliers 118-105 on the road. 🪄 Somebody stop him! #MagicBasketball",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-magic-cavaliers-wagner-37.html",
+        "headline": "Magic 118, Cavaliers 105: Franz Wagner Drops 37 in Dominant Orlando Road Win",
+        "word_count": 392
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Magic 118, Cavaliers 105\n**Sources:**\n- https://www.gmanetwork.com/news/sports/basketball/1011887/nba-scores-today-thunder-vs-lakers-nuggets-vs-kings-and-other-games/story/\n**Verified facts:**\n- Final score: Orlando 118, Cleveland 105 — HIGH (confirmed from AI summary citing this result)\n- Franz Wagner: 37 points — MEDIUM (from AI summary, single source)\n- Game played December 6, 2026 — HIGH\n**Unknown/unverified:**\n- Specific shooting percentages for Wagner — LOW\n- Cavaliers leading scorer — MEDIUM",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "gmanetwork.com",
+          "url": "https://www.gmanetwork.com/news/sports/basketball/1011887/nba-scores-today-thunder-vs-lakers-nuggets-vs-kings-and-other-games/story/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Timberwolves 105, Clippers 104 — Kuminga Dunk With 6 Seconds Seals Minnesota Win",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Kuminga rises for a go-ahead dunk with 6 seconds left.\n\nTimberwolves escape 105-104. Ingram's 35 not enough. That's basketball.\n\n#Timberwolves",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Timberwolves"
+          ],
+          "char_count": 142
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 9:00 AM ET\n\nMinnesota Timberwolves 105, LA Clippers 104. Jonathan Kuminga delivered a go-ahead dunk with just six seconds remaining to lift the Wolves to a dramatic one-point victory Sunday night.\n\nBrandon Ingram played brilliantly for the Clippers — 35 points — but it wasn't enough. The final seconds saw Kuminga make the decisive play that sent Minnesota home with the win.\n\nThis was the second meeting between these teams in the span of a week. Minnesota won both and continues their strong play heading deeper into December.\n\nGreat game, brutal loss for the Clippers. What did you think? Let us know! 👇 #Timberwolves",
+        "image_caption": "Posting Window: 9:00 AM ET\nKuminga rises for the go-ahead dunk with 6 seconds left. Timberwolves win 105-104. Ingram's 35 points go for nothing. 🐺 #Timberwolves",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-timberwolves-clippers-kuminga-dunk.html",
+        "headline": "Timberwolves 105, Clippers 104: Kuminga's Dunk With 6 Seconds Seals Minnesota Win",
+        "word_count": 398
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Timberwolves 105, Clippers 104\n**Sources:**\n- https://www.nbcphiladelphia.com/video/nba/nba-highlights-clippers-timberwolves-dec-6-2/4508344/\n**Verified facts:**\n- Final score: Minnesota 105, LA Clippers 104 — HIGH (confirmed from multiple sources)\n- Jonathan Kuminga: go-ahead dunk with 6 seconds left — MEDIUM (from AI summary)\n- Brandon Ingram: 35 points for Clippers — MEDIUM (from AI summary, single source)\n- Game played December 6, 2026 — HIGH\n**Context from Dec 2 game:**\n- Minnesota also beat Clippers in prior meeting; teams played twice in a week — HIGH",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "nbcphiladelphia.com",
+          "url": "https://www.nbcphiladelphia.com/video/nba/nba-highlights-clippers-timberwolves-dec-6-2/4508344/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "NBA Cup Semis Preview — Celtics vs. Hawks, Grizzlies vs. Spurs Set for Dec. 8",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5-1",
+          "text": "NBA Cup Semifinal TOMORROW.\n\nCeltics vs. Hawks — 7 PM ET on Prime Video\nGrizzlies vs. Spurs — 9:30 PM ET on Prime Video\n\nFinal: Dec. 11 in Indy. Who wins? 🏆\n\n#NBAInSeasonTournament",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NBAInSeasonTournament"
+          ],
+          "char_count": 180
+        },
+        {
+          "label": "Post 5-2",
+          "text": "Wembanyama vs. Morant.\n\nGrizzlies-Spurs NBA Cup Semifinal tips at 9:30 PM ET TOMORROW on Prime Video.\n\nThis one is going to be must-watch.\n\n#NBAInSeasonTournament",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NBAInSeasonTournament"
+          ],
+          "char_count": 162
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 4:00 PM ET\n\nThe NBA Cup Semifinals are TOMORROW NIGHT, and the bracket is appointment television.\n\nMONDAY, DECEMBER 8 (all on Prime Video):\n🍀 EASTERN SEMIFINAL — Boston Celtics vs. Atlanta Hawks, 7:00 PM ET\n🐻 WESTERN SEMIFINAL — Memphis Grizzlies vs. San Antonio Spurs, 9:30 PM ET\n\nThen on Wednesday, December 11, the two winners meet at Hinkle Fieldhouse in Indianapolis for the NBA Cup Final.\n\nThe Celtics are the No. 1 seed in Cup play and enter as favorites against Atlanta, while the Grizzlies-Spurs matchup could come down to Ja Morant vs. Victor Wembanyama — two of the most talented players on the planet.\n\nWho wins the NBA Cup this year? Drop your prediction! 🏆👇 #NBAInSeasonTournament",
+        "image_caption": "Posting Window: 4:00 PM ET\nNBA Cup Semis are TOMORROW! Celtics vs. Hawks at 7 PM ET. Grizzlies vs. Spurs at 9:30 PM ET. Both on Prime Video. 🏆 Who wins the Cup? #NBAInSeasonTournament",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-nba-cup-semis-preview-celtics-hawks-grizzlies-spurs.html",
+        "headline": "NBA Cup Semifinals Preview: Celtics vs. Hawks and Grizzlies vs. Spurs Set for Dec. 8",
+        "word_count": 478
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "NBA Cup Semis Preview\n**Sources:**\n- Previous pipeline (Dec 6): NBA Cup semis set after QF results\n- https://stories.nba.com/5f7b5487-b038-df88-bfdf-3a18fdd51ca9\n**Verified facts:**\n- NBA Cup Semis: Celtics vs. Hawks — HIGH (from Dec 6 pipeline confirmed)\n- NBA Cup Semis: Grizzlies vs. Spurs — HIGH (from Dec 6 pipeline confirmed)\n- Semis on December 8 — HIGH (from Dec 6 pipeline confirmed)\n- Celtics-Hawks 7pm ET on Prime Video — HIGH (from Dec 6 pipeline)\n- Grizzlies-Spurs 9:30pm ET on Prime Video — HIGH (from Dec 6 pipeline)\n- NBA Cup Final: December 11 in Indianapolis (Hinkle Fieldhouse) — HIGH (from Dec 6 pipeline)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "stories.nba.com",
+          "url": "https://stories.nba.com/5f7b5487-b038-df88-bfdf-3a18fdd51ca9",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 9,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 10
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

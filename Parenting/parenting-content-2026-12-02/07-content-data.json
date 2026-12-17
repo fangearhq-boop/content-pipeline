@@ -1,0 +1,419 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-02",
+  "compiled_at": "2026-12-02T12:31:15.075404+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "CHE-US Magnetic Stick Figure Toy Recall (CPSC #27-096)",
+      "tier": 1,
+      "status": "",
+      "angle": "101,282 Amazon-sold magnetic stick figure toys recalled — arms/legs release high-powered magnets that can perforate intestines. Sold April 2025–August 2026 at $9–$18. Stop use, photo + email for full refund.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "RECALL: 101,282 CHE-US magnetic stick figure toys pulled from Amazon — arms and legs release high-powered magnets that can perforate intestines. CPSC #27-096. Sold Apr–Aug 2026, $9–$18. Stop use now. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#27",
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 259
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Have a CHE-US magnetic toy at home? 101,282 recalled over magnet-ingestion risk. CPSC #27-096. Email the company with a photo of the discarded toy for a full refund. ⚠️ #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#27",
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 228
+        }
+      ],
+      "facebook": {
+        "long_form": "If you've picked up a CHE-US magnetic stick figure or magnetic robot toy on Amazon in the last year and a half, here's what you need to know: 101,282 of them have been recalled by the CPSC.\n\nThe hazard is a serious one. When you pull the arms or legs apart, they release high-powered magnets that look small enough to swallow. If a child ingests more than one, the magnets can attract each other through the intestinal wall — which can cause perforations that require emergency surgery. It's the kind of injury that happens fast and doesn't look dangerous until it already is.\n\nThese were sold on Amazon from April 2025 through August 2026, priced between $9 and $18. The recall number is CPSC #27-096. No injuries have been reported, but the CPSC wants these gone.\n\nWhat to do: stop using it now. Take a photo of the product after you've discarded it and email it to the company for a full refund. You can find the contact email in the recall notice at cpsc.gov.\n\nDo you have any magnetic toys like this at home? 🧲\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-che-us-magnetic-toy-recall-cpsc-27-096.html",
+        "headline": "CHE-US Magnetic Stick Figure Toys Recalled: 101,282 Units, High-Powered Magnets Can Break Off",
+        "word_count": 539
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "CHE-US Magnetic Stick Figure Toy Recall (CPSC #27-096)\n**Sources:**\n- CPSC: \"CHE-US Recalls Magnetic Robot Toys Due to Risk of Serious Injury or Death from Magnet Ingestion, Violate Mandatory Standard for Toys\" — https://www.cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys [OFFICIAL]\n- Karmactive: \"CHE-US Magnet Toy Recall: 101,282 Amazon units, Ingestion Hazard\" — https://www.karmactive.com/che-us-magnet-toy-recall-101282-amazon-ingestion/\n- Around Prague: \"CHE-US Magnetic Robot Toys Recall — Magnets Can Come Loose From Figures\" — https://aroundprague.cz/en/news/us/che-us-magnetic-robot-toys-recall-magnets-can-come-loose-from-figures\n**Key Facts:**\n- Recall number: 27-096 [HIGH — CPSC official; \"27-092\" cited by one outlier source discarded]\n- Announced: November 19, 2026 [HIGH]\n- Recalling firm: Guangzhou Shian Trading Co., dba CHE-US / CHESLICR [HIGH]\n- Product: CHE-US Magnetic Stick Figure / Magnetic Robot Toys [HIGH]\n- Units recalled: approximately 101,282 [HIGH]\n- Sold: Amazon.com, April 2025 – August 2026 [HIGH]\n- Price: $9–$18 [HIGH]\n- Hazard: Arms and legs release high-powered magnets when pulled apart; ingestion of multiple magnets can perforate intestines — risk of serious injury or death [HIGH]\n- Injuries/deaths: None reported [HIGH]\n- Remedy: Stop use immediately; send photo of discarded product to firm's email contact for full refund [HIGH]\n**Confidence Notes:**\n- All key facts sourced from CPSC official recall notice. HIGH confidence across all primary details.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "CHE-US Recalls Magnetic Robot Toys Due to Risk of Serious Injury or Death from Magnet Ingestion, Violate Mandatory Standard for Toys",
+          "url": "https://www.cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | datory Standard for Toys\"",
+          "url": "https://www.cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "CHE-US Magnet Toy Recall: 101,282 Amazon units, Ingestion Hazard",
+          "url": "https://www.karmactive.com/che-us-magnet-toy-recall-101282-amazon-ingestion/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Karmactive"
+        },
+        {
+          "name": "CHE-US Magnetic Robot Toys Recall — Magnets Can Come Loose From Figures",
+          "url": "https://aroundprague.cz/en/news/us/che-us-magnetic-robot-toys-recall-magnets-can-come-loose-from-figures",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Around Prague"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "D11 Bond 4A Passes — First in 20 Years",
+      "tier": 1,
+      "status": "",
+      "angle": "Colorado Springs School District 11's $775 million bond (Ballot Issue 4A) passed November 2026 with ~51% yes — first D11 bond approved in 20 years (since 2004). Money funds school construction and renovations.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "D11's $775 million bond just passed — first approval in 20 years. Ballot Issue 4A: ~51% yes. Money goes toward school construction and renovations across Colorado Springs School District 11. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 250
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Colorado Springs voters hadn't approved a D11 school bond since 2004. Last month they said yes — $775 million to rebuild and renovate schools. What it means for families. 🏫 #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 232
+        }
+      ],
+      "facebook": {
+        "long_form": "Colorado Springs School District 11 just made history. Last month, D11 voters approved Ballot Issue 4A — a $775 million bond measure — with about 51% of the vote. It's the first time D11 voters have approved a school bond since 2004. 🏫\n\nThat's 20 years of deferred maintenance, aging buildings, and overcrowded spaces that the district couldn't fund through operating budgets alone. The bond money will go toward school construction and renovation across the district — the kind of physical infrastructure work that shapes what a school day actually looks and feels like for kids.\n\nFor families in D11, this is real: newer buildings, updated facilities, and repairs that have been on the list for a generation. The repayment will come through property taxes over the next 25 to 30 years, with an estimated total of about $1.48 billion once interest is included.\n\nIt won't happen overnight — bond-funded construction takes years to plan and build. But the vote says Colorado Springs families want better school buildings, and they're willing to invest in them.\n\nWhat do you think about the D11 bond passing — what are you hoping to see improved first?\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-d11-bond-4a-passes-first-in-20-years.html",
+        "headline": "D11's $775 Million Bond Passes: First School Bond Approval in 20 Years for Colorado Springs",
+        "word_count": 601
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "D11 Bond 4A Passes — First in 20 Years\n**Sources:**\n- The Gazette: \"Early results show D-11's first approval of bond measure in 20 years\" — https://gazette.com/2026/11/03/early-results-show-d-11s-first-approval-of-bond-measure-in-20-years/\n- The Gazette: \"2026 midterm results — El Paso County, Colorado Springs ballot measures\" — https://gazette.com/2026/11/04/2026-midterm-results-el-paso-county-colorado-springs-ballot-measures/\n- D11 official bond page — https://www.d11.org/bond/home [OFFICIAL]\n**Key Facts:**\n- Bond measure: Ballot Issue 4A, $775 million [HIGH]\n- Election: November 2026 general election [HIGH]\n- Result: approximately 51% yes (Gazette election-night: 51.31%; KKTV: 51.7%) [HIGH — consistent across sources]\n- Last D11 bond passed: 2004 (~22 years ago) [HIGH — Gazette: \"first approval... in 20 years\"]\n- Purpose: School buildings — construction, renovation, facilities improvements [HIGH]\n- Total repayment estimate: approximately $1.48 billion over ~25–30 years [MEDIUM — from voter guide coverage]\n**Confidence Notes:**\n- Vote percentage from Gazette election night/final results. Official result consistent with KKTV reporting.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "D11 official bond page",
+          "url": "https://www.d11.org/bond/home",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "| MEDIUM | School District | d11 | - D11 official bond page",
+          "url": "https://www.d11.org/bond/hom",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "Early results show D-11's first approval of bond measure in 20 years",
+          "url": "https://gazette.com/2026/11/03/early-results-show-d-11s-first-approval-of-bond-measure-in-20-years/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "The Gazette"
+        },
+        {
+          "name": "2026 midterm results — El Paso County, Colorado Springs ballot measures",
+          "url": "https://gazette.com/2026/11/04/2026-midterm-results-el-paso-county-colorado-springs-ballot-measures/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "The Gazette"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Cheyenne Mountain Zoo Electric Safari (Dec 4–Jan 1)",
+      "tier": 2,
+      "status": "",
+      "angle": "Annual holiday light spectacular at the zoo — Dec 4, 2026 through Jan 1, 2027 (closed Dec 24). Tickets online only at cmzoo.org; starts around $80/person; dates sell out.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Electric Safari at Cheyenne Mountain Zoo opens THIS Thursday, Dec 4 — holiday lights and animals through Jan 1. Tickets online only at cmzoo.org. Popular dates are selling out. 🦒 #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 238
+        }
+      ],
+      "facebook": {
+        "long_form": "Electric Safari at Cheyenne Mountain Zoo opens this Thursday, December 4 — and if you haven't grabbed tickets yet, now is the time.\n\nThe annual holiday light event runs evenings through January 1, 2027 (closed December 24). The zoo transforms into a walk-through light display after dark, so you're seeing the animals and the exhibits in a completely different way than your average zoo visit. It's a genuinely fun evening outing, and it's one of those Colorado Springs events that tends to sell out before people realize they needed to book. 🦒✨\n\nTickets are online only at cmzoo.org — no walk-ups. Peak weekend dates tend to go first, so if you're thinking about the weekend of December 12 or the week before Christmas, those fill up fast.\n\nWe'll put a link to the ticket page in the first comment.\n\nHave you done Electric Safari before? What's your family's favorite part of it?\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-cheyenne-mountain-zoo-electric-safari-2026.html",
+        "headline": "Electric Safari at Cheyenne Mountain Zoo 2026: Dates, Tickets, and What to Know Before You Go",
+        "word_count": 496
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Cheyenne Mountain Zoo Electric Safari\n**Sources:**\n- Visit COS: \"Guide to Electric Safari at Cheyenne Mountain Zoo\" — https://www.visitcos.com/blog/guide-to-electric-safari-at-cheyenne-mountain-zoo/ [OFFICIAL-ish, local tourism authority]\n- Deep Arrival: \"Cheyenne Mountain Zoo Electric Safari December 4, 2026\" — https://deeparrival.com/news/cheyenne-mountain-zoo-electric-safari-december-4-2026/\n- cmzoo.org — official booking site (tickets sold out quickly; not all event details published directly)\n**Key Facts:**\n- Event: Annual holiday light spectacular at the zoo, evenings only [HIGH]\n- Dates: December 4, 2026 – January 1, 2027; closed December 24 [HIGH — visitcos.com + deeparrival consistent]\n- Tickets: Online only at cmzoo.org; no walk-ups allowed; popular dates sell out [HIGH]\n- Price: Starting around $80 per person; peak dates higher [MEDIUM — from third-party listings]\n- Evening event: approximately 5:30 PM start [MEDIUM — from reseller listings, not official]\n**Confidence Notes:**\n- Dates confirmed by multiple independent sources consistent with cmzoo.org annual event. Price range MEDIUM (official pricing may vary); recommend readers check cmzoo.org directly for exact pricing.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Guide to Electric Safari at Cheyenne Mountain Zoo",
+          "url": "https://www.visitcos.com/blog/guide-to-electric-safari-at-cheyenne-mountain-zoo/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Visit COS"
+        },
+        {
+          "name": "Cheyenne Mountain Zoo Electric Safari December 4, 2026",
+          "url": "https://deeparrival.com/news/cheyenne-mountain-zoo-electric-safari-december-4-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Deep Arrival"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Old Colorado City Christkindlmarket",
+      "tier": 2,
+      "status": "",
+      "angle": "FREE German-style Christmas market at Bancroft Park, 2408 W. Colorado Ave. Runs Dec 4–6, 9–13, 16–23. Noon–8pm daily. Free shuttle runs select Saturdays/Sundays.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Old Colorado City's FREE Christkindlmarket starts THIS Thursday — Bancroft Park, 2408 W. Colorado Ave, noon–8pm through Dec 23. Free shuttle on select weekends. 🎄 #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 222
+        }
+      ],
+      "facebook": {
+        "long_form": "If your family is looking for something free and festive this week, Old Colorado City's Christkindlmarket opens this Thursday.\n\nThe market runs at Bancroft Park (2408 W. Colorado Ave) from noon to 8pm, December 4–6, then 9–13, then 16–23. It's a German-style Christmas market — vendors selling handmade goods, food, mulled cider, and holiday decorations in an outdoor walkable setting. Admission is free, so you're not committed to spending anything just by showing up. 🎄\n\nThe free shuttle runs on select weekends (December 6, 12, 13, 19, and 20) from downtown Colorado Springs, which is worth knowing if parking in Old Colorado City feels like a lot on a busy market weekend.\n\nThis Saturday, December 6, is the first full weekend — probably the best day to scope it out before the crowds ramp up closer to Christmas.\n\nHas your family been to the OCC Christkindlmarket before? What's worth getting there?\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-occ-christkindlmarket-2026-free-family-event.html",
+        "headline": "Old Colorado City Christkindlmarket 2026: Free Entry, Noon to 8pm, Dec 4–23",
+        "word_count": 561
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Old Colorado City Christkindlmarket\n**Sources:**\n- OCC Christkindlmarket official site — https://www.occchristkindlmarket.com/ [OFFICIAL]\n- Peak Radar: \"Old Colorado City Christkindlmarket 2026\" — https://peakradar.com/event/old-colorado-city-christkindlmarket-2/\n- Shop Old Colorado City: \"OCC Christkindlmarket\" — https://www.shopoldcoloradocity.com/events/occ-christkindlmarket-8ccpd-87zgg-2sp2t-6lda6\n**Key Facts:**\n- Event: German-style Christmas market with vendors, food, drinks [HIGH]\n- Location: Bancroft Park, 2408 W. Colorado Ave, Old Colorado City [HIGH]\n- Dates: December 4–6, 9–13, 16–23, 2026 [HIGH — from official site and Peak Radar consistent]\n- Hours: 12:00 PM – 8:00 PM daily [HIGH]\n- Admission: FREE (food, drink, shopping have individual costs) [HIGH]\n- Free shuttle: Runs Dec 6, 12, 13, 19, 20 from downtown COS [HIGH]\n**Confidence Notes:**\n- All key dates and facts confirmed from official market site and local event calendar. HIGH confidence.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "OCC Christkindlmarket official site",
+          "url": "https://www.occchristkindlmarket.com/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Old Colorado City Christkindlmarket 2026",
+          "url": "https://peakradar.com/event/old-colorado-city-christkindlmarket-2/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Peak Radar"
+        },
+        {
+          "name": "OCC Christkindlmarket",
+          "url": "https://www.shopoldcoloradocity.com/events/occ-christkindlmarket-8ccpd-87zgg-2sp2t-6lda6",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Shop Old Colorado City"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "SHEIN Baby Rattle & Teether Recall (CPSC #27-083)",
+      "tier": 2,
+      "status": "",
+      "angle": "2,657 SHEIN baby rattle and teether sets recalled — purple and orange knobs detach, choking hazard for children under 3. Sold on US.Shein.com Nov 2025–July 2026. Full refund available.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "RECALL: 2,657 SHEIN baby rattle and teether sets pulled — purple and orange knobs can detach, choking hazard for kids under 3. CPSC #27-083. Sold on US.Shein.com Nov 2025–Jul 2026. Contact SHEIN for refund. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#27",
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 266
+        }
+      ],
+      "facebook": {
+        "long_form": "If you've ordered baby toys from SHEIN in the past year, there's a recall to know about.\n\nSHEIN Distribution Corporation has recalled approximately 2,657 baby rattle and teether toy sets. The sets are 7-piece pastel-colored toys with different shapes. The issue is with the purple and orange knobs — they can detach from the toy, creating a choking hazard for children under 3. This violates the mandatory small parts ban for infant and toddler products. ⚠️\n\nThe recall is CPSC #27-083. These were sold exclusively on US.Shein.com between November 2025 and July 2026, for about $10. No injuries have been reported.\n\nIf you have one, stop using it and contact SHEIN to confirm disposal and get a full refund. You can identify the product by the SKU on the packaging: sk25070936134444119. Full details are available at cpsc.gov.\n\nDid you pick up any baby toys from SHEIN this year? Worth a quick check.\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-shein-baby-rattle-teether-recall-cpsc-27-083.html",
+        "headline": "SHEIN Baby Rattle and Teether Sets Recalled: Choking Hazard for Children Under 3 (CPSC #27-083)",
+        "word_count": 503
+      },
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "SHEIN Baby Rattle & Teether Recall (CPSC #27-083)\n**Sources:**\n- CPSC: \"SHEIN Distribution Corporation Recalls Baby Rattle and Teether Toy Sets Due to Risk of Serious Injury or Death from Choking, Violate Mandatory Small Parts Ban\" — https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Baby-Rattle-and-Teether-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Small-Parts-Ban [OFFICIAL]\n- Karmactive: \"SHEIN Baby Rattle Teether Recall CPSC 27-083\" — https://www.karmactive.com/shein-baby-rattle-teether-recall-cpsc-27-083\n- Newsbreak: \"About 2,657 SHEIN Baby Rattle and Teether Sets Are Recalled Because Purple and Orange Knobs Can Detach\" — https://www.newsbreak.com/crafting-your-home-355087212/5010523107039-about-2-657-shein-baby-rattle-and-teether-sets-are-recalled-because-purple-and-orange-knobs-can-detach\n**Key Facts:**\n- Recall number: 27-083 [HIGH — CPSC official, confirmed by multiple secondary sources]\n- Announced: November 12, 2026 [HIGH]\n- Recalling firm: SHEIN Distribution Corporation, Los Angeles, CA [HIGH]\n- Product: Baby rattle and teether toy sets (7-piece sets, pastel colors/shapes) [HIGH]\n- SKU: sk25070936134444119 (upper right corner of packaging label) [HIGH]\n- Units recalled: approximately 2,657 [HIGH — recall notice figure; one CSV entry showing 644 Amazon units discarded as inconsistent]\n- Sold: US.Shein.com, November 2025 – July 2026 [HIGH]\n- Price: approximately $10 [HIGH]\n- Hazard: Purple and orange knobs can detach — choking hazard for children under 3; violates mandatory small parts ban [HIGH]\n- Injuries/incidents: None reported [HIGH]\n- Remedy: Stop use; contact SHEIN for full refund (must confirm disposal) [HIGH]\n**Confidence Notes:**\n- All key facts from CPSC official recall notice. HIGH confidence. Discrepancy (644 Amazon units vs 2,657 Shein.com units) resolved by using recall-notice figures consistently.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "SHEIN Distribution Corporation Recalls Baby Rattle and Teether Toy Sets Due to Risk of Serious Injury or Death from Choking, Violate Mandatory Small Parts Ban",
+          "url": "https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Baby-Rattle-and-Teether-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Small-Parts-Ban",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | andatory Small Parts Ban\"",
+          "url": "https://www.cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "SHEIN Baby Rattle Teether Recall CPSC 27-083",
+          "url": "https://www.karmactive.com/shein-baby-rattle-teether-recall-cpsc-27-083",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Karmactive"
+        },
+        {
+          "name": "About 2,657 SHEIN Baby Rattle and Teether Sets Are Recalled Because Purple and Orange Knobs Can Detach",
+          "url": "https://www.newsbreak.com/crafting-your-home-355087212/5010523107039-about-2-657-shein-baby-rattle-and-teether-sets-are-recalled-because-purple-and-orange-knobs-can-detach",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Newsbreak"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-07",
+  "compiled_at": "2026-12-07T09:17:53.416480+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Lockout Day 6 — San Diego Went Dark (Tier 1)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "The Winter Meetings were supposed to open in San Diego TODAY. Three days of trades, signings, and momentum.\n\nNOTHING. Zero meetings, zero movement. The lockout canceled all of it.\n\nOwners want a $258.2M cap. MLBPA has $519M war chest and says no. Day 6 of a siege.\n\n#Cubs",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "CBS Sports lockout timeline",
+          "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/hours-after-mlb-starts-lockout-union-head-vows-138603386",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25541635-when-mlb-players-feel-owners-will-cave-lockout-revealed-new-rumors-amid-salary-cap-debate",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Dodger Blue (Trump comment, Dec. 6)",
+          "url": "https://dodgerblue.com/donald-trump-willing-to-get-involved-in-mlb-lockout-negotiations-after-fight/2026/12/06/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "MLB.com lockout announcement",
+          "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Minor League Rule 5 Draft Tuesday (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "The MLB portion of the Rule 5 Draft: POSTPONED indefinitely. The lockout froze it.\n\nThe minor league phase? Still on — online, Tuesday, Dec. 9. Minor leaguers aren't MLBPA members.\n\nCubs protected Jaxon Wiggins + Brody McCullough pre-lockout. 2 arms safe. Farm intact.\n\n#Cubs",
+          "posting_time": "7:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 275
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "Dodger Blue (Dec. 3)",
+          "url": "https://dodgerblue.com/mlb-phase-of-2026-rule-5-draft-indefinitely-postponed/2026/12/03/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com/mlb/articles/rule_5_draft_postponed_indefinitely/s1_13237_44655014",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Bleacher Nation 2021 precedent",
+          "url": "https://www.bleachernation.com/cubs/2021/12/06/there-will-be-a-portion-of-the-rule-5-draft-this-week/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "MLB.com 40-man",
+          "url": "https://www.mlb.com/news/cubs-add-prospects-jaxon-wiggins-brody-mccullough-to-40-man-roster",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Cubs Corner Outfield — The Frozen Question (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Cubs' 2027 corner outfield: Sato (.306/.383/.609, 39 HRs) is locked in. The other corner?\n\nSuzuki is gone (Padres). Happ — 24 HRs, 4 Gold Gloves — is FROZEN in free agency by the lockout.\n\nShaw + Ramírez are the internal answer. Good players. Unproven corner bats.\n\n#Cubs",
+          "posting_time": "8:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "MLB.com internal options",
+          "url": "https://www.mlb.com/news/internal-options-to-fill-cubs-corner-outfield-spots",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Sun-Times Nov. 11",
+          "url": "https://chicago.suntimes.com/cubs/2026/11/11/cubs-free-agents-mlb-offseason-left-field-right-field-catcher-ian-happ-seiya-suzuki-carson-kelly-miguel-amaya-pedro-ramirez-matt-shaw",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "MLB.com needs after Sato/Rogers",
+          "url": "https://www.mlb.com/redsox/news/cubs-2027-roster-after-deals-with-teruaki-sato-trevor-rogers",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Cubs Rotation Reality — Five Arms, Two in the ICU (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The 2027 Cubs rotation floor: Rogers (5yr/$120M) + Itoh (3.18 ERA, 159 K in 172 IP) + Assad holding the bridge.\n\nThe ceiling: Horton is back in JULY. Brown is out for Opening Day. Five arms healthy = elite staff.\n\nThe question isn't the ceiling. It's surviving until JULY.\n\n#Cubs",
+          "posting_time": "9:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 279
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "Heavy.com (Horton TJ)",
+          "url": "https://heavy.com/sports/mlb/chicago-cubs/cade-horton-return-timeline-second-tommy-john-surgery/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "MLB.com (Hoyer on Horton)",
+          "url": "https://www.mlb.com/news/jed-hoyer-on-cade-horton-injury-cubs-rotation",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Sun-Times (Rogers + Sato deal)",
+          "url": "https://chicago.suntimes.com/cubs/2026/11/24/cubs-free-agents-trevor-rogers-teruaki-sato-jed-hoyer-mlb-offseason-contract-salary-payroll-trade-rumors",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "NBC Sports (Horton TJ)",
+          "url": "https://www.nbcsports.com/mlb/news/cubs-ace-cade-horton-headed-for-elbow-surgery-will-miss-the-rest-of-the-2026-season",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "SI.com (Horton 2nd TJ blueprint)",
+          "url": "https://www.si.com/mlb/cubs/onsi/cade-horton-has-blueprint-for-2nd-tommy-john-comeback-sitting-in-the-dugout",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Nightly Recap Longform — Day 6 Digest (Tier 2 recap)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "🔒 LOCKOUT DAY 6 — What matters tonight:\n\nTHE MEETINGS THAT WEREN'T: Today was supposed to be Day 1 of the Winter Meetings in San Diego. The hotel ballrooms that should be buzzing with executives, agents, and trade calls are empty. No signings. No Rule 5 Draft. No business. The lockout turned baseball's busiest week into a ghost convention.\n\nWHERE TALKS STAND: Nothing. Owners want a $258.2M cap and $180.2M floor starting in 2028. MLBPA has $519M in its war chest and a union chief who vowed players won't be \"bullied.\" New reports suggest players believe owners will eventually cave. Owners filed a preemptive lawsuit. Trump promised involvement. Nobody has sat down. Day 6, Day 0 of real progress.\n\nRULE 5 ON TUESDAY: The MLB major league phase is postponed indefinitely. But the minor league phase runs online this Tuesday, Dec. 9. Cubs already protected Jaxon Wiggins + Brody McCullough — the two arms they needed to keep safe. Farm system stays intact.\n\nCORNER OF UNSOLVED: Sato (.306/.383/.609, 39 HRs) is locked in for one spot. The other? Happ (24 HRs, 4 Gold Gloves) is in free agency and can't sign until this ends. Shaw and Ramírez are the internal plan — both unproven as corner-OF regulars. This question is officially frozen.\n\nROTATION MATH: Rogers (5yr/$120M) leads. Itoh (3.18 ERA, 159 K) is a legit No. 2. Assad is the only healthy returning arm. Horton is out until July. Brown is out for Opening Day. The bridge from Opening Day to July is Assad. That's a lot to ask of one man.\n\nThe 2027 Cubs are good on paper. The lockout is making sure nobody finds out until it ends.\n\n#Cubs",
+          "posting_time": "10:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 1599
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 5, Post 5: 1599 chars (over 280 limit)"
+    ],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

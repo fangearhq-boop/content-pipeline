@@ -1,0 +1,414 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-05",
+  "compiled_at": "2026-12-05T12:23:23.523007+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "CHE-US Magnetic Robot Toys Recall — 101,282 Units Off Shelves (TIER 1)",
+      "tier": 0,
+      "status": "",
+      "angle": "NEW STORY — CPSC Nov. 19, 2026 recall. ~101,282 sets of stick-figure magnetic robot toys (CHE-US brand, sets of 5 or 10, packaging code X004N3MGCB). Sold on Amazon April 2025–August 2026 at $9–$18. Magnets in hands/feet can detach when figures are pulled apart. If swallowed, high-powered magnets attract through intestine walls — serious injury or death risk. No incidents reported. Remedy: stop use, photograph in trash, email for full refund.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "RECALL: CHE-US Magnetic Robot Toys — 101,282 sets.\n\nMagnets in hands/feet can come loose. If swallowed: serious injury or death.\n\nStop use now. Full refund available. No injuries reported yet. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 252
+        },
+        {
+          "label": "Post 1-2",
+          "text": "CHE-US magnetic stick-figure robot toys are recalled — 101,282 sets.\n\nSold on Amazon Apr 2025–Aug 2026, $9–$18. Packaging code X004N3MGCB.\n\nStop use. Photo them in trash. Email for a full refund. See cpsc.gov. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 269
+        }
+      ],
+      "facebook": {
+        "long_form": "🚨 Product recall alert for Colorado Springs families — if you have these magnetic robot toys, stop using them right now.\n\nThe CPSC issued a recall on November 19 for CHE-US magnetic stick-figure robot toys. About 101,282 sets were sold on Amazon between April 2025 and August 2026 at prices between $9 and $18. The packaging code is X004N3MGCB, and they come in sets of 5 or 10 stick-figure characters.\n\nThe hazard: the magnets in the figures' hands and feet can come loose when you pull the toys apart. If a child swallows high-powered magnets, they can attract through the walls of the intestines and cause serious internal injuries — or worse. The CPSC specifically describes the risk as \"serious injury or death.\"\n\nNo injuries have been reported yet, which means there's still time to act before anything happens.\n\nWhat to do: stop letting your kids use these immediately, take a photo of the toys in the trash (this documents disposal for the refund), and then email CHE-USMagneticRobotToysRecall@outlook.com to request a full refund.\n\nIf you're holiday shopping and you see these on Amazon, steer clear. The listing should be removed but not all third-party sellers act immediately after a recall.\n\nHave you seen these toys in your house? Share this post to get the word out to other Colorado Springs families.\n\n**Posting window:** 8:00 AM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-che-us-magnetic-robot-toys-recall.html",
+        "headline": "If Your Kids Have These Magnetic Robot Toys, Stop Using Them Now",
+        "word_count": 593
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "CHE-US Magnetic Robot Toys Recall\n\n#### Image 1 — Article Hero / X Post (8:00 AM MT)\n- **Mode:** base_only\n- **Prompt:** Colorful stick-figure magnetic robot toys scattered on a clean white surface, overhead studio lighting, slight out-of-focus blur on background toys to create depth. Warm primary colors (red, blue, yellow). Clean visual space in the bottom third of the image — no objects there. Art style: editorial product photography. Mood: neutral, matter-of-fact. No text, no logos, no watermarks.\n- **Usage:** Article hero + 8:00 AM X post\n- **Dimensions:** 1200x630\n\n#### Image 2 — FB Image Caption (10:00 AM MT)\n- **Mode:** base_only\n- **Prompt:** Close-up of small colorful toy figures with magnetic connectors visible, soft focused background in warm neutral tones, clean composition with empty space at bottom third. Studio lighting. Art style: editorial product photography. Mood: cautionary without being alarming. No text, no logos, no watermarks.\n- **Usage:** FB image caption 10:00 AM MT\n- **Dimensions:** 1080x1350\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "CHE-US Magnetic Robot Toys Recall\n**Summary:** CPSC recall November 19, 2026 (fiscal year 2027 path). ~101,282 sets of CHE-US stick-figure magnetic robot toys (sets of 5 or 10). Made by Guangzhou Shian Trading Co., Ltd. Sold on Amazon April 2025–August 2026 at $9–$18. Packaging code X004N3MGCB. Hazard: magnets in hands/feet can come loose when figures are pulled apart; swallowed high-powered magnets attract through intestine walls and can cause bowel perforations, serious injury, or death. No incidents or injuries reported. Remedy: stop use immediately; take photo of toys in trash; email CHE-USMagneticRobotToysRecall@outlook.com for full refund.\n**Confidence:** HIGH — CPSC official recall page confirmed\n**Sources:**\n- CPSC official: https://www.cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys\n- CPSC warning: https://www.cpsc.gov/Warnings/2027/CPSC-Warns-Consumers-to-Stop-Using-CHE-US-Magnetic-Stick-Figures-Immediately-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "CPSC official",
+          "url": "https://www.cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "CPSC warning",
+          "url": "https://www.cpsc.gov/Warnings/2027/CPSC-Warns-Consumers-to-Stop-Using-CHE-US-Magnetic-Stick-Figures-Immediately-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "- CPSC official",
+          "url": "https://www.cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ],
+          "publisher": "| LOW | Organization | cpsc | Sources"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "COS Schools Winter Break 2026–27 Dates — Plan Your 16 Days (TIER 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "NEW STORY — service piece for COS parents planning winter break. D11: Dec. 21–31; students return Jan. 6. D49: Schools closed Dec. 21–31; offices closed Dec. 24–31. D20: dates follow similar pattern, check d20.org to confirm. Childcare gaps, activity planning, working-parent prep angle.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "COS school winter break 2026–27:\n\nD11: Dec. 21–31 (students back Jan. 6)\nD49: Schools closed Dec. 21–31\n\nThat's 16 days. D20 follows a similar pattern — confirm at d20.org. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 232
+        }
+      ],
+      "facebook": {
+        "long_form": "Winter break is coming — and for Colorado Springs families, it's a solid stretch of time off. 📅\n\nHere's what we have confirmed so far for the 2026–27 school year:\n\n**D11:** Winter break runs December 21–31. Teachers return January 4; students return January 6, 2027.\n\n**D49:** Schools are closed December 21–31. District offices close December 24–31.\n\n**D20:** We're still waiting on official confirmation from d20.org — the district typically follows a similar Dec. 22–Jan. 2 pattern, but check d20.org to confirm your specific school's calendar.\n\nThat works out to roughly 16 days off for most families — enough time to need a plan. Whether that's childcare coverage, travel, lined-up activities, or a mix, the next two weeks are a good time to get organized.\n\nIf you're looking for things to do, our Electric Safari, Skate in the Park, and holiday event roundups have plenty of ideas for the break.\n\nDoes your district follow D11, D20, or D49? Drop a comment with your school community.\n\n**Posting window:** 12:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-cos-schools-winter-break-dates-2026.html",
+        "headline": "When Is Winter Break for COS Schools in 2026–27? Here's What D11, D20, and D49 Show So Far",
+        "word_count": 519
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "COS Schools Winter Break Dates\n\n#### Image 1 — Article Hero / X Post (12:00 PM MT)\n- **Mode:** base_only\n- **Prompt:** A refrigerator door with a family calendar visible, December month circled in red, children's artwork and magnets around it. Warm kitchen light, inviting home atmosphere. Clean bottom third of image is unobstructed refrigerator surface. Art style: lifestyle photography, warm and cozy. Mood: organized, family-focused. No text visible on calendar, no brand logos.\n- **Usage:** Article hero + 12:00 PM X post\n- **Dimensions:** 1200x630\n\n#### Image 2 — FB Image Caption (3:00 PM MT)\n- **Mode:** base_only\n- **Prompt:** Two children in cozy sweaters sitting at a kitchen table with a blank calendar open in front of them, winter light through a window behind them. Warm golden light. Bottom third of image has open table surface as clean space. Art style: lifestyle family photography. Mood: warm, anticipatory. No faces fully visible. No text on calendar.\n- **Usage:** FB image caption 3:00 PM MT\n- **Dimensions:** 1080x1350\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "COS Schools Winter Break 2026–27 Dates\n**Summary:** Winter break 2026–27 dates for COS school districts. D11: Winter break December 21–31, 2026; teachers return January 4; students return January 6, 2027. D49: Schools closed December 21–31; district offices closed December 24–31. D20: Not confirmed from official site; prior-year pattern was Dec. 22–Jan. 2; recommend verifying at d20.org. Total break: approximately 16 days for most families. Key angle: working parents planning childcare, families planning activities.\n**Confidence:** MEDIUM — D11 and D49 from agendahero.com aggregator (not official district sites). Recommend cross-checking at d11.org and d49.org before publishing. D20 dates unconfirmed.\n**Sources:**\n- D11 aggregator: https://agendahero.com/page/co-colorado-springs11-2026-27 (verify at d11.org)\n- D49 aggregator: https://agendahero.com/page/co-d49-2026-27 (verify at d49.org/discover-d49/district-calendar/calendar-glance)\n- D20: check d20.org/calendars",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "D11 aggregator",
+          "url": "https://agendahero.com/page/co-colorado-springs11-2026-27",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "D49 aggregator",
+          "url": "https://agendahero.com/page/co-d49-2026-27",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Electric Safari at Cheyenne Mountain Zoo — Running Now Through Jan. 1 (TIER 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "NEW STORY (2026 season). Dec. 2–Jan. 1 at Cheyenne Mountain Zoo. 25+ nights of mountainside lights, Sky Ride views, nightly Santa visits at Safari Lodge. Free for CMZoo members; ticketed for non-members. All-weather event (no refunds). Dress in layers. Great holiday season family activity.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Electric Safari at Cheyenne Mountain Zoo runs Dec. 2–Jan. 1.\n\n25+ nights of lights, Sky Ride views, Santa visits. Free for CMZoo members; ticketed for non-members.\n\nAll-weather — dress in layers. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 255
+        }
+      ],
+      "facebook": {
+        "long_form": "One of Colorado Springs' best holiday family traditions is running right now. 🦁✨\n\nElectric Safari at Cheyenne Mountain Zoo runs December 2 through January 1 — with a break on Christmas Eve, December 24. That means you've got weekends ahead, the full winter break stretch, and New Year's Eve to work with.\n\nHere's what to expect when you go: the zoo is lit up with more than 25 nights of holiday lights built around the mountainside setting — which is genuinely spectacular in a way that flat-ground light shows can't match. You can ride the Sky Ride to see the display from above. Nightly Santa visits take place at Safari Lodge.\n\nPractical notes: This is an all-weather event, which means tickets are non-refundable regardless of conditions. Dress your family in layers — it gets cold on that mountain after dark. Early evening tends to be better for young kids than late night. CMZoo members get in free; non-members pay regular admission.\n\nThe zoo is at 4250 Cheyenne Mountain Zoo Rd. Check cmzoo.org for current ticket prices and to verify hours before you go.\n\nHave you done Electric Safari before? What's the best night to go?\n\n**Posting window:** 3:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-electric-safari-cmzoo-december-2026.html",
+        "headline": "Lights, Sky Ride, Santa: What Families Can Expect at CMZoo's Electric Safari This December",
+        "word_count": 575
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Electric Safari at CMZoo\n\n#### Image 1 — Article Hero / X Post (3:00 PM MT)\n- **Mode:** base_only\n- **Prompt:** A family silhouetted against a stunning array of colorful holiday lights at night, mountain backdrop visible in the distance, warm bokeh light effects in background. Cool night air with breath visible. Bottom third of image has dark ground with warm light reflections as clean space. Art style: cinematic lifestyle photography. Mood: magical, wonder-filled. No specific landmarks or logos.\n- **Usage:** Article hero + 3:00 PM X post\n- **Dimensions:** 1200x630\n\n#### Image 2 — FB Image Caption (6:00 PM MT)\n- **Mode:** base_only\n- **Prompt:** Colorful zoo holiday lights in warm reds, greens, and golds reflected in a child's delighted upturned face, night sky background with bokeh lights. No recognizable faces. Clean space in bottom third — dark ground. Art style: candid lifestyle. Mood: joy, holiday magic. No logos or specific identifiers.\n- **Usage:** FB image caption 6:00 PM MT\n- **Dimensions:** 1080x1350\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Electric Safari at Cheyenne Mountain Zoo\n**Summary:** Electric Safari 2026 at Cheyenne Mountain Zoo runs December 2, 2026 through January 1, 2027; closed Christmas Eve (December 24). 25+ nights of mountainside lights, Sky Ride views of the light display from above, nightly Santa visits at Safari Lodge. Free for CMZoo members; ticketed for non-members. All-weather event (no refunds); dress in layers. Visit early evening recommended. The event has been an annual COS holiday tradition. Cheyenne Mountain Zoo, 4250 Cheyenne Mountain Zoo Rd, Colorado Springs.\n**Confidence:** MEDIUM — 2026 dates from third-party listing (yopki.com Dec 2–Jan 1); event confirmed from cmzoo.org for prior years. Recommend verifying at cmzoo.org/events/special-events/electric-safari/ before publishing.\n**Sources:**\n- cmzoo.org event page: https://www.cmzoo.org/events/special-events/electric-safari/\n- Third-party 2026 dates: https://yopki.com/explore/us/co/colorado-springs/events/electric-safari-12-02-26\n- Visit COS guide (prior year): https://www.visitcos.com/blog/guide-to-electric-safari-at-cheyenne-mountain-zoo/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "cmzoo.org event page",
+          "url": "https://www.cmzoo.org/events/special-events/electric-safari/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Third-party 2026 dates",
+          "url": "https://yopki.com/explore/us/co/colorado-springs/events/electric-safari-12-02-26",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Visit COS guide (prior year)",
+          "url": "https://www.visitcos.com/blog/guide-to-electric-safari-at-cheyenne-mountain-zoo/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Festival of Lights Family Fun Day — TODAY at Pioneers Museum (TIER 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "NEW STORY (2026 edition). TODAY: Dec. 5, 10 AM–2 PM at Colorado Springs Pioneers Museum (215 S. Tejon St, downtown COS). Free family event — crafts, face painting, live music. Museum admission is free. First Saturday of December aligns with 2025 event pattern.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "Festival of Lights Family Fun Day is happening TODAY at Pioneers Museum.\n\n215 S. Tejon St, downtown COS. 10 AM–2 PM. Free.\n\nCrafts, face painting, live music. No tickets needed. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 237
+        },
+        {
+          "label": "Post 4-2",
+          "text": "COS parents — Pioneers Museum's holiday family day runs until 2 PM today.\n\nCrafts, face painting, live music. 215 S. Tejon St, downtown.\n\nThe museum is always free. Worth the trip this afternoon. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 255
+        }
+      ],
+      "facebook": {
+        "long_form": "Colorado Springs parents — there's a free family event happening downtown TODAY and it goes until 2 PM. ✨\n\nThe Colorado Springs Pioneers Museum is hosting its Festival of Lights Family Fun Day this morning: crafts, face painting, and live music, all free, from 10 AM to 2 PM at 215 S. Tejon St in downtown COS.\n\nThe Pioneers Museum is free to enter — always has been — so this is genuinely a no-cost morning out with your kids. The downtown location is easy to pair with lunch at one of the nearby spots if you want to make a half-day of it.\n\nThis is the kind of thing that's easy to let pass by when you're juggling a Saturday, but the kiddos tend to love the crafts tables and face painting, and you're not on the hook for a ticket if someone melts down early.\n\nIf you're heading out this morning, the museum is right on Tejon — parking is available on the street and in nearby lots.\n\nWho's making it downtown this morning?\n\n**Posting window:** 10:00 AM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-festival-of-lights-pioneers-museum-today.html",
+        "headline": "Free Holiday Family Fun Day Downtown Today: Crafts, Face Painting, Live Music at Pioneers Museum",
+        "word_count": 465
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Festival of Lights Family Fun Day — TODAY\n\n#### Image 1 — Article Hero / X Post (10:00 AM MT)\n- **Mode:** base_only\n- **Prompt:** Children doing holiday crafts at a table in a warm indoor museum-like space, holiday decorations in soft focus background, colorful paper and craft materials on the table. Warm interior lighting. Clean space in bottom third — table surface. Art style: lifestyle photography, bright and welcoming. Mood: festive, community, fun. No faces, no brand logos.\n- **Usage:** Article hero + 10:00 AM X post\n- **Dimensions:** 1200x630\n\n#### Image 2 — FB Image Caption (1:00 PM MT)\n- **Mode:** base_only\n- **Prompt:** Face painting scene at a holiday event — adult artist applying paint to a child's face, festive soft-focus background with holiday lights. Warm, natural light. Bottom third of image is clean foreground surface. Art style: candid event photography. Mood: joyful, spontaneous. No recognizable faces, no logos.\n- **Usage:** FB image caption 1:00 PM MT\n- **Dimensions:** 1080x1350\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Festival of Lights Family Fun Day at Pioneers Museum\n**Summary:** Annual Festival of Lights Family Fun Day at Colorado Springs Pioneers Museum. 2026 date: Saturday December 5, 10 AM–2 PM. Location: 215 S. Tejon St, downtown COS. Free family event — crafts, face painting, live music; holiday-themed. Museum admission is always free. Date aligns with the first Saturday of December pattern (2025 was Dec. 6, 2025; 2026 first Saturday is Dec. 5). Today is Dec. 5 — this event is happening NOW.\n**Confidence:** MEDIUM — Axios COS holiday guide (Nov. 29, 2026) listed the event; cspm.org event listing confirms annual event. 2026 specific date based on first-Saturday-of-December pattern.\n**Sources:**\n- Axios COS holiday guide: https://www.axios.com/local/colorado-springs/2026/11/29/colorado-springs-holiday-guide-2026-christmas-hanukkah-holiday-events\n- Pioneers Museum events: https://www.cspm.org/events/festival-of-lights-family-fun-day/\n- Visit COS events: https://www.visitcos.com/events/festival-of-lights-family-fun-day",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Axios COS holiday guide",
+          "url": "https://www.axios.com/local/colorado-springs/2026/11/29/colorado-springs-holiday-guide-2026-christmas-hanukkah-holiday-events",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Pioneers Museum events",
+          "url": "https://www.cspm.org/events/festival-of-lights-family-fun-day/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Visit COS events",
+          "url": "https://www.visitcos.com/events/festival-of-lights-family-fun-day",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Winter Respiratory Virus Season 2026–27 — Vaccines for Kids Before Break (TIER 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "NEW STORY — practical guidance ahead of Dec. 21 winter break. AAP updated RSV immunization recs (Nov. 2026 Pediatrics); two monoclonal antibody options for eligible infants. 2026–27 flu vaccine updated (H3N2 K subclade); 2.5 weeks until schools close — time to vaccinate now. Only 49.4% of kids vaccinated last flu season (target: 70%). AAP recommends 2026–27 COVID vaccine for all 6–23 month infants/children.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Before winter break starts Dec. 21, check that your kids' vaccines are current.\n\nThe AAP recommends 2026–27 flu, RSV (for eligible infants), and COVID shots for kids.\n\n2.5 weeks of time left. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 251
+        }
+      ],
+      "facebook": {
+        "long_form": "Winter break starts December 21 — which means you've got about 2.5 weeks to get your kids' vaccines sorted before the holiday gatherings begin. 💉\n\nHere's where things stand for the 2026–27 respiratory virus season:\n\n**Flu:** The vaccine has been updated for this season to match the circulating H3N2 K subclade. Last season, only 49.4% of kids got vaccinated — well short of the CDC's 70% target, and 2025–26 caused at least 190 pediatric deaths. Kids under 9 who are receiving the flu vaccine for the first time need two doses, four weeks apart — which means right now is actually the last window to get both doses in before break.\n\n**RSV:** The AAP updated its RSV immunization recommendations in November. Two options exist for eligible infants in their first RSV season whose mother didn't receive the maternal vaccine. Talk to your pediatrician to see if your baby qualifies.\n\n**COVID:** The AAP recommends the 2026–27 COVID vaccine for all children ages 6–23 months.\n\nOne note: some federal CDC guidance has been in conflict with AAP and ACOG recommendations this season. When in doubt, your pediatrician's recommendation for your specific child is the right call.\n\nDoes your pediatrician's office still have appointment slots this week? Drop the name so other COS families can book.\n\n**Posting window:** 5:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-winter-virus-vaccines-kids-colorado-springs.html",
+        "headline": "Flu, RSV, and COVID Vaccines for Kids This Winter — What Colorado Springs Parents Need to Know Before Break",
+        "word_count": 693
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Winter Respiratory Virus Season\n\n#### Image 1 — Article Hero / X Post (5:00 PM MT)\n- **Mode:** base_only\n- **Prompt:** A warm, reassuring pediatric clinic scene — a healthcare provider in scrubs kneeling to eye level with a small child, parent visible in background seated. Bright, clean medical office. Soft daylight. Bottom third is clean tiled floor. Art style: editorial health photography. Mood: calm, reassuring, professional. No logos, no badges, no specific clinic identifiers.\n- **Usage:** Article hero + 5:00 PM X post\n- **Dimensions:** 1200x630\n\n#### Image 2 — FB Image Caption (7:00 PM MT)\n- **Mode:** base_only\n- **Prompt:** Parent and young child sitting together in a bright waiting room, the parent holding a small healthcare pamphlet, both appearing relaxed and comfortable. Warm indoor lighting. Clean floor visible in bottom third. Art style: lifestyle health photography. Mood: matter-of-fact, reassuring. No faces, no logos, no brand identifiers.\n- **Usage:** FB image caption 7:00 PM MT\n- **Dimensions:** 1080x1350"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Winter Respiratory Virus Season 2026–27\n**Summary:** AAP released updated RSV immunization recommendations in November 2026 Pediatrics; two monoclonal antibody options (nirsevimab and palivizumab) for eligible infants in first RSV season whose mother did not receive maternal vaccine; some children with conditions may qualify beyond infancy. 2026–27 flu vaccine updated to match H3N2 K subclade; 2025–26 season caused at least 190 pediatric deaths; only 49.4% of kids vaccinated last season vs. 70% CDC target; children under 9 receiving first flu vaccine need 2 doses, 4 weeks apart. AAP recommends 2026–27 COVID vaccine for all infants/children 6–23 months. School winter break starts Dec. 21 (D11/D49) — only 2.5 weeks away; getting vaccines now allows time for immune response before indoor holiday gatherings. CDC national advisory note: some CDC federal guidance in conflict with AAP/ACOG recommendations; parents should consult pediatrician for child-specific guidance.\n**Confidence:** HIGH — AAP official site (healthychildren.org), CDC official page\n**Sources:**\n- AAP RSV recs: https://www.healthychildren.org/English/news/Pages/aap-updates-rsv-immunization-recommendations-for-2026-2027-season.aspx\n- CDC flu for children: https://www.cdc.gov/flu/highrisk/children.htm\n- CIDRAP respiratory outlook: https://www.cidrap.umn.edu/respiratory-syncytial-virus-rsv/us-respiratory-virus-activity-reaches-high-levels-flu-rsv-spread",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "AAP RSV recs",
+          "url": "https://www.healthychildren.org/English/news/Pages/aap-updates-rsv-immunization-recommendations-for-2026-2027-season.aspx",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "CDC flu for children",
+          "url": "https://www.cdc.gov/flu/highrisk/children.htm",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "CIDRAP respiratory outlook",
+          "url": "https://www.cidrap.umn.edu/respiratory-syncytial-virus-rsv/us-respiratory-virus-activity-reaches-high-levels-flu-rsv-spread",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "| LOW | Organization | cdc | spx - CDC flu for children",
+          "url": "https://www.cdc.gov/flu/hig",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

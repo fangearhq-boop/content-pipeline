@@ -1,0 +1,254 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-05",
+  "compiled_at": "2026-12-05T10:25:48.831253+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "MLB Lockout Day 4 — MLBPA Approves $225K Stipend, Trump Offers to Intervene [TIER 1]",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "8:00 AM ET (Lead story / overnight update)",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Day 4 of the MLB lockout. MLBPA just approved a $225K per-player emergency stipend. No talks scheduled. Trump offered to mediate. The proposal: $258.2M ceiling, $180.2M floor. The clock toward April 26 — the point of no return — keeps running. #MLB #MLBLockout",
+          "posting_time": "8:00 AM ET (Lead story / overnight update)",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 260
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Trump offered to intervene in the MLB lockout. The MLBPA approved a $225K stipend for players. Still no talks scheduled. This is what Day 4 looks like. #MLB #MLBLockout",
+          "posting_time": "8:00 AM ET (Lead story / overnight update)",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 168
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET (Lead story / overnight update)"
+      },
+      "article": {
+        "filename": "article-01-mlb-lockout-day4-stipend-trump-intervention.html",
+        "headline": "MLB Lockout Day 4: MLBPA Approves $225K Stipend, Trump Offers to Intervene",
+        "word_count": 712
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "MLB Lockout Day 4\n\n#### Image Concept 1 (X)\n- **Search term:** Rob Manfred MLB commissioner press conference\n- **Framing:** Commissioner at podium — authority/announcement visual\n- **Overlay text:** \"DAY 4 | No talks scheduled\"\n\n#### Image Concept 2 (Facebook)\n- **Search term:** MLBPA players union press conference\n- **Framing:** Union leadership at podium\n- **Overlay text:** \"$225K stipend approved\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Randy Arozarena, Brandon Lowe and the Frozen $500M Market [TIER 1]",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "10:30 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Randy Arozarena led the AL with 113 runs. Turned down $15.65M. Worth $100M+. Brandon Lowe hit 35 HR, 4.9 WAR. Turned down his QO too. Both can't sign with anyone. The MLB lockout doesn't just hurt teams — it freezes careers. #MLB #MLBLockout",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 241
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Arozarena. Lowe. Happ. Springer. Iglesias. Robbie Ray. All frozen. No negotiations. No signings. No calls allowed. The combined projected value of baseball's unsigned free agent class: over $500M. All on hold indefinitely. #MLB #MLBLockout #FreeAgency",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout",
+            "#FreeAgency"
+          ],
+          "char_count": 251
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-frozen-fas-arozarena-lowe-500m-market.html",
+        "headline": "Randy Arozarena, Brandon Lowe and Baseball's Frozen $500M Market",
+        "word_count": 768
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Randy Arozarena, Brandon Lowe\n\n#### Image Concept 1 (X)\n- **Search term:** Randy Arozarena Tampa Bay Rays\n- **Framing:** Game action — distinctive player visual\n- **Overlay text:** \"FROZEN | 6 straight 20-20 seasons\"\n\n#### Image Concept 2 (Facebook)\n- **Search term:** Brandon Lowe Tampa Bay Rays\n- **Framing:** Game action — swing or fielding\n- **Overlay text:** \"35 HR | 4.9 WAR | Frozen\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "ABS System's First Postseason — William Contreras Won the Strike Zone [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "12:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "William Contreras went 21-for-31 on ABS challenges in the 2026 World Series. That's 67.8% — highest of any player in the Series. He batted .381. Won WS MVP. The first championship decided under the new automated strike zone belonged to the catcher who mastered it. #MLB #Brewers",
+          "posting_time": "12:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#Brewers"
+          ],
+          "char_count": 278
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-abs-system-contreras-strike-zone-revolution.html",
+        "headline": "ABS System's First Postseason: William Contreras and the Strike Zone Revolution",
+        "word_count": 696
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "ABS System — Contreras\n\n#### Image Concept 1 (X)\n- **Search term:** William Contreras Milwaukee Brewers\n- **Framing:** Catcher framing a pitch — connects to ABS theme\n- **Overlay text:** \"21/31 ABS Challenges | WS MVP\"\n\n#### Image Concept 2 (Facebook)\n- **Search term:** Milwaukee Brewers World Series celebration\n- **Framing:** Team celebration\n- **Overlay text:** \"First title in 57 years\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "The $225,000 Question — How MLB Players Are Preparing for a Long Lockout [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The $225K MLBPA stipend covers ~60 days of the lockout. At the median MLB salary of $1.65M/year, that's about 24 days of equivalent pay. For league-minimum players, it matters more. The union has long told players to keep 6+ months in reserve. Now they know why. #MLB #MLBLockout",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 279
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-mlb-players-preparing-long-lockout-stipend.html",
+        "headline": "The $225,000 Question: How MLB Players Are Preparing for a Long Lockout",
+        "word_count": 719
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Player Financial Planning\n\n#### Image Concept 1 (X)\n- **Search term:** MLB player dugout lockout empty stadium\n- **Framing:** Empty field or dugout — represents stoppage\n- **Overlay text:** \"$225K | ~60 days coverage\"\n\n#### Image Concept 2 (Facebook)\n- **Search term:** baseball players spring training warmup\n- **Framing:** Players in informal setting — human interest\n- **Overlay text:** \"What the stipend actually covers\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "The Hot Stove Is Cold — What Baseball Fans Lose When the Market Freezes [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "8:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Four days into the MLB lockout and the Hot Stove is dead quiet. No trades. No signings. No transaction wire. No rumors to chase. The sport's most active news cycle just went completely dark. This is what it costs fans when baseball goes dark. #MLB #MLBLockout",
+          "posting_time": "8:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 259
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-hot-stove-cold-what-fans-lose-lockout.html",
+        "headline": "The Hot Stove Is Cold: What Baseball Fans Lose When the Market Freezes",
+        "word_count": 762
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Hot Stove Is Cold\n\n#### Image Concept 1 (X)\n- **Search term:** baseball stadium empty winter\n- **Framing:** Empty ballpark — quiet, no activity\n- **Overlay text:** \"No trades. No signings. No news.\"\n\n#### Image Concept 2 (Facebook)\n- **Search term:** MLB front office general manager press conference\n- **Framing:** GM at podium — normally busy, now silent\n- **Overlay text:** \"The Hot Stove went dark\""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-12",
+  "compiled_at": "2026-12-12T12:20:54.666397+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "SHEIN Magnetic Sensory Fidget Ball Recall — Holiday Safety Warning",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "⚠️ CPSC recall: SHEIN Magnetic Sensory Fidget Ball Sets are recalled. The high-powered magnets can attract through intestinal walls if swallowed — a potentially fatal risk. Stop use now. Contact SHEIN for a full refund. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 279
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Shopping on SHEIN this holiday season? The magnetic fidget ball sets are recalled — magnet ingestion can cause intestinal perforations or death. Confirm disposal to get your refund. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 241
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-shein-magnetic-fidget-ball-recall-cpsc-warning.html",
+        "headline": "SHEIN Recalls Magnetic Sensory Fidget Ball Sets: Stop Using These Immediately, CPSC Warns",
+        "word_count": 555
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "SHEIN Magnetic Fidget Ball Recall\n\n**Image Concept 1 — Social (1200x675)**\n- **Prompt:** A close-up of several small, brightly colored silicone balls in purple tones arranged on a white surface. Clean, minimal composition. Soft top-down photography style. Warm natural lighting. Clear, uncluttered bottom third of image. No text, no hands, no product branding visible. The image conveys product safety awareness without alarmism.\n- **Mode:** base_only\n- **Status:** not_started\n\n**Image Concept 2 — Facebook (1200x630)**\n- **Prompt:** A simple flat-lay of small round colorful balls on a white background, slightly out of focus edges, centered composition, clean and minimalist. Soft studio lighting. No text, no logos, no child shown. Bottom third is intentionally clean and light for text overlay.\n- **Mode:** base_only\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "SHEIN Magnetic Sensory Fidget Ball Recall\n**Confidence: MEDIUM** (official CPSC URL found; URL slug contains /2027/ — possible CPSC fiscal year convention or early-2027 publish; treat as current, do not publish an exact date without confirming at cpsc.gov)\n**Verified Facts (HIGH):**\n- SHEIN Distribution Corporation recalled Magnetic Sensory Fidget Ball Sets\n- Hazard: high-powered magnets that can attract each other through intestinal walls if ingested; can cause perforations, intestinal blockages, or death\n- Product description: eight silicone balls in various shades of purple with six different textures; sold in a black zippered carrying case\n- Sets violate the mandatory standard for toys\n- Sold on SHEIN.com\n- Remedy: Stop use immediately; contact SHEIN for a full refund; consumers must confirm disposal to receive refund\n- A related CPSC warning (Oct 29, 2026) covers similar Wnd and Clouds magnetic sensory fidget balls on SHEIN, citing seller unresponsiveness\n**Note:** This is DISTINCT from the Pishuw DreamCradle recall (strangulation hazard, Dec 10). This covers magnet ingestion.\n**Sources:**\n- CPSC recall: https://cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Magnetic-Balls-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys\n- CPSC warning (prior): https://www.cpsc.gov/Warnings/2027/CPSC-Warns-Consumers-to-Stop-Using-Magnetic-Sensory-Fidget-Balls-Immediately-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Magnets-Sold-by-Wnd-and-Clouds",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "CPSC recall",
+          "url": "https://cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Magnetic-Balls-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "CPSC warning (prior)",
+          "url": "https://www.cpsc.gov/Warnings/2027/CPSC-Warns-Consumers-to-Stop-Using-Magnetic-Sensory-Fidget-Balls-Immediately-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Magnets-Sold-by-Wnd-and-Clouds",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "T-Shirt Guys Recalls Squishy Toys — Water Bead Ingestion Hazard",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Second holiday recall alert: T-Shirt Guys' squishy toys with water beads are recalled. Water beads absorb liquid and expand inside the body — a serious swallowing hazard for kids. Check cpsc.gov before wrapping gifts. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 277
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-t-shirt-guys-water-bead-squishy-toy-recall.html",
+        "headline": "Water Bead Squishy Toys Recalled Before the Holidays — What COS Parents Need to Know",
+        "word_count": 465
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "T-Shirt Guys Water Bead Recall\n\n**Image Concept 3 — Social (1200x675)**\n- **Prompt:** A handful of small, colorful water beads (round, gel-like, translucent spheres) in rainbow colors scattered across a light wooden surface. Soft, bright natural lighting. Shallow depth of field. Bottom third of image is clean and minimal for text overlay. No text, no product packaging, no children depicted.\n- **Mode:** base_only\n- **Status:** not_started\n\n**Image Concept 4 — Facebook (1200x630)**\n- **Prompt:** Small colorful round gel beads arranged in a loose pile on a white or light gray background. Top-down view, clean composition, modern and bright. Bottom third clean and uncluttered. No text, no logos.\n- **Mode:** base_only\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "T-Shirt Guys Squishy Toy Water Bead Recall\n**Confidence: MEDIUM** (secondary source KATU confirmed; exact CPSC recall page URL not retrieved — confirm on cpsc.gov before publishing specific recall number)\n**Verified Facts (HIGH):**\n- The T-Shirt Guys recalling squishy toys containing water beads\n- Hazard: water beads absorb liquid and expand dramatically in the body; serious ingestion hazard to children, especially toddlers who may mistake them for candy or food\n- Story flagged by KATU ahead of holiday season (week of Dec 11, 2026)\n**Facts (MEDIUM):**\n- Exact recall number, affected SKUs, and remedy details: verify at cpsc.gov\n- Story timing confirmed as holiday-season relevant from KATU coverage\n**Sources:**\n- KATU: \"Children's squishy toys, sensory fidget balls recalled ahead of holiday season\" — https://katu.com/news/local/childrens-squishy-toys-sensory-fidget-balls-recalled-ahead-of-holiday-season-recall-child-kids-toy-hazard-consumer-cpsc-safety",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Children's squishy toys, sensory fidget balls recalled ahead of holiday season",
+          "url": "https://katu.com/news/local/childrens-squishy-toys-sensory-fidget-balls-recalled-ahead-of-holiday-season-recall-child-kids-toy-hazard-consumer-cpsc-safety",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KATU"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "D20 Postpones School Start Time Change After Parent Backlash",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "D20 parents pushed back on a proposed 40-minute school start time shift — and it worked. Academy District 20 is postponing the change and will hold town halls before moving forward. We're watching. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 257
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-d20-school-start-times-postponed-parent-pushback.html",
+        "headline": "D20 Pumps the Brakes on School Start Time Changes After Parents Push Back",
+        "word_count": 492
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "D20 School Start Times\n\n**Image Concept 5 — Social (1200x675)**\n- **Prompt:** A school hallway interior, slightly blurred in the background, with clean warm lighting. No people visible. A large analog wall clock on the wall, slightly off-center. Modern suburban school aesthetic. Bottom third of the image is clean and simple. No text, no logos, no school signage.\n- **Mode:** base_only\n- **Status:** not_started\n\n**Image Concept 6 — Facebook (1200x630)**\n- **Prompt:** A round analog clock with a clean white face on a soft blue background. Warm golden morning light casting a gentle shadow. The clock shows approximately 7:30. Calm, clean composition. Clear bottom third for text overlay. No text, no logos.\n- **Mode:** base_only\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "D20 School Start Times Postponed\n**Confidence: MEDIUM** (single source KOAA; exact date of district announcement unclear from search snippets — may be from Fall 2026; treat as recent news in article without specifying a date)\n**Verified Facts (HIGH per KOAA reporting):**\n- Academy District 20 (D20) proposed a ~40-minute shift in school start and end times\n- Motivation: bus routing needs\n- Parent response: swift and substantial; at least one online petition launched\n- District decision: postponed/delayed the plan following community feedback\n- D20 plans to hold town hall meetings to gather family input before any change is finalized\n- Board context: Board President Amy Shandy resigned (moved out of state); Vice President Susan Payne assumed presidency under governance policy\n**Sources:**\n- KOAA: \"D20 to host town hall meetings to discuss time change\" — https://www.koaa.com/news/covering-colorado/d20-to-host-town-hall-meetings-to-discuss-time-change\n- KOAA: \"Local parents respond to D20 postponing new school start and end times\" — https://www.koaa.com/news/covering-colorado/local-parents-respond-to-d20-postponing-new-school-start-and-end-times",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "D20 to host town hall meetings to discuss time change",
+          "url": "https://www.koaa.com/news/covering-colorado/d20-to-host-town-hall-meetings-to-discuss-time-change",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KOAA"
+        },
+        {
+          "name": "Local parents respond to D20 postponing new school start and end times",
+          "url": "https://www.koaa.com/news/covering-colorado/local-parents-respond-to-d20-postponing-new-school-start-and-end-times",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KOAA"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Winter Break Events Guide — What COS Families Are Doing Dec 19–Jan 2",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Winter break is 9 days away. COS families, here's your guide:\n🤠 Flying W Ranch Jubilee (through Dec 23)\n🎄 Nutcracker at Pikes Peak Center (Dec 22-23)\n🎬 USAFA Family Movies (Dec 15, 21, 22)\n🍪 Kids Baking Camp (Dec 30)\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 276
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-winter-break-events-guide-colorado-springs-families.html",
+        "headline": "Things to Do in Colorado Springs Over Winter Break (Dec 21–Jan 2)",
+        "word_count": 507
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Winter Break Events Guide\n\n**Image Concept 7 — Social (1200x675)**\n- **Prompt:** A cozy Colorado winter scene — a family of silhouettes walking along a snow-dusted mountain trail at golden hour, Pikes Peak visible in the soft background. Warm amber and cool blue tones. The image feels joyful and adventurous. Bottom third clean for text overlay. No faces visible, no text, no logos.\n- **Mode:** base_only\n- **Status:** not_started\n\n**Image Concept 8 — Facebook (1200x630)**\n- **Prompt:** A festive Colorado Springs winter landscape — snow-dusted red rock formations at Garden of the Gods with gentle snowfall, soft warm light, vibrant blue sky. No people or text. Clean bottom third. The image feels exciting and welcoming for winter activities.\n- **Mode:** base_only\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Winter Break Events Guide — COS Families\n**Confidence: MEDIUM** (event dates from Gazette roundup Dec 9, 2026; individual venue hours/tickets at MEDIUM — verify at flyingw.com and other venue sites before publishing specific times)\n**Verified Facts (HIGH from Gazette Dec 9, 2026 roundup):**\n- **Flying W Ranch Cowboy Christmas Jubilee:** Running through December 23, 2026 at Flying W Ranch in Colorado Springs\n- **USAFA Family Movie Series:** December 15 @ 6pm; December 21 @ 10am; December 22 @ 10am\n- **A Colorado Nutcracker at Pikes Peak Center:** December 22-23, 2026\n- **Kids Holiday Baking & Cooking Camp (Chefs' Kitchen):** December 30, ages 7-14, registration required\n**General Evergreen Facts (HIGH):**\n- Garden of the Gods: open year-round, free, good for winter walks and wildlife watching\n- Mueller State Park (~45 min from COS): winter hiking and snowshoeing\n- Pikes Peak Cog Railway: operates year-round, heated cars, appropriate for families with young children\n**Winter Break Dates (MEDIUM — confirm at district sites):**\n- D49 (Falcon/Peyton): approximately December 21-31 from agendahero.com copy of district calendar\n- D11 and D20: generally align around December 22 start\n**Sources:**\n- Gazette Dec 9, 2026 roundup: https://gazette.com/2026/12/09/colorado-springs-and-beyond-holiday-events/\n- Visit COS Christmas events: https://www.visitcos.com/events/holidays/christmas/\n- D49 calendar: https://agendahero.com/page/co-d49-2026-27",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Gazette Dec 9, 2026 roundup",
+          "url": "https://gazette.com/2026/12/09/colorado-springs-and-beyond-holiday-events/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Visit COS Christmas events",
+          "url": "https://www.visitcos.com/events/holidays/christmas/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "D49 calendar",
+          "url": "https://agendahero.com/page/co-d49-2026-27",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Keeping COS Kids Safe Outdoors This Winter — Layering, Altitude, Cold",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "COS winters at 6,000 feet hit differently. Layering tips, frostbite signs, and what to know before heading to Garden of the Gods or Mueller with your kids this winter. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 227
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-winter-outdoor-safety-colorado-springs-kids-altitude.html",
+        "headline": "Keeping COS Kids Safe Outdoors This Winter — Layering, Altitude, and Frostbite Basics",
+        "word_count": 687
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Winter Outdoor Safety\n\n**Image Concept 9 — Social (1200x675)**\n- **Prompt:** A child's colorful layered winter clothing items laid flat on a wooden floor — a bright base layer, fleece jacket, and waterproof outer shell arranged in an overlapping flat-lay style. Warm, clean natural lighting. No child or person shown, just the clothing items. Clean bottom third for text overlay. No text, no logos.\n- **Mode:** base_only\n- **Status:** not_started\n\n**Image Concept 10 — Facebook (1200x630)**\n- **Prompt:** A winter trail scene in Colorado mountains — snow-covered pine trees lining a path, soft natural light filtering through the trees, serene and calm. No people. Clean, bright, inviting winter wilderness mood. Clear bottom third. No text, no logos.\n- **Mode:** base_only\n- **Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Winter Outdoor Safety for COS Kids\n**Confidence: MEDIUM** (compiled from multiple evergreen sources; no single December 2026 study; NWS Pueblo December outlook at MEDIUM)\n**Verified Facts (from established sources):**\n- NWS Pueblo December 2026 outlook: above-normal precipitation possible; temperatures near normal; COS December average approximately 31.7°F\n- COS elevation: approximately 6,035 feet above sea level — altitude increases windchill effects and UV exposure\n- Garden of the Gods: open year-round, free admission\n- Mueller State Park: 55+ miles of trails, winter hiking and snowshoeing\n- CityRock indoor climbing gym: family sessions available, reservations recommended on weekends and holidays\n- Pikes Peak Cog Railway: year-round service, heated cars\n**Safety facts (from uchealth.org / springsmag.com):**\n- Frostbite warning signs: numbness, skin turning white or grayish-yellow, hard or waxy texture\n- Layering rule for cold-weather outdoor activity: moisture-wicking base + insulating middle + wind/waterproof outer layer\n- Children lose body heat faster than adults due to greater surface area relative to body mass\n- Altitude note: visitors and children should allow at least one day to acclimatize before strenuous high-altitude activity\n**Sources:**\n- UCHealth COS winter activities: https://www.uchealth.org/today/things-to-do-in-colorado-springs-in-the-winter/\n- Springs Magazine winter with kids: https://springsmag.com/10-favorite-things-to-do-in-winter-with-kids-in-colorado-springs/\n- NWS Pueblo December outlook: https://www.weather.gov/pub/2026ClimateNovemberReviewDecemberPreview",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "NWS Pueblo December outlook",
+          "url": "https://www.weather.gov/pub/2026ClimateNovemberReviewDecemberPreview",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "UCHealth COS winter activities",
+          "url": "https://www.uchealth.org/today/things-to-do-in-colorado-springs-in-the-winter/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Springs Magazine winter with kids",
+          "url": "https://springsmag.com/10-favorite-things-to-do-in-winter-with-kids-in-colorado-springs/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 6,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

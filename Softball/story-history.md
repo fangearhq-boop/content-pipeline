@@ -3,6 +3,501 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2026-12-15
+
+### Story 1: The Portal Closes Today — Midnight Ends the December Window
+- **Date:** 2026-12-15
+- **Tier:** 1
+- **Classification:** FOLLOW UP (portal Dec 1–15 window; TODAY is the final day; portal closes midnight)
+- **Angle:** Final day of the December portal window. 149 players entered. ~5 uncommitted. Coaches in person for last time. Arizona/OU/LSU have final-day open questions. Class of 2027 locks tonight.
+- **Content Produced:** Article (article-01, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Portal close recap — who committed in final hours
+  - Full December winners/losers post-mortem
+
+### Story 2: Saylor Davis — The 15-Day Wait Ends Today
+- **Date:** 2026-12-15
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1 — Day 15; portal closes midnight; Arizona frontrunner)
+- **Angle:** Fifteen days in the portal. Arizona frontrunner. Ole Miss/Auburn/Texas A&M competed in person since Dec 12. Portal closes tonight. Davis commits or window ends — story closes either way.
+- **Content Produced:** Article (article-02, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement location
+  - Impact on Arizona rotation for 2027
+
+### Story 3: Oklahoma Needs an Answer Before Midnight
+- **Date:** 2026-12-15
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU portal needs throughout December)
+- **Angle:** OU has the most impressive returning nucleus (Wells/Kavan/Hutchens/No.1 class) but needs a veteran arm. Final day push.
+- **Content Produced:** Article (article-03, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - OU rotation announcement post-portal
+  - Spring practice roster preview
+
+### Story 4: LSU's Final Portal Day — Does the Pitching Answer Arrive?
+- **Date:** 2026-12-15
+- **Tier:** 2
+- **Classification:** FOLLOW UP (LSU portal Dec; Heavener gone; needs pitcher)
+- **Angle:** LSU built well (Pickens twins, Winchell, No.1 class) but Heavener gap (2.81 ERA, 128K) unresolved. Final day.
+- **Content Produced:** Article (article-04, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - LSU pitching resolution post-portal
+  - SEC rotation comparison spring 2027
+
+### Story 5: Final Portal Grades — December Is Over
+- **Date:** 2026-12-15
+- **Tier:** 2
+- **Classification:** FOLLOW UP (portal scoreboard tracking through December; final post-close edition)
+- **Angle:** Final grades: Tennessee A, Florida A, Texas A, Texas Tech B+, LSU/Arizona/Oklahoma TBD (final-day dependent).
+- **Content Produced:** Article (article-05, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Post-close full grades with TBD resolved
+  - December winners/losers analysis
+
+---
+
+## Pipeline Run: 2026-12-13
+
+### Story 1: Final 48 Hours — The Portal Window Closes Saturday
+- **Date:** 2026-12-13
+- **Tier:** 1
+- **Classification:** FOLLOW UP (portal closes Dec 15; 48-hour final window; dead period ended Dec 12)
+- **Angle:** 48 hours left. Dead period ended yesterday. Coaches are flying. Players are hosting visits. 147 portal players; ~4–5 still uncommitted. The decisions being made right now define rosters for 2027.
+- **Content Produced:** Article (article-01, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Saylor Davis commitment (imminent — coaches now visiting in person)
+  - Portal close scoreboard Dec 15
+  - Any surprise late additions to Power programs
+
+### Story 2: Saylor Davis — Day 13, Coaches Coming to Her
+- **Date:** 2026-12-13
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–12 covered; still uncommitted; dead period now over)
+- **Angle:** Day 13. Dead period ended. Coaches now visiting in person. Arizona frontrunner. Ole Miss, Auburn, TAMU still competing. 48-hour window to decide.
+- **Content Produced:** Article (article-02, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected within 48 hrs)
+  - Arizona response if Davis commits elsewhere
+
+### Story 3: Arizona's In-Person Moment — Caitlin Lowe Makes Her Case
+- **Date:** 2026-12-13
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Arizona portal activity; Harrison + Yoder in; Shockey returning; Davis target)
+- **Angle:** Three boxes checked. Davis is the fourth. Lowe can now visit in person for the first time. The close is on.
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Davis commitment to Arizona — program transformation story
+  - Arizona 2027 preseason ranking impact
+
+### Story 4: Oklahoma's 48-Hour Pitcher Question
+- **Date:** 2026-12-13
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU pitcher search; No. 1 class; needs proven arm)
+- **Angle:** No. 1 D1Softball class. Wells, Kavan, Hutchens. Roster is built except for one piece — a veteran pitching arm. 48 hours to find it.
+- **Content Produced:** Article (article-04, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - OU pitcher commitment Dec 13–15
+  - OU preseason ranking with or without the add
+
+### Story 5: 2-Day Portal Scoreboard
+- **Date:** 2026-12-13
+- **Tier:** 2
+- **Classification:** FOLLOW UP (portal scoreboard tracking; prior grades Dec 10–12)
+- **Angle:** Tennessee A, Florida A, Texas B+, LSU B+ (needs pitcher), Arizona B (needs Davis), Oklahoma B (needs arm). 2 days left. Final grades Saturday.
+- **Content Produced:** Article (article-05, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Grade updates if commits happen Dec 13–15
+  - Final scoreboard Dec 15 close
+
+---
+
+## Pipeline Run: 2026-12-12
+
+### Story 1: The 72-Hour Sprint Is Live — Dead Period Ends Today
+- **Date:** 2026-12-12
+- **Tier:** 1
+- **Classification:** FOLLOW UP (dead period Dec 8–12 ends today; 72-hour sprint begins; portal closes Dec 15)
+- **Angle:** Dead period over at midnight Dec 12. Final 72-hour window now live. Coaches can visit in person. Everything that happens in the next 3 days decides who wins the December window. Arizona, OU, LSU have urgent needs.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Saylor Davis commitment announcement (expected within 48 hrs)
+  - OU/LSU pitcher commitments Dec 12–15
+  - Dec 15 portal close — final scoreboard
+
+### Story 2: Saylor Davis — Day 12, Decision Window Opens Now
+- **Date:** 2026-12-12
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–11 covered; still uncommitted; dead period just ended)
+- **Angle:** Day 12, dead period just ended. Arizona can now visit in person. Ole Miss, Auburn, TAMU still competing. Decision expected within days. 3 days left.
+- **Content Produced:** Article (article-02, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (imminent)
+  - Final visit reports Dec 12–14
+
+### Story 3: Arizona Can Close the Chapter Now
+- **Date:** 2026-12-12
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Arizona portal activity — Harrison + Yoder in; Shockey returning; needs Davis)
+- **Angle:** Three boxes checked (Harrison, Yoder, Shockey). Davis is the fourth. Dead period ended — Lowe can now make the final push in person. 3 days to close.
+- **Content Produced:** Article (article-03, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Davis commitment to Arizona
+  - Arizona 2027 preseason ranking impact
+
+### Story 4: Oklahoma Has 72 Hours to Complete the Roster
+- **Date:** 2026-12-12
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU pitcher search — ongoing)
+- **Angle:** No. 1 D1Softball class, Wells/Kavan returning, Hutchens enrolled. Final piece: veteran pitching arm. 72 hours left. Guachino viable; Gasso wants proven ace.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - OU pitcher commitment Dec 12–15
+  - OU 2027 preseason ranking/national title conversation
+
+### Story 5: Final Portal Scoreboard — 3 Days Left
+- **Date:** 2026-12-12
+- **Tier:** 2
+- **Classification:** FOLLOW UP (portal scoreboard tracking; prior grades Dec 10–11)
+- **Angle:** Tennessee A, Florida A, LSU B+ (needs pitcher), Texas B+, Arizona B (needs Davis), Oklahoma B (needs arm). 3 days left. Final grades written Dec 15.
+- **Content Produced:** Article (article-05, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Grade updates if commits happen Dec 12–15
+  - Final scoreboard Dec 15
+
+---
+
+## Pipeline Run: 2026-12-10
+
+### Story 1: Dead Period Day 3 — The Art of Closing Without a Campus Visit
+- **Date:** 2026-12-10
+- **Tier:** 1
+- **Classification:** FOLLOW UP (dead period Day 3 of 5; Dec 8–12)
+- **Angle:** How coaches recruit during a dead period — phone/DM only. What they can't do vs. what works. 72-hour sprint starts Dec 12. Programs with pre-December relationships win this stretch.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dead period lift Dec 12 — final visit window opens
+  - Any commitments announced during dead period
+  - Dec 15 portal close — final scoreboard
+
+### Story 2: Saylor Davis — Day 10, Five Days Left to Decide
+- **Date:** 2026-12-10
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–9 covered; still uncommitted)
+- **Angle:** Day 10, still uncommitted. Dead period prohibits visits. Arizona frontrunner. Ole Miss, Auburn, TAMU competing. 5 days left. Dead period lifts Dec 12 — final visit window opens before Dec 15 close.
+- **Content Produced:** Article (article-02, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected Dec 10–15)
+  - Final campus visit Dec 12–15 if she waits for dead period lift
+
+### Story 3: Arizona's December Checklist — Harrison and Yoder In, Davis the Missing Piece
+- **Date:** 2026-12-10
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Arizona portal activity — ongoing)
+- **Angle:** Arizona has done real work: Harrison (SA, 2.41 ERA, 204K) in, Yoder (Liberty LHP) in, Shockey (Big 12 DPOY) returning. Davis is the final piece. Without her, Arizona has a good staff. With her, a WCWS-caliber rotation.
+- **Content Produced:** Article (article-03, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Davis commitment to Arizona (or not) Dec 10–15
+  - Arizona 2027 preseason ranking impact
+
+### Story 4: Oklahoma's One Missing Piece — Five Days to Answer the Question
+- **Date:** 2026-12-10
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU portal needs — ongoing)
+- **Angle:** OU has No. 1 D1Softball class, Wells/Kavan returning, Hutchens enrolled. The only open question: a veteran portal arm. 5 days left. Guachino (3yr, Ole Miss, 16-11 3.43 ERA) + Lowry capable but OU wants proven ace.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - OU portal arm commitment Dec 10–15
+  - OU 2027 preseason ranking/national title conversation
+
+### Story 5: December Portal Scoreboard — Five Days Left, Final Grades
+- **Date:** 2026-12-10
+- **Tier:** 2
+- **Classification:** FOLLOW UP (portal scoreboard tracking; prior grades Dec 9)
+- **Angle:** Tennessee A, Florida A, LSU B+, Texas B+, Arizona B (needs Davis), OU B (needs arm). 5 days left, dead period through Dec 12. Final grades written Dec 15.
+- **Content Produced:** Article (article-05, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Grade updates if commits happen Dec 10–15
+  - Final scoreboard Dec 15
+
+---
+
+## Pipeline Run: 2026-12-09
+
+### Story 1: Dead Period Day 2 — The Silent Stretch Settles In
+- **Date:** 2026-12-09
+- **Tier:** 1
+- **Classification:** FOLLOW UP (dead period Day 2 of 5; Dec 8–12)
+- **Angle:** Dead period fully in effect — coaches restricted to phone/text/email/DM. 6 days until portal closes Dec 15. 4 players still uncommitted. Final 72-hour sprint begins Dec 12.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dead period lift Dec 12 — final visit window opens
+  - Any commitments announced during dead period
+  - Dec 15 portal close — final scoreboard
+
+### Story 2: Saylor Davis — Day 9, Six Days to Close
+- **Date:** 2026-12-09
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–8 covered; still uncommitted)
+- **Angle:** Day 9, still uncommitted. Dead period prohibits visits. Arizona frontrunner. Ole Miss, Auburn, TAMU competing. 6 days left. 72-hour final window opens Dec 12.
+- **Content Produced:** Article (article-02, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected Dec 9–15)
+  - Final campus visit Dec 12–15 if she waits for dead period lift
+
+### Story 3: Tennessee 2028 Class — Five Commits Including No. 4 Prospect
+- **Date:** 2026-12-09
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Tennessee adds 5 Class of 2028 commits including five-star outfielder Caelyn Campos (No. 4 nationally, SA). Mardjetko back, 9 starters returning, Weekly through 2030. Building 2028 while portal wars rage.
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Tennessee 2027 preseason ranking (January polls)
+  - Mardjetko preseason All-American watch
+
+### Story 4: Portal Final Week Scoreboard — Six Programs, Six Days
+- **Date:** 2026-12-09
+- **Tier:** 2
+- **Classification:** FOLLOW UP (portal scoreboard tracking; prior grades Dec 8)
+- **Angle:** Tennessee A, Florida A, LSU B+, Texas B+, Arizona B (needs Davis), OU B (needs arm). 6 days left, dead period through Dec 12.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Grade updates if commits happen Dec 9–15
+  - Final scoreboard Dec 15
+
+### Story 5: What's at Stake in the Final Six Days — A Program-by-Program Preview
+- **Date:** 2026-12-09
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Dec 12 dead period lifts → 72-hour sprint Dec 12–15. Arizona needs Davis, OU needs ace, LSU needs pitching depth (replacing Heavener 2.81 ERA 128K). Tennessee/Florida already set.
+- **Content Produced:** Article (article-05, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 12–15 commitment announcements
+  - Final portal close Dec 15 recap
+
+---
+
+## Pipeline Run: 2026-12-08
+
+### Story 1: Dead Period Begins — The Portal Race Enters Silent Phase
+- **Date:** 2026-12-08
+- **Tier:** 1
+- **Classification:** FOLLOW UP (dead period angle building since Nov 25; "eve" covered Dec 7; today is Day 1)
+- **Angle:** Dec 8–12 dead period is HERE. No campus visits, no in-person contact. 4 recruits still uncommitted in a 147-person portal class. 7 days left before Dec 15 close. Everything now runs by phone, email, DM.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Any commitments announced during dead period (Dec 8–12)
+  - Dead period lift Dec 13 — final push window
+  - Dec 15 portal close — final scoreboard
+
+### Story 2: Saylor Davis — Day 8, Dead Period Locks Out Visits
+- **Date:** 2026-12-08
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–7 covered; still uncommitted)
+- **Angle:** Davis enters Day 8 still uncommitted. Dead period starts today — official visits are over. Arizona frontrunner. Ole Miss, Auburn, Texas A&M still competing. Must close by phone or DM now. 7 days left.
+- **Content Produced:** Article (article-02, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected Dec 8–15)
+  - Arizona response post-commitment
+  - Dead period lift Dec 13 — does she announce then?
+
+### Story 3: Florida Stability Model — All 14 Eligible Players Return
+- **Date:** 2026-12-08
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Florida angle covered Dec 7 as "December Advantage"; today focuses on the full retention model with Tori Edwards addition)
+- **Angle:** All 14 eligible Florida players returning. No portal exits. Tori Edwards in from LSU. 6 everyday starters back. Keagan Rothrock anchoring pitching. No. 4 SA preseason. Walton's retention model on full display while rest of sport churns.
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Florida preseason poll position when official polls drop in January
+  - Spring practice roster depth reveal
+  - WCWS odds as portal window closes
+
+### Story 4: Oklahoma Pitching Question — 7 Days to Answer
+- **Date:** 2026-12-08
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU pitching gap covered multiple times; today's angle is the 7-day countdown with dead period compressing options)
+- **Angle:** OU has the No. 1 D1Softball class, Wells and Kavan returning, but no proven ace. 7 days left in December portal. Dead period means no campus visits — the pitch happens by phone. Miali Guachino and Audrey Lowry capable but not proven starters.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - OU pitcher portal announcement before Dec 15
+  - Spring practice opening rotation reveal
+
+### Story 5: December Portal Final Scoreboard — 7 Days Left
+- **Date:** 2026-12-08
+- **Tier:** 2
+- **Classification:** FOLLOW UP (portal scoreboard angle covered weekly; today's is the "dead period edition" with 7 days left)
+- **Angle:** 7 days left in the December portal (closes Dec 15). Dead period means no in-person contact through Dec 12. Arizona A- (Davis chase ongoing), OU B (needs pitcher), Tennessee A (not buying), Florida A (not buying), Texas B+ (rebuilding after Torres).
+- **Content Produced:** Article (article-05, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 13 dead period lifts — final push 2 days
+  - Dec 15 portal close — final scoreboard
+  - Announcement wave Dec 13–15
+
+## Pipeline Run: 2026-12-07
+
+### Story 1: Saylor Davis — Day 7, Final Hours Before the Dead Period
+- **Date:** 2026-12-07
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–6 covered Dec 1–6)
+- **Angle:** Day 7, still uncommitted. TODAY is the final day for official campus visits — in-person chapter closes tonight. Arizona frontrunner. Ole Miss, Auburn, Texas A&M competing. Dead period begins tomorrow Dec 8. Portal closes Dec 15.
+- **Content Produced:** Article (article-01, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected Dec 7–15)
+  - Arizona response post-commitment
+  - Dead period impact on uncommitted players
+
+### Story 2: Dead Period Starts Tomorrow — Recruiting Goes Remote
+- **Date:** 2026-12-07
+- **Tier:** 1
+- **Classification:** FOLLOW UP (yesterday was "eve"; today is transition day)
+- **Angle:** Dec 8–12 dead period begins tomorrow. In-person contact prohibited. Phone/email/DM continues. Portal stays open Dec 15. Commitments still possible. Additional blackouts Dec 22–26 and Dec 31–Jan 2.
+- **Content Produced:** Article (article-02, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 8 dead period day 1 — any commitments announced
+  - Programs that made last-minute visits
+
+### Story 3: Oklahoma's December Pitching Mission — What Gasso Still Needs
+- **Date:** 2026-12-07
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU covered frequently; pitching gap angle given its own full article for first time)
+- **Angle:** OU No. 1 D1Softball class. Returns Wells (39 HR NFCA FY) and Kavan (2x WCWS MOP). But pitching depth gap remains after 2026 departures. December portal (closes Dec 15) is Gasso's runway to solve it.
+- **Content Produced:** Article (article-03, Jordan Reeves), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - OU pitcher announcement before Dec 15
+  - Spring practice opening rotation reveal
+
+### Story 4: Florida's December Advantage — Zero Portal Exits, 6 Starters Back
+- **Date:** 2026-12-07
+- **Tier:** 2
+- **Classification:** NEW STORY (Florida hasn't been a primary article subject in recent pipeline runs)
+- **Angle:** Florida zero portal exits. 6 starters returning including Tori Edwards. 4-0 fall. No. 4 SA preseason. Tim Walton stability model is a competitive advantage in a portal-era offseason.
+- **Content Produced:** Article (article-04, Sarah Mitchell), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - January preseason poll ranking
+  - Florida recruiting class final ranking
+
+### Story 5: December Portal Scoreboard — 8 Days Left, Who's Winning the Window
+- **Date:** 2026-12-07
+- **Tier:** 2
+- **Classification:** NEW STORY (synthesis scoreboard angle — first time in this format)
+- **Angle:** Report card at portal midpoint: Arizona (A-), Texas (B+), OU (B), LSU (B+), Tennessee (A — not buying), Florida (A — not buying). Portal closes Dec 15.
+- **Content Produced:** Article (article-05, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Final portal scoreboard when window closes Dec 15
+  - January rankings reflecting portal moves
+
+---
+
+## Pipeline Run: 2026-12-06
+
+### Story 1: Saylor Davis — Day 6, Final Visits Close Tomorrow
+- **Date:** 2026-12-06
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–5 covered Dec 1–5)
+- **Angle:** Day 6, still uncommitted. Arizona frontrunner. Ole Miss, Auburn, Texas A&M competing. Official campus visits must conclude by Sunday Dec 7. Dead period Dec 8–12 begins tomorrow. Portal closes Dec 15. Final 24 hours for in-person visits.
+- **Content Produced:** Article (article-01, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected Dec 7–15)
+  - Arizona response post-commitment
+  - Dead period impact on uncommitted players
+
+### Story 2: Dead Period Eve — The Last 24 Hours Before the Freeze
+- **Date:** 2026-12-06
+- **Tier:** 1
+- **Classification:** FOLLOW UP (countdown to dead period)
+- **Angle:** NCAA dead period (Dec 8–12) begins tomorrow. Last 24 hours for in-person campus visits. Phone/email/DM continues. Portal stays open Dec 15. Arizona/Davis most critical example.
+- **Content Produced:** Article (article-02, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 8 dead period day 1 — any commitments announced
+  - Programs that made last-minute visits
+
+### Story 3: D1Softball Class of 2027 Recruiting Rankings — OU No. 1
+- **Date:** 2026-12-06
+- **Tier:** 2
+- **Classification:** NEW STORY (D1Softball class rankings, different from SA preseason poll covered Dec 5)
+- **Angle:** OU No. 1 in D1Softball recruiting class rankings (Williams + Hilliard + Hutchens). LSU No. 2. Tennessee No. 9. Different metric than SA's preseason power poll (Texas No. 1). Official polls Jan 19.
+- **Content Produced:** Article (article-03, Sarah Mitchell), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - January 19 official preseason polls
+  - December portal moves that shift class rankings
+
+### Story 4: Tennessee 2027 Blueprint — Hodges Signed, Mardjetko Returns
+- **Date:** 2026-12-06
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Tennessee coverage ongoing; Mardjetko return confirmed previously)
+- **Angle:** Weekly signed 6 including No. 1 pitcher Kaylee Hodges. Mardjetko (16-3, 1.26 ERA, 171K) returns. 9 starters back. TN No. 9 D1Softball class. Deepest rotation depth in softball.
+- **Content Produced:** Article (article-04, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - January preseason poll ranking
+  - Spring practice opening
+
+### Story 5: Texas 2027 — Defending Champions Turn to December Portal
+- **Date:** 2026-12-06
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Texas coverage ongoing since Nov; portal need confirmed)
+- **Angle:** Back-to-back champions need portal help. Lost Torres/Atwood/Maloney. Mike White confirmed portal plan. No. 1 SA preseason. December window closes Dec 15.
+- **Content Produced:** Article (article-05, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Texas portal addition announcement before Dec 15
+  - January preseason rankings
+
+---
+
+## Pipeline Run: 2026-12-05
+
+### Story 1: Softball America's Way-Too-Early 2027 Rankings — Texas Claims No. 1
+- **Date:** 2026-12-05
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Softball America's way-too-early 2027 top 25 drops post-signing day. Texas at No. 1 (back-to-back WCWS champion). Alabama No. 2. Texas Tech No. 3 (added Beachum). Florida No. 4. Oklahoma No. 5. FSU No. 10. Official USA Softball/ESPN preseason poll drops January 19, 2027.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - January 19 official preseason poll
+  - December portal moves that shift rankings
+  - Texas three-peat storyline
+
+### Story 2: Saylor Davis — Day 5, Visits Close Sunday
+- **Date:** 2026-12-05
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; Days 1–4 covered Dec 1–4)
+- **Angle:** Day 5, still uncommitted. Arizona frontrunner. Ole Miss, Auburn, Texas A&M competing. Official visits must conclude by Sunday Dec 7. Dead period Dec 8–12 freezes campus visits. Portal closes Dec 15.
+- **Content Produced:** Article (article-02, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected before Dec 8)
+  - Arizona response post-commitment
+
+### Story 3: December Portal at Midpoint — Who's Winning the Winter Sprint?
+- **Date:** 2026-12-05
+- **Tier:** 2
+- **Classification:** NEW STORY (Day 5 midpoint synthesis)
+- **Angle:** Report card on five programs. Tennessee A (didn't need portal). OU A- (Berzon + Guachino already in). LSU A- (No. 1 SA class + Pickens + Winchell). Texas Tech A (No. 3 rankings, Beachum). Arizona B+ (Davis chase ongoing).
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 15 portal close — final report card
+  - January rankings
+
+### Story 4: 72-Hour Window — Last Campus Visits Before Dead Period
+- **Date:** 2026-12-05
+- **Tier:** 2
+- **Classification:** FOLLOW UP (countdown; Dec 4 was 4 days, today is 72 hours)
+- **Angle:** 72 hours until dead period (Dec 8–12) ends in-person contact. Arizona/Davis, OU, LSU all have reasons for last visits. Portal stays open Dec 15 but visits close Sunday.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 8 dead period day 1 recap
+  - Programs that made last-minute visits
+
+### Story 5: LSU's December Additions Are Already Changing the 2027 Ceiling
+- **Date:** 2026-12-05
+- **Tier:** 2
+- **Classification:** FOLLOW UP (LSU portal departures covered extensively; December additions picture now clear)
+- **Angle:** Nine departures (most in program history). Torina responded: No. 1 SA class, Pickens twins, Winchell, AD backed through 2028. Pitching depth from December portal additions is the remaining variable.
+- **Content Produced:** Article (article-05, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - LSU December portal final adds
+  - January preseason rankings
+
+---
+
 ## Pipeline Run: 2026-11-30
 
 ### Story 1: Blackout Ends, Portal Eve — The Phone Lines Open Today
@@ -5437,3 +5932,335 @@ _This file tracks every story covered, the angle used, content produced, and fol
 - **Follow-Up Opportunities:**
   - Tennessee targeted portal addition
   - Mardjetko 2027 season preview
+
+---
+
+## 2026-12-02
+
+### Story 1: Signing Day Window Opens — Class of 2027 Written Offers Go Official
+- **Date:** 2026-12-02
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Signing Day preview Dec 1 — now live)
+- **Angle:** Second signing window for Class of 2027 opens Dec 2–4. First time signing window and transfer portal are open simultaneously. NLI eliminated Oct 2024; programs now sign athletics aid agreements. OU No. 1 D1Softball (Williams, Hilliard, Hutchens enrolled). LSU No. 1 Softball America (Gonglik, Bryant No. 22, Cooper No. 29, Seifert No. 32). Recruits weighing written offers vs. waiting for portal eligibility.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 2–4 signing announcements
+  - Class ranking updates post-signing
+  - Prospects who choose portal over signing
+
+### Story 2: Saylor Davis — Day 2 of the Portal Race
+- **Date:** 2026-12-02
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1 — now Day 2)
+- **Angle:** Davis officially in portal (3 years eligibility, left-handed power pitcher). Oklahoma State 35-20, Gajewski "major reset." Arizona frontrunner (lost Torres to TTU). Ole Miss, Auburn, Texas A&M competing. Official visit window Dec 1–7 — visits must complete before Dec 8 dead period.
+- **Content Produced:** Article (article-02, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Official visit announcements (Arizona first?)
+  - Davis commitment
+  - Dead period impact if no commitment by Dec 7
+
+### Story 3: OU's December Surge — Deepest Roster in College Softball
+- **Date:** 2026-12-02
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU portal adds ongoing — new framing of full picture)
+- **Angle:** OU already has: No. 1 D1Softball class (Williams, Hilliard, Reynolds, Hutchens enrolled), portal adds Berzon (2x NFCA All-American from LSU) + Guachino (3 years eligible, 16-11, 3.43 ERA from Ole Miss), Wells (39 HR, NFCA Freshman of Year), Kavan (2x WCWS MOP). Still actively in December portal.
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - OU December portal add announcement
+  - Final December class ranking update
+
+### Story 4: Arizona's December Checklist — Four Things Before the Dead Period
+- **Date:** 2026-12-02
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Arizona pitching crisis ongoing — new frame: 6-day checklist)
+- **Angle:** Caitlin Lowe's 4-task checklist: land Davis (or equivalent ace), add reliever depth, complete all official visits by Dec 7, protect existing roster from reverse portal. Arizona went 15-2 in fall. Big 12 DPOY Shockey back. 10 letterwinners returning. Need pitcher to become WCWS contender.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment to Arizona
+  - Arizona official visit announcements
+  - Checklist completion status by Dec 7
+
+### Story 5: LSU's Portal Paradox — Torina Rebuilds From 9 Exits
+- **Date:** 2026-12-02
+- **Tier:** 2
+- **Classification:** FOLLOW UP (LSU departures covered multiple dates — new controlled reconstruction frame)
+- **Angle:** LSU had 9 portal departures (most in program history) including Heavener (2.81 ERA, 128 K). Also holds No. 1 Softball America class (Gonglik, Bryant No. 22, Cooper No. 29, Seifert No. 32). Torina backed by AD through 2028. Actively adding in December portal. Parallel to Texas Tech June rebuild.
+- **Content Produced:** Article (article-05, Sarah Mitchell), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - LSU December portal commitments
+  - Beth Torina's rebuild vs. class synergy
+  - LSU 2027 preseason projection
+
+---
+
+## Pipeline Run: 2026-12-03
+
+### Story 1: Arizona Lands Ryley Harrison — Portal Checklist Begins
+- **Date:** 2026-12-03
+- **Tier:** 1
+- **Classification:** NEW STORY (first confirmed Arizona December portal add)
+- **Angle:** Ryley Harrison (South Alabama, 2.41 ERA, 204 K, senior) commits to Arizona. Kaylan Yoder (Liberty LHP) also adds. Caitlin Lowe checking off December checklist after Torres departed in June. Arizona 15-2 fall, Shockey DPOY returning. First major pitcher add of the December window.
+- **Content Produced:** Article (article-01, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Saylor Davis commitment to Arizona
+  - Additional portal adds before Dec 8 dead period
+  - Arizona WCWS contender projection
+
+### Story 2: Saylor Davis — Day 3 of the Portal Race, No Decision Yet
+- **Date:** 2026-12-03
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1 — now Day 3)
+- **Angle:** Davis still uncommitted on Day 3. Arizona frontrunner; Ole Miss, Auburn, Texas A&M competing. Official visits must conclude by Dec 7. Left-handed, 3 years eligibility. Most watched portal recruit in college softball.
+- **Content Produced:** Article (article-02, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement
+  - Visit schedule reveals
+  - Dead period impact if no commitment by Dec 7
+
+### Story 3: December Window Mid-Point — The Portal Races That Will Define 2027 Rosters
+- **Date:** 2026-12-03
+- **Tier:** 2
+- **Classification:** NEW STORY (big-picture December portal update at midpoint)
+- **Angle:** Arizona (2 pitchers), Tennessee (kept Mardjetko), OU (deep roster, needs pitcher), LSU (adding pieces after 9 departures), Florida (No. 2 class), Texas Tech (Torres). Dead period Dec 8 freeze imminent.
+- **Content Produced:** Article (article-03, Sarah Mitchell), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 8 dead period roster freeze snapshot
+  - Portal window closing update (Dec 15)
+
+### Story 4: Tennessee's Mardjetko Returns — Lady Vols Lock Up Their Ace
+- **Date:** 2026-12-03
+- **Tier:** 2
+- **Classification:** NEW STORY (Mardjetko return confirmation)
+- **Angle:** Sage Mardjetko (16-3, 1.26 ERA, 171 K, NFCA First Team AA) returns for senior season. 9 starters returning. Karley Shelton portal add. Weekly extended 2030. Tennessee built through retention not portal.
+- **Content Produced:** Article (article-04, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Tennessee 2027 preseason ranking
+  - SEC pitching comparison (Mardjetko vs. field)
+
+### Story 5: Beth Torina's Blueprint — LSU Adds Pickens Twins and Winchell in Rebuild
+- **Date:** 2026-12-03
+- **Tier:** 2
+- **Classification:** FOLLOW UP (LSU departures covered; first December portal adds confirmed)
+- **Angle:** Pickens twins (Madison and Mackenzie) + Mickey Winchell (Notre Dame) added. No pitching answer yet for Heavener (Texas Tech). No. 1 SA class. Torina backed through 2028. Texas Tech June model as blueprint.
+- **Content Produced:** Article (article-05, Jordan Reeves), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - LSU pitcher commitment
+  - Torina rebuild vs. class synergy analysis
+  - LSU 2027 preseason projection
+
+---
+
+## 2026-12-04
+
+### Story 1: Signing Day Closes — Class of 2027 Final Scoreboard
+- **Date:** 2026-12-04
+- **Tier:** 1
+- **Classification:** NEW STORY (Signing Day final-day recap; December 2–4 window ended)
+- **Angle:** Oklahoma (No. 1 D1Softball: Williams/Hilliard/Reynolds/Hutchens/Berzon/Guachino) vs. LSU (No. 1 SA class). Florida No. 2. Texas Tech (Torres). NLI-free era's first December window recap. OU still needs pitcher.
+- **Content Produced:** Article (article-01, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - January 2027 preseason rankings
+  - Second signing period Feb 3, 2027
+  - OU pitcher portal add
+
+### Story 2: Saylor Davis — Day 4, Decision Still Pending
+- **Date:** 2026-12-04
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1 — now Day 4; Dec 2–3 covered)
+- **Angle:** Still uncommitted Day 4. Arizona frontrunner; Ole Miss, Auburn, Texas A&M competing. Visits must wrap by Dec 7. 72 hours remain. Left-handed, 3yr eligibility, most watched recruit in portal.
+- **Content Produced:** Article (article-02, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected before Dec 10)
+  - Dead period roster snapshots Dec 8
+
+### Story 3: Vivian Knott — The No. 7 Recruit Who Didn't Sign
+- **Date:** 2026-12-04
+- **Tier:** 2
+- **Classification:** NEW STORY (Knott profile on Signing Day close)
+- **Angle:** No. 7 overall recruit, 281 K, 0.29 ERA. Stanford-committed but no formal signing. Visited OU, UCLA, Northwestern. Post-NLI landscape makes this more fluid.
+- **Content Produced:** Article (article-03, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Knott formal signing or portal entry announcement
+
+### Story 4: Dead Period Is Four Days Away — Portal Decisions That Can't Wait
+- **Date:** 2026-12-04
+- **Tier:** 2
+- **Classification:** NEW STORY (dead period countdown; Dec 8 freeze)
+- **Angle:** Four days until Dec 8 dead period freezes visits. Davis (Arizona frontrunner), OU (pitcher need), LSU (pitching depth) all have unfinished business. Portal window open through Dec 15.
+- **Content Produced:** Article (article-04, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 8 roster freeze snapshot
+  - Dec 13 contact resumes flurry
+
+### Story 5: How Tennessee Built for 2027 Without the Portal
+- **Date:** 2026-12-04
+- **Tier:** 2
+- **Classification:** NEW STORY (retention-first model vs portal; Tennessee standalone)
+- **Angle:** Mardjetko (16-3, 1.26 ERA, 171 K) returns senior season. Nine starters back. Josh Weekly through 2030. One portal add (Shelton). Contrast with Arizona/LSU rebuilds.
+- **Content Produced:** Article (article-05, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Tennessee 2027 preseason ranking
+  - SEC pitching comparison (Mardjetko vs. field)
+
+---
+
+## Pipeline Run: 2026-12-11
+
+### Story 1: Dead Period Day 4 — Tonight It Ends, Tomorrow the Sprint Begins
+- **Date:** 2026-12-11
+- **Tier:** 1
+- **Classification:** FOLLOW UP (dead period Dec 8–12 Day 4; lifts Dec 12; portal closes Dec 15)
+- **Angle:** Last full day of the NCAA dead period. Tonight at midnight in-person recruiting resumes, opening the final 72-hour window before portal closes December 15. Arizona, OU, LSU have unfinished portal business.
+- **Content Produced:** Article (article-01, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Portal activity Dec 12-15 sprint recap
+  - Commitments announced in 72-hour window
+
+### Story 2: Saylor Davis — Day 11, Tomorrow the Final Push Starts
+- **Date:** 2026-12-11
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1 — Day 11 uncommitted; dead period lifts tomorrow)
+- **Angle:** Davis still uncommitted Day 11. Dead period ends tonight. Arizona can close in person starting Dec 12. Ole Miss, Auburn, Texas A&M still competing. Portal closes Dec 15.
+- **Content Produced:** Article (article-02, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected Dec 12–15)
+  - Arizona close vs. alternate landing spot
+
+### Story 3: Florida Is Already Done — All 14 Returners, Zero Portal Exits
+- **Date:** 2026-12-11
+- **Tier:** 2
+- **Classification:** NEW STORY (Florida retention model; zero portal exits confirmed)
+- **Angle:** All 14 eligible Gators returning for 2027. Zero exits. No. 4 SA recruiting class. Tim Walton retention-first model in action while other programs scramble through December portal.
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Florida 2027 preseason ranking
+  - SEC comparison vs. portal-heavy programs
+
+### Story 4: LSU Has Four Days to Answer the Pitching Question
+- **Date:** 2026-12-11
+- **Tier:** 2
+- **Classification:** FOLLOW UP (LSU portal activity Dec 3+; Heavener departure Dec 3; Pickens/Winchell Dec 3–10)
+- **Angle:** LSU added Pickens twins + Winchell + No. 1 SA class but Heavener (2.81 ERA/128K) is at Texas Tech. Dead period ends tonight. 4 days to find a Heavener replacement before portal closes December 15.
+- **Content Produced:** Article (article-04, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - LSU pitching commitment announcement
+  - If no add: how LSU manages without a Heavener replacement
+
+### Story 5: The 72-Hour Sprint — What to Watch When the Dead Period Ends Tonight
+- **Date:** 2026-12-11
+- **Tier:** 2
+- **Classification:** NEW STORY (forward-looking preview of Dec 12–15 sprint)
+- **Angle:** Five storylines for the 72-hour sprint: Davis decision, LSU pitcher, OU arm, Arizona depth, wild cards. Portal closes Dec 15. The 2027 season gets decided in the next 72 hours.
+- **Content Produced:** Article (article-05, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 15 portal close recap
+  - Full sprint winners and losers analysis
+
+---
+
+## Pipeline Run: 2026-12-14
+
+### Story 1: Final 24 Hours — The Portal Window Closes Tomorrow
+- **Date:** 2026-12-14
+- **Tier:** 1
+- **Classification:** FOLLOW UP (portal Dec 1–15 window; last full day Dec 14; portal closes Dec 15)
+- **Angle:** Twenty-four hours remain. Coaches made first in-person contacts yesterday when dead period ended. Today is the last full recruiting day. 147 portal players; ~3–4 still uncommitted. Davis, Oklahoma, LSU all have 24 hours to close their open questions.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Portal close recap Dec 15
+  - Winners and losers analysis after window closes
+
+### Story 2: Saylor Davis — Day 14, Decision Arrives Today or Tomorrow
+- **Date:** 2026-12-14
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1 — Day 14; in-person visits underway since Dec 12; portal closes tomorrow)
+- **Angle:** Day 14. Portal closes tomorrow. Coaches arrived in person Dec 13. Arizona frontrunner. Ole Miss, Auburn, Texas A&M competing. Oklahoma State LHP with 3 years eligibility — decision today or tomorrow morning at latest.
+- **Content Produced:** Article (article-02, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (expected Dec 14-15)
+  - Portal close story — did she decide before window closed?
+
+### Story 3: Texas Tech Names Tara Archibald Co-Head Coach
+- **Date:** 2026-12-14
+- **Tier:** 2
+- **Classification:** NEW STORY (Glasco succession plan announced Nov 17, 2026 — not previously covered in this content cycle)
+- **Angle:** Texas Tech named Tara Archibald (Glasco's daughter, pitching coach since 2024) as co-head coach and successor Nov 17. No retirement timetable. Texas Tech was 2026 WCWS runner-up. Staff updated: Cottrill and Pendley in; Veach and Kowalick out.
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Glasco retirement announcement when it comes
+  - Archibald's first full season performance
+
+### Story 4: Texas's Three-Peat Roster Takes Shape
+- **Date:** 2026-12-14
+- **Tier:** 2
+- **Classification:** NEW STORY (Texas 2027 offseason building; 3-peat context; not previously covered this cycle)
+- **Angle:** Texas back-to-back WCWS champion (beat Texas Tech 2-0 in June; Teagan Kavan 4-1 1.47ERA closer). Atwood graduated + drafted 7th (Athletes Unlimited). Added Swan (ASU catcher, All-Big 12), Torres (FSU infielder), Lincoln (Texas Tech pitcher), Fremin (SLU) as associate HC. Three-peat machine reloading.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Texas 2027 preseason ranking
+  - Three-peat attempt narrative spring 2027
+
+### Story 5: Final Portal Report Card — Grades Before the Window Closes
+- **Date:** 2026-12-14
+- **Tier:** 2
+- **Classification:** FOLLOW UP (portal scoreboard tracking; prior grades Dec 10–13; final pre-close edition)
+- **Angle:** Final grades: Tennessee A, Florida A, Texas A (upgraded), Texas Tech B+, LSU B+ (needs pitcher), Arizona B (needs Davis), Oklahoma B (needs arm). Grades flip or hold Saturday. Texas upgraded to A with Swan + Torres + Lincoln additions.
+- **Content Produced:** Article (article-05, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Post-portal final grades Dec 15
+  - Winners/losers deep dive after window closes
+
+---
+
+## Pipeline Run: 2026-12-16
+
+### Story 1: The Portal Is Closed — The 2027 Rosters Are Set
+- **Date:** 2026-12-16
+- **Tier:** 1
+- **Classification:** FOLLOW UP (portal Dec 1–15 window closed midnight Dec 15; recap day)
+- **Angle:** Portal closed. 149 entries, ~142 committed. The 2027 rosters are locked. Players already in portal can still commit — only new entries blocked. Programs that answered their questions won December.
+- **Content Produced:** Article (article-01, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Saylor Davis commitment announcement
+  - January signing day activity
+  - 2027 preseason rankings
+
+### Story 2: Saylor Davis — Portal Closed, No Announcement
+- **Date:** 2026-12-16
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; portal closed without commitment; still available)
+- **Angle:** Portal closed midnight Dec 15. Davis never announced. Still available — players in portal can commit post-window. Arizona frontrunner. Ole Miss, Auburn, Texas A&M competed in-person Dec 12–15. Decision still coming.
+- **Content Produced:** Article (article-02, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Davis commitment announcement (can come at any time)
+  - Arizona rotation finalized when Davis decides
+
+### Story 3: Oklahoma's December Grade — The Class That Stands Alone
+- **Date:** 2026-12-16
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU December portal + recruiting cycle recap; post-portal grade)
+- **Angle:** No. 1 D1Softball class. Kavan + Wells returning. Berzon (LSU 2x All-American) + Guachino (Ole Miss, 16-11 3.43 ERA) committed. Deepest lineup in college softball. One pitching question still open.
+- **Content Produced:** Article (article-03, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Davis to Oklahoma announcement
+  - Oklahoma 2027 preseason ranking
+
+### Story 4: Arizona's December Rebuild — Pitching Question Addressed
+- **Date:** 2026-12-16
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Arizona pitching rebuild; post-portal outcome)
+- **Angle:** Ryley Harrison (South Alabama, 2.41 ERA, 204 K) + Kaylan Yoder (Liberty LHP) + Elizabeth Moffitt (North Texas) added. Shockey DPOY returning. 15-2 fall. Davis still the frontrunner — would push from contender to WCWS-caliber.
+- **Content Produced:** Article (article-04, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Davis to Arizona confirmation
+  - Arizona 2027 preseason ranking
+
+### Story 5: 2027 Power Rankings — Who Won December
+- **Date:** 2026-12-16
+- **Tier:** 2
+- **Classification:** NEW STORY (post-portal power rankings synthesis; first post-window grades)
+- **Angle:** Tennessee A, Texas A, Oklahoma A, Florida A, Arizona A-, Texas Tech B+, LSU B+. Synthesis of full December arc. Tennessee and Texas had no questions; Oklahoma deepest lineup; Florida retention model; Arizona rebuilt; Tech/LSU just behind.
+- **Content Produced:** Article (article-05, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - January preseason national rankings
+  - Davis announcement updating power rankings

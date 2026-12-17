@@ -2,6 +2,277 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2026-12-13
+
+### STORY 1: Celtics Win First NBA Cup 94-84 Over Spurs — Tatum MVP
+- **Tier:** 1
+- **Category:** NBA Cup / Boston Celtics / San Antonio Spurs / Jayson Tatum
+- **Key facts:** Celtics 94 Spurs 84 Dec 11 at Hinkle Fieldhouse; Tatum named Cup MVP; Boston led 53-40 at half; Wembanyama 30/14; Paul George 22 pts (15 in 4Q); first Cup title for Boston; Spurs lose 2nd consecutive Cup Final
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 2: Warriors 116, Cavaliers 106 — Back-to-Back Dominant Wins
+- **Tier:** 1
+- **Category:** Golden State Warriors / Cleveland Cavaliers / Game Recap
+- **Key facts:** Warriors 116 Cavaliers 106 Dec 12; second straight dominant win after 142-117 over Nuggets Dec 10
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Murray's 31 Lead Nuggets Past Jazz 137-123; Coach Adelman Ejected
+- **Tier:** 1
+- **Category:** Denver Nuggets / Utah Jazz / Jamal Murray / David Adelman
+- **Key facts:** Nuggets 137 Jazz 123 Dec 12; Jamal Murray 31 points; coach David Adelman ejected
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Grizzlies Rout Bucks 136-103 — Milwaukee in Crisis
+- **Tier:** 2
+- **Category:** Memphis Grizzlies / Milwaukee Bucks / NBA Standings
+- **Key facts:** Grizzlies 136 Bucks 103 Dec 12; 33-point margin; Bucks continuing historically poor season
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Heat 104, Knicks 98 — Miami Road Win at MSG
+- **Tier:** 2
+- **Category:** Miami Heat / New York Knicks / Game Recap / Eastern Conference
+- **Key facts:** Heat 104 Knicks 98 Dec 12 at Madison Square Garden; road win for Miami; home loss for New York
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-11
+
+### STORY 1: NBA Cup Final TONIGHT — Celtics vs. Spurs, 8 PM ET at Hinkle Fieldhouse
+- **Tier:** 1
+- **Category:** NBA Cup / Boston Celtics / San Antonio Spurs / Game Preview
+- **Key facts:** 8PM ET Prime Video Hinkle Fieldhouse; Spurs 2.5-pt favorites; single-game elimination; Spurs 19-5 record
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 2: Warriors 142-117 Nuggets — Golden State Erupts at Chase Center
+- **Tier:** 1
+- **Category:** Golden State Warriors / Denver Nuggets / Game Recap
+- **Key facts:** Warriors 142-117 Nuggets Dec 10 at Chase Center; 25-point blowout; Warriors offensive explosion
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Keyonte George Buzzer-Beater — Jazz 120-119 Lakers
+- **Tier:** 1
+- **Category:** Utah Jazz / Los Angeles Lakers / Keyonte George / Game Recap
+- **Key facts:** George hit go-ahead 3 at final buzzer; Jazz 120 Lakers 119; Dec 10 at Delta Center
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Warriors Linked to Anthony Davis — Moody Cleared, Butler ACL Update
+- **Tier:** 2
+- **Category:** Golden State Warriors / Anthony Davis / NBA Trade Rumors / NBA Injuries
+- **Key facts:** Warriors linked to Anthony Davis (Wizards); asking price "really aggressive" per The Athletic; Moody cleared for contact; Butler individual workouts; both reevaluated January
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Bucks Fall to 5-19 After Raptors Blowout
+- **Tier:** 2
+- **Category:** Milwaukee Bucks / Toronto Raptors / NBA Standings
+- **Key facts:** Raptors 130-119 Bucks Dec 10; Bucks 5-19; 7 losses in last 8 games
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+---
+
+## 2026-12-09
+
+### STORY 1: NBA Cup Final Set — Celtics vs. Spurs, Dec 11 at Hinkle Fieldhouse
+- **Tier:** 1
+- **Category:** NBA Cup / Boston Celtics / San Antonio Spurs / Victor Wembanyama / Jayson Tatum
+- **Key facts:** Final set after both semis decided Dec 8; Celtics vs. Spurs; Dec 11 8PM ET on Prime Video at Hinkle Fieldhouse Indianapolis; first Cup final outside Las Vegas; Spurs second consecutive final
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Tatum 33, Celtics 111-97 — Advance to Cup Final
+- **Tier:** 1
+- **Category:** Boston Celtics / Atlanta Hawks / Jayson Tatum / NBA Cup
+- **Key facts:** Tatum 33 pts (season-high 7 threes, 10 reb); Celtics built 22-pt lead; Hawks trimmed to 6 in 3Q but Celtics held; Okongwu 19/14/8 for ATL; Alexander-Walker 20
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Wembanyama 35/14, Spurs 109-91 — Wire-to-Wire Cup Final
+- **Tier:** 1
+- **Category:** San Antonio Spurs / Memphis Grizzlies / Victor Wembanyama / Stephon Castle / NBA Cup
+- **Key facts:** Wembanyama 35 pts 14 reb 3 blk; Castle 20 pts; Spurs never trailed; San Antonio 19-5 record; second straight Cup final
+- **Byline:** Damon Pierce
+- **Status:** FOLLOW UP
+
+### STORY 4: OKC Thunder — Jalen Williams Follow-Up Wrist Procedure
+- **Tier:** 2
+- **Category:** Oklahoma City Thunder / Jalen Williams / Injuries
+- **Key facts:** JW had follow-up wrist procedure after Oct 26 fibula fracture/ankle dislocation; out at least few more weeks; Cason Wallace also out all season (torn labrum, 5-6 month recovery)
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 5: NBA Trade Season Opens December 15
+- **Tier:** 2
+- **Category:** NBA trades / Kristaps Porzingis / Golden State Warriors / trade eligibility
+- **Key facts:** Dec 15 when offseason FAs become trade-eligible; Warriors exploring Porzingis trade (Shams); Dejounte Murray-to-Phoenix trade shows market is active
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-07
+
+### STORY 1: Lakers 117, Thunder 113 — Dončić 36 Points; L.A. Wins Western Showdown
+- **Tier:** 1
+- **Category:** Los Angeles Lakers / Oklahoma City Thunder / Luka Dončić / Austin Reaves / Game Recap
+- **Key facts:** Final: Lakers 117, Thunder 113 (Dec. 6); Dončić 36 pts leads NBA at 36.3 PPG; Austin Reaves key contributor; L.A. wins road game against top Western team
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Wizards 115, Knicks 112 — Davis 37/16, Dybantsa Shines at MSG
+- **Tier:** 1
+- **Category:** Washington Wizards / New York Knicks / Anthony Davis / AJ Dybantsa / Game Recap
+- **Key facts:** Final: Washington 115, Knicks 112 (Dec. 6, MSG); Davis 37 pts/16 reb; Dybantsa key late contributions; Wizards road win at MSG
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Magic 118, Cavaliers 105 — Wagner 37 Points; Orlando Rolls in Cleveland
+- **Tier:** 1
+- **Category:** Orlando Magic / Cleveland Cavaliers / Franz Wagner / Game Recap
+- **Key facts:** Final: Orlando 118, Cleveland 105 (Dec. 6); Wagner 37 pts; dominant road win; Magic cementing Eastern contender status
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Timberwolves 105, Clippers 104 — Kuminga Dunk With 6 Seconds Seals Win
+- **Tier:** 2
+- **Category:** Minnesota Timberwolves / LA Clippers / Jonathan Kuminga / Brandon Ingram / Game Recap
+- **Key facts:** Final: Minnesota 105, Clippers 104 (Dec. 6); Kuminga go-ahead dunk with 6 seconds left; Ingram 35 for Clippers (not enough); second Wolves-Clippers meeting in a week (Wolves won both)
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: NBA Cup Semis Preview — Celtics vs. Hawks, Grizzlies vs. Spurs Dec. 8
+- **Tier:** 2
+- **Category:** NBA Cup / Boston Celtics / Atlanta Hawks / Memphis Grizzlies / San Antonio Spurs
+- **Key facts:** Celtics vs. Hawks 7pm ET; Grizzlies vs. Spurs 9:30pm ET; both Dec. 8 on Prime Video; Final Dec. 11 Hinkle Fieldhouse Indianapolis
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+---
+
+## 2026-12-05
+
+### STORY 1: Spurs 129, Mavericks 122 — Wembanyama 40, Harper 31, Fox Triple-Double; San Antonio Advances to Cup Semis
+- **Tier:** 1
+- **Category:** San Antonio Spurs / Dallas Mavericks / Victor Wembanyama / Dylan Harper / De'Aaron Fox / Cooper Flagg / NBA Cup
+- **Key facts:** Wembanyama 40 pts (13-21 FG), 6 reb, 2 blk; Harper 31 pts; Fox triple-double (19pts/13ast/10reb); Flagg 38 for Mavs; Spurs trailed then went on 17-4 Q4 run capped by Wemby 3; Dallas tied it in Q4 before Spurs pulled away; Spurs 19-5 leading West
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Hawks 107, 76ers 98 — LeBron Season-High 28 Not Enough; Philly Collapses
+- **Tier:** 1
+- **Category:** Atlanta Hawks / Philadelphia 76ers / LeBron James / Jalen Johnson / Aaron Wiggins / NBA Cup
+- **Key facts:** LeBron season-high 28 pts; Jalen Johnson 23/9reb/6ast; Wiggins 18 pts Q4; Philly led 59-51 at half; 76ers outscored 56-39 in second half; 16 pts Q4; Hawks advance to Cup Semis (second straight year); Lu Dort left shoulder contusion Q1
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: NBA Cup QF Tonight — Celtics@Pistons 7:30pm ET, Grizzlies@Blazers 10pm ET
+- **Tier:** 1
+- **Category:** Boston Celtics / Detroit Pistons / Memphis Grizzlies / Portland Trail Blazers / Ja Morant / NBA Cup
+- **Key facts:** Cade Cunningham out (knee) for Pistons; Ja Morant faces former team (traded June 29 2026 for Jerami Grant + Kris Murray); Portland won West Group C (3-1); Memphis won West Group B (3-1); both on Prime Video
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: NBA Cup Semifinals Preview — Hawks, Spurs Await Tonight's Winners; Final Dec 11 Indianapolis
+- **Tier:** 2
+- **Category:** NBA Cup / Atlanta Hawks / San Antonio Spurs / Boston Celtics / Detroit Pistons / Memphis Grizzlies / Portland Trail Blazers
+- **Key facts:** Hawks await Celtics/Pistons winner; Spurs await Grizzlies/Blazers winner; Semis Dec 8-9; Final Dec 11 Hinkle Fieldhouse Indianapolis
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Ja Morant vs. Memphis — The Narrative Behind Tonight's Portland-Memphis Cup QF
+- **Tier:** 2
+- **Category:** Ja Morant / Portland Trail Blazers / Memphis Grizzlies / NBA Cup
+- **Key facts:** Morant traded to Portland June 29 2026 for Jerami Grant + Kris Murray; 7 seasons in Memphis; 2025-26 stats: 19.5 PPG/8.1 APG (20 games); Portland roster includes Avdija, Henderson; first high-stakes meeting with former team
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-04
+
+### STORY 1: Heat 125, Wizards 121 — Giannis 29/13, Miami Rallies from 16 Down
+- **Tier:** 1
+- **Category:** Miami Heat / Washington Wizards / Giannis Antetokounmpo / Bam Adebayo / Game Recap
+- **Key facts:** Final: Heat 125, Wizards 121 (Dec. 3); Giannis 29 pts/13 reb; Bam Adebayo near triple-double; Klay Thompson 18 pts; Miami erased 16-pt deficit via 27-9 run; Kyshawn George 28 / AJ Dybantsa 25/14reb for Washington
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Cavaliers 116, Bulls 104 — Allen/Mitchell 22 Each; Harden Hits 9,001 Career Assists
+- **Tier:** 1
+- **Category:** Cleveland Cavaliers / Chicago Bulls / James Harden / Jarrett Allen / Donovan Mitchell / Game Recap
+- **Key facts:** Final: Cavaliers 116, Bulls 104 (Dec. 3); Allen 22 pts/12 reb; Mitchell 22 pts; Harden 19 pts/9 ast/9,001 career assists; Buddy Hield 17 (5-6 from 3) for Chicago; Cleveland snapped 4-game losing streak
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Trail Blazers 118, Jazz 109 — Avdija 27/10ast/8reb, Henderson 26, 18-Point Comeback
+- **Tier:** 1
+- **Category:** Portland Trail Blazers / Utah Jazz / Deni Avdija / Scoot Henderson / Game Recap
+- **Key facts:** Final: Blazers 118, Jazz 109 (Dec. 3); Avdija 27 pts/10 ast/8 reb; Henderson 26 pts; Portland rallied from 18-pt deficit; Blazers 15-7, Jazz 5-18; Blazers host Grizzlies in Cup QF Dec. 5 (10 PM ET)
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: NBA Cup QF Tonight — 76ers at Hawks, Spurs at Mavericks (Wembanyama vs. Flagg)
+- **Tier:** 2
+- **Category:** NBA Cup / 76ers / Hawks / Spurs / Mavericks / Victor Wembanyama / Cooper Flagg
+- **Key facts:** Dec. 4 Cup QF: 76ers (18-5) at Hawks (13-8) 7 PM ET Prime Video; Spurs (18-5) at Mavs (12-9) 9:30 PM ET; 76ers 1.5-pt favorites; Spurs beat Dallas twice regular season; Dallas 4-0 in Cup group play
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Saturday NBA Cup QF — No. 1 Pistons vs. Celtics 7:30 PM; Grizzlies vs. Blazers 10 PM
+- **Tier:** 2
+- **Category:** NBA Cup / Detroit Pistons / Boston Celtics / Memphis Grizzlies / Portland Trail Blazers
+- **Key facts:** Dec. 5 Cup QF: Celtics at No. 1 Pistons 7:30 PM ET; Grizzlies at Blazers 10 PM ET; Cup Final Dec. 11 Hinkle Fieldhouse Indianapolis
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+## 2026-12-03
+
+### STORY 1: 76ers 119, Nuggets 103 — Maxey and Edgecombe Each Drop 26
+- **Tier:** 1
+- **Category:** Philadelphia 76ers / Denver Nuggets / Tyrese Maxey / VJ Edgecombe / Game Recap
+- **Key facts:** Final: 76ers 119, Nuggets 103 (Dec. 2); Maxey 26 pts/11 reb/7 ast; Edgecombe 26 pts; Philly pulled away in 2nd half; Nuggets loss complicates standings; 76ers face Hawks in Cup QF Dec. 4 (7 PM ET)
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Magic 104, Mavericks 96 — Wagner 26/12, da Silva 23, 17-Point Comeback
+- **Tier:** 1
+- **Category:** Orlando Magic / Dallas Mavericks / Franz Wagner / Tristan da Silva / Game Recap
+- **Key facts:** Final: Magic 104, Mavericks 96 (Dec. 2); Wagner 26 pts/12 reb; da Silva 23 off bench; Orlando rallied from 17-point deficit; Dallas faces Spurs in Cup QF Dec. 4 (9:30 PM ET)
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Nets 119, Thunder 111 — Porter Jr. 35 Points, Brooklyn Upsets OKC
+- **Tier:** 1
+- **Category:** Brooklyn Nets / Oklahoma City Thunder / Michael Porter Jr. / Game Recap
+- **Key facts:** Final: Nets 119, Thunder 111 (Dec. 2); Porter Jr. 35 pts leading scorer; Brooklyn upset win over OKC [CBS Sports schedule table, single source]
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: NBA Cup Quarterfinals Preview — Dec. 4-5 Bracket
+- **Tier:** 2
+- **Category:** NBA Cup / 76ers / Hawks / Spurs / Mavericks / Pistons / Celtics / Grizzlies / Trail Blazers
+- **Key facts:** QF: 76ers@Hawks 7pm ET Dec 4; Spurs@Mavs 9:30pm ET Dec 4; No. 1 Pistons@Celtics 7:30pm Dec 5 (Little Caesars Arena); Grizzlies@Blazers 10pm Dec 5; Semis Dec 8-9; Final Dec 11 Hinkle Fieldhouse Indianapolis
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 5: Warriors Injuries — Curry and Moody Out Until Dec. 7
+- **Tier:** 2
+- **Category:** Golden State Warriors / Stephen Curry / Moses Moody / Injuries
+- **Key facts:** Curry (abdomen) out until at least Dec. 7; Moody (knee) out same window; Warriors short-handed; also noted Cunningham (Pistons, knee) health question for Cup QF; Duren (Pistons) out until Dec. 13
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
 ## 2026-12-01
 
 ### STORY 1: Rockets 110, Lakers 105 — Sengun 27, Breaks Harden Franchise Record
@@ -1758,5 +2029,317 @@
 - **Tier:** 2
 - **Category:** Houston Rockets / Philadelphia 76ers / Alperen Sengun / Amen Thompson
 - **Key facts:** Sengun 21, Thompson 20; 76ers missing three biggest stars; 38-point win; dominant performance
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-02
+
+### STORY 1: Pacers 124, Cavaliers 107 — Siakam Season-High 38, Haliburton Returns
+- **Tier:** 1
+- **Category:** Indiana Pacers / Cleveland Cavaliers / Pascal Siakam / Tyrese Haliburton / Donovan Mitchell
+- **Key facts:** Siakam season-high 38 pts (17-23 FG); Haliburton returned from hamstring (out since Oct 26), 12 pts/6 ast in 15 first-half min; Mitchell 27 for Cavs; Harden (illness)/Mobley (toe) out; Pacers won Q4 31-16; came back from 13 down; 4th straight win
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Bulls 123, Knicks 117 — Fourth Straight Win, 17-Point Comeback
+- **Tier:** 1
+- **Category:** Chicago Bulls / New York Knicks / Matas Buzelis / Jalen Smith / Karl-Anthony Towns
+- **Key facts:** Smith 26, Buzelis 26, Hawkins 18 off bench; trailed by 17; Buzelis stepback 3 from 26 feet with 1:06 left; 4th straight win; Bulls 7-of-last-10; KAT franchise-record 20 straight double-doubles; Knicks 3rd straight loss, fell to 12-9; NY 0 FT attempts in 2nd half
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: NBA Cup QF Preview — Dec 4-5 on Prime Video
+- **Tier:** 1
+- **Category:** NBA Cup / quarterfinals / Dallas Mavericks / San Antonio Spurs / Atlanta Hawks / Boston Celtics / Detroit Pistons / Memphis Grizzlies / Portland Trail Blazers / Philadelphia 76ers
+- **Key facts:** Dec 4: 76ers@Hawks 7pm, Spurs@Mavs 9:30pm; Dec 5: Celtics@Pistons 7:30pm, Grizzlies@Blazers 10pm; all Prime Video; Semis Dec 8-9; Final Dec 11 Indianapolis Hinkle Fieldhouse; Mavs only 4-0 team; Celtics/Spurs wild cards
+- **Byline:** Damon Pierce
+- **Status:** FOLLOW UP
+
+### STORY 4: Wednesday NBA Slate — 11 Games
+- **Tier:** 2
+- **Category:** NBA schedule / Denver Nuggets / Philadelphia 76ers / Brooklyn Nets / Oklahoma City Thunder / New York Knicks / Boston Celtics
+- **Key facts:** 11 games Dec 2; Nuggets@76ers 7pm ET; Nets@Thunder; Knicks@Celtics 8pm NBC/Peacock; Thunder@Warriors 11pm NBC/Peacock; Grizzlies@Pistons Cup tune-up
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Myles Turner Out 6 Weeks — Right MCL Sprain
+- **Tier:** 2
+- **Category:** Milwaukee Bucks / Myles Turner / Kel'el Ware / injuries
+- **Key facts:** Turner right MCL sprain from Bucks-Thunder (Nov 29) game; out approx 6 weeks per Chris Haynes; Kel'el Ware (career-high 30/13 Nov 29) to start; Bucks 2-17
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-06
+
+### STORY 1: Celtics 117, Pistons 103 — Boston Advances to NBA Cup Semifinals
+- **Tier:** 1
+- **Category:** Boston Celtics / Detroit Pistons / NBA Cup / Jayson Tatum / Peyton Pritchard
+- **Key facts:** Tatum 27 pts; Pritchard 23 pts; erased 8-pt halftime deficit; Cunningham (knee) out; Boston's first Cup SF appearance
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Grizzlies 102, Trail Blazers 88 — Ja Morant Leads Memphis to Cup Semis
+- **Tier:** 1
+- **Category:** Memphis Grizzlies / Portland Trail Blazers / NBA Cup / Ja Morant / Cam Spencer
+- **Key facts:** Morant 26 pts vs. former team; Spencer 24 pts/5 threes; Avdija 23 for Portland; Lillard ruled out; Memphis advances to face Spurs
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: NBA Cup Semifinals Set — Celtics vs. Hawks, Grizzlies vs. Spurs
+- **Tier:** 1
+- **Category:** NBA Cup / Boston Celtics / Atlanta Hawks / Memphis Grizzlies / San Antonio Spurs
+- **Key facts:** Eastern SF: Celtics vs. Hawks, State Farm Arena, 7 PM ET Dec 8; Western SF: Grizzlies vs. Spurs, FedExForum, 9:30 PM ET Dec 8; Final Dec 11 Hinkle Fieldhouse Indianapolis; all Prime Video
+- **Byline:** Damon Pierce
+- **Status:** FOLLOW UP
+
+### STORY 4: Suns Land Dejounte Murray — Jalen Green, Picks to New Orleans
+- **Tier:** 2
+- **Category:** Phoenix Suns / New Orleans Pelicans / Dejounte Murray / Jalen Green / trades
+- **Key facts:** Green + 2 second-round picks (2032, 2033) + $3M cash to NOLA; Murray owed $32.8M in 2026-27; Green averaged 13.1 PPG in 20 Phoenix starts
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Sunday NBA Slate — Lakers at Thunder, Dončić 36.3 PPG
+- **Tier:** 2
+- **Category:** NBA schedule / Los Angeles Lakers / Oklahoma City Thunder / Luka Dončić
+- **Key facts:** Lakers at Thunder 7 PM ET; Dončić leads NBA at 36.3 PPG; 7 games total; Kings fired Christie Dec 3
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-08
+
+### STORY 1: Warriors 120, Pelicans 119 — Curry 47 Points in Return
+- **Tier:** 1
+- **Category:** Golden State Warriors / New Orleans Pelicans / Stephen Curry / Zion Williamson / Game Recap
+- **Key facts:** Curry 47 pts (14-21 FG, 9 threes), 9-game oblique absence ended, Warriors snapped 6-game road losing streak, Zion 29 pts, Bassey game-winning layup 30.1s left
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Raptors 117, Hornets 111 — Scottie Barnes Career-High 54
+- **Tier:** 1
+- **Category:** Toronto Raptors / Charlotte Hornets / Scottie Barnes / Game Recap
+- **Key facts:** Barnes 54 pts (franchise record tie with VanVleet 2021), 23 FGM franchise record, 7 reb 7 ast, highest NBA scoring game this season, Kawhi Leonard out since October (left knee), Toronto 9-13
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Pacers 138, Heat 110 — Haliburton 33 on Return
+- **Tier:** 1
+- **Category:** Indiana Pacers / Miami Heat / Tyrese Haliburton / Game Recap
+- **Key facts:** Haliburton 33 pts in 21 min (11-15 FG, 6-8 3PT), missed 17 of last 18 games (hamstring), first home game since opener, Siakam 22 Adebayo 20 for Heat, Giannis out (toe), Indiana 9-14 Miami 14-8
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: NBA Cup Semifinals — Celtics vs. Hawks, Spurs vs. Grizzlies
+- **Tier:** 2
+- **Category:** NBA Cup / Boston Celtics / Atlanta Hawks / San Antonio Spurs / Memphis Grizzlies
+- **Key facts:** East SF: Celtics@Hawks 7PM ET State Farm Arena; West SF: Spurs@Grizzlies 9:30PM ET FedExForum; both Prime Video; Final Dec 11 Hinkle Fieldhouse Indianapolis; Spurs 19-5 (best record), Hawks had 87-86 Cup group win over Celtics in November
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 5: Nets 118, Bulls 91 — Danny Wolf 22/10
+- **Tier:** 2
+- **Category:** Brooklyn Nets / Chicago Bulls / Danny Wolf / Game Recap
+- **Key facts:** Wolf 22 pts 10 reb (2nd season starter); Brooklyn dominant win at home
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-10
+
+### STORY 1: NBA Cup Final — Celtics vs. Spurs, Dec. 11 Hinkle Fieldhouse
+- **Tier:** 1
+- **Category:** NBA Cup / Boston Celtics / San Antonio Spurs / Game Preview
+- **Key facts:** Final set for Hinkle Fieldhouse Dec 11 8PM ET Prime Video; Tatum 33pts 10-17 FG vs Hawks; Wemby 35pts 14reb vs Grizzlies; Spurs 19-5 best record; venue capacity 9,100
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 2: 13-Game NBA Thursday — Nuggets at Warriors, Lakers at Jazz
+- **Tier:** 1
+- **Category:** NBA Schedule / Game Preview / Denver Nuggets / Golden State Warriors / Los Angeles Lakers
+- **Key facts:** 13 games Dec 10; tip 7PM ET; Nuggets@Warriors 10PM ET; Lakers@Jazz 10PM ET; Bucks 5-19; Knicks vs Hornets, Pacers vs Wizards, Pistons vs 76ers
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Warriors Porzingis Trade Rumors — Dec. 15 Window
+- **Tier:** 1
+- **Category:** Golden State Warriors / Kristaps Porzingis / NBA Trade Rumors
+- **Key facts:** Warriors "determined" to trade Porzingis (Stein/Fischer); Dec 15 key date; $20M expiring salary; Bucks framework rejected (Moody+picks for Turner); Mavs also inquired; re-aggregation strategy
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Jalen Williams Out Long-Term — Thunder Update
+- **Tier:** 2
+- **Category:** Oklahoma City Thunder / Jalen Williams / NBA Injuries
+- **Key facts:** Williams fractured left fibula + dislocated ankle vs Clippers Oct 2026; surgery done; no return timeline; Cason Wallace also out all season; SGA carrying load
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 5: NBA Dec. 15 Trade Eligibility Preview
+- **Tier:** 2
+- **Category:** NBA Trades / Trade Deadline Preview
+- **Key facts:** Dec 15 offseason signees become trade-eligible; Porzingis (Warriors), Lopez (Clippers, 1st-rd ask), Mathurin (Pelicans 7-16), Randle (Nets, Kings interest), Jalen Smith (Bulls, $9.4M expiring)
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-12
+
+### STORY 1: Celtics Claim First NBA Cup Title, Beat Spurs 94-84
+- **Tier:** 1
+- **Category:** Boston Celtics / San Antonio Spurs / NBA Cup / Jayson Tatum / Victor Wembanyama
+- **Key facts:** Celtics 94, Spurs 84 at Hinkle Fieldhouse; Tatum Cup MVP (27.9/9.1/6.4 over 7 games); Paul George 22 pts; Wembanyama 30 pts, 14 reb; Spurs lose Cup Final 2nd straight year; Boston's first Cup title
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Warriors Racing to Trade Porzingis by December 16
+- **Tier:** 1
+- **Category:** Golden State Warriors / Kristaps Porzingis / NBA Trade Rumors
+- **Key facts:** Warriors want Porzingis trade by Dec. 16 (Brett Siegel/ClutchPoints); compressed window enables re-trade; Clippers players named (Dunn, Jones Jr., Lopez); Warriors-Mavs talk shut down; Porzingis has buyout leverage; return timeline indefinite
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Nets and Pelicans Agree to Michael Porter Jr. Trade
+- **Tier:** 1
+- **Category:** Brooklyn Nets / New Orleans Pelicans / Michael Porter Jr. / NBA Trades / Trey Murphy III / Jordan Poole
+- **Key facts:** Nets send MPJ + Mann + picks; Pelicans send Murphy III + Poole; deal agreed ahead of Dec. 15 window
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Knicks Snap 5-Game Skid, Overcome 13-Point Deficit vs. Hornets
+- **Tier:** 2
+- **Category:** New York Knicks / Charlotte Hornets / Karl-Anthony Towns
+- **Key facts:** Knicks 114, Hornets 103; erased 13-point deficit; snapped 5-game losing streak; KAT led scoring
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Friday's 13-Game NBA Slate: Cup Final, Heat Blowout, Flagg Shines
+- **Tier:** 2
+- **Category:** NBA Scores / Miami Heat / Dallas Mavericks / Cooper Flagg / Detroit Pistons
+- **Key facts:** 13 games Dec. 11; Heat 139, Cavs 89; Mavs 129, Blazers 95 (Flagg 25 pts); Pistons 110, 76ers 93; Wizards 106, Pacers 105 (Young 26/12)
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-14
+
+### STORY 1: Wembanyama 46/15/8 — Spurs Overcome 24-Point Deficit in OT vs Clippers
+- **Tier:** 1
+- **Category:** San Antonio Spurs / Victor Wembanyama / Los Angeles Clippers / Game Recap / OT
+- **Key facts:** Spurs 111, Clippers 106 OT; Wembanyama 46pts 15reb 8ast; down 55-31 first half; 8th 40pt game of season; 20th fastest to 5,000 career pts; Spurs 21-5; hip contusion cleared pre-game
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Dec. 15 Trade Window — 77 Players Eligible; Porzingis, Sabonis, Harden in Play
+- **Tier:** 1
+- **Category:** NBA Trade Rumors / Dec. 15 Trade Eligibility / Golden State Warriors / Sacramento Kings
+- **Key facts:** 77 players eligible Dec 15; Warriors "determined" to trade Porzingis; Kings 3-20 (NBA worst); Christie fired Dec 3; Woodson interim HC; Sabonis reportedly available; Harden/Irving/Randle eligible; Pacers seeking deal (Shams)
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Michael Porter Jr. 28pts Pelicans Debut — Pelicans 122-110 Kings
+- **Tier:** 1
+- **Category:** New Orleans Pelicans / Michael Porter Jr. / Brooklyn Nets / Sacramento Kings / NBA Trades
+- **Key facts:** MPJ 28pts 7reb debut; Pelicans snap 3-game skid; Murphy III "shocked" by trade; Kings 3-20
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: SGA 32pts — Thunder 116-110 Raptors
+- **Tier:** 2
+- **Category:** Oklahoma City Thunder / Shai Gilgeous-Alexander / Toronto Raptors / NBA Results
+- **Key facts:** SGA 32pts; Thunder 4th-qtr rally; OKC without Jalen Williams (fractured fibula) + Cason Wallace all season
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Tatum 36/11 — Celtics 115-110 Nets (Post-Cup Return)
+- **Tier:** 2
+- **Category:** Boston Celtics / Jayson Tatum / Brooklyn Nets / NBA Cup / Game Recap
+- **Key facts:** Tatum 36pts 11ast; White 22pts off bench; Nets led 55-47 at half; Boston rallied; Murphy III + Poole "trade pending" in Nets injury report
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+---
+
+## 2026-12-15
+
+### STORY 1: Dec. 15 Trade Window Opens — Anthony Davis Leads Blockbuster Targets
+- **Tier:** 1
+- **Category:** NBA Trade Rumors / Dec. 15 Trade Eligibility / Anthony Davis / Washington Wizards / Golden State Warriors / Boston Celtics
+- **Key facts:** 77 players eligible Dec 15; AD "likely traded before Feb. 11" per league sources; five suitors: Warriors, Raptors, Celtics, Hawks, Trail Blazers; AD 24.5ppg 10.8reb; Wizards 9-16; $58.5M contract; Trae Young, Harden, Draymond also eligible; Reaves/White locked until Jan 15; Curry blocked all season
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 2: Cedric Coward Career-High 44 — Grizzlies 135, Warriors 129
+- **Tier:** 1
+- **Category:** Memphis Grizzlies / Cedric Coward / Golden State Warriors / Stephen Curry / NBA Results
+- **Key facts:** Coward career-high 44pts; Memphis 135-129 over Golden State; Curry 40pts in losing effort
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: Cooper Flagg 35/11/7 — Mavericks 119, Bucks 104
+- **Tier:** 1
+- **Category:** Dallas Mavericks / Cooper Flagg / Milwaukee Bucks / NBA Results
+- **Key facts:** Flagg 35pts 11ast 7reb; Dallas outscored Bucks 40-24 in Q3; 119-104 final
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Giannis Triple-Double (3rd This Season) — Heat 125, Bulls 120
+- **Tier:** 2
+- **Category:** Miami Heat / Giannis Antetokounmpo / Chicago Bulls / NBA Results
+- **Key facts:** Giannis 3rd triple-double of season; Heat 125-120 road win at Chicago; June 2026 trade from Milwaukee (Herro+Ware+Jaquez+Jakucionis+3 picks)
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Randle Buzzer-Beater — Nets 108, Pistons 106
+- **Tier:** 2
+- **Category:** Brooklyn Nets / Julius Randle / Detroit Pistons / NBA Results / NBA Trade Rumors
+- **Key facts:** Randle turnaround jumper at buzzer; Nets 108-106 Detroit; Randle becomes trade-eligible Dec 15
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-16
+
+### STORY 1: Wembanyama 39 Points — Spurs 117, Cavaliers 113 (5th Straight Win)
+- **Tier:** 1
+- **Category:** San Antonio Spurs / Victor Wembanyama / Cleveland Cavaliers / NBA Results / Win Streak
+- **Key facts:** Wembanyama 39pts; Spurs 117-113 Cavaliers; 5-game win streak; first Spurs win over Cavs since Dec. 12, 2022
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Anthony Davis Trade Update — Wizards Fire Coach, Asking Price "Really Aggressive"
+- **Tier:** 1
+- **Category:** Anthony Davis / Washington Wizards / NBA Trade Rumors / Brian Keefe fired / Adam Caporn interim
+- **Key facts:** Keefe fired, Caporn interim; Wizards "really aggressive" asking price per The Athletic/Amick; AD 25.1ppg 9.9reb; no extension talks per Shams; 5 suitors: Warriors, Raptors, Celtics, Hawks, Blazers; multiple mystery teams lurking
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Nuggets 120, Trail Blazers 111
+- **Tier:** 2
+- **Category:** Denver Nuggets / Nikola Jokic / Portland Trail Blazers / NBA Results
+- **Key facts:** Denver 120-111 Portland; Jokic dominant; Nuggets building West resume
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Tonight — Celtics (17-8) Seek 7th Straight vs. Wizards (9-16)
+- **Tier:** 2
+- **Category:** Boston Celtics / Washington Wizards / Anthony Davis / NBA Preview / Eastern Conference
+- **Key facts:** Celtics 17-8 No. 2 East; Wizards 9-16; 7pm ET ESPN; Celtics on 6-game win streak; Davis faces possible trade suitor
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Wednesday Slate — Six NBA Games
+- **Tier:** 2
+- **Category:** NBA Preview / Los Angeles Lakers / Minnesota Timberwolves / Golden State Warriors / Indiana Pacers
+- **Key facts:** 6 games Dec. 16; Celtics-Wizards 7pm ET; Lakers-Timberwolves 9:30pm ET; Warriors-Pacers, Kings-Thunder, Bucks-Rockets, Suns-Pistons
 - **Byline:** Marcus Cole
 - **Status:** NEW

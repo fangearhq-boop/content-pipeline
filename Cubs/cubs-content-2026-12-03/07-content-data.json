@@ -1,0 +1,278 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-03",
+  "compiled_at": "2026-12-03T09:17:49.508551+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [
+    {
+      "time": "6:30 PM",
+      "description": "STORY 1: Moncada MiLB — before the lockout hit",
+      "type": "Tier 3"
+    },
+    {
+      "time": "7:30 PM",
+      "description": "STORY 2: Michael King chose the Padres",
+      "type": "Tier 2"
+    },
+    {
+      "time": "8:30 PM",
+      "description": "STORY 3: Suzuki to Padres — Padres are collecting",
+      "type": "Tier 2"
+    },
+    {
+      "time": "9:30 PM",
+      "description": "STORY 4: Nightly recap longform",
+      "type": "Tier 2 (recap)"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Yoán Moncada — Cubs' Pre-Lockout MiLB Signing",
+      "tier": 3,
+      "status": "",
+      "angle": "",
+      "posting_window": "6:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Jed Hoyer got one more in before the lockout.\n\nYoán Moncada — former No. 1 overall prospect — signs a Cubs minor league deal (up to $3.2M). Missed most of 2026 with KNEE SURGERY.\n\nHoerner (2B) and Bregman (3B) are locked in. This is depth. Good depth.\n\n#Cubs #MLB #CubsBaseball",
+          "posting_time": "6:30 PM CT",
+          "tweet_type": "NEW STORY — signed Dec 1 (pre-lockout), not yet covered",
+          "hashtags": [
+            "#Cubs",
+            "#MLB",
+            "#CubsBaseball"
+          ],
+          "char_count": 277
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "MLBTR",
+          "url": "https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-01/cubs-bring-in-yoan-moncada-on-minor-league-deal",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Sun-Times",
+          "url": "https://chicago.suntimes.com/cubs/2026/12/01/cubs-yoan-moncada-white-sox-angels-mlb-offseason-free-agency-trade-rumors-minor-league-spring-training",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/cubs-sign-former-no-1-220504655.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "FantasyPros",
+          "url": "https://www.fantasypros.com/mlb/news/624069/yoan-moncada-signs-minor-league-deal-with-cubs.php",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Michael King — Back to the Padres",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "7:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Michael King chose the Padres. Four years, $108M.\n\nCubs were a finalist — but they don't need him. Rogers. Itoh. Assad. THREE starters locked in BEFORE the lockout.\n\nHoyer built the rotation without spending $108M on King. That's the win.\n\n#Cubs #MLB #CubsBaseball",
+          "posting_time": "7:30 PM CT",
+          "tweet_type": "NEW STORY — King signed Dec 1 (pre-lockout), not yet covered",
+          "hashtags": [
+            "#Cubs",
+            "#MLB",
+            "#CubsBaseball"
+          ],
+          "char_count": 264
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/padres-michael-king-agree-blockbuster-022757392.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Yahoo Sports (breaking)",
+          "url": "https://sports.yahoo.com/mlb/breaking-news/article/michael-king-reportedly-agrees-to-return-to-padres-on-4-year-108-million-contract-in-free-agency-022145537.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-01/padres-finalize-michael-kings-108-million-deal",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Last Word on Sports",
+          "url": "https://lastwordonsports.com/baseball/2026/11/29/michael-king-sign-padres/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "RotoWire",
+          "url": "https://www.rotowire.com/baseball/player/michael-king-15255",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Seiya Suzuki — The Padres Are Collecting Cubs",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "8:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Seiya Suzuki is a Padre. Five years, $110M.\n\nThe Cubs let him walk to sign Sato ($120M) and go all-in on the rotation. This offseason was deliberate — not a team trying to keep everyone.\n\nSuzuki and King both went to San Diego. The PADRES are loaded.\n\n#Cubs #GoCubs #ChicagoCubs",
+          "posting_time": "8:30 PM CT",
+          "tweet_type": "NEW STORY — Suzuki to Padres confirmed, not yet covered",
+          "hashtags": [
+            "#Cubs",
+            "#GoCubs",
+            "#ChicagoCubs"
+          ],
+          "char_count": 278
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "MLB.com (official)",
+          "url": "https://www.mlb.com/news/seiya-suzuki-padres-free-agent-contract",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Seattle Times",
+          "url": "https://www.seattletimes.com/sports/mariners/heres-whats-next-for-mariners-with-seiya-suzuki-some-top-bullpen-arms-off-the-table/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "CBS Sports tracker",
+          "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/cubs-ian-happ-seiya-suzuki-224438815.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Nightly Recap Longform — Lockout Day 2",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "9:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Lockout Day 2. Here's what happened pre-freeze.\n\nKING re-signs with Padres (4yr/$108M). Suzuki to Padres (5yr/$110M). Moncada to Cubs (MiLB). Cardinals in full rebuild. Both frozen.\n\nWhen it ends: Rogers. Sato. Itoh. Assad. That's the 2027 Cubs.\n\n#Cubs #MLB #ChicagoCubs",
+          "posting_time": "9:30 PM CT",
+          "tweet_type": "RECAP LONGFORM — Day 2 nightly digest",
+          "hashtags": [
+            "#Cubs",
+            "#MLB",
+            "#ChicagoCubs"
+          ],
+          "char_count": 270
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 4,
+    "x_posts_count": 4,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

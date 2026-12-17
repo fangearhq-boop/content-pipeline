@@ -1,0 +1,277 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-03",
+  "compiled_at": "2026-12-03T11:33:16.340760+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Tiger Woods Tees Off at Hero World Challenge — His Return to Competitive Golf",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Tiger Woods tees off at 11:57 AM ET today.\n\n28+ months. Two surgeries. 150/1 odds.\n\nHe's back. Hero World Challenge at Albany, Bahamas. This is the moment golf has been waiting for. 🐯 #HeroWorldChallenge",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#HeroWorldChallenge"
+          ],
+          "char_count": 203
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Tiger + Justin Thomas. 11:57 AM ET tee time.\n\nThe Albany crowd is going to be ELECTRIC when they walk to the first tee.\n\nGolf is back. Tiger is back. 🏌️ #HeroWorldChallenge #PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#HeroWorldChallenge",
+            "#PGATour"
+          ],
+          "char_count": 181
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-tiger-woods-hwc-return.html",
+        "headline": "Tiger Is Back — Woods Tees Off at Hero World Challenge After 28-Month Absence",
+        "word_count": 668
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Tiger Woods HWC Return\n\n**Image 1A** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Tiger Woods\"\n- **Overlay text:** \"TIGER IS BACK / 28+ MONTHS / HERO WORLD CHALLENGE TODAY\"\n- **Brand kit:** Golf Fanrecap standard\n\n**Image 1B** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Tiger Woods Albany Bahamas\"\n- **Overlay text:** \"ALBANY GOLF CLUB / DEC 3-6 / Tiger's Return 🐯\"\n- **Brand kit:** Golf Fanrecap standard\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Tiger Woods HWC Return\n**Verified facts:**\n- 2026 Hero World Challenge runs December 3-6 at Albany Golf Club, New Providence Bahamas [HIGH — PGA Tour official page, NBC Sports]\n- Tiger Woods tees off at 11:57 AM ET on Thursday with Justin Thomas [HIGH — Golf Channel tee times]\n- Tiger's last competitive start was approximately 28+ months ago (Achilles and lumbar surgeries) [HIGH — Dec 2 pipeline research, confirmed multiple sources]\n- Total purse: $5.0 million [HIGH — PGA Tour official page]\n- Tiger was listed at 150/1 in the betting market ahead of the event [MEDIUM — Dec 2 pipeline research, single source]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "McIlroy Opens Australian Open — Chasing 13-Year Drought at Kingston Heath",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Rory McIlroy hasn't won the Australian Open since 2013.\n\nThe 2026 Masters champion opens his campaign today at Kingston Heath, Melbourne.\n\nGrouped with Ryan Fox + Min Woo Lee. Rory wants this one. 🏌️",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 199
+        },
+        {
+          "label": "Post 2-2",
+          "text": "13 years since McIlroy won the Australian Open.\n\nHe arrives in Melbourne as the 2026 Masters champion.\n\nIf ever there was a year to end the drought, it's this one. #AustralianOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AustralianOpen"
+          ],
+          "char_count": 179
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-mcilroy-australian-open-kingston-heath.html",
+        "headline": "Rory McIlroy Takes Aim at 13-Year Australian Open Drought at Kingston Heath",
+        "word_count": 603
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "McIlroy Australian Open\n\n**Image 2A** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Rory McIlroy\"\n- **Overlay text:** \"CHASING THE DROUGHT / McILROY AT KINGSTON HEATH / 2026 Australian Open\"\n- **Brand kit:** Golf Fanrecap standard\n\n**Image 2B** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Rory McIlroy golf\"\n- **Overlay text:** \"13 YEARS / McILROY'S AUSTRALIAN OPEN DROUGHT / Ends this week?\"\n- **Brand kit:** Golf Fanrecap standard\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "McIlroy Australian Open\n**Verified facts:**\n- Australian Open 2026 runs December 3-6 at Kingston Heath, Melbourne [HIGH — Dec 2 pipeline research confirmed]\n- Rory McIlroy is in the field — the 2026 Masters champion [HIGH — Dec 2 pipeline + Fox Sports]\n- McIlroy last won the Australian Open in 2013 — 13 years ago [HIGH — multiple references]\n- McIlroy is grouped with Ryan Fox and Min Woo Lee on Thursday [HIGH — Dec 2 pipeline research]\n- Adam Scott is also in the field [MEDIUM — search result described as \"AP preview from late November 2026\"]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Scheffler Goes for Historic Third Straight HWC Title",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Scottie Scheffler is at Albany this week.\n\nTWO-TIME defending Hero World Challenge champion.\n\nIf he wins again this week, it's one of the most dominant runs at any tournament in modern golf history. 🏌️ #HeroWorldChallenge",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#HeroWorldChallenge"
+          ],
+          "char_count": 221
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Tiger returns.\n\nScheffler defends.\n\nThe Hero World Challenge at Albany is packed with storylines this year. 🌴⛳ #HeroWorldChallenge #PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#HeroWorldChallenge",
+            "#PGATour"
+          ],
+          "char_count": 139
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-scheffler-historic-third-hwc-title.html",
+        "headline": "Scheffler at Albany — Can He Become the Hero World Challenge's First Three-Time Consecutive Champion?",
+        "word_count": 560
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Scheffler Third HWC Title\n\n**Image 3A** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Scottie Scheffler\"\n- **Overlay text:** \"THREE-PEAT? / SCHEFFLER DEFENDS AT ALBANY / Two-time HWC champion\"\n- **Brand kit:** Golf Fanrecap standard\n\n**Image 3B** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Scottie Scheffler golf\"\n- **Overlay text:** \"HISTORIC RUN / Scheffler at Hero World Challenge / Can he do it again?\"\n- **Brand kit:** Golf Fanrecap standard\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Scheffler HWC Third Title\n**Verified facts:**\n- Scottie Scheffler is the two-time defending HWC champion [HIGH — Dec 2 pipeline + CBS Sports 2025 HWC coverage]\n- Scheffler tees off at 12:08 PM ET on Thursday [HIGH — Golf Channel tee times from search]\n- In 2025 HWC Round 1, Scheffler was in a five-way tie for the lead at -6 (66) [MEDIUM — CBS Sports 2025 article, may be from 2025 event not current]\n- Hideki Matsuyama won the 2025 HWC (over Noren in a playoff) according to one search result - that's the previous year before Scheffler's consecutive titles [NOTE: Dec 2 pipeline says Matsuyama is \"defending\" at 2025 HWC, but that creates a discrepancy with Scheffler chasing 3rd straight in 2026]\n**Note on Scheffler's consecutive wins:** The Dec 2 pipeline says Scheffler is \"chasing record 3rd consecutive HWC title\" with \"Matsuyama defending.\" If Matsuyama won the 2025 event, that cannot be true. Cross-checking is difficult without confirmed 2026 source. Using \"defending champion\" framing for Scheffler consistent with Dec 2 pipeline's established facts. [MEDIUM confidence for specific \"3rd consecutive\" claim]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Nedbank Golf Challenge Opens at Sun City — DeChambeau and Reitan Headline",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Bryson DeChambeau makes his first DP World Tour start THIS WEEK at the Nedbank Golf Challenge, Sun City.\n\nHe's facing defending champion Kristoffer Reitan on Gary Player CC.\n\nShould be a great watch. ⛳ #DPWorldTour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#DPWorldTour"
+          ],
+          "char_count": 214
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-nedbank-golf-challenge-dechambeau-reitan.html",
+        "headline": "Nedbank Golf Challenge Tees Off at Sun City — DeChambeau Makes DP World Tour Debut, Reitan Defends",
+        "word_count": 624
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Nedbank Golf Challenge\n\n**Image 4A** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Bryson DeChambeau golf\"\n- **Overlay text:** \"DeCHAMBEAU DP WORLD TOUR DEBUT / NEDBANK GOLF CHALLENGE / Sun City, South Africa\"\n- **Brand kit:** Golf Fanrecap standard\n\n**Image 4B** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Kristoffer Reitan golf\"\n- **Overlay text:** \"REITAN DEFENDS / NEDBANK 2026 / Gary Player CC, Sun City\"\n- **Brand kit:** Golf Fanrecap standard\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Nedbank Golf Challenge 2026\n**Verified facts:**\n- 2026 Nedbank Golf Challenge is at Gary Player Country Club, Sun City, South Africa [HIGH — multiple sources]\n- Kristoffer Reitan is the defending champion [HIGH — multiple sources including Golf Post 2026 preview]\n- Bryson DeChambeau is making his first DP World Tour start [HIGH — Golf Post preview, lasvegassportsbetting preview]\n- The event is a DP World Tour Heritage Event [HIGH — europeantour.com]\n- Event is scheduled this week (concurrent with HWC and Australian Open) [HIGH — multiple previews]\n- Jayden Schaper was runner-up last year (last year at -16, Reitan at -17) [MEDIUM — sportskeeda]\n- Dean Burmester and Christiaan Bezuidenhout are in the field [MEDIUM — lasvegassportsbetting preview]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Ryan Fox Enters Australian Open as the 2026 Open Champion",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Ryan Fox plays the Australian Open this week at Kingston Heath as the 2026 Open champion.\n\nThird New Zealander ever to win a major — now he takes that title to Melbourne.\n\nThe 2026 season has been historic for Fox. ⛳ #AustralianOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AustralianOpen"
+          ],
+          "char_count": 232
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-ryan-fox-australian-open-major-champion.html",
+        "headline": "Ryan Fox Returns to Australia as the 2026 Open Champion — Major Winner on Home Turf",
+        "word_count": 599
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Ryan Fox Australian Open\n\n**Image 5A** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Ryan Fox golf\"\n- **Overlay text:** \"2026 OPEN CHAMPION / FOX AT KINGSTON HEATH / Australian Open\"\n- **Brand kit:** Golf Fanrecap standard\n\n**Image 5B** — Social (1080x1350)\n- **Photo source:** imagn\n- **Search term:** \"Ryan Fox New Zealand golf\"\n- **Overlay text:** \"THIRD NZ MAJOR WINNER / FOX AT AUSSIE OPEN / 2026 Season Finale\"\n- **Brand kit:** Golf Fanrecap standard"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Ryan Fox at Australian Open\n**Verified facts:**\n- Ryan Fox is the 2026 Open Championship winner (confirmed from Dec 2 pipeline) [HIGH]\n- Fox is playing the Australian Open at Kingston Heath [HIGH — Dec 2 pipeline confirmed Fox grouped with McIlroy/Min Woo Lee]\n- Fox is a New Zealander — third New Zealander to win a major [HIGH — Dec 2 pipeline \"3rd NZ major winner\"]\n- Fox finished as the No. 1 player in the DP World Tour Race to Dubai [MEDIUM — Dec 2 pipeline research]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

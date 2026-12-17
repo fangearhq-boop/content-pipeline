@@ -1,0 +1,398 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-12",
+  "compiled_at": "2026-12-12T11:25:46.801950+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Scheffler Wins Hero World Challenge, Tiger Finishes Last",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Scottie Scheffler wins the Hero World Challenge for the third time — the first player to do it since the event moved to Albany in 2016.\n\nClosed with a 64. Won by two. 22-under total.\n\nThe best player in the world keeps proving it. #PGATour #ScottieScheffler",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour",
+            "#ScottieScheffler"
+          ],
+          "char_count": 257
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Tiger Woods is back — and he's competing.\n\nHe finished last in the Hero World Challenge, 12-over par. But he's out there, he played all 72 holes, and that matters.\n\nTiger vs. the field again. #TigerWoods #HeroWorldChallenge",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TigerWoods",
+            "#HeroWorldChallenge"
+          ],
+          "char_count": 223
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-scheffler-wins-hero-world-challenge-tiger-last.html",
+        "headline": "Scheffler Wins Hero World Challenge for Third Time; Tiger Woods Returns to Competition, Finishes Last",
+        "word_count": 397
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Scheffler Wins Hero World Challenge\n\n**Image 1A** — Article Hero (1200x630)\n- Search term: `Scottie Scheffler`\n- Usage: Article hero image\n- Credit: (USA TODAY Sports Images)\n\n**Image 1B** — Social (1080x1350)\n- Search term: `Tiger Woods`\n- Usage: Social media post\n- Credit: (USA TODAY Sports Images)\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Scheffler Wins Hero World Challenge, Tiger Finishes Last\n**Sources:**\n- https://www.golfdigest.com/story/scottie-scheffler-win-hero-world-challenge-2026\n- https://tsn.ca/golf/article/scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last/\n- https://thegolfnewsnet.com/golfnewsnetteam/2026/12/06/2026-hero-world-challenge-final-results-prize-money-payout-pga-tour-leaderboard-and-how-much-each-golfer-won-145842/\n- https://www.mykhel.com/more-sports/scottie-scheffler-creates-history-with-third-hero-world-challenge-title-461175.html\n**Verified Facts (HIGH):**\n- Scheffler won 2026 Hero World Challenge at Albany Golf Club, Bahamas, Dec. 3-6\n- Final round: 8-under 64; total 22-under par; two-shot win\n- Cameron Young runner-up at -20; earned $450,000\n- Scheffler earned $1,000,000 from $5,000,000 purse\n- Won 33 Official World Golf Ranking points\n- First three-time winner of event since it moved to Bahamas in 2016\n- Tiger Woods finished last among 19 golfers at 12-over par; return to competition after lengthy absence",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "golfdigest.com",
+          "url": "https://www.golfdigest.com/story/scottie-scheffler-win-hero-world-challenge-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tsn.ca",
+          "url": "https://tsn.ca/golf/article/scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "thegolfnewsnet.com",
+          "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/12/06/2026-hero-world-challenge-final-results-prize-money-payout-pga-tour-leaderboard-and-how-much-each-golfer-won-145842/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mykhel.com",
+          "url": "https://www.mykhel.com/more-sports/scottie-scheffler-creates-history-with-third-hero-world-challenge-title-461175.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Scheffler on Ballot for Unprecedented Fifth Straight Player of the Year",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Scottie Scheffler is on the ballot for his fifth straight PGA Tour Player of the Year.\n\nWinning would tie Tiger Woods' all-time record.\n\nThe vote closed. The announcement is coming. #PGATour #ScottieScheffler",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour",
+            "#ScottieScheffler"
+          ],
+          "char_count": 208
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-scheffler-fifth-straight-player-of-year.html",
+        "headline": "Scheffler on Ballot for Unprecedented Fifth Straight PGA Tour Player of the Year, Chasing Tiger's Record",
+        "word_count": 352
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Scheffler Player of the Year\n\n**Image 2A** — Article Hero (1200x630)\n- Search term: `Scottie Scheffler PGA Tour`\n- Usage: Article hero image\n- Credit: (USA TODAY Sports Images)\n\n**Image 2B** — Social (1080x1350)\n- Search term: `Scottie Scheffler`\n- Usage: Social media post\n- Credit: (USA TODAY Sports Images)\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Scheffler PGA Tour Player of the Year Ballot\n**Sources:**\n- https://africa.espn.com/golf/story/_/id/47314770/scottie-scheffler-wins-fourth-straight-pga-tour-player-year-award\n- https://www.golfmonthly.com/news/scottie-scheffler-chasing-tiger-woods-pga-tour-player-of-the-year-award-shortlist\n- https://www.golfdigest.com/story/scottie-scheffler-pga-tour-player-of-the-year-race-2026\n**Verified Facts (HIGH):**\n- 2026 nominees: Scottie Scheffler, Matt Fitzpatrick, Wyndham Clark, Chris Gotterup, Cameron Young\n- Scheffler won fourth consecutive award for 2025 season (announced Jan. 13, 2026) — joined Tiger Woods\n- Winning in 2026 = fifth straight, matching Tiger's record\n- Scheffler won 2026 Byron Nelson Award for Low Scoring Average: 68.619\n- Member vote closed December 4; announcement pending",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "africa.espn.com",
+          "url": "https://africa.espn.com/golf/story/_/id/47314770/scottie-scheffler-wins-fourth-straight-pga-tour-player-year-award",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "golfmonthly.com",
+          "url": "https://www.golfmonthly.com/news/scottie-scheffler-chasing-tiger-woods-pga-tour-player-of-the-year-award-shortlist",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "golfdigest.com",
+          "url": "https://www.golfdigest.com/story/scottie-scheffler-pga-tour-player-of-the-year-race-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Jeeno Thitikul Wins CME Group Tour Championship for Third Straight Year",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Jeeno Thitikul wins the CME Group Tour Championship for the THIRD consecutive year.\n\n24-under par. $4 million prize. LPGA season finale.\n\nThat's a dynasty. #LPGA #JeenoThitikul #CMETourChampionship",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#LPGA",
+            "#JeenoThitikul",
+            "#CMETourChampionship"
+          ],
+          "char_count": 197
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-thitikul-cme-tour-championship-three-peat.html",
+        "headline": "Thitikul Wins CME Group Tour Championship for Third Straight Year, Claims $4 Million Prize",
+        "word_count": 348
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Thitikul Wins CME Group Tour Championship\n\n**Image 3A** — Article Hero (1200x630)\n- Search term: `Jeeno Thitikul LPGA`\n- Usage: Article hero image\n- Credit: (USA TODAY Sports Images)\n\n**Image 3B** — Social (1080x1350)\n- Search term: `Jeeno Thitikul`\n- Usage: Social media post\n- Credit: (USA TODAY Sports Images)\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Thitikul Wins CME Group Tour Championship\n**Sources:**\n- https://www.nbcsports.com/golf/news/jeeno-thitikul-wins-2026-cme-group-tour-championship-three-peat\n- https://thegolfnewsnet.com/golfnewsnetteam/2026/11/22/2026-cme-group-tour-championship-final-results-prize-money-payout-lpga-tour-leaderboard-and-how-much-each-golfer-won-145646/\n- https://www.tsn.ca/golf/lpga/article/thitikul-wins-lpga-finale-and-the-4-million-prize-for-the-3rd-straight-year/\n**Verified Facts (HIGH):**\n- Jeeno Thitikul won 2026 CME Group Tour Championship at Tiburón Golf Club, Naples, Florida\n- 24-under par; $4,000,000 from $11,000,000 purse\n- Third consecutive CME Group Tour Championship title\n- Final (31st) event of 2026 LPGA Tour season",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "nbcsports.com",
+          "url": "https://www.nbcsports.com/golf/news/jeeno-thitikul-wins-2026-cme-group-tour-championship-three-peat",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "thegolfnewsnet.com",
+          "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/11/22/2026-cme-group-tour-championship-final-results-prize-money-payout-lpga-tour-leaderboard-and-how-much-each-golfer-won-145646/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tsn.ca",
+          "url": "https://www.tsn.ca/golf/lpga/article/thitikul-wins-lpga-finale-and-the-4-million-prize-for-the-3rd-straight-year/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Marco Penge Wins RSM Classic in Four-Way Playoff for First PGA Tour Title",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Marco Penge wins the RSM Classic in a four-man playoff — his first PGA Tour title.\n\nHe birdied the first playoff hole to beat out Greyserman, Haotong Li, and Thorbjornsen.\n\nWhat a moment. #PGATour #RSMClassic #MarcoPenge",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour",
+            "#RSMClassic",
+            "#MarcoPenge"
+          ],
+          "char_count": 220
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-marco-penge-wins-rsm-classic-playoff.html",
+        "headline": "Marco Penge Wins RSM Classic in Four-Man Playoff for First PGA Tour Title",
+        "word_count": 337
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Marco Penge Wins RSM Classic\n\n**Image 4A** — Article Hero (1200x630)\n- Search term: `Marco Penge PGA Tour`\n- Usage: Article hero image\n- Credit: (USA TODAY Sports Images)\n\n**Image 4B** — Social (1080x1350)\n- Search term: `RSM Classic Sea Island`\n- Usage: Social media post\n- Credit: (USA TODAY Sports Images)\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Marco Penge Wins RSM Classic\n**Sources:**\n- https://www.golfchannel.com/pga-tour/news/rsm-classic-2026-marco-penge-wins-first-pga-tour-title-in-dramatic-season-capping-playoff\n- https://thegolfnewsnet.com/golfnewsnetteam/2026/11/23/2026-the-rsm-classic-final-results-prize-money-payout-pga-tour-leaderboard-and-how-much-each-golfer-won-145672/\n- https://roundtable.io/sports/golf/pga-tour/marco-penge-wins-rsm-classic-takes-home-1-33-million-in-playoff\n**Verified Facts (HIGH):**\n- Marco Penge won 2026 RSM Classic at Sea Island Golf Club, Georgia, Nov. 23 (rain-delayed)\n- Four-man playoff: Penge, Max Greyserman, Haotong Li, Michael Thorbjornsen\n- Penge won with birdie on hole 1 of playoff\n- Final: 16-under par; seventh playoff in RSM Classic history\n- Winner: $1,332,000 of $7,400,000 purse\n- First PGA Tour title; previously three-time DP World Tour winner; returned from health break in 2026",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "golfchannel.com",
+          "url": "https://www.golfchannel.com/pga-tour/news/rsm-classic-2026-marco-penge-wins-first-pga-tour-title-in-dramatic-season-capping-playoff",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "thegolfnewsnet.com",
+          "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/11/23/2026-the-rsm-classic-final-results-prize-money-payout-pga-tour-leaderboard-and-how-much-each-golfer-won-145672/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "roundtable.io",
+          "url": "https://roundtable.io/sports/golf/pga-tour/marco-penge-wins-rsm-classic-takes-home-1-33-million-in-playoff",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Saudi PIF to End LIV Golf Funding After 2026 Season",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Saudi Arabia's PIF confirmed it will end LIV Golf funding after the 2026 season.\n\nThe fund invested more than $1 billion a year since 2022.\n\nLIV is now searching for new investors. What comes next? #LIVGolf #Golf",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#LIVGolf",
+            "#Golf"
+          ],
+          "char_count": 212
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-liv-golf-pif-funding-ends-2026.html",
+        "headline": "Saudi Arabia's PIF Confirms End of LIV Golf Funding After 2026; League Seeks New Investors",
+        "word_count": 403
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "LIV Golf Post-PIF\n\n**Image 5A** — Article Hero (1200x630)\n- Search term: `LIV Golf`\n- Usage: Article hero image\n- Credit: (USA TODAY Sports Images)\n\n**Image 5B** — Social (1080x1350)\n- Search term: `Bryson DeChambeau LIV Golf`\n- Usage: Social media post\n- Credit: (USA TODAY Sports Images)"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "LIV Golf Post-PIF Funding\n**Sources:**\n- https://rte.ie/sport/golf/2026/0429/1570968-saudi-arabia-pulls-funding-from-liv-golf-report/\n- https://www.tntsports.co.uk/golf/liv-golf/2026/liv-golf-doubles-down-on-team-model-as-new-direction-announced_sto23295213/story.shtml\n- https://www.nbcsports.com/news/sports/golf/liv-golf-purse-30-million-2026/\n**Verified Facts (HIGH):**\n- Saudi PIF confirmed ending LIV Golf funding after 2026 season\n- PIF had invested more than $1 billion annually since 2022\n- LIV seeking new investors and franchise ownership partners\n- LIV Golf claimed 40% sponsorship revenue growth YoY and doubled ticket sales in 2026 (league's own numbers)\n- 2026 LIV format changes: 54 to 72 holes, field 54 to 57, purse raised to $30M total",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "rte.ie",
+          "url": "https://rte.ie/sport/golf/2026/0429/1570968-saudi-arabia-pulls-funding-from-liv-golf-report/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tntsports.co.uk",
+          "url": "https://www.tntsports.co.uk/golf/liv-golf/2026/liv-golf-doubles-down-on-team-model-as-new-direction-announced_sto23295213/story.shtml",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nbcsports.com",
+          "url": "https://www.nbcsports.com/news/sports/golf/liv-golf-purse-30-million-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 6,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

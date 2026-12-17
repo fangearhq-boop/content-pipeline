@@ -1,0 +1,362 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-16",
+  "compiled_at": "2026-12-16T11:22:39.397974+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Fred Vasseur Resigns as Ferrari Team Principal with Immediate Effect",
+      "tier": 1,
+      "status": "",
+      "angle": "A shock resignation that leaves Ferrari's leadership structure uncertain ahead of a pivotal 2027 season — the sport resets with new engine rules, and Ferrari is now navigating that change without its team principal",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "BREAKING: Fred Vasseur has resigned as Ferrari's team principal with immediate effect.\n\n\"Personal reasons.\"\n\nNo replacement named. CEO Benedetto Vigna covers the role.\n\nFerrari is now searching for a team principal heading into new 2027 engine rules.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 250
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Fred Vasseur in 4 years at Ferrari:\n\n— Two P2 finishes in constructors' championship\n— Signed Lewis Hamilton from Mercedes\n— Lost Kimi Antonelli to the title race\n\nNow he's gone. With immediate effect. Right before 2027 rules kick in.\n\nFerrari timing is never boring.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 267
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-fred-vasseur-resigns-ferrari-team-principal-immediate-effect.html",
+        "headline": "Fred Vasseur Resigns as Ferrari Team Principal with Immediate Effect",
+        "word_count": 496
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Fred Vasseur Resigns as Ferrari Team Principal\n\n**Image Concept 1A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Fred Vasseur Ferrari\n- **Concept:** Vasseur on the pitwall or in the paddock, Ferrari branding visible\n- **Text overlay:** \"VASSEUR RESIGNS\" with Ferrari red treatment and \"IMMEDIATE EFFECT\"\n\n**Image Concept 1B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Fred Vasseur Ferrari\n- **Concept:** Vasseur portrait or team principal shot at race\n- **Text overlay:** \"FERRARI SEARCHING FOR NEW LEADER\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Fred Vasseur Resigns as Ferrari Team Principal\n**Source 1:** https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-fred-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw\n- Ferrari announced Vasseur's resignation with immediate effect on December 14, 2026\n- \"Personal reasons\" cited\n**Source 2:** https://racer.com/2026/12/14/vasseur-resigns-as-ferrari-team-principal-with-immediate-effect-for-personal-reasons/\n- CEO Benedetto Vigna covering role on interim basis\n- Replacement to be appointed before 2027 season; selection process starting immediately\n**Source 3:** https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal\n- Vasseur's four-year tenure included two second-place finishes in constructors' championship\n- No permanent successor named as of Dec. 14\n**Confidence:** HIGH (Formula1.com official + multiple independent sources)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-fred-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://racer.com/2026/12/14/vasseur-resigns-as-ferrari-team-principal-with-immediate-effect-for-personal-reasons/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 3",
+          "url": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Kimi Antonelli — The Numbers Behind Formula 1's Youngest World Champion",
+      "tier": 1,
+      "status": "",
+      "angle": "The historical weight of Antonelli's title — the numbers that define a record-breaking season, and what it means for the sport going forward",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Kimi Antonelli's 2026 season:\n\n🏆 World champion\n20 years, 68 days old at clinching\n10 wins | 18 podiums | 442 pts\n148 points clear of teammate Russell\n\nYoungest champion in F1 history.\nFirst born in the 21st century.\n\nItaly's third-ever F1 world champion.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 255
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Kimi Antonelli finally has his official F1 World Championship trophy.\n\nCollected it at the FIA Gala in Shanghai on Dec. 13.\n\nHe had to use a replica beforehand.\n\n\"This is just the beginning.\"\n\nAt 20 years old, he might be right.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 228
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-kimi-antonelli-youngest-f1-world-champion-2026-numbers.html",
+        "headline": "By the Numbers: How Kimi Antonelli Became Formula 1's Youngest World Champion",
+        "word_count": 519
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Kimi Antonelli — 2026 Champion\n\n**Image Concept 2A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Kimi Antonelli Mercedes\n- **Concept:** Antonelli with trophy or celebrating victory, Mercedes silver\n- **Text overlay:** \"WORLD CHAMPION\" stat card with 10 wins / 442 pts / 20 years old\n\n**Image Concept 2B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Kimi Antonelli Mercedes\n- **Concept:** Antonelli helmet-on action or podium celebration\n- **Text overlay:** \"YOUNGEST F1 CHAMPION IN HISTORY\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Kimi Antonelli — 2026 World Champion\n**Source 1:** https://www.espn.com/f1/story/_/id/50250037/kimi-antonelli-youngest-f1-world-champion-2026-mexico-city-grand-prix\n- Antonelli clinched title at Mexico City Grand Prix\n- Age at clinching: 20 years, 68 days — broke Sebastian Vettel's record (held 16 years)\n- First F1 driver born in the 21st century to win the championship\n**Source 2:** https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg\n- 10 victories, 18 podiums in 2026\n- 442 championship points\n- 148 points clear of teammate George Russell\n- Mercedes officially crowned constructors' champions\n**Source 3:** https://www.motorsportweek.com/2026/12/13/kimi-antonelli-f1-awards/\n- Official trophy ceremony at FIA gala in Shanghai, December 13, 2026\n- Had used a replica trophy prior to receiving the official one\n- Italy's third F1 world champion (ending 73-year wait)\n**Confidence:** HIGH (ESPN, Formula1.com official, Motorsport Week — multiple corroborating sources)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.espn.com/f1/story/_/id/50250037/kimi-antonelli-youngest-f1-world-champion-2026-mexico-city-grand-prix",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 3",
+          "url": "https://www.motorsportweek.com/2026/12/13/kimi-antonelli-f1-awards/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Abu Dhabi Finale Recap — Verstappen Wins, Norris Penalized, Red Bull Beats McLaren",
+      "tier": 1,
+      "status": "",
+      "angle": "The 2026 season's final chapter — Verstappen closing on a high note while Norris and McLaren saw a podium slip away with a penalty",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Abu Dhabi season finale recap:\n\n— Verstappen wins from pole, passes Piastri with 2 laps to go\n— Norris 5-second penalty, drops to 5th\n— Red Bull beats McLaren in the constructors'\n\nThe 2026 season is over. Antonelli is champion.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 228
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-abu-dhabi-finale-verstappen-wins-norris-penalized.html",
+        "headline": "Abu Dhabi Finale: Verstappen Wins, Norris Penalized as Red Bull Beats McLaren in Standings",
+        "word_count": 475
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Abu Dhabi Finale\n\n**Image Concept 3A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Max Verstappen Red Bull Racing\n- **Concept:** Verstappen in Red Bull car, Abu Dhabi circuit or celebration\n- **Text overlay:** \"VERSTAPPEN WINS ABU DHABI\" with season finale treatment\n\n**Image Concept 3B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Max Verstappen Red Bull Racing\n- **Concept:** Verstappen on podium or crossing finish line\n- **Text overlay:** \"2026 SEASON FINALE\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Abu Dhabi Grand Prix Finale\n**Source 1:** https://qazinform.com/news/2026-f1-season-comes-to-a-dramatic-close-in-abu-dhabi-434eda\n- Max Verstappen won the Abu Dhabi Grand Prix from pole position\n- Passed Oscar Piastri on the penultimate lap\n- Lando Norris received a five-second time penalty for leaving the track and gaining an advantage\n- Norris dropped to fifth after penalty\n- Result put Red Bull ahead of McLaren in constructors' standings\n**Source 2:** https://www.forbes.com/sites/robreed/2026/12/07/formula-one-2026-season-finale-the-max-verstappen-show/\n- Forbes describes Abu Dhabi finale as \"The Max Verstappen Show\"\n**Confidence:** HIGH (multiple independent sources corroborate the core race result)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://qazinform.com/news/2026-f1-season-comes-to-a-dramatic-close-in-abu-dhabi-434eda",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://www.forbes.com/sites/robreed/2026/12/07/formula-one-2026-season-finale-the-max-verstappen-show/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Aston Martin Ends Ondas Sponsorship After 26 Days — Staff Walkout Triggers Termination",
+      "tier": 2,
+      "status": "",
+      "angle": "A rare mid-season (post-season, pre-2027) sponsorship collapse driven by staff ethics concerns — sets a precedent for F1's approach to controversial partnerships",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Aston Martin announced a 3.5-year sponsorship with Ondas on Nov. 18.\n\nThey terminated it on Dec. 13.\n\nThat's 26 days.\n\nStaff refused to promote a sponsor that makes military drones. The team listened.\n\nShortest F1 sponsorship of the decade.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 240
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-aston-martin-ondas-sponsorship-terminated-26-days-staff-walkout.html",
+        "headline": "Aston Martin Ends Ondas Sponsorship After 26 Days as Staff Walkout Forces Decision",
+        "word_count": 481
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Aston Martin Ends Ondas Deal\n\n**Image Concept 4A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Aston Martin F1 car\n- **Concept:** Aston Martin car on circuit, clean shot\n- **Text overlay:** \"SPONSORSHIP TERMINATED\" / \"26 DAYS\" dramatic countdown treatment\n\n**Image Concept 4B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Aston Martin F1 car\n- **Concept:** Car in garage or on track\n- **Text overlay:** \"ASTON MARTIN ENDS ONDAS DEAL\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Aston Martin Ends Ondas Sponsorship\n**Source 1:** https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm\n- Aston Martin announced partnership with Ondas on November 18, 2026\n- Termination announced December 13, 2026 — 26 days after announcement\n- Staff walkout reported by The Guardian\n- Ondas announced in August it would build Israel's next-generation military tactical attack drones\n**Source 2:** https://racer.com/2026/12/14/aston-martin-ends-sponsorship-deal-with-israeli-drone-supplier-following-staff-walkout/\n- Team statement: \"Aston Martin Aramco Formula One team has decided to end its relationship with Ondas with immediate effect\"\n- Ondas wished Aston Martin well and \"appreciated the opportunity to work with the team\"\n**Confidence:** HIGH (Crash.net + Racer + multiple corroborating outlets)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://racer.com/2026/12/14/aston-martin-ends-sponsorship-deal-with-israeli-drone-supplier-following-staff-walkout/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "2027 F1 Preview — New Engine Rules, Permanent Stewards, the Sport Resets",
+      "tier": 2,
+      "status": "",
+      "angle": "The sport at a crossroads — teams adapting to new power units, fresh driver lineups, and institutional changes to officiating; the 2027 chapter begins",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "2026 F1 cars had a near 50/50 split between engine and battery power.\n\nIn 2027: 58% engine, 42% battery.\n\nThe drivers are not going to miss the current cars.\n\nNew rules. New power units. And Ferrari needs a new team principal.\n\nThe 2027 season is going to be wild.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 264
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-2027-f1-preview-new-engine-rules-permanent-stewards.html",
+        "headline": "2027 F1 Preview: New Engine Rules, Permanent Stewards and a Sport in Transition",
+        "word_count": 553
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2027 F1 Preview\n\n**Image Concept 5A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Formula 1 car 2026\n- **Concept:** Generic F1 car action shot, modern aesthetic\n- **Text overlay:** \"2027 RULES CHANGE\" with engine/battery split graphic\n\n**Image Concept 5B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Formula 1 car 2026\n- **Concept:** F1 car power unit or technical shot\n- **Text overlay:** \"THE 2027 F1 ERA BEGINS\""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 F1 Preview — New Rules\n**Source 1:** https://www.washingtonpost.com/sports/auto-racing/2026/12/07/f1-cars-regulations-verstappen/ec8de42e-f205-11f1-86fa-1c77a3d526b5_story.html\n- 2027: 58% engine, 42% battery power split (shifting from near-even 2026 split)\n- Drivers \"not going to miss\" the 2026 cars\n**Source 2:** https://www.planetf1.com/news/\n- FIA introducing permanent stewards in 2027 as phased rollout\n- Addresses consistency of officiating across race weekends\n**Source 3:** https://www.grandprix247.com/\n- Mercedes driver running car at Imola circuit on December 19\n- Fan event in San Marino that evening\n**Confidence:** HIGH for engine rules (Washington Post official report); MEDIUM for stewards and Imola event (single source each)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.washingtonpost.com/sports/auto-racing/2026/12/07/f1-cars-regulations-verstappen/ec8de42e-f205-11f1-86fa-1c77a3d526b5_story.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://www.planetf1.com/news/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 3",
+          "url": "https://www.grandprix247.com/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

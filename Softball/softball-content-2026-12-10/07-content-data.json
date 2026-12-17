@@ -1,0 +1,249 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-10",
+  "compiled_at": "2026-12-10T10:14:45.251715+00:00",
+  "niche": {
+    "brand_name": "I Love Softball",
+    "brand_short": "ILS",
+    "content_prefix": "softball-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Dead Period Day 3 — The Art of Closing Without a Campus Visit",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "With the NCAA dead period now in its third full day, coaches are navigating the hardest part of portal recruiting — closing a commitment when they cannot invite a player to campus. The final three days of the dead period (through Dec 12) mean every program still chasing portal targets must do it entirely via phone, text, email, and DM. This is where relationships built before December 1 either pay off or fall apart.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "NCAA softball dead period: Day 3.\n\nNo visits. No in-person contact. 5 days until the portal closes Dec 15.\n\nThe programs that built the strongest relationships before December 1 are winning right now.\n\n72-hour live sprint starts Saturday. #CollegeSoftball",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#CollegeSoftball"
+          ],
+          "char_count": 255
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Dead period filters recruiting.\n\nNeed a visit to close a commitment? You're stuck.\n\nBuilt real trust before December 1? You're on the phone with confidence.\n\nDead period lifts Dec 12. Portal closes Dec 15. 72 hours to decide everything.\n\n#CollegeSoftball #SoftballPortal",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#CollegeSoftball",
+            "#SoftballPortal"
+          ],
+          "char_count": 270
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-dead-period-day-3-closing-without-a-visit.html",
+        "headline": "Dead Period Day 3: The Art of Closing a Commitment Without a Campus Visit",
+        "word_count": 744
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Dead Period Day 3\n\n#### Image Concept 1 — S1-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** gemini\n- **Mode:** base_only (clean background for Canva text overlay)\n- **Prompt:** A softball coach sitting at a desk late at night, holding a phone to their ear with an expression of focus and intensity. The desk has a laptop, a notepad with handwritten notes, and a coffee cup. Soft lamp light in background, modern office aesthetic. Mood: concentrated, urgent, human. No text in image.\n- **Canva text overlay:** \"DAY 3 / DEAD PERIOD / 5 DAYS LEFT\"\n- **Status:** not_started\n\n#### Image Concept 2 — S1-Article Hero\n- **Type:** Article hero (1200x630, landscape)\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Clean, minimalist graphic showing a smartphone screen with softly glowing text icons (chat bubbles, email icons) against a dark navy background. Subtle softball field texture in background. Text baked in: \"Dead Period\" in large bold white letters, \"Day 3 of 5\" below in coral/gold. Mood: informational, urgent, sports editorial.\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Saylor Davis — Day 10, Five Days Left to Decide",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "The most coveted arm in the December portal enters Day 10 still uncommitted. Saylor Davis — Oklahoma State's left-handed pitcher with three years of eligibility — has fielded calls from Arizona, Ole Miss, Auburn, and Texas A&M throughout the dead period. Arizona remains the frontrunner. The dead period means no more campus visits until Dec 12, leaving coaches to close the deal over the phone with five days until the portal closes.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Saylor Davis: Day 10. Still uncommitted.\n\nDead period means no campus visits until Dec 12.\n\nArizona frontrunner. Ole Miss, Auburn, Texas A&M still competing by phone.\n\n5 days until the portal closes. #SoftballPortal",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#SoftballPortal"
+          ],
+          "char_count": 215
+        },
+        {
+          "label": "Post 2-2",
+          "text": "LHP. 3 years eligible. Best arm in the December portal.\n\nSaylor Davis is still uncommitted on Day 10.\n\nNo visits until Dec 12. Arizona leading — Ole Miss, Auburn, TAMU still in it.\n\n5 days left. #SoftballPortal",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#SoftballPortal"
+          ],
+          "char_count": 210
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-02-saylor-davis-day-10.html",
+        "headline": "Saylor Davis, Day 10: Arizona Waits as the Clock Ticks Down",
+        "word_count": 623
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Saylor Davis Day 10\n\n#### Image Concept 3 — S2-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** imagn\n- **Search terms:** Saylor Davis Oklahoma State\n- **Credit:** (USA TODAY Sports Images)\n- **Canva text overlay:** \"DAY 10 / STILL UNCOMMITTED / 5 DAYS LEFT\"\n- **Status:** not_started\n\n#### Image Concept 4 — S2-Article Hero\n- **Type:** Article hero (1200x630, landscape)\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Dynamic sports editorial graphic on dark background. Left side shows a stylized countdown clock face. Right side shows softly lit softball pitcher silhouette mid-windup. Bold text baked in: \"SAYLOR DAVIS\" headline in large letters, \"Day 10 · 5 Days Remain\" subtitle. Colors: deep maroon, gold, white. Clean, modern editorial layout.\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Arizona's December Checklist — Harrison and Yoder In, Davis the Missing Piece",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Arizona has done real work in the December portal window. Ryley Harrison (South Alabama transfer, 2.41 ERA, 204K career) is in. Kaylan Yoder (Liberty LHP) committed earlier in the window. Regan Shockey, the Big 12 Defensive Player of the Year, is returning. But the gap left by Torres's departure to Texas Tech remains. Davis is the piece that transforms Arizona from a good pitching staff to a rotation that can make a WCWS run.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Arizona portal checklist:\n\nRyley Harrison (South Alabama, 2.41 ERA) — in\nKaylan Yoder (Liberty LHP) — in\nRegan Shockey (Big 12 DPOY) — returning\n\nSaylor Davis — still open\n\nOne line left to check. Five days to do it. #ArizonaSoftball",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#ArizonaSoftball"
+          ],
+          "char_count": 233
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-03-arizona-portal-checklist.html",
+        "headline": "Arizona's Portal Report Card: Two Boxes Checked, One Still Open",
+        "word_count": 628
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Arizona Portal Checklist\n\n#### Image Concept 5 — S3-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** gemini\n- **Mode:** base_only\n- **Prompt:** A clean clipboard graphic with four checkbox lines on a blue/gold Arizona-colored background. Three boxes checked in green, one box empty with a question mark. Warm desert sunset lighting as background gradient. No text in image.\n- **Canva text overlay:** \"ARIZONA PORTAL CHECK / 3 of 4 DONE\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Oklahoma's One Missing Piece — Five Days to Answer the Question",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Oklahoma has done everything right this offseason. They hold the No. 1 class in D1Softball, Goose Hutchens (No. 1 overall nationally) is already enrolled, Grace Wells (39 HR, NFCA Freshman of the Year) and Sydney Kavan (two-time WCWS MVP) are returning. And yet — the question that every Sooner fan asks is still unanswered: who is the veteran pitching ace? Guachino and Lowry are capable. But five days remain, and OU is still in the portal.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Oklahoma has the No. 1 D1Softball class, Wells (39 HR NFCA FY), Kavan (2x WCWS MVP), and Hutchens (No. 1 overall) enrolled.\n\nOne thing still missing: a proven portal arm.\n\n5 days left. #OUSoftball #TransferPortal",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#OUSoftball",
+            "#TransferPortal"
+          ],
+          "char_count": 212
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-oklahoma-missing-piece.html",
+        "headline": "Oklahoma Has Everything — Except an Answer at Ace",
+        "word_count": 677
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Oklahoma Missing Piece\n\n#### Image Concept 6 — S4-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** gemini\n- **Mode:** base_only\n- **Prompt:** A puzzle graphic with one missing piece highlighted in a glowing outline. Dark crimson and cream background inspired by Oklahoma colors. The completed pieces show softball icons (bat, glove, trophy). The missing piece glows with a question mark. No text in image.\n- **Canva text overlay:** \"THE ONE MISSING PIECE / OKLAHOMA SOFTBALL\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "December Portal Scoreboard — Five Days Left, Final Grades",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "With five days until the December portal closes on December 15, here is a final-week grade for every major contender. Tennessee leads the way with a full staff, 9 returning starters, and a 2028 class already taking shape. Florida locked in all 14 eligible returnees. LSU got their headline portal pieces. Arizona and OU are still chasing one key addition each. Texas remains steady. The final grade will be written Saturday night.",
+      "posting_window": "8:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "December portal grades — 5 days left:\n\nTennessee: A\nFlorida: A\nLSU: B+\nTexas: B+\nArizona: B (Davis chase ongoing)\nOklahoma: B (needs arm)\n\nDead period lifts Saturday. 72-hour sprint decides the final grades.\n\n#CollegeSoftball #TransferPortal",
+          "posting_time": "8:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#CollegeSoftball",
+            "#TransferPortal"
+          ],
+          "char_count": 241
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-december-portal-scoreboard.html",
+        "headline": "December Portal Scoreboard: Five Days Left — Here's Where Every Contender Stands",
+        "word_count": 793
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Portal Scoreboard\n\n#### Image Concept 7 — S5-Social\n- **Type:** Social (1080x1350, 4:5 vertical)\n- **Photo source:** gemini\n- **Mode:** complete\n- **Prompt:** Clean sports scorecard graphic on dark background. Six rows with team names and letter grades. Rows: Tennessee A (green), Florida A (green), LSU B+ (yellow-green), Texas B+ (yellow-green), Arizona B (orange), Oklahoma B (orange). Title: \"DECEMBER PORTAL GRADES\" in bold white. Subtitle: \"5 Days Remaining\". Modern ESPN-style scoreboard aesthetic.\n- **Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

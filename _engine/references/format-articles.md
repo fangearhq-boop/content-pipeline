@@ -212,6 +212,8 @@ These patterns make articles obviously AI-generated. Avoid all of them.
 - Link to previous articles on same topic if they exist
 - Provide context for recurring issues or ongoing narratives
 
+<!-- d462 --> **Pending a physical (d462):** when a signing, trade or agreement is reported as agreed but pending a physical, the body must say so (for example "agreed to a two-year deal, pending a physical"). Drop the qualifier only once the physical is reported passed or the club announces the deal as final; a club announcement that still says the physical is pending does not count.
+
 ### What's Next Section (MANDATORY)
 
 **Purpose:** Closing section that doesn't leave reader hanging

@@ -1,0 +1,530 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-09",
+  "compiled_at": "2026-12-09T11:16:19.392011+00:00",
+  "niche": {
+    "brand_name": "Hoop Heroes",
+    "brand_short": "HH",
+    "content_prefix": "nba-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "9:00 AM",
+      "description": "Story 1 — Cup Final Set",
+      "type": "X + FB"
+    },
+    {
+      "time": "9:00 AM",
+      "description": "Story 2 — Tatum 33, Celtics",
+      "type": "X + FB"
+    },
+    {
+      "time": "11:00 AM",
+      "description": "Story 3 — Wembanyama 35/14",
+      "type": "X + FB"
+    },
+    {
+      "time": "1:00 PM",
+      "description": "Story 4 — Thunder / JW surgery",
+      "type": "X + FB"
+    },
+    {
+      "time": "4:00 PM",
+      "description": "Story 5 — Trade season Dec 15",
+      "type": "X + FB"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "NBA Cup Final Set — Celtics vs. Spurs, Dec 11 at Hinkle Fieldhouse",
+      "tier": 1,
+      "status": "",
+      "angle": "Both semis decided Tuesday night; first NBA Cup final outside Las Vegas; Wemby vs. Tatum showdown Friday 8PM ET on Prime Video",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "IT'S SET. 🏆\n\nCeltics vs. Spurs. Friday. 8PM ET. Hinkle Fieldhouse.\n\nThe 2026 #NBAcup Final is the matchup everyone wanted.\n\n#HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NBAcup",
+            "#HoopHeroes"
+          ],
+          "char_count": 135
+        },
+        {
+          "label": "Post 1-2",
+          "text": "First NBA Cup Final OUTSIDE Las Vegas.\n\nHinkle Fieldhouse in Indianapolis. 9,100 seats. Friday night on Prime Video.\n\nWemby vs. Tatum. #NBAcup #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NBAcup",
+            "#HoopHeroes"
+          ],
+          "char_count": 154
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-nba-cup-final-celtics-spurs-set.html",
+        "headline": "NBA Cup Final Set: Celtics vs. Spurs, Tatum vs. Wembanyama at Hinkle Fieldhouse",
+        "word_count": 587
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Jayson Tatum Boston Celtics\" + separate \"Victor Wembanyama San Antonio Spurs"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 1B",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [
+            "NBA Cup trophy\" or \"Jayson Tatum Boston Celtics\" celebration shot"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "NBA Cup Final Set — Celtics vs. Spurs\n**Sources:**\n- https://www.nba.com/news/emirates-nba-cup-live-updates-semifinals-december-8\n- https://www.nbcsports.com/nba/news/nba-cup-2026-finals-set-san-antonio-vs-boston-victor-wembanyama-vs-jayson-tatum\n- https://sports.yahoo.com/nba/articles/nba-cup-2026-finals-set-064829787.html\n- https://www.espn.com/nba/story/_/id/49230290/butler-hinkle-fieldhouse-host-year-nba-cup-final\n**Key Facts (confidence):**\n- Celtics beat Hawks 111-97 in East semifinal — HIGH (multiple sources)\n- Spurs beat Grizzlies 109-91 in West semifinal — HIGH (multiple sources)\n- NBA Cup Final: Celtics vs. Spurs, Friday Dec 11, Hinkle Fieldhouse, Indianapolis — HIGH (NBA.com official)\n- Tip-off: 8:00 PM ET on Prime Video — HIGH (NBC Sports, Yahoo)\n- First NBA Cup Final held outside Las Vegas — HIGH (ESPN, Yahoo)\n- Hinkle Fieldhouse capacity: ~9,100 seats — HIGH (multiple sources)\n- Spurs are making second consecutive Cup final appearance — HIGH (search results)\n**Freshness:** Breaking overnight (games played Dec 8 ET), major story",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "nba.com",
+          "url": "https://www.nba.com/news/emirates-nba-cup-live-updates-semifinals-december-8",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nbcsports.com",
+          "url": "https://www.nbcsports.com/nba/news/nba-cup-2026-finals-set-san-antonio-vs-boston-victor-wembanyama-vs-jayson-tatum",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/nba/articles/nba-cup-2026-finals-set-064829787.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/nba/story/_/id/49230290/butler-hinkle-fieldhouse-host-year-nba-cup-final",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Tatum's 33 Sends Celtics Past Hawks — Advance to Cup Final",
+      "tier": 1,
+      "status": "",
+      "angle": "Tatum season-high 7 threes, Celtics blew out Hawks 111-97; overcame a Hawks 3Q comeback attempt",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Jayson Tatum had something to prove vs. Atlanta.\n\n33 PTS. 7 THREES (season-high). 10 REB.\n\nCeltics 111, Hawks 97. Boston is going to the Cup Final.\n\n#Celtics #NBAcup #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Celtics",
+            "#NBAcup",
+            "#HoopHeroes"
+          ],
+          "char_count": 177
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Tatum's revenge game.\n\nThe Hawks beat the Celtics 87-86 in Cup group play.\n\nTuesday: Tatum dropped 33 on 7 threes.\n\nNo. 0 doesn't forget. #Celtics #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Celtics",
+            "#HoopHeroes"
+          ],
+          "char_count": 158
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-tatum-33-celtics-advance-cup-final.html",
+        "headline": "Tatum Drops 33 and Season-High 7 Threes as Celtics Blast Hawks 111-97, Advance to NBA Cup Final",
+        "word_count": 508
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Jayson Tatum Boston Celtics"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2B",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Jayson Tatum Boston Celtics\" celebration/pump"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Tatum 33 Leads Celtics Past Hawks 111-97\n**Sources:**\n- https://www.espn.com/nba/game/_/gameId/401937079\n- https://sports.yahoo.com/nba/live/celtics-hawks-nba-cup-live-updates-score-semifinals-stats-highlights-231713589.html\n- https://www.nbcboston.com/nba/boston-celtics/live-updates-hawks-highlights-score-nba-cup/4061288/\n- https://respectmyregion.com/nba-cup-semifinals-recap-celtics-spurs-final/\n**Key Facts (confidence):**\n- Final: Celtics 111, Hawks 97 — HIGH (ESPN, multiple sources)\n- Tatum: 33 points, 10 rebounds, season-high 7 three-pointers — HIGH (ESPN, Yahoo)\n- Boston built a 22-point lead; Hawks trimmed to six in 3Q but Celtics held — HIGH (ESPN)\n- Nickeil Alexander-Walker: 20 points for Atlanta — HIGH (search result summary)\n- Onyeka Okongwu: 19 pts, 14 reb, 8 ast for Hawks — HIGH (ESPN summary)\n**Freshness:** Overnight results, strong engagement story",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937079",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/nba/live/celtics-hawks-nba-cup-live-updates-score-semifinals-stats-highlights-231713589.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nbcboston.com",
+          "url": "https://www.nbcboston.com/nba/boston-celtics/live-updates-hawks-highlights-score-nba-cup/4061288/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "respectmyregion.com",
+          "url": "https://respectmyregion.com/nba-cup-semifinals-recap-celtics-spurs-final/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Wembanyama 35/14, Spurs Wire-to-Wire — Blow Out Grizzlies 109-91",
+      "tier": 1,
+      "status": "",
+      "angle": "Wemby dominant from opening tip; Castle 20 pts; Spurs never trailed; back-to-back Cup final appearances",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Victor Wembanyama to Memphis: not today.\n\n35 PTS. 14 REB. 3 BLK. Never trailed.\n\nSpurs 109, Grizzlies 91. Wemby is back in the Cup Final.\n\n#Spurs #NBAcup #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Spurs",
+            "#NBAcup",
+            "#HoopHeroes"
+          ],
+          "char_count": 165
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Don't sleep on Stephon Castle.\n\n20 points alongside Wemby's 35 in the Cup semis.\n\nThe No. 1 pick from 2024 is growing into a legit co-star.\n\n#Spurs #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Spurs",
+            "#HoopHeroes"
+          ],
+          "char_count": 159
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-wembanyama-35-spurs-rout-grizzlies.html",
+        "headline": "Wembanyama Posts 35/14 as Spurs Dismantle Grizzlies 109-91 — Wire-to-Wire Cup Final Berth",
+        "word_count": 534
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Victor Wembanyama San Antonio Spurs"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 3B",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Stephon Castle San Antonio Spurs"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Wembanyama 35/14, Spurs Rout Grizzlies 109-91\n**Sources:**\n- https://www.espn.com/nba/recap?gameId=401937080\n- https://sports.yahoo.com/nba/live/grizzlies-spurs-nba-cup-live-updates-score-quarterfinals-stats-box-score-highlights-014217672.html\n- https://www.vavel.com/en-us/nba/2026/12/08/1282748-spurs-vs-grizzlies-live-score-updates-stats-and-nba-cup-play-by-play.html\n- https://respectmyregion.com/nba-cup-semifinals-recap-celtics-spurs-final/\n**Key Facts (confidence):**\n- Final: Spurs 109, Grizzlies 91 — HIGH (ESPN, multiple sources)\n- Wembanyama: 35 points, 14 rebounds, 3 blocks — HIGH (ESPN, search summaries)\n- Stephon Castle: 20 points — HIGH (confirmed in search summaries)\n- Spurs never trailed — HIGH (ESPN recap)\n- San Antonio's record: 19-5 (best in NBA) — HIGH (story history Dec 8 noted 19-5)\n**Freshness:** Overnight results",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/nba/recap?gameId=401937080",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/nba/live/grizzlies-spurs-nba-cup-live-updates-score-quarterfinals-stats-box-score-highlights-014217672.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "vavel.com",
+          "url": "https://www.vavel.com/en-us/nba/2026/12/08/1282748-spurs-vs-grizzlies-live-score-updates-stats-and-nba-cup-play-by-play.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "respectmyregion.com",
+          "url": "https://respectmyregion.com/nba-cup-semifinals-recap-celtics-spurs-final/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "OKC Thunder Update — Jalen Williams Follow-Up Wrist Procedure",
+      "tier": 2,
+      "status": "",
+      "angle": "JW had additional wrist surgery after original Oct fracture/ankle; re-evaluation before end of season; Thunder's championship outlook without two starters",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "More tough news for OKC.\n\nJalen Williams had a follow-up wrist procedure after fracturing his leg in October.\n\nOut at least a few more weeks. Thunder are without Williams AND Cason Wallace.\n\n#Thunder #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Thunder",
+            "#HoopHeroes"
+          ],
+          "char_count": 211
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-thunder-jalen-williams-wrist-surgery.html",
+        "headline": "Thunder's Jalen Williams Has Follow-Up Wrist Procedure, Faces Several More Weeks Sidelined",
+        "word_count": 399
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Jalen Williams Oklahoma City Thunder"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "OKC Thunder — Jalen Williams Wrist Follow-Up\n**Sources:**\n- https://www.nba.com/news/thunder-jalen-williams-return-delayed-wrist-surgery\n- https://www.nbcsports.com/nba/news/thunders-jalen-williams-has-follow-up-procedure-on-wrist-out-at-least-a-couple-more-weeks\n- https://www.nba.com/news/thunders-jalen-williams-has-fractured-leg-dislocated-ankle-and-will-need-surgery\n- https://clutchpoints.com/nba/oklahoma-city-thunder/thunder-news-cason-wallace-miss-significant-time-shoulder-injury\n**Key Facts (confidence):**\n- Williams originally fractured left fibula and dislocated left ankle in Oct 26 win over Clippers — HIGH (NBA.com, multiple)\n- Williams had follow-up procedure on wrist; out at least a couple more weeks — HIGH (NBCSports)\n- Cason Wallace: torn labrum in left shoulder, 5-6 month recovery timeline — HIGH (ClutchPoints, Deadspin)\n- Both re-evaluated before end of regular season — HIGH (NBA.com)\n- Thunder's record still strong despite losses — MEDIUM (search context, need to verify exact record)\n**Freshness:** Follow-up to ongoing story; wrist surgery news is recent",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "nba.com",
+          "url": "https://www.nba.com/news/thunder-jalen-williams-return-delayed-wrist-surgery",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nbcsports.com",
+          "url": "https://www.nbcsports.com/nba/news/thunders-jalen-williams-has-follow-up-procedure-on-wrist-out-at-least-a-couple-more-weeks",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nba.com",
+          "url": "https://www.nba.com/news/thunders-jalen-williams-has-fractured-leg-dislocated-ankle-and-will-need-surgery",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "clutchpoints.com",
+          "url": "https://clutchpoints.com/nba/oklahoma-city-thunder/thunder-news-cason-wallace-miss-significant-time-shoulder-injury",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "NBA Trade Season Opens Dec 15 — Key Players to Watch",
+      "tier": 2,
+      "status": "",
+      "angle": "Dec 15 marks when summer free agents become trade-eligible; six days away; which stars could move",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "6 days until NBA trade season opens.\n\nDec. 15 is when offseason free-agent signings become tradeable.\n\nThe Warriors are reportedly exploring trades for Kristaps Porzingis. Who else moves?\n\n#NBA #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 205
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-nba-trade-season-opens-december-15.html",
+        "headline": "NBA Trade Season Opens December 15 — Six Days Until the Market Heats Up",
+        "word_count": 452
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Kristaps Porzingis Golden State Warriors"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "NBA Trade Season Opens Dec 15\n**Sources:**\n- https://www.cbssports.com/nba/news/nba-trade-candidates-rumors-deadline-december-15/\n- https://sports.yahoo.com/nba/articles/nba-players-most-likely-traded-193550894.html\n- https://www.cbssports.com/nba/news/nba-trade-season-has-arrived-here-are-the-players-now-eligible-to-be-moved-and-the-most-likely-to-get-dealt\n**Key Facts (confidence):**\n- Dec 15 is when players who signed free-agent deals in the offseason become trade-eligible — HIGH (annual rule, well established)\n- Warriors exploring trades for Kristaps Porzingis per Shams Charania — HIGH (ESPN search result)\n- Dejounte Murray recently traded from NOLA to Phoenix (Jalen Green + picks) — HIGH (confirmed in multiple story history refs)\n- Dec 15 marks unofficial start of trade season — HIGH (annual, well-established)\n- Exact list of 2026 Dec 15 eligible players — MEDIUM (couldn't find specific 2026 list; established principle applies)\n**Freshness:** 6 days out, relevant preview angle",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/nba/news/nba-trade-candidates-rumors-deadline-december-15/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/nba/articles/nba-players-most-likely-traded-193550894.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/nba/news/nba-trade-season-has-arrived-here-are-the-players-now-eligible-to-be-moved-and-the-most-likely-to-get-dealt",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 8
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

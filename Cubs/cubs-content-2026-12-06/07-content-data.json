@@ -1,0 +1,309 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-06",
+  "compiled_at": "2026-12-06T09:18:50.785168+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Winter Meetings Officially Canceled — San Diego Went Dark",
+      "tier": 1,
+      "status": "",
+      "angle": "Winter Meetings (Dec 7-9, San Diego) are officially canceled — the gathering was set to start TOMORROW. Rule 5 Draft frozen. Reports say first CBA talks could come as early as Monday Dec 7, just 5 days after lockout — vastly faster than 2021's 6-week gap.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "The Winter Meetings were set for San Diego, Dec. 7–9 — starting TOMORROW.\n\nCANCELED. No signings, no Rule 5 Draft. The lockout wiped the calendar.\n\nUpside: a Dec. 7 session is reportedly on the table. In 2021, sides waited 6 WEEKS to meet again.\n\n#Cubs #MLB #CubsBaseball",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs",
+            "#MLB",
+            "#CubsBaseball"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Winter Meetings Canceled — San Diego Went Dark\n**Facts verified:**\n- Winter Meetings were scheduled December 7-9 in San Diego (confirmed: ESPN, CBS Sports, urgent.news)\n- Officially canceled after MLB lockout began Dec 2 (confirmed: Nightengale/USA Today per urgent.news)\n- Rule 5 Draft frozen (major league phase); minor league meetings proceeding in limited scope (confirmed: codysnavely substack, ESPN)\n- Reports of potential Dec 7 CBA session (CBS Sports, world-today-news) — framed as \"reportedly\" / \"could meet\"\n- 2021 lockout: began Nov 30, 2021; sides did not meet again until ~6 weeks later (covered/confirmed in prior pipeline runs Dec 2-5)\n- Previous Winter Meetings canceled: 2020 (COVID) is last comparable cancellation\n**Confidence tags:**\n- Meetings canceled: HIGH (Nightengale + ESPN + CBS Sports)\n- Dec 7 potential session: MEDIUM (CBS Sports + world-today-news, framed as \"reportedly\" / \"could\")\n- 6-week comparison to 2021: HIGH (covered/verified in pipeline Dec 2-5 entries)\n**Sources:**\n- https://urgent.news/2026/12/04/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings\n- https://codysnavely.substack.com/p/no-winter-meetings-no-rule-5-draft\n- https://www.world-today-news.com/mlb-owners-players-schedule-early-talks-after-lockout-2028-cap-proposal-reported/\n- https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "urgent.news",
+          "url": "https://urgent.news/2026/12/04/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "codysnavely.substack.com",
+          "url": "https://codysnavely.substack.com/p/no-winter-meetings-no-rule-5-draft",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "world-today-news.com",
+          "url": "https://www.world-today-news.com/mlb-owners-players-schedule-early-talks-after-lockout-2028-cap-proposal-reported/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Cubs 2027 Outfield Problem — The Last Hole in Hoyer's Plan",
+      "tier": 2,
+      "status": "",
+      "angle": "Suzuki is gone (Padres, $110M). Happ (24 HRs, 4 Gold Gloves) still unsigned. Sato fills one corner; the other is Shaw/Alcántara/Ramírez. None of it resolves until a CBA deal. This is the one piece Hoyer couldn't finish before the freeze.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Suzuki is gone (Padres, $110M). Happ — 24 HRs, 4 Gold Gloves — still unsigned.\n\nSato fills one corner. The other? Shaw, Alcántara, Ramírez — none with a proven bat.\n\nNONE of it gets resolved until there's a CBA deal. That problem stays frozen.\n\n#Cubs #GoCubs #CubsBaseball",
+          "posting_time": "7:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs",
+            "#GoCubs",
+            "#CubsBaseball"
+          ],
+          "char_count": 272
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Cubs 2027 Outfield Problem\n**Facts verified:**\n- Seiya Suzuki: signed Padres 5yr/$110M (confirmed in pipeline Dec 3 entry — HIGH)\n- Ian Happ: 24 HRs in 2026 (source: MLB.com free agent notice; MEDIUM — single source, need Baseball Reference upgrade for articles)\n- Ian Happ: 4-time Gold Glove winner (source: Yahoo Sports, Heavy; MEDIUM — consistent across sources; Baseball Reference should confirm)\n- Happ market value ~$20M/yr (MLBTR estimate; MEDIUM — projection only)\n- Cubs did not make qualifying offer (confirmed: Yahoo Sports/MLB.com; HIGH)\n- Happ still unsigned (confirmed: Yahoo Sports Dec 2 article; HIGH at time of research)\n- Sato's position unsettled: MLB.com says RF, Cubbies Crib says LF — not claiming specific position in tweet\n- Matt Shaw: \"front-runner\" for other corner OF spot (MLB.com + Yahoo; MEDIUM — projection)\n- Kevin Alcántara: out of minor league options (confirmed: Yahoo Sports outfield piece; HIGH)\n- Pedro Ramírez: utility/super-sub role (confirmed: Yahoo Sports; HIGH)\n- Internal options won't resolve until CBA deal (logical inference from lockout rules; HIGH — no transactions allowed)\n**Confidence tags:**\n- Suzuki to Padres $110M: HIGH\n- Happ 24 HRs 2026: MEDIUM (need Baseball Reference for HIGH)\n- Happ 4 Gold Gloves: MEDIUM (consistent, need Baseball Reference confirm)\n- Happ still unsigned: HIGH (as of research date)\n- Internal OF options (Shaw/Alcántara/Ramírez): HIGH\n- No resolution until CBA: HIGH (logical + lockout rules confirmed)\n**Sources:**\n- https://www.mlb.com/news/cubs-2027-roster-after-deals-with-teruaki-sato-trevor-rogers\n- https://sports.yahoo.com/articles/chicago-cubs-cant-rely-internal-184601913.html\n- https://sports.yahoo.com/mlb/articles/cubs-fan-favorite-still-free-152119017.html\n- https://www.chicitysports.com/chicago-cubs-outfield-2027-happ-suzuki-shaw-alcantara-ramirez/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/cubs-2027-roster-after-deals-with-teruaki-sato-trevor-rogers",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/articles/chicago-cubs-cant-rely-internal-184601913.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/mlb/articles/cubs-fan-favorite-still-free-152119017.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "chicitysports.com",
+          "url": "https://www.chicitysports.com/chicago-cubs-outfield-2027-happ-suzuki-shaw-alcantara-ramirez/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Yarbrough + Webb — The Quiet Pre-Lockout Depth Signings",
+      "tier": 2,
+      "status": "",
+      "angle": "Before the Dec 1 deadline, Cubs signed Yarbrough (1yr/$2.5M, LHP swingman) and re-signed Webb (1yr/$2M, bullpen). Both low-profile moves that add rotation/bullpen depth. Combined $4.5M for two arms before the freeze.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Before the lockout, the Cubs quietly signed two more arms:\n\nRyan Yarbrough (1yr/$2.5M) — left-handed swingman, 5th starter depth.\nJacob Webb ($2M) — bullpen bridge piece re-signed.\n\nFOUR arms locked in before the freeze: Rogers, Itoh, Assad, Yarbrough.\n\n#Cubs #CubsBaseball #MLB",
+          "posting_time": "8:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs",
+            "#CubsBaseball",
+            "#MLB"
+          ],
+          "char_count": 278
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Yarbrough + Webb Pre-Lockout Signings\n**Facts verified:**\n- Ryan Yarbrough: 1yr/$2.5M (confirmed: NBC Sports Dec 1, Bleacher Nation Nov 27, FantasyPros; HIGH)\n- LHP, age not confirmed in sources — search says 34 (Yahoo Sports/Heavy headline: \"Sign 34-Year-Old Pitcher\"; MEDIUM)\n- Swingman/spot starter role (confirmed: NBC Sports, Bleacher Nation; HIGH)\n- Club option for 2028 at $3.5M (Bleacher Nation; MEDIUM — single source detail)\n- Jacob Webb: 1yr/$2M (confirmed: Yardbarker; MEDIUM — Yardbarker is secondary)\n- Club option $4M for 2028 (Yardbarker; MEDIUM)\n- Re-signed (re-sign confirmed by Wikipedia date Nov 2 2026; MEDIUM — Wikipedia not primary)\n- Both signed before Dec 1 lockout (HIGH — NBC Sports confirmed Dec 1 for Yarbrough)\n- Combined $4.5M: 2.5 + 2.0 = $4.5M (arithmetic; HIGH if individual amounts are correct)\n**Confidence tags:**\n- Yarbrough 1yr/$2.5M: HIGH\n- Webb 1yr/$2M: MEDIUM\n- Swingman role: HIGH\n- Club options: MEDIUM\n- Pre-lockout timing: HIGH\n**Sources:**\n- https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-01/cubs-officially-announce-ryan-yarbrough-signing\n- https://www.bleachernation.com/cubs/2026/11/27/ryan-yarbrough-cubs-sign/\n- https://www.yardbarker.com/mlb/articles/chicago_cubs_sign_veteran_pitcher_amid_mlb_lockout/s1_17355_44670303",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "nbcsports.com",
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-01/cubs-officially-announce-ryan-yarbrough-signing",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "bleachernation.com",
+          "url": "https://www.bleachernation.com/cubs/2026/11/27/ryan-yarbrough-cubs-sign/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "yardbarker.com",
+          "url": "https://www.yardbarker.com/mlb/articles/chicago_cubs_sign_veteran_pitcher_amid_mlb_lockout/s1_17355_44670303",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "First CBA Talks Since Lockout — Why Dec. 7 Matters",
+      "tier": 2,
+      "status": "",
+      "angle": "Reports say MLB/MLBPA could meet Monday Dec 7 — just 5 days into the lockout. In 2021, sides took 6 WEEKS to return to the table. Five days is a completely different posture. Doesn't guarantee a deal, but it's something.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "If MLB and MLBPA sit down Monday, it would be only 5 DAYS after the lockout began.\n\nCompare that to 2021: the sides went 6 weeks before returning to talks. SIX WEEKS.\n\nThat doesn't mean a deal's imminent — but it means someone blinked first.\n\n#Cubs #MLB #CubsBaseball",
+          "posting_time": "9:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs",
+            "#MLB",
+            "#CubsBaseball"
+          ],
+          "char_count": 267
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Dec 7 CBA Talks — Why It Matters\n**Facts verified:**\n- Dec 7 potential talks: \"reportedly\" / \"could meet\" (CBS Sports + world-today-news; MEDIUM — sources use conditional language)\n- 2021 lockout lasted 99 days / sides went 6 weeks before returning to talks (HIGH — verified multiple times in pipeline Dec 2-5 entries)\n- MLB cap/floor proposal: $258.2M ceiling, $180.2M floor beginning 2028 (confirmed: CBS Sports CBA timeline + multiple sources; HIGH)\n- MLBPA rejects cap (Bruce Meyer; multiple sources; HIGH)\n- 25 negotiating sessions before lockout (CBS Sports; MEDIUM — single source count)\n- Not framing as confirmed talks — tweet uses \"could\" language\n**Confidence tags:**\n- Dec 7 possible meeting: MEDIUM (conditional language in sources)\n- 2021 six-week comparison: HIGH\n- Cap proposal $258.2M/$180.2M: HIGH\n- MLBPA rejection: HIGH\n**Sources:**\n- https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/\n- https://www.world-today-news.com/mlb-owners-players-schedule-early-talks-after-lockout-2028-cap-proposal-reported/\n- https://www.thescore.com/mlb/news/3675835/president-trump-promises-to-get-involved-in-mlb-lockout-if-it-helps",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "world-today-news.com",
+          "url": "https://www.world-today-news.com/mlb-owners-players-schedule-early-talks-after-lockout-2028-cap-proposal-reported/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "thescore.com",
+          "url": "https://www.thescore.com/mlb/news/3675835/president-trump-promises-to-get-involved-in-mlb-lockout-if-it-helps",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Nightly Recap Longform — Lockout Day 5",
+      "tier": 1,
+      "status": "",
+      "angle": "Full Day 5 digest: Winter Meetings gone, Monday talks on the table, Cubs' outfield question still frozen, Yarbrough/Webb depth additions reviewed. What needs to happen before the outfield gets solved.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "🔒 LOCKOUT DAY 5 — What matters tonight:\n\nWINTER MEETINGS: GONE. The MLB gatherings set for Dec. 7–9 in San Diego are officially canceled. The annual deal-making hub — where trades get made and free agents find homes — is dark. No signings, no Rule 5 Draft, no open business.\n\nTHE ONE REAL SIGNAL: Reports say MLB and MLBPA could sit down as early as Monday — Day 6. In 2021 it took SIX WEEKS to get back to the table. Five days would be a completely different kind of work stoppage. Cautious optimism is warranted. Caps and floors are still miles apart ($258.2M ceiling vs. MLBPA's hard no), but returning to talks fast beats posturing for a month.\n\nWHERE THE CUBS STAND: Rotation is set — Rogers ($120M), Itoh ($8M), Assad. Yarbrough (1yr/$2.5M) adds depth before the freeze. The UNRESOLVED piece: corner outfield. Ian Happ (24 HRs, 4-time Gold Glove winner) is still a free agent. Shaw, Alcántara, and Ramírez are the in-house options. That question doesn't get answered until this lockout ends.\n\nThe meetings were supposed to start TOMORROW. Instead, North Siders wait.\n\n#Cubs #MLB #GoCubs",
+          "posting_time": "10:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs",
+            "#MLB",
+            "#GoCubs"
+          ],
+          "char_count": 1092
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Nightly Recap Longform\nSynthesizes all of the above. No new claims beyond what's listed in Stories 1-4.",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 5, Post 5: 1092 chars (over 280 limit)"
+    ],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

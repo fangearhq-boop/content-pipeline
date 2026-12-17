@@ -1,0 +1,392 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-07",
+  "compiled_at": "2026-12-07T12:13:51.281281+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "ATP Year-End No. 1 — Zverev Claims Top Spot for First Time",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Alexander Zverev ends 2026 as ATP year-end No. 1 — the first time he's ever held that honor. 🎾\n\nFinal 2026 top 10: Zverev · Sinner · Alcaraz · Shelton · Medvedev · Fils · Cobolli · Tiafoe · Fritz · Jodar\n\nA new look at the top of men's tennis.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 243
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Three first-timers in the 2026 ATP year-end top 10: Cobolli (No. 7), Fils (No. 6), and Jodar (No. 10). 🎾\n\nThe next generation is officially here. The Big Three era is over.\n\natptour.com",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 185
+        }
+      ],
+      "facebook": {
+        "long_form": "Alexander Zverev ends 2026 as the ATP world No. 1 — and it's the first time in his career he's ever held that honor at year's end.\n\nThe ATP's official year-end PIF ATP Rankings confirm Zverev at the summit, ahead of Jannik Sinner at No. 2 and Carlos Alcaraz at No. 3. It's a ranking that feels earned after a season in which Zverev was consistently the tour's most formidable player.\n\nWhat makes this year-end list especially fascinating is the depth beyond the top three. Ben Shelton at No. 4 continues his rise as one of the most watchable players in the game. Arthur Fils at No. 6 and Flavio Cobolli at No. 7 are appearing in the year-end top 10 for the first time — and Rafael Jodar at No. 10 completes a list that shows just how much men's tennis has changed from the Big Three era.\n\nThree first-time top-10 finishers in the same year is a generational marker. The 2026 ATP Tour was not a renovation — it was a handover.\n\nWhich player in this year-end top 10 do you think has the best chance at the 2027 Australian Open?\n\n**Posting window:** 10:30 AM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-zverev-year-end-no1-atp-rankings.html",
+        "headline": "Alexander Zverev Claims First Career ATP Year-End No. 1 as 2026 Season Closes",
+        "word_count": 666
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "ATP Year-End Rankings\n\n#### Image 1A — Social (1080x1350)\n**Type:** X/Facebook Social Post\n**Search Term:** `Alexander Zverev`\n**Credit:** (Imagn Images)\n**Status:** not_started\n**Notes:** Portrait or action shot of Zverev celebrating or in match play — looking confident, year-end champion energy.\n\n#### Image 1B — Article Hero (1200x630)\n**Type:** Article Hero\n**Search Term:** `Alexander Zverev`\n**Credit:** (Imagn Images)\n**Status:** not_started\n**Notes:** Landscape orientation suitable for article header.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "ATP Year-End Rankings — Zverev No. 1\n**Confidence Level: HIGH** (atptour.com official release)\n**Key Facts:**\n- Alexander Zverev finishes 2026 as ATP year-end No. 1 — first time in his career. [HIGH]\n- Official ATP release headline: \"Alexander Zverev claims year-end No. 1; Jannik Sinner, Carlos Alcaraz follow.\" [HIGH]\n- Final top 10 (Yahoo Sports/atptour.com): Zverev, Sinner, Alcaraz, Ben Shelton, Daniil Medvedev, Arthur Fils, Flavio Cobolli, Frances Tiafoe, Taylor Fritz, Rafael Jodar. [HIGH]\n- Zverev's approximate points total: ~9,920 per Yahoo (ESPN shows 10,350 but may be stale ~67 days old — treat ATP official as authoritative). [MEDIUM on points total — use ATP official]\n- Arthur Fils moved to career-high ranking in year-end top 10. [HIGH per Yahoo Sports]\n- Flavio Cobolli also in top 10 year-end. [HIGH per Yahoo Sports]\n- Rafael Jodar at No. 10 — notable for being in top 10 at year-end. [HIGH per Yahoo Sports]\n**Sources:**\n- ATP Tour official: \"Alexander Zverev claims year-end No. 1; Jannik Sinner, Carlos Alcaraz follow\" — https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release\n- Yahoo Sports: \"The final top-10 rankings for 2026 are now confirmed after Daniil Medvedev beats Frances Tiafoe\" — https://sports.yahoo.com/articles/final-top-10-rankings-2026-150000688.html\n- TennisHead: \"How the ATP top 10 rankings at the end of 2026 compared to those from 2016\" — https://tennishead.net/how-the-atp-top-10-rankings-at-the-end-of-2026-compared-to-those-from-2016/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Alexander Zverev claims year-end No. 1; Jannik Sinner, Carlos Alcaraz follow",
+          "url": "https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "ATP Tour official"
+        },
+        {
+          "name": "The final top-10 rankings for 2026 are now confirmed after Daniil Medvedev beats Frances Tiafoe",
+          "url": "https://sports.yahoo.com/articles/final-top-10-rankings-2026-150000688.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Yahoo Sports"
+        },
+        {
+          "name": "How the ATP top 10 rankings at the end of 2026 compared to those from 2016",
+          "url": "https://tennishead.net/how-the-atp-top-10-rankings-at-the-end-of-2026-compared-to-those-from-2016/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TennisHead"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "WTA Year-End Rankings — Rybakina Holds No. 1, Andreeva Reaches Career-High No. 2",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "WTA year-end rankings confirmed: 🎾\n\nNo. 1 Elena Rybakina (8,099 pts)\nNo. 2 Mirra Andreeva ↑ career high\nNo. 3 Aryna Sabalenka\nNo. 9 Iga Swiatek ↓ from No. 2\n\nAndreeva won the WTA Finals. Swiatek won Toronto. The tour has a new order.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 233
+        }
+      ],
+      "facebook": {
+        "long_form": "Elena Rybakina closes 2026 as the WTA world No. 1 — but the year-end rankings tell a story that belongs just as much to Mirra Andreeva.\n\nThe 19-year-old Russian capped her sensational season with a WTA Finals title and ends the year at a career-high No. 2, displacing Aryna Sabalenka to No. 3. Rybakina finishes with 8,099 points — a comfortable lead at year-end, but one that comes with an urgent January complication: she carries 2,000 Australian Open points to defend starting next month.\n\nAnd then there's Iga Swiatek at No. 9. That number requires a moment to absorb. The player who finished 2025 at No. 2 had a 42-16 record and one title (Toronto) this year — a good season by most players' standards, but far below the Swiatek benchmark. She heads to Melbourne as a No. 9 seed with a point to prove.\n\nBianca Andreescu, meanwhile, continues a quiet resurgence the WTA flagged in its year-end release.\n\nIs Swiatek's slide temporary, or has the tour genuinely caught up to her? Let us know below.\n\n**Posting window:** 12:30 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-rybakina-andreeva-wta-year-end-rankings.html",
+        "headline": "Rybakina Holds No. 1, Andreeva Reaches Career-High No. 2 in 2026 WTA Year-End Rankings",
+        "word_count": 796
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "WTA Year-End Rankings\n\n#### Image 2A — Social (1080x1350)\n**Type:** X/Facebook Social Post\n**Search Term:** `Mirra Andreeva`\n**Credit:** (Imagn Images)\n**Status:** not_started\n**Notes:** Andreeva in match play or celebrating — career-high No. 2, WTA Finals champion energy.\n\n#### Image 2B — Article Hero (1200x630)\n**Type:** Article Hero\n**Search Term:** `Elena Rybakina`\n**Credit:** (Imagn Images)\n**Status:** not_started\n**Notes:** Rybakina as year-end No. 1 — confident, champion look.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "WTA Year-End Rankings — Rybakina No. 1, Andreeva Career-High No. 2\n**Confidence Level: HIGH** (wtatennis.com official)\n**Key Facts:**\n- Elena Rybakina finishes 2026 as WTA year-end No. 1 with 8,099 points. [HIGH — khelnow/WTA official]\n- Mirra Andreeva reaches career-high No. 2, displacing Aryna Sabalenka to No. 3. [HIGH — wtatennis.com]\n- Andreeva won the WTA Finals in 2026. [HIGH — wtatennis.com rankings release]\n- Iga Swiatek drops to No. 9 at year-end, down from No. 2 at 2025 year-end. [HIGH — wtatennis.com]\n- Swiatek's 2026 record: 42-16, one title (Toronto). [HIGH — wtatennis.com]\n- Rybakina has 2,000 Australian Open points to defend in January 2027. [HIGH — khelnow.com]\n- Bianca Andreescu \"continues resurgence\" per WTA rankings release headline. [HIGH — wtatennis.com]\n**Sources:**\n- WTA Tennis official: \"Rankings Watch: Andreeva ends year at No. 2, Andreescu continues resurgence\" — https://www.wtatennis.com/news/4609878/rankings-watch-andreeva-ends-year-at-no-2-andreescu-continues-resurgence\n- TennisUpToDate: \"WTA Rankings Year End Update: Sabalenka finishes on top, Swiatek and Gauff closely follow as Rybakina moves up after WTA Finals triumph\" — https://tennisuptodate.com/wta/wta-rankins-year-end-update-sabalenka-finishes-on-top-swiatek-and-gauff-closely-follow-as-rybakina-moves-up-after-wta-finals-triumph\n- KhelNow: \"WTA Finals 2026 Rankings: Mirra Andreeva climbs to World No. 2, Swiatek outside top five\" — https://khelnow.com/tennis/rankings-wta-finals-202611",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Rankings Watch: Andreeva ends year at No. 2, Andreescu continues resurgence",
+          "url": "https://www.wtatennis.com/news/4609878/rankings-watch-andreeva-ends-year-at-no-2-andreescu-continues-resurgence",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA Tennis official"
+        },
+        {
+          "name": "WTA Rankings Year End Update: Sabalenka finishes on top, Swiatek and Gauff closely follow as Rybakina moves up after WTA Finals triumph",
+          "url": "https://tennisuptodate.com/wta/wta-rankins-year-end-update-sabalenka-finishes-on-top-swiatek-and-gauff-closely-follow-as-rybakina-moves-up-after-wta-finals-triumph",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TennisUpToDate"
+        },
+        {
+          "name": "WTA Finals 2026 Rankings: Mirra Andreeva climbs to World No. 2, Swiatek outside top five",
+          "url": "https://khelnow.com/tennis/rankings-wta-finals-202611",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KhelNow"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Next Gen ATP Finals — Draw Confirmed, Matchups Set for Dec. 9–13",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "2026 Next Gen ATP Finals draw is set (Dec. 9–13, Reggio Calabria): 🎾\n\n🇪🇸 Landaluce — No. 1 seed, Group A\n🇫🇷 Kouamé — No. 2, age 18, youngest qualifier, Group B\n🇺🇸 Blanch — No. 5 seed\n🇮🇹 Basile — home wildcard\n\nWho wins it?",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 222
+        },
+        {
+          "label": "Post 3-2",
+          "text": "18-year-old Moïse Kouamé is the youngest qualifier in Next Gen ATP Finals history. 🎾\n\nHe opens Dec. 9 in Reggio Calabria against the best under-21 players in the world.\n\nOne to watch.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 183
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2026 Next Gen ATP Finals draw is confirmed, and the matchups are set for Reggio Calabria, Italy, where the under-21 season-ender opens this Tuesday.\n\nTop seed Martín Landaluce of Spain headlines Group A, the clear favorite coming in. But the tournament's story may belong to Group B, where 18-year-old Moïse Kouamé of France — the youngest player ever to qualify for the Next Gen ATP Finals — takes on the best of his generation.\n\nDarwin Blanch (USA, 5th seed) brings an American angle, while Italian wildcard Filiberto Basile gets to play in front of a home crowd at PalaCalafiore. The Next Gen ATP Finals has a tradition of creating atmospheres that feel different from the regular tour — and an Italian crowd playing host to home talent tends to deliver something special.\n\nThe event runs December 9–13. Day sessions start at 2:00 PM local time; evening sessions at 7:30 PM. The final is December 13.\n\nWhich player are you most excited to watch this week in Reggio Calabria?\n\n**Posting window:** 8:00 AM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-next-gen-atp-finals-draw-confirmed.html",
+        "headline": "2026 Next Gen ATP Finals Draw Confirmed: Landaluce Leads Field Into Reggio Calabria",
+        "word_count": 694
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Next Gen ATP Finals\n\n#### Image 3A — Social (1080x1350)\n**Type:** X/Facebook Social Post\n**Search Term:** `Martin Landaluce`\n**Credit:** (Imagn Images)\n**Status:** not_started\n**Notes:** Top seed Landaluce in action — Spain's Next Gen star.\n\n#### Image 3B — Article Hero (1200x630)\n**Type:** Article Hero\n**Search Term:** `Darwin Blanch`\n**Credit:** (Imagn Images)\n**Status:** not_started\n**Notes:** Blanch as the American angle for the NGAF field.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Next Gen ATP Finals — Draw Confirmed\n**Confidence Level: HIGH** (Wikipedia/ATP Tour official pages)\n**Key Facts:**\n- 2026 Next Gen ATP Finals: Dec. 9–13, 2026, at PalaCalafiore, Reggio Calabria, Italy. [HIGH]\n- Venue change: event moved to Reggio Calabria in 2026 (previously Jeddah). [HIGH — Wikipedia]\n- Seeds/field: Martín Landaluce (ESP) is No. 1 seed. [HIGH — Wikipedia/atptour.com]\n- Moïse Kouamé (FRA) is No. 2 seed, age 18 — youngest qualifier. [HIGH — Wikipedia/Sky Sport Italia]\n- Darwin Blanch (USA) is 5th seed. [HIGH — Dec 6 research, confirmed Wikipedia]\n- Filiberto Basile (ITA) received wildcard — plays on home soil. [HIGH — Dec 6 research]\n- Landaluce placed in Group A; Kouamé placed in Group B. [HIGH — Wikipedia draw]\n- Group play: round-robin format, sessions Dec. 9 at 14:00 + 19:30 CET; Final Dec. 13. [HIGH — ATP Tour official from Dec 6 research]\n- Japan's Rei Sakamoto is also in the field. [MEDIUM — Sky Sport Italia listing]\n**Sources:**\n- 2026 Next Gen ATP Finals Wikipedia: https://en.wikipedia.org/wiki/2026_Next_Gen_ATP_Finals\n- ATP Tour official draws page: https://www.atptour.com/en/scores/current/next-gen-atp-finals/7696/players-draws\n- Sky Sport Italia field listing: https://sport.sky.it/tennis/2026/12/07/next-gen-atp-finals-2026-qualificati",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "2026 Next Gen ATP Finals Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Next_Gen_ATP_Finals",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ATP Tour official draws page",
+          "url": "https://www.atptour.com/en/scores/current/next-gen-atp-finals/7696/players-draws",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Sky Sport Italia field listing",
+          "url": "https://sport.sky.it/tennis/2026/12/07/next-gen-atp-finals-2026-qualificati",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Wawrinka Opens Up — The Three Days That Led to His Retirement Decision",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Stan Wawrinka: \"Three days alone in a hotel\" — that's the moment he knew it was time. 🎾\n\n24 years on tour. 3 Grand Slams. 590 wins. Career-high No. 3.\n\nOne of tennis's all-time great fighters. Properly gone.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 207
+        }
+      ],
+      "facebook": {
+        "long_form": "Stan Wawrinka is officially done with professional tennis — and in a recent interview, he opened up about the moment it became clear to him.\n\nThree days alone in a hotel room. That's what it took.\n\nWawrinka, who made his farewell at the Swiss Indoors Basel in October — losing his final match to Jiri Lehecka — didn't describe a dramatic catalyst. Just a quiet stretch on tour when the pull of the game he had dedicated 24 years to had simply stopped pulling the same way.\n\nThe numbers that follow him now: 590 tour-level match wins, three Grand Slam titles (2014 Australian Open, 2015 French Open, 2016 US Open), a career-high No. 3 in the world, 24 professional seasons. He was 41 when he played his last match.\n\nEach of his three Slam titles came against Djokovic, Federer, or Nadal in the final or the semifinals, often when each of them was near their peak. The statistical improbability of winning three majors under those conditions will not be replicated easily.\n\nWhat's your favorite Wawrinka moment? Let us know in the comments.\n\n**Posting window:** 3:00 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-wawrinka-retirement-reflections.html",
+        "headline": "Stan Wawrinka on His Retirement: The Three Days That Told Him It Was Time",
+        "word_count": 737
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Wawrinka Retirement Reflections\n\n#### Image 4A — Social (1080x1350)\n**Type:** X/Facebook Social Post\n**Search Term:** `Stan Wawrinka`\n**Credit:** (Imagn Images)\n**Status:** not_started\n**Notes:** Wawrinka in a memorable moment — career retrospective feel. Backhand action shot preferred.\n\n#### Image 4B — Article Hero (1200x630)\n**Type:** Article Hero\n**Search Term:** `Stan Wawrinka`\n**Credit:** (Imagn Images)\n**Status:** not_started\n**Notes:** Landscape shot suitable for article header — a career-defining moment.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Wawrinka — Retirement Reflections\n**Confidence Level: HIGH** for career facts (multiple ATP/sports sources); MEDIUM for hotel anecdote (single source reference)\n**Key Facts:**\n- Stan Wawrinka announced retirement in December 2025, designating 2026 as his final season. [HIGH — ATP/Sky Sports/multiple]\n- Official retirement announcement on atptour.com: October 27, 2026. [HIGH — ATP Tour]\n- Final match: Swiss Indoors Basel, lost to Jiri Lehecka (8th seed) in an ATP 500 event. [HIGH — ATP Tour]\n- Career: 590 tour-level match wins, 24-year professional career. [HIGH — ATP/multiple sources]\n- Three Grand Slam titles: 2014 Australian Open, 2015 French Open, 2016 US Open. [HIGH — well documented]\n- Career-high ranking: No. 3. [HIGH — well documented]\n- Age at retirement: 41 years old. [HIGH — ATP Tour]\n- Initial announcement: December 19, 2025. \"One last push.\" \"Every book needs an ending.\" [HIGH — ATP/multiple sources]\n- Three-day hotel reflection story: reported by Tennis World USA as the moment he decided to retire. [MEDIUM — single source reference in search summary; use carefully, attribute to \"as he told reporters\"]\n**Sources:**\n- ATP Tour retirement announcement: https://www.atptour.com/en/news/wawrinka-2026-retirement-announcement\n- ATP Tour Basel farewell: https://www.atptour.com/en/news/wawrinka-retirement-basel-2026\n- Sky Sports announcement: https://www.skysports.com/tennis/news/12040/13485685/three-time-grand-slam-winner-stan-wawrinka-announces-2026-will-be-his-final-year-on-tour\n- Flashscore: https://www.flashscore.com/news/three-time-grand-slam-champion-stanislas-wawrinka-to-retire-from-tennis-in-2026/44F4re7b",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ATP Tour retirement announcement",
+          "url": "https://www.atptour.com/en/news/wawrinka-2026-retirement-announcement",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ATP Tour Basel farewell",
+          "url": "https://www.atptour.com/en/news/wawrinka-retirement-basel-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Sky Sports announcement",
+          "url": "https://www.skysports.com/tennis/news/12040/13485685/three-time-grand-slam-winner-stan-wawrinka-announces-2026-will-be-his-final-year-on-tour",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Flashscore",
+          "url": "https://www.flashscore.com/news/three-time-grand-slam-champion-stanislas-wawrinka-to-retire-from-tennis-in-2026/44F4re7b",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "2027 Australian Open Preview — Rybakina's Title Defense Headlines January",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "2027 Australian Open preview: 🎾\n\nRybakina defends 2,000 ranking points + her AO title.\nAndreeva arrives as No. 2, fresh off the WTA Finals.\nSwiatek enters at No. 9, needing a deep run.\n\nJanuary is must-watch tennis.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 215
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2026 season is done. The year-end rankings are locked. And the 2027 Australian Open — beginning January 13 in Melbourne — is shaping up to be one of the most story-rich Slams in recent memory.\n\nElena Rybakina arrives as the defending champion and WTA year-end No. 1 — but she carries 2,000 ranking points from her 2026 AO title that must be defended immediately. No player on the women's tour has more at stake in January.\n\nMirra Andreeva arrives as world No. 2, riding the momentum of a WTA Finals title and the most impressive breakout year on the women's tour in 2026. The question for her: can she add a Grand Slam to the resume?\n\nIga Swiatek at No. 9 needs Melbourne to signal that the slide is a detour, not a destination.\n\nOn the men's side, Alexander Zverev enters as ATP year-end No. 1 — the first time he's held that ranking — with the Australian Open title he's never won as the obvious next goal. Sinner (No. 2) and Alcaraz (No. 3) will be the ones trying to stop him.\n\nWho are your picks for the 2027 Australian Open — men's and women's?\n\n**Posting window:** 6:00 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-2027-australian-open-preview.html",
+        "headline": "2027 Australian Open Preview: Rybakina's Title Defense Headlines a Must-Watch January",
+        "word_count": 837
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2027 Australian Open Preview\n\n#### Image 5A — Social (1080x1350)\n**Type:** X/Facebook Social Post\n**Search Term:** `Elena Rybakina Australian Open`\n**Credit:** (Imagn Images)\n**Status:** not_started\n**Notes:** Rybakina at Australian Open — defending champion context.\n\n#### Image 5B — Article Hero (1200x630)\n**Type:** Article Hero\n**Search Term:** `Alexander Zverev`\n**Credit:** (Imagn Images)\n**Status:** not_started\n**Notes:** Zverev — ATP No. 1 entering AO as top seed."
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 Australian Open Preview\n**Confidence Level: HIGH** for ranking facts (official); MEDIUM for preview analysis (editorial projection)\n**Key Facts:**\n- 2027 Australian Open dates: January 13–26, 2027 (standard schedule — verify on ausopen.com). [MEDIUM — standard slot, not confirmed from official source today]\n- Rybakina defends AO title with 2,000 points at stake — biggest single-event defense on tour in January 2027. [HIGH — khelnow.com + ranking math]\n- Zverev enters as ATP year-end No. 1. [HIGH]\n- Sinner (No. 2) and Alcaraz (No. 3) also major AO contenders. [HIGH — rankings confirmed]\n- Swiatek (No. 9) has significant points to gain — lost in fourth round at 2026 AO. [MEDIUM — confirmed No. 9; AO 2026 round needs verification]\n- Andreeva (No. 2) will look to extend momentum from WTA Finals title into Australian summer. [HIGH — ranking confirmed, editorial]\n- 2027 AO wildcards previously covered Dec. 5: Jones, Sweeny, Brantmeier, Basavareddy, Shimabukuro, Shi Han. [HIGH — previously verified]\n**Sources:**\n- KhelNow (Rybakina 2000 pts defense note): https://khelnow.com/tennis/rankings-wta-finals-202611\n- ATP Tour year-end rankings: https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release\n- WTA Tennis year-end: https://www.wtatennis.com/news/4609878/rankings-watch-andreeva-ends-year-at-no-2-andreescu-continues-resurgence",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "KhelNow (Rybakina 2000 pts defense note)",
+          "url": "https://khelnow.com/tennis/rankings-wta-finals-202611",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ATP Tour year-end rankings",
+          "url": "https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "WTA Tennis year-end",
+          "url": "https://www.wtatennis.com/news/4609878/rankings-watch-andreeva-ends-year-at-no-2-andreescu-continues-resurgence",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

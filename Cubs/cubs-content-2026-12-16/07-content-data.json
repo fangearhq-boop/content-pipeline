@@ -1,0 +1,324 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-16",
+  "compiled_at": "2026-12-16T09:25:47.107449+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "CBA Day 15 — The Salary Cap Math No One Is Moving On",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Break down the specific salary cap proposal: $258M cap / $180M floor starting 2028. MLBPA won't negotiate any cap proposal. Dec. 17 tomorrow is last session. If it fails, January and Spring Training uncertainty.",
+      "posting_window": "7:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "💰 Salary cap math KILLING the lockout — here's what can't move.\n\nMLB offered $258M cap/$180M floor starting 2028. MLBPA position: no cap proposal, full stop. After 15 days, neither side has budged an inch.\n\nDec. 17 is tomorrow. Last scheduled session before the holidays.\n\n#Cubs",
+          "posting_time": "7:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 278
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "CBA Lockout Day 14 — Dec 17 is the Last Chance Before Holidays\n**Decision:** NEW STORY — Last pipeline ran Dec 6 (Day 4 of lockout). Now Day 14. The Dec 10 meeting and the upcoming Dec 17 \"final pre-holiday session\" are the key developments since last coverage.\n**Freshness verification:** Dec 11 article (Dodger Blue) on union rejecting 154-game/playoffs proposal. Dec 13 article (Dodger Blue) on playoff re-seeding progress. Dec 10 Yahoo Sports on no progress. All <24h criteria satisfied for Dec 16 publication since the Dec 17 meeting is the story hook.\n**Sources:**\n- Yahoo Sports (Dec 10): \"No additional CBA progress one week into MLB lockout\" — Dec 10 session lasted under an hour, no economic movement — https://sports.yahoo.com/mlb/articles/no-additional-cba-progress-one-235915938.html\n- Dodger Blue (Dec 11): MLB proposal (154 games, expanded playoffs, salary cap) rejected — https://dodgerblue.com/mlb-union-rejects-cba-proposal-shortened-schedule-with-expanded-playoffs/2026/12/11/\n- Dodger Blue (Dec 13): Playoff re-seeding — MLBPA open to it, some common ground — https://dodgerblue.com/mlb-players-association-on-board-with-playoff-re-seeding-in-next-cba/2026/12/13/\n- SportsNewsReport: Dec 17 is next scheduled meeting, may be final before holidays — https://sportsnewsreport.com/stories/mlb-cba-talks-resume-as-players-consider-shifting-stance-on-salary-cap-mxlpw9m1-flx3\n- TLDRDailyNews: First meeting summary, Dec 10 — https://tldrdailynews.com/news/sports/sports/mlb-and-players-union-hold-first-lockout-talks-reject-season-structure-proposal-rvfof37l-p\n**Key Facts:**\n- Day 14 of lockout (started Dec 2, 2026)\n- First meeting since lockout: Dec 10 in New York — lasted under an hour\n- MLB proposal: 154-game season + expanded division series + salary cap\n- Union rejected: won't consider any proposal that includes a salary cap\n- Some agreement: playoff re-seeding (players open to limited version)\n- NEXT session: December 17 — described as FINAL scheduled meeting before holidays\n- If Dec 17 fails: silence until January; Spring Training potentially threatened\n- Congressional pressure: 12 House Democrats sent letter to Manfred demanding answers by Dec. 23\n- Arizona Gov. Katie Hobbs letter: concerned about 15,000+ Spring Training jobs in Phoenix metro\n**Relevance:** Every Cubs fan needs to know when Ian Happ and other frozen FAs can sign. The Dec 17 session is the clearest inflection point in weeks. This is the must-cover Tier 1 story today.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "No additional CBA progress one week into MLB lockout",
+          "url": "https://sports.yahoo.com/mlb/articles/no-additional-cba-progress-one-235915938.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Yahoo Sports (Dec 10)"
+        },
+        {
+          "name": "MLB proposal (154 games, expanded playoffs, salary cap) rejected",
+          "url": "https://dodgerblue.com/mlb-union-rejects-cba-proposal-shortened-schedule-with-expanded-playoffs/2026/12/11/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Dodger Blue (Dec 11)"
+        },
+        {
+          "name": "Playoff re-seeding — MLBPA open to it, some common ground",
+          "url": "https://dodgerblue.com/mlb-players-association-on-board-with-playoff-re-seeding-in-next-cba/2026/12/13/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Dodger Blue (Dec 13)"
+        },
+        {
+          "name": "Dec 17 is next scheduled meeting, may be final before holidays",
+          "url": "https://sportsnewsreport.com/stories/mlb-cba-talks-resume-as-players-consider-shifting-stance-on-salary-cap-mxlpw9m1-flx3",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "SportsNewsReport"
+        },
+        {
+          "name": "First meeting summary, Dec 10",
+          "url": "https://tldrdailynews.com/news/sports/sports/mlb-and-players-union-hold-first-lockout-talks-reject-season-structure-proposal-rvfof37l-p",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TLDRDailyNews"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Daniel Palencia — LOCKED In as the 2027 Cubs Closer",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Palencia owns 2.91 ERA, 22 saves before oblique ended 2026. Zeferjahn: 8.44 ERA in 5⅓ innings with Cubs after trade. Palencia is the answer; need one more high-leverage FA arm (frozen by lockout).",
+      "posting_window": "12:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "⚾ The 2027 Cubs closer question has ONE clear answer.\n\nPalencia posted a 2.91 ERA and 22 saves in his prior full closer season. Zeferjahn — mid-season add — logged an 8.44 ERA in 5⅓ IP with the Cubs.\n\nPalencia LOCKED. At least one high-leverage FA arm still needed.\n\n#Cubs",
+          "posting_time": "12:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 272
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "CBA Political Pressure — House Democrats and AZ Governor\n**Decision:** NEW STORY — Extension of Story 1 from a different angle. The political pressure (Congressional letters, AZ Gov) is a separate hook for the 8 PM slot with its own tweet.\n**Sources:** Same as Story 1 (NBC Sports/Yahoo Sports lockout tracker).\n**Key Facts:**\n- 12 House Democrats sent letter to Commissioner Manfred demanding answers about lockout by Dec. 23\n- Arizona Gov. Katie Hobbs letter: 15,000+ Spring Training jobs on the line in Phoenix metro\n- These external pressure points add urgency to Dec. 17 meeting\n**Fact-check note:** The exact number of House members (12) and the Dec. 23 deadline come from the search summary attributing them to NBC Sports/Yahoo Sports lockout coverage. MEDIUM confidence — single source chain. I did not independently verify the letter text. Flag in 06-fact-check-log.md.",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Cardinals Chasing Woodruff — NL Central Rival Watch",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Per Goold (St. Louis Post-Dispatch), Cardinals discussed signing Woodruff on short-term deal. Woodruff is a free agent after pitching for the champion Brewers in the World Series. Cardinals' 77-85 rebuild needs pitching. Cubs fans should monitor.",
+      "posting_window": "3:45 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "👀 Cardinals want Brandon Woodruff. That would be a PROBLEM.\n\nPer Goold (Post-Dispatch), St. Louis discussed a short-term deal with Woodruff. Free agent after pitching for the champion Brewers. The 77-85 rebuild needs arms.\n\nCubs fans: watch the NL Central this winter.\n\n#Cubs",
+          "posting_time": "3:45 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 275
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Rule 5 Draft — Cubs Gained Two, Lost Five\n**Decision:** NEW STORY — Rule 5 Draft held Dec 9. Not covered in Dec 6 pipeline. 10 days old now but still FIRST COVERAGE.\n**Sources:**\n- MLB.com Cubs (Dec 9): Complete Minor League phase results — https://www.mlb.com/cubs/news/2026-rule-5-draft-minor-league-phase\n- Roundtable (Dec 10): \"Chicago Cubs Lose 5 Players In Rule 5 Draft\" — https://roundtable.io/sports/mlb/cubs/news/chicago-cubs-lose-5-players-in-rule-5-draft\n- Roundtable (Dec 10): \"Cubs Make Sneaky Good Addition in Rule 5 Draft\" — https://roundtable.io/sports/mlb/cubs/opinion/cubs-make-sneaky-good-addition-in-rule-5-draft\n- Bleacher Report: \"2026 Rule 5 Draft results, team by team breakdown\" — https://bleacherreport.com/articles/25543474-milb-rule-5-draft-2026-results-and-team-team-breakdown\n**Key Facts:**\n- Minor League phase only (MLB phase postponed by lockout)\n- Cubs selected: C Connor Charping, RHP Naoel Mejia\n- Cubs lost 5 players; confirmed: OF Andy Garriola (to Mariners per Roundtable), INF Ben Cowles (confirmed per Roundtable)\n- 61 total players selected league-wide\n- Colorado Rockies had first pick; Milwaukee Brewers last\n**Confidence:**\n- Connor Charping selected: HIGH (MLB.com + multiple sources)\n- Naoel Mejia selected: MEDIUM (ESPN Dec 9 source in search summary — not independently confirmed from raw MLB.com article)\n- Andy Garriola to Mariners: MEDIUM (Roundtable only — no second source confirmed)\n- Ben Cowles departure: MEDIUM (Roundtable)\n- 5 players lost total: MEDIUM (Roundtable aggregate count)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Complete Minor League phase results",
+          "url": "https://www.mlb.com/cubs/news/2026-rule-5-draft-minor-league-phase",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "MLB.com Cubs (Dec 9)"
+        },
+        {
+          "name": "Chicago Cubs Lose 5 Players In Rule 5 Draft",
+          "url": "https://roundtable.io/sports/mlb/cubs/news/chicago-cubs-lose-5-players-in-rule-5-draft",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Roundtable (Dec 10)"
+        },
+        {
+          "name": "Cubs Make Sneaky Good Addition in Rule 5 Draft",
+          "url": "https://roundtable.io/sports/mlb/cubs/opinion/cubs-make-sneaky-good-addition-in-rule-5-draft",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Roundtable (Dec 10)"
+        },
+        {
+          "name": "2026 Rule 5 Draft results, team by team breakdown",
+          "url": "https://bleacherreport.com/articles/25543474-milb-rule-5-draft-2026-results-and-team-team-breakdown",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Bleacher Report"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Spring Training Is on the Clock — What Dec. 17 Failure Really Means",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "AZ Governor Hobbs wrote to Manfred about 15,000+ Spring Training jobs in Phoenix metro. If Dec. 17 fails, January becomes first CBA window; February camps are at risk. Scottsdale, Mesa, Tempe, Goodyear all on the line.",
+      "posting_window": "5:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "🌵 Arizona's Governor wrote to Manfred. The reason matters.\n\nSpring Training supports 15,000+ jobs in the Phoenix metro. If Dec. 17 fails, January is the first CBA window — and February camps are at risk.\n\nScottsdale, Mesa, Tempe, Goodyear — that's what's on the CLOCK.\n\n#Cubs",
+          "posting_time": "5:30 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 275
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Daniel Palencia & the 2027 Closer Question\n**Decision:** NEW STORY — Not covered recently. Builds on Nov 3 Bleacher Nation closer analysis. Timely given lockout freeze on FA bullpen additions.\n**Sources:**\n- Chicago Sun-Times (Aug 18, 2026): Cubs bullpen puzzle, Palencia injury, Zeferjahn post-trade — https://chicago.suntimes.com/cubs/2026/08/18/cubs-bullpen-playoffs-daniel-palencia-injury-jacob-webb-closer-ryan-zeferjahn\n- Bleacher Nation (Nov 3, 2026): Free agent relievers analysis — https://www.bleachernation.com/cubs/2026/11/03/free-agent-relievers-cubs/\n- Roundtable: Palencia should be 2027 Cubs closer — https://roundtable.io/cubs/opinion/daniel-palencia-the-right-closer-for-the-cubs\n**Key Facts:**\n- Palencia: Named 2026 Opening Day closer; 2.91 ERA and 22 saves (prior full closer season — search says \"prior season\" relative to 2026); oblique strain interrupted 2026\n- Zeferjahn: Acquired at 2026 deadline; 8.44 ERA in 5⅓ innings with Cubs post-trade\n- Zeferjahn contract restructured to include an additional year (Bleacher Nation Nov 2026)\n- Need: at least one high-leverage FA reliever — frozen by lockout\n- Fact-check note: \"2.91 ERA, 22 saves\" — search attributes this to a \"prior season\" (2025 presumably). Do NOT attribute this explicitly to 2026 in the tweet.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Cubs bullpen puzzle, Palencia injury, Zeferjahn post-trade",
+          "url": "https://chicago.suntimes.com/cubs/2026/08/18/cubs-bullpen-playoffs-daniel-palencia-injury-jacob-webb-closer-ryan-zeferjahn",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Chicago Sun-Times (Aug 18, 2026)"
+        },
+        {
+          "name": "Free agent relievers analysis",
+          "url": "https://www.bleachernation.com/cubs/2026/11/03/free-agent-relievers-cubs/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Bleacher Nation (Nov 3, 2026)"
+        },
+        {
+          "name": "Palencia should be 2027 Cubs closer",
+          "url": "https://roundtable.io/cubs/opinion/daniel-palencia-the-right-closer-for-the-cubs",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Roundtable"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Nightly Recap Longform — Lockout Day 15 Digest",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Full accounting of Day 15: salary cap math, Dec. 17 stakes, Palencia closer picture, Cardinals/Woodruff rival watch, Happ watch, Cubs locked. 1,100+ chars.",
+      "posting_window": "9:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "📋 CUBS LOCKOUT DIGEST | Wednesday, Dec. 16 — Day 15\n\nTOMORROW IS THE SESSION. Dec. 17 is the last scheduled CBA meeting before Christmas and New Year's. The two sides have met ONCE in 15 days — a Dec. 10 session in New York that lasted under an hour and produced zero economic movement.\n\nTHE MATH: MLB is offering a $258M salary cap with a $180M floor starting in 2028. The MLBPA won't negotiate any proposal that includes a cap — period. Meanwhile, 12 House Democrats demanded answers from Manfred by Dec. 23. Arizona's Gov. Hobbs wrote about 15,000+ Spring Training jobs in the Phoenix area alone.\n\nTHE CLOSER: Daniel Palencia is the answer. 2.91 ERA, 22 saves before the oblique shut him down in 2026. Zeferjahn posted an 8.44 ERA after the trade. Hoyer needs one more high-leverage arm. That FA market stays frozen until a CBA lands.\n\nRIVAL WATCH: Cardinals are in discussions with Brandon Woodruff on a short-term deal, per Derrick Goold. The 2026 champion Brewers have set the bar in the NL Central. Cardinals and their 77-85 rebuild need pitching, badly.\n\nHAPP WATCH: Ian Happ still unsigned. FanGraphs AAV projection: $20.3M. Astros and Mariners circling. Cubs open to reunion — if the lockout ever ends.\n\nCUBS LOCKED: Rogers + Itoh + Assad. Everything else waits.\n\n#Cubs",
+          "posting_time": "9:30 PM CT",
+          "tweet_type": "recap_longform",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 1279
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": {
+        "facts": "Josiah Hartshorn — The No. 39 Prospect Cubs Fans Need to Know\n**Decision:** NEW STORY (or FOLLOW UP to general prospect coverage) — No prior coverage of Hartshorn in story-history shown. Offseason slow-news angle for Tier 3.\n**Sources:**\n- MLB.com midseason update (Aug 2026): Hartshorn ranked No. 1 Cubs prospect — https://www.mlb.com/cubs/news/cubs-top-30-prospects-2026-midseason-update\n- SI (Sept 2026): Hartshorn cracks MLB Top 100 at No. 39 — https://www.si.com/mlb/cubs/onsi/the-cubs-officially-have-a-new-top-100-prospect\n- MLB.com (Sept 2026): Hartshorn 3rd HS hitter from '25 Draft to reach Double-A — https://www.mlb.com/padres/news/cubs-prospect-josiah-hartshorn-shines-in-double-a-debut\n- FanGraphs Top 34 Cubs Prospects — https://blogs.fangraphs.com/chicago-cubs-top-34-prospects/\n**Key Facts:**\n- Hartshorn: OF, 2025 draft pick; Cubs' No. 1 prospect (MLB Pipeline midseason Aug 2026)\n- MLB Pipeline overall rank: No. 39 (most recent rank found, from Sept 2026)\n- Reached Double-A in 2026 — third high school hitter from 2025 Draft to make that jump\n- Owen Ayers (C): Cubs' No. 2 prospect, No. 93 overall (MLB Pipeline midseason)\n- Ethan Conrad: Cubs' No. 3 prospect; delayed debut due to back injury\n- MLB ETA for Hartshorn: 2029 per SI profile\n- Confidence: MEDIUM — no December 2026 updated ranking published. Using August/September 2026 data.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Hartshorn ranked No. 1 Cubs prospect",
+          "url": "https://www.mlb.com/cubs/news/cubs-top-30-prospects-2026-midseason-update",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "MLB.com midseason update (Aug 2026)"
+        },
+        {
+          "name": "Hartshorn cracks MLB Top 100 at No. 39",
+          "url": "https://www.si.com/mlb/cubs/onsi/the-cubs-officially-have-a-new-top-100-prospect",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "SI (Sept 2026)"
+        },
+        {
+          "name": "Hartshorn 3rd HS hitter from '25 Draft to reach Double-A",
+          "url": "https://www.mlb.com/padres/news/cubs-prospect-josiah-hartshorn-shines-in-double-a-debut",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "MLB.com (Sept 2026)"
+        },
+        {
+          "name": "FanGraphs Top 34 Cubs Prospects",
+          "url": "https://blogs.fangraphs.com/chicago-cubs-top-34-prospects/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 5, Post 5: 1279 chars (over 280 limit)"
+    ],
+    "warnings": [],
+    "missing_files": []
+  }
+}

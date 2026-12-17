@@ -5,6 +5,632 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-16 (OFF DAY — Wednesday. MLB LOCKOUT DAY 15 — Dec. 17 is THE SESSION, last before Christmas. CBA math: $258M cap/$180M floor, MLBPA won't negotiate any cap proposal. Daniel Palencia (2.91 ERA, 22 saves) locked as 2027 closer. Cardinals pursuing Brandon Woodruff per Goold. Spring Training 15,000+ AZ jobs at risk. Insights: 11 findings — len_260+ WINNER + evening_18_24 WINNER + has_allcaps WINNER + recap_longform WINNER + has_emoji_first_line WINNER + has_stat WINNER + morning_06_12 LOSER + hashtag_count=1 WINNER (override Day 16).)
+
+### STORY 1: CBA Day 15 — The Salary Cap Math No One Is Moving On
+- **Angle:** FOLLOW UP — Day 15. Dec. 17 is TOMORROW — the last scheduled CBA session before Christmas. MLB offering $258M cap/$180M floor starting 2028. MLBPA position: no cap proposal, full stop. After 15 days, neither side has budged. Congressional pressure (12 House Democrats, Dec. 23 deadline). Arizona Gov. Hobbs letter on 15,000+ Spring Training jobs.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 278 chars)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session outcome → breaking post if deal or hard breakdown
+  - January talks → next concrete window after holidays
+  - Lockout Day 16+ → continue countdown coverage
+
+### STORY 2: Daniel Palencia — LOCKED In as the 2027 Cubs Closer
+- **Angle:** ANALYSIS — Palencia owns the 2027 closer job: 2.91 ERA and 22 saves in his prior full closer season. Zeferjahn posted 8.44 ERA in 5⅓ IP after the trade. Palencia is the answer; at least one high-leverage FA arm still needed but the market is frozen until CBA.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 12:00 PM CT, 272 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → FA closer market opens (names like Pressly, Kennedy)
+  - Palencia spring stats → status update
+
+### STORY 3: Cardinals Chasing Woodruff — NL Central Rival Watch
+- **Angle:** RIVAL WATCH — Cardinals in discussions with Brandon Woodruff on a short-term deal, per Derrick Goold (Post-Dispatch). Woodruff is a free agent after pitching for the 2026 champion Brewers. St. Louis 77-85 rebuild needs pitching badly. Cubs fans: watch the NL Central this winter.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 3:45 PM CT, 275 chars)
+- **Follow-Up Opportunities:**
+  - Woodruff signs with Cardinals → Tier 1 NL Central reaction take
+  - Woodruff signs elsewhere → update Cardinal rebuild status
+  - Lockout ends → Cardinals pursuit becomes public
+
+### STORY 4: Spring Training Is on the Clock — What Dec. 17 Failure Really Means
+- **Angle:** ANALYSIS — Arizona Governor Katie Hobbs wrote to Manfred about Spring Training economic risk: 15,000+ jobs in Phoenix metro (Scottsdale, Mesa, Tempe, Goodyear). If Dec. 17 fails: silence until January, February camps at risk. Stakes beyond the baseball field.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 5:30 PM CT, 275 chars)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session fails → Spring Training threat becomes real, follow up with economic angle
+  - January breakthrough → ST saved, angle pivots to positive
+
+### STORY 5: Nightly Recap Longform — Lockout Day 15
+- **Angle:** RECAP LONGFORM — Full digest: CBA math ($258M/$180M), Dec. 17 last session, Palencia closer (2.91 ERA/22 saves/Zeferjahn 8.44 ERA), Cardinals/Woodruff per Goold, Happ watch ($20.3M AAV projection, Astros/Mariners), Cubs locked (Rogers+Itoh+Assad). 1,279 chars. X Premium long post.
+- **Tier:** 1 (recap)
+- **Content Type:** recap_longform (X Premium long post, 1,279 chars)
+- **Content Produced:** X Text Post (1 post — 9:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session outcome → Day 16 recap angle shifts completely
+
+---
+
+## 2026-12-15 (OFF DAY — Tuesday. MLB LOCKOUT DAY 14 — Dec. 17 is tomorrow, the LAST CBA session before Christmas. Cubs prospects: Josiah Hartshorn historic 2026 season (.284/23 HR/112 RBI, No. 39 overall). Reid Detmers: Angels rejected Wiggins' medicals at deadline. Ian Happ FA frozen by lockout. Insights: 11 findings — len_260+ WINNER + posting_window=evening_18_24 WINNER + has_allcaps WINNER + recap_longform WINNER + has_emoji_first_line WINNER + content_type=x_article LOSER + len_bucket=<140 LOSER + morning_06_12 LOSER + hashtag_count=0 LOSER + hashtag_count=1 WINNER (override Day 15) + has_stat WINNER.)
+
+### STORY 1: MLB Lockout Day 14 — Dec. 17 Last Session Before Holiday
+- **Angle:** FOLLOW UP — Day 14. Dec. 17 is TOMORROW — the last scheduled CBA session before Christmas and New Year's. Zero movement since Dec. 10 (session lasted under an hour). MLB demands $258M salary cap. MLBPA says no cap. After today, one more chance before the holiday break.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 1:15 PM CT)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session → cover outcome immediately (breaking news if deal or breakdown)
+  - January talks → next concrete moment after holiday break
+  - Lockout Day 15+ → continue countdown series
+
+### STORY 2: Reid Detmers — Deadline Deal That Collapsed on Medicals
+- **Angle:** FOLLOW UP of rotation coverage. Reid Detmers trade was set at the 2026 trade deadline — Angels rejected Jaxon Wiggins' medicals and killed it. Still available: 3.36 ERA, 211 Ks, 2 years of control. Cubs, Braves, Red Sox all circling. Nothing moves until lockout ends.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 3:45 PM CT)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Detmers trade market opens → breaking news when deal happens
+  - Trade return package (Wiggins/Ramírez/Shaw) → linked story
+
+### STORY 3: Josiah Hartshorn — At 19, He's Already Historic
+- **Angle:** NEW STORY — Josiah Hartshorn (19 years old, OF) put up .284/.407/.518, 23 HRs, 112 RBIs combined at Single-A and High-A in 2026. First Cubs teenager to reach 100 RBIs in 20+ years. Reached Double-A in September. MLB Pipeline No. 39 overall, Cubs No. 1 prospect.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 6:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Spring Training invite → watch list
+  - 2027 minor league season opening → prospect tracker
+
+### STORY 4: Ian Happ — Cubs' Most-Beloved FA Frozen by Lockout
+- **Angle:** FOLLOW UP of FA/roster coverage. Ian Happ, 31 years old, 24 HRs, four Gold Gloves in four seasons, still unsigned. The lockout froze his market before it could develop. Cubs chose no qualifying offer — made peace with this departure. Astros circling. MLBTR projects 2yr/$45M.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Happ market re-opens → update if Astros sign him
+  - If another club signs Happ → reaction take
+
+### STORY 5: Nightly Recap Longform — Lockout Day 14 Digest
+- **Angle:** Recap — Day 14 digest. Covers lockout status (Dec. 17 last session), Detmers medicals collapse, Hartshorn farm highlights, Happ watch, NL Central (Cardinals/Woodruff, Brewers quiet), Cubs locked in (Rogers/Itoh/Assad). ~105 days to Opening Day.
+- **Tier:** recap_longform
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, 1173 chars — X Premium long post)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session outcome → Day 15/16 recap update
+
+---
+
+## 2026-12-14 (OFF DAY — Sunday. Offseason. MLB LOCKOUT DAY 13 — 3 days to Dec. 17 session. Kevin Alcantara trade buzz (final option year, Jon Heyman expects trade). Reid Detmers emerging as most specific rotation target (3.36 ERA, 211 Ks per BR). NL Central check: Brewers WS champs (103 wins), Cardinals (77-85) with Fairbanks + Woodruff interest. Insights: 10 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override Day 14) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (3 of 5 posts) + recap_longform WINNER + has_allcaps WINNER + has_emoji_first_line WINNER + has_stat WINNER.)
+
+### STORY 1: MLB Lockout Day 13 — 3 Days to Next Session
+- **Angle:** FOLLOW UP — Day 13. Dec. 17 session is the next concrete moment. MLB offering $258M cap/$180M floor starting 2028. MLBPA says no to any cap. Dec. 10 session zero movement. 2027 season not yet in jeopardy. Hoyer's plan frozen.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 2:30 PM CT, 269 chars)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session → next formal meeting coverage
+  - Any deal progress (or breakdown) → breaking news
+  - Lockout Day 14+ → continue countdown series
+
+### STORY 2: Kevin Alcantara — Former No. 2 Prospect Now Prime Trade Chip
+- **Angle:** NEW STORY — Kevin Alcantara (24, OF, formerly Chicago's No. 2 prospect in 2023). Final option year this winter. Sato signing closed outfield door. Jon Heyman expects trade for a rotation arm. 30.3% K-rate kept him off big-league roster. Distinct from Sandy Alcantara (pitcher) covered Dec. 12.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 5:00 PM CT, 262 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Alcantara trade reported → breaking news
+  - Trade return: rotation arm acquisition → linked story
+
+### STORY 3: Reid Detmers — Cubs' Most Specific Rotation Target
+- **Angle:** FOLLOW UP of rotation coverage. Reid Detmers (Angels LHP) — 3.36 ERA, 211 Ks in 185 innings per reports. Cubs, Braves, Red Sox all linked. Bleacher Report projects Pedro Ramírez or Matt Shaw as trade cost. Lockout stalls all conversations.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 6:30 PM CT, 276 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Detmers trade market opens → update story
+  - Competing offers → Angels decision timeline
+
+### STORY 4: NL Central Scoreboard — Brewers Hold Court, Cardinals Scramble
+- **Angle:** FOLLOW UP — Weekly NL Central snapshot. Brewers (103-win WS champs), Cardinals (77-85, Fairbanks $4M signed, Woodruff interest ongoing), Cubs (Rogers + Itoh + one rotation hole). Dec. 17 is the next shot.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 261 chars)
+- **Follow-Up Opportunities:**
+  - Cardinals/Woodruff deal → update rival watch
+  - Lockout ends → division moves resume → updated scoreboard
+
+### STORY 5: Nightly Recap Longform — Lockout Day 13 Digest
+- **Angle:** RECAP LONGFORM — Day 13 digest: lockout update ($258M/$180M cap offer, Dec. 17 session), Alcantara trade chip, Detmers as specific target, NL Central scoreboard, 105 days to 2027 OD.
+- **Tier:** recap
+- **Content Produced:** X Premium Long Post (1 post — 11:00 PM CT, 1641 chars, type=brief/recap_longform)
+- **Follow-Up Opportunities:**
+  - Each day's events → continue nightly recap series
+
+---
+
+## 2026-12-13 (OFF DAY — Sunday. Offseason. MLB LOCKOUT DAY 12 — Quiet Sunday; no session. Next formal session Dec. 17. 12 House Democrats sent Manfred a letter. Cubs moves: Javier Rivas (INF) from Pittsburgh for Zac Leigh (MiLB swap); four MiLB deals (Lawrence/Kelly/Kennedy/Miller); Matt O'Neill catcher MiLB + spring invite. NL Central check: Cardinals silent, Brewers loaded. Insights: 11 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override Day 13) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER + has_emoji_first_line WINNER + has_stat WINNER (NEW).)
+
+### STORY 1: MLB Lockout Day 12 — Quiet Sunday
+- **Angle:** FOLLOW UP — Day 12, no meetings this weekend. Next session Dec. 17 — 4 days away. 12 House Democrats sent Manfred a letter demanding answers by Dec. 23. $519M vs. $2.25B in reserves. Neither side moving.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 271 chars)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session → next formal meeting coverage
+  - Any deal progress (or breakdown) → breaking news
+  - Lockout Day 13+ → continue countdown series
+
+### STORY 2: Cubs Acquire Javier Rivas from Pittsburgh Pirates
+- **Angle:** NEW STORY — Cubs sent RHP Zac Leigh to Pittsburgh for INF Javier Rivas in a non-40-man MiLB swap the lockout doesn't block. Different player than the Alfonso Rivas (OF) waiver claim from Dec. 12. Confidence: MEDIUM (per reports).
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 266 chars)
+- **Follow-Up Opportunities:**
+  - Rivas spring training performance → camp coverage
+  - Zac Leigh's Pittsburgh path → track prospect
+
+### STORY 3: Four MiLB Signings (Lawrence/Kelly/Kennedy/Miller)
+- **Angle:** NEW STORY — Cubs quietly signed FOUR non-40-man players to Triple-A Iowa deals: RHP Justin Lawrence, RHP Michael Kelly, INF Buddy Kennedy, INF Owen Miller. All lockout-exempt (non-40-man). Hoyer stuffing the pipeline while the market is frozen. Confidence: MEDIUM.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 271 chars)
+- **Follow-Up Opportunities:**
+  - Spring training → who makes the opening roster from this group
+
+### STORY 4: Matt O'Neill Catcher MiLB + Spring Invite
+- **Angle:** NEW STORY — Cubs reportedly signed C Matt O'Neill to a MiLB deal with a spring training invite. Catching depth behind Joey Bart. Non-40-man, lockout-exempt. Confidence: MEDIUM (single source).
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, 271 chars)
+- **Follow-Up Opportunities:**
+  - Spring camp battle → update on O'Neill vs Bart
+
+### STORY 5: NL Central Quiet Check
+- **Angle:** FOLLOW UP — Cardinals (77-85): silent all December, no rotation answer. Brewers entered lockout LOADED (Soroka $16.5M, Senzatela $4.75M, Duran, Mason Miller extended, Walker). Cubs need a rotation arm post-Dec. 17.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, 274 chars)
+- **Follow-Up Opportunities:**
+  - Cardinals move → breaking rival news
+  - Lockout ends → Brewers/Cubs move → division race analysis
+
+### STORY 6: Nightly Recap Longform — Lockout Day 12 Digest
+- **Angle:** RECAP LONGFORM — Day 12 digest: quiet Sunday, Javier Rivas deal, four MiLB adds, O'Neill, NL Central freeze snapshot, 106 days to 2027 OD.
+- **Tier:** recap
+- **Content Produced:** X Premium Long Post (1 post — 11:00 PM CT, 1676 chars, type=recap_longform)
+- **Follow-Up Opportunities:**
+  - Each day's events → continue nightly recap series
+
+---
+
+## 2026-12-12 (OFF DAY — Saturday. Offseason. MLB LOCKOUT DAY 11 — Quiet Saturday; no session. Next formal session Dec. 17. Cubs minor moves: Rivas (waiver claim, MiLB depth) + Moncada (MiLB, rehab). Alcantara on trade radar (single source/reportedly). Sato swing-and-miss rebuttal (Fangraphs data HIGH confidence). NL Central scoreboard check. Insights: 10 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override Day 12) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER + has_emoji_first_line WINNER.)
+
+### STORY 1: MLB Lockout Day 11 — Quiet Saturday, Next Session Dec. 17
+- **Angle:** FOLLOW UP — Day 11 of lockout. No session today (Saturday). MLB/MLBPA last met Dec. 10 (first formal session). MLB proposed 154-game season + expanded Division Series tied to salary cap. MLBPA rejected. Next session Dec. 17 — 7 days away. No deal in sight.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 267 chars)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session → next formal meeting coverage
+  - Any deal progress (or breakdown) → breaking news
+  - Lockout Day 12+ → continue countdown series
+
+### STORY 2: Rivas + Moncada Minor Moves
+- **Angle:** NEW STORY — Cubs claimed OF Alfonso Rivas off waivers (MiLB depth, 4th OF candidate) and inked Yoán Moncada to a MiLB deal (rehab tryout, 41 games pre-lockout). Both are off-the-radar moves that show the organization keeping options open under lockout constraints.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 269 chars)
+- **Follow-Up Opportunities:**
+  - Spring invites → update on Rivas/Moncada chances
+  - Moncada health → track knee recovery
+
+### STORY 3: Sandy Alcantara Trade Rumors
+- **Angle:** NEW STORY — Cubs reportedly interested in Alcantara (Marlins, former Cy Young) as rotation upgrade. Single source, "reportedly." Lockout stalls any move. Rogers + Itoh are locked in. Rotation is still a move short.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 279 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Alcantara trade market opens
+  - Marlins extension talks → update story
+
+### STORY 4: NL Central Offseason Scoreboard
+- **Angle:** ANALYSIS — Weekly snapshot of NL Central offseason moves. Cardinals: quiet (no major signing). Brewers: Soroka/Senzatela/Duran/Mason Miller ext (deep). Pirates: TBD. Reds: quiet. Cubs: Rogers + Itoh + Sato. Division race taking shape.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, 271 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → division moves resume
+  - Cardinals/Woodruff deal → update rival watch
+
+### STORY 5: Sato Swing-and-Miss Rebuttal
+- **Angle:** BOLD TAKE — Rebuttal to concerns about Sato's K-rate. Fangraphs data: elite power hitters (Schwarber/Judge type) carry high K-rates. Sato's NPB wRC+ 196 + 39 HRs show he can carry the lineup even striking out. Cubs knew what they were getting.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, 268 chars)
+- **Follow-Up Opportunities:**
+  - Spring training → Sato first MLB at-bats
+  - Any Sato evaluation pieces → continue narrative
+
+### STORY 6: Nightly Recap Longform — Lockout Day 11 Digest
+- **Angle:** RECAP LONGFORM — Day 11 digest covering quiet Saturday update, Rivas/Moncada minor moves, Alcantara trade rumors, NL Central scoreboard, Sato rebuttal, 107 days to Opening Day.
+- **Tier:** recap
+- **Content Produced:** X Premium Long Post (1 post — 11:00 PM CT, 2303 chars, type=recap_longform)
+- **Follow-Up Opportunities:**
+  - Each day's events → continue nightly recap series
+
+---
+
+## 2026-12-11 (OFF DAY — Friday. Offseason. MLB LOCKOUT DAY 10 — 154-game proposal rejected by MLBPA at first formal session. Next session Dec. 17. Cubs medical report: Horton second TJS April 16 (back July 2027 earliest), Brown cervical spine C5 surgery Nov. 9 (back first half 2027). Steele targeting pre-All-Star break return. Cardinals/Woodruff short-term deal (Goold). Brewers sign Senzatela 1yr/$4.75M. Insights: 9 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override Day 11) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER.)
+
+### STORY 1: MLB Lockout Day 10 — 154-Game Proposal Dead on Arrival
+- **Angle:** FOLLOW UP — Yesterday's session delivered a new headline: MLB proposed a 154-game regular season plus an expanded Division Series (7 games), both tied to a salary cap. MLBPA rejected the whole package. Some minor progress on disciplinary procedures. Next session Dec. 17.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 273 chars)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session → next formal meeting
+  - Any deal progress (or breakdown) → breaking news
+  - Lockout Day 11+ → continue countdown series
+
+### STORY 2: Cubs Medical Report — Horton + Brown
+- **Angle:** NEW STORY — Internal injury update: Cade Horton had his second Tommy John surgery April 16 (back July–August 2027 earliest per Counsell 15–16 month timeline). Ben Brown had C5 cervical spine surgery Nov. 9 (expected back first half 2027 per GM Carter Hawkins). Rogers and Itoh are the only healthy, contracted starters.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 267 chars)
+- **Follow-Up Opportunities:**
+  - Horton/Brown recovery milestones → update stories
+  - Spring Training reports → rotation health check
+
+### STORY 3: Justin Steele Targets 2027 Return
+- **Angle:** BRIGHT SPOT — Steele reportedly targeting return before 2027 All-Star break. Revision UCL surgery in 2025, setback April 2026. Conditional language used (MEDIUM confidence — single MLB.com article).
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 279 chars)
+- **Follow-Up Opportunities:**
+  - Steele spring reports → update on recovery timeline
+
+### STORY 4: Woodruff — Cardinals Making Their Move
+- **Angle:** RIVAL WATCH — Per Derrick Goold/Post-Dispatch, Cardinals exploring short-term deal with Woodruff (1 year, trade chip value). Their 77-85 rebuild play. No deal while lockout active. Brewers also in mix.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, 277 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Woodruff signs → update story
+
+### STORY 5: Brewers Keep Building — Senzatela Added
+- **Angle:** RIVAL WATCH — Brewers re-signed Senzatela (1yr/$4.75M). On top of Soroka ($16.5M), Mason Miller extended, winter trades. Pitching depth is real. Cubs committed $240M+ to close this gap.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, 274 chars)
+- **Follow-Up Opportunities:**
+  - Additional Brewers offseason moves → continue rival watch
+
+### STORY 6: Nightly Recap Longform — Lockout Day 10 Digest
+- **Angle:** RECAP LONGFORM — Day 10 digest covering 154-game rejection, Horton/Brown medical report, Steele 2027 hope, Woodruff/Cardinals play, Brewers Senzatela signing. 108 days to Opening Day.
+- **Tier:** recap
+- **Content Produced:** X Premium Long Post (1 post — 11:00 PM CT, 2116 chars, type=recap_longform)
+- **Follow-Up Opportunities:**
+  - Each day's events → continue nightly recap series
+
+---
+
+## 2026-12-10 (OFF DAY — Thursday. Offseason. MLB LOCKOUT DAY 9 — FIRST FORMAL SESSION TODAY in Manhattan. MLB offer: $258.3M cap/$180.2M floor/2028 start. MLBPA: no cap. "Modest progress" per one report. Next session Dec. 17. Cubs rotation reckoning: Imanaga/Rangers, Gausman/Tigers, Boyd/Rays, Holmes/Dodgers, Peterson/Rockies — FIVE starters gone. Cubs have Rogers + Itoh. Sato locked in (NPB Triple Crown: .306/39 HR/106 RBI/196 wRC+, $120M/6yr). Hartshorn: .284/.407/.518, 23 HR, 112 RBI, 17 SB at age 19. Woodruff derby: Cardinals + Brewers both want him. Insights: 10 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override continued) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER + has_stat WINNER.)
+
+### STORY 1: MLB Lockout Day 9 — Talks Happen Today, Modest Progress
+- **Angle:** FOLLOW UP — FIRST formal session between MLB and MLBPA since lockout began Dec. 2. Sat down in Manhattan. MLB offer: $258.3M cap, $180.2M floor, start 2028. MLBPA: no cap, period. "Modest progress" per one report. Fundamental impasse unchanged. Next session Dec. 17. Day 9 vs. 43 days in '21-22 before first meeting.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 273 chars)
+- **Follow-Up Opportunities:**
+  - Dec. 17 session → next formal meeting
+  - Any deal progress (or breakdown) → breaking news
+  - Lockout Day 10+ → continue countdown series
+
+### STORY 2: Cubs Rotation Reckoning — FIVE Starters Gone
+- **Angle:** NEW STORY — Comprehensive single-post on the rotation exodus: Imanaga (Rangers, 3yr/$51M), Gausman (Tigers), Boyd (Rays), Holmes (Dodgers), Peterson (Rockies). Five pitchers gone. Left: Steele (recovering), Horton, Rogers, Itoh. Construction zone. Lockout froze the market for more help.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 271 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Cubs sign rotation arm → new post
+  - Steele recovery update → standalone story
+  - Horton 2027 projection → feature post
+
+### STORY 3: Teruaki Sato — NPB Triple Crown, the Cornerstone Locked In
+- **Angle:** NEW STORY — Sato's 2026 NPB stats front and center: .306/.383/.609, 39 HRs, 106 RBI, 196 wRC+, Triple Crown, MVP. 6yr/$120M signed pre-lockout. The Cubs' locked-in cleanup hitter while rivals are frozen.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 279 chars)
+- **Follow-Up Opportunities:**
+  - Sato spring training arrival → first look in MLB
+  - MLB debut (spring/regular season) → big moment post
+  - Projection updates → stat-based preview
+
+### STORY 4: Josiah Hartshorn — The Farm Report
+- **Angle:** NEW STORY — Hartshorn at 19: .284/.407/.518, 23 HRs, 112 RBI, 17 SB across three levels. No. 1 Cubs prospect. The pipeline is growing while the lockout drags.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, 262 chars)
+- **Follow-Up Opportunities:**
+  - Hartshorn spring training assignment → next step
+  - 2027 minor league season start → early-season prospect post
+  - Prospect rankings update → feature post
+
+### STORY 5: NL Central Rival Watch — Woodruff Derby
+- **Angle:** FOLLOW UP — Both Cardinals and Brewers reportedly want Brandon Woodruff. Cardinals (77-85) could accelerate rebuild. Brewers (WS champs) would get stronger. Either outcome bad for Cubs. Lockout means nothing signed yet.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, 269 chars)
+- **Follow-Up Opportunities:**
+  - Woodruff signs (post-lockout) → breaking news
+  - Cardinals/Brewers add other arms → updated rival watch
+
+### STORY 6: Nightly Recap Longform — Lockout Day 9 Digest
+- **Angle:** RECAP LONGFORM — Full Day 9 accounting: first session happened (modest progress, cap wall unchanged), rotation five losses, Sato locked in, Hartshorn development, Woodruff derby. Cubs are good — baseball keeps making everyone wait.
+- **Tier:** 2 (recap)
+- **Content Type:** recap_longform (X Premium long post, 1,646 chars)
+- **Content Produced:** X Text Post (1 post — 11:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap series through lockout (Day 10+)
+
+---
+
+## 2026-12-09 (OFF DAY — Wednesday. Offseason. MLB LOCKOUT DAY 8 — TALKS RESUMING THURSDAY (Dec. 10) — first formal session since lockout began Dec. 2, second session Dec. 17. 2021-22 lockout went 43 days before first meeting; we're 8 days in. Salary cap still the wall. Minor league Rule 5 Draft ran online today (2 PM ET) — Cubs farm intact (Wiggins No. 6 + McCullough protected pre-lockout). Arozarena still frozen in FA. Corner OF wide open (Suzuki gone, Happ FA, Shaw/Ramirez internal). Cardinals 77-85 rebuild. Brewers quiet. Insights: 10 findings — len_260+ WINNER + len_<140 LOSER + content_type=x_article LOSER + hashtag_count=1 WINNER (override continued) + hashtag_count=0 LOSER + morning_06_12 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER + has_stat WINNER.)
+
+### STORY 1: MLB Talks Resuming Thursday — First Meeting Since Lockout
+- **Angle:** BREAKING — MLB and MLBPA will resume negotiations for the FIRST time since the lockout began Dec. 2. Meeting set for Thursday, Dec. 10 at the commissioner's office. Second session Dec. 17. 2021-22 lockout went 43 days before first meeting. Salary cap still the wall. Not a deal — just a table.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 265 chars)
+- **Follow-Up Opportunities:**
+  - Thursday meeting outcome → breaking news (deal progress or breakdown)
+  - Dec. 17 session → Lockout Day 16 follow-up
+
+### STORY 2: Minor League Rule 5 Draft — Cubs Farm Intact
+- **Angle:** INFORMATIVE — MiLB Rule 5 Draft ran online today (Dec. 9, 2 PM ET). MLB major league phase still postponed. Cubs entered PROTECTED — Jaxon Wiggins (No. 6 prospect) + Brody McCullough (3.27 ERA, 62 K in 13 starts) both on the 40-man since Nov. 17. Hoyer's pre-lockout timing was perfect.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 277 chars)
+- **Follow-Up Opportunities:**
+  - MiLB draft results (other teams' picks) → coverage if affects Cubs rivals
+  - MLB major league phase rescheduled post-CBA → new post
+
+### STORY 3: Corner OF Crisis — Suzuki, Happ Gone; No Answer Yet
+- **Angle:** ANALYSIS — Sato (39 HRs) locks one corner. The other is wide open. Suzuki → Padres. Happ → free agency. Shaw + Ramírez are the internal plan — neither proven as MLB corner OF. Top prospects (Hartshorn, Conrad) not ready until 2028. Arozarena is the best answer, frozen by the lockout.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 278 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Arozarena signing
+  - Spring training → Shaw/Ramírez position battle
+
+### STORY 4: Lockout Math — Day 8, the 99-Day Clock
+- **Angle:** BOLD TAKE — Day 8. 2021-22 lockout ran 99 days, canceled 91 games. If this one matches, 2027 OD in jeopardy. Cubs committed $240M+ expecting to play. Talks returning Thursday offers a slim window.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, 266 chars)
+- **Follow-Up Opportunities:**
+  - Every lockout day → continue countdown series
+  - Deal reached → "It's over" breaking post
+
+### STORY 5: NL Central Rival Watch — Cardinals Rebuild, Brewers Quiet
+- **Angle:** ANALYSIS — Cardinals 77-85, full rebuild. Brewers WS champs, quiet offseason (tendered all eligible players). Cubs committed $240M+, frozen. NL Central 2027 = two-team race.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, 270 chars)
+- **Follow-Up Opportunities:**
+  - Brewers add post-lockout → updated rival watch
+  - Cardinals trade more assets → rebuild confirmation
+
+### STORY 6: Nightly Recap Longform — Lockout Day 8 Digest
+- **Angle:** RECAP LONGFORM — Full Day 8 digest: talks resuming Thursday (first glimmer), farm intact (Rule 5 cleared), Cubs' frozen corner OF holes, rotation bridge plan (Assad/Brown/Horton), 2027 Cubs on paper. The Cubs are good — baseball just keeps making everyone wait.
+- **Tier:** 2 (recap)
+- **Content Type:** recap_longform (X Premium long post, 1,373 chars)
+- **Content Produced:** X Text Post (1 post — 11:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap series through lockout (Day 9+)
+
+---
+
+## 2026-12-08 (OFF DAY — Tuesday. Offseason. MLB LOCKOUT DAY 7 — One week in. No talks scheduled. No path to compromise (ESPN's Passan). MLBPA $519M war chest. ~110 days to 2027 OD. Minor league Rule 5 Draft online tomorrow (Dec. 9). Arozarena still unsigned, Cubs projected landing spot. Brewers WS champs locked and loaded (Soroka $16.5M, Duran, Miller extension, Walker). Moncada MiLB deal signed pre-lockout (up to $3.25M, knee surgery, 41 games 2026). Insights: 6 findings — morning_06_12 LOSER + hashtag_count=1 WINNER (override applied) + hashtag_count=0 LOSER + evening_18_24 WINNER (all 6 posts) + recap_longform WINNER + has_allcaps WINNER.)
+
+### STORY 1: MLB Lockout Day 7 — One Week, No Path Forward
+- **Angle:** FOLLOW UP — Day 7 marks one week of stalemate. No talks scheduled, zero movement on salary cap. ESPN's Jeff Passan: "there is, at this juncture, no path to compromise." MLBPA has $519M war chest. 2027 Opening Day ~110 days away. 2027 season no longer guaranteed.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 234 chars)
+- **Follow-Up Opportunities:**
+  - Day 8+ → continue series
+  - Talks resume → breaking news
+  - CBA deal reached → "It's over" breaking post
+
+### STORY 2: Minor League Rule 5 Draft — TOMORROW (Dec. 9)
+- **Angle:** FOLLOW UP — MLB phase indefinitely postponed. Minor league phase still online Dec. 9 — minor leaguers not MLBPA members. Cubs protected Jaxon Wiggins + Brody McCullough pre-lockout. Farm intact. Countdown: it's tomorrow.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, 268 chars)
+- **Follow-Up Opportunities:**
+  - Minor league phase results → coverage if Cubs lose/gain players
+  - MLB phase rescheduled post-CBA → new post
+
+### STORY 3: Arozarena Still Frozen — Cubs' Biggest LF Hole Waits
+- **Angle:** NEW STORY — Randy Arozarena still unsigned, content to wait out lockout. Multiple insiders project Cubs as landing spot. Suzuki gone (Padres), Happ in FA, Shaw + Ramírez are depth not answers. Corner OF problem grows more expensive every day.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, 241 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Arozarena signing
+  - Cubs land Happ instead → different OF answer
+
+### STORY 4: Brewers Pre-Lockout Haul — NL Central Rival Watch
+- **Angle:** FOLLOW UP — Reigning WS champs tendered all eligible players, signed Soroka 1yr/$16.5M, Duran trade, Mason Miller extended, Walker trade. FanGraphs: "played to type." Cubs dropped $240M+ to unseat them. Brewers aren't making it easy.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, 258 chars)
+- **Follow-Up Opportunities:**
+  - Brewers add post-lockout → updated rival watch
+  - NL Central preview → spring 2027
+
+### STORY 5: Moncada MiLB Signing — Quiet Depth Chess
+- **Angle:** NEW STORY — Cubs signed Yoan Moncada to MiLB deal pre-lockout (Dec. 1). Knee surgery limited to 41 games in 2026 at Angels. Up to $3.25M. Former White Sox cornerstone (Sale trade). If healthy, frees Hoyer to trade Shaw/Ramírez for pitching.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, 255 chars)
+- **Follow-Up Opportunities:**
+  - Moncada spring training performance → camp battle coverage
+  - Shaw/Ramírez traded for pitching → offseason depth piece
+
+### STORY 6: Nightly Recap Longform — Lockout Day 7 Digest
+- **Angle:** RECAP LONGFORM — Full Day 7 digest: one-week stalemate, no path to compromise, Rule 5 Draft tomorrow, Arozarena hanging, Moncada depth move, Cubs' incomplete but promising 2027 picture. The 2027 Cubs are good on paper — the lockout just makes everyone wait.
+- **Tier:** 2 (recap)
+- **Content Type:** recap_longform (X Premium long post, 1,285 chars)
+- **Content Produced:** X Text Post (1 post — 11:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap series through lockout (Day 8+)
+
+---
+
+## 2026-12-07 (OFF DAY — Monday. Offseason. MLB LOCKOUT DAY 6 — Winter Meetings supposed to open in San Diego today (Dec. 7–9): CANCELED. No CBA meetings, no movement. Trump on sidelines. Players believe owners will cave (Bleacher Report). Owners' proposal: $258.2M cap / $180.2M floor. MLBPA $519M war chest. Minor league Rule 5 Draft Tuesday. Cubs corner OF frozen: Happ FA, Suzuki gone. Rotation: Rogers + Itoh locked, Assad bridge, Horton July 2027. Insights: 7 findings — hashtag_count=1 WINNER returns (override re-applied) + hashtag_count=0 LOSER + morning_06_12 LOSER + content_type=recap_longform WINNER + evening_18_24 WINNER (all 5 posts) + has_allcaps WINNER + has_stat WINNER.)
+
+### STORY 1: MLB Lockout Day 6 — San Diego Went Dark
+- **Angle:** FOLLOW UP — Day 6 of the lockout. The Winter Meetings (Dec. 7–9) were supposed to open in San Diego today — the busiest deal-making week of the offseason. Instead: canceled, empty hotel ballrooms, zero movement. Owners want $258.2M cap / $180.2M floor. MLBPA has $519M war chest + union chief vows no salary cap. Bleacher Report: players believe owners will eventually cave. Trump still on sidelines. No meetings scheduled.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, ~271 chars)
+- **Follow-Up Opportunities:**
+  - CBA talks resume → breaking news
+  - Trump formally intervenes → new angle
+  - New proposal from either side → update
+
+### STORY 2: Minor League Rule 5 Draft — Tuesday Online
+- **Angle:** NEW STORY — MLB major league phase of Rule 5 Draft: indefinitely postponed. Minor league phase runs online this Tuesday, Dec. 9 — minor leaguers aren't MLBPA members. Cubs already protected Jaxon Wiggins + Brody McCullough pre-lockout. Farm system stays intact for now.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, ~275 chars)
+- **Follow-Up Opportunities:**
+  - Minor league phase results → coverage if Cubs lose/gain players
+  - MLB phase rescheduled post-CBA → new post
+
+### STORY 3: Cubs Corner Outfield — Frozen
+- **Angle:** ANALYSIS — Sato (.306/.383/.609, 39 HRs) locked for one corner. Suzuki gone (Padres). Happ (24 HRs, 4 Gold Gloves) frozen in free agency by lockout. Shaw + Ramírez are the internal plan. Neither proven as corner-OF regular at MLB level. Question frozen until lockout ends.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, ~271 chars)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Cubs sign Happ or other corner OF
+  - Shaw/Ramirez spring performance → position battle coverage
+
+### STORY 4: Cubs Rotation Reality — Five Arms, Two in the ICU
+- **Angle:** ANALYSIS — Rogers (5yr/$120M) leads. Itoh (3.18 ERA, 159 K in 172.2 IP) is a legit No. 2. Assad is the ONLY healthy returning starter. Horton out until July–August 2027 (2nd Tommy John). Brown out for Opening Day (cervical spine surgery Nov. 9). Full healthy rotation = elite contender unit. The bridge is Assad carrying the load through the first half.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, ~279 chars)
+- **Follow-Up Opportunities:**
+  - Horton spring/summer timeline update
+  - Brown spring training return confirmation
+  - Opening Day rotation announcement
+
+### STORY 5: Nightly Recap Longform — Lockout Day 6 Digest
+- **Angle:** RECAP LONGFORM — Full Day 6 digest: empty San Diego ballrooms, minor league Rule 5 Tuesday, corner OF puzzle, rotation math. The 2027 Cubs are good on paper — the lockout is making sure nobody finds out until it ends.
+- **Tier:** 2 (recap)
+- **Content Type:** recap_longform (X Premium long post)
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT, ~1,599 chars)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap series through lockout (Day 7+)
+
+---
+
+## 2026-12-05 (OFF DAY — Saturday. Offseason. MLB LOCKOUT DAY 4 — Trump promises involvement "if it helps." MLBPA $519M war chest + $225K/month stipends approved. ZERO movement on salary cap after ~3 hours of bargaining. 2027 Opening Day ~110 days away. Cubs rotation analysis. Cardinals 77-85 rebuild. Insights: 6 findings — morning_06_12 LOSER + recap_longform WINNER + evening_18_24 WINNER (all 5 posts) + len_260+ WINNER + has_allcaps WINNER + has_stat WINNER. hashtag_count=1 absent Day 3.)
+
+### STORY 1: MLB Lockout Day 4 — Trump Promises to Get Involved
+- **Angle:** FOLLOW UP — Day 4 of the MLB lockout brings presidential wild card. Trump said Friday he'll get involved "if it helps." Three hours of recent bargaining: ZERO movement on the salary cap. The 2022 lockout ran 99 days. 2027 Opening Day approximately 110 days away.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, ~273 chars)
+- **Follow-Up Opportunities:**
+  - Trump actually intervenes → Tier 1 follow-up
+  - New bargaining session announced → Lockout Day 5 update
+  - Deal reached → Breaking news
+
+### STORY 2: MLBPA's $519M War Chest — Union Built to Outlast
+- **Angle:** NEW STORY — MLBPA approved $225,000/month per-player stipends drawn from $519M lockout fund; can sustain payments through 2028. Owners have $2.25B in reserves. BOTH sides financially dug in. This is a siege, not a sprint.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT, ~276 chars)
+- **Follow-Up Opportunities:**
+  - Fund depletion rate analysis (if lockout extends to 2027)
+  - Player solidarity angle — smaller stars vs. franchise players
+
+### STORY 3: Cubs 2027 Rotation: What Hoyer Built Before the Freeze
+- **Angle:** FOLLOW UP/NEW ANALYSIS — Full rotation mapping: Rogers leads (5yr/$120M), Steele back by May, Brown (neck surgery) first half, Horton (second TJ) by July. Cabrera and Assad hold April. SIX legitimate arms when healthy — deepest Cubs rotation in years.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT, ~274 chars)
+- **Follow-Up Opportunities:**
+  - Opening Day rotation announcement (post-lockout)
+  - Horton spring timeline update
+  - Brown spring timeline update
+
+### STORY 4: Cardinals 77-85 — NL Central Two-Team Race Is Real
+- **Angle:** FOLLOW UP new angle — Cardinals finished 77-85 in 2026, trading away assets, locked in full rebuild. Brewers won the World Series. Cubs committed $240M+ to unseat them. NL Central two-team race takes shape.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT, ~272 chars)
+- **Follow-Up Opportunities:**
+  - Cardinals trade another asset → rebuild confirmation
+  - Brewers add key piece → rival watch update
+
+### STORY 5: Nightly Recap Longform — Lockout Day 4 Digest
+- **Angle:** RECAP LONGFORM — Full Day 4 digest: Trump angle, MLBPA war chest, Cubs rotation outlook, Cardinals collapse, what happens next. X Premium long post (~1,589 chars).
+- **Tier:** 2 (recap)
+- **Content Type:** recap_longform (X Premium long post)
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap series through lockout (Day 5+)
+
+---
+
+## 2026-12-04 (OFF DAY — Friday. Offseason. MLB LOCKOUT DAY 3 — No meetings scheduled, zero movement on salary cap. Rule 5 Draft postponed indefinitely (was set for Dec 9). Cubs Convention 2027 canceled (second time in six years). Brewers pre-lockout haul: Soroka $16.5M, Duran trade, Mason Miller extension, Walker trade. Cubs committed $240M+. Insights: 9 findings — hashtag_count=1 NOT present (3-hashtag reversion Day 2) + len_260+ WINNER + evening_18_24 WINNER (all 5 posts) + morning_06_12 LOSER (0 morning) + has_stat WINNER + has_allcaps WINNER + content_type=brief LOSER + midday_12_18 LOSER + recap_longform WINNER (Story 5) + opening=allcaps_lead LOSER (all declarative).)
+
+### STORY 1: MLB Lockout Day 3 — No Negotiations, No Timeline
+- **Angle:** FOLLOW UP — Day 3: no meetings scheduled, ZERO movement on salary cap. Courts, politicians, private equity now circling. ESPN's Passan: sides not "speaking the same language." 2021-22 lockout lasted 99 days; 2027 season at risk.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Lockout Day 4 → continue series
+  - Talks resume → new story, breaking angle
+
+### STORY 2: Rule 5 Draft Postponed Indefinitely
+- **Angle:** NEW STORY — Major-league Rule 5 Draft postponed indefinitely (was set for Dec 9 at canceled Winter Meetings). Minor-league phase still online Dec 9. Cubs protected Wiggins + McCullough on 40-man pre-lockout — smart timing.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT)
+- **Follow-Up Opportunities:**
+  - CBA deal reached → Rule 5 rescheduled, new post
+
+### STORY 3: Cubs Convention 2027 Canceled
+- **Angle:** NEW STORY — Cubs officially canceled the 2027 Convention (annual January gathering at Sheraton Grand Chicago). No timeline on rescheduling because no timeline on a CBA deal. Second time in six years — also canceled in 2022 lockout.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Convention rescheduled post-deal → new post
+
+### STORY 4: Brewers Pre-Lockout Rival Watch
+- **Angle:** NEW STORY — Reigning WS champ Brewers pre-lockout haul: Soroka (1yr/$16.5M), Duran trade from Boston, Mason Miller extension, Walker trade from Giants. Cubs committed $240M+. NL Central two-team race taking shape.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Brewers add more post-lockout → updated rival watch
+  - NL Central preview → spring 2027
+
+### STORY 5: Nightly Recap Longform — Lockout Day 3 Digest
+- **Angle:** RECAP LONGFORM — Day 3 full digest: lockout stalemate, Rule 5 Draft frozen, Cubs Convention canceled, Brewers built well. Cubs' frozen holes: LF (Shaw/Ramírez), Arozarena frozen, Horton out until July, Brown out for Opening Day. The Cubs bet everything on 2027 — baseball just made it harder.
+- **Tier:** 2 (recap)
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Lockout Day 4 → continue series
+  - CBA deal reached → "It's over" breaking post
+
+---
+
+## 2026-12-02 (OFF DAY — Wednesday. Offseason. MLB LOCKOUT DAY 1 — CBA expired 11:59 PM ET December 1. Hiromi Itoh: OFFICIAL (1yr/$8M, physical cleared, announced Dec 1 before lockout). MLB's 10th work stoppage. All transactions frozen. Winter Meetings (Dec. 7-9, San Diego) canceled. Cubs entered lockout with Rogers (5yr/$120M) + Sato (6yr/$120M) + Itoh (1yr/$8M) locked in — $240M+ committed. Insights: 11 findings — hashtag_count=1 WINNER (22nd consecutive override, 1 hashtag used) + len_260+ WINNER + evening_18_24 WINNER (3 of 5) + morning_06_12 LOSER (2 Tier 1 exceptions) + has_stat WINNER + has_allcaps WINNER + content_type=brief LOSER + len_140-200 LOSER + midday_12_18 LOSER minimized + opening=allcaps_lead LOSER (all declarative) + recap_longform WINNER (Story 5).)
+
+### STORY 1: Hiromi Itoh — Officially a Cub
+- **Angle:** FOLLOW UP — NEW DEVELOPMENT — physical cleared, deal officially announced Dec 1 before lockout; Sawamura Award winner (3.18 ERA, 172 IP, 159 K in 2026 for Nippon-Ham); 1yr/$8M guarantee, $11M club option for 2028; Rogers + Sato + Itoh ALL THREE locked in
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 7:00 AM CT)
+- **Follow-Up Opportunities:**
+  - Post-lockout first impressions / spring training preview
+  - Itoh vs. AL lineup comparisons
+
+### STORY 2: MLB Lockout Day 1 — Baseball Is Frozen
+- **Angle:** NEW STORY — CBA expired 11:59 PM ET December 1, lockout 12:01 AM ET December 2; 10th work stoppage in MLB history; free agency + trades + Rule 5 frozen; Winter Meetings (Dec. 7-9, San Diego) canceled; Cubs positioned well (all 3 NPB signings locked)
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 9:30 AM CT)
+- **Follow-Up Opportunities:**
+  - Lockout Day 2+ status updates
+  - New CBA deal reached → breaking post
+  - Rule 5 Draft rescheduled
+
+### STORY 3: Cubs Pre-Lockout Offseason Final Report Card
+- **Angle:** NEW SYNTHESIS — Final scorecard with freeze now in effect; THREE new starters: Sato (6yr/$120M), Rogers (5yr/$120M), Itoh (1yr/$8M); depth: Yarbrough + McDermott; $240M+ committed; holes: Horton + Brown out until mid-2027; LF/RF depth TBD post-lockout
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 6:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Post-lockout offseason additions
+  - Spring training roster finalization
+
+### STORY 4: NL Central Balance of Power — The Lockout Pauses Everything
+- **Angle:** FOLLOW UP — NEW ANGLE — Brewers 2026 WS champs frozen equally; no counterpunches possible; Cubs bet $240M on unseating them; Cardinals in full rebuild; two-team NL Central race on pause; lockout is the great equalizer
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Lockout ends → Brewers/Cubs moves comparison
+  - Spring training division preview
+
+### STORY 5: Nightly Recap Longform — Lockout Day 1
+- **Angle:** RECAP LONGFORM — Day 1 nightly digest; Itoh OFFICIAL recap; lockout confirmed + Winter Meetings gone; THREE new starters before the freeze; Cubs bet $240M on unseating the Brewers; race on pause
+- **Tier:** 2 (recap)
+- **Content type:** recap_longform
+- **Content Produced:** X Text Post (1 post — 9:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Day 2 lockout update
+  - CBA deal reached → breaking recap
+
+---
+
 ## 2026-12-01 (OFF DAY — Tuesday. Offseason. CBA expires 10:59 PM CT tonight — lockout imminent, no deal expected. Hiromi Itoh: physical still pending (race against lockout clock). Michael King: OFFICIAL 4yr/$108M back to Padres — Cubs confirmed out. 2027 rotation gap: Horton (TJ) + Brown (cervical spine surgery Nov 9) both out until mid-2027. NL Central: Brewers 2026 WS champs, Cubs committed $240M+. Insights: 12 findings — hashtag_count=1 WINNER (21st consecutive override, 1 hashtag used) + len_260+ WINNER + evening_18_24 WINNER (3 of 6) + morning_06_12 LOSER (2 exceptions) + has_stat WINNER + has_allcaps WINNER + content_type=brief LOSER + len_140-200 LOSER + midday_12_18 LOSER minimized + opening=statement WINNER (all 6) + opening=allcaps_lead LOSER + has_score N/A (off day).)
 
 ### STORY 1: Hiromi Itoh — Race Against the Lockout Clock
@@ -10592,6 +11218,42 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## 2026-12-03 — Thursday, Off Day
+
+### STORY 1: Yoán Moncada — Cubs' Pre-Lockout MiLB Signing
+- **Angle:** NEW STORY — Cubs signed former No. 1-ranked prospect on a minor league deal (up to $3.2M incentives) on Dec 1, hours before the lockout. Moncada missed most of 2026 with right knee surgery (41 games). Hoerner (2B) + Bregman (3B) locked in — Moncada is depth and spring competition, not an everyday starter.
+- **Tier:** 3
+- **Content Produced:** X Text Post (1 post — 6:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Moncada makes 40-man/Opening Day roster → depth piece
+  - Moncada injury recurrence → no follow-up needed
+
+### STORY 2: Michael King — Back to the Padres (4yr/$108M)
+- **Angle:** NEW STORY — King re-signed with Padres on 4yr/$108M (opt-out after Year 2). Cubs were among 6 finalists; also Mets. Cubs already had rotation covered: Rogers ($120M), Itoh ($8M), Assad. King to Padres doesn't hurt Cubs — the rotation was built without him.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Cubs sign another arm post-lockout → confirms King wasn't needed
+  - King injury → rival team's problem
+
+### STORY 3: Seiya Suzuki — Five Years, $110M to the Padres
+- **Angle:** NEW STORY — Suzuki signed with Padres on 5yr/$110M. The Cubs deliberately let him walk to sign Teruaki Sato ($120M) and reshape the roster. The Padres now have both Suzuki (OF) AND Michael King (SP) — two former Cubs assets in one offseason. Ian Happ still unsigned (lockout frozen).
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Happ signs post-lockout → Cubs OF depth update
+  - Suzuki at Wrigley → rival watch/nostalgic angle
+
+### STORY 4: Nightly Recap Longform — Lockout Day 2
+- **Angle:** RECAP LONGFORM — Full digest: King to Padres, Suzuki to Padres, Moncada to Cubs MiLB, Cardinals in full rebuild. Cubs' 2027 roster shape now clear: Rogers + Sato + Itoh + Assad at Opening Day. Freeze is on.
+- **Tier:** 2 (recap)
+- **Content Produced:** X Text Post (1 post — 9:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Lockout Day 3 developments → new story
+  - CBA deal reached → Tier 1 market-opens breaking post
+
+---
+
 ## 2026-11-28 — Saturday, Off Day
 
 ### STORY 1: Hiromi Itoh — Cubs Agreed Terms
@@ -10631,5 +11293,49 @@ Each day's stories are appended at the top (newest first).
 - **Tier:** 1 (recap)
 - **Content Type:** recap_longform (X Premium long post, ~1,200 chars)
 - **Content Produced:** X Text Post (1 post — 9:30 PM CT)
+- **Follow-Up Opportunities:**
+  - Continue nightly recap series through lockout
+
+---
+
+## 2026-12-06 — Sunday, Off Day
+
+### STORY 1: Winter Meetings Canceled — San Diego Went Dark
+- **Angle:** NEW STORY — Winter Meetings were set for Dec. 7-9 in San Diego; officially canceled after MLB lockout. Rule 5 Draft frozen. Nightengale confirmed. Reports: Dec. 7 possible CBA session — only 5 days vs. 2021's 6-week gap.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Dec. 7 talks confirmed → Tier 2 development post
+  - Dec. 7 talks postponed → Tier 2 "no movement" post
+
+### STORY 2: Cubs 2027 Outfield Problem — The Last Hole in Hoyer's Plan
+- **Angle:** NEW STORY — Suzuki gone (Padres $110M), Happ (24 HRs, 4 Gold Gloves) still unsigned. Sato fills one corner; Shaw/Alcántara/Ramírez on the other. NONE resolved until CBA deal.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Happ signs post-lockout → Tier 1 OF completion
+  - Shaw/Alcántara breakout in spring → update angle
+
+### STORY 3: Yarbrough + Webb — Pre-Lockout Depth Signings
+- **Angle:** NEW STORY — Cubs signed Yarbrough (1yr/$2.5M) and Webb (1yr/$2M) before the Dec 1 deadline. Combined $4.5M. Yarbrough = LHP swingman/5th starter depth; Webb = bullpen bridge re-sign. FOUR rotation arms locked in (Rogers, Itoh, Assad, Yarbrough).
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 8:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Yarbrough earns rotation spot in spring → depth becomes value
+  - Webb struggles → bullpen still needs upgrade
+
+### STORY 4: First CBA Talks Since Lockout — Why Dec. 7 Matters
+- **Angle:** NEW STORY — Reports say MLB/MLBPA could meet Dec. 7 (Day 6). Bold take: 5 days vs. 2021's 6-week gap is a completely different posture. Doesn't mean deal is imminent, but someone blinked.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 9:00 PM CT)
+- **Follow-Up Opportunities:**
+  - Dec. 7 talks confirm → update on what was discussed
+  - Dec. 7 talks confirm deal progress → Tier 1 reaction
+
+### STORY 5: Nightly Recap Longform — Lockout Day 5
+- **Angle:** RECAP LONGFORM — Full digest: Winter Meetings canceled, Dec. 7 talks possible, Cubs' outfield question still frozen, Yarbrough/Webb depth noted. 1,092 chars. X Premium long post.
+- **Tier:** 1 (recap)
+- **Content Type:** recap_longform (X Premium long post, 1,092 chars)
+- **Content Produced:** X Text Post (1 post — 10:00 PM CT)
 - **Follow-Up Opportunities:**
   - Continue nightly recap series through lockout

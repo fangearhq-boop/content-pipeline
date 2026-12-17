@@ -1,0 +1,254 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-14",
+  "compiled_at": "2026-12-14T10:15:48.074181+00:00",
+  "niche": {
+    "brand_name": "I Love Softball",
+    "brand_short": "ILS",
+    "content_prefix": "softball-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Final 24 Hours — The Portal Window Closes Tomorrow",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "The NCAA softball transfer portal window closes December 15 — tomorrow. Twenty-four hours remain. Coaches made their first in-person contact yesterday when the dead period ended. Today is the last full recruiting day. Whatever hasn't been decided has to be decided now. The players still uncommitted — including the most coveted arm in this cycle — are in their final hours. Coaches who built 14 days of phone relationships are closing in person. This is the last day the 2027 roster picture can change.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "The NCAA softball portal closes tomorrow.\n\n24 hours left.\n\nCoaches made their first in-person visits yesterday. Today is the last full day to close.\n\nWhatever hasn't been decided has to be decided now.\n\n#Softball",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 212
+        },
+        {
+          "label": "Post 1-2",
+          "text": "147 players entered the December portal.\n\nAbout 3–4 are still uncommitted.\n\nThe window closes tomorrow. What programs do in the next 24 hours is what they carry into spring.\n\n#Softball",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 184
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-final-24-hours-portal-closes-tomorrow.html",
+        "headline": "Final 24 Hours: The NCAA Softball Portal Window Closes Tomorrow",
+        "word_count": 713
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Final 24 Hours — The Portal Window Closes Tomorrow\n\n#### Concept 1A — Article Hero / Social (Tier 1)\n- **Search terms (imagn):** `softball pitcher mound windup`\n- **Use:** Story 1 social post hero (1080x1350) + article hero (1200x630)\n- **Description:** Pitcher at the top of her wind-up, stadium lights in the background, action frozen at the moment of delivery. Urgency and tension in the frame.\n- **Canva text overlay:** \"FINAL 24 HOURS\" / \"THE PORTAL CLOSES TOMORROW\"\n\n#### Concept 1B — Facebook Image Caption\n- **Search terms (imagn):** `softball team dugout celebration`\n- **Use:** Story 1 Facebook image caption post (1080x1350)\n- **Description:** Team gathered in the dugout, animated expressions, mid-season energy. Represents the community and urgency of the December sprint.\n- **Canva text overlay:** \"24 HOURS LEFT\" / \"PORTAL CLOSES DECEMBER 15\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Saylor Davis — Day 14, Decision Arrives Today or Tomorrow",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Saylor Davis has been in the portal for 14 days. Arizona remains the frontrunner. Ole Miss, Auburn, and Texas A&M are still competing. Coaches arrived in person yesterday when the dead period lifted. Today is the last full day before the window closes. The Oklahoma State left-hander — three years of eligibility, the most important uncommitted arm in this cycle — has to decide today or tomorrow morning. The wait is effectively over.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Saylor Davis — Day 14.\n\nThe portal closes tomorrow.\n\nShe has 3 years of eligibility. She's the best arm still uncommitted.\n\nArizona is the frontrunner. Ole Miss, Auburn, and Texas A&M are still competing.\n\nDecision today or tomorrow morning.",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 241
+        },
+        {
+          "label": "Post 2-2",
+          "text": "14 days in the portal.\n\nCoaches arrived in person yesterday.\n\nThe Oklahoma State LHP can go anywhere she wants.\n\nShe hasn't decided yet.\n\nThe window closes tomorrow. #Softball",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 175
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-02-saylor-davis-day-14-decision-time.html",
+        "headline": "Saylor Davis — Day 14: The Decision Has to Come Now",
+        "word_count": 596
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Saylor Davis — Day 14\n\n#### Concept 2A — Article Hero / Social (Tier 1)\n- **Search terms (imagn):** `Saylor Davis Oklahoma State`\n- **Use:** Story 2 social post hero (1080x1350) + article hero (1200x630)\n- **Description:** Player in action — pitching delivery or warm-up. If Saylor Davis not available in Imagn, use `softball pitcher Oklahoma State` or `softball pitcher left-handed`.\n- **Canva text overlay:** \"DAY 14\" / \"THE DECISION WINDOW IS HERE\"\n\n#### Concept 2B — Facebook Image Caption\n- **Search terms (imagn):** `softball pitcher dugout focus`\n- **Use:** Story 2 Facebook image caption post (1080x1350)\n- **Description:** Pitcher alone in the dugout, looking focused or contemplative. Represents the moment of decision.\n- **Canva text overlay:** \"THE WAIT IS ALMOST OVER\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Texas Tech Names Tara Archibald Co-Head Coach as Glasco Plans Succession",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Gerry Glasco has been building toward this. On November 17, Texas Tech named Tara Archibald — Glasco's daughter and the team's pitching coach since 2024 — as co-head coach and his official successor. No retirement timetable has been set. The Red Raiders were the 2026 WCWS runner-up. Glasco leaves the program in strong hands whenever the transition comes. This is a program that knows exactly where it is headed.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Texas Tech promoted Tara Archibald to co-head coach last month.\n\nShe's Gerry Glasco's daughter. She's been his pitching coach since 2024.\n\nNo retirement timetable. The transition is on whenever it comes.\n\n#TexasTechSoftball",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#TexasTechSoftball"
+          ],
+          "char_count": 223
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-03-texas-tech-archibald-succession-plan.html",
+        "headline": "Texas Tech Has a Plan: Gerry Glasco Names Tara Archibald His Successor",
+        "word_count": 593
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Texas Tech Co-Head Coach\n\n#### Concept 3A — Article Hero / Social\n- **Search terms (imagn):** `Texas Tech softball`\n- **Use:** Story 3 social post hero (1080x1350) + article hero (1200x630)\n- **Description:** Texas Tech softball in action — pitcher, batter, or team moment. Red Raiders color scheme (red/black). Program identity shot.\n- **Canva text overlay:** \"SUCCESSION PLAN\" / \"ARCHIBALD NAMED CO-HEAD COACH\"\n\n#### Concept 3B — Facebook Image Caption\n- **Search terms (imagn):** `Gerry Glasco Texas Tech`\n- **Use:** Story 3 Facebook image caption (1080x1350)\n- **Description:** Coach on the field, sideline, or dugout. Texas Tech branding.\n- **Canva text overlay:** \"THE FUTURE IS SET\" / \"TEXAS TECH SOFTBALL\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Texas's Three-Peat Roster Takes Shape",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Texas won back-to-back WCWS titles in 2025 and 2026. The 2026 championship came against Texas Tech — Teagan Kavan closed out Game 2. Now coach Mike White is building the roster for a three-peat. Gone: Reese Atwood (graduated, drafted seventh overall by Carolina Blaze in Athletes Unlimited). In: Samantha Swan (Arizona State catcher, All-Big 12), Isa Torres (Florida State infielder), Samantha Lincoln (Texas Tech pitcher). Rick Fremin joins as associate head coach. The machine keeps running.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "Texas is the back-to-back WCWS champion.\n\nThey lost Reese Atwood to the Athletes Unlimited draft.\n\nThey added an All-Big 12 catcher, a Florida State infielder, and a Texas Tech pitcher.\n\nThe three-peat machine is already running. #LonghornsoftbalI",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#LonghornsoftbalI"
+          ],
+          "char_count": 247
+        },
+        {
+          "label": "Post 4-2",
+          "text": "Texas is the back-to-back WCWS champion.\n\nLost Atwood to the Athletes Unlimited draft.\n\nAdded an All-Big 12 catcher, a Florida State infielder, and a Texas Tech pitcher.\n\nThe three-peat is on. #LonghornSoftball",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#LonghornSoftball"
+          ],
+          "char_count": 210
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-texas-three-peat-roster.html",
+        "headline": "Texas Won Back-to-Back. Now the Three-Peat Roster Is Taking Shape.",
+        "word_count": 590
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Texas Three-Peat\n\n#### Concept 4A — Article Hero / Social\n- **Search terms (imagn):** `Texas softball WCWS celebration`\n- **Use:** Story 4 social post hero (1080x1350) + article hero (1200x630)\n- **Description:** Texas Longhorns celebrating — WCWS championship moment, players, coaches. Burnt orange color scheme. Champions energy.\n- **Canva text overlay:** \"BACK-TO-BACK\" / \"CHASING THREE IN A ROW\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Final Portal Report Card — Grades Before the Window Closes",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "The window closes tomorrow. Final grades: Tennessee A (done — Mardjetko 16-3 returns, 9 starters, nothing needed); Florida A (done — all 14 eligible returning); Texas A (two-time champion, Samantha Swan in, adding more); Texas Tech B+ (Glasco succession settled, back-to-back finalist, Archibald in position); LSU B+ (Pickens twins + Winchell in, still needs Heavener replacement); Arizona B (Harrison + Yoder + Shockey, Davis = the difference); Oklahoma B (No. 1 class + Wells/Kavan, needs veteran arm).",
+      "posting_window": "8:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Final portal grades before the window closes tomorrow:\n\nTennessee: A\nFlorida: A\nTexas: A\nTexas Tech: B+\nLSU: B+ (needs pitcher)\nArizona: B (needs Davis)\nOklahoma: B (needs arm)\n\nGrades flip or hold by Saturday night.\n\n#Softball",
+          "posting_time": "8:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 227
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-final-portal-scoreboard.html",
+        "headline": "Final Portal Report Card: Grades Before the December Window Closes",
+        "word_count": 837
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Final Portal Report Card\n\n#### Concept 5A — Social / Article Hero\n- **Search terms (imagn):** `college softball pitching celebration`\n- **Use:** Story 5 social post hero (1080x1350) + article hero (1200x630)\n- **Description:** Pitcher celebrating a strikeout or end of inning — competitive moment. Neutral (no specific team). Works as a report card cover image.\n- **Canva text overlay:** \"FINAL GRADES\" / \"PORTAL CLOSES TOMORROW\""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

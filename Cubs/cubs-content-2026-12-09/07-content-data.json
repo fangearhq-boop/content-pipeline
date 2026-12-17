@@ -1,0 +1,228 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-09",
+  "compiled_at": "2026-12-09T09:17:57.131854+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "MLB Talks Resuming Thursday — First Meeting Since Lockout (Tier 1)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "FIRST meeting since the lockout. MLB + MLBPA at the commissioner's office Thursday — second session Dec. 17.\n\nDifferent pace than '21-22, when sides went 43 days without talking. It's not a deal. It's a table.\n\nSalary cap still the wall. 110 days to 2027 OD.\n\n#Cubs",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 265
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "MLB Trade Rumors (Dec. 8)",
+          "url": "https://www.mlbtraderumors.com/2026/12/mlb-mlbpa-will-reportedly-resume-negotiations-thursday.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Washington Post (Dec. 8)",
+          "url": "https://www.washingtonpost.com/sports/mlb/2026/12/08/mlb-lockout-negotiations/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ESPN (Dec. 8)",
+          "url": "https://www.espn.com/mlb/story/_/id/50726030/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Bleacher Report (Dec. 8)",
+          "url": "https://bleacherreport.com/articles/25543144",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Minor League Rule 5 Draft — Cubs Farm Intact (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Minor league Rule 5 Draft ran online today. Cubs entered PROTECTED — Wiggins (No. 6 prospect) and McCullough (3.27 ERA, 62 K in 13 starts) both locked onto the 40-man.\n\nHoyer's pre-lockout timing was perfect. The farm stays intact while baseball's business stays frozen.\n\n#Cubs",
+          "posting_time": "7:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 277
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Corner OF Crisis — Suzuki, Happ Gone; No Answer Yet (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Suzuki is in San Diego. Happ's in free agency. Shaw and Ramírez are the internal plan — and neither is a proven MLB corner OF.\n\nTop prospects aren't MLB-ready until 2028. Arozarena's frozen. Sato's 39 HRs fill one corner. The other is WIDE OPEN.\n\nHoyer needs to fix this.\n\n#Cubs",
+          "posting_time": "8:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 278
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Lockout Math — Day 8, the 99-Day Clock (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Day 8. The 2021-22 lockout ran 99 days and CANCELED 91 games. If this one matches that pace, the 2027 Cubs — Rogers, Itoh, Sato, $240M committed — spend 91 more days on paper.\n\nBaseball has a good team to watch in Chicago. It just needs to get out of the way.\n\n#Cubs",
+          "posting_time": "9:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 266
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "NL Central Rival Watch — Cardinals Rebuild, Brewers Quiet (Tier 3)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Cardinals finished 77-85 and are in FULL REBUILD. Brewers won the World Series and have been quiet all offseason. Cubs committed $240M+ and still can't make a single move.\n\nNL Central 2027: a two-team race. The Cubs put in the work. Now everyone waits on lawyers.\n\n#Cubs",
+          "posting_time": "10:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 270
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 6,
+      "title": "Nightly Recap Longform — Lockout Day 8 Digest (Tier 2 recap)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 6",
+          "text": "🔒 LOCKOUT DAY 8 — First glimmer of movement. Here's where things stand:\n\nTALKS RESUMING: MLB and the MLBPA will meet THURSDAY at the commissioner's office — the FIRST formal session since the lockout started Dec. 2. Second session Dec. 17. The 2021-22 lockout didn't see a table for 43 days. We're 8 days in and already talking. That's something.\n\nFARM PROTECTED: The minor league Rule 5 Draft ran online today. Cubs entered protected — Jaxon Wiggins (No. 6 prospect) and Brody McCullough (3.27 ERA, 62 K in 13 starts) both on the 40-man since November 17. The farm doesn't bleed today.\n\nTHE HOLE THAT WAITS: Sato's 39 HRs lock down one corner. The other is wide open. Suzuki went to San Diego. Happ is in free agency. Shaw and Ramírez are the internal plan — neither is a proven MLB corner OF. Arozarena is the best answer and he's frozen in free agency. Top prospects (Hartshorn, Conrad) aren't MLB-ready until 2028. This is the most pressing problem Hoyer can't solve right now.\n\nTHE MATH: Day 8. The 2021-22 lockout ran 99 days and canceled 91 games. If this one matches, 2027 OD is in real jeopardy. The Cubs committed $240M+ expecting to play. Rogers leads. Itoh is a legit No. 2. Sato bats cleanup. The full healthy rotation — Rogers, Itoh, Assad, Brown, Horton — is elite. The lockout is the only thing stopping that from mattering.\n\n110 days to Opening Day.\n\n#Cubs",
+          "posting_time": "11:00 PM CT",
+          "tweet_type": "recap_longform",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 1373
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 6,
+    "x_posts_count": 6,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 6, Post 6: 1373 chars (over 280 limit)"
+    ],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified",
+      "Story 6: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

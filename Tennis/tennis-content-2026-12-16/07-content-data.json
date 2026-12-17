@@ -1,0 +1,401 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-16",
+  "compiled_at": "2026-12-16T12:13:59.201876+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Former Croatian Tennis Chief Handed 18-Year Ban in Match-Fixing Scandal",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Tennis's corruption watchdog just handed one of its most severe punishments ever.\n\nA former Croatian Tennis Federation CEO was banned 18 years for allocating wildcards to fix matches.\n\nThe ITIA is sending a message.\n\n#Tennis #MatchFixing #ITIA #TennisIntegrity",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis",
+            "#MatchFixing",
+            "#ITIA",
+            "#TennisIntegrity"
+          ],
+          "char_count": 260
+        },
+        {
+          "label": "Post 1-2",
+          "text": "18 years.\n\nThat's the ban handed to a former Croatian tennis chief for using wildcards to facilitate match-fixing.\n\nA Croatian coach was also sanctioned in the same case.\n\n#Tennis #ITIA #MatchFixing #TennisIntegrity",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis",
+            "#ITIA",
+            "#MatchFixing",
+            "#TennisIntegrity"
+          ],
+          "char_count": 215
+        }
+      ],
+      "facebook": {
+        "long_form": "The International Tennis Integrity Agency has handed down one of the sport's most severe punishments: an 18-year ban for a former Croatian Tennis Federation chief executive who admitted to allocating wildcards at a tournament to facilitate match-fixing.\n\nThis isn't just a suspension — it's essentially a lifetime ban from professional tennis. The former federation CEO admitted his role in the corruption, and a Croatian coach received a separate sanction in the same case. The ITIA, which oversees integrity across the sport globally, has been increasingly aggressive in pursuing corruption cases.\n\nCroatian Tennis Association president Zdravko Maric said he was \"surprised and disappointed\" by the findings — a measured response to a case that implicates the country's own federation leadership.\n\nThe case serves as a reminder that match-fixing in tennis isn't limited to lower-level circuits. The use of wildcard allocations — entry spots typically reserved for local favorites and special cases — as a tool for corruption is especially troubling given how much those spots mean to legitimate players on the bubble.\n\nWhat do you think? Is an 18-year ban the right message, or should it be a lifetime ban?\n\n---",
+        "image_caption": "Former Croatian tennis chief: 18-year match-fixing ban. Wildcards were the mechanism. The ITIA is not playing around.",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-01-croatian-tennis-chief-18-year-matchfixing-ban.html",
+        "headline": "Former Croatian Tennis Chief Banned 18 Years for Match-Fixing — Wildcards Used to Facilitate Corruption",
+        "word_count": 506
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Croatian Tennis Chief Match-Fixing Ban\n\n#### Image 1 — Social (1080x1350)\n**Search term:** `ITIA International Tennis Integrity Agency`\n**Caption:** ITIA bans former Croatian federation chief 18 years for match-fixing. *(Imagn Images)*\n**Use:** X post + FB image caption\n\n#### Image 2 — Social (1080x1350)\n**Search term:** `Croatian tennis`\n**Caption:** Croatian tennis under scrutiny after 18-year ban for federation chief over wildcard match-fixing. *(Imagn Images)*\n**Use:** FB long-form header\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Croatian Tennis Chief 18-Year Match-Fixing Ban\n**Sources:**\n- tennisuptodate.com: \"Former Croatian tennis chief handed staggering 18-year ban after admitting role in match-fixing scandal\" — https://tennisuptodate.com/tennis-news/former-croatian-tennis-chief-handed-staggering-18-year-ban-after-admitting-role-in-match-fixing-scandal\n- Yahoo Sports/BBC: \"Former tennis chief banned for 18 years for match-fixing\" — https://sports.yahoo.com/tennis/articles/former-tennis-chief-banned-18-060240437.html\n**Key Facts (confidence tags):**\n- Former Croatian Tennis Federation chief executive handed 18-year ban — HIGH (two independent sources: tennisuptodate + Yahoo/BBC)\n- Admitted allocating wildcards at a tournament to facilitate match-fixing corruption — HIGH (BBC reporting, Yahoo Sports)\n- Croatian coach received a separate sanction in the same case — HIGH (tennisuptodate.com)\n- Croatian Tennis Association president Zdravko Maric responded: \"surprised and disappointed\" — HIGH (tennisuptodate.com, direct quote)\n- ITIA (International Tennis Integrity Agency) handed the sanction — HIGH (both sources)\n**Flags:** Name of the former CEO not confirmed from these summaries — do not name in article without primary ITIA source verification. Describe as \"former Croatian Tennis Federation chief executive.\" Length of the Croatian coach's ban is MEDIUM — not confirmed precisely from summaries.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Former Croatian tennis chief handed staggering 18-year ban after admitting role in match-fixing scandal",
+          "url": "https://tennisuptodate.com/tennis-news/former-croatian-tennis-chief-handed-staggering-18-year-ban-after-admitting-role-in-match-fixing-scandal",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennisuptodate.com"
+        },
+        {
+          "name": "Former tennis chief banned for 18 years for match-fixing",
+          "url": "https://sports.yahoo.com/tennis/articles/former-tennis-chief-banned-18-060240437.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Yahoo Sports/BBC"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "WTA Adelaide International 2027 Entry List — Andreeva Headlines Strong Field",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "The 2027 Adelaide International has a stacked field.\n\nReigning champion Andreeva headlines. Muchova, Kostyuk, Shnaider, Jovic, Bencic, Fernandez, Cirstea, Mertens, Anisimova all in.\n\n10 top-20 WTA players. Jan 11–16 in Adelaide.\n\n#WTA #AdelaideInternational #Tennis #WTA2027",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#WTA",
+            "#AdelaideInternational",
+            "#Tennis",
+            "#WTA2027"
+          ],
+          "char_count": 274
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2027 Australian Open swing is starting to take shape — and the WTA Adelaide International is looking like a preview of what's to come at Melbourne Park.\n\nReigning champion Mirra Andreeva headlines the entry list for the January 11–16 event. She won in Adelaide this year, defeating Victoria Mboko in the final, and she heads in as world No. 2 after the most dominant season of her young career — capped with the WTA Finals title.\n\nJoining Andreeva in the draw: Karolina Muchova, Marta Kostyuk, Diana Shnaider, Iva Jovic, Belinda Bencic, Leylah Fernandez, Sorana Cirstea, Elise Mertens, and Amanda Anisimova. That's 10 top-20 WTA players setting up shop in South Australia one week before the Australian Open begins.\n\nThe draw features 30 players, with the top two seeds receiving first-round byes — meaning Andreeva, as the likely No. 1 seed, will have an extra day of recovery before her first match.\n\nWhich player do you think arrives in Adelaide with the best form heading into AO 2027?\n\n---",
+        "image_caption": "Mirra Andreeva returns to Adelaide to defend. She's bringing 10 top-20 WTA players with her. The 2027 Australian Open swing is officially on.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-wta-adelaide-2027-entry-list.html",
+        "headline": "WTA Adelaide International 2027 Entry List: Andreeva Headlines as 10 Top-20 Players Set to Star",
+        "word_count": 471
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "WTA Adelaide International 2027 Entry List\n\n#### Image 1 — Social (1080x1350)\n**Search term:** `Mirra Andreeva`\n**Caption:** Reigning champion Mirra Andreeva leads the 2027 Adelaide International entry list. *(USA TODAY Sports Images)*\n**Use:** X post + FB image caption\n\n#### Image 2 — Social (1080x1350)\n**Search term:** `Adelaide International tennis`\n**Caption:** 10 top-20 WTA players confirmed for Adelaide International 2027. *(Imagn Images)*\n**Use:** FB long-form header\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "WTA Adelaide International 2027 Entry List\n**Sources:**\n- tennis365.com: \"WTA Adelaide 2027 Entry List: Mirra Andreeva headlines as 10 top 20 players set to star\" — https://tennis365.com/tennis-features/wta-adelaide-2027-entry-list-mirra-andreeva-headlines-10-top-20-players\n- tennis.com.au official: \"First stars confirmed for Adelaide International 2027\" — https://www.tennis.com.au/adelaide-international/news/2026/12/first-stars-confirmed-for-adelaide-international-2027\n**Key Facts:**\n- Mirra Andreeva is reigning Adelaide International champion (defeated Victoria Mboko in 2026 final) — HIGH (tennis365.com, confirmed context from Dec 14 coverage)\n- 2027 Adelaide International runs January 11–16 at The Drive, Adelaide — HIGH (tennis.com.au official)\n- 10 top-20 WTA players confirmed in entry list — HIGH (tennis365.com)\n- Confirmed players: Andreeva (No. 2), Karolina Muchova, Marta Kostyuk, Diana Shnaider, Iva Jovic, Belinda Bencic, Leylah Fernandez, Sorana Cirstea, Elise Mertens, Amanda Anisimova, Victoria Mboko (finalist), Marie Bouzkova, Jelena Ostapenko — HIGH (tennis365.com)\n- Women's draw is 30 players; top 2 seeds receive first-round byes — HIGH (tennis365.com)\n- Official site announced 6 players initially (Mboko, Shnaider, Fernandez, Bencic + 2 others) — HIGH (tennis.com.au)\n**Flags:** Rybakina's status NOT confirmed in this list — do not state she's in the draw. Stray \"Carlos Alcaraz\" line in tennis365 article noted as possible layout error — do not use. Full WTA rankings not verified for every player listed.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "WTA Adelaide 2027 Entry List: Mirra Andreeva headlines as 10 top 20 players set to star",
+          "url": "https://tennis365.com/tennis-features/wta-adelaide-2027-entry-list-mirra-andreeva-headlines-10-top-20-players",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennis365.com"
+        },
+        {
+          "name": "First stars confirmed for Adelaide International 2027",
+          "url": "https://www.tennis.com.au/adelaide-international/news/2026/12/first-stars-confirmed-for-adelaide-international-2027",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennis.com.au official"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Ons Jabeur 2026 Season in Review — New Chapter, 2027 Goals",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Ons Jabeur calls 2026 \"a new chapter.\"\n\nTwo Wimbledon finals. A US Open final. Still chasing that first Grand Slam.\n\nShe's reset for 2027 — and she's not done.\n\n#Tennis #OnsJabeur #WTA #2027Season",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis",
+            "#OnsJabeur",
+            "#WTA",
+            "#2027Season"
+          ],
+          "char_count": 196
+        }
+      ],
+      "facebook": {
+        "long_form": "Ons Jabeur is describing 2026 as \"a new chapter\" — and given the arc of her career, there's reason to pay attention when she says that.\n\nThe Tunisian trailblazer has been to two Wimbledon finals (2022 and 2023) and a US Open final (2023). She has carried the hopes of an entire region on her shoulders while dismantling stereotypes about who can compete at the top of women's tennis. But the first Grand Slam title has remained elusive.\n\nA year-end feature by The National spotlighted Jabeur alongside Mayar Sherif and other rising Arab players, examining where the game is in the Arab world going into 2027. Jabeur's section had a reflective tone — this past season was about recalibration, not just results.\n\nThere's something compelling about an elite player who gets to the summit multiple times and keeps coming back. At 32, Jabeur isn't done. The question for 2027 is whether she can find a run that finally goes all the way.\n\nWho do you think breaks through in 2027 — Jabeur, or someone from the new generation? Drop your prediction below.\n\n---",
+        "image_caption": "\"A new chapter.\" Ons Jabeur reviews 2026 and sets her sights on what's still missing: a first Grand Slam title.",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-jabeur-2026-season-review-2027-goals.html",
+        "headline": "'A New Chapter': Jabeur Reviews 2026 and Sets Sights on First Grand Slam Title in 2027",
+        "word_count": 481
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Ons Jabeur 2026 Season Review\n\n#### Image 1 — Social (1080x1350)\n**Search term:** `Ons Jabeur`\n**Caption:** Ons Jabeur looks ahead to 2027 — still chasing that elusive first Grand Slam title. *(USA TODAY Sports Images)*\n**Use:** X post + FB image caption\n\n#### Image 2 — Social (1080x1350)\n**Search term:** `Ons Jabeur WTA`\n**Caption:** \"A new chapter\" — Jabeur reflects on 2026 and her 2027 goals. *(USA TODAY Sports Images)*\n**Use:** FB long-form header\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Ons Jabeur 2026 Season Review\n**Sources:**\n- thenationalnews.com: \"Ons Jabeur to Mayar Sherif: The highs, lows and 2027 goals of Arab tennis' biggest stars\" — https://thenationalnews.com/sport/tennis/2026/12/16/arab-tennis-in-2026-jabeurs-new-chapter-sherifs-revival-rising-stars-and-injury-heartbreak\n**Key Facts:**\n- Feature published December 16, 2026 — HIGH (The National)\n- Covers Jabeur's 2026 season as a \"new chapter\" — HIGH (The National)\n- Jabeur's career: twice Wimbledon finalist (2022, 2023), 2023 US Open finalist — HIGH (established career record, verifiable)\n- Mayar Sherif featured in the same article for her 2026 revival — HIGH (The National)\n- Article mentions emerging Arab players building toward 2027 — HIGH (The National)\n**Flags:** Jabeur's exact 2026 wins/losses record and year-end ranking not confirmed from summary alone — MEDIUM. Use career context (which is HIGH) but qualify current-season specifics. Do not state specific 2026 tournament results without further verification.",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Ons Jabeur to Mayar Sherif: The highs, lows and 2027 goals of Arab tennis' biggest stars",
+          "url": "https://thenationalnews.com/sport/tennis/2026/12/16/arab-tennis-in-2026-jabeurs-new-chapter-sherifs-revival-rising-stars-and-injury-heartbreak",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "thenationalnews.com"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Six Kings Slam 2026 Preview — Dec 27–30 Riyadh, Alcaraz vs the World",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "The Six Kings Slam is 11 days away.\n\nAlcaraz. Djokovic. Zverev. Fritz. De Minaur. Medvedev.\n\n$13.5 million on the table. $6M to the winner.\n\nDec 27–30 in Riyadh. Streaming on Netflix.\n\n#SixKingsSlam #Tennis #Alcaraz #Riyadh2026",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#SixKingsSlam",
+            "#Tennis",
+            "#Alcaraz",
+            "#Riyadh2026"
+          ],
+          "char_count": 227
+        },
+        {
+          "label": "Post 4-2",
+          "text": "Who wins the Six Kings Slam?\n\nAlcaraz is the year's best player. Zverev is No. 1. Djokovic is Djokovic.\n\nThe post-season showpiece kicks off Dec 27 in Riyadh. No ranking points, all pride — and $6M.\n\n#SixKingsSlam #Tennis #Alcaraz #Zverev",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#SixKingsSlam",
+            "#Tennis",
+            "#Alcaraz",
+            "#Zverev"
+          ],
+          "char_count": 238
+        }
+      ],
+      "facebook": {
+        "long_form": "Eleven days. That's how long until tennis gets its post-season blockbuster.\n\nThe Six Kings Slam returns to Riyadh's ANB Arena on December 27–30, bringing together Carlos Alcaraz, Novak Djokovic, Alexander Zverev, Taylor Fritz, Alex de Minaur, and Daniil Medvedev for a $13.5 million exhibition showpiece.\n\nMedvedev steps in after Jannik Sinner withdrew following knee surgery. It's still a stacked field. Alcaraz was arguably the best player in the world for much of 2026. Zverev claimed the year-end No. 1 ranking and the ATP Finals title. Djokovic, at 39, is heading into AO 2027 as the No. 11 seed chasing a 25th Grand Slam.\n\nThe format is straightforward: quarter-finals on December 27, semi-finals December 28, rest day December 29, and the final on December 30. First serve is at 7:30 PM local time — and the whole thing streams on Netflix at no extra cost.\n\nThe winner takes home $6 million. No ranking points are on offer, but no one plays the Six Kings Slam for the points.\n\nWhich of these six players do you think wins in Riyadh?\n\n---",
+        "image_caption": "The 2026 Six Kings Slam is 11 days away. Alcaraz vs. Djokovic vs. Zverev. $13.5M on the table in Riyadh. Dec 27–30 on Netflix.",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-six-kings-slam-2026-riyadh-preview.html",
+        "headline": "Six Kings Slam Preview: Alcaraz Chases $6M in Riyadh as Djokovic, Zverev, Medvedev Gather Dec 27–30",
+        "word_count": 543
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Six Kings Slam Preview\n\n#### Image 1 — Social (1080x1350)\n**Search term:** `Carlos Alcaraz`\n**Caption:** Carlos Alcaraz heads to Riyadh for the Six Kings Slam — $6 million on the line Dec 27–30. *(USA TODAY Sports Images)*\n**Use:** X post + FB image caption\n\n#### Image 2 — Social (1080x1350)\n**Search term:** `Alexander Zverev`\n**Caption:** ATP year-end No. 1 Alexander Zverev joins Alcaraz, Djokovic and Medvedev at the Six Kings Slam. *(USA TODAY Sports Images)*\n**Use:** FB long-form header\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Six Kings Slam 2026 Preview\n**Sources:**\n- tennismajors.com: \"Six Kings Slam Postponed to December, Clashes with 2027 Season\" — https://www.tennismajors.com/others-news/six-kings-slam-postponed-to-december-clashes-with-2027-season-863273.html\n- goal.com: \"How to buy Six Kings Slam 2026 tickets: Riyadh Dates, ticket prices & more\" — https://www.goal.com/en-gb/news/six-kings-slam-quarter-finals/blt8dde284b5bc550c9\n- adigitalboom.com: \"Six Kings Slam 2026: Players, Dates and Time on Netflix\" — https://adigitalboom.com/news/six-kings-slam-2026-netflix-time-players/\n- arenahub.sa (official): \"Six Kings Slam 2026 Riyadh\" — https://arenahub.sa/en/tournaments/six-kings-slam-2026\n- thetennissite.com: \"Six Kings Slam Explained: Format, Players, Prize Money & How It Works\"\n**Key Facts:**\n- Dates: December 27–30, 2026, ANB Arena, Riyadh — HIGH (multiple sources)\n- Quarter-finals Dec 27, semi-finals Dec 28, final Dec 30, rest day Dec 29 — HIGH (majority of sources)\n- Field: Alcaraz, Djokovic, Zverev, Fritz, de Minaur, Medvedev — HIGH (consistent across sources; Sinner replaced by Medvedev due to knee surgery confirmed from Dec 10 coverage)\n- Prize money: $13.5 million pool, $6 million for winner — HIGH (source confirmed)\n- Netflix broadcast at no extra cost — HIGH (multiple sources)\n- Match start time: 7:30 PM Saudi time — HIGH (arenahub.sa)\n- Tickets via webook.com — HIGH\n- No ATP ranking points (exhibition) — HIGH (established fact about Six Kings Slam format)\n**Flags:** \"Jannik Sinner reinstated Oct 26 replacing Learner Tien\" claim from one source CONFLICTS with established fact of Medvedev replacing Sinner; likely stale data — do not use. \"Organizational and logistical challenges\" as reason for postponement — MEDIUM (official Riyadh Season statement). Match schedule outlier from thetennissite.com disregarded (conflicts with majority).",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Six Kings Slam Postponed to December, Clashes with 2027 Season",
+          "url": "https://www.tennismajors.com/others-news/six-kings-slam-postponed-to-december-clashes-with-2027-season-863273.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennismajors.com"
+        },
+        {
+          "name": "How to buy Six Kings Slam 2026 tickets: Riyadh Dates, ticket prices & more",
+          "url": "https://www.goal.com/en-gb/news/six-kings-slam-quarter-finals/blt8dde284b5bc550c9",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "goal.com"
+        },
+        {
+          "name": "Six Kings Slam 2026: Players, Dates and Time on Netflix",
+          "url": "https://adigitalboom.com/news/six-kings-slam-2026-netflix-time-players/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "adigitalboom.com"
+        },
+        {
+          "name": "Six Kings Slam 2026 Riyadh",
+          "url": "https://arenahub.sa/en/tournaments/six-kings-slam-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "arenahub.sa (official)"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "AO 2027 Wildcard Watch — Kyrgios, Serena, Venus, Draper Still Waiting",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Cruz Hewitt. Popyrin. Hunter. ✓\n\nStill waiting: Kyrgios. Serena Williams. Venus Williams. Jack Draper.\n\n2–3 women's spots. 1–2 men's spots left to announce before the AO 2027 draw on Jan 14.\n\n#AusOpen #AO2027 #Kyrgios #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AusOpen",
+            "#AO2027",
+            "#Kyrgios",
+            "#Tennis"
+          ],
+          "char_count": 225
+        }
+      ],
+      "facebook": {
+        "long_form": "Cruz Hewitt, Alexei Popyrin, and Storm Hunter got their Australian Open wildcards yesterday. But the most watched names on the short-list are still waiting.\n\nNick Kyrgios. Serena Williams. Venus Williams. Jack Draper.\n\nEach story is different. Kyrgios is coming off a doping ban, returned to competitive play this month, and has been building toward a wildcard push since day one of his comeback. Tennis Australia director Andrew Abdo confirmed earlier this month that Kyrgios is \"in consideration.\"\n\nSerena Williams last played Grand Slam singles at the 2021 US Open. A return to Melbourne Park at 45 would be one of the sport's great comeback narratives. Venus Williams, 46, adds another layer to that conversation.\n\nJack Draper has been training at the Rafa Nadal Academy in Manacor but missed all four 2026 Grand Slams with a left arm injury. His ranking is outside the direct-entry cutoff — a wildcard may be his only path in.\n\nTennis Australia still has 2–3 women's spots and 1–2 men's spots to fill ahead of the January 14 draw ceremony.\n\nWhich player do you most want to see at AO 2027 — and who do you think actually gets the call?\n\n---",
+        "image_caption": "The AO 2027 wildcard short-list: Kyrgios, Serena, Venus, Draper — all still waiting. Tennis Australia has 1–2 men's spots and 2–3 women's spots left to announce before January 14.",
+        "posting_time": "9:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-ao-2027-wildcard-watch.html",
+        "headline": "The Last AO 2027 Wildcards: Kyrgios, Serena, Venus, and Draper Still Waiting for Tennis Australia's Call",
+        "word_count": 579
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "AO 2027 Wildcard Watch\n\n#### Image 1 — Social (1080x1350)\n**Search term:** `Nick Kyrgios`\n**Caption:** Nick Kyrgios awaits his AO 2027 wildcard decision. *(USA TODAY Sports Images)*\n**Use:** X post + FB image caption\n\n#### Image 2 — Social (1080x1350)\n**Search term:** `Serena Williams`\n**Caption:** Serena Williams is on Tennis Australia's wildcard short-list as Melbourne decisions loom. *(USA TODAY Sports Images)*\n**Use:** FB long-form header"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "AO 2027 Wildcard Watch\n**Sources:**\n- tennisuptodate.com: \"Australian Open confirms five more wildcards as Serena Williams, Kyrgios and Draper remain unconfirmed\" — https://tennisuptodate.com/tennis-news/australian-open-confirms-five-more-wildcards-as-serena-williams-kyrgios-and-draper-remain-unconfirmed\n- Yahoo Sports: \"Australian Open wildcards: Which players have secured 2027 main draw entry?\" — https://sports.yahoo.com/tennis/articles/australian-open-wildcards-players-secured-033825771.html\n- ausopen.com official: \"AO 2027 wildcards for Hewitt, Popyrin, Hunter\" — https://ausopen.com/articles/news/ao-2027-wildcards-hewitt-popyrin-hunter\n**Key Facts:**\n- 15 Australian players now in AO 2027 main draw after Cruz Hewitt/Popyrin/Hunter announcement Dec 15 — HIGH (ausopen.com official + tennisuptodate.com)\n- Earlier wildcards (Dec 5 coverage): Jones, Sweeny, Brantmeier, Basavareddy, Shimabukuro, Shi Han — HIGH (confirmed from Dec 5 pipeline)\n- French wildcards: Moise Kouame, Clara Burel (reciprocal arrangement) — HIGH (tennismajors.com + atptour.com from Dec 15)\n- Remaining: 2–3 women's spots, 1–2 men's spots to be announced — HIGH (tennisuptodate.com)\n- Kyrgios \"in consideration\" per Tennis Australia director Andrew Abdo — HIGH (confirmed from Dec 13 coverage, still current)\n- Serena Williams, Venus Williams still under consideration — HIGH (tennisuptodate.com Dec 16)\n- Jack Draper still awaiting wildcard decision — HIGH (tennisuptodate.com Dec 16)\n- Draw ceremony: January 14, 2027 — HIGH (ausopen.com official)\n- Main draw begins: January 17, 2027 — HIGH (ausopen.com official)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Australian Open confirms five more wildcards as Serena Williams, Kyrgios and Draper remain unconfirmed",
+          "url": "https://tennisuptodate.com/tennis-news/australian-open-confirms-five-more-wildcards-as-serena-williams-kyrgios-and-draper-remain-unconfirmed",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennisuptodate.com"
+        },
+        {
+          "name": "Australian Open wildcards: Which players have secured 2027 main draw entry?",
+          "url": "https://sports.yahoo.com/tennis/articles/australian-open-wildcards-players-secured-033825771.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Yahoo Sports"
+        },
+        {
+          "name": "AO 2027 wildcards for Hewitt, Popyrin, Hunter",
+          "url": "https://ausopen.com/articles/news/ao-2027-wildcards-hewitt-popyrin-hunter",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "ausopen.com official"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

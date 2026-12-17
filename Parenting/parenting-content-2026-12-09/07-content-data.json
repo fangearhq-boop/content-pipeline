@@ -1,0 +1,516 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-09",
+  "compiled_at": "2026-12-09T12:34:33.759855+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "New Federal Car Seat Safety Standard Takes Effect — What COS Families Need to Know",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Federal car seat standard FMVSS 213a took effect Dec. 5. New seats now require side-impact crash testing. ✅ Existing seats don't need replacement. ✅ Booster seats aren't affected. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 239
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The new car seat standard doesn't mean buying new gear. If your child's seat isn't expired and isn't recalled — you're good. Check cpsc.gov to confirm it's not on a recall list. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 237
+        }
+      ],
+      "facebook": {
+        "long_form": "Heads up, Colorado Springs families with little ones in car seats.\n\nA new federal safety standard — FMVSS 213a — officially took effect four days ago, on December 5. It requires side-impact crash testing for car seats made going forward. This is a real change to how new car seats are designed and tested.\n\nHere's the thing parents are probably wondering: do I need to replace our car seat?\n\nThe answer is no — not because of this rule. If your seat isn't expired and isn't on a recall list, you can keep using it. The standard applies to seats manufactured on or after December 5. Your existing seat was tested and certified under the old standard, and it's still legal to use.\n\nWhat the standard does NOT cover yet: booster seats. Those are outside the current scope of FMVSS 213a.\n\nA companion rule, FMVSS 213b, also kicked in on December 5 and changes weight and height limits for new seats going forward — another change that affects manufacturers, not people who already own seats.\n\nSo what should you actually do? Check your seat's expiration date (it's usually on the bottom or back of the seat — most seats expire six years from manufacture). And run the model number at cpsc.gov/recalls to confirm it's not affected by any recall.\n\nThat's it. No panic-buying required.\n\n**Posting window:** 8:00 AM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-federal-car-seat-standard-fmvss-213a-december-2026.html",
+        "headline": "New Federal Car Seat Safety Standard FMVSS 213a: What Colorado Springs Families Need to Know",
+        "word_count": 787
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "New Federal Car Seat Safety Standard FMVSS 213a\n\n#### Image 1A\n- story: 1\n- platform: X/Twitter (1200x675)\n- filename: story-1-car-seat-standard-x.png\n- prompt: A child's rear-facing car seat installed in the backseat of a vehicle, buckled securely. Clean, well-lit interior. The seat is modern and clean-looking — neutral grays and navy tones. Soft natural light from side windows. The bottom third of the image has an uncluttered view of the seat base for text overlay. No brand logos visible. Photorealistic editorial style.\n\n#### Image 1B\n- story: 1\n- platform: Facebook (1200x630)\n- filename: story-1-car-seat-standard-fb.png\n- prompt: A parent buckling a toddler into a car seat. The scene is warm and calm — late-afternoon light through a car window, interior in neutral tones. Only the parent's hands and the child's torso visible. The child is happy. The bottom third of the image is light-colored seat/interior for text overlay. No brand logos. Photorealistic, warm editorial style. Color palette: warm neutrals, soft gold light.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "New Federal Car Seat Safety Standard FMVSS 213a\n**Confidence Level: HIGH** for effective date and scope; MEDIUM for companion rule details (single-source)\n**Verified Facts:**\n- FMVSS 213a took effect for car seats manufactured on or after December 5, 2026. [HIGH — multiple independent sources]\n- The rule requires side-impact crash testing for car seats. [HIGH — multiple sources]\n- Scope: covers seats recommended for children up to 40 lbs or up to 43.3 inches tall. [HIGH — carseatsite.com, babysensemonitors.com]\n- Booster seats are NOT currently affected by FMVSS 213a. [HIGH — carseatsite.com, safeintheseat.com]\n- Car seats manufactured before December 5, 2026 remain legal to use as long as they are not expired and not subject to a recall. [HIGH — multiple sources]\n- Parents do NOT need to replace existing unexpired, non-recalled car seats. [HIGH — multiple sources]\n- A companion rule FMVSS 213b also changes weight and height limits for seats made on or after December 5, 2026. [MEDIUM — single-source detail]\n- The original compliance date was June 30, 2025; it was delayed to December 5, 2026, to align with the companion rule. [HIGH — carseatsite.com confirms delay history]\n**Two-Source Verification:**\n- December 5, 2026 effective date: babysensemonitors.com AND carseatsite.com AND thecarseatpros.com ✓\n- Side-impact testing requirement: safeintheseat.com AND thecarseatpros.com AND kidblueprint.com ✓\n- Booster seats not covered: carseatsite.com AND safeintheseat.com ✓\n**Sources:**\n- Baby Sense Monitors: \"New 2026 Car Seat Regulations: A Parent Guide\" — https://www.babysensemonitors.com/blogs/news/new-car-seat-regulations-2026-fmvss-213a-guide-parents\n- Car Seat Site: \"Weight Limit Changes and a Side Impact Standard: Finally!\" — https://carseatsite.com/2024/08/30/carseatupdates/\n- The Car Seat Pros: \"FMVSS 213a: The New Side-Impact Crash Test for Car Seats\" — https://www.thecarseatpros.com/blog/fmvss213a-side-impact-standard\n- KidBlueprint: \"FMVSS 213a Explained: What the New Car Seat Safety Rule Means for Your Family\" — https://kidblueprint.com/car-seats/fmvss-213a-explained/\n- Safe in the Seat: \"Side Impact Standards: What They Mean for Your Child's Safety\" — https://www.safeintheseat.com/post/side-impact-standards-what-they-mean-for-your-childs-safety",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "New 2026 Car Seat Regulations: A Parent Guide",
+          "url": "https://www.babysensemonitors.com/blogs/news/new-car-seat-regulations-2026-fmvss-213a-guide-parents",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Baby Sense Monitors"
+        },
+        {
+          "name": "Weight Limit Changes and a Side Impact Standard: Finally!",
+          "url": "https://carseatsite.com/2024/08/30/carseatupdates/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Car Seat Site"
+        },
+        {
+          "name": "FMVSS 213a: The New Side-Impact Crash Test for Car Seats",
+          "url": "https://www.thecarseatpros.com/blog/fmvss213a-side-impact-standard",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "The Car Seat Pros"
+        },
+        {
+          "name": "FMVSS 213a Explained: What the New Car Seat Safety Rule Means for Your Family",
+          "url": "https://kidblueprint.com/car-seats/fmvss-213a-explained/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KidBlueprint"
+        },
+        {
+          "name": "Side Impact Standards: What They Mean for Your Child's Safety",
+          "url": "https://www.safeintheseat.com/post/side-impact-standards-what-they-mean-for-your-childs-safety",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Safe in the Seat"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "D11's $775 Million Bond Passed — Now What? Citizens' Oversight Committee Forms",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "D11's $775 million school bond passed — the first in about 20 years. The board certified results Dec. 2. Now: an independent citizens' oversight committee will watch how the money is spent. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 249
+        }
+      ],
+      "facebook": {
+        "long_form": "Colorado Springs School District 11 is heading into a new era.\n\nD11's $775 million school bond — Issue 4A — passed the November 2026 election with about 51.68% approval. That's a significant margin, and it ends about a 20-year streak of failed or absent bond measures. The D11 school board certified the results at its December 2 meeting.\n\nThe money is meant to address a real problem. D11 has accumulated an estimated $800 million in deferred maintenance on its school buildings over those 20 years. The bond will fund facility upgrades across the district.\n\nHere's the part that matters for the accountability question: the ballot language that voters approved included a requirement for an independent citizens' oversight committee. That committee's job is to review how the money is spent and report publicly on whether funds are going to voter-approved projects.\n\nThat oversight structure is now being put together. It's the mechanism that connects the vote to the results — the check on how $775 million actually gets used.\n\nFor families with kids in D11 schools, this is a significant moment. Twenty years of deferred maintenance is a lot to catch up on, and the oversight committee's work will be one of the key things to watch as the projects begin.\n\nWhat D11 school do your kids attend? We're keeping an eye on how the bond money gets allocated across the district.\n\n**Posting window:** 10:00 AM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-d11-bond-oversight-committee-2026.html",
+        "headline": "D11's $775 Million Bond Passed. What Happens to That Money Now?",
+        "word_count": 546
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "D11 Bond — Citizens' Oversight Committee\n\n#### Image 2A\n- story: 2\n- platform: X/Twitter (1200x675)\n- filename: story-2-d11-bond-x.png\n- prompt: Exterior of a large public school building on a sunny Colorado day. Classic brick architecture, blue sky with light clouds visible above the roofline. Bare trees alongside the building suggesting autumn or early winter. The bottom third of the image shows the sidewalk or grass — open and clean for text overlay. No visible school name or logos. Photorealistic style.\n\n#### Image 2B\n- story: 2\n- platform: Facebook (1200x630)\n- filename: story-2-d11-bond-fb.png\n- prompt: A wide school hallway with lockers along the walls, natural light coming through windows at the far end. The hallway is empty — a quiet moment before or after school. Colors are muted yellows and warm grays. The bottom third of the image is clean flooring for text overlay. No text, no logos. Photorealistic editorial style. Light and airy mood.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "D11 $775M Bond — Oversight Committee\n**Confidence Level: HIGH** for bond passage, vote margin, and bond details; MEDIUM for oversight committee application timeline (no primary source for specific deadlines)\n**Verified Facts:**\n- D11 Issue 4A, a $775 million bond measure, passed the November 2026 election. [HIGH — gazette.com Nov 3, Nov 5, 2026]\n- Unofficial results showed approximately 51.68% yes and 48.32% no. [HIGH — gazette.com]\n- The D11 board of education certified election results at its December 2, 2026 meeting. [HIGH — govly.com board meeting record]\n- This is the first D11 bond to pass in approximately 20 years. [HIGH — gazette.com, coloradopolitics.com]\n- The bond is capped at $49.8 million per year and $1.48 billion in total repayment over 25–30 years. [HIGH — gazette.com]\n- Ballot language required formation of an independent citizens' oversight committee to review expenditures and provide public reporting. [HIGH — coloradopolitics.com, kktv.com]\n- D11 has accumulated approximately $800 million in deferred maintenance due to no major bond since the early 2000s. [HIGH — coloradopolitics.com]\n- Previous D11 bond attempt in 2021 failed. [HIGH — multiple sources]\n**Two-Source Verification:**\n- Bond passage: gazette.com (Nov 3) AND gazette.com (Nov 5) AND govly.com (Dec 2 certification) ✓\n- Citizens' oversight committee required: coloradopolitics.com AND kktv.com ✓\n- First bond in ~20 years: gazette.com AND coloradopolitics.com ✓\n**Sources:**\n- Gazette: \"Early results show D-11's first approval of bond measure in 20 years\" (Nov 3, 2026) — https://gazette.com/2026/11/03/early-results-show-d-11s-first-approval-of-bond-measure-in-20-years/\n- Gazette: \"Colorado Springs D-11 bond may be largest in county history\" (Nov 5, 2026) — https://gazette.com/2026/11/05/colorado-springs-district-11-bond-maintains-voter-approval/\n- Govly: D11 Board Meeting December 2, 2026 — https://app.govly.com/public/meetings/137196\n- KKTV: \"Colorado Springs D-11 School Board votes to pass $775 million bond measure to Nov. ballot\" — https://www.kktv.com/2026/08/05/colorado-springs-d-11-school-board-voting-775-million-bond-measure/\n- Colorado Politics: \"Colorado Springs D-11 may present voters with $775 million bond measure\" — https://www.coloradopolitics.com/2026/07/29/colorado-springs-d-11-may-present-voters-with-775-million-bond-measure/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Early results show D-11's first approval of bond measure in 20 years",
+          "url": "https://gazette.com/2026/11/03/early-results-show-d-11s-first-approval-of-bond-measure-in-20-years/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Gazette"
+        },
+        {
+          "name": "Colorado Springs D-11 bond may be largest in county history",
+          "url": "https://gazette.com/2026/11/05/colorado-springs-district-11-bond-maintains-voter-approval/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Gazette"
+        },
+        {
+          "name": "D11 Board Meeting December 2, 2026",
+          "url": "https://app.govly.com/public/meetings/137196",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Govly"
+        },
+        {
+          "name": "Colorado Springs D-11 School Board votes to pass $775 million bond measure to Nov. ballot",
+          "url": "https://www.kktv.com/2026/08/05/colorado-springs-d-11-school-board-voting-775-million-bond-measure/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KKTV"
+        },
+        {
+          "name": "Colorado Springs D-11 may present voters with $775 million bond measure",
+          "url": "https://www.coloradopolitics.com/2026/07/29/colorado-springs-d-11-may-present-voters-with-775-million-bond-measure/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Colorado Politics"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Holiday Events for COS Families: December 10–15",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "COS families, your holiday week lineup 🎄 Dec. 10–15:\n▸ Cowboy Christmas Jubilee at Flying W Ranch (ongoing)\n▸ Snowland at Great Wolf Lodge (ongoing)\n▸ Free Holiday Fest: Sat., Dec. 12\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 244
+        }
+      ],
+      "facebook": {
+        "long_form": "Looking for things to do with the family this week in Colorado Springs? Here's what's on 🎄\n\n**Cowboy Christmas Jubilee at Flying W Ranch** (ongoing through Dec. 23) — This is the classic. A chuckwagon supper followed by a show from the Flying W Wranglers, at 3330 Chuckwagon Road. Tickets range from $0 to $72.25 through Showpass. If you haven't taken the kids to this one yet, it's worth it — especially for the littles who've never seen a real chuckwagon setup.\n\n**Snowland at Great Wolf Lodge** (ongoing through Dec. 23) — The indoor water park becomes a winter wonderland through the holidays, with crafts, seasonal activities, and Santa visits. Good for all ages, and no weather worries.\n\n**Home for the Holidays free Christmas Fest** — Saturday, December 12, from 10 a.m. to 4 p.m. Free.\n\n**USAFA family screening of A Christmas Carol** — Tuesday, December 15, 6 p.m. A good one for older kids who'd appreciate the stage version.\n\nThe Christkindlmarket at Bancroft Park wraps up this weekend if you haven't made it yet.\n\nWhat's on your family's holiday week list this year? Drop it in the comments — always looking for things other COS families swear by.\n\n**Posting window:** 12:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-cos-holiday-events-december-10-15-2026.html",
+        "headline": "Family Holiday Events in Colorado Springs: December 10–15, 2026",
+        "word_count": 599
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "COS Holiday Events December 10–15\n\n#### Image 3A\n- story: 3\n- platform: X/Twitter (1200x675)\n- filename: story-3-cos-holiday-events-x.png\n- prompt: A family silhouette walking through an outdoor holiday event at night — string lights hanging overhead, warm amber glow, light dusting of snow on the ground. Rocky Mountain peaks faintly visible in the dark background. The scene feels like Colorado in winter. The bottom third of the image is dark ground/snow suitable for light-colored text overlay. No specific identifiable landmarks. Photorealistic with a magical holiday mood.\n\n#### Image 3B\n- story: 3\n- platform: Facebook (1200x630)\n- filename: story-3-cos-holiday-events-fb.png\n- prompt: Two children in winter coats looking up with wide eyes at festive holiday decorations — twinkling lights and greenery above them. Warm holiday light on their faces. The background is soft and bokeh. The bottom third of the image is clean and darker for text overlay. No brand logos or character likenesses. Photorealistic, warm, joyful mood. Color palette: deep navy background, warm amber and gold highlights.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "COS Holiday Events December 10–15\n**Confidence Level: HIGH** for established ongoing events (Flying W, Great Wolf); MEDIUM for one-time events (Home for the Holidays fest, USAFA movie — single-source)\n**Verified Facts:**\n- Cowboy Christmas Jubilee at Flying W Ranch: runs December 3–23, 2026, chuckwagon supper plus show, 3330 Chuckwagon Road, reservations through Showpass, tickets $0–$72.25. [HIGH — showpass.com listing, gazette.com Nov 2026 holiday guide, flyingw.com]\n- Snowland at Great Wolf Lodge: runs November 29–December 23, 2026, includes crafts and Santa visits. [HIGH — multiple listing sources]\n- Home for the Holidays free Christmas Fest: Saturday, December 12, 10 am–4 pm. [MEDIUM — springseventhub.com single source]\n- USAFA family screening of A Christmas Carol: Tuesday, December 15, 6 pm. [MEDIUM — springseventhub.com single source]\n**Sources:**\n- Showpass: Cowboy Christmas Jubilee listing — https://www.showpass.com/cowboy-christmas-jubilee/\n- Flying W Ranch: Cowboy Christmas information — https://flyingw.com/christmas/\n- Visit COS: Cowboy Christmas Jubilee event page — https://www.visitcos.com/events/the-famous-flying-w-chuckwagon-dinner-show/\n- Springs Event Hub: Colorado Springs Christmas Events — https://www.springseventhub.com/colorado-springs/christmas\n- Gazette: \"Colorado springs and beyond holiday events\" (Nov 2026) — https://gazette.com/2026/11/10/colorado-springs-and-beyond-holiday-events/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Cowboy Christmas Jubilee listing",
+          "url": "https://www.showpass.com/cowboy-christmas-jubilee/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Showpass"
+        },
+        {
+          "name": "Cowboy Christmas information",
+          "url": "https://flyingw.com/christmas/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Flying W Ranch"
+        },
+        {
+          "name": "Cowboy Christmas Jubilee event page",
+          "url": "https://www.visitcos.com/events/the-famous-flying-w-chuckwagon-dinner-show/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Visit COS"
+        },
+        {
+          "name": "Colorado Springs Christmas Events",
+          "url": "https://www.springseventhub.com/colorado-springs/christmas",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Springs Event Hub"
+        },
+        {
+          "name": "Colorado springs and beyond holiday events",
+          "url": "https://gazette.com/2026/11/10/colorado-springs-and-beyond-holiday-events/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Gazette"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Colorado's Flu Season Is Running Early — What COS Families Should Know",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "Colorado confirmed its first pediatric flu death of the 2026–27 season in October. The child was elementary-aged and hadn't received this year's flu vaccine. CDPHE is urging vaccination now — before the season peaks. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 276
+        },
+        {
+          "label": "Post 4-2",
+          "text": "Where to get a free flu shot in Colorado Springs: cdphe.colorado.gov lists nearly 600 low-cost and free locations. Medicaid and CHP+ cover it at no cost. Kids 6 months and older should be vaccinated. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 259
+        }
+      ],
+      "facebook": {
+        "long_form": "Colorado's flu season is running ahead of schedule, and families should take that seriously.\n\nState health officials confirmed in October that Colorado had its first pediatric flu death of the 2026–27 flu season. The child was elementary-aged and had not received this season's flu vaccine. CDPHE confirmed this without releasing additional identifying information — they've been careful about that.\n\nWhat they have confirmed: flu activity is increasing early this season. Hospitalizations are rising. Flu cases are showing up weeks earlier than typical.\n\nThe last flu season in Colorado was a record year. There were 5,931 flu hospitalizations statewide in 2025–26, 1,169 of which involved children. Eight children in Colorado died. If this season is tracking early, that's reason for families to act now rather than wait.\n\nThe recommendation from CDPHE and the CDC hasn't changed: everyone 6 months and older should get a flu vaccine, ideally before the season peaks. If your kids haven't gotten theirs yet — there's still time, but now is the time.\n\nCDPHE's site (cdphe.colorado.gov) lists close to 600 free and low-cost vaccine locations across the state. Medicaid and Child Health Plan Plus (CHP+) cover flu shots at no cost.\n\nThis isn't meant to be alarm-y — just a heads-up that this year's season is worth paying attention to earlier than usual.\n\nWhere are you getting your family vaccinated this year? Any easy spots in Colorado Springs?\n\n**Posting window:** 3:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-colorado-flu-season-2026-27-child-death-cdphe.html",
+        "headline": "Colorado's Flu Season Is Running Early — Here's What COS Families Need to Know",
+        "word_count": 638
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Colorado Flu Season\n\n#### Image 4A\n- story: 4\n- platform: X/Twitter (1200x675)\n- filename: story-4-flu-season-x.png\n- prompt: A child receiving a flu vaccine from a healthcare provider. The child looks calm, wearing a short-sleeved shirt. The provider's hand is visible holding the syringe. Clean medical office setting, light blue and white tones. The child and provider's faces are not shown. The bottom third of the image is clean white/light surface for text overlay. No brand names. Photorealistic editorial style.\n\n#### Image 4B\n- story: 4\n- platform: Facebook (1200x630)\n- filename: story-4-flu-season-fb.png\n- prompt: A parent caring for a sick child at home — the child resting on a couch with a blanket, the parent sitting nearby looking concerned. Soft warm indoor light, muted blue and warm neutral tones. Faces are partially visible — calm, not dramatic. The bottom third of the image is clean couch/blanket texture for text overlay. No brand logos. Photorealistic, empathetic editorial style.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Colorado Flu Season — Early Activity, First Pediatric Death\n**Confidence Level: HIGH** for child death confirmation; MEDIUM for Colorado Springs–specific impact (statewide story, no COS-specific data found)\n**Verified Facts:**\n- CDPHE confirmed Colorado's first pediatric flu death of the 2026–27 season in mid-October 2026. [HIGH — 9news.com, cbsnews.com/colorado, koaa.com, medicaldaily.com — multiple independent sources]\n- The child was elementary-aged and lived outside the Denver metro area. [HIGH — multiple sources]\n- CDPHE confirmed the child had not received this season's flu vaccine. [HIGH — multiple sources]\n- Flu activity is increasing early this season across Colorado, with rising hospitalizations. [HIGH — multiple sources]\n- The 2025–26 flu season was record-breaking in Colorado: 5,931 flu hospitalizations, 1,169 of them children, eight pediatric deaths. [HIGH — medicaldaily.com, 9news.com]\n- CDPHE recommends everyone 6 months and older receive a flu vaccine each year. [HIGH — cdphe.colorado.gov guidance]\n- CDPHE lists approximately 600 free or low-cost flu vaccine locations. [HIGH — multiple sources]\n- Medicaid and Child Health Plan Plus (CHP+) cover flu shots at no cost. [HIGH — CDPHE public health guidance]\n**Two-Source Verification:**\n- Pediatric flu death confirmed: 9news.com AND cbsnews.com/colorado AND koaa.com ✓\n- Child unvaccinated: 9news.com AND cbsnews.com/colorado ✓\n- Record 2025-26 season stats: medicaldaily.com AND 9news.com ✓\n**Sources:**\n- 9News: \"Denver-area child is Colorado's first pediatric flu death of season, officials say\" — https://www.9news.com/article/news/health/colorado-flu-child-death/73-b9b4197c-9fb5-4833-8459-ddde65655171\n- CBS Colorado: \"Colorado confirms first child flu death this season, health experts encourage vaccines\" — https://www.cbsnews.com/colorado/news/colorado-confirms-first-child-flu-death-health-experts-vaccines/\n- KOAA: \"Colorado confirms pediatric flu death as cases rise early this season\" — https://www.koaa.com/news/local-news/colorado-confirms-pediatric-flu-death-as-cases-rise-early-this-season\n- Medical Daily: \"Colorado Confirms First Child Flu Death of the 2026–27 Season\" — https://www.medicaldaily.com/colorado-first-child-flu-death-202627-season-480085\n- CDPHE viral respiratory diseases dashboard — https://cdphe.colorado.gov",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "CDPHE viral respiratory diseases dashboard",
+          "url": "https://cdphe.colorado.gov",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Denver-area child is Colorado's first pediatric flu death of season, officials say",
+          "url": "https://www.9news.com/article/news/health/colorado-flu-child-death/73-b9b4197c-9fb5-4833-8459-ddde65655171",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "9News"
+        },
+        {
+          "name": "Colorado confirms first child flu death this season, health experts encourage vaccines",
+          "url": "https://www.cbsnews.com/colorado/news/colorado-confirms-first-child-flu-death-health-experts-vaccines/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "CBS Colorado"
+        },
+        {
+          "name": "Colorado confirms pediatric flu death as cases rise early this season",
+          "url": "https://www.koaa.com/news/local-news/colorado-confirms-pediatric-flu-death-as-cases-rise-early-this-season",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KOAA"
+        },
+        {
+          "name": "Colorado Confirms First Child Flu Death of the 2026–27 Season",
+          "url": "https://www.medicaldaily.com/colorado-first-child-flu-death-202627-season-480085",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Medical Daily"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "PIRG's 2026 Trouble in Toyland — AI Toys, Squishies, and What to Avoid",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "PIRG's 2026 Trouble in Toyland report is out. Main concern this year: AI chatbot toys. Some generated sexual content. One took photos with privacy mode on. eBay has banned AI toys for under-16 shoppers. #COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 262
+        }
+      ],
+      "facebook": {
+        "long_form": "Before you finalize any holiday toy shopping — especially online — there's a report worth five minutes of your time.\n\nU.S. PIRG's 2026 \"Trouble in Toyland\" report came out in November, and this year's main headline is AI chatbot toys. Researchers tested seven of them and found some could be led into generating sexual content, some would tell kids where to find dangerous household objects, and one took photographs even with its privacy setting turned on. The Alilo Smart AI Bunny — which generated explicitly sexual answers in last year's report — did it again this year.\n\nThat's not a minor glitch. That's a pattern.\n\nThe report also flagged counterfeit squishy toys (which can contain toxic chemicals and sometimes contain water beads, a known hazard), noncompliant button batteries, high-powered magnets, and water bead toys in general.\n\nThe scale of the problem: toy-related ER injuries have gone up every year since 2020.\n\nThe retail response has been real: eBay banned AI companion chatbot toys for under-16 users. Amazon is now requiring additional safety and privacy documentation before listing AI toys.\n\nPractical things to do before you buy:\n• Check cpsc.gov/recalls before buying any toy you're not sure about\n• Be careful with unfamiliar sellers on marketplace platforms\n• If it has a chatbot or AI voice assistant: skip it for now\n\nThe full report is at pirg.org.\n\nWhat gifts are on your kids' lists this year? Any AI toys in the mix you're second-guessing?\n\n**Posting window:** 5:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-pirg-trouble-toyland-2026-ai-toy-safety.html",
+        "headline": "PIRG's 2026 Trouble in Toyland Report: AI Toys, Squishies, and What to Avoid",
+        "word_count": 645
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "PIRG Trouble in Toyland 2026\n\n#### Image 5A\n- story: 5\n- platform: X/Twitter (1200x675)\n- filename: story-5-toy-safety-x.png\n- prompt: A flat-lay arrangement of colorful children's toys on a white surface — building blocks, a stuffed animal, a simple toy robot. Some toys are in focus; others slightly blurred. Bright, clean studio lighting. The toys do not include any licensed characters or specific brand logos. The bottom third of the image is clean white surface for text overlay. Photorealistic editorial style.\n\n#### Image 5B\n- story: 5\n- platform: Facebook (1200x630)\n- filename: story-5-toy-safety-fb.png\n- prompt: A parent holding a tablet and looking at it with a thoughtful expression, with wrapped gifts and a few toys visible in the background — the visual suggestion of holiday toy shopping research. Warm indoor lighting. The face is partially visible — neutral, focused. The bottom third of the image is clean for text overlay. No brand logos or licensed characters. Photorealistic, editorial style. Color palette: warm neutrals, soft teal accents."
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "PIRG Trouble in Toyland 2026\n**Confidence Level: HIGH** for report publication and main findings; HIGH for retailer responses (eBay/Amazon)\n**Verified Facts:**\n- U.S. PIRG Education Fund published the 2026 \"Trouble in Toyland\" report on November 17, 2026. [HIGH — pirg.org, multiple sources]\n- Five hazard areas identified: AI chatbot toys, counterfeit squishies with toxic chemicals, noncompliant button batteries, high-powered magnets, water bead products. [HIGH — pirg.org, kron4.com, kyma.com]\n- PIRG researchers tested seven chatbot toys; some could be steered toward sexual topics or told where to find dangerous household objects. [HIGH — pirg.org, yahoo.com]\n- One AI toy took photographs despite a privacy setting meant to prevent it. [HIGH — multiple sources]\n- Alilo Smart AI Bunny generated sexually explicit content for the second consecutive year. [HIGH — pirg.org, kron4.com]\n- Toy-related ER injuries have increased every year since 2020, according to the report. [HIGH — multiple sources]\n- eBay has banned AI companion chatbot toys designed for children under 16 worldwide. [HIGH — yahoo.com, cyberguy.com]\n- Amazon is requiring additional safety and privacy safeguards and removing AI toys from unapproved brands. [HIGH — yahoo.com]\n- CPSC hotline for recalls: 800-638-2772. [HIGH — cpsc.gov]\n**Two-Source Verification:**\n- Report published Nov 17: pirg.org AND kyma.com ✓\n- AI toy sexual content concern: pirg.org AND kron4.com AND yahoo.com ✓\n- eBay ban: yahoo.com AND cyberguy.com ✓\n- Amazon requiring safeguards: yahoo.com ✓\n**Sources:**\n- PIRG: \"Toy Story 2: AI Edition\" — https://pirg.org/edfund/articles/toy-story-2-ai-edition/\n- Yahoo News: \"New U.S. report warns parents of safety hazards in AI and squishy toys\" — https://www.yahoo.com/news/us/articles/u-report-warns-parents-safety-191315331.html\n- KRON4: \"Troubling toys: Report finds flaws in AI-powered panda and bunny\" — https://www.kron4.com/news/california/troubling-toys-report-finds-flaws-in-ai-powered-panda-and-bunny/\n- KYMA: \"Report warns of potentially dangerous toys ahead of the holidays\" — https://kyma.com/news/top-stories/2026/12/02/report-warns-of-potentially-dangerous-toys-ahead-of-the-holidays/\n- CPSC recalls page — https://www.cpsc.gov/Recalls",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "CPSC recalls page",
+          "url": "https://www.cpsc.gov/Recalls",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Toy Story 2: AI Edition",
+          "url": "https://pirg.org/edfund/articles/toy-story-2-ai-edition/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "PIRG"
+        },
+        {
+          "name": "New U.S. report warns parents of safety hazards in AI and squishy toys",
+          "url": "https://www.yahoo.com/news/us/articles/u-report-warns-parents-safety-191315331.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Yahoo News"
+        },
+        {
+          "name": "Troubling toys: Report finds flaws in AI-powered panda and bunny",
+          "url": "https://www.kron4.com/news/california/troubling-toys-report-finds-flaws-in-ai-powered-panda-and-bunny/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KRON4"
+        },
+        {
+          "name": "Report warns of potentially dangerous toys ahead of the holidays",
+          "url": "https://kyma.com/news/top-stories/2026/12/02/report-warns-of-potentially-dangerous-toys-ahead-of-the-holidays/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "KYMA"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

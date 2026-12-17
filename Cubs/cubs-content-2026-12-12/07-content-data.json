@@ -1,0 +1,351 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-12",
+  "compiled_at": "2026-12-12T09:21:27.496207+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "MLB Lockout Day 11 — Quiet Saturday (Tier 1)",
+      "tier": 0,
+      "status": "",
+      "angle": "FOLLOW UP — Day 11 passed with no session, no offers, no movement. Next formal meeting is December 17. The cap wall and the MLBPA's hard no on a cap are both unchanged. Five quiet days between now and the next scheduled meeting.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "🔒 Day 10 delivered headlines. Day 11 delivered silence.\n\nNo new sessions, no offers. The cap wall hasn't MOVED.\n\nDecember 17 is the next meeting. Five days of quiet on the most important negotiation in baseball.\n\n107 days to Opening Day. Assuming there is one.\n\n#Cubs",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 267
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "warning",
+        "claims_checked": 0,
+        "claims_flagged": 1,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "MLB Lockout Day 11 — Quiet Saturday\n**Key Facts:**\n- Lockout started: December 2, 2026 (Day 1)\n- Today: December 12, 2026 = Day 11\n- First formal session: December 10 (Day 9)\n- Dec. 10 session: MLB proposed 154-game season + expanded DS tied to cap; MLBPA rejected; some minor procedural progress\n- Next scheduled session: December 17, 2026\n- MLB position: $258.3M salary cap, $180.2M floor, 2028 start date\n- MLBPA position: No salary cap, period\n- Status December 12: No new developments, both sides quiet\n- Context: 2021–22 lockout lasted 99 days before first meeting; this one met after 9 days but structurally similar deadlock\n**Confidence:** HIGH (multiple independent sources confirm all material facts)\n**Sources:**\n- CBS Sports CBA timeline (Dec. 11): https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/\n- NBC Sports lockout tracker: https://www.nbcsports.com/mlb/news/mlb-lockout-tracker-latest-news-on-cba-negotiations\n- Wikipedia lockout article: https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout\n- Bolavip: https://bolavip.com/en/mlb/mlbpa-rejects-mlbs-latest-offer-lockout-continues-as-sides-remain-apart",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "CBS Sports CBA timeline (Dec. 11)",
+          "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "NBC Sports lockout tracker",
+          "url": "https://www.nbcsports.com/mlb/news/mlb-lockout-tracker-latest-news-on-cba-negotiations",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Wikipedia lockout article",
+          "url": "https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Bolavip",
+          "url": "https://bolavip.com/en/mlb/mlbpa-rejects-mlbs-latest-offer-lockout-continues-as-sides-remain-apart",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Cubs Minor Moves — Rivas + Moncada (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "NEW — Two pre-lockout adds: Javier Rivas (24), infielder from Pittsburgh in exchange for pitcher Zac Leigh; and Yoan Moncada agreed to a minor league deal (max $3.2M in incentives). Both moves executed before the freeze. Depth additions.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "⚙️ Cubs kept busy before the lockout sealed the market.\n\nRivas (24) arrived from Pittsburgh for pitcher Zac Leigh — infield depth, pre-freeze add.\n\nMoncada signed a minor league deal (max $3.2M w/ incentives). He's 31, ONE last shot. The Cubs can afford the bet.\n\n#Cubs",
+          "posting_time": "7:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 269
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Cubs Minor Moves — Rivas + Moncada\n**Key Facts:**\n- **Javier Rivas:** 24-year-old infielder, acquired from Pittsburgh Pirates in exchange for pitcher Zac Leigh (source: MLB Trade Rumors / Jordan Bastian MLB.com). Pre-lockout transaction.\n- **Yoan Moncada:** 31-year-old infielder/DH. Agreed to minor league deal, maximum value $3.2M if he makes the club and hits all incentives. Pre-lockout.\n- Both moves executed before the December 2 freeze\n- Rivas age confirmation: \"24-Year-Old Infielder\" per Yahoo Sports/Heavy.com headline — HIGH confidence\n- Moncada max value: \"$3.2MM\" per ML Trade Rumors — MEDIUM confidence (single source)\n- Context: Justin Dean was DFA'd to open 40-man spot around this period\n**Confidence:** MEDIUM (ML Trade Rumors is reliable for transaction reporting but no cross-reference found for each deal detail)\n**Sources:**\n- MLB Trade Rumors (Rivas): https://www.mlbtraderumors.com/chicago-cubs\n- Heavy.com (Rivas trade): https://heavy.com/sports/mlb/chicago-cubs/javier-rivas-acquire-sudden-trade/\n- Yahoo Sports headline: https://sports.yahoo.com/mlb/articles/chicago-cubs-acquire-24-old-044614878.html\n- MLB Trade Rumors (Moncada): https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "MLB Trade Rumors (Rivas)",
+          "url": "https://www.mlbtraderumors.com/chicago-cubs",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Heavy.com (Rivas trade)",
+          "url": "https://heavy.com/sports/mlb/chicago-cubs/javier-rivas-acquire-sudden-trade/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Yahoo Sports headline",
+          "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-acquire-24-old-044614878.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "MLB Trade Rumors (Moncada)",
+          "url": "https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Sandy Alcantara Trade Rumors (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "NEW — Alcantara is a reported Cubs trade target. Complication: he reportedly wants an extension with Miami. The lockout stalls the market regardless. Cubs still need Nos. 3 and 4 starters after losing five pitchers this offseason. Alcantara is a former Cy Young winner — the type this staff is missing.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "🧩 Cubs need Nos. 3 and 4 starters — Alcantara is reportedly on the radar.\n\nHe reportedly wants a Marlins extension. The lockout stalls it anyway.\n\nRogers + Itoh are locked in. This rotation is STILL a move short. Alcantara — former Cy Young winner — is the type they need.\n\n#Cubs",
+          "posting_time": "8:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 279
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Sandy Alcantara Trade Rumors\n**Key Facts:**\n- Sandy Alcantara: RHP, Miami Marlins, age 30 (born September 7, 1995)\n- 2022 NL Cy Young Award winner — HIGH confidence (established record)\n- 2026 season: limited (not confirmed independently for 2026 stats; not citing specific 2026 numbers)\n- Cubs reportedly interested as a trade target — MEDIUM confidence (single aggregator source)\n- Alcantara reportedly wants Marlins extension — MEDIUM confidence (multiple reports, general consensus)\n- Lockout context: no trades/signings can execute until CBA reached\n- Context for Cubs need: Imanaga (Rangers), Gausman (Tigers), Boyd (Rays), Holmes (Dodgers), Peterson (Rockies) — five starters gone (from Dec. 10 pipeline, HIGH confidence)\n- Current healthy contracted starters: Rogers, Itoh (from prior pipeline — HIGH)\n- Do NOT cite specific Alcantara ERA or career stats without verified source\n**Confidence:** MEDIUM (trade rumors reported but not confirmed; extension interest adds complication)\n**Sources:**\n- Heavy.com (Cubs rotation trade needs): https://heavy.com/sports/mlb/chicago-cubs/\n- Multiple outlets on Alcantara extension interest (ESPN, various)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Heavy.com (Cubs rotation trade needs)",
+          "url": "https://heavy.com/sports/mlb/chicago-cubs/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "NL Central Offseason Scoreboard (Tier 3)",
+      "tier": 0,
+      "status": "",
+      "angle": "ANALYSIS — Cubs ($240M+ committed: Sato, Rogers, Itoh, Moncada), Cardinals (77-85, still no major-league signing), Brewers (97-65, Soroka, Senzatela, Miller extension). Division spending landscape in one tweet.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "📊 NL Central offseason, early read:\n\nCubs: Sato, Rogers, Itoh. $240M+ committed.\nCardinals: 77-85 in 2026. No major signing yet.\nBrewers: 97-65. Soroka, Senzatela, Miller. Defending.\n\nThree years of Cardinals \"rebuild\" vibes and STILL no answer. The Cubs are done.\n\n#Cubs",
+          "posting_time": "9:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "warning",
+        "claims_checked": 0,
+        "claims_flagged": 3,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "NL Central Offseason Scoreboard\n**Key Facts:**\n- **Cubs:** Sato (6yr/$120M), Rogers (pending physical per d462 rule), Itoh (1yr $8M guarantee), Moncada (MiLB), four other minor deals. Approximately $240M+ committed in MLB-level guarantees. Figure from prior pipeline — MEDIUM confidence (approximate).\n- **Cardinals:** Finished 77-85 in 2026 (established pipeline fact, MEDIUM confidence). Reportedly no major-league free agent signings as of Dec. 12 per research sweep — MEDIUM (hard to fully verify, but no signing announcements found).\n- **Brewers:** Finished 97-65 in 2026 (established pipeline fact, HIGH confidence). Pre-lockout moves: Soroka 1yr/$16.5M, Senzatela 1yr/$4.75M, Mason Miller extension, prior trades (all from prior pipeline — HIGH confidence).\n- Cardinals Woodruff interest: exploratory, lockout freeze applies (covered in Story 4 of Dec. 10–11; not repeating today — focusing on the broader scoreboard angle)\n**Confidence:** MEDIUM overall (approximate figures, some claims hard to verify independently for Dec. 12)\n**Sources:**\n- Cubs/Brewers/Cardinals records established in prior pipeline runs (Dec. 10–11 story-history)\n- Cardinals roster moves research: AJC, ESPN NL Central tracker\n- Brewers moves: MLB.com, prior pipeline",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Sato Swing-and-Miss Concerns (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "NEW ANGLE — Chicago Sun-Times (Dec. 6) flagged Sato's swing-and-miss tendency as the main concern. Rebuttal: 39 HRs, 196 wRC+, NPB Triple Crown. Cubs signed a slugger, not a contact hitter. The K rate is the price; the power ceiling is the return.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "🔥 Sato's swing-and-miss rate will be a talking point when he reaches the majors. That's fair.\n\n39 HRs. 196 wRC+. NPB Triple Crown. His K rate is the PRICE of admission. His power ceiling is the return on that investment.\n\nThe Cubs know exactly what they signed.\n\n#Cubs",
+          "posting_time": "10:00 PM CT",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 268
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "verified",
+        "claims_checked": 0,
+        "claims_flagged": 0,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Sato Swing-and-Miss Concerns\n**Key Facts:**\n- **2026 NPB stats (confirmed multiple sources — HIGH):**\n- Batting average: .306\n- Home runs: 39\n- RBI: 106 (NPB Triple Crown)\n- wRC+: 196\n- Gold Glove at 3B\n- **Contract:** 6yr/$120M (confirmed multiple sources — HIGH)\n- **Role:** Corner outfielder (RF) with Cubs — HIGH\n- **Swing-and-miss concern:** Chicago Sun-Times (Dec. 6, 2026) flagged K-rate tendencies; noted NPB K rates don't directly translate — MEDIUM\n- **FanGraphs projections (early):** 31 HRs, 89 RBI, 2.7 WAR — MEDIUM (early projection, not citing as fact)\n- Do NOT use \"24.1% strikeout rate\" without verified NPB-side stat source — omit specific rate from tweet\n**Confidence:** HIGH for stats (confirmed), MEDIUM for swing-and-miss concern framing (editorial characterization from one outlet)\n**Sources:**\n- Sun-Times (Dec. 6): https://chicago.suntimes.com/cubs/2026/12/06/cubs-teruaki-sato-mlb-offseason-free-agency-swing-and-miss-outfield-defense\n- MLB.com Sato announcement: https://www.mlb.com/cubs/news/teruaki-sato-introduced-by-cubs\n- MLB.com contract: https://www.mlb.com/mets/news/teruaki-sato-cubs-contract\n- abc7chicago: https://abc7chicago.com/post/sources-cubs-agree-6-year-120m-deal-japans-teruaki-sato/20074849/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Sun-Times (Dec. 6)",
+          "url": "https://chicago.suntimes.com/cubs/2026/12/06/cubs-teruaki-sato-mlb-offseason-free-agency-swing-and-miss-outfield-defense",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "MLB.com Sato announcement",
+          "url": "https://www.mlb.com/cubs/news/teruaki-sato-introduced-by-cubs",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "MLB.com contract",
+          "url": "https://www.mlb.com/mets/news/teruaki-sato-cubs-contract",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "abc7chicago",
+          "url": "https://abc7chicago.com/post/sources-cubs-agree-6-year-120m-deal-japans-teruaki-sato/20074849/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 6,
+      "title": "Nightly Recap Longform — Lockout Day 11 Digest (recap_longform)",
+      "tier": 0,
+      "status": "",
+      "angle": "Full Day 11 accounting: quiet Saturday, Rivas/Moncada adds, Alcantara rumors, Sato concerns, NL Central scoreboard.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 6",
+          "text": "🌙 LOCKOUT DAY 11 — CUBS DIGEST\n\nSILENCE ON SATURDAY: No new sessions today, no offers, no breakthrough. The December 17 date is the next time the two sides come to the table. The gap has not moved: MLB wants a salary cap ($258.3M ceiling, $180.2M floor). The MLBPA wants nothing to do with one. The 154-game shortened-season proposal, already dead from Thursday's session, is not coming back. Five quiet days until December 17. Then the holidays. If you're hoping for baseball in April 2027, the next few sessions will tell you whether that's realistic.\n\nTHE MINOR MOVES: Two pre-lockout adds went on the books. Javier Rivas (24), an infielder, arrived from Pittsburgh in exchange for pitcher Zac Leigh — infield depth, cheap, executed before the market froze. Yoan Moncada agreed to a minor league deal with a maximum value of $3.2M in incentives. He's 31. He posted a 2019 season (.315 BA, 25 HRs with Chicago) that most people have forgotten about. This is one last legitimate shot. The Cubs can afford that bet.\n\nROTATION WATCH: Sandy Alcantara is reportedly on the Cubs' trade radar. The complication: he reportedly wants an extension with Miami, and the lockout means nothing moves anyway. But the Cubs' rotation need is real. Five pitchers left in free agency this winter — Imanaga, Gausman, Boyd, Holmes, Peterson. Rogers and Itoh are the only healthy, contracted starters. The staff is a construction zone. Alcantara, a former Cy Young winner, is exactly the type of arm they need to find.\n\nSATO SKEPTICS: The Sun-Times flagged Sato's swing-and-miss tendency this week. It's a legitimate scouting note — K rates from NPB don't translate straight to MLB, and his numbers will almost certainly look worse stateside. Here's what else doesn't translate: 39 home runs, 196 wRC+, an NPB Triple Crown. The Cubs signed a slugger who punishes mistakes. The strikeout rate is the price of that power ceiling. That is a price worth paying.\n\nTHE SCOREBOARD: The Cubs have committed over $240M. The Cardinals finished 77-85 and haven't announced a major-league signing since the lockout began. The Brewers (97-65 last year) added Soroka, Senzatela, and extended Miller. The NL Central is not waiting for the lockout to end — it's already taking shape.\n\n107 days to Opening Day. Assuming there is one.\n\n#Cubs",
+          "posting_time": "11:00 PM CT",
+          "tweet_type": "recap_longform",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 2303
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": {
+        "status": "warning",
+        "claims_checked": 0,
+        "claims_flagged": 2,
+        "errors_corrected": 0
+      },
+      "research": {
+        "facts": "Nightly Recap Longform\n**Compilation of Day 11 stories.** No new facts beyond what's in Stories 1–5.",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 6,
+    "x_posts_count": 6,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 6, Post 6: 2303 chars (over 280 limit)"
+    ],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified",
+      "Story 6: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

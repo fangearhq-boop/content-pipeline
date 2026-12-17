@@ -3,6 +3,163 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 16, 2026
+
+| 2026-12-16 | Former Croatian Tennis Federation CEO handed 18-year ban (ITIA) for allocating wildcards to facilitate match-fixing; Croatian coach also sanctioned; CTA president Zdravko Maric: "surprised and disappointed". Sources: tennisuptodate.com (Dec 16), Yahoo Sports/BBC (Dec 16) | T2 | X×2, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-16 | WTA Adelaide International 2027 entry list — Mirra Andreeva (reigning champion, No. 2) headlines; 10 top-20 WTA players confirmed; Muchova, Kostyuk, Shnaider, Jovic, Bencic, Fernandez, Cirstea, Mertens, Anisimova; Jan 11–16 The Drive Adelaide; 30-player draw, top 2 seeds get bye. Sources: tennis365.com (Dec 16), tennis.com.au official | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-16 | Ons Jabeur 2026 season review — describes year as "new chapter"; two Wimbledon finals (2022/2023), US Open final (2023), still chasing first Slam; Mayar Sherif revival also covered; Arab tennis 2026 year-end feature. Sources: thenationalnews.com (Dec 16, 2026) | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-16 | Six Kings Slam 2026 preview — Dec 27–30 ANB Arena Riyadh; field: Alcaraz/Djokovic/Zverev/Fritz/de Minaur/Medvedev (Sinner replaced due to knee surgery); 3.5M prize pool, M to winner; QF Dec 27, SF Dec 28, Final Dec 30; Netflix broadcast; no ATP ranking points. Sources: tennismajors.com, goal.com, adigitalboom.com, arenahub.sa | T2 | X×2, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-16 | AO 2027 wildcard watch — Kyrgios/Serena Williams/Venus Williams/Draper still awaiting decisions; 2–3 women'''s spots + 1–2 men'''s spots remaining after Dec 15 Cruz Hewitt/Popyrin/Hunter announcement; Kyrgios/Serena "in consideration" (Abdo confirmed); draw Jan 14, main draw Jan 17. Sources: tennisuptodate.com (Dec 16), Yahoo Sports, ausopen.com official | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 15 Cruz Hewitt/Popyrin/Hunter announcement) |
+
+---
+
+## December 15, 2026
+
+| 2026-12-15 | AO 2027 Wildcards — Cruz Hewitt, Popyrin, Hunter announced; Cruz Hewitt (18, son of Lleyton) to make Grand Slam main-draw debut; Popyrin returns from 4-month US Open injury absence; Storm Hunter (9/11 AO wins); 2–3 women's + 1–2 men's wildcards still pending; Kyrgios, Serena Williams, Venus Williams still awaiting decisions; draw Jan 14, main draw Jan 17. Sources: ausopen.com official, abc.net.au, espn.com, tennismajors.com | T1 | X×2, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-15 | Jack Draper training at Rafa Nadal Academy Manacor — alongside Casper Ruud; missed all four 2026 Grand Slams with left arm injury; ranking outside AO 2027 direct-entry cutoff; no wildcard announced yet; second consecutive season ended by same injury; AO 2027 return uncertain. Sources: tennisuptodate.com, tennis365.com | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-15 | WTA Awards 2026 — Rybakina named Player of the Year (2 Slams, No. 5 → No. 1); Zheng Qinwen and Marta Kostyuk also honored; Alex Eala fan vote controversy (millions of Fan Favorite votes allegedly disappeared; Eala videos = 9 of 10 most-watched WTA YouTube clips). Sources: tennisuptodate.com, athlonsports.com | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-15 | Raducanu confirmed for Kooyong Classic (Jan 12–14) — first competitive match since shin fracture Queen's Club June 2026; Kyrgios stepping up comeback in Frankston; both on AO 2027 wildcard short-list. Sources: tennisuptodate.com, flashscore.com | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 13 Kyrgios/Raducanu wildcard story) |
+| 2026-12-15 | Cobolli parts ways with assistant coach Alberto Cammarata + fitness trainer Giulio Rubini (both confirmed Instagram) — 7-match losing streak through Davis Cup; Stefano Cobolli (father) remains head coach; reportedly targeted Juan Carlos Ferrero (chose Ben Shelton instead). Sources: tennis365.com, essentiallysports.com, tenniswatcher.com | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
+## December 14, 2026
+
+| 2026-12-14 | Landaluce wins 2026 Next Gen ATP Finals — defeated Blanch 4–0, 4–2, 3–4(4), 4–2; 5-0 campaign, fewest games lost in NGAF history; second Spaniard to win after Alcaraz 2021; $540,000 (undefeated bonus); Blanch $340,000 runner-up, lowest-ranked finalist in event history. Sources: atptour.com, tennishead.net, tennisuptodate.com, whtc.com | T1 | X×2, FB, Article | Elena Voss; FOLLOW-UP (Dec 13 NGAF final preview) |
+| 2026-12-14 | ATP 2026 year-end rankings — Zverev No. 1 (first year-end No. 1 career); Sinner No. 2; Alcaraz No. 3; Shelton No. 4; Medvedev No. 5; Fils No. 6; Cobolli No. 7; Tiafoe No. 8; Fritz No. 9; Jodar No. 10 (rose 155 places from No. 165, breaks Agassi 28-year record). Sources: atptour.com official, yahoo sports, tennishead.net | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-14 | WTA 2026 year-end rankings — Rybakina No. 1 (started year No. 5); Andreeva career-high No. 2 (WTA Finals champion); Sabalenka No. 3; Gauff No. 4; Pegula No. 5; Swiatek No. 9 (worst year-end since 2020, down 7); Eala +38 biggest riser; Raducanu -79 (shin fracture). Sources: wtatennis.com official, yahoo sports, tennis365.com | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-14 | Brisbane International 2027 full field announced — Jan 3–10 Queensland Tennis Centre; men: Zverev (No. 1), Medvedev (defending), Fritz, De Minaur, Fonseca, Nakashima, Tien; women: Rybakina (No. 1), Sabalenka (3-time champion, chasing three-peat), Andreeva, Pegula, Swiatek, Osaka; Birrell direct entry at No. 47; first time both world No. 1s compete simultaneously. Sources: tennis.com.au official, tennistourtalk.com | T2 | X×2, FB, Article | Elena Voss; FOLLOW-UP (Dec 7 Brisbane field build-up) |
+| 2026-12-14 | United Cup 2027 group draw — Jan 1–10 Perth and Sydney; GB (Raducanu, Fery) in Sydney Group D vs France and Australia; USA (Gauff) in Perth Group A vs Croatia and Kazakhstan; ATP withdrawal rumors reported (potentially final men's edition) — not confirmed by Tennis Australia. Sources: lta.org.uk official, wtatennis.com official, toomanyrackets.com | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
+
+## December 13, 2026
+
+| 2026-12-13 | NGAF Final — Landaluce vs. Blanch at PalaCalafiore Reggio Calabria, 17:00 CET (11:00 AM ET); No. 1 seed Martín Landaluce (ESP, 22) beat Sakamoto 4-0, 3-4(4), 4-2, 4-3(4) in semis; Darwin Blanch (USA, 18) upset Kumstat 1-4, 4-1, 4-3(7), 4-2; Blanch = lowest-ranked finalist in event history; Blanch win would make him third American NGAF champion. Sources: atptour.com, tennismajors.com, tenniswatcher.com | T1 | X×2, FB, Article | Elena Voss; FOLLOW-UP (Dec 12 NGAF semifinals) |
+| 2026-12-13 | Kyrgios and Serena Williams in AO 2027 wildcard consideration — Tennis Australia director Andrew Abdo confirmed both "in consideration"; Kyrgios ranked outside top 900 (returned Dec 12, beat Jasika 6-3); Williams 44/45, last GS singles match US Open 2021, right-knee concern; five wildcards per draw yet to be announced; main draw Jan 17. Sources: particle.news, tenniswatcher.com, tennistonic.com, archysport.com, ticotimes.net | T1 | X×2, FB, Article | Marcus Cole; FOLLOW-UP (Dec 12 Kyrgios comeback) |
+| 2026-12-13 | Cirstea commits to full 2027 WTA season — new quotes + career recap angle; career-best 2026 (fourth WTA title Cluj-Napoca, upset Sabalenka Rome, French Open QF); "Tennis makes me happy"; on AO 2027 entry list; plans to defend Transylvania Open. Sources: tennishead.net, essentiallysports.com, lastwordonsports.com, tenniswatcher.com | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-13 | Djokovic ends 2026 ranked No. 12 — first year-end outside top 10 since 2017 (also No. 12 that year); fell from No. 4 to No. 12 over season; FO R3 exit, US Open R1; enters AO 2027 as No. 11 seed chasing 25th Slam at 39. Sources: sports.yahoo.com (year-end review), wikipedia.org/2026_Novak_Djokovic_tennis_season | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 12 Djokovic AO entry) |
+| 2026-12-13 | Sinner ranking arithmetic — 3,050+ points expire before AO 2027 (2025 autumn-circuit results + 800 AO 2026 SF); 2026 season ~7,950 race points (44-3, six titles inc. Wimbledon); Zverev needs only to finish season to displace Sinner at No. 1 on rolling 52-week table. Sources: tennisuptodate.com, sport.quotidiano.net, aceify.me, wikipedia.org/2026_Jannik_Sinner_tennis_season | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 12 AO entry / Sinner absence) |
+
+---
+
+
+## December 12, 2026
+
+| 2026-12-12 | Kyrgios wins first match back — beat Omar Jasika 6-3 at Tennis Victoria Premier League in Frankston; first competitive match since doping ban for cocaine use; quote "shadow of myself"; three-month ban cut to one after treatment programme; targeting AO wildcard (doubles more likely than singles). Sources: ianslive.in, inshorts.com, deccanherald.com, periskopi.com | T1 | X×2, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-12 | NGAF Semifinals preview — Landaluce (ESP, No. 1 seed) vs. Sakamoto (JPN, first Japanese in NGAF semi); Kumstat (CZE) vs. Blanch (USA, two wins from title); Landaluce unbeaten in round robin; Blanch dramatic comeback vs. Schwaerzler; Semis from 19:00 CET PalaCalafiore; Final Dec 13. Sources: atptour.com official, tennisnow.com, flashscore.com | T2 | X×2, FB, Article | Marcus Cole; FOLLOW-UP (Dec 8-11 NGAF coverage) |
+| 2026-12-12 | AO 2027 entry list released — Zverev No. 1 seed men, Rybakina defending women; Alcaraz No. 2, Djokovic No. 11; Sinner out (knee surgery Nov 24, confirmed by Tennis Australia CEO Abdo); Madison Keys not entered (both 2025 champions absent); Raducanu enters protected ranking No. 38 (shin fracture); Rune enters protected ranking No. 14; 101/103 top women confirmed. Sources: atptour.com, wtatennis.com, tennis365.com, tennisuptodate.com | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Sinner/Keys AO absence) |
+| 2026-12-12 | Djokovic record 22nd Australian Open — eclipses Federer's men's Open-era record; seeded No. 11 at age 39; chasing 25th Grand Slam and 11th AO title. Sources: tennis365.com, jang.com.pk | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-12 | Comeback class AO 2027 — Holger Rune (Achilles, protected ranking No. 14, returned Davis Cup Sep 2026); Emma Raducanu (shin fracture June 2026, protected ranking No. 38); Sebastian Korda (wrist injury, protected ranking); all three entering on protected rankings for Melbourne. Sources: tennismajors.com, flashscore.com, tennisuptodate.com | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
+
+## December 11, 2026
+
+| 2026-12-11 | NGAF Day 3 — Blanch vs. Schwaerzler (Red Group) and Kouamé vs. Sakamoto (Blue Group) for final two semifinal spots; Landaluce (2-0) and Kumstat (2-0) already through; Basile and Cinà eliminated; Semis Dec 12, Final Dec 13. Sources: atptour.com official, tennismajors.com, lastwordonsports.com | T2 | X×2, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 8/9/10 NGAF coverage) |
+| 2026-12-11 | Madison Keys withdraws from 2027 Australian Open — absent from entry list; last played 2026 US Open R3 September; "I'm not pregnant"; working to return soon. With Sinner also out, both 2025 AO champions absent from Melbourne (Jan 12–25). Sources: wtatennis.com official, tennisuptodate.com, The Star Malaysia | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-11 | ATP doubles restructure formally approved — doubles share 20%→15% from 2028; Masters 1000 draws 32→24 teams; ~$9.2M redirected to lower-ranked singles players; softer than leaked 10% proposal; doubles pension ~$6M maintained. Sources: atptour.com official, tennismajors.com, TSN/AP | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-11 | Svitolina "provocation" controversy — Andreeva praised Svitolina in WTA Finals speech; Svitolina called it "a provocation"; coach Stakhovsky: "manipulation"; widespread fan backlash against Svitolina. Context: Ukrainian/Russian tensions on tour. Sources: tennisuptodate.com (×2), essentiallysports.com | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-11 | Kyrgios comeback eve — "miracle" injury breakthrough reported; first competitive match since doping ban Dec 12 Tennis Victoria Premier League Frankston; full road map: Brisbane International Jan 3–10, Kooyong Classic exhibitor Jan 12–14, AO wildcard target. Sources: tennisuptodate.com, tennis365.com, skysports.com, greekcitytimes.com | T2 | X×2, FB, Article | Marcus Cole; FOLLOW-UP (Dec 8 comeback context → Day-before eve piece) |
+
+---
+
+
+## December 10, 2026
+
+| 2026-12-10 | Next Gen ATP Finals Day 2 — Landaluce vs. Blanch marquee Day 2 matchup; Day 1 recap: Landaluce beat Schwaerzler 4-1, 4-2, 4-2 (67 min); Blanch beat Cinà 2-4, 4-2, 4-2, 4-3(5) (comeback from set and 0-3 down); Kouamé beat Basile (5 sets, saving 8 match points); Kumstat beat Sakamoto 4-1, 4-1, 4-1 (50 min, cited as fastest NGAF match ever); Day 2 written as preview (matches at 14:00 CET = 8:00 AM ET). Sources: atptour.com official, tennismajors.com, lapresse.it | T2 | X×2, FB, Article | Elena Voss; FOLLOW-UP (Dec 8/9 NGAF coverage) |
+| 2026-12-10 | Sinner-Cahill split + Magnus Norman coaching era — Darren Cahill departing after 5 Slams together; Magnus Norman (ex-World No. 2, coached Wawrinka to 3 Slams) joins alongside Vagnozzi in 2027; Sinner had right knee surgery Nov 24 (iliotibial band); official AO 2027 withdrawal (Jan 12–25); return target clay season earliest. Sources: SI, tennisnow.com, tennisuptodate.com, tenngrand.com | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-10 | WTA 2027 calendar — 55 events, 26 countries; new Manila WTA 250 in November (Asian swing, week before WTA Finals); WTA Finals to Charlotte NC (majority sources; flag one Indian Wells outlier); mandatory WTA 500s cut from 6 to 4; equal prize money milestone. Sources: tennisuptodate.com, tennismajors.com, tennistourcalendar.com, gmanetwork.com | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-10 | Alex Eala Manila homecoming dilemma — Manila WTA 250 (Nov 2027) falls one week before WTA Finals; ranking points will NOT count toward Finals qualification due to cutoff timing; Eala (20, Caloocan City) faces choice between home crowd and Finals chase; January WTA 125 wildcard offer reportedly in play. Sources: tennis365.com (2 articles), sunstar.com.ph, tennisuptodate.com | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-10 | NGAF future host search — no confirmed host beyond 2026; Saudi Arabia triggered opt-out clause after 5 years hosting; Italy (Reggio Calabria) won rights on short notice for 2026 only; ATP statement "further updates to come"; Yahoo Sports reports 3 cities in running (names unconfirmed). Sources: atptour.com official, sportcal.com, Yahoo Sports | T2 | X×2, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
+
+## December 9, 2026
+
+| 2026-12-09 | Kyrgios vs. Pat Cash controversy — Cash publicly accused Kyrgios of "drunken tirade of unprovoked misogynistic abuse" at Virgin Hotels charity event Las Vegas; Kyrgios denied it, called Cash "clout chaser," raised legal action, apologized to Bouchard clarifying she was NOT Cash's referenced woman; Kyrgios says witnesses contradict Cash's account; timing: 3 days before Kyrgios comeback at NGAF. Sources: tennisuptodate.com, tennis365.com, nst.com.my, greekcitytimes.com | T1 | X×2, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-09 | 2027 Australian Open entry list — Alexander Zverev seeded No. 1 (career first); Jannik Sinner not on entry list (no official reason stated); tournament runs Jan 12–25 Melbourne. Sources: tennisnerd.net, aljazeera.com, tennisuptodate.com | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-09 | Iva Jovic WTA biggest win improvement 2026 — OptaAce: Jovic led all WTA players in year-over-year win improvement; went from 1 win in 2025 to 23 wins in 2026 (22-win jump); 19 years old from Scottsdale AZ; ranked No. 44 world. Sources: tennis365.com (OptaAce), Wikipedia, WTA By The Numbers | T2 | X×2, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-09 | Camila Giorgi 2027 comeback with Marco Panichi — WTA confirmed Nov 16 Giorgi will return to WTA Tour 2027; partnering with fitness coach Marco Panichi (worked with Djokovic and Sinner); Giorgi career-high No. 26, Wimbledon QF 2021, retired 2024; now 32. Sources: wtatennis.com official (Nov 16), tennisuptodate.com, tennis365.com | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-09 | ATP OneVision $350M player compensation 2028 — ATP to increase player compensation by $350M+ through OneVision framework effective 2028; top 100 projected $1.1M+ minimum (up 39% from 2025); $26M pension fund; doubles schedule cut shelved after player opposition; ATP Ventures also approved. Sources: atptour.com official, tennismajors.com, tennisnow.com, tennisuptodate.com | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 7 year-end coverage mentioned rankings → standalone compensation story) |
+
+---
+
+## December 8, 2026
+
+| 2026-12-08 | Nick Kyrgios comeback — first competitive tennis since cocaine doping ban (Mallorca June 22; ban expired Sept 4); Dec. 12 Melbourne "State vs. State" exhibition with Ebden/Perez/Sharma (NSW/WA); targeting AO 2027 wildcard. Sources: malaymail.com, tennisuptodate.com, enca.com (all Dec 4, 2026) | T1 | X, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-08 | Musetti Davis Cup redemption — Italy beats Spain 2-1 in Bologna final Nov. 29; Musetti 5-0 (3 singles, 2 doubles); beats Jodar 6-7(4) 6-2 6-1; clinches with Vavassori over Alcaraz/Granollers 6-2 7-5; quote "After the injury in Australia, I was almost depressed"; Italy 4th consecutive title (first since USA 1968-72); Musetti ranking slipped to No. 27. Sources: aljazeera.com, atptour.com, tennisuptodate.com, flashscore.com | T2 | X, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-08 | Next Gen ATP Finals Day 1 preview — event opens Dec. 9 PalaCalafiore Reggio Calabria; Day 1 sessions 14:00 + 19:30 CET; Landaluce No. 1 seed, Kouamé (18, youngest qualifier), Blanch USA, Basile home wildcard; format: no-ad, shot clock, let played; Final Dec. 13. Sources: atptour.com, Wikipedia NGAF 2026 | T2 | X, FB, Article | Marcus Cole; FOLLOW-UP (Dec 1→5→6→7 coverage → Day 1 preview) |
+| 2026-12-08 | Diana Shnaider Evans exhibition + Alcaraz/Sinner challenge — Nov. 27 St. Petersburg modified-rules exhibition (Shnaider: doubles tramlines; Evans: singles only + 1 serve); Shnaider wins; says "any ATP top-500 player could beat WTA No. 1"; challenges Alcaraz/Sinner to same format; Oliynykova criticized Gazprom-linked event. Sources: tennisuptodate.com, tennis365.com, essentiallysports.com | T2 | X, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-08 | Djokovic confirms 2027 AO — plans to play Australian Open hunting Grand Slam No. 25; 2026 season 21-10 record, AO final, Wimbledon SF; ranked No. 12; Six Kings Slam Dec. 27-30 Riyadh warm-up; targeting 2028 LA Olympics. Sources: tennis365.com, newsbytesapp.com (Dec 5, 2026), bleacherreport.com | T2 | X, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
+## December 7, 2026
+
+| 2026-12-07 | ATP year-end No. 1 — Alexander Zverev claims first career year-end No. 1; full top 10: Zverev, Sinner, Alcaraz, Shelton, Medvedev, Fils, Cobolli, Tiafoe, Fritz, Jodar; three first-timers (Fils, Cobolli, Jodar). Sources: atptour.com official, Yahoo Sports, tennishead.net | T2 | X, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-07 | WTA year-end rankings — Rybakina No. 1 (8,099 pts), Andreeva career-high No. 2 after WTA Finals win, Sabalenka No. 3, Swiatek drops to No. 9 from No. 2 at 2025 year-end (42-16 record, one title: Toronto); Andreescu resurgence noted. Sources: wtatennis.com official, tennisuptodate.com, khelnow.com | T2 | X, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-07 | Next Gen ATP Finals draw confirmed — draw done Dec. 7; Landaluce (No. 1, ESP) Group A; Kouamé (No. 2, FRA, 18 — youngest qualifier ever) Group B; Blanch (No. 5, USA); Basile (ITA wildcard); event Dec. 9–13 PalaCalafiore Reggio Calabria; Sakamoto (JPN) also in field. Sources: 2026 NGAF Wikipedia, atptour.com, Sky Sport Italia | T2 | X, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 5 field, Dec 6 draw day preview → draw confirmed) |
+| 2026-12-07 | Wawrinka retirement reflections — Stan Wawrinka (Oct 27 final match, Basel vs. Lehecka) describes "three days alone in a hotel" as the moment he knew; 3 Slams (AO 2014, RG 2015, USO 2016), 590 wins, career-high No. 3, 24-year career, retired at 41. Sources: atptour.com retirement announcement, atptour.com Basel farewell, Sky Sports, flashscore | T2 | X, FB, Article | Elena Voss; NEW STORY (follow-up to Oct retirement; Dec reflection interview) |
+| 2026-12-07 | 2027 Australian Open preview — Rybakina defends AO title + 2,000 pts (largest Jan defense on tour); Andreeva (No. 2) seeks first Slam; Swiatek (No. 9) needs restart; Zverev enters as ATP No. 1 hunting first AO title; Sinner (No. 2), Alcaraz (No. 3) top men's field; wildcards (Jones, Sweeny etc.) from Dec 5 coverage. Sources: khelnow.com, atptour.com, wtatennis.com | T2 | X, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
+## December 6, 2026
+
+| 2026-12-06 | Sorana Cirstea reverses retirement — Instagram post Dec 4: "So see you a bit more on the court in 2027!" after career-best 2026 season (first WTA top 20, WTA 1000 SF loss to Gauff, year-end No. 16). Sources: WTA Tennis official (wtatennis.com), tennisuptodate | T2 | X, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-06 | Brisbane International 2027 field — Rybakina (No. 1) leads women's draw; Swiatek makes Brisbane debut (chose over United Cup); Osaka returns (5th appearance, first since 2024); men's: Zverev (No. 1), Medvedev (defending champ), de Minaur. Jan. 3–10 Queensland Tennis Centre. Sources: WTA Tennis official, tennistourtalk, essentiallysports | T2 | X, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-06 | Six Kings Slam update — Medvedev (not Tien) confirmed as Sinner replacement for rescheduled Dec. 27–30 Riyadh event; full field: Alcaraz, Djokovic, Zverev, Fritz, de Minaur, Medvedev; Netflix exclusive; Sinner targeting spring clay. Sources: puntodebreak.com, tennisuptodate.com (Nov 29) | T2 | X, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 2 Tien replaces Sinner for original Oct date → Dec event has Medvedev) |
+| 2026-12-06 | Alex Eala WTA court time record — 117h10m on WTA Tour courts in 2026 (OptaAce), more than any other player; career-high No. 15 (started at No. 53); DC Open title; Wimbledon 4R (career-best Slam); first Philippine player in WTA top 100 since records began 1975. Sources: tennis365.com (OptaAce), heavy.com, WTA official | T2 | X, FB, Article | Elena Voss; NEW ANGLE (Dec 4 year-end wrap mentioned No. 15 → dedicated court-time record profile) |
+| 2026-12-06 | Next Gen ATP Finals draw day preview — draw ceremony Dec. 7 at PalaCalafiore, Reggio Calabria; event Dec. 9–13; matchup angles: Landaluce (No. 1 seed) vs. Blanch (USA), youngest qualifier ever Kouamé (FRA, 18), wildcard Basile (ITA) on home soil; sessions Dec 9 at 14:00+19:30 CET; final Dec. 13. Sources: ATP Tour official, tennistemple.com | T2 | X, FB, Article | Marcus Cole; FOLLOW-UP (Dec 1 field, Dec 4 preview, Dec 5 format/seedings → draw day preview) |
+
+---
+
+
+## December 5, 2026
+
+| 2026-12-05 | 2027 AO wildcards — Tennis Australia confirms first six main-draw wildcards (Nov. 29): Emerson Jones (18, AUS) + Dane Sweeny (AUS) win domestic Pro Tour points race; Basavareddy (USA) + Shimabukuro (JPN) win Asia-Pacific Play-off; Brantmeier (USA) first AO main draw; Shi Han (CHN). Sources: ausopen.com official, tennis365, tennisuptodate | T2 | X, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-05 | 2027 ATP coaching carousel — Shelton adds Ferrero (Nov. 2, alongside father Bryan); Ruud hires Ferrer (Nov. 7, first coach outside father Christian); FAA teams with Ljubičić. Sources: ny1.com (Shelton), tennisuptodate, tennis365 | T2 | X, FB, Article | Elena Voss; FOLLOW-UP (Dec 3 Sinner/Norman → broader carousel roundup) |
+| 2026-12-05 | ATP Coach of Year nominees controversy — 3 of 6 nominees are father-son pairs (Cobolli Sr./Flavio, Bryan Shelton/Ben, Zverev Sr./Alexander); coach behind Jodar's historic 155-spot jump to No. 10 not nominated; coaches vote; ceremony Dec. 14. Sources: atptour.com official, tennisuptodate, profootballnetwork | T2 | X, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-05 | Next Gen ATP Finals 4 days out — Dec. 9-13 PalaCalafiore Reggio Calabria; format explainer (no-ad scoring, shot clock, service let played); seedings: Landaluce No. 1 (ESP), Blanch (USA), Kouamé (FRA — youngest qualifier ever), Sakamoto (JPN), Cina, Kumstat, Schwärzler, Basile (wildcard); Tien ineligible; final Dec. 13. Sources: ATP Tour official, Wikipedia | T2 | X, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 1 field, Dec 4 preview → format/seedings explainer) |
+| 2026-12-05 | Pegula/Andreeva hot-mic arc — WTA Finals practice (Nov. ~5) Pegula caught calling Andreeva "a diva" + questioning Martinez coaching (also called her "wonderful" and "smart"); WTA chair Camillo apologised, footage removed; Pegula contacted Andreeva; Andreeva posted joint photo "DIVAS"; Pegula replied "Divas in Chanel." Sources: Al Jazeera, gulfnews, tennisuptodate, tennismajors | T2 | X, FB, Article | Elena Voss; NEW STORY |
+
+---
+
+
+## December 4, 2026
+
+| 2026-12-04 | WTA 2026 Player Awards nominees — Player of Year shortlist: Rybakina, Andreeva, Sabalenka, Svitolina, Noskova; Rybakina favourite (AO + US Open, year-end No. 1); Andreeva (Roland Garros + WTA Finals, 55 wins, age 19) has strong case; Eala Most Improved (No. 15, up from 50); Bejlek Newcomer; Zheng + Andreescu Comeback; Siniaková doubles No. 1 record 6th time; winners Dec. 14. Sources: WTA official, tennis365, tennisuptodate | T1 | X, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-04 | United Cup 2027 draw — Great Britain Group D Sydney vs. France + Australia; Raducanu (comeback from June leg injury) + Fery (No. 185 → No. 34) lead squad; Ken Rosewall Arena Jan. 2-6; 18 nations, 6 groups; Gauff/Shelton USA Perth; Rune Denmark Perth; Noskova Czechia Sydney; Świątek not competing (chose Brisbane). Sources: LTA official, WTA draws, tennisuptodate | T2 | X, FB, Article | Marcus Cole; FOLLOW-UP (Dec 1 Raducanu United Cup mention → dedicated draw feature) |
+| 2026-12-04 | Alcaraz December schedule — São Paulo exhibition vs. Fonseca Dec. 12 at Allianz Parque (Palmeiras stadium); rematch of 2025 Miami exhibition (Alcaraz won); Six Kings Slam Dec. 27-30 Riyadh (Djokovic, Zverev, Fritz, de Minaur, Tien); then AO defence Jan. 17. Sources: tennisuptodate, tenniswatcher, tennis365, puntodebreak | T2 | X, FB, Article | Ryan Calloway; NEW ANGLE (Dec 2 Six Kings field → full December schedule) |
+| 2026-12-04 | Next Gen ATP Finals preview — Dec. 9-13 PalaCalafiore Reggio Calabria; 8 players: Landaluce (ESP), Blanch (USA), Kouamé (FRA — youngest qualifier ever), Sakamoto (JPN), Cina (ITA), Kumstat (GER), Schwärzler (AUT), Basile (ITA wildcard); defending champion Tien age-ineligible; no-ad scoring format. Sources: ATP Tour official, Wikipedia 2026 Next Gen ATP Finals | T2 | X, FB, Article | Elena Voss; FOLLOW-UP (Dec 1 field set → event 5 days away preview) |
+| 2026-12-04 | WTA 2026 year-end rankings wrap — Rybakina No. 1 (first time, AO + US Open); Andreeva No. 2 (7,806 pts, Roland Garros + WTA Finals); Sabalenka No. 3 (6,685 pts); Świątek No. 9 (worst year-end since 2020); Siniaková doubles No. 1 record 6th time; Eala career-high No. 15; season ended Nov. 22. Sources: WTA official year-end rankings wrap, Wikipedia 2026 WTA Tour, tennis365 | T2 | X, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
+## December 3, 2026
+
+| 2026-12-03 | Rafael Jodar's historic rise — climbed 155 spots from No. 165 to No. 10, biggest year-end Top 10 rise in ATP Rankings history; broke Agassi's 1998 record (104 spots); 45 wins, Grand Prix Hassan II title, Roland Garros QF, Shanghai Masters 1000 final; first debut-year ATP Finals qualifier; Breakthrough of the Year frontrunner. Sources: ATP Tour official, Tennis Now, TennisUptoDate | T1 | X, FB, Article | Marcus Cole; NEW ANGLE (2026-12-02 S4: ATP Awards nominees → dedicated Jodar profile) |
+| 2026-12-03 | Sinner names Magnus Norman as new coach — Cahill ends after 5 Slams together (partnership since June 2022); Norman (former world No. 2, Wawrinka's 3-Slam coach) joins alongside Vagnozzi; starts December; Sinner out of AO 2027 (knee surgery); targets spring clay return. Sources: Tennis Majors, Yahoo Sports, Punto de Break, Tennis UpToDate | T1 | X, FB, Article | Elena Voss; NEW STORY (coaching change announced Nov 6 — first dedicated coverage) |
+| 2026-12-03 | Mirra Andreeva 2026 season review — 4 titles (Adelaide, Linz, Roland Garros, WTA Finals); 55 wins (most on tour); youngest WTA Finals champion since Sharapova 2004; first no-dropped-set WTA Finals since Swiatek 2023; year-end No. 2 (7,806 pts), age 19. Sources: WTA Tennis official, Wikipedia, Tennis Watcher | T2 | X, FB, Article | Ryan Calloway; NEW ANGLE (Nov 24 WTA Finals result → full season narrative) |
+| 2026-12-03 | World Tennis League Bengaluru preview — Dec 17-20, SM Krishna Tennis Stadium; teams Eagles/Falcons/Hawks/Kites; Kyrgios vs Bublik opposing sides Dec 18; Svitolina vs Bencic; Badosa, Plíšková, Nagal, Bhosale also competing; championship final Dec 20. Sources: ANI News, India Sports Hub, TennisUptoDate | T2 | X, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-03 | Arthur Fery 2026 season review — rose from No. 185 to No. 34; Wimbledon semifinal; beat year-end No. 1 Zverev at Davis Cup Finals QF at age 20; ATP Breakthrough of the Year nominee; most complete GB men's season in a generation. Sources: TennisUptoDate (Breakthrough nominees), TennisTemple | T2 | X, FB, Article | Elena Voss; NEW ANGLE (prior coverage event-specific → full season retrospective) |
+
+---
+
+## December 2, 2026
+
+| 2026-12-02 | Jannik Sinner ruled out of 2027 Australian Open — knee surgery in Finland; Tennis Australia CEO Andrew Abdo confirmed withdrawal; recovery estimate four to six months; targets spring clay-court return; AO field now wide open with Alcaraz defending, Zverev at No. 1, Djokovic chasing history. Sources: ESPN, Al Jazeera, TNT Sports, Tennis Watcher, Second Serve Aces | T1 | X, FB, Article | Elena Voss; FOLLOW-UP (2026-12-01 S5: AO preview with Sinner question → confirmed out) |
+| 2026-12-02 | Six Kings Slam field update — Sinner replaced by Learner Tien; Dec 27-30 Riyadh; full field: Alcaraz, Djokovic, Zverev, Fritz, de Minaur, Tien; $6 million for the winner; no ATP points. Sources: Tennis Now, Tennis Temple | T2 | X, FB, Article | Marcus Cole; FOLLOW-UP (2026-12-01 S3: Six Kings Slam preview → Tien replaces Sinner) |
+| 2026-12-02 | Carlos Alcaraz wins ATP Finals, completes all four Grand Slams + ATP Finals — beat Zverev 6-2, 7-6(9-7) in Turin Nov 22; first Spaniard to win ATP Finals since Corretja 1998; joins Federer, Djokovic, Agassi as only men to win all four Slams + ATP Finals; age 23. Sources: Al Jazeera, ATP Tour official, Wikipedia 2026 ATP Finals | T2 | X, FB, Article | Ryan Calloway; FOLLOW-UP (prior run Alcaraz mentions → dedicated career milestone feature) |
+| 2026-12-02 | 2026 ATP Awards Week nominees — Breakthrough: Rafael Jodar, Arthur Fery (Davis Cup heroes); Edberg Sportsmanship: Monfils and Wawrinka in their final season; Coach of the Year: 3 of 6 nominees are fathers coaching sons; Tournament awards: Shanghai (Masters 1000), Doha (500), Almaty (250). Sources: Tennisnerd.net, Tennis Majors, ATP Tour official | T2 | X, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-02 | Monfils and Wawrinka farewell — final matches at "One Last Backhand" Geneva exhibition Dec 19; Federer and Murray join for doubles; both nominated for Edberg Sportsmanship Award; Monfils 13 ATP titles, Wawrinka 3 Slams (AO 2014, RG 2015, USO 2016). Sources: TennisUpToDate, SF Chronicle, Gulf News, Outlook India | T2 | X, FB, Article | Marcus Cole; FOLLOW-UP (mention of retirement → dedicated farewell feature) |
+
+---
+
 ## December 1, 2026
 
 | 2026-12-01 | Emma Raducanu confirms return at 2027 United Cup in Sydney (Jan 2-6); six months out with leg injury since Queen's Club final loss to Vekic June 2026; ranking ~106, protected ranking 38; GB Group D vs France and Australia at Ken Rosewall Arena; Arthur Fery also confirmed. Sources: Tennis Majors, Sky Sports, LTA official | T2 | X, FB, Article | Ryan Calloway; NEW STORY |

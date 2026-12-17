@@ -1,0 +1,362 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-10",
+  "compiled_at": "2026-12-10T11:16:48.740563+00:00",
+  "niche": {
+    "brand_name": "Hoop Heroes",
+    "brand_short": "HH",
+    "content_prefix": "nba-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "NBA Cup Final — Celtics vs. Spurs, Dec. 11 at Hinkle Fieldhouse",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Game preview, matchup breakdown, Tatum vs. Wembanyama storyline",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Tatum: 33 PTS on the Hawks. Wemby: 35/14 on the Grizzlies.\n\nThe NBA Cup Final is SET. 🏆\n\nCeltics vs. Spurs. Friday. 8 PM ET. Hinkle Fieldhouse.\n\n#Celtics #Spurs #NBAcup",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Celtics",
+            "#Spurs",
+            "#NBAcup"
+          ],
+          "char_count": 168
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The NBA Cup Final goes to Hinkle Fieldhouse in Indianapolis.\n\n9,100 seats. Historic gym. Wemby vs. Tatum.\n\nFriday 8 PM ET on Prime Video. #NBAcup #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NBAcup",
+            "#HoopHeroes"
+          ],
+          "char_count": 157
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-nba-cup-final-celtics-spurs-preview.html",
+        "headline": "NBA Cup Final Preview: Celtics vs. Spurs Set for Historic Hinkle Fieldhouse",
+        "word_count": 564
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "NBA Cup Final Preview\n\n**Image 1-A** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Jayson Tatum Boston Celtics\" / \"Victor Wembanyama San Antonio Spurs\"\n- **Concept:** Split image — Tatum on left, Wembanyama on right, centered NBA Cup trophy graphic in between. Bold headline: \"CUP FINAL IS SET\" with \"DEC 11 • HINKLE FIELDHOUSE\" subtext.\n- **Status:** not_started\n\n**Image 1-B** (Article hero — 1200x630)\n- **Photo source:** imagn\n- **Search terms:** \"Hinkle Fieldhouse Butler University\" / \"Victor Wembanyama San Antonio Spurs\"\n- **Concept:** Wide-angle exterior or interior shot of Hinkle Fieldhouse with NBA Cup branding overlay\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "nba.com",
+          "url": "https://www.nba.com/news/emirates-nba-cup-live-updates-semifinals-december-8",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "fieldlevelmedia.com",
+          "url": "https://fieldlevelmedia.com/nba/nba-cup-title-game-headed-to-indys-hinkle-fieldhouse-in-december/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "13-Game NBA Thursday — Big Matchups Include Nuggets at Warriors, Lakers at Jazz",
+      "tier": 1,
+      "status": "",
+      "angle": "Biggest games to watch, players to track",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "13 NBA games tonight. Can't miss ones:\n\n🏀 Nuggets at Warriors — 10 PM ET\n🏀 Lakers at Jazz — 10 PM ET\n🏀 Knicks vs. Hornets — 7 PM ET\n\nWho are you watching? #NBA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NBA"
+          ],
+          "char_count": 159
+        },
+        {
+          "label": "Post 2-2",
+          "text": "The Bucks are 5-19.\n\nTonight is another chance to stop the bleeding.\n\n13 games on the NBA Thursday slate. Tip-off starts 7 PM ET. #Bucks #NBA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Bucks",
+            "#NBA"
+          ],
+          "char_count": 141
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-nba-thursday-13-game-slate-preview.html",
+        "headline": "NBA Thursday Preview: 13-Game Slate Features Nuggets-Warriors, Lakers-Jazz and More",
+        "word_count": 528
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "13-Game Thursday Slate\n\n**Image 2-A** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Nikola Jokic Denver Nuggets\" / \"Stephen Curry Golden State Warriors\"\n- **Concept:** Jokic vs. Curry collision imagery, \"TONIGHT'S BIGGEST GAME\" header, game time and network watermark\n- **Status:** not_started\n\n**Image 2-B** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"LeBron James Los Angeles Lakers\"\n- **Concept:** LeBron game-action shot with \"13 GAMES TONIGHT\" banner, tip-off time tiles listed below\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "hoopmetrics.app",
+          "url": "https://hoopmetrics.app/games",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nba.com",
+          "url": "https://www.nba.com/games?date=2026-12-10",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Warriors Actively Shopping Porzingis Ahead of Dec. 15 Trade Window",
+      "tier": 1,
+      "status": "",
+      "angle": "Dec. 15 window preview, Warriors outlook, potential landing spots",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "The Warriors are determined to trade Porzingis.\n\nDecember 15 is the key date. His $20M expiring deal is the trade chip.\n\nGS already turned down the Bucks. Market is opening. #Warriors #NBATradeRumors",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Warriors",
+            "#NBATradeRumors"
+          ],
+          "char_count": 199
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Dec. 15 is 5 days away — when most offseason signees become trade-eligible.\n\nWarriors. Clippers. Pelicans. Kings.\n\nEveryone's getting ready to deal. #NBA #NBATradeRumors",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NBA",
+            "#NBATradeRumors"
+          ],
+          "char_count": 169
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-warriors-porzingis-trade-rumors-december-15.html",
+        "headline": "Warriors Determined to Trade Porzingis as December 15 Trade Window Approaches",
+        "word_count": 515
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Warriors / Porzingis\n\n**Image 3-A** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Kristaps Porzingis Golden State Warriors\"\n- **Concept:** Porzingis in Warriors jersey, trade rumor graphic with clock reading \"DEC 15\" and \"TRADE WINDOW OPENS\" text overlay\n- **Status:** not_started\n\n**Image 3-B** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Stephen Curry Golden State Warriors\"\n- **Concept:** Curry pensive/sideline shot, \"WARRIORS TRADE DEADLINE MOVES\" headline, Porzingis name and $20M value stat\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "abc7news.com",
+          "url": "https://abc7news.com/post/sources-warriors-exploring-options-trade-center-kristaps-porzingis/19965502/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "bleacherreport.com",
+          "url": "https://bleacherreport.com/articles/25530893-new-warriors-trade-rumors-update-teams-approach-kristaps-porzingis-after-health-update",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nbcsportsbayarea.com",
+          "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/what-potential-warriors-mavs-porzingis-trade-would-look-like/1134861/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Jalen Williams Out Long-Term — Thunder Leaning on Depth",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Thunder's injury situation, Shai Gilgeous-Alexander carrying the load, Western Conference implications",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Thunder update:\n\nJalen Williams — fractured fibula + dislocated ankle. Surgery. No timeline.\nCason Wallace — out for the season.\n\nSGA is on his own. #Thunder #NBAInjuries",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Thunder",
+            "#NBAInjuries"
+          ],
+          "char_count": 170
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-thunder-jalen-williams-injury-sga.html",
+        "headline": "Thunder's Title Defense Tested: Jalen Williams Out Long-Term, SGA Carries the Load",
+        "word_count": 498
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Jalen Williams Injury\n\n**Image 4-A** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Jalen Williams Oklahoma City Thunder\"\n- **Concept:** Williams in OKC uniform, injury update graphic overlay, \"OUT LONG-TERM\" text\n- **Status:** not_started\n\n**Image 4-B** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Shai Gilgeous-Alexander Oklahoma City Thunder\"\n- **Concept:** SGA in action, \"SGA CARRIES THE LOAD\" headline, season record context in corner\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "bleacherreport.com",
+          "url": "https://bleacherreport.com/articles/25520760-jalen-williams-injury-update-latest-thunder-stars-timeline-return-after-surgery",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nba.com",
+          "url": "https://www.nba.com/news/thunders-jalen-williams-has-fractured-leg-dislocated-ankle-and-will-need-surgery",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "NBA Trade Deadline Countdown — Key Names and Dec. 15 Eligibility Date",
+      "tier": 2,
+      "status": "",
+      "angle": "Dec. 15 eligibility guide, players most likely to be moved",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "5 names to watch when the NBA trade market opens Dec. 15:\n\n🔸 Porzingis (Warriors)\n🔸 Brook Lopez (Clippers)\n🔸 Mathurin (Pelicans)\n🔸 Randle (Nets)\n🔸 Jalen Smith (Bulls)\n\nTrade season is here. #NBA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#NBA"
+          ],
+          "char_count": 194
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-nba-december-15-trade-eligibility-preview.html",
+        "headline": "NBA Trade Season Opens December 15: Five Names to Watch as the Market Heats Up",
+        "word_count": 617
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Dec. 15 Trade Eligibility\n\n**Image 5-A** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Kristaps Porzingis Golden State Warriors\"\n- **Concept:** Porzingis with five player headshot tiles below (Lopez, Mathurin, Randle, Smith), \"TOP TRADE TARGETS — DEC. 15\" header\n- **Status:** not_started\n\n**Image 5-B** (Social — 1080x1350)\n- **Photo source:** imagn\n- **Search terms:** \"Brook Lopez Los Angeles Clippers\"\n- **Concept:** Lopez in Clippers uniform, trade market preview graphic, \"TRADE WINDOW OPENS IN 5 DAYS\" countdown\n- **Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/nba/articles/clippers-want-first-round-pick-092048611.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "bleacherreport.com",
+          "url": "https://bleacherreport.com/articles/25543586-new-bulls-trade-rumors-uncover-high-asking-price-jalen-smith-ahead-2027-nba-deadline",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

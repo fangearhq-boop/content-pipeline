@@ -2,6 +2,468 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2026-12-15
+
+### STORY 1: PNC Championship Preview — Koepka Debuts, Tiger Woods Out
+- **Tier:** 1
+- **Category:** PNC Championship / Brooks Koepka / Bob Koepka / Tiger Woods / Charlie Woods / Ritz-Carlton Golf Club / Orlando
+- **Key facts:** Dec 19-20 at Ritz-Carlton Golf Club Orlando; Koepka plays with father Bob first time; Tiger/Charlie Woods sit out (foot injury); 36-hole shotgun format; 20 teams; defending champs Mike/Shaun Weir
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: LIV Golf Bankruptcy Jan. 7 Hearing — Creditor Vote Dec 28, DJ Seeks $42M+
+- **Tier:** 1
+- **Category:** LIV Golf / Bankruptcy / Jon Rahm / Dustin Johnson / Talor Gooch / New Jersey Court / PIF / Creditors
+- **Key facts:** Jan. 7 liquidation confirmation hearing NJ; creditor plan vote Dec 28; DJ claims $42M+; Talor Gooch $25M+; $30M settlement pool from Saudi PIF; PIF holds $495M secured debt; pennies-on-dollar recovery
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: Scheffler Poised for Record 5th Straight PGA Tour POY
+- **Tier:** 1
+- **Category:** Scottie Scheffler / PGA Tour POY / Byron Nelson Award / Tiger Woods / Matt Fitzpatrick / Cameron Young
+- **Key facts:** Announcement imminent (ballot closed Dec 4); 5th straight would tie Tiger Woods record (2001-2003); Scheffler won Byron Nelson Award (67.86 scoring average); 13 top-10s; 20 starts; 1 missed cut
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Rahm Wins Abu Dhabi Championship; DeChambeau and Garcia Also Back
+- **Tier:** 2
+- **Category:** Jon Rahm / Bryson DeChambeau / Sergio Garcia / Abu Dhabi Championship / DP World Tour / LIV Golf returns
+- **Key facts:** Rahm wins Abu Dhabi (first post-LIV DP World Tour start); beats Hatton by 2 shots; McIlroy third at Yas Links; DeChambeau rejoined DP World Tour (US Open exemption); Garcia rejoining 2027 PGA Tour circuit
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Jeeno Thitikul's CME Three-Peat — LPGA History at Tiburon
+- **Tier:** 2
+- **Category:** Jeeno Thitikul / CME Group Tour Championship / LPGA / Nelly Korda / Sorenstam career earnings
+- **Key facts:** Thitikul won 2024, 2025, 2026 CME (three-peat first ever); 65 final round; 2-shot win; surpassed Sorenstam on LPGA career money list ($24.29M); 5th LPGA title in 2026
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+## 2026-12-14
+
+### STORY 1: Woad and Fitzpatrick Win Grant Thornton Invitational at 28-Under
+- **Tier:** 1
+- **Category:** Grant Thornton Invitational / Lottie Woad / Alex Fitzpatrick / LPGA / PGA Tour / Tiburón Naples / Esther Henseleit / Jacob Bridgeman
+- **Key facts:** Woad/Fitzpatrick -28, rounds 59-64-65; closing 65 (7-under); beat Henseleit/Bridgeman by 2; Yin/Bhatia third at -25; ties 2025 Novak/Coughlin tournament record; $515K each; Fitzpatrick sealed with long putt on 18
+- **Byline:** Ryan Calloway
+- **Status:** COMPLETE
+
+### STORY 2: 2027 PGA Tour Schedule — Hawaii Dropped for First Time in 56 Years, Sentry to Torrey Pines
+- **Tier:** 1
+- **Category:** PGA Tour / 2027 Schedule / The Sentry / Torrey Pines / Hawaii / Kapalua / American Express / Sony Open / PGA Tour Champions
+- **Key facts:** 36-event schedule; no Hawaii (first time since 1971); The Sentry relocates to Torrey Pines Jan 27-30; American Express opens season Jan 21-24; Sony Open becomes Champions Tour event; Sentry Insurance extends sponsorship
+- **Byline:** Jake Torres
+- **Status:** EVERGREEN
+
+### STORY 3: Scheffler Chasing Fifth Straight PGA Tour Player of the Year
+- **Tier:** 1
+- **Category:** Scottie Scheffler / PGA Tour POY / Tiger Woods / Matt Fitzpatrick / Cameron Young / Byron Nelson Award
+- **Key facts:** Ballot closed Dec 4; announcement imminent; 5th straight would match Tiger Woods record; Scheffler: 13 top-10s/20 starts/1 missed cut/Byron Nelson Award; Fitzpatrick 3 PGA Tour wins; Young won The Players; Scheffler overwhelming favourite
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: LIV Golf January Liquidation Plan — $45M+ Owed to Players, Pennies on Dollar Recovery
+- **Tier:** 2
+- **Category:** LIV Golf / Bankruptcy / Liquidation / PIF / New Jersey Court / Jon Rahm / Bryson DeChambeau / Talor Gooch
+- **Key facts:** Jan 7, 2027 disclosure statement hearing; $45M+ owed to 14 players (Rahm $7.5M, DeChambeau $5.7M, Gooch $25M claim); PIF holds $495M secured loan; unsecured creditors recover pennies on dollar; $15.6M exec retention pre-filing under scrutiny
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: DeChambeau and Garcia Lead Post-LIV Returns to European Tour
+- **Tier:** 2
+- **Category:** Bryson DeChambeau / Sergio Garcia / DP World Tour / European Tour / LIV Golf Collapse / post-LIV / Nedbank Challenge
+- **Key facts:** DeChambeau: first DP World Tour start in ~6 years at Nedbank Challenge, South Africa; opening 72, tied 38th; Garcia confirms DP World Tour 2027 return, open to PGA Tour; DeChambeau $5.7M LIV creditor claim
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+---
+
+## 2026-12-13
+
+### STORY 1: Grant Thornton Invitational Final Round — Woad and Fitzpatrick Lead at 21-Under
+- **Tier:** 1
+- **Category:** Grant Thornton Invitational / LPGA / PGA Tour / Lottie Woad / Alex Fitzpatrick / Tiburón Naples Florida / Kiara Romero / Jackson Koivun
+- **Key facts:** Final round Sunday Tiburón Golf Club Naples FL; Woad/Fitzpatrick 21-under lead by 3; Romero/Koivun 18-under; Henseleit/Bridgeman 17-under; Korda/Brennan 15-under; defending champs Hoge/Duncan record 28-under
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Q-School Final Stage — Five PGA Tour Cards on the Line at TPC Sawgrass
+- **Tier:** 1
+- **Category:** PGA Tour / Q-School Final Stage / TPC Sawgrass / Tour Cards / 2027 Season / Korn Ferry Tour
+- **Key facts:** Final day Dec 13; TPC Sawgrass Valley Course + Sawgrass Country Club Ponte Vedra Beach FL; ~161 players; 5 PGA Tour cards for 2027 season
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: Rahm Wins Abu Dhabi — First Post-LIV Start a Statement Victory
+- **Tier:** 1
+- **Category:** Jon Rahm / DP World Tour / Abu Dhabi Championship / Yas Links / LIV Golf / Rory McIlroy / Tyrrell Hatton
+- **Key facts:** Rahm wins by 2 over Hatton; McIlroy third; first competitive start since leaving LIV Golf; LIV bankruptcy proceedings underway during tournament
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: LIV Golf Bankruptcy — Gooch Files $25M Claim as PIF Settlement Offer Surfaces
+- **Tier:** 2
+- **Category:** LIV Golf / Bankruptcy / Talor Gooch / PIF / Saudi Arabia / New Jersey court
+- **Key facts:** Gooch $25M last-minute claim; PIF raised settlement offer; $30M pool for players/caddies/suppliers; Jan 7 disclosure statement hearing
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: PNC Championship Preview — Koepka/Bob Debut, Tiger Sits Out Again
+- **Tier:** 2
+- **Category:** PNC Championship / Brooks Koepka / Bob Koepka / Tiger Woods / Charlie Woods / Ritz-Carlton Golf Club Orlando
+- **Key facts:** Dec 19-20 Ritz-Carlton Golf Club Orlando; Koepka father-son debut; Tiger/Charlie not playing; 36-hole modified alternate shot
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+---
+
+## 2026-12-11
+
+### STORY 1: Grant Thornton Invitational Round 1 — Day 1 at Tiburón
+- **Tier:** 1
+- **Category:** Grant Thornton Invitational / LPGA / PGA Tour / Naples Florida / Nelly Korda / Tony Finau / mixed team
+- **Key facts:** Dec 11-13 Tiburón Golf Club Naples FL; $4.1M purse; Korda/Finau favorites; Novak/Coughlin defending champs at 28-under; Golf Channel coverage
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: PGA Tour Q-School Final Stage Day 2 at TPC Sawgrass
+- **Tier:** 1
+- **Category:** PGA Tour / Q-School Final Stage / TPC Sawgrass / Tour Cards / 2027 Season / Korn Ferry Tour
+- **Key facts:** Dec 10-13 TPC Sawgrass Ponte Vedra Beach FL; ~160 players; limited PGA Tour cards for 2027 season; Golf Channel; Day 2 of 4
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: World Golf Hall of Fame Class of 2027
+- **Tier:** 1
+- **Category:** World Golf Hall of Fame / Jim Furyk / Inbee Park / Dottie Pepper / Jay Sigel / Butch Harmon / Harry Colt / St. Andrews
+- **Key facts:** Announced Dec 7; 6 inductees: Furyk (17 wins, 2003 US Open, 58 round record), Inbee Park (7 majors, Olympic gold 2016), Pepper (17 wins, 2 majors), Sigel (2x US Amateur), Harmon (elite instructor), Colt (course architect); ceremony St. Andrews July 2027
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: Tiger Woods TGL Season 3 Opener Dec 27
+- **Tier:** 2
+- **Category:** Tiger Woods / TGL / Jupiter Links Golf Club / ABC / TMRW Sports / TGL Season 3
+- **Key facts:** Dec 27 1 PM ET on ABC; Jupiter Links vs LA Golf Club; not formally confirmed; Woods managing physical condition post-surgery; TGL grew from co-founding by Woods and McIlroy
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: PNC Championship — Koepka Debut, Tiger/Charlie Out
+- **Tier:** 2
+- **Category:** PNC Championship / Brooks Koepka / Tiger Woods / Charlie Woods / Ritz-Carlton Golf Club Orlando / family golf
+- **Key facts:** Dec 19-20 Ritz-Carlton Golf Club of Orlando; Koepka debut with father Bob; Tiger/Charlie sit out; modified alternate shot format; 36 holes
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+---
+
+## 2026-12-10
+
+### STORY 1: Grant Thornton Invitational Preview — Korda/Brennan Favorites
+- **Tier:** 1
+- **Category:** Grant Thornton Invitational / LPGA / PGA Tour / Naples Florida / Nelly Korda / Michael Brennan / mixed team
+- **Key facts:** Dec 11-13 Tiburón Golf Club Naples FL; $4.1M purse; 16 mixed teams; Korda/Brennan top pairing; Dec 11 Golf Channel/ESPN+; NBC final round
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: PGA Tour Q-School Final Stage at TPC Sawgrass
+- **Tier:** 1
+- **Category:** PGA Tour / Q-School Final Stage / TPC Sawgrass / Tour Cards / 2027 Season
+- **Key facts:** Dec 10-13 TPC Sawgrass Ponte Vedra Beach FL; 156 players competing; 25 cards available for 2027 season; Golf Channel coverage; former Tour players and KFT graduates
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: 2027 PGA Tour Schedule Breakdown — 36 Events
+- **Tier:** 1
+- **Category:** PGA Tour / 2027 Schedule / American Express / Augusta National / Pebble Beach / St Andrews / Sompo Championship / Silverado
+- **Key facts:** 36-event slate; Sentry to Torrey Pines; AmEx Jan 21-24 at PGA West; Majors at Augusta/Frisco/Pebble Beach/St Andrews; new Sompo Championship Napa; last season before two-tier format
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: Tiger Woods 2027 Plans — Farmers and Genesis Targets
+- **Tier:** 2
+- **Category:** Tiger Woods / 2027 PGA Tour / Farmers Insurance Open / Genesis Invitational / Torrey Pines / Riviera / comeback
+- **Key facts:** Completed 72 holes at Hero World Challenge Dec; targeting Farmers at Torrey Pines Jan; Genesis Invitational (TGR Foundation event) Feb; body/health still determining factor
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: PGA Tour Champions 2027 Schedule Announced
+- **Tier:** 2
+- **Category:** PGA Tour Champions / 2027 Schedule / Charles Schwab Cup / Senior Golf
+- **Key facts:** Schedule announced Oct 28; full calendar through Charles Schwab Cup finale; five senior major championships; accessible ticket prices; multiple regional markets
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+---
+
+## 2026-12-09
+
+### STORY 1: Scheffler's Historic 2026 Season — Player of the Year, Stats Breakdown
+- **Tier:** 1
+- **Category:** Scottie Scheffler / PGA Tour Player of the Year / 2026 Season / World No. 1 / FedExCup
+- **Key facts:** No. 1 OWGR entire calendar year (652.36 pts); FedExCup champion; scoring avg below 68.0; HWC win caps dominant campaign; PGA Tour Player of the Year; historical comparison to Tiger 2000, Rory 2014
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Tiger Woods at Hero World Challenge — 2027 Path Forward
+- **Tier:** 1
+- **Category:** Tiger Woods / Recovery / PGA Tour / 2027 Schedule / comeback
+- **Key facts:** Completed 72 holes — first full event since 2024 Masters; finished last (20-man field); never broke par; "My body is responding"; Farmers/Genesis possible 2027 targets; medical team holds schedule decisions
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: Grant Thornton Invitational — Final Pairings, Dec. 11 Tee-Off Preview
+- **Tier:** 2
+- **Category:** Grant Thornton Invitational / LPGA / PGA Tour / Naples Florida / Nelly Korda / Michael Brennan
+- **Key facts:** Dec 11-13 Tiburón Golf Club Naples FL; $4.1M purse $1M to winners; 16 mixed teams; Korda/Brennan favorites; defending champs Coughlin/Novak (28-under record); Golf Channel/ESPN+ Dec 11; NBC final
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Nelly Korda Named LPGA Tour Player of the Year for 2026
+- **Tier:** 2
+- **Category:** Nelly Korda / LPGA Tour / Player of the Year / Chevron Championship / U.S. Women's Open / Hall of Fame
+- **Key facts:** POY for second time (first 2021); 4 LPGA wins; 2 majors (Chevron + U.S. Women's Open); scoring avg under 69.0; CME Globe winner; Rolex ANNIKA Major Award; 26/27 HOF points
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: PGA Tour Q-School Begins Tomorrow at TPC Sawgrass
+- **Tier:** 2
+- **Category:** PGA Tour / Q-School / TPC Sawgrass / Tour Cards / 2027 Season
+- **Key facts:** Dec 10-13 TPC Sawgrass Ponte Vedra Beach FL; 156 players; 25 PGA Tour cards for 2027; Golf Channel coverage starting Dec 10; former Tour players and KFT graduates in field
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+---
+
+## 2026-12-08
+
+### STORY 1: Scheffler Wins Hero World Challenge — Third Title, Closing 64, 22-Under
+- **Tier:** 1
+- **Category:** Scottie Scheffler / Hero World Challenge / Albany Golf Club / Bahamas
+- **Key facts:** Closed with 8-under 64; 22-under par (266); beat Young by 2; third HWC title; still No. 1 OWGR (652.36 pts); $1M from $5M purse
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Tiger Woods Completes 72 Holes — First Since 2024 Masters
+- **Tier:** 1
+- **Category:** Tiger Woods / Hero World Challenge / Comeback / Albany Golf Club
+- **Key facts:** Finished last (20th/20); even par for 72 holes; never broke par; first 72-hole completion since 2024 Masters; Tiger is event host
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: Cameron Young Rises to World No. 3 After Runner-Up at HWC
+- **Tier:** 2
+- **Category:** Cameron Young / Hero World Challenge / OWGR / PGA Tour
+- **Key facts:** Shot 64-65 on weekend; 20-under (268); 2nd at HWC; now No. 3 OWGR behind Scheffler and McIlroy
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: LIV Golf Future in Jeopardy — BC Partners Withdraws $300M
+- **Tier:** 2
+- **Category:** LIV Golf / Bankruptcy / BC Partners / PIF / 2027 Season
+- **Key facts:** Filed Ch.11 Sept 2026; PIF pulled funding; BC Partners withdrew Nov 4; Rahm/Garcia had court-approved separations; 2027 season in doubt
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Grant Thornton Invitational Preview — Dec 11-13, Naples FL, $2.05M
+- **Tier:** 2
+- **Category:** Grant Thornton Invitational / LPGA / PGA Tour / Tiburón Golf Club / Naples Florida
+- **Key facts:** Dec 11-13; Tiburón Golf Club; $2.05M purse; mixed LPGA/PGA teams; 2025 champs Coughlin+Novak at -28
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+---
+
+## 2026-12-07
+
+### STORY 1: Hero World Challenge — Scheffler Wins Third Title; 22-Under 266, Beats Young by 2
+- **Tier:** 1
+- **Category:** Scottie Scheffler / Hero World Challenge / Cameron Young / Albany Golf Club / Bahamas
+- **Key facts:** Final score: 22-under 266; final round 64; beats Young by 2; third Hero title in four years; fourth win of 2026 season; $1M prize
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Tiger Woods Finishes Last at Hero World Challenge — Emotional Return
+- **Tier:** 1
+- **Category:** Tiger Woods / Hero World Challenge / Comeback / Albany Golf Club
+- **Key facts:** Woods finishes last of 19 players; 12-over par; final round 75; emotional return to competitive golf; reflects on comeback
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: LIV Golf Aftermath — PGA Tour No Returns; Rahm Rejects LIV 2.0; Q-School Results
+- **Tier:** 1
+- **Category:** LIV Golf / PGA Tour / Jon Rahm / Tiger Woods / Q-School / Brian Rolapp
+- **Key facts:** PGA Tour Commissioner Rolapp: "no plans" for returning member program; Tiger: Tour "in best position ever"; Rahm rejects LIV 2.0, contract termination talks; Q-School: Kozuma qualified, Jang/Morgan missed
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Grant Thornton Invitational Preview — Korda, Finau; Dec. 11-13, Naples, $4.1M
+- **Tier:** 2
+- **Category:** Grant Thornton Invitational / Nelly Korda / Tony Finau / LPGA / PGA Tour
+- **Key facts:** Dec 11-13, Tiburon Golf Club Naples FL; $4.1M purse; PGA+LPGA team format; Korda-Finau headline pairing; wins don't count toward official records
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: PGA Tour 2026 Season Wrapped — RSM Classic Final Event; Q-School; 2027 Outlook
+- **Tier:** 2
+- **Category:** PGA Tour / RSM Classic / Q-School / 2027 Season
+- **Key facts:** RSM Classic last PGA Tour event 2026; LIV Golf gone; Scheffler world No. 1 with 4 wins; Q-School finalizing 2027 field; Woods comeback narrative
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+---
+
+## 2026-12-05
+
+### STORY 1: Hero World Challenge R2 — Scheffler -10 Leads, Fitzpatrick Stumbles
+- **Tier:** 1
+- **Category:** Hero World Challenge / Scottie Scheffler / Xander Schauffele / Matt Fitzpatrick / J.J. Spaun / Albany Bahamas
+- **Key facts:** Scheffler -10 (two 67s) leads; Schauffele -9 (2nd); Spaun -8 (3rd); Fitzpatrick -7 (even-par 72 in R2, dropped from R1 lead); Tiger Woods +8 (last); R3 Saturday; $5M purse
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Australian Open R3 — Niemann -13 Leads, Smylie Course Record 64
+- **Tier:** 1
+- **Category:** Australian Open / Joaquin Niemann / Elvis Smylie / Rory McIlroy / Kingston Heath / Melbourne
+- **Key facts:** Niemann -13 leads; Smylie fired course-record 64 to -9 (tied 2nd with An and Leishman); McIlroy -4, 9 shots back; final round Sunday December 6; Kingston Heath Melbourne
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: Tiger Woods at Hero World — +8, Last Place, "Going in Right Direction"
+- **Tier:** 1
+- **Category:** Tiger Woods / Hero World Challenge / return / comeback / Albany Bahamas
+- **Key facts:** Tiger +8 (20th/last in 20-man field); 28+ month layoff (longest career); post-R2 quote: "going in the right direction"; TGR Foundation hosts event
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Jay Monahan Stepping Down as PGA Tour Commissioner
+- **Tier:** 2
+- **Category:** PGA Tour / Jay Monahan / Brian Rolapp / commissioner / leadership transition
+- **Key facts:** Monahan stepping down end of 2026 (planned departure); Brian Rolapp (NFL background) succeeding; Monahan tenure covered LIV Golf battle and framework deal negotiations
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: PGA Tour Q-School Final Stage — Dec 10-13 at TPC Sawgrass
+- **Tier:** 2
+- **Category:** PGA Tour / Q-School / TPC Sawgrass / 2027 Tour cards / player development
+- **Key facts:** 2nd Stage concluded December 4; Final Stage December 10-13 at TPC Sawgrass; 2027 PGA Tour cards on the line
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+---
+
+## 2026-12-04
+
+### STORY 1: Hero World Challenge R1 — Fitzpatrick Leads, Tiger 77
+- **Tier:** 1
+- **Category:** Hero World Challenge / Matt Fitzpatrick / Xander Schauffele / Scottie Scheffler / Tiger Woods / Albany Bahamas
+- **Key facts:** Fitzpatrick -7 (65) sole leader; Schauffele -6 (66); Scheffler/Burns -5 (67) tied 3rd; Tiger Woods 77 (+5) last in 20-man field; R2 pairings: Fitzpatrick/Scheffler/Burns 12:14 PM ET; Tiger/Thomas 10:46 AM ET
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: LIV Golf Officially Shuts Down in Bankruptcy Court
+- **Tier:** 1
+- **Category:** LIV Golf / bankruptcy / Saudi PIF / BC Partners / New Jersey Bankruptcy Court / shutdown
+- **Key facts:** Attorneys confirmed winding down in NJ Bankruptcy Court; Saudi PIF withdrew April 2026; BC Partners pulled $300M commitment; LIV filed bankruptcy September 2026; league never completed PGA Tour merger
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: Former LIV Players' Futures — DeChambeau, Rahm, Johnson
+- **Tier:** 1
+- **Category:** LIV Golf players / Bryson DeChambeau / DP World Tour / PGA Tour / Jon Rahm / Dustin Johnson / Cam Smith
+- **Key facts:** DeChambeau joins DP World Tour 2027 via 2024 US Open exemption; Rahm/Garcia already rejoined DP World Tour; Johnson/Smith/Leishman invited to specific events only; PGA Tour CEO confirms no Returning Member Program
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: Tiger Woods at Hero World R1 — 77 (+5), Last in Field
+- **Tier:** 2
+- **Category:** Tiger Woods / Hero World Challenge / Round 1 / Albany Bahamas
+- **Key facts:** Tiger shot 77 (+5) Round 1; last in 20-man field; 12 shots behind Fitzpatrick; R2 with Justin Thomas at 10:46 AM ET; social-only story (no article)
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP (social only)
+
+### STORY 5: LPGA 2026 Record Season and Governance Overhaul
+- **Tier:** 2
+- **Category:** LPGA Tour / 2026 season / earnings record / governance / board restructuring
+- **Key facts:** 6 players surpassed $3M in earnings in 2026; antitrust expert and F1 veteran joining LPGA board; governance overhaul announced post-season
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+---
+
+## 2026-12-03
+
+### STORY 1: Tiger Woods Tees Off at Hero World Challenge
+- **Tier:** 1
+- **Category:** Tiger Woods / Hero World Challenge / Albany Bahamas / return from injury
+- **Key facts:** First competitive round in 28+ months; tees off 11:57 AM ET with Justin Thomas; Albany Golf Club New Providence Bahamas Dec 3-6; $5M purse 20-player field; listed at 150/1 odds; two surgeries (Achilles + lumbar)
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: McIlroy Opens Australian Open — Chasing 13-Year Drought
+- **Tier:** 1
+- **Category:** Rory McIlroy / Australian Open / Kingston Heath / career drought
+- **Key facts:** 2026 Masters champion; last won Australian Open in 2013 (13-year gap); grouped with Ryan Fox and Min Woo Lee; Kingston Heath Melbourne Dec 3-6; Adam Scott also in field
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: Scheffler Goes for Historic Third Straight HWC Title
+- **Tier:** 1
+- **Category:** Scottie Scheffler / Hero World Challenge / Albany / consecutive titles
+- **Key facts:** Two-time defending HWC champion; tees off 12:08 PM ET Thursday; seeking unprecedented third consecutive title; Tiger's return provides compelling backdrop; 20-player elite field
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Nedbank Golf Challenge Opens at Sun City — DeChambeau vs Reitan
+- **Tier:** 2
+- **Category:** Nedbank Golf Challenge / Bryson DeChambeau / Kristoffer Reitan / Sun City / DP World Tour
+- **Key facts:** DeChambeau's first DP World Tour start; Reitan defending (-17 in 2025); Schaper runner-up last year (-16); Burmester and Bezuidenhout in field; Gary Player CC Sun City Dec 3-6; Heritage Event status; first SA win at Nedbank since Branden Grace 2017
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: Ryan Fox Enters Australian Open as the 2026 Open Champion
+- **Tier:** 2
+- **Category:** Ryan Fox / Australian Open / Kingston Heath / 2026 Open Championship / New Zealand
+- **Key facts:** 2026 Open champion (third New Zealander to win a major); grouped with McIlroy and Min Woo Lee; Kingston Heath Melbourne Dec 3-6; historic 2026 season including Race to Dubai
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+## 2026-12-02
+
+### STORY 1: Tiger Returns at Hero World Challenge
+- **Tier:** 1
+- **Category:** Tiger Woods / Hero World Challenge / Albany Bahamas / return from injury
+- **Key facts:** First competitive start in 28+ months (last: 2024 Open Championship); Achilles surgery + lumbar disc replacement; 150/1 odds; tees off 11:57 AM Thursday alongside Justin Thomas; $5M/20-player no-cut invitational at Albany Golf Club Dec 3–6; caddie situation unresolved; PNC Championship Dec 17–20 likely if he competes here
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: McIlroy's 13-Year Australian Open Drought
+- **Tier:** 1
+- **Category:** Rory McIlroy / Australian Open / Kingston Heath / career Grand Slam / Masters invite
+- **Key facts:** Capital.com Australian Open Dec 3–6 Kingston Heath Melbourne; McIlroy last won 2013 (beat Adam Scott by 1); T14 in 2025 return; grouped with Min Woo Lee and Ryan Fox (7:05 AM AEDT off 10th tee Thursday); winner earns 2027 Masters invite; top-3 non-exempt earn St Andrews spots; Neergaard-Petersen defending
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: Scheffler's Record 3-Peat Bid
+- **Tier:** 1
+- **Category:** Scottie Scheffler / Hero World Challenge / Hideki Matsuyama / Tiger Woods / Albany
+- **Key facts:** Scheffler won HWC 2024 and 2025; no player has won 3 consecutive; Matsuyama defending; 12 of world's top 25 in field; Cameron Young world No. 3; Matt Fitzpatrick in field; debutants Si Woo Kim, Ryan Gerard, Jacob Bridgeman
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Ryan Fox at Australian Open
+- **Tier:** 2
+- **Category:** Ryan Fox / Australian Open / Kingston Heath / 2026 Open Championship / New Zealand
+- **Key facts:** Fox won 2026 Open Championship at Royal Portrush; third New Zealander to win a men's major; grouped with McIlroy and Min Woo Lee for Australian Open
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Nedbank Golf Challenge Leaderboard
+- **Tier:** 2
+- **Category:** Nedbank Golf Challenge / Kristoffer Reitan / Sun City / DP World Tour
+- **Key facts:** Reitan leads at -17 (271 total); Bradbury and Schaper at -16; Wyndham Clark in field; Gary Player Golf Club Sun City South Africa; DP World Tour Heritage Event (MEDIUM confidence — scores from source with date uncertainty)
+- **Byline:** Jake Torres
+- **Status:** NEW
+
 ## 2026-12-01
 
 ### STORY 1: Australian Open Preview — McIlroy Headlines at Kingston Heath, Dec. 3-6
@@ -1191,4 +1653,121 @@ Tracking published stories to avoid repeats and maintain coverage breadth.
 - **Category:** PGA Tour / 2026 season / Scottie Scheffler / FedExCup
 - **Key facts:** Season closed with RSM Classic; Scheffler won FedExCup/Tour Championship; Penge RSM winner; Blades Brown youngest winner in 95 yrs; LIV Golf collapse backdrop
 - **Byline:** Ryan Calloway
+- **Status:** NEW
+
+---
+
+## 2026-12-06
+
+### STORY 1: Hero World Challenge Final Round — Scheffler and Burns Co-Lead at -14
+- **Tier:** 1
+- **Category:** Hero World Challenge / Scottie Scheffler / Sam Burns / Albany Golf Club / Bahamas
+- **Key facts:** Scheffler -14 co-leader; Burns -14 co-leader; Young/Fitzpatrick/Schauffele -13; Tiger 77-75-73; Scheffler chasing third Hero title; $5M purse $1M winner; Burns/Scheffler tee off 12:30 PM ET
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: LIV Golf Bankruptcy — Creditors Threaten Chapter 7
+- **Tier:** 1
+- **Category:** LIV Golf / bankruptcy / Jon Rahm / Bryson DeChambeau / Saudi PIF
+- **Key facts:** Creditors rejected $2M offer; threatened Chapter 7; Rahm owed $7.47M; DeChambeau owed $5.76M; Saudi PIF $49.6M DIP financing; LIV CEO restart plan with BC Partners
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: Korda + Finau Team Up for Grant Thornton Invitational
+- **Tier:** 2
+- **Category:** Grant Thornton Invitational / Nelly Korda / Tony Finau / mixed team / LPGA / PGA Tour
+- **Key facts:** Dec 11-13 Tiburón Golf Club Naples FL; $4.1M purse $1M winners; Korda CME Globe champ; 16 teams; Novak/Coughlin defending champs (28-under 188 record)
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: LPGA 2026 Season Wrap — Korda CME Globe, Thitikul Season Finale
+- **Tier:** 2
+- **Category:** LPGA Tour 2026 / Nelly Korda / Jeeno Thitikul / Lindy Duncan
+- **Key facts:** Season ran Jan 29 – Nov 22; Korda won CME Globe (points title); Thitikul won CME Group Tour Championship; Duncan won ANNIKA at Pelican
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: Brooks Koepka's 2026 PGA Tour Return — Retrospective with LIV in Bankruptcy
+- **Tier:** 2
+- **Category:** Brooks Koepka / PGA Tour / LIV Golf / Returning Member Program
+- **Key facts:** Returned at Farmers Insurance Open Jan 29; $5M fine; forfeited equity 5 years; ineligible $100M FedEx Cup bonus; first to use Returning Member Program; LIV now in bankruptcy
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+---
+
+## 2026-12-12
+
+### STORY 1: Scheffler Wins Hero World Challenge, Tiger Finishes Last
+- **Tier:** 1
+- **Category:** Scottie Scheffler / Tiger Woods / Hero World Challenge / PGA Tour / Albany Bahamas
+- **Key facts:** Scheffler won Hero World Challenge Dec. 3-6 at Albany, Bahamas; closed 64, 22-under, two-shot win; $1M prize; first 3-time winner since move to Bahamas (2016); Tiger Woods finished last (19 of 19) at 12-over par; Tiger's return to competition
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Scheffler on Ballot for Fifth Straight PGA Tour Player of the Year
+- **Tier:** 2
+- **Category:** Scottie Scheffler / PGA Tour Awards / Tiger Woods / Player of the Year / 2026 Season
+- **Key facts:** 2026 POY nominees: Scheffler, Fitzpatrick, Clark, Gotterup, C. Young; Scheffler won 4th consecutive POY Jan. 2026; 5th straight would tie Tiger's record; Scheffler won 2026 Byron Nelson Award (68.619 avg); vote closed Dec. 4, announcement pending
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: Thitikul Wins CME Group Tour Championship for Third Straight Year
+- **Tier:** 2
+- **Category:** Jeeno Thitikul / LPGA Tour / CME Group Tour Championship / Naples Florida
+- **Key facts:** Thitikul won CME Group Tour Championship at Tiburon, Naples; 24-under; $4M from $11M purse; third consecutive title; final event (31st) of 2026 LPGA season
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: Marco Penge Wins RSM Classic in Four-Way Playoff
+- **Tier:** 2
+- **Category:** Marco Penge / RSM Classic / PGA Tour / Sea Island / FedExCup Fall
+- **Key facts:** Penge (England) won 2026 RSM Classic Nov. 23 Sea Island; four-way playoff vs Greyserman, Haotong Li, Thorbjornsen; Penge birdied hole 1; 16-under; 7th playoff in RSM history; $1,332,000 from $7.4M purse; first PGA Tour title; returned from health break in 2026
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: Saudi PIF to End LIV Golf Funding After 2026 Season
+- **Tier:** 2
+- **Category:** LIV Golf / PIF / Saudi Arabia / Golf Merger / Investment
+- **Key facts:** Saudi PIF ending LIV funding after 2026; invested $1B+/year since 2022; LIV seeking new investors; LIV claims 40% sponsorship growth, doubled ticket sales in 2026; 2026 format: 54→72 holes, 54→57 field, $30M purse
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+---
+
+## 2026-12-16
+
+### STORY 1: LIV Golf Folds — Koepka, DeChambeau, Rahm, Smith Get PGA Tour Path
+- **Tier:** 1
+- **Category:** LIV Golf / Brooks Koepka / Bryson DeChambeau / Jon Rahm / Cam Smith / PGA Tour
+- **Key facts:** LIV Golf folded Nov. 5, 2026 (bankrupt); Koepka back Jan. 2026 at Farmers Insurance Open via Returning Member Program; $5M charity donation; no FedEx Cup bonus in 2026; no sig. event access in 2026; DeChambeau/Rahm/Smith offered same exemption; DP World Tour ban + 2027 pathway; $182M+ claims filed
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: PNC Championship Preview — Koepka Debuts, Tiger Sits Out
+- **Tier:** 1
+- **Category:** PNC Championship / Brooks Koepka / Bob Koepka / Tiger Woods / Charlie Woods / Orlando / Dec. 19-20
+- **Key facts:** Dec. 19-20 at Ritz-Carlton GC Orlando; Koepka debuts with dad Bob; Tiger confirmed not playing Dec. 1 ("Just not playing"); 2nd straight Tiger/Charlie absence; Hero World Challenge was Tiger's return; field: Trevino, Korda, Young, Gary Player, Sorenstam, Langer, Stricker; 20-team scramble no-cut
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: Fitzpatrick and Lottie Woad Win Grant Thornton Invitational
+- **Tier:** 2
+- **Category:** Grant Thornton Invitational / Matt Fitzpatrick / Lottie Woad / Tiburón
+- **Key facts:** Won at Tiburón; $1.03M prize; mixed PGA Tour/LPGA team format
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: Q-School — Greyson Sigg Secures Last 2027 PGA Tour Card
+- **Tier:** 2
+- **Category:** PGA Tour Q-School / Greyson Sigg / 2027 Tour Card
+- **Key facts:** Sigg secured final 2027 Tour card at Q-School final stage
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: LPGA 2027 Prize Fund Rises to $147 Million
+- **Tier:** 2
+- **Category:** LPGA Tour / 2027 Season / Prize Money / Women's Golf
+- **Key facts:** $147M total prize fund for 2027; up $10M from 2026
+- **Byline:** Jake Torres
 - **Status:** NEW

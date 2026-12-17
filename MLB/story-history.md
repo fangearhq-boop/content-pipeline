@@ -5,6 +5,781 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## December 15, 2026
+
+### Story 1: Lockout Day 14 — Dec 17 Session Is the Last Before Christmas
+- **Tier:** 1
+- **Classification:** FOLLOW UP (CBA lockout started Dec 2; Day 14; Dec 17 last session before holiday)
+- **Angle:** Lockout Day 14. Dec 17 is last session before holiday. No progress on salary cap. Congress set Dec 23 deadline for Manfred responses. P&C Feb 13, OD March 25.
+- **Content Produced:** Article (article-01, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 17 session outcome
+  - Manfred response to Congressional questions Dec 23
+
+### Story 2: Congress Puts MLB's Antitrust Exemption in the Crosshairs
+- **Tier:** 2
+- **Classification:** NEW STORY (antitrust exemption bill introduced; Congressional pressure escalating Dec 14)
+- **Angle:** 12 House Dems + Dec 23 deadline + bill to remove antitrust exemption. Sportico: exemption doesn't cover the lockout directly but changes long-term risk calculus.
+- **Content Produced:** Article (article-02, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Manfred Dec 23 response
+  - Antitrust bill progress in Congress
+
+### Story 3: Buster Posey and the 2027 HOF Ballot — January 19 Is the Verdict
+- **Tier:** 2
+- **Classification:** FOLLOW UP (ballot released Nov 16; voting ongoing; results Jan 19)
+- **Angle:** Posey first-year candidate: .302, 158 HR, 45 WAR, NL MVP 2012, OPS+ 129 (2nd all-time catchers). Utley 59.1% last cycle. A-Rod 6th year. Results Jan 19.
+- **Content Produced:** Article (article-03, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - HOF results Jan 19
+  - Posey first-ballot or not analysis
+
+### Story 4: Pete Crow-Armstrong — Baseball's Best Player in 2026
+- **Tier:** 2
+- **Classification:** FOLLOW UP (NL MVP awarded Nov; Wild Card exit; lockout context)
+- **Angle:** Unanimous NL MVP, .280/.372/.570, 45 HR, 41 SB, 10.6 fWAR. Cubs swept in Wild Card. Can't talk to coaches (lockout). Best player in baseball sits idle.
+- **Content Produced:** Article (article-04, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Cubs offseason moves when lockout ends
+  - Crow-Armstrong 2027 season preview
+
+### Story 5: Teams Turn to Minor League Signings While the Hot Stove Stays Frozen
+- **Tier:** 2
+- **Classification:** NEW STORY (MiLB signings emerging as front-office workaround; Red Sox sign Díaz)
+- **Angle:** Lockout prohibits 40-man transactions but allows MiLB deals. Red Sox signed Alexis Díaz to MiLB deal. 46+ FAs frozen. Teams working margins available.
+- **Content Produced:** Article (article-05, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Volume of MiLB signings as lockout continues
+  - Post-lockout market explosion
+
+---
+
+## December 14, 2026
+
+### Story 1: Lockout Day 13 — December 17 Is the Last Session Before the Holiday Break
+- **Date:** 2026-12-14
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (lockout Day 13; Dec 17 political pressure angle; holiday break risk)
+- **Angle:** Day 13 of lockout. 12 House Dems sent letter urging resolution. AZ Gov. Hobbs and Cactus League letter sent. MLBPA on board with re-seeding concept. Salary cap remains the central dispute. Dec 17 session is last before holiday break.
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 17 session outcome
+  - Holiday break — any progress or silence
+  - January CBA talks resumption date
+
+### Story 2: Mookie Betts, Bobby Witt Jr. Break Silence on the Lockout
+- **Date:** 2026-12-14
+- **Tier:** 2
+- **Classification:** PLAYER VOICES (Mookie Betts/Witt Jr. quotes; player-team contact ban)
+- **Angle:** Mookie Betts "I hope, I pray we do" re: not losing games; "above my pay grade" on specifics. Bobby Witt Jr. "obviously not normal." Max Muncy also quoted. Player-team contact ban in effect.
+- **Content Produced:** Article (article-02, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - More player quotes as lockout extends
+  - Impact on team-player relationships
+  - Player association solidarity angles
+
+### Story 3: Pete Crow-Armstrong — Unanimous NL MVP, Wild Card Exit
+- **Date:** 2026-12-14
+- **Tier:** 2
+- **Classification:** ANALYSIS (Crow-Armstrong MVP recap + Wild Card failure context)
+- **Angle:** Unanimous NL MVP (all 30 votes). 45 HR, 41 SB, .280/.372/.570, 10.6 fWAR (MLB leader). 40-40 club (7th ever, first Cubs). 2nd straight Gold Glove. Cubs swept in Wild Card by Padres. How do you build around a transcendent player who can't get past the first round?
+- **Content Produced:** Article (article-03, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Cubs offseason moves once lockout ends
+  - Crow-Armstrong extension discussions
+  - 40-40 club historical comparison pieces
+
+### Story 4: 2027 HOF Ballot — Buster Posey Leads 27-Name Class, Results January 19
+- **Date:** 2026-12-14
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (HOF ballot; Posey first-year candidacy; Veterans Committee Baker+Bochy)
+- **Angle:** 27 names on 2027 ballot (14 newcomers, 13 holdovers). Posey leads as first-year candidate (.302, 158 HR, 45 WAR, NL MVP 2012, 3x WS, OPS+ 129 — 2nd all-time catchers). Utley at 59.1%. A-Rod 6th year. Baker + Bochy elected Veterans Committee Dec 6 (unanimous). Results Jan 19 MLB Network. Induction July 25.
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Jan 19 results announcement
+  - Posey first-ballot analysis
+  - Utley trajectory tracking
+
+### Story 5: 46 Free Agents Frozen — Hot Stove Goes Cold, Winter Meetings Canceled
+- **Date:** 2026-12-14
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (free agents frozen; Winter Meetings canceled; Arozarena/Lowe updates)
+- **Angle:** Winter Meetings canceled for first time since 1994. 46 FAs frozen. Arozarena (26 HR, 5.7 WAR, 6 consecutive 20-20, declined $15.65M QO, $90-135M projection, BJ/PHI/BOS frontrunners) waiting. Lowe (35 HR, 4.9 fWAR) waiting. MLBPA $519M assets/$415M cash. Owners $2.25-2.5B reserves.
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Market movement when lockout ends
+  - Arozarena signing destination
+  - Impact on spring training roster construction
+
+---
+
+## December 13, 2026
+
+### Story 1: Lockout Day 12 — Four Days Until the Next Session
+- **Date:** 2026-12-13
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (lockout Day 12; Dec 17 session preview; holiday break risk)
+- **Angle:** Day 12 of lockout. Dec 10 session produced nothing — MLBPA rejected 154-game season and expanded DS. Next session Dec 17. After that, holiday break. P&C Feb 13, OD March 25. The window is tight. Dec 17 is the last real chance before January.
+- **Content Produced:** Article (article-01, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 17 session outcome
+  - Holiday break — any back-channel progress
+  - January CBA talks resumption
+
+### Story 2: Buster Posey's Hall of Fame Case — The Most Compelling First-Timer in Years
+- **Date:** 2026-12-13
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (2027 HOF ballot; Posey first year of eligibility)
+- **Angle:** 27 names on the 2027 ballot (14 newcomers, 13 holdovers). Posey leads the conversation. Career .302 avg, 158 HR, 3 WS, NL MVP 2012, NL ROY 2010, OPS+ 129 (2nd all-time catchers behind Piazza). Utley at 59.1%, Rodriguez, Hernandez also on ballot. Results Jan 19.
+- **Content Produced:** Article (article-02, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - HOF voting results Jan 19, 2027
+  - Induction Weekend July 23-26, 2027
+
+### Story 3: The Frozen Hot Stove — Arozarena and 46+ FAs Waiting
+- **Date:** 2026-12-13
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (lockout free agent freeze; Arozarena marquee name)
+- **Angle:** Arozarena (26 HR, 113 runs AL-leading, 5.7 WAR, $100M+ projection) frozen by lockout. Lowe (35 HR, 4.9 fWAR) also frozen. 46+ FAs unsigned. Blue Jays/Phillies/Red Sox were frontrunners. The Hot Stove is cold.
+- **Content Produced:** Article (article-03, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - First transactions after lockout ends
+  - Arozarena/Lowe destinations
+
+### Story 4: Pete Crow-Armstrong's Historic 2026 Season in Context
+- **Date:** 2026-12-13
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (Crow-Armstrong NL MVP; 40-40 club; historical context)
+- **Angle:** 45 HR, 41 SB, .943 OPS, 9.8+ WAR, NL MVP at 24. 40-40 club — 7th player in MLB history. Tied for MLB HR lead while stealing 41 bases. Cubs CF, pre-arb eligible. Historical context: Canseco, Bonds, A-Rod, Soriano, Braun, Acuña, Crow-Armstrong.
+- **Content Produced:** Article (article-04, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Crow-Armstrong extension talks
+  - 2027 season expectations
+
+### Story 5: How the Brewers Built Baseball's Most Surprising World Series Winner
+- **Date:** 2026-12-13
+- **Tier:** 2
+- **Classification:** EVERGREEN (Brewers WS champions blueprint; Misiorowski story)
+- **Angle:** Brewers beat Rays 4-1 — franchise first title. Misiorowski unanimous NL Cy Young: 1,000+ pitches at 100+ mph (MLB record), .157 BAA (MLB record). Contreras WS MVP. Built without big free agent spending.
+- **Content Produced:** Article (article-05, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Brewers offseason roster moves (once lockout ends)
+  - Misiorowski 2027 contract situation
+
+---
+
+## December 12, 2026
+
+### Story 1: MLB Lockout Day 11 — Sides Still Apart, Next Session December 17
+- **Date:** 2026-12-12
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (lockout Day 11; no movement since Dec 10 session failed)
+- **Angle:** Day 11 of lockout. Dec 10 New York session: MLBPA rejected 154-game season and expanded DS proposals. No movement on salary cap (MLB: $258.2M ceiling/$180.2M floor; MLBPA: refuses cap). Next session Dec 17. Talks expected to pause for holidays. Resumption of meaningful talks not before early January.
+- **Content Produced:** Article (article-01, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 17 session outcome
+  - January talks resumption
+  - Spring training risk as Feb 13 P&C approaches
+
+### Story 2: Free Agent Freeze — Arozarena, Lowe, and 44+ Others Wait Out the Lockout
+- **Date:** 2026-12-12
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (lockout freeze ongoing; FA market completely dark)
+- **Angle:** Lockout prohibits all transactions. 46+ free agents frozen. Arozarena (26 HR/79 RBI/5.7 WAR, $100M+ projection) and Lowe (35 HR/4.9 fWAR, $54-66M) top frozen names. Post-lockout transaction frenzy expected to mirror 2022.
+- **Content Produced:** Article (article-02, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - First transactions after lockout ends
+  - Arozarena/Lowe signing destinations
+
+### Story 3: Buster Posey on 2027 HOF Ballot — The Case Is Overwhelming
+- **Date:** 2026-12-12
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (HOF ballot first appearance)
+- **Angle:** Posey first-year 2027 HOF ballot. Career .302/.372/.460, 158 HR. NL MVP 2012, ROY 2010, 3 WS (2010/2012/2014), 6 All-Stars. OPS+ 129 (2nd all-time catchers behind Piazza). Voting results Jan 19 MLB Network. Ceremony July 25, 2027.
+- **Content Produced:** Article (article-03, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - HOF voting results (Jan 19)
+  - Induction ceremony (July 25, 2027)
+
+### Story 4: The Records That Defined the 2026 Season
+- **Date:** 2026-12-12
+- **Tier:** 2
+- **Classification:** EVERGREEN (season-recap; records stand regardless of lockout)
+- **Angle:** Crow-Armstrong 45 HR/41 SB (40-40 club, 7th ever, NL MVP at 24). Misiorowski .157 BAA (MLB record, prev .165 Peralta 2021). Montgomery 227 Ks new MLB single-season record (prev 223 Reynolds 2009). Brewers 103-59 franchise record, 4th consecutive NL Central title. 16 rookie debut HRs (MLB record).
+- **Content Produced:** Article (article-04, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - HOF/award implications for Misiorowski, Montgomery
+  - Crow-Armstrong 2027 season expectations
+
+### Story 5: Spring Training 2027 — P&C Feb 13 Is Under Real Threat
+- **Date:** 2026-12-12
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (lockout timeline; spring training calendar risk)
+- **Angle:** P&C Feb 13, OD March 25. Five weeks of realistic negotiating time before spring training window. If lockout matches 2021-22 (99 days from Dec 1), would not end until mid-March. Scenarios: deal in January (normal ST), February (compressed), March (games cancelled).
+- **Content Produced:** Article (article-05, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Each negotiating session (next Dec 17)
+  - February 13 P&C date as hard deadline
+  - Game cancellation risk if no deal by March
+
+---
+
+## December 11, 2026
+
+### Story 1: CBA Session Post-Game — MLBPA Rejected 154-Game Proposal, Next Meeting Dec 17
+- **Date:** 2026-12-11
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (first formal CBA bargaining session Dec 10 ended without progress; MLBPA rejected 154-game season and expanded DS proposals)
+- **Angle:** Dec 10 session in New York: MLBPA rejected MLB's 154-game regular season proposal and expanded best-of-7 Division Series format. No movement on salary cap (MLB: $258.2M ceiling/$180.2M floor; MLBPA: refuses cap). Next session Dec 17. P&C Feb 13 (64 days); OD March 24 (104 days).
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 17 session outcome
+  - MLBPA counter-proposal details
+  - Spring training risk if no deal by mid-January
+
+### Story 2: Buster Posey's Hall of Fame Case — The Perfect Backstop Built for October
+- **Date:** 2026-12-11
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (HOF ballot introduced Dec 9; first-year candidate deep feature)
+- **Angle:** Posey first-year 2027 HOF ballot. Career .302/.372, NL MVP 2012, ROY 2010, 3 WS titles (2010/2012/2014), 6 All-Stars, ~45 WAR. OPS+ 129 (2nd all-time catchers min 1,000 games, behind Piazza). 1,500+ hits, 158 HR. Retired after 2021. First-ballot lock. Entire career SF Giants.
+- **Content Produced:** Article (article-02, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - HOF voting results (announced January)
+  - Induction ceremony July 2027
+
+### Story 3: MLB's 154-Game Season Proposal — Why It Was Dead on Arrival
+- **Date:** 2026-12-11
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** 8 fewer games = estimated $200M less total player salary league-wide. MLBPA rejected immediately in Dec 10 session. 162-game season standard since 1962. Paired with expanded DS (best-of-7), also rejected. Financial analysis of why the proposal was always a non-starter.
+- **Content Produced:** Article (article-03, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Alternative schedule proposals from either side
+
+### Story 4: Randy Arozarena and the Players Waiting Out the Lockout
+- **Date:** 2026-12-11
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (Frozen 46 from Dec 10; spotlight on Arozarena specifically)
+- **Angle:** Arozarena profile: 26 HR/79 RBI/113 runs/5.7 WAR/6 consecutive 20-20 seasons; declined $15.65M QO; Blue Jays frontrunner; market $100M+. All frozen. Brandon Lowe (35 HR/4.9 fWAR) also frozen. 46+ unsigned free agents. Next session Dec 17.
+- **Content Produced:** Article (article-04, Marcus Cole), 2 X posts, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Free agent market reopening when CBA agreed
+  - Arozarena/Lowe signing announcements
+
+### Story 5: Finding the Middle Ground — What a CBA Deal Looks Like
+- **Date:** 2026-12-11
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** 2021-22 lockout (99 days) framework: CBT threshold increases, pre-arb bonus pool, minimum salary hikes, expanded playoffs. No hard cap; MLBPA principle preserved. Same blueprint available now. MLB reserves ~$2.25-2.5B; MLBPA ~$519M assets/$415M cash. Dec 17 is next session; mid-January is spring training save deadline.
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 17 session outcome
+  - Framework agreement announcement
+
+---
+
+## December 10, 2026
+
+### Story 1: CBA Talks Resume Day 9 — First Formal Session Since Lockout Began
+- **Date:** 2026-12-10
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (yesterday covered "talks scheduled for Dec 10"; today covers what actually happened)
+- **Angle:** First formal CBA session held Dec 10 in New York, Day 9 of lockout. MLB presented economic framework. MLBPA expected to submit counter-proposal within two weeks. Additional sessions scheduled before holiday break. Salary cap ($258.2M ceiling/$180.2M floor) remains core dispute. P&C Feb 13 (65 days); OD March 24 (105 days).
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - MLBPA counter-proposal (expected within two weeks)
+  - Holiday break session schedule
+  - P&C cancellation risk if no deal by mid-February
+
+### Story 2: The Frozen 46 — What the Lockout Is Doing to Free Agents Right Now
+- **Date:** 2026-12-10
+- **Tier:** 1
+- **Classification:** FOLLOW-UP (cumulative lockout free agent freeze coverage continues)
+- **Angle:** 46+ free agents frozen at lockout including Arozarena (26 HR, 79 RBI, 113 runs AL-leading, 5.7 WAR, 6 consecutive 20-20 seasons, declined $15.65M QO), Lowe (35 HR, 96 RBI, 4.9 fWAR), Happ, Springer, Flaherty, Mize, Ray, Suarez. Pre-lockout spending exceeded $3B+ in hot stove period.
+- **Content Produced:** Article (article-02, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - CBA resolution and free agent market reopening
+  - Individual free agent signing announcements
+
+### Story 3: Rule 5 Draft Postponed — Minor Leaguers in Limbo
+- **Date:** 2026-12-10
+- **Tier:** 2
+- **Classification:** FOLLOW-UP (Rule 5 postponement first covered Dec 7; this covers player impact angle)
+- **Angle:** MLB portion of Rule 5 Draft postponed indefinitely (originally Dec 9). Minor league portion proceeded. 40-man roster protection decisions already made; now frozen with no MLB draft to respond to. Players in limbo waiting to learn their fate.
+- **Content Produced:** 1 X post, FB + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Rule 5 rescheduling announcement
+  - 40-man roster cutdown stories
+
+### Story 4: Spring Training on the Clock — 65 Days Until Pitchers and Catchers
+- **Date:** 2026-12-10
+- **Tier:** 2
+- **Classification:** EVERGREEN/COUNTDOWN (new angle: 65-day clock, 2021 comparison timeline)
+- **Angle:** P&C Feb 13 (65 days), OD March 24 (105 days). 2021-22 lockout ran 99 days, consumed seven weeks spring training, pushed OD from March 31 to April 7. MLBPA $225K per-player stipends change pressure calculus. Both sides testing willingness to absorb short-term costs.
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Formal spring training cancellation announcement
+  - P&C report date official modification
+
+### Story 5: Baseball's Salary Cap Question — Why Players Have Held the Line for 50 Years
+- **Date:** 2026-12-10
+- **Tier:** 2
+- **Classification:** ANALYSIS/EVERGREEN (deep dive angle; salary cap history and current dispute math)
+- **Angle:** MLB only major North American sport without hard cap. 50-year MLBPA resistance. Cap proposal math: $258.2M ceiling/$180.2M floor, 5-year max, 15%=$38.7M/yr=$193.5M total — vs. Skubal's $450M/9yr pre-lockout. MLBPA ~$519M assets/$415M cash. Luxury tax soft cap critique. Owner competitive balance argument.
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Cap agreement or rejection in final CBA
+  - Other sports cap comparison coverage
+
+---
+
+## December 9, 2026
+
+### Story 1: CBA Talks Tomorrow — First Session Since Lockout Began
+- **Date:** 2026-12-09
+- **Tier:** 1
+- **Classification:** NEW STORY (first formal bargaining session since Dec 2 lockout start)
+- **Angle:** MLB and MLBPA scheduled to meet Thursday Dec 10 in New York (confirmed by Nightengale/González). Day 8 of lockout. Second session planned Dec 17 before holiday break. Core dispute: owners want cap ($258.2M ceiling/$180.2M floor/2028 implementation, 5-year max for switching FAs); MLBPA rejects any cap ($1.5M min rising to $2M by 2030 counter). "Earlier than expected" vs. 2021 (talks didn't resume until mid-January). P&C Feb 13 (65 days); OD March 24 (105 days).
+- **Content Produced:** Article (article-01, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 10 negotiating session outcome
+  - Dec 17 follow-up session
+  - P&C cancellation risk if no deal by mid-February
+
+### Story 2: 2027 BBWAA HOF Ballot — Posey Headlines 14 Newcomers
+- **Date:** 2026-12-09
+- **Tier:** 1
+- **Classification:** NEW STORY (ballot officially released Nov 16, 2026)
+- **Angle:** 27 total candidates (14 new + 13 holdovers). Posey: first-year candidate, 3x WS champion (SF 2010/2012/2014), 2012 NL MVP, .302 avg, 1,500 hits; widely expected first-ballot. A-Rod: 6th year, 40% in 2026 (up from 37.1%), needs 75%. Other newcomers: Jon Lester (200 wins), Cole Hamels. Voting closes Dec 31; results Jan 19, 2027 on MLB Network.
+- **Content Produced:** Article (article-02, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - BBWAA voting results January 19, 2027
+
+### Story 3: Frozen Hot Stove — What the Lockout Is Costing the FA Class
+- **Date:** 2026-12-09
+- **Tier:** 2
+- **Classification:** FOLLOW UP (lockout frozen FA class since Dec 2)
+- **Angle:** Arozarena (26 HR/79 RBI/AL-leading 113 runs/5.7 WAR, 6 consecutive 20-20 seasons, declined $15.65M QO, Blue Jays/Cubs/Yankees, $100M+) and Lowe (35 HR/96 RBI/4.9 fWAR, $54–66M projected) headlining frozen class. Also frozen: Happ, Springer, Flaherty, Mize, Ray, Suarez. Only minor-league deals allowed under lockout rules. Hot Stove dark for 8 days vs. $3B+ pre-lockout spending (71 FAs including Skubal $450M).
+- **Content Produced:** Article (article-03, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Any CBA resolution unlocking FA market
+
+### Story 4: The 2026 MLB Season by the Numbers — Records That Defined It
+- **Date:** 2026-12-09
+- **Tier:** 2
+- **Classification:** NEW STORY (season retrospective, unusual/milestone stats)
+- **Angle:** Crow-Armstrong 45 HR/41 SB (40-40 club, 7th ever, NL MVP at 24). Montgomery 227 Ks (new MLB record, previous 223 Mark Reynolds 2009). 7 players hit 300th career HR (ties single-season record). 16 debut HRs (new record, previous 13 in 2022). Misiorowski 1,115 pitches 100+ mph (MLB record), NL Cy Young, .157 BAA. Brewers WS in 5 over Rays, first title in franchise's 57-year history (103 wins, franchise record). Nuñez 48 SB (Nationals single-season record). Two ERA+ 200+ pitchers in same season (only twice before this century).
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - HOF voting implications for stat leaders
+
+### Story 5: The Five-Year Max Proposal — What MLB's Cap Would Have Done to Skubal
+- **Date:** 2026-12-09
+- **Tier:** 2
+- **Classification:** NEW STORY (CBA explainer using Skubal deal as lens)
+- **Angle:** Skubal signed 9yr/$450M with Mets pre-lockout. Under MLB's cap proposal: switching FAs limited to 5-year max, 15% of cap ($38.7M/yr max at $258.2M cap) = $193.5M total — less than half his actual deal. "Cornerstone" exception for re-signings: 6yr/16% of cap. MLB also proposed eliminating QOs and deferred contracts. MLBPA countered: $1.5M min rising to $2M by 2030, no cap.
+- **Content Produced:** Article (article-05, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - CBA negotiations outcome on max contract length
+
+---
+
+## December 8, 2026
+
+### Story 1: Baker and Bochy Elected to Hall of Fame — Unanimous Vote
+- **Date:** 2026-12-08
+- **Tier:** 1
+- **Classification:** NEW STORY (Contemporary Era Committee announced Dec 6, 2026)
+- **Angle:** Both elected unanimously (16-of-16). Baker becomes first Black manager in HOF. Bochy won 3 WS with SF. Baker 1 with Houston. Induction July 25, 2027 at Cooperstown. BBWAA results Jan 19.
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - BBWAA voting results January 19, 2027
+  - Induction ceremony July 25, 2027
+
+### Story 2: Lockout Day 7 — One Week, Zero Progress
+- **Date:** 2026-12-08
+- **Tier:** 1
+- **Classification:** FOLLOW UP (lockout started Dec 2; one-week milestone is peg)
+- **Angle:** Seven days in, no talks, no meetings scheduled, no plan to meet until 2027. Core dispute: cap vs. no cap. P&C Feb 13 (67 days). OD March 24 (106 days). 2021 ran 99 days. Winter Meetings canceled (first since 1994). Rule 5 postponed.
+- **Content Produced:** Article (article-02, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Any CBA talks resuming
+  - P&C cancellation risk if no deal by mid-February
+
+### Story 3: Frozen FA Class — Arozarena and Lowe in Lockout Limbo
+- **Date:** 2026-12-08
+- **Tier:** 2
+- **Classification:** FOLLOW UP (FA class frozen since Dec 2 lockout)
+- **Angle:** Arozarena (26 HR, 79 RBI, 113 runs AL-leading, 5.7 WAR, 6-consecutive 20-20, declined $15.65M QO) and Lowe (35 HR, 4.9 WAR, Pittsburgh, declined QO) frozen alongside Happ, Springer, Flaherty, Mize, Ray, Suarez. Only minor-league deals allowed until new CBA.
+- **Content Produced:** Article (article-03, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - First FA signings when lockout ends
+  - Market reset — how the freeze affects contract values
+
+### Story 4: Skubal's $450M Mets Deal — Richest Pitcher Contract Ever
+- **Date:** 2026-12-08
+- **Tier:** 2
+- **Classification:** FOLLOW UP (deal signed pre-lockout; analysis angle of what it means)
+- **Angle:** 9 years/$450M ($50M AAV), richest pitcher contract in history. Previous record: Yamamoto $325M/12yr. $40M signing bonus, no-trade, no opt-outs. $30M deferred (2038–2046). Pre-lockout spending topped $3B. 71 FAs signed before lockout. Skubal's deal is the last major number.
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Pitching market comps once lockout ends (Flaherty, Mize, Ray)
+  - Mets rotation reveal for 2027
+
+### Story 5: MLBPA Stipend — Players Bracing for Long Fight
+- **Date:** 2026-12-08
+- **Tier:** 2
+- **Classification:** FOLLOW UP (stipend approved before lockout; now activated)
+- **Angle:** $225K per 40-man player ($15K/mo Jan-Mar, $30K/mo Apr-Sep). Union holds $519M ($415M cash). Owners hold $2.25-2.5B reserves. No talks until 2027. Industry expects no movement until mid-February.
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - First CBA talks announced
+  - Any player or team breaking from their side's position
+
+## December 7, 2026
+
+### Story 1: MLB Lockout Day 6 — The Day the Winter Meetings Were Supposed to Start
+- **Date:** 2026-12-07
+- **Tier:** 1
+- **Classification:** FOLLOW UP (yesterday covered the cancellation announcement; today is the actual symbolic date — Day 1 of would-have-been Winter Meetings)
+- **Angle:** December 7 is Day 1 of what would have been the Winter Meetings (Dec 7–9, San Diego). Empty hotel ballrooms. No talks scheduled. P&C ~Feb 13 (68 days). Posturing phase. Minor-league Rule 5 proceeding; major-league phase postponed.
+- **Content Produced:** Article (article-01, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Any scheduled CBA talks announcement
+  - Winter Meetings replacement when/if talks resume
+  - Spring training countdown pressure points
+
+### Story 2: The Non-Tender Fallout — Adolis García and the Players Freed Before the Freeze
+- **Date:** 2026-12-07
+- **Tier:** 2
+- **Classification:** NEW STORY (non-tender class hasn't been covered)
+- **Angle:** Non-tender deadline was November 20 — before lockout. Adolis García, Bailey Ober, Trevor Larnach non-tendered. These players entered FA before the freeze but still can't sign. Phillies tendered Marsh, Stott, Duran, Kerkering. Second wave of frozen free agents.
+- **Content Produced:** Article (article-02, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Non-tender signings when lockout ends
+  - Arbitration hearing timeline when CBA reached
+
+### Story 3: Colson Montgomery's 227 Strikeouts — MLB Record, White Sox Playoffs
+- **Date:** 2026-12-07
+- **Tier:** 2
+- **Classification:** NEW STORY (season retrospective; Montgomery not covered previously)
+- **Angle:** Montgomery set MLB single-season strikeout record (227, breaking Reynolds's 223 from 2009). Also broke AL record (222, Dunn 2012). Hit 31 HR, 87 RBI. White Sox made playoffs (first since 2021) same night he broke the record.
+- **Content Produced:** Article (article-03, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Montgomery 2027 projection
+  - Historical context on K record evolution
+
+### Story 4: The Owners' Argument — 124 vs. 54 Playoff Wins, Competitive Balance Data
+- **Date:** 2026-12-07
+- **Tier:** 2
+- **Classification:** NEW STORY (lockout covered broadly; competitive balance ideological angle gets standalone piece)
+- **Angle:** Top-10 market teams: 124 playoff wins over 6 seasons. Bottom-10: 54. Cap proposal $258.2M ceiling / $180.2M floor beginning 2028. MLBPA calls it nonstarter. More owner unity than 2021 — big-market teams backing floor-and-ceiling.
+- **Content Produced:** Article (article-04, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - CBA resolution and whether cap is included
+  - First season under cap (2028) competitive balance tracking
+
+### Story 5: The 2026 Season By the Numbers — Five Stats That Defined the Year
+- **Date:** 2026-12-07
+- **Tier:** 2
+- **Classification:** NEW STORY (evergreen retrospective — specific stats package)
+- **Angle:** Crow-Armstrong 40-40 (45 HR/41 SB, 7th in MLB history); 5,687 pitches at 100+ mph league-wide; Misiorowski 1,115 of them; Montgomery 227 K record; Alonso RBI title in both leagues.
+- **Content Produced:** Article (article-05, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - 2027 stat projections for Crow-Armstrong, Misiorowski
+  - Historical context features
+
+---
+
+## December 6, 2026
+
+### Story 1: MLB Lockout Day 5 — Winter Meetings Canceled, Rule 5 Draft Postponed
+- **Date:** 2026-12-06
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Day 5 developments; yesterday covered Day 4 stipend/Trump)
+- **Angle:** Winter Meetings (Dec 7-9 San Diego) officially canceled — first cancellation since 1994. Rule 5 Draft postponed indefinitely. No talks scheduled. Hot Stove completely dark. Day 5 of lockout.
+- **Content Produced:** Article (article-01, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Any scheduled CBA talks announcement
+  - Rule 5 Draft rescheduling if/when CBA reached
+  - Impact on December transaction calendar
+
+### Story 2: MLB Owners' Five-Year Contract Cap Proposal
+- **Date:** 2026-12-06
+- **Tier:** 2
+- **Classification:** ANALYSIS (deeper dive on five-year maximum proposal)
+- **Angle:** Buried in MLB's CBA proposal: five-year maximum on all free-agent contracts. Salary cap: $258.2M ceiling, $180.2M floor. Five-year max would cost Arozarena $20-30M+ total contract value. MLBPA calls it a nonstarter alongside the salary cap.
+- **Content Produced:** Article (article-02, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - MLBPA counterproposal on contract length
+  - Impact projections on specific FA classes
+
+### Story 3: 46 Frozen Free Agents — The $500M+ Class of 2026
+- **Date:** 2026-12-06
+- **Tier:** 2
+- **Classification:** FOLLOW UP (player profiles; yesterday covered market overview)
+- **Angle:** Arozarena: 26 HR, 79 RBI, AL-leading 113 runs, 6 consecutive 20-20 seasons, declined $15.65M QO, $100M+ projected. Lowe: 35 HR, 96 RBI, 4.9 WAR, $54-66M projected. Happ, Fairbanks frozen. Combined $500M+ class locked out.
+- **Content Produced:** Article (article-03, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - FA signings when CBA is reached
+  - Compressed market negotiations post-lockout
+
+### Story 4: 2026 Season's Wildest Stats — Misiorowski, Alonso, Crow-Armstrong
+- **Date:** 2026-12-06
+- **Tier:** 2
+- **Classification:** EVERGREEN (season retrospective stats roundup)
+- **Angle:** Misiorowski: 1,115 pitches at 100+ mph (MLB record), 16-5, 1.80 ERA, 252 K, unanimous NL Cy Young. Alonso: first player to lead RBI title in both leagues (2022 NL, 2026 AL). Crow-Armstrong: 45 HR tied for MLB lead, 30+ SB, NL MVP at 24.
+- **Content Produced:** Article (article-04, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - 2027 stat projections for all three
+  - Historical context on Alonso's both-leagues RBI feat
+
+### Story 5: The Stat That Defined the Brewers' Championship — 13 Games, Never 5+ Runs
+- **Date:** 2026-12-06
+- **Tier:** 2
+- **Classification:** EVERGREEN (championship retrospective)
+- **Angle:** Milwaukee's 13 postseason games, zero with 5+ runs allowed. 103 wins (franchise record). First consecutive-season MLB winning percentage leader since 2010-11 Phillies. Contreras WS MVP: .381, 21-of-31 ABS challenges (67.8%), first catcher WS MVP since Perez 2015. Franchise's first title in 57-year history.
+- **Content Produced:** Article (article-05, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Brewers roster retention during lockout
+  - Repeat window analysis when CBA reached
+
+---
+
+## December 5, 2026
+
+### Story 1: MLB Lockout Day 4 — MLBPA Approves $225K Stipend, Trump Offers to Intervene
+- **Date:** 2026-12-05
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Day 4 developments; yesterday covered Day 3 overview)
+- **Angle:** MLBPA approved $225K per-player emergency stipend (~60 days coverage). Trump offered to mediate. No talks scheduled. Cap proposal: $258.2M ceiling / $180.2M floor. 60-game TV deal extension trigger. Unrecoverable threshold ~April 26.
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Any scheduled talks announcement
+  - Trump mediation acceptance/rejection
+  - Stipend usage and financial planning
+
+### Story 2: Randy Arozarena, Brandon Lowe and Baseball's Frozen $500M Market
+- **Date:** 2026-12-05
+- **Tier:** 1
+- **Classification:** FOLLOW UP (deeper player profiles; yesterday was broad list of 46)
+- **Angle:** Arozarena: 26 HR, 79 RBI, AL-leading 113 runs, 6 consecutive 20-20 seasons, declined $15.65M QO, worth $100M+. Lowe: 35 HR, 96 RBI, 4.9 WAR, worth $54–66M. Both frozen. Happ/Springer/Ray/Iglesias frozen. Combined class $500M+.
+- **Content Produced:** Article (article-02, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - FA signings when CBA is reached
+  - QO compensation structure changes in new CBA
+  - Arozarena/Lowe landing spots
+
+### Story 3: ABS System's First Postseason — William Contreras and the Strike Zone Revolution
+- **Date:** 2026-12-05
+- **Tier:** 2
+- **Classification:** NEW STORY (ABS challenge stats not covered in any prior Dec run)
+- **Angle:** Contreras: 21/31 ABS challenges (67.8%), highest in 2026 WS. WS MVP, .381 average. Brewers won 21/31 challenges as team. 14% of called pitches overturned Games 3–5. First championship decided under full ABS system.
+- **Content Produced:** Article (article-03, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - MLB ABS implementation review for 2027
+  - ABS language in new CBA
+  - Contreras as face of ABS-era catching
+
+### Story 4: The $225,000 Question — How MLB Players Are Preparing for a Long Lockout
+- **Date:** 2026-12-05
+- **Tier:** 2
+- **Classification:** NEW STORY (player financial planning angle; stipend approved today)
+- **Angle:** Stipend math: $225K ≈ 24 days at median $1.65M/year. League minimum players proportionally better covered. Union advises 6+ months reserves. Stipend signals preparation for extended stoppage, not prediction.
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Additional financial measures if lockout extends past 60 days
+  - Player financial stories if stoppage extends
+
+### Story 5: The Hot Stove Is Cold — What Baseball Fans Lose When the Market Freezes
+- **Date:** 2026-12-05
+- **Tier:** 2
+- **Classification:** NEW STORY (fan-perspective angle; first consumer/fan POV in Dec pipeline)
+- **Angle:** Lockout kills Hot Stove news cycle: no trades/signings/rumors. Sport that generated $2.7B in Nov transactions is completely silent. Fantasy baseball impact. 2021: 99-day lockout cost fans 3+ months of transaction buzz.
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Market resumption once CBA signed (first 48-hour rush)
+  - Fan engagement metrics if available
+
+---
+
+## December 4, 2026
+
+### Story 1: Hot Stove Final Scoreboard — The $2.1 Billion Spent Before the Lockout
+- **Date:** 2026-12-04
+- **Tier:** 1
+- **Classification:** FOLLOW UP (lockout context — recap of pre-lockout spending)
+- **Angle:** Pre-lockout FA class: $2.1B committed, Skubal leads at 10yr/$280M (Mets), Chisholm 7yr/$196M (Blue Jays), Burnes 6yr/$150M (Orioles), Alzolay 5yr/$90M (Marlins). 46 players still frozen. Luxury tax cliff effect — teams hit brakes after surpassing $257M threshold. Last full offseason before work stoppage.
+- **Content Produced:** Article (article-01, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - FA signings when lockout resolves (compressed market)
+  - New CBA luxury tax thresholds
+  - Remaining 46 frozen FAs' landing spots
+
+### Story 2: 46 Free Agents Frozen — What the Lockout Means for Players Left Behind
+- **Date:** 2026-12-04
+- **Tier:** 1
+- **Classification:** FOLLOW UP (deeper profile of frozen FAs — Arozarena, Lowe)
+- **Angle:** Arozarena (declined Mariners QO, 6 straight 20-20 seasons, projected $100M+) and Lowe (35 HR, .824 OPS, targeting 3yr/$54-66M) lead frozen class. 46 players in limbo: cannot negotiate, teams cannot contact. 2021 precedent: compressed spring market after 99-day lockout. Some FAs will accept less due to compressed timeline.
+- **Content Produced:** Article (article-02, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Market value reset for each FA when lockout resolves
+  - Below-market deals from compressed timeline pressure
+  - Arozarena/Lowe landing spots
+
+### Story 3: Beyond the Bargaining Table — The Legal Battle Under the Lockout
+- **Date:** 2026-12-04
+- **Tier:** 2
+- **Classification:** NEW STORY (legal dimension of lockout)
+- **Angle:** MLB filed SDNY lawsuit Nov 25 to preempt "disclaimer of interest" tactic. MLBPA backed Senate bill to repeal baseball's century-old antitrust exemption (from 1922 Federal Baseball Club v. National League). Legal moves establish leverage, not resolution path. Kalshi markets: ~50% odds of hard salary cap in new CBA. Resolution still runs through bargaining table.
+- **Content Produced:** Article (article-03, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - SDNY lawsuit timeline
+  - Senate bill hearing in January
+  - Legal maneuvering shifting bargaining leverage
+
+### Story 4: Jacob Misiorowski's Historic 2026 — The Numbers Behind Baseball's Best Pitcher
+- **Date:** 2026-12-04
+- **Tier:** 2
+- **Classification:** NEW STORY (season retrospective — Misiorowski)
+- **Angle:** Misiorowski: 16-5, 1.80 ERA, 252 K (league leader all three). 1,100+ pitches at 100+ mph (MLB record). World Series Game 1: 103.5 mph (fastest Statcast WS history). Postseason ERA below 1.00 through WS. Brewers won WS in 5 over Rays — first championship in franchise's 57-year history. Misiorowski under team control through 2028.
+- **Content Produced:** Article (article-04, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Extension talks when lockout resolves
+  - 2027 Cy Young projections
+  - Brewers dynasty window
+
+### Story 5: Will There Be Baseball in 2027? The Lockout Timeline, Explained
+- **Date:** 2026-12-04
+- **Tier:** 2
+- **Classification:** FOLLOW UP (timeline explainer — updated for Day 3)
+- **Angle:** Key dates: P&C Feb 13 (73 days), OD March 24-25 (112 days), unrecoverable threshold ~April 26 (115 days). Day 3 lockout, no talks scheduled. 2021 parallel: 99-day lockout (ended March 10, same start date). Full 162-game season still possible if deal by mid-March. 1994-95 strike = 232-day cautionary tale. Resolution signal: resumed bargaining sessions (expected Jan/Feb).
+- **Content Produced:** Article (article-05, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - First bargaining session announcement
+  - February pressure point
+  - Any missed spring training days
+
+---
+
+## December 3, 2026
+
+### Story 1: MLB Lockout Day 2: No Talks Scheduled, Market Frozen, Season in Question
+- **Date:** 2026-12-03
+- **Tier:** 1
+- **Classification:** FOLLOW UP (lockout enters Day 2, still no movement)
+- **Angle:** Lockout 24 hours old, no talks scheduled, all 40-man transactions frozen. Owners' cap proposal: $258.2M ceiling, $180.2M floor starting 2028. MLBPA calls it nonstarter. 80+ free agents unsigned with no path to sign. Manfred says lockout will "create urgency." OD 2027 March 24-25; 2021 precedent = 99-day lockout.
+- **Content Produced:** Article (article-01, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - First bargaining session announcement
+  - Spring training timeline pressure (P&C Feb 13)
+  - Any movement on cap structure
+
+### Story 2: Carroll Calls Negotiations 'A Sham': Players Unite as Lockout Begins
+- **Date:** 2026-12-03
+- **Tier:** 1
+- **Classification:** NEW STORY (player public reaction)
+- **Angle:** Corbin Carroll apologized to fans and called the negotiation process "almost been a sham" — owners had 6 months, introduced hard cap in final hours. MLBPA presser: Bruce Meyer flanked by Paul Skenes and 30+ players. "Players will not be bullied into a salary cap." Players framing the lockout as an owner-manufactured crisis.
+- **Content Produced:** Article (article-02, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - More player voices entering public narrative
+  - Owner response (or continued silence)
+  - Antitrust lawsuit (MLB v MLBPA executive subcommittee)
+
+### Story 3: 80+ Free Agents Frozen — Arozarena, Lowe, Happ in Lockout Limbo
+- **Date:** 2026-12-03
+- **Tier:** 2
+- **Classification:** NEW STORY (FA freeze impact, specific names)
+- **Angle:** 80+ free agents cannot negotiate under lockout. Randy Arozarena (declined Mariners QO, 6 straight 20-20 seasons, projected 5yr/$115-130M) and Brandon Lowe (Pirates, 35 HR/.824 OPS, projected 3yr/$54-66M) among most exposed. $2.1 billion already committed pre-lockout. Players who waited for best deal are now frozen.
+- **Content Produced:** Article (article-03, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - FA signings when lockout resolves
+  - Compressed market dynamics in late spring
+  - Below-market deals for impatient FAs
+
+### Story 4: Oracle Park Workers and Businesses Face the Real Cost of the Lockout
+- **Date:** 2026-12-03
+- **Tier:** 2
+- **Classification:** NEW STORY (economic impact on workers/local businesses)
+- **Angle:** Local 2 union representing ~800 Oracle Park workers (concessions, janitors, ushers, security, groundskeepers) watching lockout with anxiety. No guaranteed pay. Same pattern at Minute Maid Park and all MLB cities. Restaurants/bars near ballparks built models around 81 home games. 2021 lockout cost stadium workers weeks of wages.
+- **Content Produced:** Article (article-04, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Labor organizations adding public pressure
+  - January pressure point as spring prep begins
+  - Worker income loss if season delayed
+
+### Story 5: The 2027 Clock — How Long Can Baseball Wait?
+- **Date:** 2026-12-03
+- **Tier:** 3
+- **Classification:** ANALYSIS (deadline math)
+- **Angle:** Timeline analysis: P&C report ~Feb 13 (73 days), OD March 24-25, unrecoverable threshold ~April 26 (115 days). 2021 lockout = 99 days (ended March 10). If 2026 mirrors 2021, resolution March 11 — compressed spring but no lost games. Posturing phase now; escalation phase expected days 30-60.
+- **Content Produced:** Article (article-05, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - First bargaining session (key signal)
+  - February pressure point (spring prep begins)
+  - Any lost regular-season games
+
+---
+
+## December 2, 2026
+
+### Story 1: Lockout Is Official — Baseball's Second Work Stoppage in Five Years Begins
+- **Date:** 2026-12-02
+- **Tier:** 1
+- **Classification:** FOLLOW UP (CBA expired Dec 1; lockout confirmed)
+- **Angle:** Lockout begins 12:01 AM Dec 2. All 40-man roster transactions frozen — no FA signings, trades, extensions, arbitration. MLBPA calls it "needless lockout, owners planned this for years." Manfred says committed to deal without disrupting 2027. No talks scheduled. 10th work stoppage in MLB history, 2nd in 5 years.
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - First bargaining session announcement
+  - Spring training timeline pressure (Feb 13-15 P&C report date)
+  - Any creative structuring proposals (hybrid cap/luxury tax)
+
+### Story 2: 46 Players Frozen — The Unsigned Free Agents Stuck in Limbo
+- **Date:** 2026-12-02
+- **Tier:** 1
+- **Classification:** NEW STORY (lockout freeze of unsigned FAs)
+- **Angle:** 46 of 188 free agents unsigned when lockout hit. Cannot negotiate until new CBA. Marquee names: Raisel Iglesias (sought $14-20M), Pete Fairbanks (multi-year deal). Both chose to wait rather than take below-market money. Minor league deals and NPB posting window still permitted.
+- **Content Produced:** Article (article-02, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - FA market activity when lockout resolves
+  - Compressed spring training for late signers
+  - Team roster gaps from frozen market
+
+### Story 3: MLB vs. MLBPA — The Salary Cap Fight That Shut Baseball Down
+- **Date:** 2026-12-02
+- **Tier:** 2
+- **Classification:** FOLLOW UP (ongoing CBA saga)
+- **Angle:** Cap explainer: MLB proposed $258.2M cap / $180.2M floor. Union refuses any cap citing NFL/NBA precedent of suppressed player earnings. MLB also proposed min salary $1M (from $780K), Pre-Arb Bonus Pool +30% to $65M. All 30 owners voted unanimously. MLBPA unmoved. MLB filed preemptive federal lawsuit Nov 25.
+- **Content Produced:** Article (article-03, Ryan Calloway), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Federal lawsuit developments
+  - Any hybrid cap/luxury tax proposal
+  - Union response to lawsuit
+
+### Story 4: Marte Stays — D-Backs Enter Lockout With Franchise Player Intact
+- **Date:** 2026-12-02
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Marte trade deadline; multiple suitors Nov)
+- **Angle:** Ketel Marte exercised 10-and-5 rights to block trade. Blue Jays most interested but priced out ($215M+ committed to Chisholm/Taira/Morejon). Orioles/Padres/Rays couldn't structure compelling offer. Marte signed 6yr/$116.5M extension through 2031. Reports: "happy to still be with D-backs." Arizona enters lockout with franchise cornerstone intact.
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - D-backs competitive outlook for 2027
+  - Marte's role in Arizona going forward
+  - Blue Jays offseason reset after losing Marte pursuit
+
+### Story 5: The 2027 Season Math — When Does a Deal HAVE to Happen?
+- **Date:** 2026-12-02
+- **Tier:** 2
+- **Classification:** NEW STORY (season timeline analysis)
+- **Angle:** Opening Day March 25. P&C report ~Feb 13 (73 days from Dec 2). 2021 lockout lasted 99 days → Mar 11 resolution would barely save 162-game season. Unrecoverable threshold: ~April 26 (~115 days). Manfred calls losing games "disastrous outcome." Both sides have incentive to move but cap dispute has no obvious middle ground.
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Bargaining session announcements
+  - Spring training disruption updates
+  - Game loss announcements if stoppage extends
+
+---
+
 ## December 1, 2026
 
 ### Story 1: CBA Expires Tonight — The Last Day Before the Freeze
@@ -10640,3 +11415,60 @@ Each day's stories are appended at the top (newest first).
   - Dec 2 lockout confirmed
   - First post-lockout negotiations update
   - Spring training status
+
+---
+
+## Pipeline Run: 2026-12-16
+
+### Story 1: Day 14 — Second Meeting Tomorrow. Here's What's Changed Since Dec 10.
+- **Date:** 2026-12-16
+- **Tier:** 1
+- **Classification:** FOLLOW UP (lockout began Dec 2; first meeting Dec 10 failed; second meeting Dec 17 tomorrow)
+- **Angle:** Day 14. Dec 10 meeting lasted under 1hr, no salary cap progress. MLB proposed 154-game season + best-of-7 DS (both rejected). Dec 17 is last session before holiday break. Cap gap unchanged ($258.2M vs "nonstarter").
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - Dec 17 meeting outcome
+  - Holiday gap — any surprise talks scheduled?
+  - January reopening of negotiations
+
+### Story 2: Congress Sends 9 Questions to Manfred — Deadline December 23
+- **Date:** 2026-12-16
+- **Tier:** 1
+- **Classification:** NEW STORY (congressional letter Dec 10; deadline Dec 23; not covered in prior pipelines)
+- **Angle:** 12 House Democrats led by Rep. Dave Min sent letter Dec 10 with 9 questions and Dec 23 deadline. Requests 10 years of financial records from all 30 teams. Min: "pure greed," "anti-American." MLB says will respond. Antitrust exemption on the table.
+- **Content Produced:** Article (article-02, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - MLB response by Dec 23
+  - Congressional escalation (hearings, subpoenas) if MLB response insufficient
+  - Antitrust exemption legislation news
+
+### Story 3: San Diego Was Silent — The Winter Meetings That Never Happened
+- **Date:** 2026-12-16
+- **Tier:** 2
+- **Classification:** NEW STORY (Winter Meetings Dec 7–9 San Diego canceled; Rule 5 Draft off; not covered in Dec 5 pipeline)
+- **Angle:** Winter Meetings scheduled San Diego Dec 7–9 canceled by lockout (started Dec 2). Major-league portion off. Rule 5 Draft canceled. Minor-league portion proceeded in limited form. Hot Stove dark.
+- **Content Produced:** Article (article-03, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Rule 5 Draft rescheduling when lockout ends
+  - First post-lockout transactions when market unfreezes
+
+### Story 4: The Owners' 154-Game Proposal — What It Was and Why the Union Rejected It
+- **Date:** 2026-12-16
+- **Tier:** 2
+- **Classification:** NEW STORY (emerged at Dec 10 meeting; not covered in prior pipelines)
+- **Angle:** MLB proposed 154-game season + best-of-7 DS at Dec 10 meeting, tied to cap. MLBPA rejected: 162→154 eliminates ~2,000 IP and ~9,000 PA = less service time = suppressed salaries. For union, it's a compensation cut by another name.
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - League's withdrawal or modification of 154-game proposal
+  - MLBPA counter-proposal on season structure
+
+### Story 5: What Unlocks This Lockout — The Real Gap Between the Two Sides
+- **Date:** 2026-12-16
+- **Tier:** 2
+- **Classification:** NEW STORY (explainer framing; fresh synthesis after Dec 10 failure and Dec 17 preview)
+- **Angle:** Cap vs. no cap is structurally harder than 2021 (luxury tax level dispute). MLB: $258.2M cap + 154 games + revenue split. MLBPA: cap nonstarter + 162 games + higher luxury tax. Unrecoverable threshold April 26. Dec 17 is last meeting before holiday break.
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Dec 17 meeting outcome
+  - Holiday break resumption date
+  - Any movement on cap vs. luxury tax framework

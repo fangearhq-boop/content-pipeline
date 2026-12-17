@@ -1,0 +1,447 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-07",
+  "compiled_at": "2026-12-07T11:25:23.311542+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Hero World Challenge — Scheffler Wins Third Title; 22-Under 266, Beats Young by 2",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Scottie Scheffler wins the 2026 Hero World Challenge.\n\n22-under 266. Final round 64. Beats Cameron Young by 2.\n\nThird title in four years. No. 1 in the world. 🏆⛳\n\n#HeroWorldChallenge",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#HeroWorldChallenge"
+          ],
+          "char_count": 182
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Four wins in 2026. No. 1 ranked player in the world. And now Scottie Scheffler closes the year with a Hero World Challenge three-peat.\n\nThe best golfer on the planet. 🐐⛳\n\n#HeroWorldChallenge",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#HeroWorldChallenge"
+          ],
+          "char_count": 190
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 8:00 AM ET\n\nSCOTTIE SCHEFFLER WINS THE 2026 HERO WORLD CHALLENGE 🏆⛳\n\nThe world's No. 1 golfer closed out 2026 in the best way possible. Scottie Scheffler fired a final-round 64 at Albany Golf Club in the Bahamas on Sunday to finish 22-under par and win the Hero World Challenge by two shots over Cameron Young.\n\nIt's Scheffler's third Hero title in four years — a record — and his fourth win of the 2026 season. Coming into the holiday stretch, Scheffler's consistency is simply on another level. No other player in the world right now matches his combination of ball-striking, short game, and mental composure.\n\nA $1 million prize for a great performance to close the year. Scheffler continues to cement his legacy as the defining player of this era.\n\nWho do you think will challenge Scheffler for the world No. 1 ranking in 2027? Drop your take below! 👇 #HeroWorldChallenge #PGATour",
+        "image_caption": "Posting Window: 8:00 AM ET\nScottie Scheffler wins the 2026 Hero World Challenge. 22-under 266. Third title in four years. The best in the world. 🏆⛳ #HeroWorldChallenge",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-scheffler-hero-world-challenge-third-title.html",
+        "headline": "Scheffler Wins 2026 Hero World Challenge for Record Third Title; Final-Round 64 Beats Young by 2",
+        "word_count": 453
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Hero World Challenge — Scheffler Wins\n**Sources:**\n- https://www.newstribune.com/news/2026/dec/07/scheffler-wins-hero-world-challenge-as-woods-reflects-on-comeback/\n- https://golftoday.co.uk/hero-world-challenge-2026-scottie-scheffler-wins-for-third-time/\n- https://www.skysports.com/golf/live-blog/13620808/hero-world-challenge-final-round-live-tiger-woods-in-action-as-scottie-scheffler-targets-third-title-in-four-years\n- https://newslantern.com/news/26970/2026-12-07/scottie-scheffler-wins-hero-world-challenge-for-record-third-time\n- https://www.koreaherald.com/article/10961037\n**Verified facts:**\n- Winner: Scottie Scheffler — HIGH (confirmed from 5+ sources)\n- Final score: 22-under par 266 — HIGH (confirmed multiple sources)\n- Victory margin: 2 shots — HIGH (confirmed multiple sources)\n- Runner-up: Cameron Young — HIGH (confirmed multiple sources)\n- Scheffler's final round: 64 — HIGH (confirmed from multiple sources)\n- Third title in four years at this event — HIGH (confirmed headline from GolfToday)\n- Fourth win of the 2026 season — MEDIUM (AI summary)\n- Prize money: $1 million — MEDIUM (from AI summary)\n- Venue: Albany Golf Club, Bahamas — HIGH (confirmed from Sky Sports)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "newstribune.com",
+          "url": "https://www.newstribune.com/news/2026/dec/07/scheffler-wins-hero-world-challenge-as-woods-reflects-on-comeback/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "golftoday.co.uk",
+          "url": "https://golftoday.co.uk/hero-world-challenge-2026-scottie-scheffler-wins-for-third-time/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "skysports.com",
+          "url": "https://www.skysports.com/golf/live-blog/13620808/hero-world-challenge-final-round-live-tiger-woods-in-action-as-scottie-scheffler-targets-third-title-in-four-years",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "newslantern.com",
+          "url": "https://newslantern.com/news/26970/2026-12-07/scottie-scheffler-wins-hero-world-challenge-for-record-third-time",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "koreaherald.com",
+          "url": "https://www.koreaherald.com/article/10961037",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Tiger Woods Finishes Last at Hero World Challenge — Emotional Return to Competition",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Tiger Woods finishes last at the Hero World Challenge. 12-over. Final round 75.\n\nIt doesn't matter. He competed. He showed up. That's Tiger.\n\n#TigerWoods #HeroWorldChallenge",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TigerWoods",
+            "#HeroWorldChallenge"
+          ],
+          "char_count": 173
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Tiger Woods is back on a golf course, in competition, playing alongside the world's best.\n\nLast place? Maybe. But just being there is a victory for the ages.\n\n#TigerWoods",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TigerWoods"
+          ],
+          "char_count": 170
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 8:00 AM ET\n\nTIGER WOODS IS BACK. 🐅\n\nTiger Woods finished last in the 2026 Hero World Challenge — 12-over par, final round 75 — and it was one of the most compelling stories in golf this year.\n\nWhether you measure success by leaderboards or by the act of simply showing up, Woods competing at Albany Golf Club in the Bahamas represents something bigger than a scorecard. He's been through surgeries, setbacks, and moments where his competitive future looked uncertain. And yet there he was, in the field, walking the same fairways as the world's best golfers.\n\nLast place? In any other context, yes. But for a player who has fought through so much to get back to the competitive arena, finishing any position at an elite invitational is an achievement worth celebrating.\n\nThe game of golf is better when Tiger is in it. What do you think — will we see him compete more in 2027? Let us know below! 👇 #TigerWoods #PGATour",
+        "image_caption": "Posting Window: 8:00 AM ET\nTiger Woods is back in competition. He finished last at the Hero World Challenge, but the comeback is real. 🐅⛳ #TigerWoods",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-tiger-woods-hero-world-challenge-last-comeback.html",
+        "headline": "Tiger Woods Finishes Last at His Own Tournament — But the Comeback Is What Matters",
+        "word_count": 514
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Tiger Woods at Hero World Challenge\n**Sources:**\n- https://www.newstribune.com/news/2026/dec/07/scheffler-wins-hero-world-challenge-as-woods-reflects-on-comeback/\n- https://www.koreaherald.com/article/10961037\n- https://www.skysports.com/golf/live-blog/13620808/\n**Verified facts:**\n- Tiger Woods competed at Hero World Challenge 2026 — HIGH (multiple sources)\n- Woods finished last (last among 19 golfers) — HIGH (confirmed \"last among 19 golfers\")\n- Woods's final score: 12-over — HIGH (confirmed from Korea Herald)\n- Final round score: 75 — HIGH (confirmed from Korea Herald)\n- Woods described his appearance as a comeback to competitive golf — HIGH (from NewsTribune headline)\n- Woods reflects on comeback experience — HIGH (from NewsTribune)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "newstribune.com",
+          "url": "https://www.newstribune.com/news/2026/dec/07/scheffler-wins-hero-world-challenge-as-woods-reflects-on-comeback/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "koreaherald.com",
+          "url": "https://www.koreaherald.com/article/10961037",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "skysports.com",
+          "url": "https://www.skysports.com/golf/live-blog/13620808/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "LIV Golf Aftermath — PGA Tour Closes Door on Returns; Rahm Rejects LIV 2.0",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "PGA Tour Commissioner: \"No plans\" for a returning member program for former LIV golfers.\n\nTiger Woods says the Tour is in the best position it's ever been.\n\nThe LIV era is over. ⛳\n\n#PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour"
+          ],
+          "char_count": 189
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Jon Rahm is rejecting LIV 2.0 and working to exit his contract entirely.\n\nLIV Golf went bankrupt. The comeback attempt is failing.\n\nAnother domino falls. #PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour"
+          ],
+          "char_count": 162
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 10:30 AM ET\n\nLIV GOLF IS GONE — AND THE PGA TOUR IS DRAWING A CLEAR LINE.\n\nSince LIV Golf announced it was folding in November 2026, the question everyone has been asking is: what happens to the players who left the PGA Tour? Commissioner Brian Rolapp answered that question this week — there are \"no plans\" for a returning member program.\n\nTiger Woods, who was instrumental in helping forge a bridge for Brooks Koepka's return earlier in the year, backed the Tour's restructuring and said the PGA Tour is \"in the best position it's ever been in.\"\n\nMeanwhile, Jon Rahm — one of LIV's highest-profile signings — is reportedly rejecting a proposed LIV 2.0 relaunch and has his lawyers working to exit his contract entirely.\n\nAt Q-School, the second stage produced mixed results for former LIV players. Jinichiro Kozuma qualified while Yubin Jang and Jediah Morgan fell short.\n\nThe game of golf has been through a turbulent three years. The post-LIV era begins now. How do you think the PGA Tour should handle returning LIV players? Share your thoughts! 👇 #PGATour #LIVGolf",
+        "image_caption": "Posting Window: 10:30 AM ET\nPGA Tour says no plans for a LIV returning member program. Tiger says the Tour is in its best position ever. The LIV era is over. ⛳ #PGATour",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-liv-golf-aftermath-pga-tour-no-returns-rahm.html",
+        "headline": "Post-LIV Era Begins: PGA Tour Closes Door on Returns, Rahm Rejects LIV 2.0, Q-School Sorts the Field",
+        "word_count": 576
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "LIV Golf Aftermath\n**Sources:**\n- https://www.skysports.com/golf/news/13613161/pga-tour-confirm-no-plans-for-returning-route-for-liv-golf-players-as-tiger-woods-backs-big-changes-to-tours-structure\n- https://mezha.net/eng/news/mezha-f12a6abfee7893faf9a7c86e_woods_says_pga\n- https://www.golfmonthly.com/news/mixed-fortunes-for-former-liv-golfers-and-other-big-names-at-second-stage-of-pga-tour-q-school\n**Verified facts:**\n- LIV Golf announced folding November 5, 2026 — HIGH (from prior pipeline and December search confirmation)\n- PGA Tour Commissioner Rolapp confirmed no plans for returning member program — HIGH (Sky Sports)\n- Tiger Woods says PGA Tour \"in best position ever\" following LIV collapse — HIGH (mezha.net sourcing)\n- Jon Rahm rejected LIV 2.0 relaunch; contract termination talks underway — MEDIUM (single source AI summary)\n- Q-School second stage: Kozuma qualified; Jang and Morgan missed out — HIGH (Golf Monthly, December 5)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "skysports.com",
+          "url": "https://www.skysports.com/golf/news/13613161/pga-tour-confirm-no-plans-for-returning-route-for-liv-golf-players-as-tiger-woods-backs-big-changes-to-tours-structure",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mezha.net",
+          "url": "https://mezha.net/eng/news/mezha-f12a6abfee7893faf9a7c86e_woods_says_pga",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "golfmonthly.com",
+          "url": "https://www.golfmonthly.com/news/mixed-fortunes-for-former-liv-golfers-and-other-big-names-at-second-stage-of-pga-tour-q-school",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Grant Thornton Invitational Preview — Korda, Finau Headline Dec. 11-13 Event",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The Grant Thornton Invitational starts Thursday in Naples, FL.\n\nPGA Tour + LPGA Tour teams. $4.1M purse. Nelly Korda and Tony Finau among the headliners.\n\nThis week is appointment golf. ⛳\n\n#GolfTwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#GolfTwitter"
+          ],
+          "char_count": 201
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 8:30 PM ET\n\nTHE GRANT THORNTON INVITATIONAL STARTS THURSDAY ⛳🤝\n\nOne of golf's most unique events is just days away. The 2026 Grant Thornton Invitational brings together PGA Tour and LPGA Tour players in two-person teams for a $4.1 million event at Tiburon Golf Club in Naples, Florida from December 11-13.\n\nNelly Korda and Tony Finau headline the field as one of the marquee team pairings. The format blends the best of both tours in a fun, competitive setting — and results don't count toward official PGA or LPGA records, so the pressure is a little different than a typical Tour event.\n\nThis is the kind of event that reminds everyone why golf fans love the game: stars from multiple tours competing together, in a beautiful setting, before the holiday break.\n\nWhich team pairing are you most excited to watch? Let us know! 👇 #GolfTwitter #GrantThorntonInvitational",
+        "image_caption": "Posting Window: 8:30 PM ET\nGrant Thornton Invitational starts Thursday. PGA + LPGA teams. $4.1M purse. Nelly Korda and Tony Finau among the headliners. This week is appointment golf. ⛳ #GolfTwitter",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-grant-thornton-invitational-preview-korda-finau.html",
+        "headline": "Grant Thornton Invitational Preview: Korda, Finau Headline Dec. 11-13 PGA-LPGA Team Event in Naples",
+        "word_count": 422
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Grant Thornton Invitational\n**Sources:**\n- https://thegolfnewsnet.com/golfnewsnetteam/2026/12/06/2026-grant-thornton-invitational-field-players-teams-and-rankings-for-pga-tour-lpga-event-145847/\n**Verified facts:**\n- Event: Grant Thornton Invitational — HIGH\n- Dates: December 11-13, 2026 — HIGH (confirmed from golf news net URL and AI summary)\n- Venue: Tiburon Golf Club, Naples, Florida — HIGH\n- Purse: $4.1 million — HIGH\n- Format: Two-person teams (PGA Tour + LPGA) — HIGH\n- Nelly Korda in the field — HIGH (from Dec 6 pipeline context)\n- Tony Finau paired with Korda — MEDIUM (from Dec 6 pipeline context)\n- Wins do not count toward official PGA/LPGA records — HIGH",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "thegolfnewsnet.com",
+          "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/12/06/2026-grant-thornton-invitational-field-players-teams-and-rankings-for-pga-tour-lpga-event-145847/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "PGA Tour 2026 Season Closed — RSM Classic Finale, Q-School Wrap, What's Ahead",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The 2026 PGA Tour season is officially over. RSM Classic wrapped the schedule.\n\nQ-School sorting the 2027 field. LIV Golf gone. A new era begins.\n\nWhat a year for golf. ⛳\n\n#PGATour",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PGATour"
+          ],
+          "char_count": 180
+        }
+      ],
+      "facebook": {
+        "long_form": "Posting Window: 6:00 PM ET\n\nTHE 2026 PGA TOUR SEASON IS OFFICIALLY OVER ⛳\n\nThe RSM Classic marked the final event of the 2026 PGA Tour calendar, closing a year that will be remembered for one thing above all else: the end of LIV Golf.\n\nWith LIV in bankruptcy and the PGA Tour setting a firm position on player returns, the landscape of professional golf is shifting dramatically. Q-School is finishing up, with former LIV players — some of whom walked away from lucrative contracts — now fighting for their PGA Tour cards through the same process every other aspiring pro faces.\n\nScottie Scheffler closes 2026 as the undisputed world No. 1, with four wins and a Hero World Challenge title among his highlights. The Grant Thornton Invitational rounds out the month's major events before 2027 begins.\n\nWhat do you think was the biggest story in golf this year? Drop your take below! 👇 #PGATour #GolfTwitter",
+        "image_caption": "Posting Window: 6:00 PM ET\nThe 2026 PGA Tour season is done. RSM Classic wrapped it up. Q-School is finishing. The post-LIV era begins. ⛳ #PGATour",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-pga-tour-2026-season-wrap-rsm-classic-qschool-2027.html",
+        "headline": "2026 PGA Tour Season Wrapped: RSM Classic Closed the Book on a Transformative Year",
+        "word_count": 475
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "PGA Tour Season Wrap / 2027 Outlook\n**Sources:**\n- https://www.archynewsy.com/pga-tour-2026-season-ends-december-golf-continues-across-tours-continents/\n**Verified facts:**\n- PGA Tour 2026 season ended at RSM Classic — HIGH\n- RSM Classic was the final PGA Tour event of 2026 — HIGH\n- Q-School determining 2027 PGA Tour card holders — HIGH\n- LIV Golf folded November 2026 — HIGH (multiple sources)\n- 2027 PGA Tour season anticipated to start in January — MEDIUM",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "archynewsy.com",
+          "url": "https://www.archynewsy.com/pga-tour-2026-season-ends-december-golf-continues-across-tours-continents/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 10
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

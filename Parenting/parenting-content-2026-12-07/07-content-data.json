@@ -1,0 +1,485 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-07",
+  "compiled_at": "2026-12-07T12:30:01.994947+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Colorado UPK Registration for 2027-28 Opens TOMORROW — Act Now",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "COS families: FREE preschool registration for 2027-28 opens TOMORROW, Dec 8.\n\nColorado UPK = 15 free hrs/week for 4-year-olds in their year before kindergarten.\n\nApply at UPK.Colorado.gov. Popular providers fill fast.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 278
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Reminder: Colorado Universal Preschool general registration opens Dec 8 for 2027-28.\n\nReturning families pre-registered Dec 1. Everyone else starts tomorrow — apply at UPK.Colorado.gov to secure your preferred provider.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 280
+        }
+      ],
+      "facebook": {
+        "long_form": "Colorado Springs families — if you have a child who'll be 4 by October 1, 2027, free preschool registration opens TOMORROW.\n\nColorado Universal Preschool (UPK) general registration for the 2027-28 school year begins December 8 at UPK.Colorado.gov. The program gives every eligible child up to 15 free hours per week of preschool in their year before kindergarten — no income requirements, no lottery, just first-come, first-served placement at participating providers.\n\nIf you pre-registered as a returning family starting December 1, you're already ahead of the queue. If this is your first time, tomorrow is the day to apply and choose your preferred providers.\n\nHere's the thing: popular COS providers fill up fast. We've seen it every year since the program launched — families who wait even a week sometimes find their top choices are full. If you know which provider you want, have your child's information ready and get in first thing tomorrow.\n\nApply at UPK.Colorado.gov. For a list of participating providers in Colorado Springs, check the site's provider search.\n\nDoes your family already have a provider lined up, or are you still exploring options?\n\n**Posting window:** 8:00 AM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-upk-registration-2027-28-opens-dec-8.html",
+        "headline": "Colorado UPK Registration for 2027-28 Opens Tomorrow — What COS Families Need to Know",
+        "word_count": 751
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Colorado UPK Registration Opens Dec 8 (T1)\n\n**Image Concept 1 — X/Facebook primary**\nA young child sitting at a small colorful table in a bright preschool classroom, looking up with curiosity at the camera. Art supplies and building blocks scattered on the table. Soft natural light from wide classroom windows. Warm, encouraging mood. Color palette: soft yellows, sky blue accents, clean white. Art style: lifestyle editorial. Clean space in the bottom third for text overlay. No text, no watermarks.\n\n**Image Concept 2 — Facebook secondary**\nA parent kneeling beside a preschool-age child at a school building entrance, both looking toward the door together. The child wears a small backpack. Early morning golden light. Hopeful, forward-looking mood. Color palette: warm gold, sky blue, soft gray. Art style: realistic lifestyle editorial. Clean bottom third. No text, no logos.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Colorado UPK Registration Opens Dec 8\n**Confidence Level: HIGH** (cdec.colorado.gov, denver7.com)\n**Key Facts:**\n- Colorado Universal Preschool (UPK) general registration for 2027-28 school year opens December 8, 2026. [HIGH — denver7.com pre-registration article]\n- Pre-registration for returning families opened December 1, 2026 (prior to general registration). [HIGH — denver7.com]\n- Eligibility: children in Colorado for up to 15 hours per week of free, high-quality preschool in their year before kindergarten (as defined by local school district). [HIGH — cdec.colorado.gov]\n- Apply at UPK.Colorado.gov. [HIGH — cdec.colorado.gov]\n- Families choose providers and submit application through the Universal Preschool family registration system. [HIGH — cdec.colorado.gov]\n- Pattern from prior years: registration typically opens in mid-December (2025-26 enrollment opened Dec 9, 2025). [HIGH — historical pattern, confirmed by governor's press release from 2025]\n- Colorado Springs families: KOAA reported \"hundreds of forms\" submitted in first days of prior cycle from COS area. [MEDIUM — single source]\n- COS families should apply early — popular providers fill up quickly. [MEDIUM — editorial inference from past behavior]\n**Sources:**\n- CDEC UPK family info: https://cdec.colorado.gov/colorado-universal-preschool/family-info\n- Denver7 UPK pre-registration article: https://www.denver7.com/news/state-news/pre-registration-for-colorados-universal-preschool-program-begins-tuesday-ahead-of-general-rollout\n- CPSC first deadline approaching press release (2026-27 context): https://cdec.colorado.gov/press-release/first-universal-preschool-application-deadline-approaching-for-the-2026-27-program",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "CDEC UPK family info",
+          "url": "https://cdec.colorado.gov/colorado-universal-preschool/family-info",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "articles/article-01-upk-registration-2027-28-opens-dec-8.html"
+          ]
+        },
+        {
+          "name": "CPSC first deadline approaching press release (2026-27 context)",
+          "url": "https://cdec.colorado.gov/press-release/first-universal-preschool-application-deadline-approaching-for-the-2026-27-program",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Denver7 UPK pre-registration article",
+          "url": "https://www.denver7.com/news/state-news/pre-registration-for-colorados-universal-preschool-program-begins-tuesday-ahead-of-general-rollout",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "LeMieux Junior Riding Stirrups Recalled — 13 Reports of Foot Entrapment",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "RECALL: LeMieux Junior Vector Balance Stirrups (CPSC #27-115).\n\nThe stirrups can fail to release a child's foot during a fall — 13 reports. 752 units recalled Dec 3.\n\nStop use. Register at lemieux.com for a full refund.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#27",
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 280
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Equestrian families: CPSC recalled 752 LeMieux Junior Vector Balance Stirrups Dec 3.\n\nHazard: stirrups don't release a child's foot in a fall. 13 documented reports.\n\nFull refund at lemieux.com. No receipt needed.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 274
+        }
+      ],
+      "facebook": {
+        "long_form": "Attention equestrian families in Colorado Springs: if your child uses LeMieux Junior Vector Balance Stirrups, stop using them right now.\n\nThe CPSC issued Recall #27-115 on December 3, covering approximately 752 pairs of these stirrups. The hazard is specific and serious: the stirrups can fail to release a rider's foot during a fall, even after the release arm opens. LeMieux has received 13 reports of exactly that happening.\n\nA child whose foot stays trapped in the stirrup during a dismount or fall faces a significantly higher risk of being dragged — which is one of the most dangerous things that can happen in equestrian sports.\n\nHere's what to do:\n1. Stop using the stirrups immediately.\n2. Register at lemieux.com's product recall page (productrecall@lemieux.com).\n3. You'll receive a full refund or a LeMieux gift voucher — no receipt needed.\n4. You'll need to include the Recall ID when you return the stirrups.\n\nThe recall is specifically for LeMieux Junior Vector Balance Stirrups. The adult Vector Balance & Control Stirrups are not affected.\n\nIf you're not sure whether your stirrups are affected, check the CPSC's official page or contact LeMieux directly.\n\nDo you know anyone who rides and might have these? Please share.\n\n**Posting window:** 10:00 AM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-lemieux-junior-stirrups-recall-cpsc-27-115.html",
+        "headline": "CPSC Recalls LeMieux Junior Vector Balance Stirrups — Stop Use Immediately",
+        "word_count": 762
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "LeMieux Junior Stirrups Recall (T1)\n\n**Image Concept 1 — X/Facebook primary**\nA pair of metal equestrian stirrups resting on a wooden fence rail in a stable environment. Sunlight glancing across the metal. No rider, no horse visible. Clinical-editorial look with a subtle warning mood. Color palette: silver metal tones, warm wood, golden light. Art style: editorial product safety. Clean space in the bottom third. No brand markings, no text, no labels.\n\n**Image Concept 2 — Facebook secondary**\nA young child in a riding helmet and riding boots standing beside a horse in a stable corridor, viewed from behind. The child's posture is small next to the large horse. Soft natural barn light. Color palette: warm hay tones, cool gray horse coat, cream. Art style: lifestyle editorial. Clean bottom third. No text.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "LeMieux Junior Vector Balance Stirrups Recall\n**Confidence Level: HIGH** (cpsc.gov official; NBC Montana, KUTV)\n**Key Facts:**\n- CPSC Recall #27-115, announced December 3, 2026. [HIGH — cpsc.gov]\n- Product: LeMieux Junior Vector Balance Stirrups. [HIGH — cpsc.gov]\n- Units: approximately 752 units. [HIGH — cpsc.gov]\n- Hazard: stirrups can fail to release a rider's foot during a fall, even after the release arm opens. Fall/entrapment injury risk. [HIGH — cpsc.gov]\n- Incidents: 13 reports of the stirrups not releasing a rider's foot during a fall. No serious injuries confirmed in US recall notice. [HIGH — cpsc.gov; karmactive.com]\n- Price: approximately $240. [HIGH — cpsc.gov]\n- Sold: February 2025 through November 2026 at equestrian retailers. [HIGH — cpsc.gov; UK recall notice]\n- Remedy: Stop use. Register at LeMieux website (lemieux.com product recall page). Full refund OR LeMieux gift voucher available. No receipt needed; must include Recall ID in returned parcel. Offer valid through November 10, 2027. [HIGH — cpsc.gov]\n- Contact: productrecall@lemieux.com. [HIGH — cpsc.gov]\n- Note: UK's separate product recall notice covers same model but specifies a different model number (2611-0124) and UK sales period ending Oct 2026. The Vector Balance & Control Stirrups (adult) are NOT affected. [HIGH — UK Government product safety page]\n- CPSC URL notes \"2027\" in URL path — this is unusual for a Dec 2026 recall but consistent with how CPSC numbers their files. [MEDIUM — procedural note]\n**Sources:**\n- CPSC official recall #27-115: https://www.cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard\n- KUTV news coverage: https://kutv.com/news/eye-on-your-money/kids-highchairs-and-horseback-riding-gear-recalled-over-fall-and-entrapment-hazards\n- NBC Montana coverage: https://nbcmontana.com/news/local/childrens-high-chairs-horseback-riding-stirrups-recalled-over-fall-and-entrapment-hazard\n- Karmactive summary: https://www.karmactive.com/?p=287398",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "CPSC official recall #27-115",
+          "url": "https://www.cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "articles/article-02-lemieux-junior-stirrups-recall-cpsc-27-115.html"
+          ]
+        },
+        {
+          "name": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov",
+          "official": true,
+          "found_in": [
+            "articles/article-02-lemieux-junior-stirrups-recall-cpsc-27-115.html"
+          ]
+        },
+        {
+          "name": "KUTV news coverage",
+          "url": "https://kutv.com/news/eye-on-your-money/kids-highchairs-and-horseback-riding-gear-recalled-over-fall-and-entrapment-hazards",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "NBC Montana coverage",
+          "url": "https://nbcmontana.com/news/local/childrens-high-chairs-horseback-riding-stirrups-recalled-over-fall-and-entrapment-hazard",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Karmactive summary",
+          "url": "https://www.karmactive.com/?p=287398",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "lemieux.com",
+          "url": "https://www.lemieux.com",
+          "official": false,
+          "found_in": [
+            "articles/article-02-lemieux-junior-stirrups-recall-cpsc-27-115.html"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "COS Family Events This Coming Weekend — Dec 11–13",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "COS family weekend Dec 11–13:\n\nUSAFA Movie Night (Nat'l Lampoon's) Fri 6 pm\nPPLD Storytime + Sensory Storytime Sat 10:30 am\nLEGO Build Ute Pass Library Fri 3:30 pm\nFlying W Ranch through Dec 23\n\nVerify with organizers.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 279
+        }
+      ],
+      "facebook": {
+        "long_form": "We're rounding up the best family options for the upcoming weekend in Colorado Springs — a solid mix of free and low-cost options for all ages.\n\n**Friday, December 11:**\nUSAFA Family Movie Night kicks off the weekend with National Lampoon's Christmas Vacation at 6 pm. If you've never seen it projected large in a room full of families also stress-eating holiday snacks, now's your chance.\n\nAlso on Friday: PPLD's LEGO Build runs 3:30–4:30 pm at Ute Pass Library, all ages, free. And Library 21c hosts Storytime from 10:30–11:15 am.\n\n**Saturday, December 12:**\nLibrary 21c has a Sensory Storytime at 10:30 am — a quieter, accommodations-friendly version of the regular program, great for kids who benefit from that environment. Old Colorado City Library runs Toddler Time at 10:30 am.\n\nThe Winter Wonderland event at Deerfield Hills starts at 11:00 am — verify details with the organizer before you go.\n\n**All weekend:**\nFlying W Ranch Cowboy Christmas Jubilee runs through December 23. If your family hasn't made it yet, this is one of the last weekends to catch it. Buy tickets in advance.\n\nChristkindlmarket at Bancroft Park also continues through December 13, free admission, noon–8 pm.\n\nAs always, confirm times and ticket requirements with organizers before you head out — plans do change.\n\nWhat's on your family's calendar this weekend?\n\n**Posting window:** 12:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-cos-family-events-dec-11-13.html",
+        "headline": "COS Family Weekend Guide: Things to Do with Kids December 11–13",
+        "word_count": 610
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "COS Family Weekend Events Dec 11–13 (T2)\n\n**Image Concept 1 — X/Facebook primary**\nA family of four — two adults and two children — bundled in winter coats entering a warmly lit building at night. String lights visible overhead. Light snow on the ground outside. Festive, welcoming mood. Color palette: deep blue winter sky, warm amber interior glow, white snow. Art style: lifestyle editorial with painterly warmth. Clean bottom third. No identifiable faces. No text, no signage.\n\n**Image Concept 2 — Facebook secondary**\nChildren seated at a low library table, building with LEGO bricks together. Colorful bricks spread out between them. Bright overhead library lighting. Happy, focused mood. Color palette: primary LEGO colors on a neutral cream background. Art style: editorial lifestyle. Clean bottom third. No text.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "COS Family Events Dec 11–13 Weekend\n**Confidence Level: MEDIUM** (aggregator sites, verify with organizers)\n**Key Facts:**\n- USAFA Family Movie Night: National Lampoon's Christmas Vacation, Friday December 11, 2026 at 6 pm. [MEDIUM — springseventhub.com aggregator]\n- PPLD Storytime at Library 21c: Friday December 11, 10:30–11:15 am. [MEDIUM — ppld.librarymarket.com]\n- PPLD Sensory Storytime at Library 21c: Saturday December 12, 10:30–11:00 am. For families who would benefit from sensory accommodations. [MEDIUM — ppld.librarymarket.com]\n- PPLD Toddler Time at Old Colorado City Library: Saturday December 12, 10:30–11:30 am. [MEDIUM — ppld.librarymarket.com]\n- PPLD LEGO Build at Ute Pass Library: Friday December 11, 3:30–4:30 pm. All ages. [MEDIUM — ppld.librarymarket.com]\n- Winter Wonderland at Deerfield Hills: Saturday December 12, 2026 at 11:00 am. [MEDIUM — allevents.in/springseventhub.com aggregator; verify with organizer]\n- Flying W Ranch Cowboy Christmas Jubilee: Running December 3–23, 2026, several show times. [MEDIUM — visitcos.com; previously covered Dec 6 for different angle]\n- Christkindlmarket at Bancroft Park: Second weekend Dec 9–13, free, noon–8pm. [HIGH — from Dec 6 research; previously covered]\n- All events: verify dates/times/ticket requirements with organizer before attending.\n**Sources:**\n- PPLD event calendar: https://ppld.librarymarket.com/events/list\n- Springseventhub.com: https://www.springseventhub.com/colorado-springs/christmas\n- Allevents.in: https://allevents.in/colorado-springs/festivals--december\n- visitcos.com: https://www.visitcos.com/events/holidays/christmas/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Pikes Peak Library District",
+          "url": "https://ppld.org",
+          "official": true,
+          "found_in": [
+            "articles/article-03-cos-family-events-dec-11-13.html"
+          ]
+        },
+        {
+          "name": "PPLD event calendar",
+          "url": "https://ppld.librarymarket.com/events/list",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "springseventhub.com",
+          "url": "https://www.springseventhub.com/colorado-springs/christmas",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Springseventhub.com"
+        },
+        {
+          "name": "allevents.in",
+          "url": "https://allevents.in/colorado-springs/festivals--december",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Allevents.in"
+        },
+        {
+          "name": "visitcos.com",
+          "url": "https://www.visitcos.com/events/holidays/christmas/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "articles/article-03-cos-family-events-dec-11-13.html"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "AAP's New Clinical Report on Medical Neglect — What Parents Should Know",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The AAP's new Dec 2026 guidance draws a line between medical neglect and medical nonadherence.\n\nNonadherence often reflects barriers. Neglect is different. The distinction changes how pediatricians respond.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 267
+        }
+      ],
+      "facebook": {
+        "long_form": "The American Academy of Pediatrics just published new clinical guidance for pediatricians on a topic that affects more families than most people realize: understanding the difference between medical neglect and medical nonadherence.\n\nThe clinical report, published in the December 2026 issue of Pediatrics, is written for providers — not parents. But parents deserve to know what it says, because it shapes how your child's doctor will interpret situations where medical care isn't going as planned.\n\nHere's the core distinction the AAP is clarifying: **medical neglect** is a willful failure to provide needed care that puts a child at serious risk. **Medical nonadherence** — not following a recommended treatment plan — often happens for a whole different set of reasons: cost, confusion about instructions, different cultural or values-based approaches, or barriers to access.\n\nBefore this guidance, the line between those two categories wasn't always clearly drawn for providers. The new report gives pediatricians a framework for telling them apart — which matters, because how they classify a situation determines what steps they take.\n\nFor Colorado Springs families, here's the practical takeaway: if you're ever struggling to follow your child's treatment plan — for any reason — it's worth being transparent with your pediatrician about why. The AAP's guidance is built on the idea that nonadherence is usually a problem to solve together, not a cause for automatic reporting.\n\nHas your family ever had a hard time following a treatment plan? We'd love to know what helps.\n\n**Posting window:** 3:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-aap-medical-neglect-report-december-2026.html",
+        "headline": "What Parents Should Know About the AAP's New Medical Neglect Guidance",
+        "word_count": 820
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "AAP Medical Neglect Clinical Report (T2)\n\n**Image Concept 1 — X/Facebook primary**\nA pediatrician in a white coat sitting at child height, speaking with a parent who holds a young child in their lap. The doctor's posture is open and attentive, the parent is engaged. Bright, clean clinic setting. Calm, collaborative mood. Color palette: white clinic walls, warm skin tones, pale blue accents. Art style: editorial lifestyle. No identifiable faces. Clean bottom third. No text, no logos.\n\n**Image Concept 2 — Facebook secondary**\nA parent and child at home — the parent has a hand on the child's shoulder, both looking at an open notebook or pamphlet on a kitchen table. Warm home interior lighting. Mood: thoughtful, supportive. Color palette: warm neutrals, soft light, cream tones. Art style: editorial lifestyle. Clean bottom third. No text.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "AAP Medical Neglect Clinical Report\n**Confidence Level: HIGH** (aap.org, publications.aap.org)\n**Key Facts:**\n- AAP published clinical report \"Recognizing and Responding to Medical Neglect\" for December 2026 Pediatrics. Online Nov 16, 2026. [HIGH — publications.aap.org prepublication PDF]\n- Purpose: helps pediatricians distinguish medical neglect from medical nonadherence. [HIGH — aap.org news room]\n- Context: Medical neglect = willful failure to provide needed medical care; medical nonadherence = failing to follow guidance for other reasons (barriers, misunderstanding, different values). [HIGH — from AAP report summary]\n- First AAP guidance specifically on this topic in several years. [MEDIUM — single source reference]\n- Impact for parents: pediatricians will use updated definitions; parents who face difficulty following medical advice should know the distinction matters. [HIGH — editorial framing consistent with AAP report]\n- Note: This is a clinical report for healthcare providers, not a direct patient-facing guideline. Parents won't see it at their child's appointment explicitly but it shapes how their pediatrician responds. [HIGH — standard understanding of AAP clinical reports]\n**Sources:**\n- AAP news room: https://www.aap.org/en/news-room/news-releases-from-the-aap/\n- Pediatrics prepublication: https://publications.aap.org/pediatrics/article-pdf/doi/10.1542/peds.2026-078778/1952153/peds_2026078778.pdf",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "AAP news room",
+          "url": "https://www.aap.org/en/news-room/news-releases-from-the-aap/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "articles/article-04-aap-medical-neglect-report-december-2026.html"
+          ]
+        },
+        {
+          "name": "Pediatrics prepublication",
+          "url": "https://publications.aap.org/pediatrics/article-pdf/doi/10.1542/peds.2026-078778/1952153/peds_2026078778.pdf",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "American Academy of Pediatrics",
+          "url": "https://publications.aap.org/pediatrics",
+          "official": true,
+          "found_in": [
+            "articles/article-04-aap-medical-neglect-report-december-2026.html"
+          ]
+        },
+        {
+          "name": "cdhs.colorado.gov",
+          "url": "https://cdhs.colorado.gov/our-services/child-welfare",
+          "official": true,
+          "found_in": [
+            "articles/article-04-aap-medical-neglect-report-december-2026.html"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "5 Free (or Nearly Free) Holiday Traditions to Start with Your COS Kids",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "5 free (or nearly free) December traditions for COS families: Christkindlmarket (free, Dec 9–13), PPLD storytimes, Acacia Park skating ($15), a Pikes Peak winter drive, baking night at home.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 251
+        }
+      ],
+      "facebook": {
+        "long_form": "December in Colorado Springs doesn't require a lot of money to be magical. Here are five traditions worth starting with your kids this year — most of them free, all of them genuinely COS.\n\n**1. Christkindlmarket at Bancroft Park (free admission, Dec 9–13, noon–8 pm)**\nThis is one of those events that actually makes downtown COS feel like Christmas. Free to enter, mulled cider and holiday vendors, stroll-friendly.\n\n**2. PPLD holiday storytimes (free, all December)**\nPikes Peak Library District runs storytimes all through December at multiple branches, including sensory-accommodations options for families who need them. Library 21c, Old Colorado City, Ute Pass, Fountain — there's probably one near you. Check ppld.org.\n\n**3. Acacia Park ice skating ($15 including skate rental, ages 4 and under free)**\nIt's right downtown. It doesn't require planning more than \"where are my kids' mittens.\" Works especially well in those chaotic post-school-pickup hours when everyone needs an activity.\n\n**4. The Pikes Peak snow drive**\nThis costs nothing and belongs on the list of things that are only possible when you live here. A drive up Gold Camp Road or a clear view of Pikes Peak after a snowfall is genuinely something. Kids who grow up in COS remember this.\n\n**5. Baking night with the chaos**\nYou will burn at least one batch. Someone will eat raw cookie dough. It will take three times longer than expected. The photo evidence will be worth it every year.\n\nWhat's a holiday tradition your COS family has that we haven't thought of?\n\n**Posting window:** 8:00 PM MT\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-free-holiday-traditions-cos-families.html",
+        "headline": "5 Free (or Nearly Free) Holiday Traditions to Start with Your Colorado Springs Kids",
+        "word_count": 698
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "5 Free Holiday Traditions for COS Families (T2)\n\n**Image Concept 1 — X/Facebook primary**\nA family silhouette — two adults and two children — standing in front of a mountain panorama at dusk. Snow on the ground, Pikes Peak visible in the distance under a soft pink-purple winter sky. Mood: wonder, togetherness. Color palette: dusty rose sky, blue-purple mountain tones, white snow. Art style: painterly illustration with soft realism. Clean bottom third. No text.\n\n**Image Concept 2 — Facebook secondary**\nKids and a parent at a kitchen counter rolling out cookie dough together. Flour dusted on the counter, colorful cookie cutters scattered around. Warm overhead kitchen light. Joyful, messy, real mood. Color palette: warm cream, soft golden kitchen tones, holiday red and green accents. Art style: editorial lifestyle. No identifiable faces. Clean bottom third. No text."
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "5 Free (or Nearly Free) Holiday Traditions for COS Families\n**Confidence Level: MEDIUM** (aggregator sources; verify details with organizers)\n**Key Facts:**\n- PPLD holiday storytimes throughout December — free admission, all ages. [MEDIUM — ppld.librarymarket.com; dates vary by branch]\n- Acacia Park ice skating downtown: open daily through January 2027. $15 including skate rental; ages 4 and under free. [MEDIUM — Dec 1 story research; previously verified at MEDIUM]\n- Christkindlmarket at Bancroft Park: Dec 9–13, free admission, noon–8 pm. [HIGH — from Dec 6 research]\n- Pikes Peak Highway/Gold Camp Road winter drive to see Pikes Peak snowcap: free, local tradition. [MEDIUM — editorial/local knowledge]\n- Baking holiday cookies with kids / making ornaments: evergreen advice content, no source needed. [Editorial]\n**Sources:**\n- PPLD event calendar: https://ppld.librarymarket.com/\n- Visitcos.com Christmas events: https://www.visitcos.com/events/holidays/christmas/\n- Springseventhub.com events: https://www.springseventhub.com/colorado-springs/events",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Pikes Peak Library District",
+          "url": "https://ppld.org",
+          "official": true,
+          "found_in": [
+            "articles/article-05-free-holiday-traditions-cos-families.html"
+          ]
+        },
+        {
+          "name": "PPLD event calendar",
+          "url": "https://ppld.librarymarket.com/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Visitcos.com Christmas events",
+          "url": "https://www.visitcos.com/events/holidays/christmas/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "articles/article-05-free-holiday-traditions-cos-families.html"
+          ]
+        },
+        {
+          "name": "Springseventhub.com events",
+          "url": "https://www.springseventhub.com/colorado-springs/events",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "springseventhub.com",
+          "url": "https://www.springseventhub.com/colorado-springs/christmas",
+          "official": false,
+          "found_in": [
+            "articles/article-05-free-holiday-traditions-cos-families.html"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

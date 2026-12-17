@@ -1,0 +1,364 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-16",
+  "compiled_at": "2026-12-16T10:22:27.408457+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Day 14 — Second Meeting Tomorrow. Here's What's Changed Since Dec 10.",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Fourteen days into the lockout, the second post-lockout bargaining session is scheduled for tomorrow, December 17. The first meeting — December 10 in Manhattan — lasted less than an hour and produced no movement on the salary cap. The owners rejected the union's objection to a 154-game season proposal. The MLBPA called the schedule reduction \"anti-player\" and said it would erase 2,000 innings pitched and 9,000 plate appearances. Positions remain hardened. Tomorrow's meeting is the last before a holiday break — making it the last real window for movement before the calendar flips.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Lockout Day 14.\n\nThe first post-lockout meeting on Dec 10 lasted less than an hour.\nNo movement on the salary cap.\n\nTomorrow (Dec 17) is the second meeting — and the last before a holiday break.\n\nBoth sides know what's at stake.",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 228
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Tomorrow's MLB-MLBPA meeting is the last before the holiday break.\n\nThe cap gap ($258.2M ceiling vs. \"nonstarter\") hasn't moved since Dec 10.\n\nThe 2027 season opener is 99 days away. The unrecoverable threshold is 130.",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 218
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-lockout-day-14-meeting-december-17.html",
+        "headline": "Lockout Day 14: Second Meeting Tomorrow Is the Last Before the Holiday Break",
+        "word_count": 601
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 1B",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/mlb/story/_/id/50743637",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "dodgerblue.com",
+          "url": "https://dodgerblue.com/mlb-and-players-association-meeting-for-first-time-since-lockout-began/2026/12/10/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "title": "https://www.espn.com/mlb/story//id/50743637,"
+        },
+        {
+          "name": "https://www.espn.com/mlb/story//id/50743637, https://dodgerblue.com/mlb-and-players-association-meeting-for-first-time-since-lockout-began/2026/12/10/,",
+          "url": "https://sports.yahoo.com/mlb/articles/mlb-players-union-remain-salary-000259547.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Congress Sends 9 Questions to Manfred — Deadline December 23",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Twelve House Democrats sent a letter to Commissioner Rob Manfred on December 10, asking nine questions about the lockout and demanding answers by December 23. Led by Rep. Dave Min (D-Calif.), the letter asks for league-wide revenue, expenses, and combined operating income for all 30 franchises from 2017–2026. Min called the lockout \"pure greed\" and \"anti-American.\" MLB spokesperson Glen Caplin said the league would respond. The letter also raises MLB's antitrust exemption and questions why owners chose a lockout rather than continued bargaining. The deadline is one week away.",
+      "posting_window": "10:30 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "12 House Democrats sent MLB commissioner Rob Manfred a letter on Dec 10.\n\n9 questions. Deadline: December 23.\n\nThey want revenue, expenses, and operating income for all 30 teams — 10 years of financial records.\n\nRep. Dave Min: \"pure greed.\"",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 240
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Congress to MLB: answer 9 questions by December 23 or expect further scrutiny.\n\nThe letter asks why owners chose a lockout instead of continuing to bargain.\n\nMLB said it will respond by the deadline.\n\nThe antitrust exemption is on the table.",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 241
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-congress-9-questions-manfred-december-23.html",
+        "headline": "Congress Demands Answers from MLB: 12 House Democrats, 9 Questions, December 23 Deadline",
+        "word_count": 544
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2B",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "dodgerblue.com",
+          "url": "https://dodgerblue.com/house-democrats-ask-rob-manfred-for-answers-regarding-mlbs-lockout/2026/12/11/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "essentiallysports.com",
+          "url": "https://www.essentiallysports.com/mlb-baseball-news-mlb-faces-congressional-scrutiny-as-democrats-demand-answers-from-rob-manfred-2/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "title": "https://dodgerblue.com/house-democrats-ask-rob-manfred-for-answers-regarding-mlbs-lockout/2026/12/11/,"
+        },
+        {
+          "name": "https://dodgerblue.com/house-democrats-ask-rob-manfred-for-answers-regarding-mlbs-lockout/2026/12/11/, https://www.essentiallysports.com/mlb-baseball-news-mlb-faces-congressional-scrutiny-as-democrats-demand-answers-from-rob-manfred-2/,",
+          "url": "https://dodgersnation.com/democrats-take-aim-at-mlb-owners-with-letter-antitrust-threat-during-lockout/2026/12/11/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "San Diego Was Silent — The Winter Meetings That Never Happened",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "The 2026 MLB Winter Meetings were scheduled for December 7–9 in San Diego. They didn't happen. The lockout — which began December 2, five days before the meetings were set to open — froze the annual gathering that serves as the sport's biggest deal-making marketplace. The major-league portion was canceled entirely. The Rule 5 Draft — which opens the door for minor leaguers to reach the majors — was also called off. The minor-league portion of the meetings proceeded in limited form. San Diego's convention center was empty where it typically buzzes with 30 teams, dozens of agents, hundreds of media, and a week of deals.",
+      "posting_window": "12:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "The Winter Meetings were scheduled for San Diego, Dec 7–9.\n\nThe lockout started Dec 2.\n\nThe major-league meetings were canceled. The Rule 5 Draft was canceled.\n\nSan Diego's convention center was empty. No deals. No calls. Nothing.",
+          "posting_time": "12:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 230
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-winter-meetings-canceled-san-diego.html",
+        "headline": "San Diego Was Silent: The Winter Meetings That Never Happened",
+        "word_count": 557
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "frontofficesports.com",
+          "url": "https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "thesource.com",
+          "url": "https://thesource.com/2026/12/09/source-sports-mlb-mlbpa-to-resume-negotiations-december-10-as-lockout-forces-cancellation-of-winter-meetings/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "title": "https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings/,"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "The Owners' 154-Game Proposal — What It Was and Why the Union Rejected It",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "At the December 10 meeting, MLB put a 154-game regular season and best-of-seven Division Series on the table — tied to a salary cap agreement. The MLBPA rejected both. The union said shortening the season from 162 games would eliminate approximately 2,000 innings pitched and 9,000 plate appearances from the schedule — directly reducing service time accrued by players and suppressing salary development. For the union, a shorter season is not just a scheduling change — it is a compensation cut by another name.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "At the Dec 10 meeting, MLB proposed a 154-game season + best-of-7 Division Series.\n\nThe MLBPA rejected both.\n\nThe union says 162→154 eliminates ~2,000 innings pitched and ~9,000 plate appearances.\n\nLess playing time = less service time = lower salaries.",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 253
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-154-game-proposal-rejected-what-it-means.html",
+        "headline": "MLB's 154-Game Proposal: What It Was, Why the Union Rejected It, What It Tells Us",
+        "word_count": 584
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/mlb/articles/mlb-mlbpa-discussed-shorter-season-191009598.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "title": "https://sports.yahoo.com/mlb/articles/mlb-mlbpa-discussed-shorter-season-191009598.html,"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "What Unlocks This Lockout — The Real Gap Between the Two Sides",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "The 2026 lockout has the same core dispute as every labor fight in professional sports: how much control do owners keep over player earnings? MLB wants a hard salary cap ($258.2M) with a payroll floor ($180.2M) that splits revenue evenly. The union says caps suppress player compensation by design. The 2021 lockout lasted 99 days over a lesser set of issues. This one — a cap vs. no cap — is structurally harder to resolve. The unrecoverable threshold (games cannot be rescheduled) is approximately April 26 based on a standard 162-game schedule. That gives both sides roughly 130 days. What breaks first: the calendar, or one side's position?",
+      "posting_window": "6:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The 2026 lockout has one core question: cap or no cap.\n\nMLB wants a $258.2M ceiling. MLBPA calls it a \"nonstarter.\"\n\nThe 2021 lockout lasted 99 days over a lesser dispute.\n\nThe unrecoverable threshold is ~April 26. Tomorrow's meeting is the last before the holidays.",
+          "posting_time": "6:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 266
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-what-unlocks-the-lockout-real-gap.html",
+        "headline": "What Unlocks the Lockout: The Real Gap Between the Two Sides",
+        "word_count": 699
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 5B",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 8
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

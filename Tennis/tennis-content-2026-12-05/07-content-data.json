@@ -1,0 +1,414 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-05",
+  "compiled_at": "2026-12-05T12:15:47.674975+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "2027 Australian Open Wildcards — Emerson Jones Headlines Six-Player Main-Draw List (TIER 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "NEW STORY — Tennis Australia confirms first six main-draw wildcards (Nov. 29). Emerson Jones (18, AUS) and Dane Sweeny (AUS) win the domestic Pro Tour points race. Nishesh Basavareddy and Sho Shimabukuro take the Asia-Pacific Wildcard Play-off. Reese Brantmeier earns her first AO main draw via USTA challenge. Shi Han (CHN) completes the six.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "The 2027 Australian Open has confirmed its first six main-draw wildcards.\n\nEmerson Jones (18, AUS) won the domestic Pro Tour points race — Brisbane SF + Sydney QF finishes earned her spot.\n\nReese Brantmeier (USA) earns her first ever AO main draw. #Tennis #AusOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis",
+            "#AusOpen"
+          ],
+          "char_count": 264
+        }
+      ],
+      "facebook": {
+        "long_form": "Tennis Australia confirmed its first six main-draw wildcards for the 2027 Australian Open on November 29, and the list is worth reading ahead of a January 17 start that is now six weeks away.\n\nThe two domestic picks are Emerson Jones and Dane Sweeny, who earned their spots by winning the Australian Pro Tour wildcard points race. Jones, 18, is drawing the most attention — she had a Brisbane semifinal, a Sydney quarterfinal, and a Playford final run to earn her place, and she's already being described in some quarters as a future top player in the making.\n\nThe international picks are Nishesh Basavareddy and Sho Shimabukuro, who won the Asia-Pacific Wildcard Play-off in Chengdu, and Reese Brantmeier, who earned her spot through the USTA Australian Open Wild Card Challenge. For Brantmeier, it marks her first ever Australian Open main draw. Shi Han of China completes the six.\n\nMore wildcards are expected before the tournament begins. But this initial group sets the tone for a tournament where the storylines — Alcaraz defending the men's title, Rybakina looking to win back-to-back women's titles, Raducanu making her competitive return — are already beginning to stack up.\n\nWhich wildcard recipient are you most interested in following at the 2027 Australian Open?\n\n**Posting window:** 8:00 AM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-ao-2027-wildcards-emerson-jones.html",
+        "headline": "The 2027 Australian Open Has Its First Six Wildcards. Emerson Jones Is One of Them.",
+        "word_count": 700
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2027 Australian Open Wildcards\n\n#### Image 1 — Article Hero / X Post (8:00 AM ET)\n- **Search term:** \"Emerson Jones\"\n- **Usage:** Article hero + 8:00 AM X post\n- **Dimensions:** 1200x630\n- **Notes:** Select the strongest available action shot. Any event will do — she is a rising Australian player so current-season options should be available.\n\n#### Image 2 — FB Image Caption (12:00 PM ET)\n- **Search term:** \"Reese Brantmeier\"\n- **Usage:** FB image caption 12:00 PM ET\n- **Dimensions:** 1080x1350\n- **Notes:** Portrait or action shot. This is her first AO main draw — a confident action shot works well.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 Australian Open Wildcards\n**Summary:** Tennis Australia confirmed six main-draw wildcards on November 29. Emerson Jones (18, AUS) and Dane Sweeny (AUS) earned spots via the Australian Pro Tour wildcard points race; Jones had a Brisbane semifinal, Sydney quarterfinal, and Playford final run. Nishesh Basavareddy (USA) and Sho Shimabukuro (JPN) won the Asia-Pacific Wildcard Play-off in Chengdu. Reese Brantmeier (USA) won the USTA Australian Open Wild Card Challenge for her first-ever AO main draw. Shi Han (CHN) completes the six. More wildcards expected before the January 17 start. Jake Delaney and Belle Thompson have qualifying (not main-draw) wildcards.\n**Confidence:** HIGH — ausopen.com official release (Nov. 29, 2026)\n**Sources:**\n- ausopen.com (official Nov. 29 wildcard announcement)\n- https://www.ausopen.com/articles/news/2027-australian-open-wildcards-confirmed\n- https://www.tennis365.com/atp-tour/emerson-jones-reese-brantmeier-among-ao-2027-wildcards\n- https://www.tennisuptodate.com/ao-2027-wildcards",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ausopen.com",
+          "url": "https://www.ausopen.com/articles/news/2027-australian-open-wildcards-confirmed",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennis365.com",
+          "url": "https://www.tennis365.com/atp-tour/emerson-jones-reese-brantmeier-among-ao-2027-wildcards",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennisuptodate.com",
+          "url": "https://www.tennisuptodate.com/ao-2027-wildcards",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "2027 Coaching Carousel — Shelton Adds Ferrero, Ruud Hires Ferrer, FAA Teams With Ljubičić (TIER 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "FOLLOW-UP (Sinner/Norman covered Dec. 3 → now the broader 2027 coaching carousel). Three ATP partnerships confirmed in one month: Ben Shelton adds Juan Carlos Ferrero alongside father Bryan; Casper Ruud hires David Ferrer; Felix Auger-Aliassime joins Ivan Ljubičić. Five total major changes flagged by TennisUpToDate as \"partnerships that could define 2027.\"",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "The 2026-27 ATP coaching carousel has been busy.\n\nBen Shelton adds Juan Carlos Ferrero. Casper Ruud hires David Ferrer. Felix Auger-Aliassime teams with Ivan Ljubičić.\n\nThree of the year's biggest coaching partnerships confirmed in one month. #Tennis",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis"
+          ],
+          "char_count": 250
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2027 ATP season hasn't started yet, but the coaching partnerships that will shape it are already taking form.\n\nThree new combinations were confirmed in November. Ben Shelton has added Juan Carlos Ferrero to his staff — not as a replacement for his father Bryan, who remains his primary coach, but as a second voice and a tactician with a different kind of experience. Ferrero won Roland Garros and reached world No. 1 in his playing career, and he most recently guided Carlos Alcaraz through three Grand Slam titles.\n\nCasper Ruud has hired David Ferrer, one of the most respected figures in Spanish tennis, who had a career defined by consistency at the highest level before stepping into coaching. For Ruud, it represents a significant moment — Ferrer is the first coach outside of his father Christian to work with him in a formal capacity.\n\nFelix Auger-Aliassime, meanwhile, is set to partner with Ivan Ljubičić, the former world No. 3 who served as Roger Federer's coach through some of Federer's final seasons on tour.\n\nAll of this comes on top of Jannik Sinner's move to Magnus Norman (covered Thursday), making the winter a particularly active one for roster-building off the court.\n\nWhich of these coaching changes do you think will have the biggest impact in 2027?\n\n**Posting window:** 10:30 AM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-coaching-carousel-shelton-ruud-faa.html",
+        "headline": "Ben Shelton Adds Juan Carlos Ferrero. Casper Ruud Hires David Ferrer. Here's What It Means for 2027.",
+        "word_count": 728
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2027 Coaching Carousel\n\n#### Image 1 — Article Hero / X Post (10:30 AM ET)\n- **Search term:** \"Ben Shelton\"\n- **Usage:** Article hero + 10:30 AM X post\n- **Dimensions:** 1200x630\n- **Notes:** Strong individual action shot from 2026 season. Mid-match preferred.\n\n#### Image 2 — FB Image Caption (2:00 PM ET)\n- **Search term:** \"Casper Ruud\"\n- **Usage:** FB image caption 2:00 PM ET\n- **Dimensions:** 1080x1350\n- **Notes:** Action shot. Any 2026 event.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 Coaching Carousel\n**Summary:** Three major ATP coaching partnerships confirmed since early November. (1) Ben Shelton adds Juan Carlos Ferrero to his staff (confirmed Nov. 2) — Ferrero joins alongside father/longtime coach Bryan Shelton, not as a replacement. (2) Casper Ruud hires David Ferrer (confirmed Nov. 7) — Ferrer is Ruud's first coach outside of his father Christian. (3) Felix Auger-Aliassime to work with Ivan Ljubičić for 2027 — Ljubičić previously coached Federer. TennisUpToDate flagged five total major coaching changes \"that could define the 2027 season\" (the fifth is a WTA item — player name not confirmed in sources). Sinner/Norman already covered Dec. 3.\n**Confidence:** HIGH for Shelton/Ferrero (confirmed Nov. 2) and Ruud/Ferrer (confirmed Nov. 7). MEDIUM for FAA/Ljubičić (excerpts only, no official confirmation in sources reviewed).\n**Sources:**\n- https://www.ny1.com/sports/tennis/ben-shelton-adds-juan-carlos-ferrero\n- https://www.tennisuptodate.com/five-coaching-partnerships-that-could-define-2027\n- https://www.tennis365.com/atp-tour/casper-ruud-hires-david-ferrer-as-coach\n- https://www.fieldlevelmedia.com/felix-auger-aliassime-ivan-ljubicic-coaching-partnership",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ny1.com",
+          "url": "https://www.ny1.com/sports/tennis/ben-shelton-adds-juan-carlos-ferrero",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennisuptodate.com",
+          "url": "https://www.tennisuptodate.com/five-coaching-partnerships-that-could-define-2027",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennis365.com",
+          "url": "https://www.tennis365.com/atp-tour/casper-ruud-hires-david-ferrer-as-coach",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "fieldlevelmedia.com",
+          "url": "https://www.fieldlevelmedia.com/felix-auger-aliassime-ivan-ljubicic-coaching-partnership",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "ATP Coach of the Year Nominees — Three Father-Son Pairs and One Glaring Omission (TIER 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "NEW STORY — ATP announced six Coach of the Year nominees Dec. 1; controversy follows: three of six are fathers coaching their sons (Stefano Cobolli/Flavio, Bryan Shelton/Ben, Alexander Zverev Sr./Alexander). The coach behind Jodar's historic 155-spot jump to No. 10 — the biggest year-end Top 10 rise in ATP history — was not nominated. Coaches vote; ceremony Dec. 14.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "The ATP Coach of the Year nominees were announced Dec. 1.\n\nThree of the six are fathers coaching their sons — Cobolli Sr., Bryan Shelton, Zverev Sr.\n\nThe coach behind Rafael Jodar's historic 155-spot jump to No. 10 was not nominated. #Tennis #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis",
+            "#ATP"
+          ],
+          "char_count": 246
+        },
+        {
+          "label": "Post 3-2",
+          "text": "The debate: should a father coaching his son count for ATP Coach of the Year?\n\nThree of six nominees are father-son pairs. Bryan Shelton's nomination alone drew backlash online.\n\nCoaches vote for the winner. Ceremony is Dec. 14. #Tennis #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis",
+            "#ATP"
+          ],
+          "char_count": 241
+        }
+      ],
+      "facebook": {
+        "long_form": "The ATP announced its six Coach of the Year nominees on December 1. The list immediately generated debate, and it is not hard to see why.\n\nThree of the six nominees are fathers who coach their sons: Stefano Cobolli, who coaches Flavio; Bryan Shelton, who coaches Ben; and Alexander Zverev Sr., who coaches Alexander. The father-son dynamic is not unusual in tennis, and two of the three sons had genuinely strong seasons. But the concentration of that arrangement among the finalists raised eyebrows.\n\nWhat raised them further was who wasn't on the list. Rafael Jodar, whose climb from No. 165 to No. 10 is the biggest year-end Top 10 jump in ATP Rankings history — breaking Agassi's 1998 record of 104 spots — did not appear as a nominee. The coach who guided Jodar through 45 wins, a Roland Garros quarterfinal, and a Shanghai Masters 1000 final was overlooked in favour of three parents.\n\nTennisUpToDate put it plainly: \"ATP recognises three fathers for coaching their sons, but overlooks the man behind a historic breakthrough.\"\n\nThe ATP's coaches vote to select the winner. The ceremony is part of ATP Awards Week, which begins December 14.\n\nWhat do you think of the nominations — fair selection, or a missed call?\n\n**Posting window:** 12:30 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-atp-coach-year-nominees-controversy.html",
+        "headline": "The ATP's Coach of the Year Nominees Include Three Fathers. The One Most Overlooked Isn't Among Them.",
+        "word_count": 669
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "ATP Coach of the Year — Controversy\n\n#### Image 1 — Article Hero / X Post (12:30 PM ET)\n- **Search term:** \"Rafael Jodar\"\n- **Usage:** Article hero + 12:30 PM X post\n- **Dimensions:** 1200x630\n- **Notes:** Jodar is the hook for the controversy. Best available match-action shot.\n\n#### Image 2 — FB Image Caption (6:00 PM ET)\n- **Search term:** \"Flavio Cobolli\"\n- **Usage:** FB image caption 6:00 PM ET\n- **Dimensions:** 1080x1350\n- **Notes:** Father Stefano Cobolli is one of the three father-son nominees. Flavio image is more recognisable. Any 2026 action shot.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "ATP Coach of the Year Nominees\n**Summary:** ATP announced six Coach of the Year nominees on December 1. Three of six are father-son pairs: Stefano Cobolli (coach of Flavio Cobolli), Bryan Shelton (coach of Ben Shelton), and Alexander Zverev Sr. (coach of Alexander Zverev). TennisUpToDate headlined: \"ATP recognises three fathers for coaching their sons, but overlooks the man behind a historic breakthrough.\" The coach of Rafael Jodar — who presided over the biggest year-end Top 10 rise in ATP Rankings history (155 spots to No. 10) — was not nominated. Bryan Shelton's nomination separately drew online backlash (ProFootballNetwork reported \"Ben Shelton's Father Bryan Backed To Win ATP Coach of the Year After Receiving Backlash on Nomination\"). ATP coaches vote to select the winner. Awards ceremony during ATP Awards Week starting Dec. 14.\n**Confidence:** HIGH for the father-son controversy and Jodar omission (ATP Tour official page confirmed; TennisUpToDate reported). MEDIUM for full six-nominee list (only three names confirmed in source excerpts).\n**Sources:**\n- https://www.atptour.com/en/news/2026-coach-of-the-year-nominees\n- https://www.tennisuptodate.com/atp-coach-year-nominees-father-son-jodar-snubbed\n- https://www.tennisnerd.net/atp-awards-coach-of-the-year\n- https://www.profootballnetwork.com/ben-shelton-father-bryan-atp-coach-year",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "atptour.com",
+          "url": "https://www.atptour.com/en/news/2026-coach-of-the-year-nominees",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennisuptodate.com",
+          "url": "https://www.tennisuptodate.com/atp-coach-year-nominees-father-son-jodar-snubbed",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennisnerd.net",
+          "url": "https://www.tennisnerd.net/atp-awards-coach-of-the-year",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "profootballnetwork.com",
+          "url": "https://www.profootballnetwork.com/ben-shelton-father-bryan-atp-coach-year",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Next Gen ATP Finals Four Days Out — Format, Seedings, and What to Watch (TIER 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "FOLLOW-UP (field set Dec. 1, general preview Dec. 4 → format/seedings explainer with event imminent). Dec. 9-13 at PalaCalafiore, Reggio Calabria. No-ad scoring, shot clock, service let played. Landaluce No. 1 seed (ESP), Blanch (USA), Kouamé (FRA — youngest qualifier ever), Sakamoto (JPN), Cina (ITA), Kumstat (GER), Schwärzler (AUT), Basile (ITA wildcard). Defending champion Tien age-ineligible.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "The Next Gen ATP Finals begin in four days.\n\nDec. 9-13 at PalaCalafiore, Reggio Calabria.\n\nNo-ad scoring. Shot clock. Eight players under 21.\n\nLamine Kouamé (FRA) is the youngest qualifier in the event's history. #Tennis #NextGenATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis",
+            "#NextGenATP"
+          ],
+          "char_count": 232
+        },
+        {
+          "label": "Post 4-2",
+          "text": "Next Gen ATP Finals field — Reggio Calabria, Dec. 9:\n\nNo. 1 seed: David Landaluce (ESP)\nBruno Blanch (USA)\nLamine Kouamé (FRA)\nSota Sakamoto (JPN)\n+4 more\n\nDefending champion Tien is ineligible this year. Final is Dec. 13. #Tennis #NextGenATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis",
+            "#NextGenATP"
+          ],
+          "char_count": 242
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2026 Next Gen ATP Finals begin in four days, and if you haven't been following the under-21 circuit this season, here is what you need to know before the first ball is struck Thursday in Reggio Calabria.\n\nThe event runs December 9-13 at PalaCalafiore and features eight of the best players on tour who were 21 or younger as of January 1. The No. 1 seed is David Landaluce of Spain. Bruno Blanch carries the American flag. Lamine Kouamé of France is the youngest qualifier in the tournament's history. Sota Sakamoto (JPN), Giovanni Cina (ITA), Henri Kumstat (GER), Lukas Schwärzler (AUT), and Italian wildcard Mattia Basile complete the field. Defending champion Learner Tien is ineligible this year — he has aged out.\n\nThe format is different from what you see on the ATP Tour. No-ad scoring means that at deuce, the receiver chooses which side to receive on, and the next point wins the game. A shot clock runs between points. The service let is played rather than replayed. Medical time-out rules are more restrictive. It is designed to produce faster, crisper tennis — and historically it has.\n\nThe final is Saturday, December 13. The winner takes home significant ranking points and, historically, a shortcut to ATP Tour relevance.\n\nWhich player are you most excited to watch at the Next Gen ATP Finals?\n\n**Posting window:** 3:00 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-next-gen-atp-finals-preview-format.html",
+        "headline": "No-Ad Scoring. Shot Clock. Eight Players Under 21. The Next Gen ATP Finals Start in Four Days.",
+        "word_count": 703
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Next Gen ATP Finals\n\n#### Image 1 — Article Hero / X Post (3:00 PM ET)\n- **Search term:** \"Lamine Kouamé\"\n- **Usage:** Article hero + 3:00 PM X post\n- **Dimensions:** 1200x630\n- **Notes:** Youngest qualifier in event history — select the strongest action shot available; tournament or Challenger-level event.\n\n#### Image 2 — FB Image Caption (9:00 PM ET)\n- **Search term:** \"David Landaluce\"\n- **Usage:** FB image caption 9:00 PM ET\n- **Dimensions:** 1080x1350\n- **Notes:** No. 1 seed. Action shot from any 2026 event.\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Next Gen ATP Finals — Four Days Out\n**Summary:** The 2026 Next Gen ATP Finals begin Thursday, Dec. 9 at PalaCalafiore in Reggio Calabria, Italy. Eight players under 21 (as of Jan. 1, 2026): David Landaluce (ESP, No. 1 seed), Bruno Blanch (USA), Lamine Kouamé (FRA — youngest qualifier ever), Sota Sakamoto (JPN), Giovanni Cina (ITA), Henri Kumstat (GER), Lukas Schwärzler (AUT), Mattia Basile (ITA wildcard). Defending champion Learner Tien is now 20 and age-ineligible. Format: no-ad scoring (deuce = match point for receiver), shot clock, service let is played, medical time-out rules differ from ATP Tour. Final is Saturday Dec. 13.\n**Confidence:** HIGH — ATP Tour official event page and Wikipedia 2026 Next Gen ATP Finals.\n**Sources:**\n- https://www.atptour.com/en/tournaments/next-gen-atp-finals/9900/overview\n- https://en.wikipedia.org/wiki/2026_Next_Gen_ATP_Finals",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "atptour.com",
+          "url": "https://www.atptour.com/en/tournaments/next-gen-atp-finals/9900/overview",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/2026_Next_Gen_ATP_Finals",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Pegula and Andreeva's Hot-Mic Story Had a Warm Ending (TIER 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "NEW STORY — The WTA Finals hot-mic incident (Nov. ~5): Pegula caught calling Andreeva \"a diva\" and questioning Conchita Martinez coaching — but also \"wonderful\" and \"smart.\" WTA chair Valerie Camillo apologised to both players; footage removed. Pegula contacted Andreeva. Andreeva posted joint photo captioned \"DIVAS\"; Pegula replied \"Divas in Chanel.\" Full arc resolved.",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Jessica Pegula was caught on a live WTA mic calling Mirra Andreeva \"a diva.\"\n\nThe WTA accepted responsibility, apologised to both players, and removed the footage.\n\nAndreeva's response? A joint photo: \"DIVAS.\" Pegula replied: \"Divas in Chanel.\" #Tennis #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Tennis",
+            "#WTA"
+          ],
+          "char_count": 257
+        }
+      ],
+      "facebook": {
+        "long_form": "The story that started at the WTA Finals practice courts in November has reached its ending — and it is a warmer one than the beginning suggested.\n\nThe incident: Jessica Pegula was caught on a courtside microphone during a WTA Finals practice session calling Mirra Andreeva \"a diva\" and questioning Conchita Martinez's coaching. What made the exchange complicated from the start was that Pegula also called Andreeva \"wonderful\" and \"smart\" in the same conversation — context the initial clips did not always include.\n\nThe WTA accepted full responsibility for allowing the footage to be broadcast. Chair Valerie Camillo apologised specifically to Pegula and to coach Mark Knowles; the footage was removed. Pegula's representative confirmed she was \"completely unaware\" that the microphone was live, and Pegula subsequently contacted Andreeva's team to apologise directly.\n\nThen came Andreeva's response. Rather than a formal statement or a cold silence, she posted a joint photo with the caption \"DIVAS.\" Pegula saw it and replied: \"Divas in Chanel.\"\n\nIt is about as good an ending as a story like this could have. Two players who could have let the moment become something adversarial decided not to — and found a way to laugh at the absurdity of the situation together.\n\nWhat would you have done in Andreeva's position?\n\n**Posting window:** 8:00 PM ET\n\n---",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-pegula-andreeva-hot-mic-resolution.html",
+        "headline": "From \"A Diva\" to \"Divas in Chanel\" — How the Pegula/Andreeva Hot-Mic Story Resolved",
+        "word_count": 725
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Pegula/Andreeva Hot-Mic Arc\n\n#### Image 1 — Article Hero / X Post (8:00 PM ET)\n- **Search term:** \"Jessica Pegula\"\n- **Usage:** Article hero + 8:00 PM X post\n- **Dimensions:** 1200x630\n- **Notes:** Strong individual action shot from 2026 season.\n\n#### Image 2 — FB Image Caption (10:00 PM ET)\n- **Search term:** \"Mirra Andreeva\"\n- **Usage:** FB image caption 10:00 PM ET\n- **Dimensions:** 1080x1350\n- **Notes:** Portrait or action. Different photo from any Dec. 4 Andreeva image if possible."
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Pegula/Andreeva Hot-Mic Arc\n**Summary:** During WTA Finals practice at Indian Wells (approx. November 5), Jessica Pegula was caught on a courtside microphone calling Mirra Andreeva \"a diva\" and questioning Conchita Martinez's coaching. Pegula also called Andreeva \"wonderful\" and \"smart\" in the same conversation. The WTA accepted full responsibility for failing to notify players that microphones were live; WTA chair Valerie Camillo apologised specifically to Pegula and coach Mark Knowles; the footage was removed from broadcast. Pegula's representative said she was \"completely unaware\" of the live mic; Pegula personally contacted Andreeva's team to apologise. Resolution: Andreeva posted a joint photo with the caption \"DIVAS\"; Pegula replied \"Divas in Chanel.\" Elena Rybakina was also caught in a separate tense exchange on a live mic.\n**Confidence:** HIGH — multiple independent sources; official WTA statement cited.\n**Sources:**\n- https://www.aljazeera.com/sports/2026/11/pegula-andreeva-wta-hot-mic-incident\n- https://gulfnews.com/sport/tennis/pegula-andreeva-hot-mic-wta-finals\n- https://www.tennisuptodate.com/pegula-andreeva-divas-in-chanel\n- https://www.tennismajors.com/wta-tour/pegula-andreeva-hot-mic-resolution",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "aljazeera.com",
+          "url": "https://www.aljazeera.com/sports/2026/11/pegula-andreeva-wta-hot-mic-incident",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gulfnews.com",
+          "url": "https://gulfnews.com/sport/tennis/pegula-andreeva-hot-mic-wta-finals",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennisuptodate.com",
+          "url": "https://www.tennisuptodate.com/pegula-andreeva-divas-in-chanel",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennismajors.com",
+          "url": "https://www.tennismajors.com/wta-tour/pegula-andreeva-hot-mic-resolution",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

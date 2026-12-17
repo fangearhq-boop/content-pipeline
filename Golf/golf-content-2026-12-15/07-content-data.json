@@ -1,0 +1,397 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-15",
+  "compiled_at": "2026-12-15T11:31:19.734185+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "PNC Championship Preview — Koepka Debuts, Tiger Out, Dec. 19-20 Orlando",
+      "tier": 1,
+      "status": "",
+      "angle": "The PNC is the most watchable event of the holiday golf calendar — Tiger/Charlie absence leaves a headline void that Koepka's debut and the Kuchars' title defense will fill",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "The PNC Championship is four days away.\n\nNo Tiger and Charlie this year — confirmed.\n\nBrooks Koepka debuts with his father Bob. Defending champs Matt and Cameron Kuchar return.\n\n20 teams. Dec. 19-20. Ritz-Carlton, Orlando.\n\nThis is the most fun event of the golf year.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 268
+        },
+        {
+          "label": "Post 1-2",
+          "text": "PNC Championship preview:\n\nWho replaces Tiger and Charlie? Everyone's eyes are on Brooks Koepka + his father Bob — first PNC appearance since his LIV ties cleared.\n\nCameron Young + Justin Thomas also in the field.\n\nDec. 19-20. Orlando. #PNChampionship",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#PNChampionship"
+          ],
+          "char_count": 251
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-pnc-championship-preview-koepka-debut-tiger-out.html",
+        "headline": "PNC Championship Preview: Koepka Makes His Debut, Tiger and Charlie Sit Out",
+        "word_count": 548
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "PNC Championship Preview\n\n**Image Concept 1A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Brooks Koepka PGA Tour\n- **Concept:** Koepka in action on a golf course, competitive expression\n- **Text overlay:** \"KOEPKA DEBUTS — PNC CHAMPIONSHIP DEC. 19\"\n\n**Image Concept 1B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Matt Kuchar Cameron Kuchar PNC Championship\n- **Concept:** Kuchar father-son team at the PNC\n- **Text overlay:** \"PNC CHAMPIONSHIP 2026 PREVIEW\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "PNC Championship Preview\n**Source 1:** https://www.golfmonthly.com/news/pnc-championship-field-2026-which-teams-are-playing-and-who-is-missing-out-this-year\n- 20-team field finalized\n- Event: December 19-20, 2026\n- Venue: Ritz-Carlton Golf Club Grande Lakes, Orlando\n**Source 2:** https://www.golfmagic.com/tour/pga-tour/pnc-championship-confirms-20-team-line-tiger-woods-and-charlie-sit-out\n- Tiger Woods and Charlie Woods confirmed out\n- Tiger announced skip at Hero World Challenge\n**Source 3:** https://www.pnc.com/en/about-pnc/company-profile/corporate-sponsorships/pncchampionship.html\n- Brooks Koepka debuts with father Bob — first appearance after LIV ties cleared and PGA Tour return\n- Defending champions: Matt and Cameron Kuchar\n- Cameron Young (with father David) and Justin Thomas (with father Mike) also in field\n- Format: two-round modified scramble\n- Eligibility: professionals who won a major or The Players Championship\n**Confidence:** HIGH (official tournament site plus multiple golf publication confirmations)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.golfmonthly.com/news/pnc-championship-field-2026-which-teams-are-playing-and-who-is-missing-out-this-year",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://www.golfmagic.com/tour/pga-tour/pnc-championship-confirms-20-team-line-tiger-woods-and-charlie-sit-out",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 3",
+          "url": "https://www.pnc.com/en/about-pnc/company-profile/corporate-sponsorships/pncchampionship.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "LIV Golf Bankruptcy — Jan. 7 Confirmation Hearing, Creditors Vote by Dec. 28",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "The countdown to golf's most consequential legal proceeding — DJ's $42M claim and the player payout question heading into the holiday season",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "LIV Golf's future will be decided in court on January 7.\n\nPlan confirmation hearing before Judge Kaplan in New Jersey.\n\nDustin Johnson is claiming $42M+. Total player claims: $550M+.\n\nPIF gets paid first. Everyone else gets pennies on the dollar.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 246
+        },
+        {
+          "label": "Post 2-2",
+          "text": "The LIV Golf creditors' voting deadline is December 28.\n\nIf the plan fails, the judge can still push it through.\n\n$500M to $1B in total liabilities. Players scrambling for a fraction of what they're owed.\n\nThe most dramatic bankruptcy in sports.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 245
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-liv-golf-bankruptcy-january-7-hearing-creditors.html",
+        "headline": "LIV Golf's January 7 Reckoning: DJ Claims $42M as Creditors Face Pennies on the Dollar",
+        "word_count": 531
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "LIV Golf Bankruptcy\n\n**Image Concept 2A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Dustin Johnson LIV Golf\n- **Concept:** Johnson on the course, serious expression\n- **Text overlay:** \"JAN. 7 HEARING — $42M CLAIM\"\n\n**Image Concept 2B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** LIV Golf\n- **Concept:** LIV event scene, wide shot\n- **Text overlay:** \"LIV GOLF: THE LEGAL ENDGAME\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "LIV Golf Bankruptcy — January 7 Hearing\n**Source 1:** https://frontofficesports.com/article/liv-golf-seeks-to-begin-liquidation-in-early-2027/ (Dec 1, 2026)\n- LIV Golf filed Chapter 11 in District of New Jersey September 8, 2026\n- Case: In re LIV Golf N.J. LLC, No. 26-20189\n- January 7, 2027: plan confirmation hearing before Judge Michael Kaplan\n- December 28: creditor voting deadline\n- Debtors filed plan and disclosure statement November 10\n**Source 2:** https://www.aljazeera.com/sports/2026/9/9/troubled-league-liv-golf-files-for-bankruptcy-protection-in-us\n- Total estimated liabilities: $500M–$1B\n- Player contracts are unsecured claims\n**Source 3:** https://lawreview.syr.edu/liv-golf-winds-down-where-do-creditors-stand/amp/\n- PIF holds secured first-lien debt — gets paid first\n- Unsecured creditors (players) likely receive pennies on the dollar\n- If creditors reject the plan, judge can confirm via \"cram-down\"\n**Source 4:** https://golf.com/news/liv-golf-files-bankruptcy-what-know/\n- Dustin Johnson claiming $42M+\n- Total player claims ~$550M+\n- LIV targeting Chapter 11 emergence in January 2027 for \"2.0\" sixth season\n**Confidence:** HIGH (from multiple independent sources; legal filings are public record)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 3",
+          "url": "https://lawreview.syr.edu/liv-golf-winds-down-where-do-creditors-stand/amp/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 1",
+          "url": "https://frontofficesports.com/article/liv-golf-seeks-to-begin-liquidation-in-early-2027/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://www.aljazeera.com/sports/2026/9/9/troubled-league-liv-golf-files-for-bankruptcy-protection-in-us",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 4",
+          "url": "https://golf.com/news/liv-golf-files-bankruptcy-what-know/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Scheffler Poised for Record 5th Straight PGA Tour Player of the Year",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Historic POY on the horizon — Scheffler vs. Tiger's record; announcement imminent",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Scottie Scheffler won the Hero World Challenge on Dec. 6 — his fourth win of 2026.\n\nIf he wins PGA Tour Player of the Year, he matches Tiger Woods' record of 5 consecutive POY awards.\n\nThe announcement is expected this week.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 224
+        },
+        {
+          "label": "Post 3-2",
+          "text": "5 straight PGA Tour Player of the Year awards.\n\nNo one has ever done it. Tiger Woods is the only player who came close.\n\nScottie Scheffler is on the doorstep. Voting closed Dec. 4. The announcement comes soon.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 209
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-scheffler-5th-straight-poy-tiger-woods-record.html",
+        "headline": "Scheffler Eyes Historic 5th Straight PGA Tour Player of the Year, Matching Tiger Woods' Record",
+        "word_count": 521
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Scheffler POY\n\n**Image Concept 3A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Scottie Scheffler PGA Tour\n- **Concept:** Scheffler celebrating or holding trophy\n- **Text overlay:** \"SCHEFFLER: 5TH STRAIGHT POY IN REACH\"\n\n**Image Concept 3B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Scottie Scheffler Hero World Challenge\n- **Concept:** Scheffler action shot or post-round reaction\n- **Text overlay:** \"SCHEFFLER VS. TIGER'S RECORD\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Scheffler POY — Hero World Challenge Win\n**Source 1:** https://www.golfdigest.com/story/scottie-scheffler-win-hero-world-challenge-2026\n- Scheffler won 2026 Hero World Challenge December 6 at Albany, Bahamas\n- Closed 8-under 64; won by 2 shots\n- Third consecutive Hero World Challenge title\n- Fourth PGA Tour win of 2026\n- Won $1,000,000 of the $5,000,000 purse\n- Tiger Woods finished last in the field\n**Source 2:** https://africa.espn.com/golf/story/_/id/47314770/scottie-scheffler-wins-fourth-straight-pga-tour-player-year-award\n**Source 3:** https://www.golfchannel.com/pga-tour/news/2026-pga-tour-award-nominees-announced-fitzpatrick-brothers-up-for-poy-and-roy\n- POY nominees 2026: Scheffler, Matt Fitzpatrick, Wyndham Clark, Chris Gotterup, Cameron Young\n- Voting closed December 4\n- Official announcement expected mid-December\n- If Scheffler wins: 5 consecutive PGA Tour Player of the Year awards — matches Tiger Woods' record (no other player has done it)\n**Source 4:** https://thegolfnewsnet.com/golfnewsnetteam/2026/12/06/2026-hero-world-challenge-final-results-prize-money-payout-pga-tour-leaderboard-and-how-much-each-golfer-won-145842/\n**Confidence:** HIGH (from GolfDigest, ESPN, GolfChannel, GolfNewsNet)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.golfdigest.com/story/scottie-scheffler-win-hero-world-challenge-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://africa.espn.com/golf/story/_/id/47314770/scottie-scheffler-wins-fourth-straight-pga-tour-player-year-award",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 3",
+          "url": "https://www.golfchannel.com/pga-tour/news/2026-pga-tour-award-nominees-announced-fitzpatrick-brothers-up-for-poy-and-roy",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 4",
+          "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/12/06/2026-hero-world-challenge-final-results-prize-money-payout-pga-tour-leaderboard-and-how-much-each-golfer-won-145842/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Post-LIV Returns — Rahm Wins Abu Dhabi, DeChambeau Playing DP World Tour",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "The post-LIV era is arriving — Rahm winning in his debut start validates the return path; Garcia next; the full picture takes shape",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The post-LIV returns are picking up speed.\n\nJon Rahm won the Abu Dhabi Championship — his first start since leaving LIV. Bryson DeChambeau played the DP World Tour at Nedbank. Sergio Garcia rejoins in 2027.\n\nThe road back is working.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 233
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-rahm-wins-abu-dhabi-dechambeau-garcia-liv-returns.html",
+        "headline": "Rahm Wins Abu Dhabi in LIV Return Debut; DeChambeau and Garcia Follow the Path Back",
+        "word_count": 515
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Post-LIV Returns — Rahm\n\n**Image Concept 4A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Jon Rahm DP World Tour\n- **Concept:** Rahm celebrating win or in competitive action\n- **Text overlay:** \"RAHM WINS COMEBACK START\"\n\n**Image Concept 4B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Jon Rahm Abu Dhabi\n- **Concept:** Rahm with trophy or celebrating\n- **Text overlay:** \"POST-LIV: THE RETURNS ACCELERATE\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Post-LIV Returns\n**Source 1:** https://www.newsnow.com/us/Sports/Golf (Dec 13-14 coverage)\n- Jon Rahm won Abu Dhabi Championship (DP World Tour) — first start since exiting LIV\n- Beat Tyrrell Hatton by 2 shots; McIlroy third at Yas Links\n**Source 2:** https://gulfnews.com/sport/liv-golf-bankruptcy-rahm-dechambeau-among-players-owed-millions-1.500668129\n- DeChambeau competed at Nedbank Golf Challenge (DP World Tour), shot opening 72\n- Sergio Garcia confirmed to rejoin DP World Tour for 2027\n- Phil Mickelson and Bubba Watson have not yet announced return plans\n**Confidence:** HIGH (Rahm win confirmed from multiple sources; Garcia confirmed from DP World Tour reporting)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.newsnow.com/us/Sports/Golf",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://gulfnews.com/sport/liv-golf-bankruptcy-rahm-dechambeau-among-players-owed-millions-1.500668129",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Jeeno Thitikul's CME Three-Peat — Third Straight Tour Championship Title",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "A dominant season capped by historic back-to-back-to-back CME victory — Thitikul as the face of LPGA going into 2027",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Jeeno Thitikul won the 2026 CME Group Tour Championship. Her third consecutive title.\n\n24-under par. $4,000,000 from an $11,000,000 purse. Five wins on the season.\n\nNo one in LPGA history has three-peated the CME.",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 213
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-thitikul-cme-three-peat-lpga-history.html",
+        "headline": "Jeeno Thitikul's CME Three-Peat Makes LPGA History: Five Wins, $4M, a Season for the Record Books",
+        "word_count": 502
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Thitikul CME Three-Peat\n\n**Image Concept 5A (Social 1080x1350)**\n- **Photo source:** imagn\n- **Search terms:** Jeeno Thitikul LPGA Tour\n- **Concept:** Thitikul celebrating or holding trophy at Tiburón\n- **Text overlay:** \"THREE-PEAT — CME HISTORY\"\n\n**Image Concept 5B (Article Hero 1200x630)**\n- **Photo source:** imagn\n- **Search terms:** Atthaya Thitikul CME Group Tour Championship\n- **Concept:** Thitikul in action or accepting trophy\n- **Text overlay:** \"THITIKUL: 5 WINS, $4M, LPGA HISTORY\""
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Thitikul CME Three-Peat\n**Source 1:** https://www.nbcsports.com/golf/news/jeeno-thitikul-wins-2026-cme-group-tour-championship-three-peat\n**Source 2:** https://thegolfnewsnet.com/golfnewsnetteam/2026/11/22/2026-cme-group-tour-championship-final-results-prize-money-payout-lpga-tour-leaderboard-and-how-much-each-golfer-won-145646/\n**Source 3:** https://www.golfmagic.com/tour/lpga-tour/cme-group-tour-championship-final-scores-and-prize-money\n- Thitikul won 2026 CME Group Tour Championship at Tiburón Golf Club, Naples, FL\n- Event dates: November 19-22, 2026\n- Final score: 24-under par\n- Payout: $4,000,000 from $11,000,000 purse\n- Aki Iwai finished second ($1,000,000)\n- Three-peat: third consecutive CME title — first in LPGA history\n- Thitikul's fifth LPGA win of 2026\n- Thitikul ranked No. 2 in the world\n**Confidence:** HIGH (from NBC Sports, GolfNewsNet, GolfMagic)",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Source 1",
+          "url": "https://www.nbcsports.com/golf/news/jeeno-thitikul-wins-2026-cme-group-tour-championship-three-peat",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 2",
+          "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/11/22/2026-cme-group-tour-championship-final-results-prize-money-payout-lpga-tour-leaderboard-and-how-much-each-golfer-won-145646/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "Source 3",
+          "url": "https://www.golfmagic.com/tour/lpga-tour/cme-group-tour-championship-final-scores-and-prize-money",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

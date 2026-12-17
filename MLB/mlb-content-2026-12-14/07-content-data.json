@@ -1,0 +1,232 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-14",
+  "compiled_at": "2026-12-14T10:26:27.308127+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Lockout Day 13 — Three Days Until the Last Session Before Christmas",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "The CBA lockout enters Day 13 with no deal and three days until the last scheduled negotiating session of the year. MLB and MLBPA are set to meet December 17 — one week after the first lockout session on December 10. After December 17, the two sides take a Christmas and New Year's break. If nothing gets done Wednesday, the next serious negotiating window doesn't open until January. Political pressure is growing: 12 House Democrats sent Commissioner Manfred a letter seeking answers by December 23. Arizona Gov. Katie Hobbs and the Cactus League sent their own letter about Spring Training fiscal concerns. The salary cap remains the wall that neither side has moved toward.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "MLB lockout: Day 13.\n\nThe last session before Christmas is Wednesday, Dec. 17.\n\nAfter that? Holiday break until January.\n\n12 House Democrats are demanding answers from Manfred by Dec. 23.\n\nThe salary cap is still the wall. Nothing has moved.",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 241
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The Cactus League and the Arizona governor both wrote letters to Manfred today about what the lockout means for Spring Training.\n\nThe offseason that wasn't.\n\n#MLB",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 162
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-lockout-day-13-december-17-session.html",
+        "headline": "MLB Lockout Day 13: Three Days Until the Last Session Before the Holiday Break",
+        "word_count": 718
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Lockout Day 13\n\n#### Concept 1A — Article Hero / Social (Tier 1)\n- **Search terms (imagn):** `Rob Manfred MLB commissioner`\n- **Use:** Story 1 social post hero (1080x1350) + article hero (1200x630)\n- **Description:** Commissioner at a podium or press setting — formal, institutional. Represents the stalemate at the top of the sport.\n- **Canva text overlay:** \"LOCKOUT: DAY 13\" / \"THE CLOCK IS RUNNING\"\n\n#### Concept 1B — Facebook Image Caption\n- **Search terms (imagn):** `MLB empty ballpark offseason`\n- **Use:** Story 1 Facebook image caption post (1080x1350)\n- **Description:** Empty stadium — seats visible, field visible, no players, no fans. The quiet of a sport at a standstill.\n- **Canva text overlay:** \"NEXT SESSION: DEC. 17\" / \"THE LAST ONE BEFORE CHRISTMAS\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Mookie Betts and Players Speak Out as Lockout Enters Second Week",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Mookie Betts says he is \"praying\" for a 2027 season. Bobby Witt Jr. calls the situation \"obviously not normal.\" Players are preparing for 2027 without any contact with coaches or team staff — something the lockout prohibits. Betts, in an interview with Front Office Sports, said he doesn't see why a 2027 season wouldn't happen but acknowledged the dispute is above his pay grade. The player-team contact ban is in full effect. The superstar class — Ohtani, Betts, Trout — is on pause the same as everyone else.",
+      "posting_window": "10:30 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Mookie Betts when asked if the 2027 season will happen:\n\n\"I hope, I pray we do.\"\n\nBobby Witt Jr.: \"Obviously not normal.\"\n\nPlayers are still preparing for 2027 without any contact with coaches or team staff.\n\n#MLB",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 213
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-mookie-betts-players-speak-out-lockout.html",
+        "headline": "Mookie Betts, Bobby Witt Jr. Speak Out as Lockout Enters Day 13",
+        "word_count": 648
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Player Reaction\n\n#### Concept 2A — Social / Article Hero\n- **Search terms (imagn):** `Mookie Betts Dodgers`\n- **Use:** Story 2 social post hero (1080x1350) + article hero (1200x630)\n- **Description:** Betts in Dodgers uniform — batting stance, dugout, or in action. Familiar superstar face representing the player side of the dispute.\n- **Canva text overlay:** \"\\\"I HOPE, I PRAY WE DO\\\"\" / \"PLAYERS SPEAK OUT\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Crow-Armstrong — The Unanimous MVP Who Couldn't Win a Wild Card",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Pete Crow-Armstrong won the 2026 NL MVP unanimously — all 30 first-place votes. He hit 45 home runs and stole 41 bases, becoming the seventh player in MLB history to join the 40-40 club. His .280/.372/.570 line and 10.6 fWAR led the league. He is 24 years old. And then the Cubs got swept by the Padres in the Wild Card round. It is baseball's most glaring disconnect of the 2026 season — the best individual performance in the NL, finished in two games. Now, with the lockout in effect, he can't even talk to the Cubs about how to avoid it in 2027.",
+      "posting_window": "12:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Pete Crow-Armstrong in 2026:\n— 45 HR, 41 SB (40-40 club, 7th ever)\n— Unanimous NL MVP, all 30 votes\n— 10.6 fWAR, MLB leader\n— Cubs swept in the Wild Card by San Diego\n\nThe best individual season in the NL, done in two games. #Cubs",
+          "posting_time": "12:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 230
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-crow-armstrong-mvp-wild-card.html",
+        "headline": "The Unanimous MVP Who Couldn't Win a Wild Card: Pete Crow-Armstrong's Bittersweet 2026",
+        "word_count": 630
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Crow-Armstrong MVP\n\n#### Concept 3A — Social / Article Hero\n- **Search terms (imagn):** `Pete Crow-Armstrong Cubs`\n- **Use:** Story 3 social post hero (1080x1350) + article hero (1200x630)\n- **Description:** Crow-Armstrong in action — home run swing, stolen base, outfield catch. Electric energy, MVP quality.\n- **Canva text overlay:** \"UNANIMOUS NL MVP\" / \"45 HR — 41 SB — ALL 30 VOTES\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "2027 HOF Ballot — Posey Headlines, Results January 19",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "The 2027 BBWAA Hall of Fame ballot has 27 names — 14 newcomers, 13 holdovers. Buster Posey leads the class. His case: .302 career average, 158 HR, 729 RBI, 45.0 WAR, NL MVP 2012, NL ROY 2010, three World Series titles, six All-Star selections, OPS+ 129 (second all-time among catchers). The debate is not about whether he's a Hall of Famer — it's about whether he's first-ballot. Chase Utley (59.1% last cycle) is knocking on the door. Alex Rodriguez continues his climb. Results announced January 19 on MLB Network. Induction July 25, 2027. Already elected by the Veterans Committee (Contemporary Era): Dusty Baker and Bruce Bochy.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "2027 HOF ballot reminder:\n\nBuster Posey: .302 avg, 158 HR, 3 World Series, NL MVP 2012, OPS+ 129\n\nChase Utley: 59.1% last ballot (needs 75%)\n\nVoting results: January 19 on MLB Network.\n\nA-Rod is still on the ballot.",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [],
+          "char_count": 215
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-hof-ballot-posey-january-19.html",
+        "headline": "Buster Posey Leads 2027 Hall of Fame Ballot as 27 Names Await January 19 Vote",
+        "word_count": 637
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "HOF Ballot\n\n#### Concept 4A — Social / Article Hero\n- **Search terms (imagn):** `Buster Posey Giants`\n- **Use:** Story 4 social post hero (1080x1350) + article hero (1200x630)\n- **Description:** Posey catching, batting, or celebrating — full SF Giants uniform. The face of the Hall of Fame conversation.\n- **Canva text overlay:** \"2027 HOF BALLOT\" / \"RESULTS: JANUARY 19\"\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "46 Free Agents Frozen — The Cost of the Lockout on the Hot Stove",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "The CBA lockout has frozen 46+ unsigned free agents in place. The Winter Meetings were canceled — the first cancellation since 1994. The Hot Stove is cold. Randy Arozarena declined a $15.65M qualifying offer and was projected to sign for $90-135M. Blue Jays, Phillies, Red Sox were the frontrunners. Brandon Lowe (35 HR, 4.9 fWAR) is frozen. Every day without a deal costs players money in real terms: signing bonuses sit uncollected, interest accrues elsewhere, careers shorten by a day. The MLBPA has $519M in assets ($415M cash) to weather the storm. The owners have $2.25-2.5B in reserves. The question is who blinks first — and when.",
+      "posting_window": "6:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Randy Arozarena declined a $15.65M qualifying offer.\n\nHe was projected to get $90-135M.\n\nHe can't sign anywhere because of the lockout.\n\nThere are 46+ free agents in the same boat.\n\nThe Hot Stove is frozen. #MLB",
+          "posting_time": "6:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 211
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-free-agents-frozen-hot-stove.html",
+        "headline": "46 Free Agents Frozen: The Hot Stove Goes Cold as the Lockout Kills the Winter Meetings",
+        "word_count": 702
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Free Agents Frozen\n\n#### Concept 5A — Social / Article Hero\n- **Search terms (imagn):** `Randy Arozarena Tampa Bay Rays`\n- **Use:** Story 5 social post hero (1080x1350) + article hero (1200x630)\n- **Description:** Arozarena in action — batting, running bases, or celebrating. The face of the frozen free agent market.\n- **Canva text overlay:** \"THE HOT STOVE IS FROZEN\" / \"46+ FREE AGENTS WAITING\""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 6,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

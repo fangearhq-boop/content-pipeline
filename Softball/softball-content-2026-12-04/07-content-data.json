@@ -1,0 +1,308 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-04",
+  "compiled_at": "2026-12-04T10:16:39.641195+00:00",
+  "niche": {
+    "brand_name": "I Love Softball",
+    "brand_short": "ILS",
+    "content_prefix": "softball-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Signing Day Closes — Class of 2027 Final Scoreboard [TIER 1]",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "9:00 AM ET (Lead story / breaking news)",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Signing Day is officially closed. Oklahoma's No. 1 Class of 2027 is locked in — Williams, Hilliard, Reynolds, Hutchens. LSU counters with the No. 1 SA class. The race to 2027 has its foundation. Now the portal sprint finishes the job. #Softball",
+          "posting_time": "9:00 AM ET (Lead story / breaking news)",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 244
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Two schools. Two No. 1 rankings. Oklahoma (No. 1 D1Softball) and LSU (No. 1 Softball America) each built the top class of 2027 — just depends who you ask. The rankings battle starts now. #Softball #OUSoftball #LSUSoftball",
+          "posting_time": "9:00 AM ET (Lead story / breaking news)",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball",
+            "#OUSoftball",
+            "#LSUSoftball"
+          ],
+          "char_count": 221
+        }
+      ],
+      "facebook": {
+        "long_form": "Signing Day is officially over for Class of 2027 — and when the dust settles, two programs stand tallest.\n\nOklahoma holds the No. 1 class according to D1Softball, anchored by Finlee Williams (No. 1 outfielder nationally), Riley Hilliard (No. 2 catcher), Emma Reynolds (4-star middle infield), and Julianna \"Goose\" Hutchens (No. 1 overall recruit, reclassified). Patty Gasso called this group one that \"will reshape Oklahoma's lineup.\" They also added Izzy Berzon (2x NFCA All-American from LSU) and Makenna Guachino through the portal earlier this cycle.\n\nLSU counters with the No. 1 ranking from Softball America, bolstered by their own portal haul this week — the Pickens twins and Mickey Winchell from Notre Dame. Florida locked in a No. 2 Softball America class with six signees. Texas Tech, fresh off landing Torres (D1Softball Player of the Year), is a quiet winner too.\n\nThe NLI is gone, but Signing Day still matters. It's the clearest snapshot of which programs laid their 2027 foundation first — and both Oklahoma and LSU made major statements this week.\n\nWhich class do you think came out ahead? Drop your take below 👇",
+        "image_caption": "Two No. 1 classes, one Signing Day. Oklahoma and LSU both claimed the top spot in the Class of 2027 rankings — the debate starts now. #Softball",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-signing-day-class-2027-final-scoreboard.html",
+        "headline": "Signing Day Closes: Who Won the Class of 2027 Recruiting Battle?",
+        "word_count": 664
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Signing Day Closes — Class of 2027 Final Scoreboard\n\n**Image 1 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Patty Gasso Oklahoma Sooners`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"Class of 2027 is set. Oklahoma No. 1. LSU No. 1. The debate starts now.\"\n- **Status:** not_started\n\n**Image 2 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Finlee Williams Oklahoma softball`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"No. 1 outfielder in the Class of 2027. Oklahoma lands Williams.\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Signing Day Closes — Class of 2027 Final Scoreboard\n**Key Facts (HIGH confidence — from multiple sources):**\n- NCAA Softball signing window: December 2–4, 2026 (source: commitgraphics.com, NCSA calendar)\n- NLI eliminated October 2024; written offers of athletic aid now govern commitments\n- Oklahoma's 2027 class ranked No. 1 by D1Softball and Softball America: includes Finlee Williams (No. 1 OF), Riley Hilliard (No. 2 C), Emma Reynolds (4-star middle infield, Queen Creek AZ), and Julianna \"Goose\" Hutchens (No. 1 overall recruit, reclassified to 2026/joins 2027 roster), plus Izzy Berzon (2x NFCA All-American from LSU) and Makenna Guachino (3yr eligible, Ole Miss)\n- LSU ranked No. 1 by Softball America (SA) in 2027 incoming class\n- Florida ranked No. 2 with six signees\n- Texas Tech holds strong position after landing Torres (D1Softball POY)\n- Dead period: December 8–12, 2026; December 22–26 holiday shutdown",
+        "sources": "- Sources: https://commitgraphics.com/signing-day-dates, https://www.ncsasports.org/softball/recruiting-rules-calendar, https://www.si.com/college/oklahoma/softball/oklahoma-signs-six-in-top-rated-2026-recruiting-class-01k9x813ya41, https://www.on3.com/rivals/rankings/team/softball/2026/\n**MEDIUM confidence:**\n- Oklahoma still seeking pitcher addition during December portal window (from pipeline history Dec 3)\n- Patty Gasso described 2027 class as one that \"will reshape Oklahoma's lineup\" (source: stormininnorman.com)"
+      },
+      "sources": [
+        {
+          "name": "commitgraphics.com",
+          "url": "https://commitgraphics.com/signing-day-dates",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ncsasports.org",
+          "url": "https://www.ncsasports.org/softball/recruiting-rules-calendar",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "title": "https://commitgraphics.com/signing-day-dates,"
+        },
+        {
+          "name": "https://commitgraphics.com/signing-day-dates, https://www.ncsasports.org/softball/recruiting-rules-calendar,",
+          "url": "https://www.si.com/college/oklahoma/softball/oklahoma-signs-six-in-top-rated-2026-recruiting-class-01k9x813ya41",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "https://commitgraphics.com/signing-day-dates, https://www.ncsasports.org/softball/recruiting-rules-calendar, https://www.si.com/college/oklahoma/softball/oklahoma-signs-six-in-top-rated-2026-recruiting-class-01k9x813ya41,",
+          "url": "https://www.on3.com/rivals/rankings/team/softball/2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Saylor Davis — Day 4, Decision Still Pending [TIER 1]",
+      "tier": 1,
+      "status": "",
+      "angle": "",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Day 4. Saylor Davis is still in the portal. Arizona remains the frontrunner, but Ole Miss, Auburn, and Texas A&M are still competing. Official visits must wrap by Dec. 7. The clock is ticking on the most-watched portal recruitment in college softball. #Softball",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 261
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Saylor Davis has 3 years of eligibility, a left-handed arm, and every top program chasing her. She hasn't decided yet — but she will before Sunday. The dead period hits December 8. #Softball #ArizonaSoftball",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball",
+            "#ArizonaSoftball"
+          ],
+          "char_count": 207
+        }
+      ],
+      "facebook": {
+        "long_form": "Day 4. Saylor Davis is still uncommitted.\n\nThe Oklahoma State left-handed ace entered the transfer portal on December 1 with three years of eligibility and a decision that could reshape multiple programs' 2027 rotations. Arizona has been the frontrunner since Day 1 — they already added Ryley Harrison (South Alabama, 2.41 ERA) and Kaylan Yoder (Liberty) this week, but they want Davis as the centerpiece of their rebuild after Torres left for Texas Tech in June.\n\nOle Miss, Auburn, and Texas A&M are still in the picture and not going away quietly.\n\nHere's what makes this tricky: official visits must wrap up by December 7. The dead period hits December 8. That means Davis has roughly 72 hours to complete her campus visits and make one of the biggest decisions of her athletic career.\n\nShe's the most-watched recruit in college softball right now. And every hour without an announcement just builds the drama.\n\nWhere do you think she ends up? Arizona? Ole Miss? Or a surprise? 🥎",
+        "image_caption": "Day 4. No decision yet. Saylor Davis has 72 hours before the dead period forces visits to end. Arizona is waiting. So is everyone else. #Softball",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-saylor-davis-day-4-portal-decision.html",
+        "headline": "Saylor Davis Portal Watch: Day 4 and 72 Hours Left Before the Freeze",
+        "word_count": 619
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Saylor Davis — Day 4\n\n**Image 3 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Saylor Davis Oklahoma State softball`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"Day 4. No decision. The portal's most-watched pitcher is still choosing.\"\n- **Status:** not_started\n\n**Image 4 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Caitlin Lowe Arizona Wildcats softball`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"Arizona is waiting. The dead period hits December 8.\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Saylor Davis — Day 4\n**Key Facts (HIGH confidence — from pipeline history + search context):**\n- Saylor Davis entered portal December 1, 2026; left-handed pitcher; Oklahoma State\n- 3 years of eligibility remaining\n- Arizona is frontrunner (source: pipeline history Dec 1–3)\n- Competing programs: Ole Miss, Auburn, Texas A&M\n- Official visits must conclude before December 7 (dead period Dec 8)\n- OSU missed WCWS in 2026 (from pipeline history)\n- Today is Day 4; no announcement as of search results Dec 4\n**Sources (from pipeline history):**\n- Pipeline history entries Dec 1–3 reference multiple coverage from D1Softball, SI.com reports",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Vivian Knott — The No. 7 Recruit Who Didn't Sign [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Signing Day closed and Vivian Knott still hasn't formally signed. The No. 7 recruit in the Class of 2027 — 281 K, 0.29 ERA — visited OU, UCLA, and Northwestern. Stanford is listed as her commitment. So what happens next? #Softball",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 230
+        }
+      ],
+      "facebook": {
+        "long_form": "Signing Day just ended, and there's one name worth watching: Vivian Knott.\n\nThe No. 7 recruit in the Class of 2027 — 281 strikeouts and a 0.29 ERA — is committed to Stanford. But Knott visited Oklahoma and other top programs during the fall. No formal letter of signing has been confirmed. And with the NLI eliminated in 2024, commitments are more fluid than they used to be.\n\nIs she locked in? Almost certainly. But in a December window where things change fast, it's worth noting that the most talented uncommitted arm in this class is operating without a finalized signed agreement.\n\nKnott's decision — whether it's quietly ratified at Stanford or takes a different turn — will be one of the most interesting storylines to watch through the winter.",
+        "image_caption": "No. 7 recruit. 281 Ks. 0.29 ERA. And Vivian Knott didn't sign on Signing Day. The Stanford commit is the most intriguing unfinished story of the Class of 2027. #Softball",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-vivian-knott-uncommitted-recruit-class-2027.html",
+        "headline": "Signing Day Closed — Vivian Knott Still Hasn't Signed",
+        "word_count": 613
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Vivian Knott\n\n**Image 5 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Vivian Knott Stanford softball`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"281 K. 0.29 ERA. No. 7 recruit. Vivian Knott didn't sign — yet.\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Vivian Knott\n**Key Facts (HIGH confidence — from pipeline history):**\n- Vivian Knott: No. 7 overall in Class of 2027 (Softball America)\n- Stats: 281 K, 0.29 ERA (from pipeline history Nov 26, Nov 27, Nov 29)\n- Committed to Stanford\n- Visited OU and UCLA/Northwestern during fall 2026\n- As of signing day close (Dec 4), commitment to Stanford appears intact but no formal signing reported",
+        "sources": "- Source: pipeline history multiple entries; On3 softball recruiting pages (not updated Dec 4)"
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Dead Period Is Four Days Away — Portal Decisions That Can't Wait [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "5:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "4 days until the dead period freezes in-person recruiting. Arizona still needs to close Saylor Davis. Oklahoma is hunting a pitcher. LSU added the Pickens twins but wants more. December 8 is the hard stop. #Softball",
+          "posting_time": "5:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball"
+          ],
+          "char_count": 215
+        }
+      ],
+      "facebook": {
+        "long_form": "Four days. That's what every coach, every athlete, and every portal prospect has left before the NCAA dead period shuts down in-person recruiting contact from December 8 through December 12.\n\nHere's what's still on the table:\n\n🥎 **Saylor Davis** — Arizona's top target, still uncommitted. Visits must conclude by Dec. 7.\n🥎 **Oklahoma** — No. 1 class is built, but Patty Gasso still needs a pitcher in this portal window.\n🥎 **LSU** — Added the Pickens twins and Mickey Winchell, but pitching depth is still a question after losing Heavener to Texas Tech.\n🥎 **Multiple mid-tier moves** — Smaller program shuffles that reshape rosters at every level.\n\nAfter December 8, the phones don't stop — but the visits do. That's the real deadline. Coaches can still call and text during the dead period, but no campus visits, no in-person meetings.\n\nThe portal window itself stays open through December 15. But the most critical decisions happen this weekend.",
+        "image_caption": "4 days. The dead period hits December 8 and in-person recruiting freezes. Here's what has to get done before Sunday. #Softball",
+        "posting_time": "5:30 PM ET"
+      },
+      "article": {
+        "filename": "article-04-dead-period-countdown-portal-decisions.html",
+        "headline": "Dead Period Is Four Days Away: The Portal Decisions That Can't Wait",
+        "word_count": 629
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Dead Period Countdown\n\n**Image 6 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `NCAA softball pitcher mound game`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"4 days until the dead period. Here's what has to get done.\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Dead Period Countdown\n**Key Facts (HIGH confidence — from multiple sources):**\n- NCAA dead period: December 8–12, 2026 (source: NCSA calendar, confirmed in pipeline history)\n- December 15 is portal window close\n- Programs still pursuing: Arizona (ace/pitcher), Oklahoma (pitcher), LSU (pitcher after Heavener/Texas Tech)\n- Saylor Davis officially must have visits done by Dec 7\n- After dead period: in-person contact resumes Dec 13",
+        "sources": "- Sources: https://www.ncsasports.org/softball/recruiting-rules-calendar, pipeline history"
+      },
+      "sources": [
+        {
+          "name": "ncsasports.org",
+          "url": "https://www.ncsasports.org/softball/recruiting-rules-calendar",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "How Tennessee Built for 2027 Without the Portal [TIER 2]",
+      "tier": 2,
+      "status": "",
+      "angle": "",
+      "posting_window": "8:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "While the portal runs hot, Tennessee did something old-school: they kept everyone. Sage Mardjetko (16-3, 1.26 ERA, 171 K) is back. Nine starters return. Josh Weekly is signed through 2030. No fire sales. No rebuilds. Just Tennessee being Tennessee. #Softball #LadyVols",
+          "posting_time": "8:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Softball",
+            "#LadyVols"
+          ],
+          "char_count": 268
+        }
+      ],
+      "facebook": {
+        "long_form": "In a December defined by portal movement and roster rebuilds, Tennessee is doing something different.\n\nThey're just… staying put.\n\nSage Mardjetko — 16-3, 1.26 ERA, 171 strikeouts, NFCA First Team All-American — is returning for her senior season in 2027. Nine starters are back from a team that was consistently in the national conversation. Head coach Josh Weekly has been extended through 2030. And the Lady Vols' one significant portal addition was Karley Shelton (.345 BA, 7 HR from South Carolina) — a complement, not a crutch.\n\nCompare that to Arizona, which is rebuilding its pitching staff from scratch after Torres left in June. Or LSU, which absorbed nine portal departures — the most in program history — before beginning its rebuild.\n\nTennessee's model is built on development, trust, and continuity. When your ace has a 1.26 ERA and chooses to come back for her senior season instead of going pro, that tells you something about the program's culture.\n\nIt also makes them one of the scariest teams heading into 2027 — without spending a single major portal chip.",
+        "image_caption": "Sage Mardjetko (16-3, 1.26 ERA) is coming back. 9 starters return. Josh Weekly is signed through 2030. Tennessee didn't need the portal. That might be the most dangerous thing in college softball right now. #Softball #LadyVols",
+        "posting_time": "8:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-tennessee-retention-model-mardjetko-2027.html",
+        "headline": "How Tennessee Built for 2027 Without the Portal (and Why It Works)",
+        "word_count": 704
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Tennessee Retention Model\n\n**Image 7 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Sage Mardjetko Tennessee Lady Vols`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"16-3. 1.26 ERA. 171 K. Mardjetko is back. Tennessee didn't need the portal.\"\n- **Status:** not_started\n\n**Image 8 (Social 1080x1350):**\n- **Type:** imagn\n- **Search term:** `Josh Weekly Tennessee softball`\n- **Credit:** (USA TODAY Sports Images)\n- **Caption overlay:** \"Signed through 2030. 9 starters back. Tennessee's model: retention over portal.\"\n- **Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Tennessee Retention Model\n**Key Facts (HIGH confidence — from pipeline history):**\n- Sage Mardjetko: 16-3, 1.26 ERA, 171 K in 2026; NFCA First Team All-American; returns for senior season 2027\n- Tennessee 9 starters returning (from pipeline history Dec 1–3)\n- Josh Weekly contract extended through 2030\n- Karley Shelton (.345 BA, 7 HR) added via portal from South Carolina\n- Tennessee finished 2026 in top programs; Mardjetko replaces Karlyn Pickens who used eligibility\n- Karlyn Pickens: No. 1 AUSL draft pick (Carolina Blaze), 15 appearances, 3.13 ERA in rookie AUSL season (from pipeline history Dec 1)",
+        "sources": "- Sources: pipeline history Dec 1–3 (verified from D1Softball, NFCA, Tennessee Athletics)"
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

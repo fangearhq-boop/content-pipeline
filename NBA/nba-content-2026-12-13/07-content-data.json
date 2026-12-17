@@ -1,0 +1,414 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-13",
+  "compiled_at": "2026-12-13T11:16:57.929726+00:00",
+  "niche": {
+    "brand_name": "Hoop Heroes",
+    "brand_short": "HH",
+    "content_prefix": "nba-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Celtics Win NBA Cup 94-84 — Tatum Named MVP",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Historic first NBA Cup for Boston; Tatum's MVP performance; Wembanyama shines in a losing effort",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "CELTICS ARE NBA CUP CHAMPIONS.\n\nBoston locks down Wemby (30 pts, 14 reb) and wins 94-84. Tatum named MVP. First Cup title in franchise history. #Celtics #NBACup #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Celtics",
+            "#NBACup",
+            "#HoopHeroes"
+          ],
+          "char_count": 172
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Wembanyama: 30 pts, 14 reb. Paul George: 22 pts (15 in 4Q).\n\nStill not enough. Celtics led 53-40 at half and never looked back.\n\n94-84 final. Boston wins the Cup. #Spurs #Celtics #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Spurs",
+            "#Celtics",
+            "#HoopHeroes"
+          ],
+          "char_count": 190
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-celtics-win-first-nba-cup.html",
+        "headline": "Celtics Win First NBA Cup, Beat Spurs 94-84 as Tatum Takes MVP",
+        "word_count": 518
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Celtics Win NBA Cup 94-84 — Tatum MVP\n\n**Image Concept 1 — Social (1080x1350)**\n- **Search Term:** Jayson Tatum Boston Celtics\n- **Description:** Tatum in a celebratory moment, trophy or crowd reaction ideal. Championship energy. Dark midnight overlay at bottom with \"NBA CUP CHAMPIONS\" in Bebas Neue.\n- **Text Overlay:** \"NBA CUP CHAMPIONS / TATUM MVP\"\n- **Status:** not_started\n\n**Image Concept 2 — Social (1080x1350)**\n- **Search Term:** Victor Wembanyama San Antonio Spurs\n- **Description:** Wembanyama mid-game action shot, defensive or offensive play. Use as contrast — the dominant performance that wasn't enough.\n- **Text Overlay:** \"30 PTS / 14 REB / NOT ENOUGH\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Celtics Win NBA Cup 94-84 Over Spurs — Tatum MVP\n**Key Facts (HIGH confidence — multiple sources confirmed):**\n- Final score: Boston Celtics 94, San Antonio Spurs 84\n- Date: Friday, December 11, 2026\n- Venue: Hinkle Fieldhouse, Indianapolis, Indiana\n- Jayson Tatum named NBA Cup MVP\n- Boston took commanding 53-40 halftime lead\n- Boston led for good just past midpoint of first quarter\n- Victor Wembanyama: 30 points, 14 rebounds for San Antonio\n- Paul George: 22 points (15 in the fourth quarter) for San Antonio\n- Boston wins its first NBA Cup in the tournament's fourth year\n- San Antonio loses its second consecutive NBA Cup Final (fell to Knicks last season)\n**Sources:**\n- https://www.tpr.org/spurs-vs-celtics-nba-cup-final-2026-score-results\n- https://sports.yahoo.com/nba/articles/spurs-fall-celtics-nba-cup-161754501.html\n- https://www.cbssports.com/nba/news/nba-cup-final-spurs-celtics/live/\n- https://rollingout.com/2026/12/12/celtics-beat-spurs-first-nba-cup-title/\n- https://leadership.ng/celtics-beat-spurs-to-win-first-nba-cup-title",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "tpr.org",
+          "url": "https://www.tpr.org/spurs-vs-celtics-nba-cup-final-2026-score-results",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "sports.yahoo.com",
+          "url": "https://sports.yahoo.com/nba/articles/spurs-fall-celtics-nba-cup-161754501.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/nba/news/nba-cup-final-spurs-celtics/live/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "rollingout.com",
+          "url": "https://rollingout.com/2026/12/12/celtics-beat-spurs-first-nba-cup-title/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "leadership.ng",
+          "url": "https://leadership.ng/celtics-beat-spurs-to-win-first-nba-cup-title",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Warriors 116, Cavaliers 106 — Golden State Rolls Again",
+      "tier": 1,
+      "status": "",
+      "angle": "Warriors' back-to-back dominant performances; key contributors; Cavaliers still one of the East's best",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Warriors 116, Cavaliers 106.\n\nBack-to-back dominant wins — 142-117 over Denver Thursday, 116-106 over Cleveland Saturday.\n\nGolden State is on a ROLL. #Warriors #NBA #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Warriors",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 176
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Is Golden State the most dangerous team in the West right now?\n\nTwo games. Two blowouts. The Warriors are turning heads again. #Warriors #NBA #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Warriors",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 153
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-warriors-116-cavaliers-106.html",
+        "headline": "Warriors 116, Cavaliers 106: Golden State Goes Back-to-Back With Saturday Win",
+        "word_count": 441
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Warriors 116, Cavaliers 106\n\n**Image Concept 1 — Social (1080x1350)**\n- **Search Term:** Stephen Curry Golden State Warriors\n- **Description:** Curry in action — shooting form or celebration. Golden State brand colors.\n- **Text Overlay:** \"WARRIORS 116 / CAVALIERS 106\"\n- **Status:** not_started\n\n**Image Concept 2 — Social (1080x1350)**\n- **Search Term:** Donovan Mitchell Cleveland Cavaliers\n- **Description:** Mitchell driving or in offense. Used as counterpoint to Warriors win.\n- **Text Overlay:** \"BACK-TO-BACK / GOLDEN STATE\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Warriors 116, Cavaliers 106 — Saturday Dec 12\n**Key Facts (HIGH confidence — CBS Sports scoreboard):**\n- Final score: Golden State Warriors 116, Cleveland Cavaliers 106\n- Date: Saturday, December 12, 2026\n- Warriors have won back-to-back games following 142-117 rout of Nuggets on Dec 10\n**Sources:**\n- https://www.cbssports.com/nba/scoreboard/ (Dec 12 scoreboard)\n- https://www.gmanetwork.com/news/sports/basketball/1012487/nba-scores-today-cavaliers-vs-warriors-76ers-vs-magic-and-other-games/story/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/nba/scoreboard/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gmanetwork.com",
+          "url": "https://www.gmanetwork.com/news/sports/basketball/1012487/nba-scores-today-cavaliers-vs-warriors-76ers-vs-magic-and-other-games/story/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Murray's 31 Lead Nuggets Past Jazz 137-123; Coach Adelman Ejected",
+      "tier": 1,
+      "status": "",
+      "angle": "Murray's dominant scoring night; Adelman ejection; Nuggets bouncing back after blowout loss to Warriors",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Jamal Murray. 31 points.\n\nNuggets bounce back with a 137-123 win over Utah. Coach Adelman got ejected mid-game but Denver kept their composure. #Nuggets #NBA #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Nuggets",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 169
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Coach ejected. Murray goes for 31. Nuggets win anyway.\n\nThat's the kind of game that tells you exactly who Denver is — resilient and built for the long haul. #Nuggets #JamalMurray #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Nuggets",
+            "#JamalMurray",
+            "#HoopHeroes"
+          ],
+          "char_count": 191
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-murray-31-nuggets-jazz-adelman-ejected.html",
+        "headline": "Murray Drops 31 as Nuggets Rout Jazz 137-123; Coach Adelman Ejected",
+        "word_count": 476
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Nuggets 137, Jazz 123 — Murray 31\n\n**Image Concept 1 — Social (1080x1350)**\n- **Search Term:** Jamal Murray Denver Nuggets\n- **Description:** Murray driving to the hoop or celebrating. Big scoring night energy.\n- **Text Overlay:** \"MURRAY 31 PTS / NUGGETS WIN\"\n- **Status:** not_started\n\n**Image Concept 2 — Social (1080x1350)**\n- **Search Term:** Nikola Jokic Denver Nuggets\n- **Description:** Jokic in action — passing or setting up play. Veteran leadership angle.\n- **Text Overlay:** \"NUGGETS 137 / JAZZ 123\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Nuggets 137, Jazz 123 — Murray 31, Adelman Ejected\n**Key Facts (HIGH confidence — AP report, CBS Sports):**\n- Final score: Denver Nuggets 137, Utah Jazz 123\n- Date: Saturday, December 12, 2026\n- Jamal Murray led Denver with 31 points\n- Head coach David Adelman was ejected during the game\n- Context: Nuggets bouncing back after 142-117 blowout loss to Warriors on Dec 10\n**Sources:**\n- https://www.cbssports.com/nba/gametracker/recap/NBA_20261212_DEN@UTA/\n- https://www.gmanetwork.com/news/sports/basketball/1012487/nba-scores-today-cavaliers-vs-warriors-76ers-vs-magic-and-other-games/story/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261212_DEN@UTA/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gmanetwork.com",
+          "url": "https://www.gmanetwork.com/news/sports/basketball/1012487/nba-scores-today-cavaliers-vs-warriors-76ers-vs-magic-and-other-games/story/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Grizzlies Rout Bucks 136-103 — Milwaukee's Season in Freefall",
+      "tier": 2,
+      "status": "",
+      "angle": "Grizzlies' commanding victory; Bucks' season-long struggles; 33-point margin signals a team in crisis",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "Grizzlies 136, Bucks 103.\n\nA 33-point beatdown. Milwaukee's season is becoming one of the most disappointing stories in the NBA. #Bucks #Grizzlies #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Bucks",
+            "#Grizzlies",
+            "#HoopHeroes"
+          ],
+          "char_count": 158
+        },
+        {
+          "label": "Post 4-2",
+          "text": "Championship expectations. Blown out by 33.\n\nThe Bucks aren't in a slump — this is a full-on collapse. Memphis made it look easy. #Bucks #NBA #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Bucks",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 153
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-grizzlies-136-bucks-103-milwaukee-freefall.html",
+        "headline": "Grizzlies Rout Bucks 136-103 as Milwaukee Season Enters Crisis Mode",
+        "word_count": 446
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Grizzlies 136, Bucks 103\n\n**Image Concept 1 — Social (1080x1350)**\n- **Search Term:** Ja Morant Memphis Grizzlies\n- **Description:** Morant in full attack mode — dunk attempt or coast-to-coast drive.\n- **Text Overlay:** \"GRIZZLIES 136 / BUCKS 103\"\n- **Status:** not_started\n\n**Image Concept 2 — Social (1080x1350)**\n- **Search Term:** Giannis Antetokounmpo Milwaukee Bucks\n- **Description:** Giannis looking frustrated or walking off court. Somber angle for Bucks collapse story.\n- **Text Overlay:** \"BUCKS IN FREEFALL\"\n- **Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Grizzlies 136, Bucks 103\n**Key Facts (MEDIUM confidence — single primary source):**\n- Final score: Memphis Grizzlies 136, Milwaukee Bucks 103\n- Date: Saturday, December 12, 2026\n- 33-point margin; Bucks continuing historically bad season\n- Milwaukee was 5-19 heading into this game (from previous pipeline run, Dec 11)\n**Sources:**\n- https://www.cbssports.com/nba/scoreboard/ (Dec 12 scoreboard)\n- https://www.gmanetwork.com/news/sports/basketball/1012487/nba-scores-today-cavaliers-vs-warriors-76ers-vs-magic-and-other-games/story/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/nba/scoreboard/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gmanetwork.com",
+          "url": "https://www.gmanetwork.com/news/sports/basketball/1012487/nba-scores-today-cavaliers-vs-warriors-76ers-vs-magic-and-other-games/story/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Heat 104, Knicks 98 — Miami Steals One in New York",
+      "tier": 2,
+      "status": "",
+      "angle": "Heat's resilient road win; Knicks' home struggles; East standings implications",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Heat 104, Knicks 98 in New York.\n\nMiami doesn't care if it's a road game. The Heat keep climbing the East standings. #Heat #Knicks #HoopHeroes",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Heat",
+            "#Knicks",
+            "#HoopHeroes"
+          ],
+          "char_count": 142
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-heat-104-knicks-98-road-win.html",
+        "headline": "Heat Steal Road Win Over Knicks 104-98 in Eastern Conference Clash",
+        "word_count": 501
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Heat 104, Knicks 98\n\n**Image Concept 1 — Social (1080x1350)**\n- **Search Term:** Jimmy Butler Miami Heat\n- **Description:** Butler celebrating or in defensive stance. Road warrior energy.\n- **Text Overlay:** \"HEAT 104 / KNICKS 98\"\n- **Status:** not_started\n\n**Image Concept 2 — Social (1080x1350)**\n- **Search Term:** Jalen Brunson New York Knicks\n- **Description:** Brunson in action or looking determined. Competitive angle.\n- **Text Overlay:** \"MIAMI STEALS ONE / IN NEW YORK\"\n- **Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Heat 104, Knicks 98\n**Key Facts (HIGH confidence — CBS Sports scoreboard):**\n- Final score: Miami Heat 104, New York Knicks 98\n- Date: Saturday, December 12, 2026\n- Road win for Miami; home loss for New York\n**Sources:**\n- https://www.cbssports.com/nba/scoreboard/ (Dec 12 scoreboard)\n- https://www.gmanetwork.com/news/sports/basketball/1012487/nba-scores-today-cavaliers-vs-warriors-76ers-vs-magic-and-other-games/story/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/nba/scoreboard/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gmanetwork.com",
+          "url": "https://www.gmanetwork.com/news/sports/basketball/1012487/nba-scores-today-cavaliers-vs-warriors-76ers-vs-magic-and-other-games/story/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 9,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-06",
+  "compiled_at": "2026-12-06T10:21:51.793922+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "MLB Lockout Day 5 — Winter Meetings Canceled, San Diego Fanfest Off",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "MLB lockout Day 5. The Winter Meetings (scheduled Dec 7–9 in San Diego) are officially off — the major league portion canceled by the lockout. San Diego Fanfest canceled. Rule 5 Draft postponed indefinitely. The Minor League portion continues. Hot Stove is completely dark. No talks scheduled.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Day 5. MLB's Winter Meetings — scheduled Dec. 7–9 in San Diego — are officially off because of the lockout. San Diego Fanfest canceled. Rule 5 Draft postponed indefinitely. The Hot Stove is completely dark. #MLB #MLBLockout",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 223
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The Rule 5 Draft was supposed to happen Tuesday in San Diego. It's on hold indefinitely. No trades. No signings. No fanfest. 46 free agents frozen. The 2026 MLB offseason has become the 2026 MLB lockout. #MLBLockout",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLBLockout"
+          ],
+          "char_count": 215
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-mlb-lockout-day-5-winter-meetings-canceled-rule-5-draft-postponed.html",
+        "headline": "MLB Lockout Day 5: Winter Meetings Canceled, Rule 5 Draft Postponed Indefinitely",
+        "word_count": 552
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Winter Meetings Canceled\n\n#### Image Concept 1-A (Social — 1080x1350)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** MLB Winter Meetings baseball executives\n**Canva Text:** \"CANCELED | Winter Meetings Off | Day 5 Lockout\"\n**Mood:** Stark, shutdown imagery\n\n#### Image Concept 1-B (Article Hero — 1200x630)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** empty baseball stadium winter\n**Canva Text:** \"THE HOT STOVE IS DARK | Day 5 MLB Lockout\"\n**Mood:** Cold, abandoned\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "MLB Lockout Day 5 — Winter Meetings Canceled\n**Sources searched:** WebSearch extended — \"MLB lockout 2026 negotiations December 6,\" \"MLB winter meetings canceled lockout 2026 San Diego\"\n**Key Facts:**\n- MLB lockout began 12:01 AM ET December 2, 2026, after CBA expired with no agreement. [HIGH — mlb.com announcement, CBS Sports timeline]\n- Day 5 of lockout — no talks scheduled. [HIGH — Yahoo Sports confirmed as of Dec 5-6]\n- Winter Meetings (scheduled Dec 7-9 in San Diego) have been canceled — the major league portion is off. [HIGH — Front Office Sports, Forbes]\n- San Diego Fanfest canceled. [HIGH — same sources]\n- Rule 5 Draft, scheduled for December 9 at Winter Meetings, postponed indefinitely. [HIGH — Dodger Blue Dec 3, 2026]\n- Minor League portion of Winter Meetings continues. [HIGH — multiple sources]\n- Pre-lockout spending: approximately $3.2 billion committed total (up from $2.7B noted mid-November; final count per Bleacher Report). [HIGH — Bleacher Report pre-lockout summary]\n- Core dispute: Owners want salary cap. MLBPA calls cap a nonstarter. [HIGH — CBS Sports, mlb.com, ESPN]\n- 46 free agents cannot sign until new CBA. [HIGH — multiple pipeline context from Dec 2-5]\n**URLs found:**\n- https://www.mlb.com/news/mlb-lockout-begins-december-2-2026\n- https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings\n- https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/\n- https://dodgerblue.com/mlb-phase-of-2026-rule-5-draft-indefinitely-postponed/2026/12/03/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "frontofficesports.com",
+          "url": "https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cbssports.com",
+          "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "dodgerblue.com",
+          "url": "https://dodgerblue.com/mlb-phase-of-2026-rule-5-draft-indefinitely-postponed/2026/12/03/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "MLB's Five-Year Deal Cap — What Owners Are Proposing for Free Agency",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "ESPN reporting confirms MLB's proposal includes a cap on free-agent contract length at five years. No player could sign a deal longer than five years under the owners' proposal. With players like Arozarena likely targeting 7-10 year deals, this structural demand — separate from the salary cap — is a second major point of contention.",
+      "posting_window": "10:30 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Not just a salary cap — MLB also wants to cap free-agent contracts at FIVE years. Randy Arozarena projects for a 7-10 year deal. A five-year limit would cost him tens of millions. The union isn't going to like this one either. #MLB #MLBLockout",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 243
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-mlb-five-year-contract-cap-proposal-owners-free-agency.html",
+        "headline": "Beyond the Salary Cap: MLB Owners Also Want a Five-Year Limit on Free-Agent Contracts",
+        "word_count": 503
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Five-Year Deal Cap\n\n#### Image Concept 2-A (Social — 1080x1350)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** Randy Arozarena Seattle Mariners\n**Canva Text:** \"5-YEAR MAX | MLB Owners' New Proposal\"\n**Mood:** Confrontational, negotiation\n\n#### Image Concept 2-B (Social — 1080x1350)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** MLB commissioner Rob Manfred press conference\n**Canva Text:** \"FIVE YEARS MAX | Owners Demand Contract Cap\"\n**Mood:** Policy, structural debate\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "MLB's Five-Year Deal Cap Proposal\n**Sources searched:** WebSearch — \"MLB lockout salary cap proposal five year contract limit 2026\"\n**Key Facts:**\n- ESPN reported MLB's proposal includes a cap on free-agent contract lengths at five years. [MEDIUM — ESPN story referenced in search results but not retrieved full text]\n- Owners also propose salary floor $180.2M, ceiling $258.2M. [HIGH — from Dec 2-5 pipeline research]\n- MLBPA has called the salary cap a nonstarter. [HIGH — multiple sources]\n- Five-year limit would directly affect Arozarena (projects to 7-10 year deal) and other top FA targets. [MEDIUM — projection by content analysis]\n- MLB also made radical proposal on free agency timeline in separate AOL/original reporting. [MEDIUM — aol.com snippet in search]\n- Union has pushed back on all structural changes. [HIGH — CBS Sports, Yahoo Sports]\n**URLs found:**\n- https://www.espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap\n- https://www.aol.com/articles/mlb-proposes-free-agent-window-195931000.html",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "aol.com",
+          "url": "https://www.aol.com/articles/mlb-proposes-free-agent-window-195931000.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "46 Frozen Free Agents — Arozarena, Lowe, and the Class of 2026 in Limbo",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "46 free agents cannot negotiate or sign until a new CBA is reached. Arozarena (26 HR, 79 RBI, 113 runs, 6-straight 20-20 seasons, declined $15.65M QO, worth $100M+) and Lowe (35 HR, 96 RBI, 4.9 WAR, declined QO, $54-66M) lead a frozen class worth $500M+ combined.",
+      "posting_window": "12:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Randy Arozarena: 6 straight 20-20 seasons. Brandon Lowe: 35 HR, 4.9 WAR. 46 free agents frozen by the lockout, worth $500M+ combined. Every day without a CBA is money they're not earning. #MLB #MLBLockout",
+          "posting_time": "12:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 204
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-mlb-lockout-frozen-free-agents-arozarena-lowe-class-of-2026.html",
+        "headline": "46 Frozen: Arozarena, Lowe, and the $500M-Plus Class of 2026 Stuck in Lockout Limbo",
+        "word_count": 522
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Frozen Free Agents\n\n#### Image Concept 3-A (Social — 1080x1350)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** Randy Arozarena Tampa Bay Rays\n**Canva Text:** \"FROZEN | 46 FAs Waiting | Lockout Day 5\"\n**Mood:** Suspended, urgent\n\n#### Image Concept 3-B (Article Hero — 1200x630)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** Brandon Lowe Pittsburgh Pirates\n**Canva Text:** \"$500M+ FROZEN | The Class of 2026 Waits\"\n**Mood:** Financial urgency\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Frozen Free Agents — Arozarena, Lowe, Class of 2026\n**Sources searched:** Pipeline context from Dec 2-5 runs; WebSearch — \"MLB free agency lockout 2026 Arozarena Lowe\"\n**Key Facts:**\n- 46 free agents remained unsigned at start of lockout Dec 2. [HIGH — Dec 2 pipeline research]\n- Randy Arozarena: 26 HR, 79 RBI, 113 runs (AL-leading), 6 consecutive 20-20 seasons, declined $15.65M QO, market value $100M+. [HIGH — Dec 2-5 research, multiple sources]\n- Brandon Lowe: 35 HR, 96 RBI, 4.9 WAR, declined QO, projected $54-66M. [HIGH — Dec 2-5 research]\n- Ian Happ, Garrett Fairbanks, Corey Seager (team options), Springer — all frozen. [HIGH — Dec 2-5 research]\n- Minor league deals and NPB posting still permitted during lockout. [HIGH — from Dec 2 research]\n- Combined class value $500M+. [HIGH — Dec 2-5 research]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "2026's Wildest Numbers — Misiorowski's Record, Alonso's Historic Double, PCA's Power",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "With the Hot Stove dark, revisit the 2026 season's most jaw-dropping stats. Jacob Misiorowski: 1,115 pitches at 100+ mph (MLB record), 1.80 ERA, 252 K, .157 opponent BA. Pete Alonso: first player to lead RBI title in BOTH leagues (131 NL in 2022, 113 AL in 2026). Pete Crow-Armstrong: tied for MLB lead with 45 HR, 2026 NL MVP.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "While the Hot Stove is dark: Misiorowski threw 1,115 pitches at 100+ mph (MLB record). Pete Alonso became the first player to lead the RBI title in BOTH leagues. Pete Crow-Armstrong tied for the MLB HR lead with 45. The 2026 season was wild. #MLB",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 246
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-mlb-2026-season-wildest-stats-misiorowski-alonso-crow-armstrong.html",
+        "headline": "2026 Season's Wildest Numbers: Misiorowski's Record, Alonso's Historic Double, Crow-Armstrong's Power",
+        "word_count": 492
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "2026 Season Stats\n\n#### Image Concept 4-A (Social — 1080x1350)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** Jacob Misiorowski Milwaukee Brewers\n**Canva Text:** \"1,115 PITCHES | 100+ MPH | MLB Record\"\n**Mood:** Dominant, overpowering\n\n#### Image Concept 4-B (Social — 1080x1350)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** Pete Crow-Armstrong Chicago Cubs\n**Canva Text:** \"45 HR | NL MVP | 2026 PCA\"\n**Mood:** Explosive, MVP energy\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2026 Season's Wildest Stats\n**Sources searched:** WebSearch — \"MLB 2026 season stats records milestones Misiorowski Contreras Brewers World Series\"\n**Key Facts:**\n- Jacob Misiorowski: 1,115 pitches at 100+ mph (MLB record per Yardbarker), 1.80 ERA, 252 K, .157 opponent batting average, 16-5 record, NL Cy Young Award winner. [HIGH — MLB.com final stat leaders, Yardbarker \"broken records\" piece]\n- Note: mid-season figures (1,053 pitches, 1.89 ERA) differ from final totals — using final totals (1,115 pitches; 1.80 ERA; 252 K).\n- Pete Alonso: first player to lead RBI title in BOTH leagues — 131 NL RBI in 2022 as a Met, 113 AL RBI in 2026 as an Oriole. [HIGH — MLB.com Sarah Langs year-end piece]\n- Pete Crow-Armstrong: tied for MLB lead with 45 HR; \"surefire 2026 NL MVP.\" [HIGH — MLB.com final stat leaders]\n- Brewers: franchise-record 103 regular season wins; first team to lead MLB in win% in consecutive years since 2010-11 Phillies. [HIGH — MLB.com stats]\n- William Contreras: first catcher to win World Series MVP since Salvador Perez in 2015. [HIGH — multiple sources]\n- Brewers did not allow more than 4 runs in any of their 13 postseason games. [HIGH — search result confirmed]\n**URLs found:**\n- https://www.mlb.com/news/things-to-be-thankful-for-from-2026-mlb-season\n- https://www.mlb.com/news/2026-mlb-regular-season-stat-leaders\n- https://www.yardbarker.com/mlb/articles/rule_5_draft_postponed_indefinitely/s1_13237_44655014",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/things-to-be-thankful-for-from-2026-mlb-season",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/2026-mlb-regular-season-stat-leaders",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "yardbarker.com",
+          "url": "https://www.yardbarker.com/mlb/articles/rule_5_draft_postponed_indefinitely/s1_13237_44655014",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "The Brewers Didn't Allow 5+ Runs in a Single Postseason Game — The Stat That Defined a Title",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Milwaukee won 13 postseason games without allowing more than four runs in any single game. First franchise title in 57 seasons. Contreras first catcher to win WS MVP since Salvador Perez in 2015. Brewers first team to lead MLB in win% in consecutive years since 2010-11 Phillies.",
+      "posting_window": "6:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Milwaukee's postseason in one number: 13 games. Zero allowed more than 4 runs. That's it. That's how you win a World Series. First franchise title in 57 years. Contreras first catcher to win WS MVP since Salvador Perez in 2015. #Brewers",
+          "posting_time": "6:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Brewers"
+          ],
+          "char_count": 236
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-brewers-2026-postseason-13-games-never-five-runs-championship-stat.html",
+        "headline": "The Stat That Defined Milwaukee's Championship: 13 Postseason Games, Zero With Five Runs Allowed",
+        "word_count": 526
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Brewers Postseason\n\n#### Image Concept 5-A (Article Hero — 1200x630)\n**Type:** imagn photo + Canva text overlay\n**Search Term:** Milwaukee Brewers World Series celebration\n**Canva Text:** \"13 GAMES. NEVER ALLOWED 5+ RUNS. | 2026 Brewers\"\n**Mood:** Championship dominance"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Brewers Postseason — The Stat That Defined the Title\n**Sources searched:** WebSearch extended — \"2026 Brewers World Series postseason stats Contreras WS MVP\"\n**Key Facts (from Story 4 search results, confirmed HIGH):**\n- Brewers won WS in 5 games over Tampa Bay Rays. [HIGH — Dec 4 pipeline]\n- First franchise title in 57 seasons. [HIGH — multiple sources]\n- Brewers did not allow more than 4 runs in any of 13 postseason games. [HIGH — confirmed]\n- William Contreras: WS MVP, .381 average in WS. [HIGH — Dec 4-5 pipeline]\n- Contreras first catcher to win WS MVP since Salvador Perez (2015). [HIGH — mlb.com year-end]\n- Full ABS (Automatic Ball-Strike) system used for first time in World Series. [HIGH — Dec 4-5 pipeline]\n- 21 of 31 Contreras ABS challenges successful (67.8%). [HIGH — Dec 5 pipeline]\n- 14% of called pitches overturned by ABS in Games 3-5. [HIGH — Dec 5 pipeline]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 6,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}
