@@ -1,23 +1,35 @@
 # Golf Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-16 ✅ (Automated)
+## Current Run: 2026-12-17 ✅ (Automated)
 
-**Last run date:** 2026-12-16
+**Last run date:** 2026-12-17
 **Steps completed:** 1-13 (all content steps), WordPress BLOCKED (proxy policy), content-dashboards push BLOCKED (proxy policy)
 **Deploy info:** content-dashboards push blocked (proxy policy; not in session scope)
 
 ### Steps Status
 - Steps 1-9: ✅ Research, daily brief, research notes, story analysis, X posts, FB posts, image concepts, 5 articles, image manifest
-- Step 10: ✅ verify-facts.py — 5 stories, 17 claims, HIGH: 40; image manifest warnings (expected; imagn sourcing)
-- Step 10b: ✅ compile-content-data.py — 5 stories, 7 tweets, 0 FB posts (known parsing issue), 5 articles
+- Step 10: ✅ verify-facts.py — 5 stories, 22 claims, HIGH: 54; image manifest warnings (expected; imagn sourcing)
+- Step 10b: ✅ compile-content-data.py — 5 stories, 7 tweets, 5 FB posts, 5 articles
 - Step 11: ✅ Image manifest created (not_started — imagn sourcing requires manual step)
 - Step 12: ✅ Story history updated
-- Step 13: ✅ generate-review-dashboard.py — 22 items
+- Step 13: ✅ generate-review-dashboard.py — 27 items
 - Step 14b: ✅ generate-postplanner-export.py — 0 posts (known parsing issue)
 - Step 14c: ✅ generate-postplanner-export.py --tobi — 0 posts (known parsing issue)
 - Step 14d: ⚠️ publish-unified-dashboard.py — BLOCKED (proxy policy; content-dashboards not in session scope)
 - Step 15: ⚠️ publish-to-wordpress.py — BLOCKED (proxy policy; known scheduler limitation)
 - Git commit + push: ✅ via git remote with PAT
+
+**Stories covered:**
+1. T1 NEW: Talor Gooch $25M LIV Golf bankruptcy claim — PIF $30M settlement pool (Ryan Calloway)
+2. T1 NEW: Scheffler wins Hero World Challenge — third title in Bahamas era, Tiger finishes last (Jake Torres)
+3. T2 NEW: PNC Championship preview — Koepka debut with dad, Gary Player 91 in final appearance (Marcus Cole)
+4. T2 FOLLOW UP: Fitzpatrick/Woad win Grant Thornton Invitational at 28-under, $515K each (Ryan Calloway)
+5. T2 NEW: Golf 2026 year-end roundup — Sigg, Hoey, LPGA $147M prize fund, Scheffler POY (Jake Torres)
+
+## Previous Run: 2026-12-16 ✅ (Automated)
+
+**Last run date:** 2026-12-16
+**Steps completed:** 1-13 (all content steps), WordPress BLOCKED (proxy policy), content-dashboards push BLOCKED (proxy policy)
 
 **Stories covered:**
 1. T1 NEW: LIV Golf bankrupt/folded — Koepka, DeChambeau, Rahm, Smith return to PGA Tour (Ryan Calloway)

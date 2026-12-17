@@ -1771,3 +1771,40 @@ Tracking published stories to avoid repeats and maintain coverage breadth.
 - **Key facts:** $147M total prize fund for 2027; up $10M from 2026
 - **Byline:** Jake Torres
 - **Status:** NEW
+
+## 2026-12-17
+
+### STORY 1: Talor Gooch Files $25 Million Claim Against LIV Golf Bankruptcy
+- **Tier:** 1
+- **Category:** LIV Golf / Bankruptcy / Talor Gooch / PIF / New Jersey Court / Creditors
+- **Key facts:** Gooch filed $25M+ claim ahead of Dec 11 creditor deadline; PIF raised $30M settlement pool for player creditors; Gooch estimated recovery ~$1.4M; Jan 7, 2027 liquidation hearing still set; full player list of 14 owed $45M+ total
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 2: Scheffler Wins Hero World Challenge — Third Title in Bahamas Era
+- **Tier:** 1
+- **Category:** Scottie Scheffler / Hero World Challenge / Tiger Woods / Cameron Young / Albany Bahamas / TGR Foundation
+- **Key facts:** Final-round 64, beat Young by 2 shots; $1M prize; third Hero World Challenge title in Bahamas era; Tiger Woods finished last in his first PGA-circuit event since July 2024; 20-player invitational field
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: PNC Championship Preview — Koepka Debut, Gary Player at 91
+- **Tier:** 2
+- **Category:** PNC Championship / Brooks Koepka / Bob Koepka / Gary Player / Scottie Scheffler / Ritz-Carlton Golf Club / Orlando
+- **Key facts:** Dec 19-20, Ritz-Carlton Golf Club Orlando; Koepka plays with father Bob for first time; Gary Player, 91, with grandson in final appearance; Tiger/Charlie not in field; NBC/Golf Channel coverage; 36-hole shotgun format; 20 teams
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Fitzpatrick/Woad Win Grant Thornton Invitational at 28-Under
+- **Tier:** 2
+- **Category:** Grant Thornton Invitational / Matt Fitzpatrick / Lottie Woad / LPGA / PGA Tour / Tiburón Naples / Esther Henseleit
+- **Key facts:** Woad/Fitzpatrick -28, rounds 59-64-65; $515K each; beat Henseleit/Bridgeman by 2; Woad also won Kroger Queen City Championship in 2026; ties 2025 Novak/Coughlin tournament record
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Golf 2026 Year-End Roundup — Sigg, Hoey, LPGA 2027 Prize Fund
+- **Tier:** 2
+- **Category:** Golf Year-End / Lukas Sigg / Rico Hoey / LPGA / Q-School / 2027 Prize Fund / Scottie Scheffler POY
+- **Key facts:** Sigg secured final PGA Tour card at Q-School (last day Dec 13); Rico Hoey Q-School medalist; LPGA 2027 prize fund $147M (up $10M from 2026); Scheffler POY expected (5th straight record); landmark year for LIV Golf collapse
+- **Byline:** Jake Torres
+- **Status:** NEW
