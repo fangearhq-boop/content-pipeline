@@ -3,6 +3,50 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2026-12-17
+
+### Story 1: Saylor Davis — The Wait Continues After the Portal Closes
+- **Date:** 2026-12-17
+- **Tier:** 1
+- **Classification:** FOLLOW UP (Davis portal entry Dec 1; still uncommitted at portal close; decision pending post-window)
+- **Angle:** Portal closed midnight Dec 15. Davis didn't commit. Players who entered Dec 1–15 can still commit post-window. Arizona frontrunner. Ole Miss, Auburn, Texas A&M competed in person Dec 12–15. No deadline — her choice, her timeline.
+- **Content Produced:** Article (article-01, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:** Davis commitment announcement; Arizona rotation impact
+
+### Story 2: December Portal Final Report — 149 Entries, the Window Is Shut
+- **Date:** 2026-12-17
+- **Tier:** 1
+- **Classification:** FOLLOW UP (portal Dec 1–15 fully closed; two days post-deadline recap)
+- **Angle:** 149 entered, ~142 committed (95%+ conversion). ~5 remain uncommitted post-window. Next window: June 14–28, 2027.
+- **Content Produced:** Article (article-02, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:** Remaining uncommitted decisions; June portal preview
+
+### Story 3: Oklahoma's Rotation Question — Still Open After the Portal
+- **Date:** 2026-12-17
+- **Tier:** 2
+- **Classification:** FOLLOW UP (OU pitching gap tracked throughout December)
+- **Angle:** Berzon + Guachino added; elite veteran ace still open. Options: grad transfers any time, June window.
+- **Content Produced:** Article (article-03, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:** OU spring practice roster; late grad transfer additions
+
+### Story 4: December Final Grades — Every Power Program Evaluated
+- **Date:** 2026-12-17
+- **Tier:** 2
+- **Classification:** FOLLOW UP (portal scoreboard definitive post-close edition)
+- **Angle:** Tennessee A, Florida A, Texas A, Oklahoma A, Arizona A−, Texas Tech B+, LSU B+.
+- **Content Produced:** Article (article-04, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:** Arizona final grade update when Davis resolves; conference breakdown
+
+### Story 5: What Comes Next — The Road to January Preseason Rankings
+- **Date:** 2026-12-17
+- **Tier:** 2
+- **Classification:** NEW STORY (post-portal offseason calendar/milestones)
+- **Angle:** Preseason polls late January, spring practice mid-January, opening weekend mid-February, Big 12 March 12.
+- **Content Produced:** Article (article-05, Sarah Mitchell), 1 X post, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:** 2027 preseason poll release (late January); opening weekend matchups
+
+---
+
 ## Pipeline Run: 2026-12-15
 
 ### Story 1: The Portal Closes Today — Midnight Ends the December Window
