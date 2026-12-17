@@ -2,6 +2,53 @@
 
 This file tracks all stories covered by the MLB content pipeline.
 Each day's stories are appended at the top (newest first).
+---
+
+## December 17, 2026
+
+### Story 1: Dec. 17 CBA Session — The Last Before the Holiday Break
+- **Tier:** 1
+- **Classification:** FOLLOW UP (CBA lockout started Dec. 1; Day 16; Dec. 17 session at MLBPA HQ NY, last before holiday)
+- **Angle:** Second formal session since lockout began. Dec. 10 session lasted under an hour; MLBPA rejected 154-game schedule and best-of-7 DS; raised pre-arb pool to $115M. Salary cap ($258.2M ceiling) remains the wall. After today, no meetings until after the new year. P&C Feb. 13; OD March 25.
+- **Content Produced:** Article (article-01, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:**
+  - January session dates and economic movement
+  - P&C Feb. 13 -- will it be missed?
+
+### Story 2: Playoff Reseeding -- The One Thing Both Sides Agree On
+- **Tier:** 2
+- **Classification:** FOLLOW UP (reseeding emerged as area of common ground; DodgerBlue Dec. 13 report)
+- **Angle:** MLBPA is "on board" with playoff re-seeding in the DS. Both sides want No. 1 seed vs. worst remaining record. Format details differ; full MLB package (tied to salary cap) was rejected but re-seeding itself is rare common ground.
+- **Content Produced:** Article (article-02, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Re-seeding as first item in future CBA agreement
+
+### Story 3: Congress Sets Dec. 23 Deadline for Manfred Antitrust Answers
+- **Tier:** 2
+- **Classification:** FOLLOW UP (12 House Dems letter with Dec. 23 deadline; DOJ antitrust case April 2026)
+- **Angle:** 12 House Democrats led by Rep. Dave Min sent 9-question letter + 10-year financial records request for all 30 clubs. Dec. 23 deadline during holiday break. DOJ April 2026 court filing to limit antitrust exemption.
+- **Content Produced:** Article (article-03, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - Manfred Dec. 23 response
+  - DOJ court case outcome
+
+### Story 4: Buster Posey Is on the 2027 HOF Ballot -- The Case for First Ballot
+- **Tier:** 2
+- **Classification:** FOLLOW UP (ballot released Nov. 2026; voting open; results Jan. 19)
+- **Angle:** Posey first-year candidate: .302, 158 HR, 45 WAR, OPS+ 129 (2nd all-time catchers). Strongest first-ballot case since Mauer (76.1%, 2024). Results Jan. 19 on MLB Network. Induction July 2027.
+- **Content Produced:** Article (article-04, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - HOF results Jan. 19
+
+### Story 5: What the Holiday Stalemate Means for 2027 Baseball
+- **Tier:** 2
+- **Classification:** ANALYSIS (lockout timeline + impact projections for Spring Training and Opening Day)
+- **Angle:** After today, baseball goes dark. 2021-22 lockout: 99 days from Dec. 2, ended March 10, lost first 2 weeks of spring. 2026 lockout from Dec. 1; same pace ends ~March 10. P&C Feb. 13 would be missed. OD March 25 at risk. 46+ FAs frozen; MiLB signings only.
+- **Content Produced:** Article (article-05, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:**
+  - January session dates
+  - P&C cancellation if no deal by Feb. 10
+
 
 ---
 

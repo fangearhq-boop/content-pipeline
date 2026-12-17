@@ -1,0 +1,278 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-17",
+  "compiled_at": "2026-12-17T10:26:36.224380+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Dec. 17 CBA Session — The Last Before the Holiday Break",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "MLB and the MLBPA meet today in New York — the last CBA session before the holiday break. The Dec. 10 session lasted under an hour with zero economic progress. The salary cap remains the wall. After today, baseball goes quiet for the holidays. #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 248
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Where things stand on Day 16 of the MLB lockout:\n→ MLB ceiling: $258.2M\n→ MLBPA: refuses any salary cap\n→ Dec. 10 session: <1 hour, no deal\n→ P&C: Feb. 13 | OD: March 25\n\nToday is the last session before the holidays. #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 222
+        }
+      ],
+      "facebook": {
+        "long_form": "The MLB lockout hits Day 16 today — and both sides are meeting in New York for what is expected to be the final collective bargaining session of 2026.\n\nThe Dec. 10 session lasted under an hour. The union formally rejected MLB's proposal to shorten the regular season from 162 games to 154 and to expand the Division Series to best-of-seven. The players countered by raising their pre-arbitration bonus pool offer from $100 million to $115 million. That was the entire distance covered in that meeting.\n\nThe salary cap remains the defining divide. MLB is pushing for a ceiling of $258.2 million and a floor of $180.2 million. The MLBPA has been consistent: no salary cap, in any form.\n\nAfter today, there are no scheduled meetings until after the new year. Pitchers and catchers are set to report February 13. Opening Day is March 25. The window for a deal that doesn't disrupt those dates is closing.\n\n---",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-cba-last-session-before-holiday.html",
+        "headline": "MLB Lockout Day 16: Today's Session Is the Last Before the Holiday Break",
+        "word_count": 581
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 1B",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Playoff Reseeding — The One Thing Both Sides Agree On",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Amid a lockout where almost nothing is agreed, one thing unites MLB and the MLBPA: playoff re-seeding.\n\nBoth sides want the No. 1 seed to face the worst remaining team in the Division Series. Format details still differ — but it's the first real area of common ground. #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 273
+        }
+      ],
+      "facebook": {
+        "long_form": "If you've been searching for something — anything — both MLB and the Players Association actually agree on during the lockout, here it is: playoff re-seeding.\n\nAccording to a report from December 13, the MLBPA is \"on board\" with re-seeding in the Division Series. The concept is straightforward: instead of the fixed bracket used now, the top seed would face the worst-remaining team at each round of the Division Series, regardless of league. It rewards regular-season performance more directly than the current structure.\n\nBoth sides want some version of this. The union has proposed the No. 1 seed playing the team with the worst remaining record. MLB put re-seeding in its October package alongside a 154-game schedule and a best-of-7 Division Series — but the union rejected the full bundle, in part because structural changes were conditioned on accepting a salary cap.\n\nStrip out the salary cap requirement, and you have something that could actually land in the next CBA. It won't end the lockout on its own. But it matters as a signal: there is at least one idea both sides want.\n\n---",
+        "image_caption": "",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-playoff-reseeding-area-of-agreement.html",
+        "headline": "Playoff Reseeding Is the One Thing MLB and the MLBPA Actually Agree On",
+        "word_count": 515
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Congress Sets Dec. 23 Deadline for Manfred Antitrust Answers",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "12 House Democrats sent MLB Commissioner Rob Manfred a letter with 9 questions about the lockout — and demanded financial records for all 30 teams.\n\nDeadline: Dec. 23. Right in the middle of the holiday break. The antitrust exemption is officially back in the crosshairs. #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 276
+        }
+      ],
+      "facebook": {
+        "long_form": "The MLB lockout has drawn the attention of Congress — and the deadline they've set lands right in the middle of the holiday break.\n\nTwelve House Democrats, led by Rep. Dave Min, sent Commissioner Rob Manfred a letter containing nine questions about the ongoing lockout. They also asked for detailed financial records from all 30 MLB clubs. The deadline for responses: December 23.\n\nThe letter comes as the Department of Justice separately asked a federal court in April 2026 to limit MLB's antitrust exemption — the legal protection the league has held since a 1922 Supreme Court ruling. MLB filed to dismiss the DOJ case. Manfred has defended the exemption repeatedly.\n\nCongressional pressure alone may not force a deal. But the financial transparency request puts owners' books on the table in a way that hasn't happened before.\n\n---",
+        "image_caption": "",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-congress-antitrust-december-23-deadline.html",
+        "headline": "Congress Sets Dec. 23 Deadline for MLB's Antitrust Answers — Right in the Middle of the Holiday Break",
+        "word_count": 541
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Buster Posey Is on the 2027 HOF Ballot — The Case for First Ballot",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Buster Posey is on the 2027 Hall of Fame ballot:\n\n• .302 career BA\n• 158 HR | 45 WAR (16th all-time, catchers)\n• OPS+ 129 (2nd all-time, catchers)\n• 2012 NL MVP | 3x World Series champion\n\nJoe Mauer went first ballot in 2024. Posey's case is stronger. Results: Jan. 19. #SFGiants",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#SFGiants"
+          ],
+          "char_count": 279
+        }
+      ],
+      "facebook": {
+        "long_form": "Buster Posey is on the 2027 Baseball Hall of Fame ballot for the first time — and the question isn't whether he gets in. It's whether he gets in on the first try.\n\nThe case: .302 career batting average. 158 home runs. A WAR of 45, ranking him 16th among all catchers in major league history. An OPS+ of 129, second all-time among catchers, behind only Mike Piazza. The 2012 NL MVP Award. Three World Series championships with San Francisco.\n\nThe closest modern comparison is Joe Mauer, who was elected on the first ballot in 2024 with 76.1 percent of the vote — just above the 75 percent threshold. Mauer had a career OPS+ of 122. Posey's is higher. Mauer had 39 WAR. Posey's is higher. By nearly every advanced measure, Posey's career was stronger than Mauer's.\n\nThe BBWAA results are set for January 19 on a live MLB Network broadcast. The induction ceremony is scheduled for July 2027 in Cooperstown. Don't be surprised when his name is announced on the 19th.\n\n---",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-buster-posey-hof-first-ballot-case.html",
+        "headline": "Buster Posey Is on the 2027 HOF Ballot — The Case for First Ballot",
+        "word_count": 489
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 4B",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "What the Holiday Stalemate Means for 2027 Baseball",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "No deal today. Baseball goes dark for the holidays.\n\nIf the 2026 lockout matches 2021-22 (99 days from Dec. 1), it ends ~March 10.\nPitchers and catchers report Feb. 13.\nOpening Day is March 25.\n\nThe math is getting uncomfortable. #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 234
+        }
+      ],
+      "facebook": {
+        "long_form": "After today's session ends with no agreement, baseball goes dark for the holidays. And the math for the 2027 season is starting to look uncomfortable.\n\nHere's the reference point: the last MLB lockout, in 2021–22, lasted 99 days. It started December 2, 2021, and ended March 10, 2022. The only casualties were the first two weeks of spring training — teams played a compressed schedule instead — and no regular season games were lost.\n\nThe 2026 lockout started December 1. If it runs the same 99 days, it ends around March 10. Pitchers and catchers are scheduled to report February 13. Opening Day is March 25. That means under a 2021–22 timeline, players would arrive in camp with roughly two weeks before the regular season starts. That's a compressed spring at best.\n\nIf talks stall past mid-February, the opening day date starts to move. Beyond that, the season itself is at risk. More than 46 free agents remain frozen. Front offices can't speak with their own players. Teams are quietly signing players to minor-league contracts as the only offseason move available.\n\nThe holiday break doesn't stop the clock. It just makes the remaining window harder to see.\n\n---",
+        "image_caption": "",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-holiday-stalemate-2027-season-impact.html",
+        "headline": "What the Holiday Stalemate Means for the 2027 Baseball Season",
+        "word_count": 549
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 6,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 7
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
