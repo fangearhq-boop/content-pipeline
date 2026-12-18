@@ -11384,3 +11384,15 @@ Each day's stories are appended at the top (newest first).
 - **Follow-Up Opportunities:**
   - Continue nightly recap series through holiday break
   - January 2027 talks resume → new chapter in lockout arc
+
+## 2026-12-18 (Friday — Off day, Lockout Day 17)
+
+### STORY 1: Last CBA Session of 2026 — Nothing on the Cap
+- **Angle:** FOLLOW UP — Dec 17 session result: ~1 hr, non-core (sports betting / transactions), no cap movement; talks resume after New Year's.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 270 chars)
+
+### STORY 2: Nightly Recap Longform — Lockout Day 17
+- **Angle:** RECAP LONGFORM — session result, clock, Cubs frozen, Brewers gap.
+- **Tier:** 1 (recap)
+- **Content Produced:** X Text Post (1 post — 9:30 PM CT, 808 chars, recap_longform)

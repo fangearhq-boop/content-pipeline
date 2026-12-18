@@ -1,0 +1,84 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-18",
+  "compiled_at": "2026-12-18T09:09:47.002074+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Last CBA Session of 2026 — Nothing on the Cap (Tier 1)",
+      "tier": 0,
+      "status": "",
+      "angle": "FOLLOW UP — Dec 17 session outcome (~1 hour, NY; MLB countered on sports betting, MLBPA on transactions; core economics not discussed). Next talks after New Year's; 2021 lockout analog saw no substantive talks until mid-January.",
+      "posting_window": "6:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "🔒 The LAST CBA session of 2026 is in the books — and the salary cap never even came up.\n\nDec. 17: about an hour. MLB countered on sports betting, the MLBPA on transactions. Core economics? Not discussed.\n\nNext talks: after New Year's. Opening Day is ~97 days out.\n\n#Cubs",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 270
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Nightly Recap Longform — Lockout Day 17 (Tier 1)",
+      "tier": 0,
+      "status": "",
+      "angle": "Digest of Dec 17 session result + where the Cubs stand frozen (carried-over verified facts from prior pipeline runs).",
+      "posting_window": "9:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "🔒 Cubs & Lockout — Dec. 18 Nightly Recap\n\n— THE SESSION —\nMLB and the MLBPA met for about an hour Thursday in New York, the last meeting of 2026. MLB countered on sports betting; the union countered on transactions. Core economics were NOT discussed — no movement toward a deal. Talks are expected to resume after New Year's.\n\n— THE CLOCK —\nDay 17 of the lockout. Opening Day is ~97 days away. In the last December lockout, substantive talks didn't restart until around mid-January.\n\n— CUBS IN THE FREEZE —\nThe pre-lockout work is done: Rogers ($120M), Sato ($120M), Itoh ($8M). Ian Happ is still unsigned and nothing can change until a deal gets done.\n\n— THE RIVAL NEXT DOOR —\nThe Brewers are the reigning World Series champs at 103-59. The gap is real.\n\nQuiet weekend. See you when baseball is back.\n\n#Cubs",
+          "posting_time": "9:30 PM CT",
+          "tweet_type": "recap_longform",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 808
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 2,
+    "x_posts_count": 2,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 2, Post 2: 808 chars (over 280 limit)"
+    ],
+    "warnings": [],
+    "missing_files": []
+  }
+}

@@ -1,5 +1,13 @@
-# Cubs Pipeline Status — Updated 2026-12-17
+# Cubs Pipeline Status — Updated 2026-12-18
 
+## Latest Run
+- **Date:** 2026-12-18 (Friday — Off day, MLB Lockout Day 17). Stories: Dec 17 CBA session result, nightly recap longform.
+- **Stories:** 2 | **X posts:** 2 (6:00 PM CT standard 270 chars; 9:30 PM CT recap_longform 808 chars)
+- **Status:** ✅ Complete. 07-content-data.json valid. Compile ERROR for recap_longform >280 is the established non-blocking exception.
+- **Insights applied (snapshot 2026-12-17T08:30Z, 11 findings):** evening-only, 260+ chars, ALL CAPS, emoji first line, has_stat, recap_longform, 1 hashtag (conflicts with "exactly 3" prompt/brand-voice rule — flagged, followed findings per Dec precedent).
+- **Note:** Only one story had a <24h source; deliberately light day.
+
+## Previous
 ## Latest Run
 - **Date:** 2026-12-16 (Wednesday — Off day. MLB LOCKOUT DAY 15 — Dec. 17 is THE SESSION, last before Christmas. Stories: CBA salary cap math breakdown, Palencia 2027 closer analysis, Cardinals/Woodruff rival watch, Spring Training economic stakes, nightly recap.)
 - **Stories:** 5
