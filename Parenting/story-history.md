@@ -2,6 +2,16 @@
 
 ---
 
+## December 18, 2026
+
+| 2026-12-18 | Last day before winter break — D49 official calendar: Dec 18 end of Q2, 2–3 hour early release, schools closed Dec 21–31; D11 break Dec 21–31 return Jan 6 per third-party calendar (confirm); D20 dates not found; sources d49.org official, educounty.net | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-18 | D11 Citizens' Bond Oversight Committee — applications due 5 PM Dec 18; appointments anticipated late Jan 2027; source D11 release (flashalert.net/id/CSD11) | T2 | X×1, FB, Article | Sarah Morales; FOLLOW-UP (Dec 17 D11 bond CBOC) |
+| 2026-12-18 | Harppa convertible high chair recall expansion — ~13,299 units (+~4,300 earlier); model BHC001; Amazon Nov 2023–Mar 2025 $67–$110; no restraint, head entrapment; no injuries; free replacement 844-796-8168; 13,299 figure not confirmed on cpsc.gov page directly; sources cpsc.gov, wjla.com, wsbtv.com | T1 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-18 | Winter break in COS — Skate in the Park Acacia Park $15 incl. skates, onsite only (hours unconfirmed, DowntownCS.com/Skate); Sertich Ice Center indoor year-round; Flying W Dec 3–23; North Pole through Dec 24; Electric Safari through Jan 1 closed Dec 24; sources downtowncs.com, gazette.com, visitcos.com, axios.com | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-18 | AAP January 2026 screen-time guidance — limits alone not enough; engagement design (autoplay, endless scroll, targeted ads); co-viewing; libraries/parks as alternatives; seasonal new-device framing; sources abcnews.com, healthychildren.org official | T3 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
+---
+
 ## December 17, 2026
 
 | 2026-12-17 | Things to Do with Kids in COS This Weekend (Dec 19–21) — MANDATORY Thursday Weekend Roundup; Christkindlmarket free noon–8 PM; CMZoo Electric Safari Dec 19–21 $19.75–$24.75; North Pole through Dec 24; Flying W Ranch Christmas Show through Dec 23; Santa Express 4x daily; Broadmoor 12 Days starts Dec 21; sources visitcos.com, cmzoo.org | T2 | X×1, FB, Article | Jamie Rivera; MANDATORY THURSDAY ROUNDUP |

@@ -1,6 +1,27 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-17
+## Current Run: 2026-12-18
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Page fetches blocked; facts from WebSearch summaries only. D49 calendar (official) HIGH; D11 CBOC deadline (D11 release) HIGH; Harppa recall MEDIUM-HIGH; skating/holiday runs MEDIUM; AAP Jan 2026 guidance HIGH |
+| Story History Check | COMPLETE | S2 FOLLOW-UP (Dec 17 CBOC); others NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (1 T1, 3 T2, 1 T3); bylines Jamie Rivera [S1,S4,S5], Sarah Morales [S2,S3]; Friday so no Thursday roundup |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=272 chars with URL=23, 4 hashtags, 0 exclamation), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | ~500-580 words each, no figure blocks, 0 exclamation marks |
+| Fact-Check | COMPLETE | 06-fact-check-log.md — 60 claims |
+| Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | 25 dashboard items; cosp-postplanner xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (proxy, known) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 — articles NOT in WordPress; `--niche COS` is not a valid folder name, use `--niche Parenting` |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Dec 17 notes said Dec 21 was the last school day before break; this run's D49 official calendar says Dec 18. Harppa 13,299 figure and phone/email come from news summaries, not the CPSC page; confirm before relying. Skate in the Park 2026-27 hours unconfirmed. AAP guidance is from Jan 2026.
+- **No requirements.txt in repo.**
+
+---
+
+## Previous Run: 2026-12-17
+
 
 | Step | Status | Notes |
 |------|--------|-------|
