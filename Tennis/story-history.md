@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 18, 2026
+
+| 2026-12-18 | Djokovic opens 2027 at Adelaide International (Jan 11-16, ATP 250; announced Dec 15); first Adelaide appearance since 2023 title run; withdrew from 2026 edition; Andreeva defending women's champion. Sources: flashscore.com, tennistourtalk.com, britbrief.co.uk, tennis365.com | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 17 Djokovic season launch) |
+| 2026-12-18 | Sinner out of AO 2027 after right knee surgery; ~3-month recovery, Indian Wells (March) target; return date unconfirmed. Sources: aljazeera.com, foxsports.com, scmp.com | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 17 Djokovic coverage) |
+| 2026-12-18 | Alcaraz reportedly skipping warm-up events before AO (Marca via Tennis365); December exhibitions incl. São Paulo + Six Kings; Barcelona Apr 10-18, Queen's June confirmed. Sources: tennis365.com, puntodebreak.com, essentiallysports.com | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-18 | Six Kings Slam nine days out — Dec 27/28/30 Riyadh, moved from Oct; field Alcaraz, Djokovic, Zverev, Fritz, Tien, de Minaur; Netflix; Sinner status conflicting; NOTE Dec 16 coverage listed Medvedev — flagged. Sources: arabnews.pk, netflix.com, advanced-television.com | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 16 Six Kings preview) |
+| 2026-12-18 | Victoria Mboko 2027 comeback — left knee MCL (Queen's, June); 1,645 points to defend; return plan single-source (United Cup Jan 1, Adelaide); surgery reports conflict. Sources: tennisuptodate.com, ctvnews.ca, deadspin.com | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+
+---
+
 ## December 17, 2026
 
 | 2026-12-17 | Brisbane International 2027 Rankings Race — Rybakina 293-point lead over Andreeva; AO seedings set Jan 11 (day after Brisbane); Sabalenka chasing fourth Brisbane title; first time both world No. 1s compete simultaneously at same pre-AO event; Jan 3–10 Queensland Tennis Centre. Sources: tennisuptodate.com, tennis365.com, tennistourtalk.com | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 14 Brisbane field) |

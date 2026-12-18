@@ -1,0 +1,422 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-18",
+  "compiled_at": "2026-12-18T12:07:47.916365+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Djokovic Picks Adelaide to Open 2027 Season",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Djokovic's 2027 starts in Adelaide.\n\nThe ATP 250 runs Jan. 11-16 — his first time back since 2023, when he won there and then took the Australian Open.\n\nA week of match play before Melbourne.\n\n#TennisFanrecap #AdelaideInternational #Djokovic",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#AdelaideInternational",
+            "#Djokovic"
+          ],
+          "char_count": 241
+        }
+      ],
+      "facebook": {
+        "long_form": "Novak Djokovic now has a first stop for 2027: the Adelaide International, January 11-16.\n\nThe announcement came December 15, and Djokovic explained his reasoning plainly: Adelaide is, in his words, an ideal tournament for preparation ahead of the Australian Open.\n\nIt is a familiar route. Djokovic last played Adelaide in 2023, when he won the title and then went on to win the Australian Open. He had also entered the 2026 edition but withdrew and headed straight to Melbourne.\n\nNot everyone sees it as risk-free. At 39, playing the week before a Grand Slam is a gamble, as one outlet put it. But match play before Melbourne is something he skipped this year.\n\nDoes a week in Adelaide help or hurt his Melbourne chances?\n\n---",
+        "image_caption": "Djokovic opens 2027 in Adelaide, the same event where his 2023 title run began. January 11-16.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-01-djokovic-adelaide-international-2027-season-opener.html",
+        "headline": "Djokovic Picks Adelaide to Open 2027, Returning to Where His 2023 Title Run Began",
+        "word_count": 469
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Djokovic Adelaide\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Novak Djokovic\n**Caption overlay:** \"Djokovic Opens 2027 in Adelaide\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Novak Djokovic\n**Caption overlay:** \"Adelaide International 2027\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Djokovic to Open 2027 at Adelaide International\n**Confidence:** MEDIUM-HIGH (ATP report dated Dec 15, 2026 per search; multiple outlets)\n- Adelaide International 2027 runs Jan. 11-16; combined WTA 500 and ATP 250\n- Announced Dec. 15, 2026; quote: \"I choose Adelaide to start my season in 2027 as an ideal tournament for preparation ahead of the Australian Open.\"\n- Last competed in Adelaide in 2023; two-time champion there; won at the start of 2023 then won the Australian Open\n- Entered the 2026 Adelaide event but withdrew and went straight to Melbourne\n- Mirra Andreeva is defending women's champion; men's field includes Rinky Hijikata and Alejandro Davidovich Fokina\n- One outlet (tennis365) framed playing the week before a Slam as a gamble\n**Sources:**\n- https://www.flashscore.com/news/djokovic-to-return-to-adelaide-international-in-2027/bij5rfqR/\n- https://tennistourtalk.com/139897/novak-djokovic-returns-to-adelaide-international-2027\n- https://britbrief.co.uk/sports/tennis/djokovic-returns-to-adelaide-to-start-2027-season.html\n- https://www.tennis365.com/atp-tour/novak-djokovics-australian-open-gamble-crucial-schedule-decision",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "flashscore.com",
+          "url": "https://www.flashscore.com/news/djokovic-to-return-to-adelaide-international-in-2027/bij5rfqR/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennistourtalk.com",
+          "url": "https://tennistourtalk.com/139897/novak-djokovic-returns-to-adelaide-international-2027",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "britbrief.co.uk",
+          "url": "https://britbrief.co.uk/sports/tennis/djokovic-returns-to-adelaide-to-start-2027-season.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tennis365.com",
+          "url": "https://www.tennis365.com/atp-tour/novak-djokovics-australian-open-gamble-crucial-schedule-decision",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Sinner Out of Australian Open After Knee Surgery — Indian Wells Is the Target",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Jannik Sinner will miss the 2027 Australian Open after right knee surgery.\n\nRecovery is estimated at three months, pointing to Indian Wells in March as the earliest realistic return.\n\nMelbourne starts Jan. 17 without him.\n\n#TennisFanrecap #Sinner #AusOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Sinner",
+            "#AusOpen"
+          ],
+          "char_count": 255
+        }
+      ],
+      "facebook": {
+        "long_form": "Jannik Sinner will not play the 2027 Australian Open.\n\nThe tournament confirmed that Sinner is sitting out the first Grand Slam of the year, which starts January 17, while he recovers from right knee surgery.\n\nThe recovery has been estimated at three months. That timeline would see him back in full training before Indian Wells in March, but it rules out Melbourne and the February hard-court events. Sinner has not announced a return date.\n\nFor the rest of the men's field, it changes the shape of the draw. Without a player of Sinner's standing in Melbourne, the title race opens wider.\n\nWho benefits most from his absence?\n\n---",
+        "image_caption": "Sinner will miss the Australian Open while recovering from knee surgery. Indian Wells in March is the target to watch.",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-02-sinner-out-of-australian-open-knee-surgery-indian-wells-target.html",
+        "headline": "Sinner Is Out of the Australian Open: What a Three-Month Knee Recovery Means for 2027",
+        "word_count": 443
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Sinner Australian Open Absence\n\n#### Image 3 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Jannik Sinner\n**Caption overlay:** \"Sinner Out of the Australian Open\"\n**Status:** not_started\n\n#### Image 4 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Jannik Sinner\n**Caption overlay:** \"Indian Wells Is the Target\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Sinner Out of AO 2027\n**Confidence:** HIGH on absence (Australian Open statement reported by Fox Sports/AP, Al Jazeera); MEDIUM on return timeline\n- Australian Open confirmed Sinner will not play 2027 tournament, which starts Jan. 17, while recovering from right knee surgery\n- Recovery estimated at three months; return to full training before BNP Paribas Open at Indian Wells in March (The Athletic, per search summary); rules out AO and other February hard-court events\n- Sinner has not confirmed a return date; some outlets mention 2028 - not corroborated, excluded\n- Six Kings Slam participation reported inconsistently (see Story 4)\n**Sources:**\n- https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis\n- https://www.foxsports.com/articles/tennis/australian-open-says-jannik-sinner-wont-play-the-first-grand-slam-tennis-tournament-of-2027\n- https://www.scmp.com/sport/tennis/article/3375889/jannik-sinner-miss-australian-open-after-undergoing-surgery-knee-injury\n- https://britbrief.co.uk/sports/tennis/sinner-return-date-emerges-after-knee-surgery.html",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "aljazeera.com",
+          "url": "https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "foxsports.com",
+          "url": "https://www.foxsports.com/articles/tennis/australian-open-says-jannik-sinner-wont-play-the-first-grand-slam-tennis-tournament-of-2027",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "scmp.com",
+          "url": "https://www.scmp.com/sport/tennis/article/3375889/jannik-sinner-miss-australian-open-after-undergoing-surgery-knee-injury",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "britbrief.co.uk",
+          "url": "https://britbrief.co.uk/sports/tennis/sinner-return-date-emerges-after-knee-surgery.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Alcaraz's Pre-Australian Open Plan — Exhibitions, No Warm-Up Event",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Carlos Alcaraz reportedly won't play a competitive tournament before the Australian Open.\n\nHis lead-up: exhibitions, including São Paulo and Riyadh's Six Kings Slam.\n\nBarcelona (Apr. 10-18) is already locked in for 2027.\n\n#TennisFanrecap #Alcaraz #AusOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Alcaraz",
+            "#AusOpen"
+          ],
+          "char_count": 255
+        }
+      ],
+      "facebook": {
+        "long_form": "Carlos Alcaraz is taking a different road to Melbourne.\n\nAccording to a Marca report relayed by Tennis365, he will not play a competitive tournament before the Australian Open, which runs January 17-31. Instead, his December includes exhibitions, among them an appearance in São Paulo and the Six Kings Slam in Riyadh.\n\nHis 2027 calendar is already taking shape. Barcelona, the ATP 500 at the Real Club de Tenis Barcelona-1899, is confirmed for April 10-18, and he will also play Queen's in June.\n\nIt fits a theme: Alcaraz has said he wants to play fewer tournaments, and the schedule reflects it.\n\nIs skipping warm-up events the right call?\n\n---",
+        "image_caption": "Exhibitions in December, Barcelona in April, Queen's in June: Alcaraz's 2027 is taking shape.",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-alcaraz-skips-warm-up-events-2027-calendar-so-far.html",
+        "headline": "Alcaraz Will Skip Warm-Up Events Before Melbourne, Report Says: His 2027 Calendar So Far",
+        "word_count": 406
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Alcaraz 2027 Plan\n\n#### Image 5 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Carlos Alcaraz\n**Caption overlay:** \"Alcaraz's Road to Melbourne\"\n**Status:** not_started\n\n#### Image 6 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Carlos Alcaraz\n**Caption overlay:** \"Alcaraz 2027 Calendar\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Alcaraz 2027 Calendar\n**Confidence:** MEDIUM (Marca report relayed by Tennis365; Punto de Break)\n- Per Marca via Tennis365, Alcaraz will not play a competitive tournament before AO (Jan. 17-31)\n- December exhibitions include São Paulo, Brazil and Six Kings Slam in Riyadh; Tennis365 headline cites five exhibitions before the AO\n- Barcelona Open (ATP 500, 74th Trofeo Conde de Godó) Apr. 10-18, confirmed October 2026; essentiallysports headline says return to the home tournament where a wrist injury disrupted his season\n- Queen's in June confirmed\n- Rotterdam (ATP 500) tentative per Sept 2026 report\n**Sources:**\n- https://www.tennis365.com/tennis-news/carlos-alcarazs-plans-before-2027-australian-open-exhibition-events\n- https://www.puntodebreak.com/en/2026/10/22/alcaraz-confirms-his-participation-in-one-of-his-favorite-tournaments-for-2027\n- https://www.puntodebreak.com/en/2026/09/07/alcaraz-starts-to-outline-his-calendar-for-2027\n- https://www.essentiallysports.com/carlos-alcaraz-confirms-return-to-home-tournament-where-brutal-wrist-injury-disrupted-his-season/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "tennis365.com",
+          "url": "https://www.tennis365.com/tennis-news/carlos-alcarazs-plans-before-2027-australian-open-exhibition-events",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "puntodebreak.com",
+          "url": "https://www.puntodebreak.com/en/2026/10/22/alcaraz-confirms-his-participation-in-one-of-his-favorite-tournaments-for-2027",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "puntodebreak.com",
+          "url": "https://www.puntodebreak.com/en/2026/09/07/alcaraz-starts-to-outline-his-calendar-for-2027",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "essentiallysports.com",
+          "url": "https://www.essentiallysports.com/carlos-alcaraz-confirms-return-to-home-tournament-where-brutal-wrist-injury-disrupted-his-season/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Six Kings Slam Is Nine Days Away",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Six Kings Slam is nine days away.\n\nDec. 27, 28 and 30 in Riyadh. Alcaraz, Djokovic, Zverev, Fritz, Tien and de Minaur are in the field. Streaming on Netflix at no extra cost.\n\nSinner's status: reports conflict.\n\n#TennisFanrecap #SixKingsSlam #Netflix",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#SixKingsSlam",
+            "#Netflix"
+          ],
+          "char_count": 250
+        }
+      ],
+      "facebook": {
+        "long_form": "The Six Kings Slam is nine days away.\n\nThe exhibition returns to Riyadh on December 27, 28 and 30, after being moved from its original October dates for logistical reasons. Carlos Alcaraz and Novak Djokovic are confirmed, along with Alexander Zverev, Taylor Fritz, Learner Tien and Alex de Minaur, who is making his debut.\n\nViewers can stream it on Netflix at no additional cost for subscribers.\n\nOne open question is Jannik Sinner. Some reports list him in the field; another says he has withdrawn with a knee injury. We could not confirm either, so check official channels closer to the event.\n\nWho are you picking to win?\n\n---",
+        "image_caption": "Six Kings Slam, December 27-30 in Riyadh. Alcaraz, Djokovic, Zverev, Fritz, Tien and de Minaur. Streaming on Netflix.",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-six-kings-slam-2026-riyadh-nine-days-out-field-dates-how-to-watch.html",
+        "headline": "Six Kings Slam Nine Days Out: Dates, Field and How to Watch",
+        "word_count": 438
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Six Kings Slam\n\n#### Image 7 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Alexander Zverev\n**Caption overlay:** \"Six Kings Slam: 9 Days Away\"\n**Status:** not_started\n\n#### Image 8 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Taylor Fritz\n**Caption overlay:** \"Six Kings Slam 2026\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Six Kings Slam\n**Confidence:** MEDIUM (Sinner status conflicting; field per search summary differs from Dec 16 coverage, which listed Medvedev — flagged for editor review)\n- Dates Dec. 27, 28, 30 (Arab News); originally Oct. 21, 22, 24; postponed for \"logistical reasons\"\n- Confirmed: Alcaraz, Djokovic, Zverev, Fritz, Learner Tien, Alex de Minaur (debut)\n- Streams globally on Netflix at no additional cost to subscribers\n- Sinner: Advanced Television says withdrawn due to knee injury; Arab News lists him in field; unresolved\n**Sources:**\n- https://www.arabnews.pk/node/2652632/sport\n- https://www.netflix.com/tudum/articles/six-kings-slam-2026-date-players-how-to-watch\n- https://www.advanced-television.com/2026/10/19/six-kings-slam-2026-on-netflix-this-december/\n- https://bleacherreport.com/articles/25537310-jannik-sinner-has-knee-surgery-latest-injury-updates-ahead-australian-open",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "arabnews.pk",
+          "url": "https://www.arabnews.pk/node/2652632/sport",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "netflix.com",
+          "url": "https://www.netflix.com/tudum/articles/six-kings-slam-2026-date-players-how-to-watch",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "advanced-television.com",
+          "url": "https://www.advanced-television.com/2026/10/19/six-kings-slam-2026-on-netflix-this-december/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "bleacherreport.com",
+          "url": "https://bleacherreport.com/articles/25537310-jannik-sinner-has-knee-surgery-latest-injury-updates-ahead-australian-open",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Victoria Mboko's 2027 Comeback Challenge",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Victoria Mboko is closing in on her return from a left knee MCL injury.\n\nOne report has her starting at the United Cup (Jan. 1), then Adelaide. The challenge: 1,645 ranking points to defend.\n\n#TennisFanrecap #Mboko #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Mboko",
+            "#WTA"
+          ],
+          "char_count": 219
+        }
+      ],
+      "facebook": {
+        "long_form": "Victoria Mboko has been out since June, and her comeback comes with real math attached.\n\nThe Canadian tore the MCL in her left knee at Queen's Club and missed Wimbledon, where she was ranked No. 9. She also missed the National Bank Open in Toronto as defending champion. Tennis Up To Date reports she has 1,645 points to defend at the start of 2027.\n\nOne report has her planning a return at the United Cup, which begins January 1, and then the Adelaide International, January 11-16. That return plan comes from a single source, so treat it as unconfirmed.\n\nCommentator Rennae Stubbs has gone further, touting Mboko to reach a Grand Slam final in 2027.\n\nHow far can she go in her first season back?\n\n---",
+        "image_caption": "Six months out, 1,645 points to defend. Victoria Mboko's 2027 comeback starts soon.",
+        "posting_time": "9:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-victoria-mboko-2027-comeback-1645-points-to-defend.html",
+        "headline": "Six Months Out, 1,645 Points to Defend: Victoria Mboko's Daunting 2027 Return",
+        "word_count": 487
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Mboko Comeback\n\n#### Image 9 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Victoria Mboko\n**Caption overlay:** \"Mboko's 2027 Comeback\"\n**Status:** not_started\n\n#### Image 10 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Victoria Mboko\n**Caption overlay:** \"1,645 Points to Defend\"\n**Status:** not_started"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Mboko Comeback\n**Confidence:** MEDIUM (return plan single-source; surgery reports conflict)\n- Tore MCL in left knee at Queen's Club, June 2026; withdrew from Wimbledon as world No. 9; missed National Bank Open as defending champion\n- tennisuptodate headline: six months out and 1,645 points to defend at start of 2027\n- One report: planned return at United Cup (Jan. 1) and Adelaide (Jan. 11-16); single source\n- Reports differ on whether surgery was required\n- Rennae Stubbs touted Mboko to reach a 2027 Grand Slam final (tennisuptodate)\n**Sources:**\n- https://tennisuptodate.com/wta/six-months-out-injured-and-1645-points-to-defend-victoria-mboko-faces-a-daunting-start-to-the-2027-season\n- https://www.ctvnews.ca/sports/article/canadian-tennis-star-mboko-to-miss-wimbledon-with-injured-mcl-in-left-knee/\n- https://deadspin.com/world-no-9-victoria-mboko-knee-to-miss-wimbledon/\n- https://www.wtatennis.com/news/4532192/defending-champion-victoria-mboko-to-miss-national-bank-open-in-toronto",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "tennisuptodate.com",
+          "url": "https://tennisuptodate.com/wta/six-months-out-injured-and-1645-points-to-defend-victoria-mboko-faces-a-daunting-start-to-the-2027-season",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ctvnews.ca",
+          "url": "https://www.ctvnews.ca/sports/article/canadian-tennis-star-mboko-to-miss-wimbledon-with-injured-mcl-in-left-knee/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "deadspin.com",
+          "url": "https://deadspin.com/world-no-9-victoria-mboko-knee-to-miss-wimbledon/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "wtatennis.com",
+          "url": "https://www.wtatennis.com/news/4532192/defending-champion-victoria-mboko-to-miss-national-bank-open-in-toronto",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

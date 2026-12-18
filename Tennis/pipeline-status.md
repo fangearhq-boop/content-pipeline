@@ -1,6 +1,27 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-17
+## Current Run: 2026-12-18
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Page fetches blocked (tennisuptodate.com, atptour.com not resolvable); facts taken from WebSearch summaries only; unverified claims excluded or attributed |
+| Story History Check | COMPLETE | S1 FOLLOW-UP (Dec 17 Djokovic); S2 FOLLOW-UP; S3 NEW; S4 FOLLOW-UP (Dec 16 Six Kings); S5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories, all T2; bylines Marcus Cole [S1,S4], Ryan Calloway [S2,S5], Elena Voss [S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=255 chars), 5 FB long-form + 5 captions, 10 image concepts |
+| Articles (5) | COMPLETE | 426-475 words each, no figure blocks |
+| Fact-Check | COMPLETE | verify-facts passed; confidence MEDIUM on S3-S5 (single-source items attributed in copy) |
+| Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | 25 dashboard items; xlsx generated; posting-window warnings (pre-existing format mismatch) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (proxy, known) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 proxy 403 — articles NOT in WordPress; need manual upload or network allowlist |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Dec 16 Six Kings field (listed Medvedev) conflicts with Dec 18 search sources (Tien); Dec 17 articles contain claims not re-verified. Sinner Six Kings status unconfirmed.
+- **No requirements.txt in repo;** scripts ran without extra installs.
+
+---
+
+## Previous Run: 2026-12-17
+
 
 | Step | Status | Notes |
 |------|--------|-------|
