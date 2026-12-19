@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 19, 2026
+
+| 2026-12-19 | Hobart International 2027 initial entry list (WTA, Dec 17): 21 players; Stearns, Badosa, Sonmez named; defending champ Cocciaretto; second WTA 250 of season; main draw Jan 11-16 (sources vary on qualifying dates). Sources: wtatennis.com, tennistourtalk.com | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-19 | Madison Keys misses AO 2027 — only top-20 player absent from entry list; confirmed on social media next day; no new injury reported; last match US Open (Sept). Sources: wtatennis.com, newstribune.com, flashscore.com | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 11-12 Keys/entry-list coverage) |
+| 2026-12-19 | Kooyong Classic 2027 (Jan 12-14) — official site lists Fils, Tien, Badosa; Rune, Shapovalov, Raducanu, Cobolli etc. reported but unconfirmed; Kyrgios status contested (official site vs Dec 12 coverage). Sources: kooyongclassic.com.au, tennisuptodate.com | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 12 Kyrgios road map) |
+| 2026-12-19 | Brisbane International 2027 field (Jan 3-10, released Dec 9): Rybakina No. 1, Andreeva No. 2, Sabalenka No. 3 lead; Medvedev defends men's title (world No. 5 per release); Swiatek reported choosing Brisbane. Sources: wtatennis.com, tennistourtalk.com, tennis365.com | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 14/17 Brisbane coverage) |
+| 2026-12-19 | Jack Draper targets start-of-2027 return from long-term arm injury (Sept 15 statement; AP); no December update or first tournament confirmed. Sources: atptour.com, tsn.ca | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 11 Draper at Nadal Academy) |
+
+---
+
 ## December 18, 2026
 
 | 2026-12-18 | Djokovic opens 2027 at Adelaide International (Jan 11-16, ATP 250; announced Dec 15); first Adelaide appearance since 2023 title run; withdrew from 2026 edition; Andreeva defending women's champion. Sources: flashscore.com, tennistourtalk.com, britbrief.co.uk, tennis365.com | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 17 Djokovic season launch) |

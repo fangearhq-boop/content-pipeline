@@ -1,6 +1,25 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-18
+## Current Run: 2026-12-19
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Page fetches blocked (tennisuptodate.com, tennis365.com not resolvable); facts from WebSearch summaries only; single-source/conflicting items attributed or excluded |
+| Story History Check | COMPLETE | S1 NEW; S2-S5 FOLLOW-UP |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories, all T2; bylines Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280), 5 FB long-form + 5 captions, 10 image concepts |
+| Articles (5) | COMPLETE | 429-459 words each, no figure blocks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; both xlsx generated; posting-window warnings (pre-existing format mismatch) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress; need network allowlist for fanrumor.com or manual upload |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Kooyong field: official site (last seen Aug 24 update) conflicts with later undated reports; Kyrgios status contested. Hobart dates differ across sources (Jan 9-16 incl. qualifying vs Jan 11-16). Brisbane top-10 count differs (seven top-10 vs eight of top 11).
+
+---
+
+## Previous Run: 2026-12-18
+
 
 | Step | Status | Notes |
 |------|--------|-------|
