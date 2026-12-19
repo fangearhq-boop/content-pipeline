@@ -1,0 +1,110 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-19",
+  "compiled_at": "2026-12-19T09:09:23.208438+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Union Rejects Free-Agent Signing Window (Tier 1)",
+      "tier": 0,
+      "status": "",
+      "angle": "Dec 17 session: MLBPA rejected MLB's FA signing window; talks paused until January.",
+      "posting_window": "6:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "🔒 THE UNION SAID NO. The MLBPA rejected MLB's free-agent signing window at the Dec. 17 session, the last one before the holidays.\n\nThe league's idea: re-signs only until the Winter Meetings, two open weeks, then a January freeze.\n\nTalks are paused until January.\n\n#Cubs",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 269
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Prospects Live Cubs Top 30 — Hartshorn No. 1 (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "Prospect news for an off day.",
+      "posting_window": "7:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "🌱 NEW TOP-30: Prospects Live ranks OF Josiah Hartshorn No. 1 in the Cubs system (55 OFP), ahead of C Owen Ayers and RHP Cade Townsend (both 50).\n\nHartshorn hit 23 HR across Class-A and Double-A in 2026, after a record $2M sixth-round bonus. The farm keeps moving.\n\n#Cubs",
+          "posting_time": "7:30 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 270
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Nightly Recap Longform — Lockout Day 18 (Tier 1)",
+      "tier": 0,
+      "status": "",
+      "angle": "Digest of session result, Cubs frozen, farm, Brewers gap.",
+      "posting_window": "9:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "🔒 Cubs & Lockout — Dec. 19 Nightly Recap\n\n— THE SESSION —\nThe MLBPA rejected MLB's proposed free-agent signing window at the Dec. 17 session, the last of 2026. The league wanted re-signs only until the Winter Meetings, two open weeks, then a January transaction freeze. The union also pushed back on multiple \"quiet\" periods. Talks are paused until January with no date set.\n\n— THE CLOCK —\nDay 18 of the lockout. Opening Day is ~96 days away. Reports say the core salary-cap fight is still untouched.\n\n— CUBS IN THE FREEZE —\nThe pre-lockout work is done: Rogers ($120M), Sato ($120M), Itoh ($8M). Ian Happ is still unsigned and nothing moves until a deal gets done.\n\n— ON THE FARM —\nProspects Live's new top 30 has OF Josiah Hartshorn No. 1, with C Owen Ayers and RHP Cade Townsend next.\n\n— THE RIVAL NEXT DOOR —\nThe Brewers are the reigning World Series champs at 103-59. The gap is real.\n\nQuiet weekend. See you when baseball is back.\n\n#Cubs",
+          "posting_time": "9:30 PM CT",
+          "tweet_type": "recap_longform",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 943
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 3,
+    "x_posts_count": 3,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 3, Post 3: 943 chars (over 280 limit)"
+    ],
+    "warnings": [],
+    "missing_files": []
+  }
+}

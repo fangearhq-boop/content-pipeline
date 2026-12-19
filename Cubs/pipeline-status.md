@@ -714,3 +714,8 @@
 - 06-fact-check-log.md path detection issue in compile script (file exists on disk, compile reports "no log found")
 - Ian Happ 24 HRs: MEDIUM confidence (from prior pipeline, not re-verified today)
 - Dec 17 CBA session outcome: framed as "expected no movement" based on pre-session reporting
+
+## 2026-12-19 — 3 stories, 3 X posts (insights-tuned)
+- Off day, lockout Day 18. Insights snapshot 2026-12-17 (stale 2 days): applied evening-only, emoji first line, ALL CAPS lead, stats, recap_longform, 1 hashtag (overrides "3 hashtags" rule — flagged).
+- bleachernation.com not fetchable from CCR (network allowlist); two prospect details single-sourced.
+- Compile warns recap >280 chars (intentional X Premium long post, same as 12-18).

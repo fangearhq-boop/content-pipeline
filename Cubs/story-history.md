@@ -11396,3 +11396,20 @@ Each day's stories are appended at the top (newest first).
 - **Angle:** RECAP LONGFORM — session result, clock, Cubs frozen, Brewers gap.
 - **Tier:** 1 (recap)
 - **Content Produced:** X Text Post (1 post — 9:30 PM CT, 808 chars, recap_longform)
+
+## 2026-12-19 (Saturday — Off day, Lockout Day 18)
+
+### STORY 1: Union Rejects Free-Agent Signing Window
+- **Angle:** FOLLOW UP — MLBPA rejected MLB's FA signing window at Dec 17 session; talks paused until January.
+- **Tier:** 1
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 269 chars)
+
+### STORY 2: Prospects Live Cubs Top 30 — Hartshorn No. 1
+- **Angle:** NEW STORY — OF Josiah Hartshorn No. 1 (55 OFP), Ayers C and Townsend RHP at 50.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 7:30 PM CT, 270 chars)
+
+### STORY 3: Nightly Recap Longform — Lockout Day 18
+- **Angle:** RECAP LONGFORM — session result, clock, Cubs frozen, farm, Brewers gap.
+- **Tier:** 1 (recap)
+- **Content Produced:** X Text Post (1 post — 9:30 PM CT, 943 chars, recap_longform)
