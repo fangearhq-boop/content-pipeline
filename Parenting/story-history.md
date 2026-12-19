@@ -2,6 +2,16 @@
 
 ---
 
+## December 19, 2026
+
+| 2026-12-19 | "I Spy a Fly" board book recall — Make Believe Ideas, ~17,200 copies; fly wings detach (choking); ISBN 9781836422594 / 9781836427131; sold Oct 2024–Jul 2026; no injuries; announced Dec 10; CPSC URL from search (page not opened); sources cpsc.gov, fox5atlanta.com | T1 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-19 | 509 / 509 for Polaris Youth Tactical 2.0 helmet recall — ~8,680 units; lead in eye port gasket above federal limit; sold Jan 2022–Aug 2026; sizes YSM/YMD/YLG; announced Dec 3; remedy details differ by source (defer to CPSC); sources cpsc.gov, medicaldaily.com | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-19 | COS white Christmas odds — 9News 40%; NWS Pueblo expects colder temps/possible snow mid-Christmas week; NOAA favors colder/wetter Dec 22-26; need 1 inch Christmas morning; source axios.com Dec 17 (no later update found) | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-19 | AAP generative AI policy statement — clinical-care focus (published online Oct 3, Nov 2026 Pediatrics); aimed at developers/institutions/regulators; family guidance reportedly separate and unpublished; sources aap.org/AI, news-medical.net, healio.com | T3 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-19 | New Year's Eve with kids in COS — past Noon Year's Eve events (John Venezia Park, We Rock the Spectrum, Pikes Peak Children's Museum); 2026 details NOT confirmed; Dec 31 is Thursday; sources visitcos.com, koaa.com | T3 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
+---
+
 ## December 18, 2026
 
 | 2026-12-18 | Last day before winter break — D49 official calendar: Dec 18 end of Q2, 2–3 hour early release, schools closed Dec 21–31; D11 break Dec 21–31 return Jan 6 per third-party calendar (confirm); D20 dates not found; sources d49.org official, educounty.net | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |

@@ -1,0 +1,384 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-19",
+  "compiled_at": "2026-12-19T12:11:58.682396+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Board Book Recall: About 17,200 'I Spy a Fly' Books Pulled Over a Choking Hazard",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "COS parents, check the toddler bookshelf: about 17,200 \"I Spy a Fly\" board books are recalled. The fly's plastic wings can come off, a choking hazard. 📚\n\nISBNs to check: [URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 236
+        }
+      ],
+      "facebook": {
+        "long_form": "If there's a toddler in your house, take a quick look at the bookshelf today. 📚\n\nThe Consumer Product Safety Commission announced a recall of about 17,200 copies of \"I Spy a Fly\" board books from Make Believe Ideas. The plastic wings on the fly on the last page can come off when pulled, which is a choking hazard for small children. No injuries have been reported.\n\nHere's how to spot the recalled copies: the cover shows a green frog with orange netting, and the back cover lists ISBN 9781836422594 or 9781836427131. The books were sold from October 2024 through July 2026, so a holiday gift or hand-me-down could be affected.\n\nIf you have one, stop using it and follow the refund steps on the CPSC notice. The company asks for photos showing the book was destroyed before it issues a refund.\n\nDid any of your family's board books turn out to be on the list? 👀\n\n---",
+        "image_caption": "Recall alert: about 17,200 \"I Spy a Fly\" board books. The fly's wings can come off. Check the ISBN. 📚",
+        "posting_time": "8:00 AM MT"
+      },
+      "article": {
+        "filename": "article-01-i-spy-a-fly-board-book-recall-17200-copies-choking-hazard.html",
+        "headline": "Board Book Recall: About 17,200 'I Spy a Fly' Books Pulled Over a Choking Hazard",
+        "word_count": 658
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "I Spy a Fly Board Book Recall\n\n**Image 1A (X/Twitter — 1200x675)**\nToddler hands holding a colorful board book on a cozy living room rug, soft winter morning light from a window, calm and careful mood, warm teal and coral palette, shallow depth of field, clean empty space in bottom third for text overlay, no text, no logos, no real book covers, illustrated photorealistic style\n\n**Image 1B (Facebook — 1200x630)**\nStack of generic colorful children's board books on a wooden shelf next to a toy basket, warm lamp light, organized and helpful mood, soft teal and gold palette, clean bottom third for text overlay, no readable text, no logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "I Spy a Fly Board Book Recall\n**Confidence:** HIGH on hazard and scope (CPSC page per search + multiple outlets); MEDIUM on remedy contact details (omitted from copy)\n- Make Believe Ideas recalled about 17,200 copies of 'I Spy a Fly' board book; announced Dec. 10, 2026 (secondary coverage; CPSC URL appears in search results)\n- Hazard: plastic wings on the fly on the last page can come off when pulled; choking hazard for small children\n- No injuries reported per CPSC notice (search summary)\n- Sold October 2024 through July 2026 (search summary)\n- Identify: green frog with orange netting on front cover; ISBN 9781836422594 or 9781836427131 on back cover below barcode\n- Remedy: stop using and contact the company for a refund; photo confirmation of destruction required before refund; contact details omitted from copy (single source) — point readers to the CPSC notice\n- Health Canada and UK issued related notices; Canada recall Sept. 2026\n- Excluded: CBS '260,000 toddler books' result — different recall\n**Sources:**\n- CPSC: Make Believe Ideas Recalls I Spy a Fly Board Books Due to Choking Hazard (listed in search results; page not opened) — https://cpsc.gov/Recalls/2027/Make-Believe-Ideas-Recalls-I-Spy-a-Fly-Board-Books-Due-to-Choking-Hazard [OFFICIAL]\n- Fox TV stations: More than 17,000 'I Spy a Fly' board books recalled — https://www.fox5atlanta.com/news/i-spy-fly-childrens-board-books-recalled",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Make Believe Ideas Recalls I Spy a Fly Board Books Due to Choking Hazard (listed in search results; page not opened)",
+          "url": "https://cpsc.gov/Recalls/2027/Make-Believe-Ideas-Recalls-I-Spy-a-Fly-Board-Books-Due-to-Choking-Hazard",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | rch results; page not opened)",
+          "url": "https://cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "More than 17,000 'I Spy a Fly' board books recalled",
+          "url": "https://www.fox5atlanta.com/news/i-spy-fly-childrens-board-books-recalled",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Fox TV stations"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Helmet Recall: About 8,680 Youth 509 and Polaris Helmets Contain Too Much Lead",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "COS parents with outdoor kids: about 8,680 youth 509 and Polaris \"Tactical 2.0\" helmets are recalled. The eye port gasket has lead above the federal limit. No injuries reported. 🪖\n\nModels: [URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 255
+        }
+      ],
+      "facebook": {
+        "long_form": "Does your kid ride, sled, or play outside in a youth helmet? Take a look at the label. 🪖\n\nThe CPSC announced a recall of about 8,680 youth 509 and 509 for Polaris \"Tactical 2.0\" helmets. The eye port gasket contains lead above the federal limit for children's products, and lead is toxic to young children if ingested. No injuries have been reported.\n\nTo check yours: look for \"Tactical 2.0\" printed on the back below the 509 logo. The recalled helmets came in youth sizes YSM, YMD, and YLG and were sold from January 2022 through August 2026.\n\nThe remedy options include a refund, replacement, or credit, and the details differ by brand, so follow the steps on the CPSC notice. You'll also need photos showing the helmet was destroyed.\n\nHave you checked your family's helmet closet lately? 👀\n\n---",
+        "image_caption": "Recall alert: about 8,680 youth 509 and Polaris \"Tactical 2.0\" helmets. Lead in the eye port gasket. 🪖",
+        "posting_time": "10:00 AM MT"
+      },
+      "article": {
+        "filename": "article-02-509-youth-tactical-helmet-recall-lead-eye-port-gasket.html",
+        "headline": "Helmet Recall: About 8,680 Youth 509 and Polaris Helmets Contain Too Much Lead",
+        "word_count": 637
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "509 Youth Helmet Lead Recall\n\n**Image 2A (X/Twitter — 1200x675)**\nChild's colorful youth helmet resting on a snowy wooden porch rail in soft winter light, evergreen trees and distant mountains blurred behind, careful and helpful mood, teal and coral palette, clean bottom third for text overlay, no text, no logos, no brand markings, photorealistic illustration style\n\n**Image 2B (Facebook — 1200x630)**\nGear closet with kids' winter boots, mittens, and a generic plain helmet on a shelf, warm indoor lighting, organized and calm mood, soft teal and gold palette, clean lower third for text overlay, no text or logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "509 Youth Helmet Lead Recall\n**Confidence:** HIGH on hazard, units, models (CPSC page URL in search + several outlets); MEDIUM on remedy details (sources differ)\n- CPSC recall announced Dec. 3, 2026: about 8,680 youth helmets; models 509 Youth Tactical 2.0 and 509 for Polaris Youth Tactical 2.0\n- Eye port gasket contains lead above the federal children's product limit (federal lead content ban); lead is toxic to young children if ingested\n- No injuries reported\n- Sold January 2022 through August 2026; youth sizes YSM, YMD, YLG\n- 'Tactical 2.0' printed on the back below the 509 logo\n- Remedies: refund, replacement or credit — sources disagree on Polaris option; copy defers to CPSC notice; phone numbers omitted\n- Claims require photos of destroyed helmet; destroyed helmets may go in household trash after procedure (single source — copy says follow the notice)\n- About 1,800 additional units sold in Canada (single figure varies) — excluded\n**Sources:**\n- CPSC: Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets (listed in search results; page not opened) — https://www.cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban [OFFICIAL]\n- Medical Daily: About 8,680 Youth 509 and Polaris Riding Helmets Recalled — https://www.medicaldaily.com/509-polaris-youth-tactical-helmet-recall-lead-482051",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets (listed in search results; page not opened)",
+          "url": "https://www.cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | results; page not opened)",
+          "url": "https://www.cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "About 8,680 Youth 509 and Polaris Riding Helmets Recalled",
+          "url": "https://www.medicaldaily.com/509-polaris-youth-tactical-helmet-recall-lead-482051",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Medical Daily"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Will COS Get a White Christmas? What the Forecast Says for Families",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "White Christmas in COS? 9News meteorologists put the odds at 40%, and NOAA's outlook favors colder, wetter weather in Colorado Dec. 22-26. Check NWS Pueblo before you travel. ❄️\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 245
+        }
+      ],
+      "facebook": {
+        "long_form": "Will COS get a white Christmas this year? ❄️\n\nAccording to Axios Colorado Springs, the National Weather Service in Pueblo expects colder temperatures and possible snow midway through Christmas week after a relatively warm weekend. A NOAA outlook cited in the story favors colder and wetter than normal conditions across Colorado from December 22 to 26. 9News meteorologists put the chance of a white Christmas in COS at 40%.\n\nThe catch is that a white Christmas needs at least an inch of snow on the ground Christmas morning, so snow has to fall early enough in the week to stick around. Historically, that's not a given here.\n\nIf you're traveling or heading to grandma's house, check the NWS Pueblo forecast again closer to the day, since the details can change quickly.\n\nWhat's your family's Christmas weather tradition? 🎄\n\n---",
+        "image_caption": "9News puts COS's white Christmas odds at 40%. NOAA favors colder, wetter weather Dec. 22-26. ❄️",
+        "posting_time": "12:00 PM MT"
+      },
+      "article": {
+        "filename": "article-03-cos-white-christmas-odds-snow-forecast-families.html",
+        "headline": "Will COS Get a White Christmas? What the Forecast Says for Families",
+        "word_count": 581
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "COS White Christmas Odds\n\n**Image 3A (X/Twitter — 1200x675)**\nColorado Springs family in winter coats building a snowman in a backyard with Pikes Peak softly visible in the distance, gentle falling snow, warm festive porch lights, joyful and cozy mood, teal gold and coral palette, clean bottom third for text overlay, no text, no logos, photorealistic illustration style\n\n**Image 3B (Facebook — 1200x630)**\nChild's mittened hand catching snowflakes against a soft winter sky, evergreen branches framing the scene, quiet and magical mood, soft teal and white palette, clean lower third for text overlay, no text or logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "COS White Christmas Odds\n**Confidence:** MEDIUM (single article — Axios Dec. 17 — summarized in search; NWS/NOAA claims are as relayed by Axios)\n- Axios Colorado Springs, Dec. 17, 2026: NWS Pueblo anticipates colder temperatures and possible snow midway through Christmas week after a relatively warm weekend\n- NOAA Climate Prediction Center outlook cited: colder and wetter than normal across Colorado Dec. 22-26\n- 9News meteorologists put the chance of a white Christmas in COS at 40%\n- Key question: snow falls earlier in the week and sticks to at least an inch on the ground Christmas morning\n- Historic odds low per NWS data (Axios); counts in summary inconsistent — copy states only that it's historically rare\n- No forecast update after Dec. 17 found; copy tells readers to check weather.gov/pueblo\n- Excluded: older-year Gazette/KOAA results\n**Sources:**\n- Axios Colorado Springs: White Christmas odds in COS — https://www.axios.com/local/colorado-springs/2026/12/17/white-christmas-colorado-springs-snow",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "White Christmas odds in COS",
+          "url": "https://www.axios.com/local/colorado-springs/2026/12/17/white-christmas-colorado-springs-snow",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Axios Colorado Springs"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "AAP's New AI Policy Statement: What It Covers for Parents and What It Doesn't",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "AAP's new AI statement covers how pediatricians and developers use generative AI in clinical care, not how kids use chatbots at home. Family guidance is reportedly still coming. 🤖\n\nDetails: [URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 256
+        }
+      ],
+      "facebook": {
+        "long_form": "You might have seen headlines about the American Academy of Pediatrics and artificial intelligence. Here's what the statement actually covers. 🤖\n\nPublished online October 3 and appearing in the November issue of Pediatrics, the policy statement is titled \"Recommendations for the Development and Implementation of Generative Artificial Intelligence Tools in Pediatric Clinical Care.\" It's aimed at developers, health care institutions, and regulators, and it addresses how pediatricians use AI in clinical care.\n\nIt does not give rules for how children or families use AI tools at home. According to coverage of the statement, the AAP is preparing separate guidance for that, and we haven't found it published yet.\n\nIn the meantime, the AAP keeps an AI resource page at aap.org/AI that's worth bookmarking.\n\nHave your kids started using AI tools for homework or fun? 💬\n\n---",
+        "image_caption": "The AAP's AI statement is about clinical care, not kids' chatbot use at home. Family guidance is still to come. 🤖",
+        "posting_time": "3:00 PM MT"
+      },
+      "article": {
+        "filename": "article-04-aap-generative-ai-policy-statement-what-parents-should-know.html",
+        "headline": "AAP's New AI Policy Statement: What It Covers for Parents and What It Doesn't",
+        "word_count": 609
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "AAP Generative AI Statement\n\n**Image 4A (X/Twitter — 1200x675)**\nParent and child sitting together at a kitchen table looking at a tablet, warm afternoon light, curious and thoughtful mood, soft teal and coral palette, shallow depth of field, clean bottom third for text overlay, no text on screen, no logos, photorealistic illustration style\n\n**Image 4B (Facebook — 1200x630)**\nFriendly pediatrician's desk with a stethoscope, notepad and a generic laptop, soft window light, trustworthy and calm mood, teal and light grey palette, clean lower third for text overlay, no readable text, no logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "AAP Generative AI Statement\n**Confidence:** MEDIUM-HIGH (news-medical.net, Healio, EurekAlert summaries; AAP AI page URL from search)\n- AAP policy statement 'Recommendations for the Development and Implementation of Generative Artificial Intelligence Tools in Pediatric Clinical Care' published online Oct. 3, 2026; appears in November 2026 Pediatrics\n- Developed by AAP Council on Clinical Information Technology and Section on Innovation in Therapeutics and Technology\n- Scope: pediatricians' use of generative AI in clinical care — not use by children or families\n- Aimed at developers, health care institutions and regulators; regulators asked to require evidence of safety and efficacy in children before approval\n- Urges tools built on pediatric data rather than adapted adult models; address bias; human oversight and accountability\n- AAP preparing separate guidance on direct use of AI by families; none found published as of Dec. 2026\n- AAP AI resources page last updated Dec. 4, 2026 (search)\n- March 2026 Pediatrics paper (CHOP researchers, incl. Alexander Fiks) offers age-based advice — not an AAP policy; excluded from copy beyond a brief attributed mention\n**Sources:**\n- AAP: Artificial intelligence resources — https://www.aap.org/AI [OFFICIAL]\n- News-Medical: AAP issues guidance for safe and equitable pediatric use of generative AI — https://www.news-medical.net/news/20261005/AAP-issues-guidance-for-safe-and-equitable-pediatric-use-of-generative-AI.aspx\n- Healio: AAP publishes guidance for AI use in pediatrics — https://www.healio.com/news/pediatrics/20261005/aap-publishes-guidance-for-ai-use-in-pediatrics",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Artificial intelligence resources",
+          "url": "https://www.aap.org/AI",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "06-fact-check-log.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "AAP"
+        },
+        {
+          "name": "AAP issues guidance for safe and equitable pediatric use of generative AI",
+          "url": "https://www.news-medical.net/news/20261005/AAP-issues-guidance-for-safe-and-equitable-pediatric-use-of-generative-AI.aspx",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "News-Medical"
+        },
+        {
+          "name": "AAP publishes guidance for AI use in pediatrics",
+          "url": "https://www.healio.com/news/pediatrics/20261005/aap-publishes-guidance-for-ai-use-in-pediatrics",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Healio"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "New Year's Eve With Kids in COS: What to Confirm Before You Go",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "New Year's Eve with kids in COS: Noon Year's Eve parties have happened here, but 2026 details aren't confirmed. Check venue pages for dates, times and tickets. 🎉\n\nWhat to check: [URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 244
+        }
+      ],
+      "facebook": {
+        "long_form": "Want a New Year's Eve your kids can actually stay awake for? 🎉\n\nCOS has had Noon Year's Eve events for families in the past. Ahead of 2026, KOAA reported two of them: one at John Venezia Park and a sensory-friendly party at We Rock the Spectrum with free food and indoor playground access. The Pikes Peak Children's Museum has also hosted a Noon New Year's Eve starting at 10 a.m.\n\nHere's the catch: many of the listings we found were for last year, and we couldn't confirm 2026 dates, times, or prices. December 31 falls on a Thursday this year, so check each venue's page or the Visit COS New Year's Eve listings before you plan around anything.\n\nAnd for the grown-ups, The Broadmoor and Glen Eyrie both list adult-focused events that night.\n\nWhat time does your family ring in the new year? 🕛\n\n---",
+        "image_caption": "Noon Year's Eve in COS: past events were popular, but 2026 details aren't confirmed. Check before you go. 🎉",
+        "posting_time": "5:00 PM MT"
+      },
+      "article": {
+        "filename": "article-05-new-years-eve-with-kids-in-cos-what-to-confirm-before-you-go.html",
+        "headline": "New Year's Eve With Kids in COS: What to Confirm Before You Go",
+        "word_count": 593
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "New Year's Eve With Kids in COS\n\n**Image 5A (X/Twitter — 1200x675)**\nKids in party hats counting down at a bright daytime indoor celebration with balloons and gold and teal streamers, joyful and festive mood, warm lighting, coral and gold palette, clean bottom third for text overlay, no text, no logos, photorealistic illustration style\n\n**Image 5B (Facebook — 1200x630)**\nFamily on a couch in pajamas with sparkling cider glasses and a countdown clock out of focus on the wall, cozy and happy mood, soft teal and gold palette, clean lower third for text overlay, no readable text, no logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "New Year's Eve With Kids in COS\n**Confidence:** MEDIUM-LOW on event specifics (many listings are from prior years; excluded or described as past events)\n- Dec. 31, 2026 is a Thursday\n- Last year (ahead of 2026), KOAA reported two Noon Year's Eve events on a Wednesday in COS: one at John Venezia Park and a sensory-friendly party at We Rock the Spectrum with free food and indoor playground access\n- Pikes Peak Children's Museum has hosted a Noon New Year's Eve starting at 10 a.m. (year not clear in search)\n- Main Event and Dave & Buster's list family NYE parties (year unclear; ticketed)\n- Old Colorado City 'NYE Under the Lights' 7:30 PM to midnight at Colbrunn Court (year unclear)\n- Broadmoor NYE Bash and Glen Eyrie NYE Gala listed for Dec. 31, 2026 — adult-focused\n- Visit COS has a 'New Year's Eve 2026 Events' page\n- No 2026 family-event dates/prices confirmed — copy does not state any as fact\n**Sources:**\n- Visit COS: New Year's Eve 2026 Events — https://www.visitcos.com/events/holidays/new-years-eve/ [OFFICIAL]\n- KOAA: Noon Year's Eve events held in Colorado Springs ahead of 2026 — https://www.koaa.com/around-town/noon-years-eve-events-held-in-colorado-springs-ahead-of-2026",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "New Year's Eve 2026 Events",
+          "url": "https://www.visitcos.com/events/holidays/new-years-eve/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Visit COS"
+        },
+        {
+          "name": "Noon Year's Eve events held in Colorado Springs ahead of 2026",
+          "url": "https://www.koaa.com/around-town/noon-years-eve-events-held-in-colorado-springs-ahead-of-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "KOAA"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

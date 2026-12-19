@@ -1,6 +1,25 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-18
+## Current Run: 2026-12-19
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Page fetches blocked; facts from WebSearch summaries only. CPSC URLs came from search results, pages not opened. Recalls MEDIUM-HIGH; weather MEDIUM (single Axios article); AAP AI statement MEDIUM-HIGH; NYE MEDIUM-LOW (2026 details unconfirmed) |
+| Story History Check | COMPLETE | All 5 NEW (flu, D11 capacity, AAP divorce, StreamerBrightz, Harppa already covered earlier and skipped); Saturday, so no Thursday roundup |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (1 T1, 2 T2, 2 T3); bylines Jamie Rivera [S2,S3,S5], Sarah Morales [S1,S4] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 504-578 words each, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress. `--niche COS` is not a valid folder name; `--niche Parenting` is correct |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Refund/phone contacts for both recalls omitted (single-source); readers pointed to CPSC notices. NYE story states no 2026 dates as fact. Axios weather piece is the only source; no update after Dec 17 found.
+
+---
+
+## Previous Run: 2026-12-18
+
 
 | Step | Status | Notes |
 |------|--------|-------|
