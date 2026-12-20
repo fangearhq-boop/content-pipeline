@@ -1,0 +1,402 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-20",
+  "compiled_at": "2026-12-20T12:07:23.494269+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Australian Open 2027 Wildcards: The Men's Field Is Full, One Women's Spot Remains",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Australian Open 2027 wildcard update: reports say all eight men's singles wildcards are now awarded, with Matthew Dellavedova and Tristan Schoolkate the last two.\n\nOne women's spot remains.\n\nDraw: Jan. 14. Main draw: Jan. 17.\n\n#TennisFanrecap #AusOpen #ATP #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#AusOpen",
+            "#ATP",
+            "#WTA"
+          ],
+          "char_count": 261
+        }
+      ],
+      "facebook": {
+        "long_form": "The Australian Open wildcard picture is nearly complete.\n\nPer Dec. 18 reports, all eight men's singles wildcards have now been awarded, with Australians Matthew Dellavedova and Tristan Schoolkate receiving the last two. On the women's side, Maddison Inglis and Elena Micic got two of the three remaining spots, which leaves one women's wildcard still to be allocated.\n\nEarlier in the week, Cruz Hewitt, the son of Lleyton Hewitt, and Moise Kouame were also handed wildcards, and Alexei Popyrin and Storm Hunter were named too.\n\nThe draw is Jan. 14 and the main draw starts Jan. 17 in Melbourne. Who gets the last women's wildcard?\n\n---",
+        "image_caption": "Dellavedova and Schoolkate reportedly take the last men's Australian Open wildcards. One women's spot is still open.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-01-australian-open-2027-wildcards-men-field-complete.html",
+        "headline": "Australian Open 2027 Wildcards: The Men&#x27;s Field Is Full, One Women&#x27;s Spot Remains",
+        "word_count": 546
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "AO 2027 Wildcards\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Alexei Popyrin\n**Caption overlay:** \"AO 2027 Wildcards\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Alexei Popyrin\n**Caption overlay:** \"AO 2027 Wildcards\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "AO 2027 Wildcards\n**Confidence:** MEDIUM\n- Dec. 18 reports (Tennis Tour Talk summary): all eight men's singles wildcards awarded; last two to Australians Matthew Dellavedova and Tristan Schoolkate (MEDIUM)\n- Maddison Inglis and Elena Micic received two of the three remaining women's wildcards; one women's wildcard still to be allocated (MEDIUM)\n- Dec. 15: Cruz Hewitt (Lleyton Hewitt's son) and Moise Kouame handed wildcards (Al Jazeera headline); Popyrin and Storm Hunter also named, lifting Australian wildcard count to 15 (Tennis Majors headline) (MEDIUM)\n- Tournament runs Jan. 17-31; draw Jan. 14 (search summary, consistent with Dec 17 coverage)",
+        "sources": "- Sources disagree on how many wildcards remain in older items; copy uses the Dec. 18 count and attributes it\n**Sources:**\n- Tennis Tour Talk: AO 2027 Wildcards For Matthew Dellavedova, Tristan Schoolkate, Maddison Inglis And Elena Micic — https://tennistourtalk.com/139925/ao-2027-wildcards-for-matthew-dellavedova-tristan-schoolkate-maddison-inglis-and-elena-micic\n- Tennis Majors: Cruz Hewitt, Popyrin and Hunter get Australian Open 2027 wildcards — https://www.tennismajors.com/atp/cruz-hewitt-popyrin-and-hunter-get-australian-open-2027-wildcards-lifting-the-australian-count-to-15-868386.html\n- Al Jazeera: Moise Kouame and Lleyton Hewitt's son Cruz handed Australian Open wildcards — https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards"
+      },
+      "sources": [
+        {
+          "name": "AO 2027 Wildcards For Matthew Dellavedova, Tristan Schoolkate, Maddison Inglis And Elena Micic",
+          "url": "https://tennistourtalk.com/139925/ao-2027-wildcards-for-matthew-dellavedova-tristan-schoolkate-maddison-inglis-and-elena-micic",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Tour Talk"
+        },
+        {
+          "name": "Cruz Hewitt, Popyrin and Hunter get Australian Open 2027 wildcards",
+          "url": "https://www.tennismajors.com/atp/cruz-hewitt-popyrin-and-hunter-get-australian-open-2027-wildcards-lifting-the-australian-count-to-15-868386.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Majors"
+        },
+        {
+          "name": "Moise Kouame and Lleyton Hewitt's son Cruz handed Australian Open wildcards",
+          "url": "https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "United Cup 2027: Dates, Venues and What We Know About the Field",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "The 2027 United Cup opens Jan. 1: 18 nations, six groups, Perth and Sydney.\n\nGreat Britain is in Group D with France and Australia, per the LTA, and Emma Raducanu is in the squad.\n\nFinal: Jan. 10 in Sydney.\n\n#TennisFanrecap #UnitedCup #ATP #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#UnitedCup",
+            "#ATP",
+            "#WTA"
+          ],
+          "char_count": 244
+        }
+      ],
+      "facebook": {
+        "long_form": "The United Cup is almost here.\n\nThe fifth edition runs Jan. 1-10, 2027, with 18 nations split into six round-robin groups. Group matches are played in Perth and Sydney, and Sydney is also set to host the semifinals on Jan. 9 and the final on Jan. 10, according to TSN.\n\nThe LTA says Great Britain has been drawn in Group D with France and host Australia, and Emma Raducanu is in the squad. Other reported names include Felix Auger-Aliassime and Victoria Mboko for Canada and Stefanos Tsitsipas and Maria Sakkari for Greece.\n\nGroup lineups differ between sources, so check unitedcup.com for the official draw. Which team are you watching?\n\n---",
+        "image_caption": "United Cup 2027: Jan. 1-10, Perth and Sydney, 18 nations. Great Britain is in Group D with France and Australia.",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-02-united-cup-2027-what-to-know-perth-sydney.html",
+        "headline": "United Cup 2027: Dates, Venues and What We Know About the Field",
+        "word_count": 506
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "United Cup 2027\n\n#### Image 3 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Emma Raducanu\n**Caption overlay:** \"United Cup 2027\"\n**Status:** not_started\n\n#### Image 4 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Emma Raducanu\n**Caption overlay:** \"United Cup 2027\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "United Cup 2027\n**Confidence:** MEDIUM\n- Fifth United Cup: Jan. 1-10, 2027; 18 nations in six round-robin groups (search summary of tournament guide) (MEDIUM)\n- Perth (RAC Arena) hosts Groups A, C and E; Sydney (Ken Rosewall Arena) hosts B, D and F (MEDIUM, single guide)\n- Sydney hosts the semifinals Jan. 9 and final Jan. 10 (TSN schedule) (MEDIUM)\n- LTA: Great Britain drawn in Group D with France and host Australia; Emma Raducanu in the squad (HIGH for draw per LTA headline)\n- Reported: Holger Rune leads Denmark on its debut; Canada's roster includes Felix Auger-Aliassime and Victoria Mboko; Greece includes Tsitsipas and Sakkari (Tennis Tour Talk) (MEDIUM)\n- CONFLICT: Group A and USA group compositions differ between sources; excluded from copy\n- No official unitedcup.com 2027 draw page was retrieved\n**Sources:**\n- LTA: GB drawn against France and Australia with Emma Raducanu and Arthur Fery set to star — https://www.lta.org.uk/fan-zone/united-cup/gb-drawn-against-france-and-australia-with-emma-raducanu-and-arthur-fery-set-to-star/ [OFFICIAL]\n- TSN: 2027 United Cup tennis schedule — https://www.tsn.ca/tennis/article/2027-united-cup-tennis-schedule/\n- Tennis Tour Talk: Auger-Aliassime, Mboko, Tsitsipas & Sakkari Set To Light Up Australia At United Cup 2027 — https://tennistourtalk.com/138801/auger-aliassime-mboko-tsitsipas-sakkari-set-to-light-up-australia-at-united-cup-2027",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "GB drawn against France and Australia with Emma Raducanu and Arthur Fery set to star",
+          "url": "https://www.lta.org.uk/fan-zone/united-cup/gb-drawn-against-france-and-australia-with-emma-raducanu-and-arthur-fery-set-to-star/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "LTA"
+        },
+        {
+          "name": "2027 United Cup tennis schedule",
+          "url": "https://www.tsn.ca/tennis/article/2027-united-cup-tennis-schedule/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TSN"
+        },
+        {
+          "name": "Auger-Aliassime, Mboko, Tsitsipas & Sakkari Set To Light Up Australia At United Cup 2027",
+          "url": "https://tennistourtalk.com/138801/auger-aliassime-mboko-tsitsipas-sakkari-set-to-light-up-australia-at-united-cup-2027",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Tour Talk"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Iga Swiatek Skips the United Cup for the First Time and Opens 2027 in Brisbane",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Iga Swiatek will open 2027 at the Brisbane International (WTA 500) and skip the United Cup, the first time she has missed the team event since it launched.\n\nOne report says the plan was set with the Australian Open in mind.\n\n#TennisFanrecap #Swiatek #BrisbaneInternational #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Swiatek",
+            "#BrisbaneInternational",
+            "#WTA"
+          ],
+          "char_count": 277
+        }
+      ],
+      "facebook": {
+        "long_form": "Iga Swiatek has changed her January routine.\n\nShe will start her 2027 season at the Brisbane International, a WTA 500, and she will not play the United Cup. Reports say that is the first time she has missed the team event since it began.\n\nOne report says the choice was made with her team around her preparation plan and the Australian Open. The WTA lists Rybakina and Naomi Osaka among the other stars starting in Brisbane, and organisers say seven top-10 players are expected.\n\nDates differ slightly between outlets, so check the official schedule. Will the early-season switch help her in Melbourne?\n\n---",
+        "image_caption": "Swiatek will open 2027 in Brisbane and skip the United Cup for the first time since the event launched.",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-swiatek-skips-united-cup-opens-2027-in-brisbane.html",
+        "headline": "Iga Swiatek Skips the United Cup for the First Time and Opens 2027 in Brisbane",
+        "word_count": 499
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Swiatek Skips United Cup\n\n#### Image 5 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Iga Swiatek\n**Caption overlay:** \"Swiatek Skips United Cup\"\n**Status:** not_started\n\n#### Image 6 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Iga Swiatek\n**Caption overlay:** \"Swiatek Skips United Cup\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Swiatek Skips United Cup\n**Confidence:** MEDIUM\n- Swiatek will open 2027 at the WTA 500 Brisbane International (WTA headline: Swiatek, Rybakina, Osaka will start 2027 seasons in Brisbane) (HIGH)\n- Will not play the 2027 United Cup, first time since launch (tennis365/tennisuptodate summaries) (MEDIUM)\n- Brisbane dates: Jan. 3-10 per Polish report and Dec 19 coverage; one tennis365 piece lists Jan. 4 start (CONFLICT; copy says opens in the first full week of January)\n- One report: decision made with her team around preparation for Australian Open (MEDIUM, attributed)\n- Organisers say seven top-10 players are set to play Brisbane (MEDIUM)\n- Announcement date Nov. 20 single-source; copy says 'in November'\n**Sources:**\n- WTA: Iga Swiatek, Elena Rybakina, Naomi Osaka will start 2027 seasons in Brisbane — https://wtatennis.com/news/4612073/iga-swiatek-elena-rybakina-naomi-osaka-will-start-2027-seasons-in-brisbane [OFFICIAL]\n- tennis365: Iga Swiatek makes huge schedule change as first event of 2027 season confirmed — https://www.tennis365.com/wta-tour/iga-swiatek-huge-schedule-change-first-event-2027-season-confirmed\n- Tennis Up To Date: Iga Swiatek confirms surprise tournament debut — https://tennisuptodate.com/wta/iga-swiatek-confirms-surprise-tournament-debut-as-2027-season-plans-take-shape",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Iga Swiatek, Elena Rybakina, Naomi Osaka will start 2027 seasons in Brisbane",
+          "url": "https://wtatennis.com/news/4612073/iga-swiatek-elena-rybakina-naomi-osaka-will-start-2027-seasons-in-brisbane",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Iga Swiatek makes huge schedule change as first event of 2027 season confirmed",
+          "url": "https://www.tennis365.com/wta-tour/iga-swiatek-huge-schedule-change-first-event-2027-season-confirmed",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennis365"
+        },
+        {
+          "name": "Iga Swiatek confirms surprise tournament debut",
+          "url": "https://tennisuptodate.com/wta/iga-swiatek-confirms-surprise-tournament-debut-as-2027-season-plans-take-shape",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Naomi Osaka Returns to Brisbane as Three Grand Slam Champions Open 2027 There",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Naomi Osaka, Elena Rybakina and Iga Swiatek will all open their 2027 seasons at the Brisbane International, per the WTA.\n\nOsaka returns to the city where her tour comeback began nearly three years ago.\n\n#TennisFanrecap #Osaka #BrisbaneInternational #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Osaka",
+            "#BrisbaneInternational",
+            "#WTA"
+          ],
+          "char_count": 253
+        }
+      ],
+      "facebook": {
+        "long_form": "Brisbane keeps adding star power.\n\nThe WTA says Naomi Osaka, Elena Rybakina and Iga Swiatek will all start their 2027 seasons at the Brisbane International. Osaka is heading back to the city where she made her WTA comeback nearly three years ago, according to the WTA's report.\n\nOrganisers say seven top-10 players are set to play, and a separate tennis365 report says Mirra Andreeva has a chance to overtake Rybakina at No. 1 there. Sources differ on the current ranking, so check the official list.\n\nWho is your pick to win in Brisbane?\n\n---",
+        "image_caption": "Osaka, Rybakina and Swiatek will all start 2027 in Brisbane, per the WTA.",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-osaka-rybakina-swiatek-start-2027-in-brisbane.html",
+        "headline": "Naomi Osaka Returns to Brisbane as Three Grand Slam Champions Open 2027 There",
+        "word_count": 480
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Osaka Brisbane Return\n\n#### Image 7 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Naomi Osaka\n**Caption overlay:** \"Osaka Brisbane Return\"\n**Status:** not_started\n\n#### Image 8 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Naomi Osaka\n**Caption overlay:** \"Osaka Brisbane Return\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Osaka Brisbane Return\n**Confidence:** MEDIUM\n- WTA headline: Swiatek, Rybakina, Osaka will start 2027 seasons in Brisbane (HIGH)\n- Search summary: Osaka returning to the city where she made her WTA comeback nearly three years ago (MEDIUM, attributed to WTA article summary)\n- Organisers: seven top-10 players; opening week also United Cup and WTA 250 ASB Classic Auckland (MEDIUM)\n- tennis365 headline: Andreeva has chance to topple Rybakina at No. 1 as Brisbane reveals field (HIGH for headline)\n- CONFLICT: sources differ on Rybakina's current ranking (No. 1 vs No. 3); copy avoids stating ranking beyond the headline\n- Rybakina is the 2026 Australian Open champion (verified in prior history)\n**Sources:**\n- WTA: Iga Swiatek, Elena Rybakina, Naomi Osaka will start 2027 seasons in Brisbane — https://wtatennis.com/news/4612073/iga-swiatek-elena-rybakina-naomi-osaka-will-start-2027-seasons-in-brisbane [OFFICIAL]\n- WTA: Elena Rybakina, Mirra Andreeva, Aryna Sabalenka headline loaded Brisbane field — https://wtatennis.com/news/4621171/elena-rybakina-mirra-andreeva-aryna-sabalenka-headline-loaded-brisbane-field [OFFICIAL]\n- tennis365: Mirra Andreeva has chance to topple Elena Rybakina at No 1 as Brisbane reveals stacked field — https://www.tennis365.com/wta-tour/mirra-andreeva-chance-topple-elena-rybakina-no-1-brisbane-reveals-stacked-field",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Iga Swiatek, Elena Rybakina, Naomi Osaka will start 2027 seasons in Brisbane",
+          "url": "https://wtatennis.com/news/4612073/iga-swiatek-elena-rybakina-naomi-osaka-will-start-2027-seasons-in-brisbane",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Elena Rybakina, Mirra Andreeva, Aryna Sabalenka headline loaded Brisbane field",
+          "url": "https://wtatennis.com/news/4621171/elena-rybakina-mirra-andreeva-aryna-sabalenka-headline-loaded-brisbane-field",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Mirra Andreeva has chance to topple Elena Rybakina at No 1 as Brisbane reveals stacked field",
+          "url": "https://www.tennis365.com/wta-tour/mirra-andreeva-chance-topple-elena-rybakina-no-1-brisbane-reveals-stacked-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "tennis365"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Kyrgios and Serena Williams: What We Know About the Last Australian Open Wildcards",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Nick Kyrgios reportedly will not play Australian Open singles in 2027 after missing out on a wildcard; a doubles wildcard is still possible.\n\nOne women's wildcard remains, and Serena Williams has not been confirmed.\n\nDraw: Jan. 14.\n\n#TennisFanrecap #AusOpen #Kyrgios #Serena",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#AusOpen",
+            "#Kyrgios",
+            "#Serena"
+          ],
+          "char_count": 274
+        }
+      ],
+      "facebook": {
+        "long_form": "Two big wildcard questions are still hanging over Melbourne.\n\nReports say Nick Kyrgios will not feature in men's singles at the 2027 Australian Open after missing out on a wildcard, though he could still be given one for doubles. With the men's wildcards all awarded, that door appears closed in singles.\n\nOn the women's side, one wildcard remains. Serena Williams was earlier reported as a possible candidate, but nothing has been confirmed.\n\nThe draw is Jan. 14. Would you like to see Serena get the last spot?\n\n---",
+        "image_caption": "Kyrgios reportedly misses out on a singles wildcard. One women's wildcard is still open and Serena Williams is unconfirmed.",
+        "posting_time": "9:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-kyrgios-serena-williams-last-australian-open-wildcard-what-we-know.html",
+        "headline": "Kyrgios and Serena Williams: What We Know About the Last Australian Open Wildcards",
+        "word_count": 511
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Kyrgios and Serena Wildcards\n\n#### Image 9 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Nick Kyrgios\n**Caption overlay:** \"Kyrgios and Serena Wildcards\"\n**Status:** not_started\n\n#### Image 10 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Nick Kyrgios\n**Caption overlay:** \"Kyrgios and Serena Wildcards\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Kyrgios and Serena Wildcards\n**Confidence:** MEDIUM\n- Dec. 18 summary: Kyrgios will not feature in men's singles after missing out on a wildcard; could still be given a doubles wildcard (MEDIUM)\n- Al-Ahram headline: Kyrgios misses Australian Open wildcard, door open for Serena\n- Serena Williams earlier reported as likely candidate; no confirmation found (MEDIUM/LOW; do not state as fact)\n- One women's singles wildcard remains; men's full (MEDIUM)\n- Dec. 17 coverage: Serena, Venus, Kyrgios, Draper unconfirmed at that time\n- Draw Jan. 14; main draw Jan. 17; event Jan. 17-31\n**Sources:**\n- Al-Ahram: Tennis: Kyrgios misses Australian Open wildcard, door open for Serena — https://english.ahram.org.eg/News/586168.aspx\n- Tennis Up To Date: Australian Open confirms five more wildcards as Serena Williams, Kyrgios and Draper remain unconfirmed — https://tennisuptodate.com/tennis-news/australian-open-confirms-five-more-wildcards-as-serena-williams-kyrgios-and-draper-remain-unconfirmed\n- Tennis Tour Talk: AO 2027 Wildcards For Matthew Dellavedova, Tristan Schoolkate, Maddison Inglis And Elena Micic — https://tennistourtalk.com/139925/ao-2027-wildcards-for-matthew-dellavedova-tristan-schoolkate-maddison-inglis-and-elena-micic",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Tennis: Kyrgios misses Australian Open wildcard, door open for Serena",
+          "url": "https://english.ahram.org.eg/News/586168.aspx",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Al-Ahram"
+        },
+        {
+          "name": "Australian Open confirms five more wildcards as Serena Williams, Kyrgios and Draper remain unconfirmed",
+          "url": "https://tennisuptodate.com/tennis-news/australian-open-confirms-five-more-wildcards-as-serena-williams-kyrgios-and-draper-remain-unconfirmed",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "AO 2027 Wildcards For Matthew Dellavedova, Tristan Schoolkate, Maddison Inglis And Elena Micic",
+          "url": "https://tennistourtalk.com/139925/ao-2027-wildcards-for-matthew-dellavedova-tristan-schoolkate-maddison-inglis-and-elena-micic",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Tour Talk"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

@@ -1,6 +1,24 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-19
+## Current Run: 2026-12-20
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Page fetches blocked (tennisuptodate.com, tennis365.com, tennistourtalk.com not resolvable); facts from WebSearch summaries only; single-source/conflicting items attributed or excluded |
+| Story History Check | COMPLETE | S1, S3, S4, S5 FOLLOW-UP; S2 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories, all T2; bylines Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280), 5 FB long-form + 5 captions, 10 image concepts |
+| Articles (5) | COMPLETE | 411-465 words each, no figure blocks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | both xlsx generated; posting-window warnings (pre-existing format mismatch) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress |
+| Story History | COMPLETE | |
+
+- **Editor flags:** United Cup 2027 group compositions conflict across sources (only GB Group D per LTA used); Brisbane start date Jan 3 vs Jan 4 differs; Rybakina ranking conflicts (omitted); Serena Williams wildcard unconfirmed.
+
+---
+
+## Previous Run: 2026-12-19
 
 | Step | Status | Notes |
 |------|--------|-------|
