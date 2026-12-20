@@ -11413,3 +11413,6 @@ Each day's stories are appended at the top (newest first).
 - **Angle:** RECAP LONGFORM — session result, clock, Cubs frozen, farm, Brewers gap.
 - **Tier:** 1 (recap)
 - **Content Produced:** X Text Post (1 post — 9:30 PM CT, 943 chars, recap_longform)
+
+## 2026-12-20 (Sunday — Off day, Lockout Day 19)
+- No stories. Silent day: no source <24h old; no new CBA session since Dec 17. No filler produced.
