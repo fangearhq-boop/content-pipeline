@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 21, 2026
+
+| 2026-12-21 | United Cup 2027 Groups Set: Gauff, Raducanu and Rune Headline the 18-Nation Field | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-21 | Emma Raducanu Set for United Cup Return With Great Britain After Shin Stress Fracture | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 21 S1 United Cup draw) |
+| 2026-12-21 | Matteo Berrettini Withdraws From the 2027 Australian Open With an Elbow Injury | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-21 | ASB Classic 2027 Entry Lists: Tommy Paul and Jakub Mensik Lead the Men, Svitolina Defends for the Women | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-21 | Zverev Reportedly Skips the 2027 United Cup and Plans to Open His Season at the Australian Open | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+
+---
+
 ## December 20, 2026
 
 | 2026-12-20 | AO 2027 Wildcards — Reports from Dec. 18 say all eight men's singles wildcards for the 2027 Australian Open have been awarded, with one women's singles wildcard still to be allocated. Sources: tennistourtalk.com, tennismajors.com, aljazeera.com | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 17 wildcard watch) |

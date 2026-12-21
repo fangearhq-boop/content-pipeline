@@ -1,0 +1,391 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-21",
+  "compiled_at": "2026-12-21T12:08:01.875490+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "United Cup 2027 Groups Set: Gauff, Raducanu and Rune Headline the 18-Nation Field",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "The 2027 United Cup draw is set: 18 nations, Perth and Sydney, Jan. 1-10.\n\nGreat Britain lands in Group D with France and host Australia. Coco Gauff and Ben Shelton are reported to lead the U.S.\n\n#TennisFanrecap #UnitedCup #ATP #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#UnitedCup",
+            "#ATP",
+            "#WTA"
+          ],
+          "char_count": 232
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2027 United Cup draw has been made, and 18 nations will split into groups across Perth and Sydney from Jan. 1-10.\n\nGreat Britain was drawn into Group D with France and host nation Australia, with group matches in Sydney. The LTA names Emma Raducanu and Arthur Fery among its headline players. Tennis Up To Date reports that Coco Gauff and Ben Shelton lead the United States, and that Holger Rune headlines Denmark on its debut.\n\nTwo notable names are reportedly missing: Iga Swiatek is said to be skipping the event for Brisbane, and one report flags Alexander Zverev as absent. We have attributed the group details to the outlets reporting them, so check the official United Cup site for the full lineup.\n\nWhich group do you think is the toughest?\n\n---",
+        "image_caption": "United Cup 2027 draw: 18 nations, Perth and Sydney, Jan. 1-10. Great Britain is in Group D with France and Australia.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-01-united-cup-2027-groups-set-gauff-shelton-raducanu-rune.html",
+        "headline": "United Cup 2027 Groups Set: Gauff, Raducanu and Rune Headline the 18-Nation Field",
+        "word_count": 494
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "United Cup 2027 Groups Set\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Coco Gauff\n**Caption overlay:** \"United Cup 2027 Groups Set\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Coco Gauff\n**Caption overlay:** \"United Cup 2027 Groups Set\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "United Cup 2027 Groups Set: Gauff, Raducanu and Rune Headline the 18-Nation Field\n**Confidence:** MEDIUM\n- United Cup 2027 draw made: 18 nations split across Perth and Sydney, Jan. 1-10, 2027 (MEDIUM - Tennis Up To Date, Azat; two outlets agree)\n- Great Britain in Group D with France and host Australia; Group D played in Sydney Jan. 2-6 (HIGH on group - LTA + Azat; MEDIUM on dates - LTA only)\n- Tennis Up To Date: Coco Gauff and Ben Shelton lead the United States, drawn in Group A with Croatia and Kazakhstan - single source, attributed (MEDIUM)\n- Holger Rune reported leading Denmark on its debut; Felix Auger-Aliassime and Victoria Mboko reported for Canada - attributed (MEDIUM)\n- Iga Swiatek reported skipping for Brisbane; one report also lists Alexander Zverev as absent - attributed (MEDIUM)\n- Format per one report: group winners in each city plus best-performing runner-up advance to quarterfinals - not independently verified\n**Sources:**\n- Tennis Up To Date: United Cup 2027 groups confirmed as Coco Gauff, Holger Rune and Emma Raducanu headline field — https://tennisuptodate.com/tennis-news/united-cup-2027-groups-confirmed-as-coco-gauff-holger-rune-and-emma-raducanu-headline-star-studded-field\n- LTA: GB drawn against France and Australia with Emma Raducanu and Arthur Fery set to star — https://www.lta.org.uk/fan-zone/united-cup/gb-drawn-against-france-and-australia-with-emma-raducanu-and-arthur-fery-set-to-star/\n- Azat: United Cup 2027 draw finalizes field for January tournament — https://azat.tv/en/united-cup-2027-draw-field-announcement/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "United Cup 2027 groups confirmed as Coco Gauff, Holger Rune and Emma Raducanu headline field",
+          "url": "https://tennisuptodate.com/tennis-news/united-cup-2027-groups-confirmed-as-coco-gauff-holger-rune-and-emma-raducanu-headline-star-studded-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "GB drawn against France and Australia with Emma Raducanu and Arthur Fery set to star",
+          "url": "https://www.lta.org.uk/fan-zone/united-cup/gb-drawn-against-france-and-australia-with-emma-raducanu-and-arthur-fery-set-to-star/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "LTA"
+        },
+        {
+          "name": "United Cup 2027 draw finalizes field for January tournament",
+          "url": "https://azat.tv/en/united-cup-2027-draw-field-announcement/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Azat"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Emma Raducanu Set for United Cup Return With Great Britain After Shin Stress Fracture",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Emma Raducanu is reported to end her injury layoff at the United Cup.\n\nSidelined since June with a shin stress fracture, she is set to return for Great Britain in Sydney, where Group D faces France and Australia.\n\n#TennisFanrecap #Raducanu #UnitedCup #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Raducanu",
+            "#UnitedCup",
+            "#WTA"
+          ],
+          "char_count": 255
+        }
+      ],
+      "facebook": {
+        "long_form": "Great Britain's United Cup squad is out, and Emma Raducanu is at the center of it.\n\nThe LTA names Raducanu and Arthur Fery as headline players, alongside Francesca Jones, Jan Choinski, Olivia Nicholls and Neal Skupski. Reports say Raducanu has been sidelined since June with a stress fracture of the shin and will make her comeback in Sydney in the first days of 2027.\n\nGreat Britain is in Group D with France and host nation Australia, with group play in Sydney from Jan. 2-6. Her return would come about two weeks before the Australian Open main draw starts on Jan. 17.\n\nHow much would you expect from her in a first match back?\n\n---",
+        "image_caption": "Raducanu is set to return from a shin stress fracture at the United Cup in Sydney. Great Britain is in Group D with France and Australia.",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-02-raducanu-targets-united-cup-return-after-shin-stress-fracture.html",
+        "headline": "Emma Raducanu Set for United Cup Return With Great Britain After Shin Stress Fracture",
+        "word_count": 572
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Emma Raducanu Set for United Cup Return \n\n#### Image 3 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Emma Raducanu\n**Caption overlay:** \"Emma Raducanu Set for United Cup Return \"\n**Status:** not_started\n\n#### Image 4 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Emma Raducanu\n**Caption overlay:** \"Emma Raducanu Set for United Cup Return \"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Emma Raducanu Set for United Cup Return With Great Britain After Shin Stress Fracture\n**Confidence:** MEDIUM\n- LTA squad listing: Raducanu and Arthur Fery as headline players; also Francesca Jones, Jan Choinski, Olivia Nicholls, Neal Skupski (MEDIUM - one federation page via search summary)\n- Raducanu sidelined since June with a shin stress fracture; comeback planned for Great Britain in Sydney in the first days of 2027 (MEDIUM - TNT Sports/LTA summary)\n- Fery described as British No. 1 and Wimbledon semifinalist in search summary - single source, copy attributes to LTA coverage\n- Group D (GB, France, Australia) plays in Sydney Jan. 2-6 (MEDIUM)\n- Several search results about Raducanu at United Cup were from the 2026 edition and were excluded\n**Sources:**\n- LTA: GB drawn against France and Australia with Emma Raducanu and Arthur Fery set to star — https://www.lta.org.uk/fan-zone/united-cup/gb-drawn-against-france-and-australia-with-emma-raducanu-and-arthur-fery-set-to-star/\n- TNT Sports: Emma Raducanu return date set as Brit closes in on long-awaited comeback at United Cup — https://www.tntsports.co.uk/tennis/emma-raducanu-injury-comeback-return-date-set_sto23353820/story.shtml",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "GB drawn against France and Australia with Emma Raducanu and Arthur Fery set to star",
+          "url": "https://www.lta.org.uk/fan-zone/united-cup/gb-drawn-against-france-and-australia-with-emma-raducanu-and-arthur-fery-set-to-star/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "LTA"
+        },
+        {
+          "name": "Emma Raducanu return date set as Brit closes in on long-awaited comeback at United Cup",
+          "url": "https://www.tntsports.co.uk/tennis/emma-raducanu-injury-comeback-return-date-set_sto23353820/story.shtml",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TNT Sports"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Matteo Berrettini Withdraws From the 2027 Australian Open With an Elbow Injury",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Matteo Berrettini will miss the 2027 Australian Open.\n\nHe announced the decision on Instagram Stories. Reports cite an elbow injury that is not yet at 100%, though one outlet points to a recurring oblique issue.\n\nMain draw begins Jan. 17.\n\n#TennisFanrecap #Berrettini #AusOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Berrettini",
+            "#AusOpen"
+          ],
+          "char_count": 276
+        }
+      ],
+      "facebook": {
+        "long_form": "Matteo Berrettini has withdrawn from the 2027 Australian Open.\n\nThe Italian announced the news on Instagram Stories, and ATP staff reported that he will not compete. According to Punto de Break, he said the elbow injury he has been carrying is still not at 100 percent, and after meeting with his team and doctors they decided he needs a little more rest. One other outlet points to a recurring oblique injury instead, so reports differ on the cause.\n\nHe also missed the 2026 tournament. Berrettini joins fellow Italian Jannik Sinner on the sidelines for the first Grand Slam of the year, with the main draw set to begin Jan. 17.\n\nWho are you most disappointed to see miss Melbourne?\n\n---",
+        "image_caption": "Berrettini will miss the 2027 Australian Open. He says his elbow still needs more rest.",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-berrettini-withdraws-from-2027-australian-open-elbow-injury.html",
+        "headline": "Matteo Berrettini Withdraws From the 2027 Australian Open With an Elbow Injury",
+        "word_count": 498
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Matteo Berrettini Withdraws From the 202\n\n#### Image 5 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Matteo Berrettini\n**Caption overlay:** \"Matteo Berrettini Withdraws From the 202\"\n**Status:** not_started\n\n#### Image 6 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Matteo Berrettini\n**Caption overlay:** \"Matteo Berrettini Withdraws From the 202\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Matteo Berrettini Withdraws From the 2027 Australian Open With an Elbow Injury\n**Confidence:** MEDIUM\n- Berrettini announced via Instagram Stories he will not play the 2027 Australian Open (HIGH - ATP Tour staff report, Punto de Break)\n- Reason: elbow injury not at 100% after consulting team and doctors; needs more rest (MEDIUM - Punto de Break). Another report cites a recurring oblique injury - CONFLICT, copy flags it\n- He also missed the 2026 Australian Open (abdominal injury per search summary) - MEDIUM\n- Joins Sinner (knee surgery Nov. 24; covered Dec 18) among early withdrawals (HIGH)\n- 2027 AO scheduled Jan. 17-31, Melbourne (MEDIUM - notizie.it summary; main draw Jan. 17 consistent with Dec 19 notes)\n- Tennis365 replacement names (Cilic for Sinner, Shevchenko for Berrettini) single-source - excluded\n**Sources:**\n- ATP Tour: Berrettini Australian Open 2027 withdrawal — https://www.atptour.com/en/news/berrettini-australian-open-2027-withdrawal [OFFICIAL]\n- Punto de Break: Berrettini misses the Australian Open — https://www.puntodebreak.com/en/2026/12/18/berrettini-misses-the-australian-open\n- Tennis365: 2027 Australian Open withdrawals - 5 stars already out — https://www.tennis365.com/tennis-news/2027-australian-open-withdrawals-5-stars-out-jannik-sinner-joined-big-names",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Berrettini Australian Open 2027 withdrawal",
+          "url": "https://www.atptour.com/en/news/berrettini-australian-open-2027-withdrawal",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "ATP Tour"
+        },
+        {
+          "name": "Berrettini misses the Australian Open",
+          "url": "https://www.puntodebreak.com/en/2026/12/18/berrettini-misses-the-australian-open",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Punto de Break"
+        },
+        {
+          "name": "2027 Australian Open withdrawals - 5 stars already out",
+          "url": "https://www.tennis365.com/tennis-news/2027-australian-open-withdrawals-5-stars-out-jannik-sinner-joined-big-names",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "ASB Classic 2027 Entry Lists: Tommy Paul and Jakub Mensik Lead the Men, Svitolina Defends for the Women",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Auckland's 2027 ASB Classic entry lists are out. The event runs Jan. 4-10.\n\nMen: Tommy Paul leads, with Jakub Mensik defending and no top-10 players.\nWomen: Elina Svitolina defends, with Iva Jovic and Alexandra Eala in.\n\n#TennisFanrecap #ASBClassic #ATP #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#ASBClassic",
+            "#ATP",
+            "#WTA"
+          ],
+          "char_count": 258
+        }
+      ],
+      "facebook": {
+        "long_form": "Auckland is shaping up as one of the first stops of the 2027 season.\n\nThe ASB Classic runs Jan. 4-10. On the men's side, Tommy Paul is the top name on the initial list and Jakub Mensik is the defending champion, with Brandon Nakashima, Luciano Darderi, Alejandro Tabilo and Cameron Norrie also listed. According to Tennis365, none of the top 10 will feature.\n\nOn the women's side, Elina Svitolina is the highest-ranked entrant and defending champion, with Iva Jovic and Alexandra Eala also in the field. The WTA says the 32-player draw includes 22 direct entrants, six qualifiers and four wildcards, and the draw is Jan. 2.\n\nThese are provisional lists, so names can change. Who do you want to watch in Auckland?\n\n---",
+        "image_caption": "ASB Classic 2027 entry lists: Paul and Mensik lead the men, Svitolina, Jovic and Eala the women. Jan. 4-10 in Auckland.",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-asb-classic-auckland-2027-entry-lists-paul-mensik-svitolina-eala.html",
+        "headline": "ASB Classic 2027 Entry Lists: Tommy Paul and Jakub Mensik Lead the Men, Svitolina Defends for the Women",
+        "word_count": 498
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "ASB Classic 2027 Entry Lists\n\n#### Image 7 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Elina Svitolina\n**Caption overlay:** \"ASB Classic 2027 Entry Lists\"\n**Status:** not_started\n\n#### Image 8 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Elina Svitolina\n**Caption overlay:** \"ASB Classic 2027 Entry Lists\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "ASB Classic 2027 Entry Lists: Tommy Paul and Jakub Mensik Lead the Men, Svitolina Defends for the Women\n**Confidence:** MEDIUM\n- ASB Classic runs Jan. 4-10, 2027 in Auckland (HIGH - Tennis365 + WTA summary)\n- Men: Tommy Paul top name; Jakub Mensik defending champion; no top-10 men entered; also Brandon Nakashima, Luciano Darderi, Alejandro Tabilo, Cameron Norrie (MEDIUM - Tennis365; Tennis Tour Calendar says 18 players on initial list announced Dec. 16)\n- Tennis Tour Calendar lists Paul at initial entry ranking 13; Tennis365 gives no rankings - ranking omitted from copy\n- Women: Elina Svitolina highest-ranked entrant and defending champion; Iva Jovic and Alexandra Eala also in (HIGH - WTA)\n- WTA: 32-player field = 22 direct entrants + six qualifiers + four wildcards; draw Saturday Jan. 2 (MEDIUM - WTA via search summary)\n- Lists are provisional; seeds set at the draw\n**Sources:**\n- Tennis365: ATP ASB Classic 2027 entry list - Tommy Paul and Jakub Mensik top seeds — https://www.tennis365.com/tennis-news/atp-asb-classic-2027-entry-list-tommy-paul-jakub-mensik\n- WTA: Elina Svitolina, Iva Jovic, Alexandra Eala to begin 2027 seasons in Auckland — https://www.wtatennis.com/news/4621779/elina-svitolina-iva-jovic-alexandra-eala-to-begin-2027-seasons-in-auckland [OFFICIAL]\n- Tennis Tour Calendar: ATP ASB Classic entry list — https://tennistourcalendar.com/atp-asb-classic-entry-list/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Elina Svitolina, Iva Jovic, Alexandra Eala to begin 2027 seasons in Auckland",
+          "url": "https://www.wtatennis.com/news/4621779/elina-svitolina-iva-jovic-alexandra-eala-to-begin-2027-seasons-in-auckland",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "ATP ASB Classic 2027 entry list - Tommy Paul and Jakub Mensik top seeds",
+          "url": "https://www.tennis365.com/tennis-news/atp-asb-classic-2027-entry-list-tommy-paul-jakub-mensik",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "ATP ASB Classic entry list",
+          "url": "https://tennistourcalendar.com/atp-asb-classic-entry-list/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Tour Calendar"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Zverev Reportedly Skips the 2027 United Cup and Plans to Open His Season at the Australian Open",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Alexander Zverev is reported to be skipping the 2027 United Cup.\n\nSwedish and German outlets say the world No. 1 wants a shorter season and plans to open at the Australian Open. No English-language confirmation yet.\n\n#TennisFanrecap #Zverev #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Zverev",
+            "#ATP"
+          ],
+          "char_count": 245
+        }
+      ],
+      "facebook": {
+        "long_form": "Alexander Zverev is reportedly skipping the 2027 United Cup.\n\nA Swedish outlet reports that he made the decision at a press conference during the Vienna event and that he wants a shorter season with more time to recover. A German outlet says the Australian Open, which begins Jan. 17, is his first target of the year as world No. 1, and that his projected schedule includes defending his Roland Garros title and playing the Laver Cup for Team Europe.\n\nWe could not find English-language confirmation, and the schedule details are projections that may change, so we are attributing everything to the outlets reporting it.\n\nWould you rather see top players skip the early events and arrive fresh?\n\n---",
+        "image_caption": "Zverev is reported to be skipping the 2027 United Cup and starting his season at the Australian Open. Reports are non-English and unconfirmed.",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-05-zverev-reportedly-skips-united-cup-2027-targets-australian-open-start.html",
+        "headline": "Zverev Reportedly Skips the 2027 United Cup and Plans to Open His Season at the Australian Open",
+        "word_count": 540
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Zverev Reportedly Skips the 2027 United \n\n#### Image 9 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Alexander Zverev\n**Caption overlay:** \"Zverev Reportedly Skips the 2027 United \"\n**Status:** not_started\n\n#### Image 10 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Alexander Zverev\n**Caption overlay:** \"Zverev Reportedly Skips the 2027 United \"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Zverev Reportedly Skips the 2027 United Cup and Plans to Open His Season at the Australian Open\n**Confidence:** MEDIUM\n- Swedish report (HemSport): Zverev will not play United Cup 2027; said to have announced at a press conference at the Vienna event; wants a shorter season with more recovery time (MEDIUM - single source, non-English)\n- German report (ran.de): United Cup out; Australian Open (Jan. 17-31) is first goal as world No. 1; defends Roland Garros title (May 23-June 6); Laver Cup for Team Europe; Davis Cup qualifier Feb. 5-7 (MEDIUM - projected schedule, may change)\n- Tennis Tour Talk/other: Zverev reported absent in the United Cup draw coverage (Tennis Up To Date via search) - consistent\n- Zverev won Roland Garros and was a US Open finalist in 2026 (story history Sept. 12); Dec. 2026 search summary says he won French Open and US Open - CONFLICT with story-history (US Open finalist) - copy mentions only Roland Garros title\n- No English-language confirmation found - copy attributes everything and flags it\n**Sources:**\n- HemSport: Zverev avstar United Cup 2027 — https://hurbra.se/zverev-united-cup-2027/\n- ran.joyn.de: Zverev 2027 Turnierplan — https://ran.joyn.de/sports/tennis/alexander-zverev-beendet-sensationelles-tennis-jahr2026-das-ist-der-fahrplan-fuer2027-155357\n- Tennis365: Alexander Zverev confirms how many days he will take off — https://www.tennis365.com/tennis-news/alexander-zverev-break-tennis-season-finishes",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Zverev avstar United Cup 2027",
+          "url": "https://hurbra.se/zverev-united-cup-2027/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "HemSport"
+        },
+        {
+          "name": "Zverev 2027 Turnierplan",
+          "url": "https://ran.joyn.de/sports/tennis/alexander-zverev-beendet-sensationelles-tennis-jahr2026-das-ist-der-fahrplan-fuer2027-155357",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "ran.joyn.de"
+        },
+        {
+          "name": "Alexander Zverev confirms how many days he will take off",
+          "url": "https://www.tennis365.com/tennis-news/alexander-zverev-break-tennis-season-finishes",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

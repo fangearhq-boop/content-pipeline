@@ -723,3 +723,7 @@
 ## 2026-12-20 — 0 stories, 0 X posts (insights-tuned, none drafted)
 - Off day, lockout Day 19. Insights snapshot 2026-12-17 (stale 3 days), 11 findings read; nothing drafted so none applied. Zero-post compile valid.
 - Dashboard publish may have skipped (see run output); no fresh news found in 9 queries.
+
+## 2026-12-21 — 2 stories, 2 X posts (insights-tuned)
+- Off day, lockout Day 20. Insights snapshot 2026-12-17 (stale 4 days): applied evening-only, emoji first line, ALL CAPS, stat, recap_longform, 1 hashtag (overrides "3 hashtags" rule — flagged).
+- sports.yahoo.com not fetchable from session; Hummel Triple-A stat line single-sourced. Compile warns recap >280 chars (intentional X Premium long post, as 12-18/12-19).
