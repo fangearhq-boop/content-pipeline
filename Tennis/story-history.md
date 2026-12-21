@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 21, 2026
+
+| 2026-12-21 | United Cup 2027 Groups Set: Gauff, Raducanu and Rune Headline the 18-Nation Field | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-21 | Emma Raducanu Set for United Cup Return With Great Britain After Shin Stress Fracture | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 21 S1 United Cup draw) |
+| 2026-12-21 | Matteo Berrettini Withdraws From the 2027 Australian Open With an Elbow Injury | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-21 | ASB Classic 2027 Entry Lists: Tommy Paul and Jakub Mensik Lead the Men, Svitolina Defends for the Women | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-21 | Zverev Reportedly Skips the 2027 United Cup and Plans to Open His Season at the Australian Open | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+
+---
+
 ## December 19, 2026
 
 | 2026-12-19 | Hobart International 2027 initial entry list (WTA, Dec 17): 21 players; Stearns, Badosa, Sonmez named; defending champ Cocciaretto; second WTA 250 of season; main draw Jan 11-16 (sources vary on qualifying dates). Sources: wtatennis.com, tennistourtalk.com | T2 | X×1, FB, Article | Elena Voss; NEW STORY |

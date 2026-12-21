@@ -1,6 +1,24 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-19
+## Current Run: 2026-12-21
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Page fetches blocked (atptour.com, wtatennis.com, lta.org.uk, tennisuptodate.com not resolvable); facts from WebSearch summaries only; single-source/conflicting items attributed |
+| Story History Check | COMPLETE | S1, S3, S4, S5 NEW; S2 FOLLOW-UP (S1 United Cup draw) |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories, all T2; bylines Ryan Calloway [S1,S4], Elena Voss [S2,S5], Marcus Cole [S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280), 5 FB long-form + 5 captions, 10 image concepts |
+| Articles (5) | COMPLETE | 414-491 words each, no figure blocks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; both xlsx generated; posting-window warnings (pre-existing format mismatch) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress; need network allowlist for fanrumor.com or manual upload |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Zverev United Cup skip is from Swedish/German outlets only (no English confirmation). U.S. Group A / Croatia / Kazakhstan and Denmark/Canada rosters single-source (Tennis Up To Date). Berrettini injury cause conflicts (elbow vs oblique). Raducanu/Fery details from LTA summary only.
+
+---
+
+## Previous Run: 2026-12-19
 
 | Step | Status | Notes |
 |------|--------|-------|
