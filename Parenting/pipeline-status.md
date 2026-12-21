@@ -1,6 +1,24 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-19
+## Current Run: 2026-12-21
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Page fetches blocked; facts from WebSearch summaries only. Most recall/toy-safety/AAP topics already covered Dec 12-19, so stories are new angles. No D11/D20/D49 news found for December. Monday, so no Thursday roundup |
+| Story History Check | COMPLETE | All 5 NEW/new-angle (S4 FOLLOW-UP to Dec 14/18 winter break coverage) |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (1 T1, 2 T2, 2 T3); bylines Jamie Rivera [S1,S4,S5], Sarah Morales [S2,S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 507-583 words each, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress. `--niche COS` is not a valid folder name; `--niche Parenting` is correct |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Holiday closure details (zoo Dec 24, North Pole, PPLD, city offices) come from listings/policies, not 2026 notices; city weekday notices conflict. USOPM winter-break openings conflict across pages. TreeCycle 2026 dates NOT found (2024 pattern only). AAP UTI guideline publication date conflicts (Sept 28 vs Oct); guideline text not opened.
+
+---
+
+## Previous Run: 2026-12-19
 
 | Step | Status | Notes |
 |------|--------|-------|

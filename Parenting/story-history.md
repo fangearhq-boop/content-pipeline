@@ -2,6 +2,16 @@
 
 ---
 
+## December 21, 2026
+
+| 2026-12-21 | COS Winter Break Closures: What to Confirm Before Christmas Eve and Christmas Day — Zoo lights, the North Pole, libraries and city offices all have holiday schedules. Here's what we could confirm and what to double-check. Sources: www.visitcos.com, www.uchealth.org, ppld.org, coloradosprings.gov | T1 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-21 | AAP's Updated UTI Guideline for Young Children: What Parents Should Know — The American Academy of Pediatrics now covers children from 8 days to 5 years old and favors shorter antibiotic courses for most. Sources: www.aap.org, www.healthychildren.org, www.healio.com | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-21 | Winter Break Day One: An Honest Schedule for COS Parents — Schools are out and the snack requests have started. Here's a realistic plan that leaves room for the chaos. Sources: www.d49.org, springsmag.com, ppld.org | T3 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-21 | COS Winter Break Activities After Christmas: Museum Days, Swim Camp and Lights Through Jan. 1 — A few COS options run into the week after Christmas. Confirm hours first, because some listings conflict. Sources: usopm.org, www.uchealth.org, happeningnext.com, springsmag.com | T2 | X×1, FB, Article | Jamie Rivera; FOLLOW-UP (Dec 14 winter break overview; Dec 18 winter break activities) |
+| 2026-12-21 | Christmas Tree Recycling in COS: What to Know About TreeCycle Before You Drag It to the Curb — TreeCycle has been a free, donation-supported option in past seasons. We couldn't confirm 2026 dates, so here's how to check. Sources: www.koaa.com, gazette.com, www.yahoo.com | T3 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
+---
+
 ## December 19, 2026
 
 | 2026-12-19 | "I Spy a Fly" board book recall — Make Believe Ideas, ~17,200 copies; fly wings detach (choking); ISBN 9781836422594 / 9781836427131; sold Oct 2024–Jul 2026; no injuries; announced Dec 10; CPSC URL from search (page not opened); sources cpsc.gov, fox5atlanta.com | T1 | X×1, FB, Article | Sarah Morales; NEW STORY |
