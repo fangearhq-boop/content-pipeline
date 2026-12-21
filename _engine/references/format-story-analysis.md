@@ -14,6 +14,17 @@
 
 ---
 
+## Insights Applied (when the niche has an insights file)
+
+Apply the style guardrail (d468) FIRST. Only then list each remaining `significant_findings` entry and how it changed today's drafts.
+- Never apply anything in `withheld_findings`. Those contrasts reward caps or countdown wording and are measured only.
+- A stat finding (such as `has_stat=True`) means verified game, rate or contract stats only. Never count days or hours to a deadline, never a roster count ("N starters"), and never add a count just to satisfy an insight. A stat goes in only if the fact-check verifies it.
+- Never apply an insight that rewards caps, emphasis or absolutes on numbers, counts, status, time or deadline words, or countdown hooks, even if it is listed in `significant_findings`. An older insights file may still list `has_allcaps=True` WINNER: record it as `withheld (d468)` and do not use it.
+- Caps and emphasis go only on claim-free words: a team name, FINAL, or a section label that states no fact.
+- This guardrail outranks the rule that a `significant_findings` entry overrides brand voice. Insights tune style; they never make a claim louder.
+
+---
+
 ## Story Details
 
 ### STORY 1: {STORY_TITLE}
