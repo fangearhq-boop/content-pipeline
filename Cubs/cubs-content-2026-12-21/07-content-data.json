@@ -1,0 +1,84 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-21",
+  "compiled_at": "2026-12-21T09:09:42.058586+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Cubs Sign OF Cooper Hummel (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "Minor-league deal with spring training invite; lockout-proof depth move.",
+      "posting_window": "6:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "⚾ NEW CUB: OF Cooper Hummel is back from Japan on a minor-league deal with a spring training invite, per The Athletic's Will Sammon.\n\nThe 32-year-old has a .920 OPS and 50 HR in 374 Triple-A games. A minors deal, so the lockout can't block it. DEPTH MOVE.\n\n#Cubs",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 262
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Nightly Recap Longform — Lockout Day 20 (Tier 1)",
+      "tier": 0,
+      "status": "",
+      "angle": "Digest of clock, Cubs frozen, Hummel, farm, Brewers gap.",
+      "posting_window": "9:30 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "🔒 Cubs & Lockout — Dec. 21 Nightly Recap\n\n— THE SESSION —\nNo bargaining since Dec. 17, the last session of 2026. Core economics, including MLB's salary-cap proposal, were not discussed, and no date is set for the next round.\n\n— THE CLOCK —\nDay 20 of the lockout. Opening Day is ~94 days away. Reporting expects this to run into 2027; the last CBA fight didn't end until March 10, 2022.\n\n— CUBS IN THE FREEZE —\nPre-lockout work is done: Rogers ($120M), Sato ($120M), Itoh ($8M). Ian Happ is still unsigned. Minor-league deals are the only moves allowed, like OF Cooper Hummel (.920 OPS, 50 HR at Triple-A) joining on a spring training invite.\n\n— ON THE FARM —\nOF Josiah Hartshorn is No. 1 in Prospects Live's new Cubs top 30.\n\n— THE RIVAL NEXT DOOR —\nThe Brewers are the reigning World Series champs at 103-59. The gap is real.\n\nQuiet night. See you when baseball is back.\n\n#Cubs",
+          "posting_time": "9:30 PM CT",
+          "tweet_type": "recap_longform",
+          "hashtags": [
+            "#Cubs"
+          ],
+          "char_count": 878
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 2,
+    "x_posts_count": 2,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [
+      "Story 2, Post 2: 878 chars (over 280 limit)"
+    ],
+    "warnings": [],
+    "missing_files": []
+  }
+}

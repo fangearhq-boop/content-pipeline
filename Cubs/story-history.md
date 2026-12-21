@@ -11416,3 +11416,15 @@ Each day's stories are appended at the top (newest first).
 
 ## 2026-12-20 (Sunday — Off day, Lockout Day 19)
 - No stories. Silent day: no source <24h old; no new CBA session since Dec 17. No filler produced.
+
+## 2026-12-21 (Monday — Off day, Lockout Day 20)
+
+### STORY 1: Cubs Sign OF Cooper Hummel (minors + ST invite)
+- **Angle:** NEW STORY — 32-year-old back from Japan (Yokohama DeNA); .920 OPS, 50 HR in 374 Triple-A games; lockout-proof minors deal.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 262 chars)
+
+### STORY 2: Nightly Recap Longform — Lockout Day 20
+- **Angle:** RECAP LONGFORM — no talks since Dec 17, clock, Cubs frozen, Hummel, farm, Brewers gap.
+- **Tier:** 1 (recap)
+- **Content Produced:** X Text Post (1 post — 9:30 PM CT, 878 chars, recap_longform)
