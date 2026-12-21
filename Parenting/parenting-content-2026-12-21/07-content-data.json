@@ -1,0 +1,454 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-21",
+  "compiled_at": "2026-12-21T12:12:19.464008+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "COS Winter Break Closures: What to Confirm Before Christmas Eve and Christmas Day",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "COS families: the zoo is listed closed Dec. 24, the North Pole's season ends Dec. 24, and PPLD closes Christmas Eve and Christmas. Confirm hours first. 🎄\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 221
+        }
+      ],
+      "facebook": {
+        "long_form": "Winter break starts today for many COS families, and the first closures are only three days away. 🎄\n\nHere's what we found. Cheyenne Mountain Zoo's Electric Safari runs through Jan. 1, but the zoo is listed as closed Dec. 24. The North Pole's holiday season runs through Dec. 24. The Pikes Peak Library District's policy lists Christmas Eve and Christmas as closure days, and one City of Colorado Springs notice says city offices are closed Thursday, Dec. 24.\n\nWe couldn't confirm every 2026 holiday schedule, so it's worth a quick call or a look at each website before you pack the car. 📞\n\nWhat's on your must-do list before Christmas Eve?\n\n---",
+        "image_caption": "Winter break closures in COS: zoo, North Pole, libraries and city offices. Confirm hours before you go. 🎄",
+        "posting_time": "8:00 AM MT"
+      },
+      "article": {
+        "filename": "article-01-cos-winter-break-closures-christmas-eve-christmas-day-what-to-confirm.html",
+        "headline": "COS Winter Break Closures: What to Confirm Before Christmas Eve and Christmas Day",
+        "word_count": 608
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "COS Winter Break Closures: What to Confirm Before Christmas Eve and Christmas Day\n\n**Image 1A (X/Twitter — 1200x675)**\nParent and two kids in warm coats checking a holiday event schedule on a phone outside a festive downtown storefront, soft winter morning light, helpful and calm mood, teal and coral palette, shallow depth of field, clean bottom third for text overlay, no text, no logos, photorealistic illustration style\n\n**Image 1B (Facebook — 1200x630)**\nFamily at a kitchen table with a paper calendar, mugs of cocoa and a small holiday tree, warm lamp light, organized and cozy mood, soft teal and gold palette, clean lower third for text overlay, no text or logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "COS Winter Break Closures: What to Confirm Before Christmas Eve and Christmas Day\n**Confidence:** MEDIUM\n- Cheyenne Mountain Zoo Electric Safari: Dec. 2, 2026 - Jan. 1, 2027; zoo closed Dec. 24 (MEDIUM - search summary of listing; confirm with zoo)\n- The North Pole: holiday season runs through Dec. 24, 2026; closed Tuesdays and Wednesdays except during holiday weeks (MEDIUM - listing summary)\n- PPLD Closures and Delays Policy (updated Jan. 22, 2026) lists Christmas Eve and Christmas among observed closures; no 2026 holiday notice found; ppld.org/closures lists planned closures (MEDIUM)\n- Last year PPLD closed at 4 p.m. on New Year's Eve and stayed closed New Year's Day; eLibrary stayed available (prior-year pattern - not stated as 2026 fact)\n- City of Colorado Springs: one notice says administrative offices and agencies closed Thursday, Dec. 24, 2026 for Christmas Eve; other city pages give conflicting weekdays or older years; rec center holiday hours not confirmed (MEDIUM-LOW)\n- Dec. 24, 2026 is a Thursday and Dec. 25 is a Friday (calendar check)\n**Sources:**\n- Visit COS: Top Winter Holiday Events in 2026 (listed in search results; page not opened) — https://www.visitcos.com/events/holidays/christmas/\n- UC Health: Festive winter activities to enjoy in Colorado this December (listed in search results; page not opened) — https://www.uchealth.org/today/festive-things-to-do-in-colorado-in-december\n- PPLD: Closures and Delays Policy (listed in search results; page not opened) — https://ppld.org/library-policies/Closures-and-Delays-Policy [OFFICIAL]\n- City of Colorado Springs: City to observe Christmas Eve, Christmas Day and New Year's Day (listed in search results; page not opened) — https://coloradosprings.gov/news/city-observe-christmas-eve-christmas-day-and-new-years-day [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Closures and Delays Policy (listed in search results; page not opened)",
+          "url": "https://ppld.org/library-policies/Closures-and-Delays-Policy",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "PPLD"
+        },
+        {
+          "name": "City to observe Christmas Eve, Christmas Day and New Year's Day (listed in search results; page not opened)",
+          "url": "https://coloradosprings.gov/news/city-observe-christmas-eve-christmas-day-and-new-years-day",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "City of Colorado Springs"
+        },
+        {
+          "name": "Top Winter Holiday Events in 2026 (listed in search results; page not opened)",
+          "url": "https://www.visitcos.com/events/holidays/christmas/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Visit COS"
+        },
+        {
+          "name": "Festive winter activities to enjoy in Colorado this December (listed in search results; page not opened)",
+          "url": "https://www.uchealth.org/today/festive-things-to-do-in-colorado-in-december",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "UC Health"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "AAP's Updated UTI Guideline for Young Children: What Parents Should Know",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "AAP's updated UTI guideline covers kids 8 days to 5 years old and favors antibiotic courses of 7 days or fewer for most, with oral treatment over IV. Higher-risk kids may need longer care. 🩺\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 258
+        }
+      ],
+      "facebook": {
+        "long_form": "The American Academy of Pediatrics has updated its clinical practice guideline on urinary tract infections in young children, and it covers a wider age range now. 🩺\n\nThe new guideline applies to children from 8 days to 5 years old. According to coverage of the update, it prefers antibiotic courses of 7 days or fewer for most children, and it strongly favors oral treatment over hospital stays and IV antibiotics for most children older than 28 days who can take medicine by mouth. Longer courses are still expected for higher-risk groups, including infants younger than 2 months and children with urinary tract abnormalities.\n\nThis guideline is written for clinicians, so it isn't a substitute for your own pediatrician's advice. If you have questions about a diagnosis or a prescription, that's the conversation to have.\n\nHave you ever had a pediatrician explain a treatment change like this? 💬\n\n---",
+        "image_caption": "AAP's updated UTI guideline covers kids 8 days to 5 years and favors shorter antibiotic courses for most. Ask your pediatrician about your child. 🩺",
+        "posting_time": "10:00 AM MT"
+      },
+      "article": {
+        "filename": "article-02-aap-urinary-tract-infection-guideline-young-children-what-parents-should-know.html",
+        "headline": "AAP's Updated UTI Guideline for Young Children: What Parents Should Know",
+        "word_count": 671
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "AAP's Updated UTI Guideline for Young Children: What Parents Should Know\n\n**Image 2A (X/Twitter — 1200x675)**\nFriendly pediatrician in a bright clinic exam room talking with a parent holding a toddler, warm soft lighting, reassuring and informative mood, teal and coral palette, shallow depth of field, clean bottom third for text overlay, no text, no logos, no real faces of celebrities, photorealistic illustration style\n\n**Image 2B (Facebook — 1200x630)**\nFlat-lay of a stethoscope, a notebook and a small cup of tea on a clean white desk with teal accents, calm and trustworthy mood, soft gold and teal palette, clean lower third for text overlay, no text or logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "AAP's Updated UTI Guideline for Young Children: What Parents Should Know\n**Confidence:** MEDIUM\n- AAP updated clinical practice guideline on diagnosis and treatment of UTI in children 8 days to 5 years (HIGH - AAP guideline page, HealthyChildren, Healio agree)\n- Prior guideline focused on ages 2 months to 2 years (Healio) - MEDIUM\n- Prefers courses of 7 days or fewer for most children; longer courses for higher-risk groups: infants younger than 2 months, urinary tract abnormalities, bacteremia, poor clinical response (MEDIUM - search summaries; exact per-group durations not read)\n- Strongly favors oral therapy over hospitalization and IV antibiotics for most children older than 28 days who can take oral medication (MEDIUM)\n- Drops race as a risk factor and removes nitrites from diagnostic algorithm (Healio) - MEDIUM\n- 2011 guideline recommended 7-14 days (MEDIUM)\n- Publication date disagrees: one AAP-syndicated item lists 9/28/2026; epocrates cites October 2026 Pediatrics; Healio dated Oct. 8, 2026 - copy says 'published this fall'\n- Page fetches blocked; guideline text not opened\n**Sources:**\n- AAP: Urinary Tract Infection Clinical Practice Guideline (listed in search results; page not opened) — https://www.aap.org/en/patient-care/urinary-tract-infection-clinical-practice-guideline/ [OFFICIAL]\n- HealthyChildren.org: AAP updates guidance on urinary tract infections in young children (listed in search results; page not opened) — https://www.healthychildren.org/English/news/Pages/aap-updates-guidance-on-urinary-tract-infections-(utis)-in-young-children.aspx [OFFICIAL]\n- Healio: New AAP guidance on UTIs prefers shorter antibiotic courses (listed in search results; page not opened) — https://www.healio.com/news/pediatrics/20261008/new-aap-guidance-on-utis-prefers-shorter-antibiotic-courses",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Urinary Tract Infection Clinical Practice Guideline (listed in search results; page not opened)",
+          "url": "https://www.aap.org/en/patient-care/urinary-tract-infection-clinical-practice-guideline/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "AAP"
+        },
+        {
+          "name": "AAP updates guidance on urinary tract infections in young children (listed in search results; page not opened)",
+          "url": "https://www.healthychildren.org/English/news/Pages/aap-updates-guidance-on-urinary-tract-infections-",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "HealthyChildren.org"
+        },
+        {
+          "name": "| LOW | Organization | aap | inical Practice Guideline",
+          "url": "https://www.aap.org/en/pati",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "New AAP guidance on UTIs prefers shorter antibiotic courses (listed in search results; page not opened)",
+          "url": "https://www.healio.com/news/pediatrics/20261008/new-aap-guidance-on-utis-prefers-shorter-antibiotic-courses",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Healio"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Winter Break Day One: An Honest Schedule for COS Parents",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Day one of winter break in COS: plan for one outing, one quiet hour, and one snack negotiation. Everything else is a bonus. ☃️\n\nHills for sledding and stroller-friendly hikes: [URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 242
+        }
+      ],
+      "facebook": {
+        "long_form": "It's day one of winter break, and by 9:30 a.m. someone has already asked what's for lunch. ☃️\n\nHere's our honest schedule for COS parents. Pick one outing a day, and let it be small: a sledding hill, a stroller-friendly winter hike, or a library run before the Christmas closures. Add one quiet hour after lunch for reading or screens, no guilt. Leave one blank afternoon for the plans that fall apart, because they will.\n\nD49's calendar lists schools closed Dec. 21 through Dec. 31, and it's worth confirming your own district's dates at d11.org or d20.org. 📅\n\nWhat's your family's day-one survival trick? 💬\n\n---",
+        "image_caption": "Winter break day one: one outing, one quiet hour, one blank afternoon. That's the whole plan. ☃️",
+        "posting_time": "12:00 PM MT"
+      },
+      "article": {
+        "filename": "article-03-winter-break-day-one-honest-schedule-for-cos-parents.html",
+        "headline": "Winter Break Day One: An Honest Schedule for COS Parents",
+        "word_count": 632
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Winter Break Day One: An Honest Schedule for COS Parents\n\n**Image 3A (X/Twitter — 1200x675)**\nKids in colorful winter coats pulling a sled up a small snowy neighborhood hill with evergreen trees and distant mountains behind, joyful and relaxed mood, teal and coral palette, soft winter light, clean bottom third for text overlay, no text, no logos, photorealistic illustration style\n\n**Image 3B (Facebook — 1200x630)**\nCozy living room with blankets, a half-finished puzzle and mugs of cocoa on a coffee table, winter light through the window, relaxed and funny mood, soft teal and gold palette, clean lower third for text overlay, no text or logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Winter Break Day One: An Honest Schedule for COS Parents\n**Confidence:** MEDIUM\n- D49 official calendar (per Dec. 18 research): schools closed Dec. 21-31 - HIGH on D49 only; D11 and D20 dates should be confirmed at their sites (copy says so)\n- Springs Magazine: neighborhood hills for sledding; stroller-friendly family winter hikes (MEDIUM - listing summary)\n- PPLD eLibrary stayed available during last year's closure (prior-year pattern) - MEDIUM\n- PPLD policy lists Christmas Eve and Christmas closures (MEDIUM)\n- Humor/evergreen story; tone relies on relatable scenarios, not factual claims\n**Sources:**\n- D49: Calendar At-A-Glance (listed in search results; page not opened) — https://www.d49.org/discover-d49/district-calendar/calendar-glance [OFFICIAL]\n- Springs Magazine: Favorite Winter Things to Do With Kids in Colorado Springs (listed in search results; page not opened) — https://springsmag.com/favorite-winter-things-to-do-with-kids-in-colorado-springs/\n- PPLD: Closures and Delays Policy (listed in search results; page not opened) — https://ppld.org/library-policies/Closures-and-Delays-Policy [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Calendar At-A-Glance (listed in search results; page not opened)",
+          "url": "https://www.d49.org/discover-d49/district-calendar/calendar-glance",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "D49"
+        },
+        {
+          "name": "Closures and Delays Policy (listed in search results; page not opened)",
+          "url": "https://ppld.org/library-policies/Closures-and-Delays-Policy",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "PPLD"
+        },
+        {
+          "name": "Calendar At-A-Glance",
+          "url": "https://www.d49.org/discove",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ],
+          "publisher": "| MEDIUM | School District | d49 | D49"
+        },
+        {
+          "name": "Favorite Winter Things to Do With Kids in Colorado Springs (listed in search results; page not opened)",
+          "url": "https://springsmag.com/favorite-winter-things-to-do-with-kids-in-colorado-springs/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Springs Magazine"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "COS Winter Break Activities After Christmas: Museum Days, Swim Camp and Lights Through Jan. 1",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "After Christmas in COS: the Olympic & Paralympic Museum lists winter break openings Dec. 22-23 and 29-30 (confirm), Electric Safari runs through Jan. 1, and a swim camp is Dec. 28-29. 🏅\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 253
+        }
+      ],
+      "facebook": {
+        "long_form": "Looking for something to do with the kids after Christmas? A few COS options run into the second week of winter break. 🏅\n\nThe U.S. Olympic & Paralympic Museum's December page lists winter break openings on Dec. 22, Dec. 23, Dec. 29 and Dec. 30, along with a family-oriented guided tour at 11:15 a.m. on certain days. Other museum pages conflict on which days it's open, so confirm at usopm.org. Cheyenne Mountain Zoo's Electric Safari runs through Jan. 1. And Little Fins lists a Winter Break Swim Camp on Dec. 28 and 29 for water-safe swimmers, at $200.\n\nWe couldn't find dated events for Dec. 26 through 28, so check each organizer before you go. 📅\n\nWhich one would your kids pick? 💬\n\n---",
+        "image_caption": "Winter break after Christmas in COS: museum days, Electric Safari through Jan. 1 and a Dec. 28-29 swim camp. Confirm hours first. 🏅",
+        "posting_time": "3:00 PM MT"
+      },
+      "article": {
+        "filename": "article-04-winter-break-week-two-cos-museum-days-swim-camp-lights.html",
+        "headline": "COS Winter Break Activities After Christmas: Museum Days, Swim Camp and Lights Through Jan. 1",
+        "word_count": 601
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "COS Winter Break Activities After Christmas: Museum Days, Swim Camp and Lights Through Jan. 1\n\n**Image 4A (X/Twitter — 1200x675)**\nChildren and a parent looking up at colorful sports exhibits inside a bright modern museum gallery, curious and excited mood, teal and coral palette, soft interior lighting, clean bottom third for text overlay, no text, no logos, no recognizable athletes, photorealistic illustration style\n\n**Image 4B (Facebook — 1200x630)**\nKids in goggles at the edge of an indoor pool with a swim instructor, bright and cheerful mood, soft teal and gold palette, clean lower third for text overlay, no text or logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "COS Winter Break Activities After Christmas: Museum Days, Swim Camp and Lights Through Jan. 1\n**Confidence:** MEDIUM\n- U.S. Olympic & Paralympic Museum December page: open Tue Dec. 22, Wed Dec. 23, Tue Dec. 29, Wed Dec. 30 for winter break; family-oriented guided tour at 11:15 a.m. on certain days; $10 Colorado Resident Saturdays (MEDIUM). CONFLICT: other pages say museum closed Tue/Wed in fall/winter and an undated page says closed Christmas Eve and Christmas Day, reopening Dec. 26 - copy flags to confirm at usopm.org\n- Little Fins Winter Break Swim Camp Dec. 28-29, water-safe swimmers only, $200 (MEDIUM - single event listing; ages and location not captured)\n- Electric Safari runs Dec. 2-Jan. 1; zoo closed Dec. 24 (MEDIUM)\n- Springs Magazine: neighborhood sledding hills; stroller-friendly winter hikes (MEDIUM)\n- No dated Dec. 26-28, 2026 event listings found; a News5 list was from 2025 and excluded\n**Sources:**\n- U.S. Olympic & Paralympic Museum: Things to do in December (listed in search results; page not opened) — https://usopm.org/things-to-do-in-december-at-the-u-s-olympic-paralympic-museum/\n- UC Health: Festive winter activities to enjoy in Colorado this December (listed in search results; page not opened) — https://www.uchealth.org/today/festive-things-to-do-in-colorado-in-december\n- Happening Next: Winter Swim Camp 2 (listed in search results; page not opened) — https://happeningnext.com/event/winter-swim-camp-2-eid3a0eb8m5uw\n- Springs Magazine: Favorite Winter Things to Do With Kids in Colorado Springs (listed in search results; page not opened) — https://springsmag.com/favorite-winter-things-to-do-with-kids-in-colorado-springs/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Things to do in December (listed in search results; page not opened)",
+          "url": "https://usopm.org/things-to-do-in-december-at-the-u-s-olympic-paralympic-museum/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "U.S. Olympic & Paralympic Museum"
+        },
+        {
+          "name": "Festive winter activities to enjoy in Colorado this December (listed in search results; page not opened)",
+          "url": "https://www.uchealth.org/today/festive-things-to-do-in-colorado-in-december",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "UC Health"
+        },
+        {
+          "name": "Winter Swim Camp 2 (listed in search results; page not opened)",
+          "url": "https://happeningnext.com/event/winter-swim-camp-2-eid3a0eb8m5uw",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Happening Next"
+        },
+        {
+          "name": "Favorite Winter Things to Do With Kids in Colorado Springs (listed in search results; page not opened)",
+          "url": "https://springsmag.com/favorite-winter-things-to-do-with-kids-in-colorado-springs/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Springs Magazine"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Christmas Tree Recycling in COS: What to Know About TreeCycle Before You Drag It to the Curb",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Christmas tree recycling in COS: past TreeCycle seasons have been free with donations that support Colorado Springs Youth Sports. We couldn't confirm 2026 dates, so check before you haul it. 🌲\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 260
+        }
+      ],
+      "facebook": {
+        "long_form": "Taking down the tree is a job for after Christmas, and in COS there's a local recycling option worth knowing about. 🌲\n\nTreeCycle is organized by El Paso County with help from the City of Colorado Springs, Colorado Springs Utilities and Colorado Springs Youth Sports. In the 2024 season, residents could drop off trees on Dec. 28 and 29 and Jan. 4 and 5 at six locations. Recycling was free, donations were accepted, and the proceeds supported Colorado Springs Youth Sports.\n\nWe couldn't find confirmed 2026 dates or drop-off sites, so don't count on last year's schedule. Check El Paso County, Colorado Springs Utilities or Colorado Springs Youth Sports before you load the car. ✅\n\nDo you keep a real tree or go artificial? 💬\n\n---",
+        "image_caption": "Tree recycling in COS: TreeCycle was free with donations in past seasons. 2026 dates aren't confirmed, so check first. 🌲",
+        "posting_time": "5:00 PM MT"
+      },
+      "article": {
+        "filename": "article-05-christmas-tree-recycling-cos-what-to-know-treecycle.html",
+        "headline": "Christmas Tree Recycling in COS: What to Know About TreeCycle Before You Drag It to the Curb",
+        "word_count": 600
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Christmas Tree Recycling in COS: What to Know About TreeCycle Before You Drag It to the Curb\n\n**Image 5A (X/Twitter — 1200x675)**\nParent and child loading a bare Christmas tree into the back of an SUV in a snowy driveway with mountains in the background, cheerful and practical mood, teal and coral palette, soft winter light, clean bottom third for text overlay, no text, no logos, photorealistic illustration style\n\n**Image 5B (Facebook — 1200x630)**\nPile of bare evergreen trees at a community drop-off site with wood chips and a volunteer in a bright vest, helpful community mood, soft teal and gold palette, clean lower third for text overlay, no text or logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Christmas Tree Recycling in COS: What to Know About TreeCycle Before You Drag It to the Curb\n**Confidence:** MEDIUM\n- TreeCycle is organized by El Paso County with the assistance of the City of Colorado Springs, Colorado Springs Utilities and Colorado Springs Youth Sports (MEDIUM - prior-season coverage)\n- 2024 season: drop-off Dec. 28-29 and Jan. 4-5 at six locations (PRIOR YEAR - not 2026)\n- Free to recycle; donations accepted; one report cites $5 suggested minimum per tree (prior season)\n- Proceeds support Colorado Springs Youth Sports, which operates El Pomar Youth Sports Park (MEDIUM)\n- Rocky Top Resources accepted trees on a longer schedule through Jan. 31 in a prior-season report\n- Mulch pickup at Colorado Springs Utilities Leon Young Service Center, 1521 S. Hancock Expressway (prior season; confirm)\n- NO 2026 dates or locations found - copy says so and points to organizers\n**Sources:**\n- KOAA: Christmas tree recycling locations open in Colorado Springs through January 31 (listed in search results; page not opened) — https://www.koaa.com/news/local-news/christmas-tree-recycling-locations-open-in-colorado-springs-through-january-31\n- The Gazette: TreeCycle option available for Colorado Springs residents through January (listed in search results; page not opened) — https://gazette.com/news/treecycle-option-available-for-colorado-springs-residents-through-january/article_a0725f4e-bfca-11ef-b6d8-87b143f8b141.html\n- Yahoo News: TreeCycle donates over $16,000 to COS youth programs (listed in search results; page not opened) — https://www.yahoo.com/news/treecycle-donates-over-16-000-180909853.html",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Christmas tree recycling locations open in Colorado Springs through January 31 (listed in search results; page not opened)",
+          "url": "https://www.koaa.com/news/local-news/christmas-tree-recycling-locations-open-in-colorado-springs-through-january-31",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "KOAA"
+        },
+        {
+          "name": "TreeCycle option available for Colorado Springs residents through January (listed in search results; page not opened)",
+          "url": "https://gazette.com/news/treecycle-option-available-for-colorado-springs-residents-through-january/article_a0725f4e-bfca-11ef-b6d8-87b143f8b141.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "The Gazette"
+        },
+        {
+          "name": "TreeCycle donates over $16,000 to COS youth programs (listed in search results; page not opened)",
+          "url": "https://www.yahoo.com/news/treecycle-donates-over-16-000-180909853.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Yahoo News"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
