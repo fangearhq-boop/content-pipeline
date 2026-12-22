@@ -1,6 +1,24 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-21
+## Current Run: 2026-12-22
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Page fetches not used; facts from WebSearch summaries only. Tuesday, so no Thursday roundup. No new D20/D49 December news and no new CPSC recalls beyond Dec. 3 items (already covered) |
+| Story History Check | COMPLETE | S1 FOLLOW-UP (Dec 19 white Christmas odds); S2-S5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (1 T1, 3 T2, 1 T3); bylines Sarah Morales [S1,S3,S5], Jamie Rivera [S2,S4] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 510-578 words each incl. headings, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress. `--niche COS` is not a valid folder name; `--niche Parenting` is correct |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Weather story rests on one Dec. 17 Axios article (no current forecast found). PPLD storytime listings (Dec. 22, Fountain/Monument) from search summaries, branches not confirmed. FAC White Christmas prices/showtimes/age guidance not found (an unverified $31 snippet omitted). D11 meals: breakfast school list and phone number not found. Screen/sleep story relies on a search summary of a 70-patient Spanish study; paper not opened.
+
+---
+
+## Previous Run: 2026-12-21
 
 | Step | Status | Notes |
 |------|--------|-------|

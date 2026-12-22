@@ -2,6 +2,16 @@
 
 ---
 
+## December 22, 2026
+
+| 2026-12-22 | COS Christmas Week Weather: Colder Air and a Chance of Snow Are in the Outlook, So Plan Your Trips Now — Forecasters expect colder air and possible snow in COS this week. Here's what the outlooks say and how to plan around them. Sources: www.axios.com, www.visitcos.com | T1 | X×1, FB, Article | Sarah Morales; FOLLOW-UP (Dec 19 white Christmas odds) |
+| 2026-12-22 | PPLD Storytimes Continue This Week in COS: What to Confirm Before You Go During Winter Break — Pikes Peak Library District branches list storytimes today in Fountain and Monument. Here's how to check hours before winter break outings. Sources: ppld.librarymarket.com, ppld.org, ppld.org | T3 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-22 | D11 Offers No-Cost Meals to All Students This School Year: What COS Families Should Know When Classes Resume — Colorado Springs School District 11 says lunch, and breakfast at schools that serve it, is free for all students in 2026-27. Sources: www.d11.org, flashalert.net | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-22 | White Christmas at the Fine Arts Center Wraps Up Dec. 27: What COS Families Should Check Before Buying Tickets — Irving Berlin's White Christmas runs through Dec. 27 at the Fine Arts Center. Here's what's confirmed and what families should ask. Sources: fac.coloradocollege.edu, www.visitcos.com | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-22 | Winter Break Screens and Sleep: What Two Small Studies Suggest for COS Parents — Two small studies point to links between screens and sleep in children. Neither proves cause, but they offer talking points for winter break. Sources: www.wjgnet.com, www.contemporarypediatrics.com | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+
+---
+
 ## December 21, 2026
 
 | 2026-12-21 | COS Winter Break Closures: What to Confirm Before Christmas Eve and Christmas Day — Zoo lights, the North Pole, libraries and city offices all have holiday schedules. Here's what we could confirm and what to double-check. Sources: www.visitcos.com, www.uchealth.org, ppld.org, coloradosprings.gov | T1 | X×1, FB, Article | Jamie Rivera; NEW STORY |

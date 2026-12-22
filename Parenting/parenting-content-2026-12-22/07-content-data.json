@@ -1,0 +1,385 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-22",
+  "compiled_at": "2026-12-22T12:12:02.365575+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "COS Christmas Week Weather: Colder Air and a Chance of Snow Are in the Outlook, So Plan Your Trips Now",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "COS families: colder air and possible snow are in the Christmas week outlook, and one outlet put white Christmas odds at 40% as of Dec. 17. Check NWS Pueblo before you travel.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 243
+        }
+      ],
+      "facebook": {
+        "long_form": "Christmas week in COS may come with a change in the weather. ❄️\n\nAccording to an Axios report from Dec. 17, the National Weather Service in Pueblo expects colder temperatures and possible snow midway through the week after a relatively warm weekend. NOAA's Climate Prediction Center favors colder and wetter-than-normal conditions across Colorado from Dec. 22-26. 9News meteorologists put the chance of a white Christmas at 40% as of that report, and it takes at least an inch on the ground Christmas morning to count.\n\nForecasts can shift, so check the National Weather Service in Pueblo before you head out. 🚗 A little planning now, like a backup indoor activity and a full tank of gas, goes a long way.\n\nWhat's your family's plan if snow shows up on Christmas Eve?\n\n---",
+        "image_caption": "COS Christmas week outlook: colder air and possible snow are in the forecast. Check NWS Pueblo before you travel. ❄️",
+        "posting_time": "8:00 AM MT"
+      },
+      "article": {
+        "filename": "article-01-cos-christmas-week-weather-colder-air-chance-of-snow-plan-trips-now.html",
+        "headline": "COS Christmas Week Weather: Colder Air and a Chance of Snow Are in the Outlook, So Plan Your Trips Now",
+        "word_count": 598
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "COS Christmas Week Weather: Colder Air and a Chance of Snow Are in the Outlook, So Plan Your Trips Now\n\n**Image 1A (X/Twitter — 1200x675)**\nColorado Springs family bundled in winter coats outside a cozy home looking at a gray sky with the first light snowflakes, Pikes Peak softly visible in the distance, anticipation and calm mood, soft cool daylight, teal and white palette with a coral scarf accent, clean bottom third for text overlay, no text, no logos, photorealistic illustration style\n\n**Image 1B (Facebook — 1200x630)**\nParent buckling a child into a car seat in a snowy driveway with a packed winter emergency kit nearby, gentle morning light, prepared and reassuring mood, teal and gold palette, clean lower third for text overlay, no text or logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "COS Christmas Week Weather: Colder Air and a Chance of Snow Are in the Outlook, So Plan Your Trips Now\n**Confidence:** MEDIUM\n- NWS Pueblo anticipates colder temperatures and possible snow midway through Christmas week after a relatively warm weekend (MEDIUM - Axios Dec. 17, single article via search summary)\n- NOAA Climate Prediction Center outlook favors colder and wetter than normal conditions across Colorado Dec. 22-26 (MEDIUM - Axios)\n- 9News meteorologists put the white Christmas chance at 40% as of Dec. 17; a white Christmas requires at least 1 inch on the ground Christmas morning (MEDIUM - Axios; may have shifted)\n- In the last 25 years the city saw accumulating snow on Christmas twice and trace amounts twice (MEDIUM - Axios)\n- Dec. 24, 2026 is a Thursday; Dec. 25 is a Friday (calendar check)\n- No Dec. 22 forecast or NWS Pueblo product was found; copy tells readers to check NWS Pueblo for current conditions\n- Electric Safari runs Dec. 2, 2026 - Jan. 1, 2027 with evening time slots and is listed closed Dec. 24 (MEDIUM - VisitCOS listing summary)\n**Sources:**\n- Axios Denver/Colorado Springs: White Christmas in Colorado Springs? (Dec. 17, 2026) (listed in search results; page not opened) — https://www.axios.com/local/colorado-springs/2026/12/17/white-christmas-colorado-springs-snow\n- Visit COS: Top Winter Holiday Events in 2026 (listed in search results; page not opened) — https://www.visitcos.com/events/holidays/christmas/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "White Christmas in Colorado Springs? (Dec. 17, 2026) (listed in search results; page not opened)",
+          "url": "https://www.axios.com/local/colorado-springs/2026/12/17/white-christmas-colorado-springs-snow",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Axios Denver/Colorado Springs"
+        },
+        {
+          "name": "Top Winter Holiday Events in 2026 (listed in search results; page not opened)",
+          "url": "https://www.visitcos.com/events/holidays/christmas/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Visit COS"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "PPLD Storytimes Continue This Week in COS: What to Confirm Before You Go During Winter Break",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "COS families: PPLD listings show storytime today at 10:30 AM in Fountain and Monument. Holiday hours can change, so check ppld.org first.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 205
+        }
+      ],
+      "facebook": {
+        "long_form": "Looking for a low-key winter break outing in COS? 📚\n\nPikes Peak Library District event listings show storytime today, Tuesday, Dec. 22, at 10:30 AM at both the Fountain and Monument libraries. We found those listings in search results and haven't confirmed them with each branch, so a quick look at the PPLD event calendar before you go is a good idea.\n\nHolidays can change library hours. As we reported Dec. 21, PPLD's closures policy lists Christmas Eve and Christmas as closure days, and we didn't find a 2026 notice with more detail. The PPLD winter newsletter, District Discovery, may list more programs. ☕\n\nWhat's your family's favorite book to read on a cold day?\n\n---",
+        "image_caption": "PPLD listings show storytime today at 10:30 AM in Fountain and Monument. Check ppld.org before you go, because holiday hours can change. 📚",
+        "posting_time": "8:00 AM MT"
+      },
+      "article": {
+        "filename": "article-02-ppld-storytimes-continue-this-week-cos-what-to-confirm-winter-break.html",
+        "headline": "PPLD Storytimes Continue This Week in COS: What to Confirm Before You Go During Winter Break",
+        "word_count": 559
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "PPLD Storytimes Continue This Week in COS: What to Confirm Before You Go During Winter Break\n\n**Image 2A (X/Twitter — 1200x675)**\nParent and toddler sitting on a bright rug in a library children's section with picture books spread around, warm window light, cozy and welcoming mood, teal and coral palette, shallow depth of field, clean bottom third for text overlay, no text, no logos, photorealistic illustration style\n\n**Image 2B (Facebook — 1200x630)**\nStack of colorful children's books beside a mug of cocoa on a library table with soft winter light through a window, calm and inviting mood, teal and gold palette, clean lower third for text overlay, no text or logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "PPLD Storytimes Continue This Week in COS: What to Confirm Before You Go During Winter Break\n**Confidence:** MEDIUM\n- PPLD event listings show Storytime on Tuesday, Dec. 22, 2026 at 10:30 AM at Fountain Library and at Monument Library (MEDIUM - search summary of event listings; pages not opened; listing dates confirmed by search only)\n- Other December 2026 listings seen: Storytime Fri. Dec. 11 (10:30-11:15 AM), Sensory Storytime Sat. Dec. 12 at Library 21c, Toddler Time Sat. Dec. 12 at Old Colorado City Library - past dates, not used as news\n- No dedicated PPLD winter break program page found for Dec. 2026 (MEDIUM)\n- PPLD publishes a District Discovery Winter 2026 newsletter (PDF in search results; contents not opened) (MEDIUM)\n- PPLD closures policy lists Christmas Eve and Christmas as closure days; no 2026 notice found (see Dec. 21 research)\n- ppld.org/closures lists planned closures; PPLD phone (719) 531-6333 per search summary (MEDIUM - single source)\n- An all-ages winter movie marathon page appears to be from a prior year - excluded\n- The library closure for Dec. 10-11 is a 2025 notice - excluded\n**Sources:**\n- PPLD events calendar: Storytime listings for Tuesday, Dec. 22, 2026 (Fountain and Monument libraries) (listed in search results; page not opened) — https://ppld.librarymarket.com/event/storytime-455155 [OFFICIAL]\n- PPLD: District Discovery Winter 2026 (listed in search results; page not opened) — https://ppld.org/sites/default/files/2025-12/District%20Discovery-Winter-2026.pdf [OFFICIAL]\n- PPLD: Closures and Delays Policy (listed in search results; page not opened) — https://ppld.org/library-policies/Closures-and-Delays-Policy [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Storytime listings for Tuesday, Dec. 22, 2026 (Fountain and Monument libraries) (listed in search results; page not opened)",
+          "url": "https://ppld.librarymarket.com/event/storytime-455155",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "PPLD events calendar"
+        },
+        {
+          "name": "District Discovery Winter 2026 (listed in search results; page not opened)",
+          "url": "https://ppld.org/sites/default/files/2025-12/District%20Discovery-Winter-2026.pdf",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "PPLD"
+        },
+        {
+          "name": "Closures and Delays Policy (listed in search results; page not opened)",
+          "url": "https://ppld.org/library-policies/Closures-and-Delays-Policy",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "PPLD"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "D11 Offers No-Cost Meals to All Students This School Year: What COS Families Should Know When Classes Resume",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "COS families: D11 says lunch, plus breakfast at schools that serve it, is at no cost for all students in 2026-27. Ask your school about breakfast.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 214
+        }
+      ],
+      "facebook": {
+        "long_form": "School meals are one less thing to pack for D11 families this year. 🍎\n\nColorado Springs School District 11 says its Food and Nutrition Services will provide lunch, and breakfast at schools that serve it, at no cost to all students during the 2026-27 school year. The district's Aug. 18 release also says qualifying families may receive Summer EBT benefits and discounts on school fees, class materials and bus passes.\n\nWe couldn't find a list of which schools serve breakfast, so it's worth asking your school's front office before classes resume after winter break. 📞 Questions can go to the district's Food and Nutrition Services office.\n\nWhat's the one lunch item your kid always asks to buy at school?\n\n---",
+        "image_caption": "D11 says lunch, plus breakfast at schools that serve it, is at no cost to all students in 2026-27. Confirm breakfast service with your school. 🍎",
+        "posting_time": "10:00 AM MT"
+      },
+      "article": {
+        "filename": "article-03-d11-no-cost-meals-all-students-2026-27-what-cos-families-should-know.html",
+        "headline": "D11 Offers No-Cost Meals to All Students This School Year: What COS Families Should Know When Classes Resume",
+        "word_count": 544
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "D11 Offers No-Cost Meals to All Students This School Year: What COS Families Should Know When Classes Resume\n\n**Image 3A (X/Twitter — 1200x675)**\nSmiling elementary school students carrying lunch trays in a bright school cafeteria with fruit and milk, warm natural light, cheerful and welcoming mood, teal and coral palette, shallow depth of field, clean bottom third for text overlay, no text, no logos, photorealistic illustration style\n\n**Image 3B (Facebook — 1200x630)**\nOverhead view of a school lunch tray with a sandwich, apple slices, carrots and milk on a teal table, friendly and simple mood, soft gold and teal palette, clean lower third for text overlay, no text or logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "D11 Offers No-Cost Meals to All Students This School Year: What COS Families Should Know When Classes Resume\n**Confidence:** MEDIUM\n- A D11 news release dated Aug. 18, 2026 (FlashAlert repost) says D11 Food and Nutrition Services will provide lunch, and breakfast at schools that serve it, at no cost to all students during the 2026-27 school year (HIGH - district release via search summary)\n- The same release says qualifying families may also receive Summer EBT benefits and discounts on school fees, class materials, bus passes, utilities and more (MEDIUM - search summary)\n- D11's standing Healthy School Meals for All page says students at schools where D11 runs the National School Lunch Program get free lunch and breakfast where breakfast is offered regardless of eligibility; page undated (MEDIUM)\n- For 2024-25 the district made breakfast and lunch free at participating schools regardless of income (MEDIUM - search summary of earlier release)\n- No list of which schools serve breakfast in 2026-27 was found - copy tells families to confirm with the school or Food and Nutrition Services\n- Phone number (520-2930) came only from summer meals materials - OMITTED\n- Winter break meal availability not found - not claimed\n**Sources:**\n- D11 Food and Nutrition Services: Healthy School Meals for All (listed in search results; page not opened) — https://www.d11.org/administration/operations/school/food-and-nutrition-services/healthy-school-meals-for-all [OFFICIAL]\n- D11 news release via FlashAlert (Aug. 18, 2026): no-cost meals for all students (listed in search results; page not opened) — https://flashalert.net/id/CSD11/190436 [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Healthy School Meals for All (listed in search results; page not opened)",
+          "url": "https://www.d11.org/administration/operations/school/food-and-nutrition-services/healthy-school-meals-for-all",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "D11 Food and Nutrition Services"
+        },
+        {
+          "name": "no-cost meals for all students (listed in search results; page not opened)",
+          "url": "https://flashalert.net/id/CSD11/190436",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "D11 news release via FlashAlert (Aug. 18, 2026)"
+        },
+        {
+          "name": "| MEDIUM | School District | d11 | lthy School Meals for All",
+          "url": "https://www.d11.org/adminis",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "White Christmas at the Fine Arts Center Wraps Up Dec. 27: What COS Families Should Check Before Buying Tickets",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "COS families: White Christmas runs through Dec. 27 at the Fine Arts Center. Prices and showtimes weren't confirmed, so call the box office first.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 213
+        }
+      ],
+      "facebook": {
+        "long_form": "Looking for a holiday outing that isn't a light display? 🎭\n\nThe Colorado Springs Fine Arts Center's production of Irving Berlin's White Christmas runs through Dec. 27 in the JiGaSa Theatre. According to the FAC's listing, it's directed and choreographed by Jeffry Denman, who originated the role of Phil Davis in the show's original Broadway production.\n\nWe couldn't confirm ticket prices, showtimes or age guidance, so call the FAC box office or check its website before you buy. 🎟️ A musical can be a great fit for older kids, but only you know whether your family is ready for a longer sit-down show.\n\nWhat's the first holiday movie your family watches every year?\n\n---",
+        "image_caption": "White Christmas runs through Dec. 27 at the Fine Arts Center. Confirm showtimes, prices and age guidance with the FAC box office. 🎭",
+        "posting_time": "12:00 PM MT"
+      },
+      "article": {
+        "filename": "article-04-white-christmas-fine-arts-center-wraps-up-dec-27-what-cos-families-should-check.html",
+        "headline": "White Christmas at the Fine Arts Center Wraps Up Dec. 27: What COS Families Should Check Before Buying Tickets",
+        "word_count": 529
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "White Christmas at the Fine Arts Center Wraps Up Dec. 27: What COS Families Should Check Before Buying Tickets\n\n**Image 4A (X/Twitter — 1200x675)**\nElegant theater stage with warm golden spotlights, red velvet curtains and softly falling paper snow, magical holiday mood, warm gold and deep red with teal accents, clean bottom third for text overlay, no text, no logos, no real people, photorealistic illustration style\n\n**Image 4B (Facebook — 1200x630)**\nFamily of four in winter coats walking toward a lit historic theater entrance on a snowy evening, warm glowing windows, festive and welcoming mood, teal and gold palette, clean lower third for text overlay, no text or logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "White Christmas at the Fine Arts Center Wraps Up Dec. 27: What COS Families Should Check Before Buying Tickets\n**Confidence:** MEDIUM\n- FAC listing: Irving Berlin's White Christmas runs Nov. 19 - Dec. 27, 2026 in the JiGaSa Theatre at the Colorado Springs Fine Arts Center at Colorado College (HIGH - FAC listing via search summary)\n- Directed and choreographed by Jeffry Denman, who originated the role of Phil Davis in the original Broadway production (MEDIUM - FAC listing summary)\n- FAC partnered with Toys for Tots, asking patrons to bring an unwrapped toy on or before Dec. 17 - past date, not promoted (MEDIUM)\n- Box office (719) 634-5583 and fac@coloradocollege.edu per search summary (MEDIUM - single source)\n- Ticket prices, show times and age guidance NOT found - one earlier search snippet said adult tickets start at $31; unverified and OMITTED\n- Dec. 26, 2026 is a Saturday and Dec. 27 a Sunday (calendar check)\n- A separate White Christmas production in Parker, Colorado is not part of this story\n**Sources:**\n- Colorado Springs Fine Arts Center: Irving Berlin's White Christmas (listed in search results; page not opened) — https://fac.coloradocollege.edu/theatre-events/irving-berlins-white-christmas/ [OFFICIAL]\n- Visit COS: Top Winter Holiday Events in 2026 (listed in search results; page not opened) — https://www.visitcos.com/events/holidays/christmas/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Irving Berlin's White Christmas (listed in search results; page not opened)",
+          "url": "https://fac.coloradocollege.edu/theatre-events/irving-berlins-white-christmas/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Colorado Springs Fine Arts Center"
+        },
+        {
+          "name": "Top Winter Holiday Events in 2026 (listed in search results; page not opened)",
+          "url": "https://www.visitcos.com/events/holidays/christmas/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Visit COS"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Winter Break Screens and Sleep: What Two Small Studies Suggest for COS Parents",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Two small studies on kids, screens and sleep: one links more screen time and less sleep to excess weight, one found brief tablet time didn't suppress toddler melatonin. Neither proves cause.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 258
+        }
+      ],
+      "facebook": {
+        "long_form": "Winter break and screen time often go hand in hand. 📱\n\nTwo recent studies add to the conversation, with caveats. A cross-sectional study of 70 pediatric patients in Spain, published in the World Journal of Clinical Pediatrics, found that children with obesity reported more daily screen time (2.9 hours vs. 2.1) and less sleep (8.4 hours vs. 9.1). Cross-sectional studies show an association, not cause.\n\nAnother small study, reported in October by Contemporary Pediatrics, looked at 32 toddlers and found that 15 minutes of tablet video before bed didn't suppress melatonin or change sleep. Both studies are small, so they're best seen as conversation starters. 😴 Your pediatrician can help you decide what works for your family.\n\nHow are you handling screens and bedtime during winter break?\n\n---",
+        "image_caption": "Two small studies on kids, screens and sleep: neither proves cause, and both are worth a chat with your pediatrician. 📱",
+        "posting_time": "3:00 PM MT"
+      },
+      "article": {
+        "filename": "article-05-winter-break-screens-and-sleep-what-two-small-studies-suggest-cos-parents.html",
+        "headline": "Winter Break Screens and Sleep: What Two Small Studies Suggest for COS Parents",
+        "word_count": 528
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Winter Break Screens and Sleep: What Two Small Studies Suggest for COS Parents\n\n**Image 5A (X/Twitter — 1200x675)**\nChild in cozy pajamas reading a paper book in bed beside a softly glowing lamp while a tablet rests face-down on the nightstand, calm bedtime mood, warm lamp light, teal and soft gold palette, clean bottom third for text overlay, no text, no logos, photorealistic illustration style\n\n**Image 5B (Facebook — 1200x630)**\nFamily playing a board game on a living room rug on a winter afternoon with a snowy window behind them, warm and playful mood, teal and coral palette, clean lower third for text overlay, no text or logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Winter Break Screens and Sleep: What Two Small Studies Suggest for COS Parents\n**Confidence:** MEDIUM\n- Cross-sectional study of 70 pediatric patients in Spain, published in World Journal of Clinical Pediatrics (search summary dated Dec. 9, 2026): children with obesity reported more daily screen time (2.9 vs 2.1 hours) and less sleep (8.4 vs 9.1 hours); authors call for clinical attention to screen habits and sleep (MEDIUM - single source via search summary; journal page not opened)\n- Study design shows association, not cause (HIGH - cross-sectional by definition)\n- Home-based crossover study of 32 toddlers aged 15-24 months: 15 minutes of tablet video before bed did not suppress melatonin or alter sleep (MEDIUM - Contemporary Pediatrics Oct. 27, 2026; already covered in history)\n- Search summary also mentioned a JAMA Pediatrics randomized trial on removing screens before bed for toddlers (feasible) and a study of 1,420 children aged 3-6 where sleep duration moderated the screen-emotional/behavioral link (LOW - titles/details not opened; summarized lightly or omitted)\n- No medical advice given; copy points families to their pediatrician\n**Sources:**\n- World Journal of Clinical Pediatrics: cross-sectional study of screen time, sleep and excess weight (Dec. 2026) (listed in search results; page not opened) — https://www.wjgnet.com/2219-2808/abstract/v15/i4/124664.htm\n- Contemporary Pediatrics: Brief evening screen time did not suppress melatonin in toddlers (Oct. 27, 2026) (listed in search results; page not opened) — https://www.contemporarypediatrics.com/view/brief-evening-screen-time-did-not-suppress-melatonin-in-toddlers",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "cross-sectional study of screen time, sleep and excess weight (Dec. 2026) (listed in search results; page not opened)",
+          "url": "https://www.wjgnet.com/2219-2808/abstract/v15/i4/124664.htm",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "World Journal of Clinical Pediatrics"
+        },
+        {
+          "name": "Brief evening screen time did not suppress melatonin in toddlers (Oct. 27, 2026) (listed in search results; page not opened)",
+          "url": "https://www.contemporarypediatrics.com/view/brief-evening-screen-time-did-not-suppress-melatonin-in-toddlers",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Contemporary Pediatrics"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
