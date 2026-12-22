@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 22, 2026
+
+| 2026-12-22 | Hong Kong Tennis Open 2027: Bublik Defends, Ruud, Musetti, Rublev and Khachanov Headline the First Entries | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-22 | Sinner's Knee Recovery: What Is Known After the Nov. 24 Surgery and What Is Still Guesswork | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 18 Sinner Australian Open absence) |
+| 2026-12-22 | Alcaraz Skips Every Warm-Up Event Before Melbourne: Reported Exhibitions, a Second Training Block and a Jan. 8 Departure | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-22 | Ben Shelton and Juan Carlos Ferrero: What Is Known About the 2027 Coaching Partnership | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 5 2027 ATP coaching carousel) |
+| 2026-12-22 | Naomi Osaka Returns to Brisbane for the First Time Since 2024 as She Opens Her 2027 Season | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 19 Brisbane International 2027 field) |
+
+---
+
 ## December 21, 2026
 
 | 2026-12-21 | United Cup 2027 Groups Set: Gauff, Raducanu and Rune Headline the 18-Nation Field | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
