@@ -11428,3 +11428,6 @@ Each day's stories are appended at the top (newest first).
 - **Angle:** RECAP LONGFORM — no talks since Dec 17, clock, Cubs frozen, Hummel, farm, Brewers gap.
 - **Tier:** 1 (recap)
 - **Content Produced:** X Text Post (1 post — 9:30 PM CT, 878 chars, recap_longform)
+
+## 2026-12-22 (Tuesday — Off day, Lockout Day 21)
+- No stories. Silent day: no source <24h old; no new CBA session since Dec 17. No filler produced.
