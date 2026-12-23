@@ -2,6 +2,16 @@
 
 ---
 
+## December 23, 2026
+
+| 2026-12-23 | Garden of the Gods in Winter: Hours, Trails, and What COS Families Should Check Before Bundling Up — Free entry, winter park hours 5 a.m.-9 p.m. through Apr. 30, Visitor & Nature Center 9-5; waterline notice conflict. Sources: gardenofgods.com, coloradosprings.gov | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-23 | Skate in the Park Is Back at Acacia Park: What COS Families Should Know About Price and Hours — Acacia Park, 115 E. Platte Ave.; $15 with skates, kids 4 and under free with paying adult; hours unconfirmed. Sources: gazette.com, downtowncs.com | T2 | X×1, FB, Article | Jamie Rivera; FOLLOW-UP (Dec 18 winter break activities) |
+| 2026-12-23 | Noon Year's Eve in COS: Two Leads Worth Confirming for Thursday, Dec. 31 — CPW noon countdown listing; Pikes Peak Children's Museum annual party unconfirmed for 2026. Sources: cpw.state.co.us, mychildsmuseum.org | T2 | X×1, FB, Article | Sarah Morales; FOLLOW-UP (Dec 19 New Year's Eve with kids) |
+| 2026-12-23 | Before the Wrapping Paper Goes: A December Recall Check for New Kids' Gear — Harppa high chairs, I Spy a Fly, 509 helmets, StreamerBrightz tassels, TooyBing, T-Shirt Guys squishy toys. Sources: cpsc.gov | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY (roundup of Dec 12-19 recalls) |
+| 2026-12-23 | Snow Math for Kids: What Counts as a White Christmas in COS, and How to Measure It — 1 inch on the ground Christmas morning; 2 accumulating, 2 trace in 25 years; 2016 rain. Sources: axios.com, weather.gov | T3 | X×1, FB, Article | Sarah Morales; NEW ANGLE (Dec 22 weather outlook) |
+
+---
+
 ## December 22, 2026
 
 | 2026-12-22 | COS Christmas Week Weather: Colder Air and a Chance of Snow Are in the Outlook, So Plan Your Trips Now — Forecasters expect colder air and possible snow in COS this week. Here's what the outlooks say and how to plan around them. Sources: www.axios.com, www.visitcos.com | T1 | X×1, FB, Article | Sarah Morales; FOLLOW-UP (Dec 19 white Christmas odds) |

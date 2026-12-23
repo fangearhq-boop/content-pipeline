@@ -1,0 +1,485 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-23",
+  "compiled_at": "2026-12-23T12:12:48.344884+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Garden of the Gods in Winter: Hours, Trails, and What COS Families Should Check Before Bundling Up",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "COS families: Garden of the Gods lists winter hours of 5 a.m. to 9 p.m., and entry is free. The Visitor & Nature Center lists 9 a.m. to 5 p.m. Check the city page for trail work.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 246
+        }
+      ],
+      "facebook": {
+        "long_form": "Winter break and a free place to stretch your legs: Garden of the Gods is open. ⛰️\n\nThe park lists winter hours of 5:00 a.m. to 9:00 p.m. through April 30, and entry is free. The Visitor & Nature Center lists 9:00 a.m. to 5:00 p.m. daily, though we couldn't find holiday closure details, so a quick call or website check is smart. The city's page also mentions waterline work that could affect some roads and trails, while a 2025 article described that project as nearly finished, so look at the city's project page before you head out.\n\nPack layers, snacks, and a plan for a short loop. 🧤\n\nWhat's your family's favorite winter trail in COS?\n\n---",
+        "image_caption": "Garden of the Gods lists winter park hours of 5 a.m. to 9 p.m., free entry, and about five miles of trails from the South Garden lot. Check the city page for trail notices. ⛰️",
+        "posting_time": "8:00 AM MT"
+      },
+      "article": {
+        "filename": "article-01-garden-of-the-gods-winter-hours-trails-what-cos-families-should-check.html",
+        "headline": "Garden of the Gods in Winter: Hours, Trails, and What COS Families Should Check Before Bundling Up",
+        "word_count": 596
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Garden of the Gods in Winter: Hours, Trails, and What COS Families Should Check Before Bundling Up\n\n**Image 1A (X/Twitter — 1200x675)**\nParents and a child in warm winter coats walking a trail among tall red sandstone rock formations on a crisp clear morning, calm and adventurous mood, soft golden low sun, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 1B (Facebook — 1200x630)**\nChild holding a parent's hand beside a red rock trail with a thermos and backpack on a bench, gentle winter light, cozy and inviting mood, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Garden of the Gods in Winter: Hours, Trails, and What COS Families Should Check Before Bundling Up\n**Confidence:** MEDIUM\n- Park posts winter hours of 5:00 a.m. to 9:00 p.m. from Nov. 1 through April 30 (MEDIUM - park site via search summary)\n- Visitor & Nature Center posts 9:00 a.m. to 5:00 p.m. daily; holiday closures not found (MEDIUM)\n- Park is free to enter (MEDIUM - search summary of city/park pages)\n- City page lists about 5 miles of trails from the South Garden lot (MEDIUM)\n- City page notes waterline installation and says some roads and trails may be affected; an Oct. 2025 article described the project as essentially complete - conflicting, so copy tells families to check the city project page (MEDIUM)\n- VisitCOS suggests the park's trails for snowshoeing or hiking in winter; UCHealth also lists Red Rock Canyon Open Space and Mueller State Park (about an hour away) (MEDIUM)\n- No Dec. 2026 closure notice found for Garden of the Gods\n**Sources:**\n- Garden of the Gods Park: winter hours (listed in search results; page not opened) — https://gardenofgods.com/?p=1657 [OFFICIAL]\n- Garden of the Gods Visitor & Nature Center: hours (listed in search results; page not opened) — https://gardenofgods.com/?p=22591 [OFFICIAL]\n- City of Colorado Springs: Garden of the Gods Park (listed in search results; page not opened) — https://coloradosprings.gov/gog [OFFICIAL]\n- The Municipal: Massive waterline project helps make Garden of the Gods Park more accessible and safer for all (Oct. 2025) (listed in search results; page not opened) — https://www.themunicipal.com/2025/10/massive-waterline-project-helps-make-garden-of-the-gods-park-more-accessible-and-safer-for-all\n- UCHealth: Things to do in Colorado Springs in the winter (listed in search results; page not opened) — https://www.uchealth.org/today/things-to-do-in-colorado-springs-in-the-winter/\n- Visit COS: Winter adventure (listed in search results; page not opened) — https://www.visitcos.com/blog/winter-adventure/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "winter hours (listed in search results; page not opened)",
+          "url": "https://gardenofgods.com/?p=1657",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Garden of the Gods Park"
+        },
+        {
+          "name": "hours (listed in search results; page not opened)",
+          "url": "https://gardenofgods.com/?p=22591",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Garden of the Gods Visitor & Nature Center"
+        },
+        {
+          "name": "Garden of the Gods Park (listed in search results; page not opened)",
+          "url": "https://coloradosprings.gov/gog",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "City of Colorado Springs"
+        },
+        {
+          "name": "Massive waterline project helps make Garden of the Gods Park more accessible and safer for all (Oct. 2025) (listed in search results; page not opened)",
+          "url": "https://www.themunicipal.com/2025/10/massive-waterline-project-helps-make-garden-of-the-gods-park-more-accessible-and-safer-for-all",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "The Municipal"
+        },
+        {
+          "name": "Things to do in Colorado Springs in the winter (listed in search results; page not opened)",
+          "url": "https://www.uchealth.org/today/things-to-do-in-colorado-springs-in-the-winter/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "UCHealth"
+        },
+        {
+          "name": "Winter adventure (listed in search results; page not opened)",
+          "url": "https://www.visitcos.com/blog/winter-adventure/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Visit COS"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Skate in the Park Is Back at Acacia Park: What COS Families Should Know About Price and Hours",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "COS families: Skate in the Park is back at Acacia Park. Recent listings show $15 with skates, and kids 4 and under skate free with a paying adult. Confirm hours at DowntownCS.com/Skate.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 253
+        }
+      ],
+      "facebook": {
+        "long_form": "The downtown rink is open again. ⛸️\n\nThe Gazette reported on Nov. 11 that Skate in the Park returned to Acacia Park for another winter season. Recent listings show $15 admission that includes skates, with tickets sold on site and children 4 and under skating free with a paying adult. We couldn't confirm the 2026-27 hours or this season's prices, and discount details for military and first responders differ between sources, so DowntownCS.com/Skate is the best place to check before you go.\n\nIf you've got a first-time skater, a wall-hugging start is completely normal. ⭐\n\nWho in your family is the brave one on the ice?\n\n---",
+        "image_caption": "Skate in the Park is back at Acacia Park. Recent listings show $15 with skates and free skating for kids 4 and under with a paying adult. Confirm hours at DowntownCS.com/Skate. ⛸️",
+        "posting_time": "10:00 AM MT"
+      },
+      "article": {
+        "filename": "article-02-skate-in-the-park-acacia-park-what-cos-families-should-know-price-hours.html",
+        "headline": "Skate in the Park Is Back at Acacia Park: What COS Families Should Know About Price and Hours",
+        "word_count": 529
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Skate in the Park Is Back at Acacia Park: What COS Families Should Know About Price and Hours\n\n**Image 2A (X/Twitter — 1200x675)**\nKids and a parent skating together on an outdoor rink in a downtown park with bare trees and soft string lights, joyful mood, late afternoon light, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 2B (Facebook — 1200x630)**\nPair of children's rental ice skates and mittens resting on a wooden bench beside an outdoor rink, warm glow, playful mood, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Skate in the Park Is Back at Acacia Park: What COS Families Should Know About Price and Hours\n**Confidence:** MEDIUM\n- The Gazette (Nov. 11, 2026) reports Skate in the Park returns for another winter season at Acacia Park, 115 E. Platte Ave. (MEDIUM - headline and excerpt via search; excerpt gave no hours or prices)\n- Most recent listings show $15 admission including skates, sold on site only; children 4 and under skate free with a paying adult (MEDIUM - season not confirmed)\n- Military/first responder discount listed as $2 off on one page and $1 on an older city release - conflicting, omitted from copy (MEDIUM)\n- An earlier Parenting roundup listed the rink running through Jan. 31 (MEDIUM - downtowncs.com listing; 2026-27 hours not found)\n- City and downtown group both point to DowntownCS.com/Skate for hours and special events; Acacia Hub phone 719-385-6521 is staffed during open hours (MEDIUM)\n- 2026-27 hours and prices not confirmed\n**Sources:**\n- The Gazette: Skate in the Park returns, bringing holiday tradition downtown (Nov. 11, 2026) (listed in search results; page not opened) — https://gazette.com/2026/11/11/skate-in-the-park-returns-bringing-holiday-tradition-downtown/\n- Downtown Colorado Springs: Skate in the Park (listed in search results; page not opened) — https://downtowncs.com/skate/ [OFFICIAL]\n- City of Colorado Springs: Skate in the Park opening notice (listed in search results; page not opened) — https://coloradosprings.gov/node/162446 [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Skate in the Park (listed in search results; page not opened)",
+          "url": "https://downtowncs.com/skate/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Downtown Colorado Springs"
+        },
+        {
+          "name": "Skate in the Park opening notice (listed in search results; page not opened)",
+          "url": "https://coloradosprings.gov/node/162446",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "City of Colorado Springs"
+        },
+        {
+          "name": "Skate in the Park returns, bringing holiday tradition downtown (Nov. 11, 2026) (listed in search results; page not opened)",
+          "url": "https://gazette.com/2026/11/11/skate-in-the-park-returns-bringing-holiday-tradition-downtown/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "The Gazette"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Noon Year's Eve in COS: Two Leads Worth Confirming for Thursday, Dec. 31",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "COS families: a Colorado Parks & Wildlife listing advertises a New Year's Eve noon countdown, and the Pikes Peak Children's Museum has hosted one before. Confirm 2026 details first.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 249
+        }
+      ],
+      "facebook": {
+        "long_form": "Is your little one asleep long before midnight? A noon countdown might be the answer. 🎉\n\nWe found two leads for Thursday, Dec. 31. A Colorado Parks & Wildlife listing for \"New Years Eve Noon\" mentions a noisemaker craft, a face painter, a noon countdown, and treats, but the summary we saw didn't include a location or price. The Pikes Peak Children's Museum has hosted a Noon Year's Eve in past years, and a Gazette item lists a 10 a.m. start on a Thursday, though the year isn't shown and we couldn't find a 2026 ticket page.\n\nPlease confirm dates, times, ages, and ticket rules directly before you plan your morning. 🕛\n\nWhere does your family usually ring in the new year?\n\n---",
+        "image_caption": "Noon Year's Eve in COS: two leads for Thursday, Dec. 31, a Colorado Parks & Wildlife noon countdown and the Pikes Peak Children's Museum's annual party. Confirm 2026 details first. 🎉",
+        "posting_time": "12:00 PM MT"
+      },
+      "article": {
+        "filename": "article-03-noon-years-eve-in-cos-two-leads-worth-confirming-thursday-dec-31.html",
+        "headline": "Noon Year&#x27;s Eve in COS: Two Leads Worth Confirming for Thursday, Dec. 31",
+        "word_count": 587
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Noon Year's Eve in COS: Two Leads Worth Confirming for Thursday, Dec. 31\n\n**Image 3A (X/Twitter — 1200x675)**\nFamily with young children wearing paper party hats and holding noisemakers around a big wall clock nearing noon, festive and cheerful mood, bright daylight, teal coral and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 3B (Facebook — 1200x630)**\nTable with paper crafts, noisemakers, and small treats for a daytime countdown party, warm light, playful mood, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Noon Year's Eve in COS: Two Leads Worth Confirming for Thursday, Dec. 31\n**Confidence:** MEDIUM\n- Dec. 31, 2026 is a Thursday (calendar check)\n- A Colorado Parks & Wildlife listing dated Dec. 2026 advertises 'New Years Eve Noon' with a noisemaker craft, face painter, noon countdown, and treats; location and price not shown in the summary (MEDIUM)\n- Pikes Peak Children's Museum has run an annual Noon Year's Eve; a Gazette item says it starts at 10 a.m. on a Thursday but the year isn't shown; the museum's event page found is for 2025; 2026 tickets/prices not found (MEDIUM - unconfirmed)\n- Museum address 1520 Verde Dr. per search (MEDIUM)\n- Main Event (1180 Interquest Pkwy.) and Dave & Buster's list family New Year's Eve events; dates unclear (MEDIUM - unconfirmed)\n- VisitCOS Dec. 31, 2026 entries found were adult or evening all-ages events (MEDIUM)\n- Prior-year Noon Year's Eve events covered by KOAA ahead of 2026 - not used as 2026 details\n**Sources:**\n- Colorado Parks & Wildlife: New Years Eve Noon (Dec. 2026 listing) (listed in search results; page not opened) — https://cpw.state.co.us/event/holiday/2026/12/new-years-eve-noon [OFFICIAL]\n- Pikes Peak Children's Museum: Noon Year's Eve (2025 event page) (listed in search results; page not opened) — https://www.mychildsmuseum.org/events/EventDetail/noon-year's-eve-2025\n- The Gazette: Noon New Years Eve roundup (year not shown) (listed in search results; page not opened) — https://gazette.com/?p=1894449\n- Visit COS: New Year's Eve 2026 Events (listed in search results; page not opened) — https://www.visitcos.com/events/holidays/new-years-eve/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "New Years Eve Noon (Dec. 2026 listing) (listed in search results; page not opened)",
+          "url": "https://cpw.state.co.us/event/holiday/2026/12/new-years-eve-noon",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Colorado Parks & Wildlife"
+        },
+        {
+          "name": "Noon Year's Eve (2025 event page) (listed in search results; page not opened)",
+          "url": "https://www.mychildsmuseum.org/events/EventDetail/noon-year",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Pikes Peak Children's Museum"
+        },
+        {
+          "name": "Noon New Years Eve roundup (year not shown) (listed in search results; page not opened)",
+          "url": "https://gazette.com/?p=1894449",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "The Gazette"
+        },
+        {
+          "name": "New Year's Eve 2026 Events (listed in search results; page not opened)",
+          "url": "https://www.visitcos.com/events/holidays/new-years-eve/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Visit COS"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Before the Wrapping Paper Goes: A December Recall Check for New Kids' Gear",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "COS parents: several children's products were recalled in December, including Harppa high chairs, I Spy a Fly books, and StreamerBrightz tassels. Check gifts at cpsc.gov.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 238
+        }
+      ],
+      "facebook": {
+        "long_form": "Before the wrapping paper hits the recycling bin, a quick recall check is worth five minutes. 🎁\n\nThe Consumer Product Safety Commission announced several children's product recalls in December. They include about 13,299 Harppa convertible high chairs sold on Amazon, about 17,200 \"I Spy a Fly\" board books with wings that can detach, about 8,680 youth 509 helmets with lead above the federal limit, and about 83,615 StreamerBrightz lighted tassels with accessible coin batteries that were sold at stores like Target and Dick's Sporting Goods. Each recall has its own remedy, so check cpsc.gov for the details. 🔍\n\nHave you ever found a recalled item in your own house?\n\n---",
+        "image_caption": "December kids' product recalls: Harppa high chairs, I Spy a Fly board books, 509 youth helmets, and StreamerBrightz tassels. Check gifts at cpsc.gov before the wrapping paper goes. 🎁",
+        "posting_time": "3:00 PM MT"
+      },
+      "article": {
+        "filename": "article-04-december-recall-check-for-kids-gear-before-the-wrapping-paper-goes.html",
+        "headline": "Before the Wrapping Paper Goes: A December Recall Check for New Kids&#x27; Gear",
+        "word_count": 569
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Before the Wrapping Paper Goes: A December Recall Check for New Kids' Gear\n\n**Image 4A (X/Twitter — 1200x675)**\nParent at a kitchen table checking a tablet while a child opens a gift box nearby, holiday decorations softly blurred, careful and reassuring mood, warm lamp light, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 4B (Facebook — 1200x630)**\nNeatly arranged new children's toys and gear on a living room rug with wrapping paper pushed aside, calm and organized mood, soft daylight, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Before the Wrapping Paper Goes: A December Recall Check for New Kids' Gear\n**Confidence:** MEDIUM\n- Harppa: about 13,299 convertible high chairs, model BHC001, sold on Amazon Nov. 2023-Mar. 2025 for $67-$110; violate the mandatory high chair standard; no injuries reported (HIGH - CPSC page via search plus news)\n- I Spy a Fly board book: about 17,200 copies; plastic fly wings can detach (choking); sold Oct. 2024-July 2026; announced Dec. 10, 2026 (HIGH)\n- 509 youth Tactical 2.0 helmets: about 8,680 units; lead above federal limit in eye port gasket; sold Jan. 2022-Aug. 2026; announced Dec. 3, 2026 (HIGH)\n- BRIGHTZ StreamerBrightz lighted handlebar tassels: about 83,615 units; coin battery accessible to children; sold at Target, Dick's Sporting Goods, Academy Sports & Outdoors and online Mar. 2024-Oct. 2026; announced Dec. 10 (HIGH)\n- TooyBing wooden bead stacking toys: about 21,758 units; beads detach (choking, children under 3); sold on Amazon (HIGH on hazard; remedy not confirmed)\n- The T-Shirt Guys Rainbow Mystery Squishy Bun toys: about 4,752 units; water beads expand; sold at Happy Moments mall kiosks and The T-Shirt Guys in California Mar.-Aug. 2026 for about $2; recall #27-128, Dec. 10 (HIGH - sold in California, so low COS relevance)\n- Remedy details vary by recall; copy points to cpsc.gov for each\n**Sources:**\n- CPSC: Harppa 5-in-1 Convertible High Chairs recall (listed in search results; page not opened) — https://cpsc.gov/Recalls/2026/5-in-1-Convertible-High-Chairs-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violates-Mandatory-Standard-for-HighChairs-Imported-by-Harppa [OFFICIAL]\n- CPSC: Make Believe Ideas Recalls I Spy a Fly Board Books (listed in search results; page not opened) — https://cpsc.gov/Recalls/2027/Make-Believe-Ideas-Recalls-I-Spy-a-Fly-Board-Books-Due-to-Choking-Hazard [OFFICIAL]\n- CPSC: Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets (listed in search results; page not opened) — https://www.cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban [OFFICIAL]\n- CPSC: BRIGHTZ Recalls StreamerBrightz Lighted Tassels (listed in search results; page not opened) — https://cpsc.gov/Recalls/2027/BRIGHTZ-Recalls-StreamerBrightz-Lighted-Tassels-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries [OFFICIAL]\n- CPSC: TooyBing Wooden Bead Stacking Toys Recalled (listed in search results; page not opened) — https://www.cpsc.gov/Recalls/2026/TooyBing-Wooden-Bead-Stacking-Toys-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Small-Parts-Ban [OFFICIAL]\n- CPSC: The T Shirt Guys Recalls Squishy Toys (listed in search results; page not opened) — https://cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Harppa 5-in-1 Convertible High Chairs recall (listed in search results; page not opened)",
+          "url": "https://cpsc.gov/Recalls/2026/5-in-1-Convertible-High-Chairs-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violates-Mandatory-Standard-for-HighChairs-Imported-by-Harppa",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "Make Believe Ideas Recalls I Spy a Fly Board Books (listed in search results; page not opened)",
+          "url": "https://cpsc.gov/Recalls/2027/Make-Believe-Ideas-Recalls-I-Spy-a-Fly-Board-Books-Due-to-Choking-Hazard",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets (listed in search results; page not opened)",
+          "url": "https://www.cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "BRIGHTZ Recalls StreamerBrightz Lighted Tassels (listed in search results; page not opened)",
+          "url": "https://cpsc.gov/Recalls/2027/BRIGHTZ-Recalls-StreamerBrightz-Lighted-Tassels-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "TooyBing Wooden Bead Stacking Toys Recalled (listed in search results; page not opened)",
+          "url": "https://www.cpsc.gov/Recalls/2026/TooyBing-Wooden-Bead-Stacking-Toys-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Small-Parts-Ban",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "The T Shirt Guys Recalls Squishy Toys (listed in search results; page not opened)",
+          "url": "https://cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | onvertible High Chairs recall",
+          "url": "https://cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Snow Math for Kids: What Counts as a White Christmas in COS, and How to Measure It",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "COS families: a white Christmas means at least 1 inch of snow on the ground Christmas morning. Axios says COS had accumulating snow twice in 25 years. Grab a ruler and check NWS Pueblo.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 253
+        }
+      ],
+      "facebook": {
+        "long_form": "Every kid asks the question: is it going to be a white Christmas? ❄️\n\nHere's the rule Axios cites: it takes at least an inch of snow on the ground on Christmas morning. In the last 25 years, Axios reports, COS had accumulating snow on Christmas twice and trace amounts twice. The National Weather Service in Pueblo also notes that in 2016, early Christmas morning brought 0.23 inches of rain, the only time Christmas Day precipitation here wasn't snow. As of Dec. 17, 9News put this year's odds at 40%, so check NWS Pueblo for the latest. 📏\n\nGrab a ruler, pick a flat spot, and let your kids be the official snow measurers.\n\nWhat's your family's Christmas morning tradition?\n\n---",
+        "image_caption": "What counts as a white Christmas in COS? At least 1 inch of snow on the ground Christmas morning. Grab a ruler and let the kids measure. Check NWS Pueblo for updates. ❄️",
+        "posting_time": "5:00 PM MT"
+      },
+      "article": {
+        "filename": "article-05-snow-math-for-kids-what-counts-as-a-white-christmas-in-cos-and-how-to-measure-it.html",
+        "headline": "Snow Math for Kids: What Counts as a White Christmas in COS, and How to Measure It",
+        "word_count": 576
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Snow Math for Kids: What Counts as a White Christmas in COS, and How to Measure It\n\n**Image 5A (X/Twitter — 1200x675)**\nChild in a puffy coat measuring a thin layer of snow in a backyard with a ruler, curious and playful mood, soft overcast winter light, teal and white palette with coral mittens, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 5B (Facebook — 1200x630)**\nBackyard with a light dusting of snow, a ruler standing upright in it, and a snow shovel leaning on a fence, quiet and hopeful mood, soft light, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Snow Math for Kids: What Counts as a White Christmas in COS, and How to Measure It\n**Confidence:** MEDIUM\n- A white Christmas requires at least 1 inch of snow on the ground Christmas morning (MEDIUM - Axios Dec. 17)\n- In the last 25 years COS had accumulating snow on Christmas twice and trace amounts twice (MEDIUM - Axios; carried from Dec. 22 notes)\n- NWS Pueblo notes early Christmas morning 2016 brought 0.23 inches of rain to COS, the only time Christmas Day precipitation was not snow (MEDIUM - search summary of NWS page)\n- NWS Pueblo anticipates colder temperatures and possible snow midway through Christmas week (MEDIUM - Axios, Dec. 17; no newer forecast found)\n- 9News put the white Christmas chance at 40% as of Dec. 17; may have shifted (MEDIUM)\n- Measuring tips are general suggestions, not NWS guidance\n**Sources:**\n- Axios Denver/Colorado Springs: White Christmas in Colorado Springs? (Dec. 17, 2026) (listed in search results; page not opened) — https://www.axios.com/local/colorado-springs/2026/12/17/white-christmas-colorado-springs-snow\n- National Weather Service Pueblo: Colorado Springs Christmas facts (listed in search results; page not opened) — https://www.weather.gov/pub/climateCosChristmasFacts [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Colorado Springs Christmas facts (listed in search results; page not opened)",
+          "url": "https://www.weather.gov/pub/climateCosChristmasFacts",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "National Weather Service Pueblo"
+        },
+        {
+          "name": "White Christmas in Colorado Springs? (Dec. 17, 2026) (listed in search results; page not opened)",
+          "url": "https://www.axios.com/local/colorado-springs/2026/12/17/white-christmas-colorado-springs-snow",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Axios Denver/Colorado Springs"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

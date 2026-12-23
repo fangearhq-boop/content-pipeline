@@ -1,6 +1,25 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-22
+## Current Run: 2026-12-23
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Wednesday, so no Thursday roundup. Page fetches blocked (cpsc.gov, coloradosprings.gov, mychildsmuseum.org unresolvable); facts from WebSearch summaries only. No new CPSC recalls after Dec. 10 found; no Dec. 2026 D11/D20/D49 news found |
+| Story History Check | COMPLETE | S1, S4, S5 NEW/NEW ANGLE; S2, S3 FOLLOW-UP. UPK 2027-28 skipped (already covered Dec 13/16) |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (4 T2, 1 T3); bylines Sarah Morales [S1,S3,S5], Jamie Rivera [S2,S4]. niche-config.yaml has no article_bylines key; same two pen names as prior runs |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | ~510-580 words each, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche Parenting` is the valid niche name; `COS` is not) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Skate in the Park 2026-27 hours/prices unconfirmed (Gazette headline only; $15 from recent listings; military discount conflicts). Garden of the Gods: city page waterline notice vs. Oct 2025 article saying project complete. Noon Year's Eve: CPW listing location/price unseen; Pikes Peak Children's Museum 2026 details not found. Recall roundup facts carried from Dec 12-19 research notes (CPSC URLs from search). White Christmas facts single-source (Axios, NWS summary); no forecast newer than Dec. 17 found.
+- No requirements.txt exists in the repo.
+
+---
+
+## Previous Run: 2026-12-22
 
 | Step | Status | Notes |
 |------|--------|-------|
