@@ -736,3 +736,7 @@
 ## 2026-12-21 — 2 stories, 2 X posts (insights-tuned)
 - Off day, lockout Day 20. Insights snapshot 2026-12-17 (stale 4 days): applied evening-only, emoji first line, ALL CAPS, stat, recap_longform, 1 hashtag (overrides "3 hashtags" rule — flagged).
 - sports.yahoo.com not fetchable from session; Hummel Triple-A stat line single-sourced. Compile warns recap >280 chars (intentional X Premium long post, as 12-18/12-19).
+
+## 2026-12-23 — 2 stories, 2 X posts (insights-tuned)
+- Off day, lockout Day 22. Insights snapshot 2026-12-17 (stale 6 days): applied evening-only, emoji first line, ALL CAPS, stat, 1 hashtag (overrides "3 hashtags" rule — flagged).
+- Recap kept <=280 chars (hard rule) instead of >280 long-post precedent — flagged. bleachernation.com not fetchable (allowlist); Bolton details from search summaries, ERA omitted.

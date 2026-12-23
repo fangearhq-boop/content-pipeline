@@ -11431,3 +11431,15 @@ Each day's stories are appended at the top (newest first).
 
 ## 2026-12-22 (Tuesday — Off day, Lockout Day 21)
 - No stories. Silent day: no source <24h old; no new CBA session since Dec 17. No filler produced.
+
+## 2026-12-23 (Wednesday — Off day, Lockout Day 22)
+
+### STORY 1: Cubs Sign RHP Cody Bolton (minors)
+- **Angle:** NEW STORY — ex-Pirates draft pick, outrighted by Houston in May; Triple-A Iowa depth, lockout-proof minors deal.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 233 chars)
+
+### STORY 2: Nightly Recap — Lockout Day 22
+- **Angle:** RECAP — no talks since Dec 17, MLB reply to House Democrats due today, Cubs minors-only moves.
+- **Tier:** 1 (recap)
+- **Content Produced:** X Text Post (1 post — 9:30 PM CT, 201 chars)
