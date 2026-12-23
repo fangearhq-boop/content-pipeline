@@ -1,0 +1,390 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-23",
+  "compiled_at": "2026-12-23T12:07:44.039458+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Six Kings Slam Bracket Shifts Again: Reported Replacements Reshape the Dec. 27 Quarterfinals in Riyadh",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "The Six Kings Slam bracket has changed again.\n\nNetflix lists Dec. 27 quarterfinals of Zverev vs. Ruud and Medvedev vs. Musetti, with Alcaraz and Djokovic getting semifinal byes. Tennis Up To Date reports Fritz withdrew on Dec. 21.\n\n#TennisFanrecap #SixKingsSlam #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#SixKingsSlam",
+            "#ATP"
+          ],
+          "char_count": 266
+        }
+      ],
+      "facebook": {
+        "long_form": "The Six Kings Slam field in Riyadh has been reshuffled again.\n\nNetflix's event listing shows Dec. 27 quarterfinals of Alexander Zverev vs. Casper Ruud and Daniil Medvedev vs. Lorenzo Musetti. Carlos Alcaraz and Novak Djokovic receive byes into the Dec. 28 semifinals, and the final is set for Dec. 30 at 7:30 p.m. Riyadh time on Netflix.\n\nTennis Up To Date reports that Taylor Fritz announced his withdrawal on Dec. 21 and that Musetti is reportedly replacing Alex de Minaur. The reason for de Minaur's absence has not been explained in the reports reviewed. Earlier Tennis Fanrecap coverage listed Fritz and de Minaur, so that version of the bracket is out of date.\n\nWho do you like to reach the final?\n\n---",
+        "image_caption": "Six Kings Slam: Netflix lists Dec. 27 quarterfinals of Zverev vs. Ruud and Medvedev vs. Musetti. Alcaraz and Djokovic have semifinal byes, and the final is Dec. 30 in Riyadh.",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-six-kings-slam-revised-bracket-ruud-musetti-replacements-dec-27-quarterfinals.html",
+        "headline": "Six Kings Slam Bracket Shifts Again: Reported Replacements Reshape the Dec. 27 Quarterfinals in Riyadh",
+        "word_count": 438
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Six Kings Slam Revised Bracket\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Casper Ruud\n**Caption overlay:** \"Six Kings Slam Revised Bracket\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Casper Ruud\n**Caption overlay:** \"Six Kings Slam Revised Bracket\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Six Kings Slam Bracket Shifts Again: Reported Replacements Reshape the Dec. 27 Quarterfinals in Riyadh\n**Confidence:** MEDIUM\n- Netflix lists Dec. 27 quarterfinals of Daniil Medvedev vs. Lorenzo Musetti and Alexander Zverev vs. Casper Ruud (MEDIUM - Netflix listing per search summary, corroborated by Tennis Up To Date)\n- Carlos Alcaraz and Novak Djokovic have byes into the Dec. 28 semifinals; Alcaraz would face the Zverev/Ruud winner and Djokovic the Medvedev/Musetti winner (MEDIUM)\n- The final is Dec. 30 at 7:30 p.m. Riyadh time, streaming live on Netflix (MEDIUM - Netflix listing)\n- Medvedev took the place of Jannik Sinner, who is out after knee surgery (HIGH - covered in Dec 6 and Dec 16 coverage)\n- Tennis Up To Date reports Fritz announced his withdrawal on Dec. 21 and that Musetti is reportedly replacing de Minaur; the reason for de Minaur's absence is unknown (MEDIUM - single outlet, attributed)\n- Earlier coverage, including Tennis Fanrecap Dec. 18, listed Fritz and de Minaur in the field - superseded (HIGH - our own history)\n**Sources:**\n- Netflix Tudum: Six Kings Slam 2026 - Date, Players, Matches, Schedule, Start Times, and How to Watch — https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026\n- Tennis Up To Date: Six Kings Slam turns into a revolving door as Casper Ruud and Lorenzo Musetti complete revised line-up — https://tennisuptodate.com/atp/six-kings-slam-turns-into-a-revolving-door-as-casper-ruud-and-lorenzo-musetti-complete-revised-line-up\n- Tennis Up To Date: Six Kings Slam can't catch a break - Lorenzo Musetti reportedly set to replace Alex de Minaur — https://tennisuptodate.com/atp/six-kings-slam-cant-catch-a-break-lorenzo-musetti-reportedly-set-to-replace-alex-de-minaur",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Six Kings Slam 2026 - Date, Players, Matches, Schedule, Start Times, and How to Watch",
+          "url": "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Netflix Tudum"
+        },
+        {
+          "name": "Six Kings Slam turns into a revolving door as Casper Ruud and Lorenzo Musetti complete revised line-up",
+          "url": "https://tennisuptodate.com/atp/six-kings-slam-turns-into-a-revolving-door-as-casper-ruud-and-lorenzo-musetti-complete-revised-line-up",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "Six Kings Slam can't catch a break - Lorenzo Musetti reportedly set to replace Alex de Minaur",
+          "url": "https://tennisuptodate.com/atp/six-kings-slam-cant-catch-a-break-lorenzo-musetti-reportedly-set-to-replace-alex-de-minaur",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Jack Draper Faces Australian Open Qualifying: No Wildcard, No Protected Ranking",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Jack Draper would have to qualify for the 2027 Australian Open, Tennis Up To Date reports.\n\nNo wildcard is left and he cannot use a protected ranking, which needs six months out. That threshold falls Feb. 13, after Melbourne.\n\n#TennisFanrecap #Draper #AusOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Draper",
+            "#AusOpen"
+          ],
+          "char_count": 259
+        }
+      ],
+      "facebook": {
+        "long_form": "Jack Draper's route into the 2027 Australian Open looks like the hard one.\n\nTennis Up To Date reports that the British player has no wildcard and cannot use a protected ranking, so he would have to win three matches in qualifying. The report gives his ranking as No. 159, well outside the direct-entry cutoff of No. 101. All eight wildcards have been allocated, and two went to Australians.\n\nThe protected-ranking rule requires six months away from competition. Per the report, Draper last played on Aug. 13, which puts that threshold at Feb. 13, 2027, after the tournament ends. Punto de Break says he intends to play qualifying, but his entry has not been confirmed.\n\nWould you like to see him come through qualifying?\n\n---",
+        "image_caption": "Jack Draper has no wildcard or protected ranking for the 2027 Australian Open, per Tennis Up To Date, so qualifying is his route. His entry is not confirmed.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-jack-draper-australian-open-qualifying-no-wildcard-no-protected-ranking.html",
+        "headline": "Jack Draper Faces Australian Open Qualifying: No Wildcard, No Protected Ranking",
+        "word_count": 417
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Draper Australian Open Qualifying\n\n#### Image 3 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Jack Draper\n**Caption overlay:** \"Draper Australian Open Qualifying\"\n**Status:** not_started\n\n#### Image 4 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Jack Draper\n**Caption overlay:** \"Draper Australian Open Qualifying\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Jack Draper Faces Australian Open Qualifying: No Wildcard, No Protected Ranking\n**Confidence:** MEDIUM\n- Tennis Up To Date reports Draper has no wildcard and no protected ranking for the 2027 Australian Open and would have to win three matches in qualifying (MEDIUM - single outlet, attributed)\n- Tennis Up To Date gives his ranking as No. 159, well outside the direct-entry cutoff of No. 101; another report cited a different figure (No. 130), so only the cutoff comparison is used (MEDIUM - conflict noted)\n- Protected-ranking rule requires six months away from competition; Draper last competed Aug. 13, so the threshold arrives Feb. 13, 2027, after the tournament (MEDIUM - Tennis Up To Date)\n- All eight wildcards have been allocated and two went to Australians (MEDIUM)\n- Punto de Break (Dec. 18) reports he will play qualifying; Tennis Up To Date (Dec. 15) said his Australian Open return remained in doubt - entry not confirmed (MEDIUM)\n- Main draw begins Jan. 17 (HIGH - prior coverage)\n**Sources:**\n- Tennis Up To Date: No wildcard, no protected ranking - Jack Draper faces Australian Open qualifying for first time since 2019 — https://tennisuptodate.com/atp/no-wildcard-no-protected-ranking-jack-draper-faces-australian-open-qualifying-for-first-time-since-2019\n- Punto de Break: Jack Draper y la reconstruccion de un sueno convertido en pesadilla — https://www.puntodebreak.com/2026/12/18/jack-draper-reconstruccion-sueno-convertido-pesadilla",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "No wildcard, no protected ranking - Jack Draper faces Australian Open qualifying for first time since 2019",
+          "url": "https://tennisuptodate.com/atp/no-wildcard-no-protected-ranking-jack-draper-faces-australian-open-qualifying-for-first-time-since-2019",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "Jack Draper y la reconstruccion de un sueno convertido en pesadilla",
+          "url": "https://www.puntodebreak.com/2026/12/18/jack-draper-reconstruccion-sueno-convertido-pesadilla",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Punto de Break"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Australian Open 2027 Withdrawals: Who Is Out and Who Is Reported to Move Into the Men's Draw",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Sinner, Berrettini, Keys and Baptiste are among the names missing from the 2027 Australian Open, which starts Jan. 17.\n\nTennis365 reports Marin Cilic replaces Sinner and Alexander Shevchenko replaces Berrettini. Not yet official.\n\n#TennisFanrecap #AusOpen #ATP #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#AusOpen",
+            "#ATP",
+            "#WTA"
+          ],
+          "char_count": 265
+        }
+      ],
+      "facebook": {
+        "long_form": "The Australian Open is still more than three weeks away, and the withdrawal list is already long.\n\nTennis Australia said Jannik Sinner is recovering from right knee surgery. Matteo Berrettini withdrew with an elbow injury, though one outlet cited illness. Madison Keys is absent from the entry list and has not publicly given a reason, and Hailey Baptiste is still recovering from a knee injury.\n\nTennis365 reports that Marin Cilic, ranked No. 101, takes Sinner's place and that Alexander Shevchenko, No. 102, takes Berrettini's. Those replacements come from media reports rather than the official entry list. The tournament starts Jan. 17.\n\nWhich missing player will you miss most in Melbourne?\n\n---",
+        "image_caption": "Australian Open 2027 (starts Jan. 17): Sinner, Berrettini, Keys and Baptiste are among those out. Media reports say Cilic and Shevchenko move into the men's draw.",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-australian-open-2027-withdrawals-sinner-berrettini-keys-baptiste-replacements.html",
+        "headline": "Australian Open 2027 Withdrawals: Who Is Out and Who Is Reported to Move Into the Men&#x27;s Draw",
+        "word_count": 428
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Australian Open 2027 Withdrawals\n\n#### Image 5 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Marin Cilic\n**Caption overlay:** \"Australian Open 2027 Withdrawals\"\n**Status:** not_started\n\n#### Image 6 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Marin Cilic\n**Caption overlay:** \"Australian Open 2027 Withdrawals\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Australian Open 2027 Withdrawals: Who Is Out and Who Is Reported to Move Into the Men's Draw\n**Confidence:** MEDIUM\n- The 2027 Australian Open starts Jan. 17 (HIGH - multiple outlets)\n- Jannik Sinner is out; Tennis Australia said he is recovering from right knee surgery (HIGH - TSN, Tennis365)\n- Matteo Berrettini withdrew with an elbow injury; one outlet cited illness - conflict noted (MEDIUM)\n- Madison Keys is absent from the entry list and has not publicly specified a reason (HIGH - Reuters via The Star)\n- Hailey Baptiste is still recovering from a knee injury - ACL injury at the 2026 French Open plus meniscus surgery per Tennis365 summary (MEDIUM - single source)\n- Tennis365 reports Marin Cilic (world No. 101) replaces Sinner and Alexander Shevchenko (No. 102) replaces Berrettini; not confirmed by the official entry list (MEDIUM - media reports)\n- Draper's status handled separately (Story 2)\n**Sources:**\n- Tennis365: 2027 Australian Open withdrawals - 5 stars already OUT as Jannik Sinner joined by big names — https://www.tennis365.com/tennis-news/2027-australian-open-withdrawals-5-stars-out-jannik-sinner-joined-big-names\n- Sportsdigest: Australian Open 2027 - List of Players Who Have Withdrawn and Their Replacements — https://sportsdigest.in/australian-open-2027-players-who-have-withdrawn/232366/\n- TSN: Australian Open says Sinner won't play in first Grand Slam tennis tournament of 2027 — https://www.tsn.ca/tennis/atp/article/australian-open-says-sinner-wont-play-in-first-grand-slam-tennis-tournament-of-2027/\n- The Star (Reuters): Former champion Keys to miss Australian Open — https://www.thestar.com.my/sport/tennis/2026/12/10/tennis-former-champion-keys-to-miss-australian-open",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "2027 Australian Open withdrawals - 5 stars already OUT as Jannik Sinner joined by big names",
+          "url": "https://www.tennis365.com/tennis-news/2027-australian-open-withdrawals-5-stars-out-jannik-sinner-joined-big-names",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Australian Open 2027 - List of Players Who Have Withdrawn and Their Replacements",
+          "url": "https://sportsdigest.in/australian-open-2027-players-who-have-withdrawn/232366/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Sportsdigest"
+        },
+        {
+          "name": "Australian Open says Sinner won't play in first Grand Slam tennis tournament of 2027",
+          "url": "https://www.tsn.ca/tennis/atp/article/australian-open-says-sinner-wont-play-in-first-grand-slam-tennis-tournament-of-2027/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "TSN"
+        },
+        {
+          "name": "Former champion Keys to miss Australian Open",
+          "url": "https://www.thestar.com.my/sport/tennis/2026/12/10/tennis-former-champion-keys-to-miss-australian-open",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "The Star (Reuters)"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Alex Eala Opens 2027 in Auckland: ASB Classic Commitment and a Reported Abu Dhabi Return",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Alexandra Eala will open her 2027 season at the ASB Classic in Auckland, Jan. 4-10, before the Australian Open, organisers say.\n\nThe WTA also reports she will return to the Abu Dhabi Open. Dates beyond Auckland are provisional.\n\n#TennisFanrecap #Eala #ASBClassic #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Eala",
+            "#ASBClassic",
+            "#WTA"
+          ],
+          "char_count": 267
+        }
+      ],
+      "facebook": {
+        "long_form": "Alexandra Eala has a first tournament for 2027.\n\nAccording to Tennis Tonic and Tennis365, organisers of the ASB Classic in Auckland have confirmed her participation in the WTA 250, listed for Jan. 4-10. The tournament director said the event is excited she has chosen to come back. She is also on the entry list for the Australian Open in Melbourne.\n\nThe WTA reports that she will return to the Mubadala Abu Dhabi Open, a WTA 500. Sources give different dates for that event, so Tennis Fanrecap is not listing one. Her 2026 season also began in Auckland, where she opened against Donna Vekic.\n\nWhat do you think she can do in Melbourne?\n\n---",
+        "image_caption": "Alexandra Eala opens 2027 at the ASB Classic in Auckland (Jan. 4-10), then the Australian Open. The WTA says she will also return to the Abu Dhabi Open.",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-alex-eala-opens-2027-in-auckland-asb-classic-abu-dhabi-return.html",
+        "headline": "Alex Eala Opens 2027 in Auckland: ASB Classic Commitment and a Reported Abu Dhabi Return",
+        "word_count": 413
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Alex Eala 2027 Schedule\n\n#### Image 7 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Alexandra Eala\n**Caption overlay:** \"Alex Eala 2027 Schedule\"\n**Status:** not_started\n\n#### Image 8 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Alexandra Eala\n**Caption overlay:** \"Alex Eala 2027 Schedule\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Alex Eala Opens 2027 in Auckland: ASB Classic Commitment and a Reported Abu Dhabi Return\n**Confidence:** MEDIUM\n- Eala is committed to the ASB Classic in Auckland, a WTA 250, listed Jan. 4-10, 2027; organisers confirmed her participation (MEDIUM - Tennis Tonic, Tennis365)\n- Tournament director said \"We are excited Alex has chosen to come back to play in Auckland\" (MEDIUM - as reported)\n- Eala is on the Australian Open entry list (MEDIUM)\n- WTA reports she will return to the WTA 500 Mubadala Abu Dhabi Open; dates differ across sources and are not used (MEDIUM - single WTA report)\n- She also played Auckland in 2026, opening against Donna Vekic (HIGH - prior coverage)\n- Dec. 10 coverage: Manila WTA 250 in Nov. 2027 falls the week before the WTA Finals (HIGH - our history)\n**Sources:**\n- WTA: Alexandra Eala will return to Abu Dhabi Open in 2027 — https://www.wtatennis.com/news/4613934/alexandra-eala-will-return-to-abu-dhabi-open-in-2027\n- Tennis Tonic: Alexandra Eala commits to Auckland return ahead of 2027 Australian Open — https://tennistonic.com/tennis-news/1071045/alexandra-eala-commits-to-auckland-return-ahead-of-2027-australian-open/\n- Tennis365: Alex Eala confirms the tournament she is going to play right before the 2027 Australian Open — https://www.tennis365.com/tennis-news/alex-eala-tournament-2027-australian-open",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Alexandra Eala will return to Abu Dhabi Open in 2027",
+          "url": "https://www.wtatennis.com/news/4613934/alexandra-eala-will-return-to-abu-dhabi-open-in-2027",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Alexandra Eala commits to Auckland return ahead of 2027 Australian Open",
+          "url": "https://tennistonic.com/tennis-news/1071045/alexandra-eala-commits-to-auckland-return-ahead-of-2027-australian-open/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Tonic"
+        },
+        {
+          "name": "Alex Eala confirms the tournament she is going to play right before the 2027 Australian Open",
+          "url": "https://www.tennis365.com/tennis-news/alex-eala-tournament-2027-australian-open",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Joao Fonseca's 2027 Plan: Brisbane Debut, a Left Knee Issue and the Australian Open Target",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Joao Fonseca plans to open 2027 at the Brisbane International, a Dec. 4 report says, with the Australian Open as his main target.\n\nA Dec. 9 report says he is on course for Melbourne despite a left knee problem. Details of the injury are not public.\n\n#TennisFanrecap #Fonseca #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Fonseca",
+            "#ATP"
+          ],
+          "char_count": 279
+        }
+      ],
+      "facebook": {
+        "long_form": "Joao Fonseca has a plan for his 2027 return, and a knee issue to manage.\n\nA Dec. 4 Jornal do Comercio report says he will make his ATP Brisbane debut and use it to prepare for the Australian Open. The report lists his ranking at No. 46. A Dec. 9 Tico Times report says he remains on course to play in Melbourne despite a left knee injury that forced him out of an exhibition against Carlos Alcaraz in Sao Paulo, and that he ended his 2026 season early by skipping Basel and the Paris Masters.\n\nNeither report describes the severity of the injury. The Australian Open main draw begins Jan. 17.\n\nHow far do you think he goes in Melbourne?\n\n---",
+        "image_caption": "Joao Fonseca targets a Brisbane debut and the Australian Open in 2027, reports say, while managing a left knee injury. Details of the injury have not been made public.",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-joao-fonseca-2027-plan-brisbane-debut-left-knee-australian-open.html",
+        "headline": "Joao Fonseca&#x27;s 2027 Plan: Brisbane Debut, a Left Knee Issue and the Australian Open Target",
+        "word_count": 429
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Joao Fonseca 2027 Plan\n\n#### Image 9 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Joao Fonseca\n**Caption overlay:** \"Joao Fonseca 2027 Plan\"\n**Status:** not_started\n\n#### Image 10 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Joao Fonseca\n**Caption overlay:** \"Joao Fonseca 2027 Plan\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Joao Fonseca's 2027 Plan: Brisbane Debut, a Left Knee Issue and the Australian Open Target\n**Confidence:** MEDIUM\n- A Dec. 4 Jornal do Comercio report says Fonseca will make his ATP Brisbane debut in 2027 as preparation for the Australian Open (MEDIUM - single source, Portuguese-language)\n- Same report gives his ranking as No. 46 (MEDIUM)\n- Tico Times (Dec. 9) reports he remains on course to play the Australian Open despite a left knee injury that forced him out of an exhibition against Carlos Alcaraz in Sao Paulo (MEDIUM - single source)\n- Tico Times says he ended his 2026 season early, skipping Basel and the Paris Masters (MEDIUM)\n- Australian Open main draw begins Jan. 17; men's final Jan. 31 (HIGH)\n- Brisbane field including Fonseca announced Dec. 14 (HIGH - our history)\n- Severity and diagnosis of the knee injury not stated in reports reviewed\n**Sources:**\n- Jornal do Comercio: Joao Fonseca define volta ao circuito de tenis em 2027 e faz estreia no ATP de Brisbane — https://www.jornaldocomercio.com/esportes/2026/12/1272913-joao-fonseca-define-volta-ao-circuito-de-tenis-em-2027-e-faz-estreia-no-atp-de-brisbane.html\n- Tico Times: Joao Fonseca Australian Open 2027 knee injury — https://ticotimes.net/2026/12/09/joao-fonseca-australian-open-2027-knee-injury",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Joao Fonseca define volta ao circuito de tenis em 2027 e faz estreia no ATP de Brisbane",
+          "url": "https://www.jornaldocomercio.com/esportes/2026/12/1272913-joao-fonseca-define-volta-ao-circuito-de-tenis-em-2027-e-faz-estreia-no-atp-de-brisbane.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Jornal do Comercio"
+        },
+        {
+          "name": "Joao Fonseca Australian Open 2027 knee injury",
+          "url": "https://ticotimes.net/2026/12/09/joao-fonseca-australian-open-2027-knee-injury",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tico Times"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

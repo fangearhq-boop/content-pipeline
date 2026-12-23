@@ -3,6 +3,16 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 23, 2026
+
+| 2026-12-23 | Six Kings Slam Bracket Shifts Again: Reported Replacements Reshape the Dec. 27 Quarterfinals in Riyadh | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 18 Six Kings Slam nine days out) |
+| 2026-12-23 | Jack Draper Faces Australian Open Qualifying: No Wildcard, No Protected Ranking | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 19 Draper start-of-2027 return) |
+| 2026-12-23 | Australian Open 2027 Withdrawals: Who Is Out and Who Is Reported to Move Into the Men's Draw | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 21 Berrettini withdrawal) |
+| 2026-12-23 | Alex Eala Opens 2027 in Auckland: ASB Classic Commitment and a Reported Abu Dhabi Return | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 10 Eala Manila homecoming dilemma) |
+| 2026-12-23 | Joao Fonseca's 2027 Plan: Brisbane Debut, a Left Knee Issue and the Australian Open Target | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
 ## December 22, 2026
 
 | 2026-12-22 | Hong Kong Tennis Open 2027: Bublik Defends, Ruud, Musetti, Rublev and Khachanov Headline the First Entries | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |

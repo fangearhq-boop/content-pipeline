@@ -1,6 +1,25 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-22
+## Current Run: 2026-12-23
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Facts from WebSearch summaries only; page fetches blocked (tennis365.com, tennisuptodate.com, ticotimes.net unresolvable); single-source/conflicting items attributed or excluded |
+| Story History Check | COMPLETE | S5 NEW; S1-S4 FOLLOW-UP |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories, all T2; bylines Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280), 5 FB long-form + 5 captions, 10 image concepts |
+| Articles (5) | COMPLETE | 410-440 words incl. headings, no figure blocks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; both xlsx generated; posting-window warnings (pre-existing format mismatch) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress; need network allowlist or manual upload |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Six Kings Slam replacements (Ruud, Musetti for Fritz, de Minaur) from Netflix listing + Tennis Up To Date; Fritz withdrawal cause and de Minaur absence unexplained; bracket changed repeatedly. Draper ranking conflicts (No. 159 vs No. 130 in reports) - only the cutoff comparison used; entry unconfirmed. AO replacements (Cilic, Shevchenko) from Tennis365 only, not official entry list; Baptiste injury detail single-source; Berrettini cause conflicts. Eala Abu Dhabi dates conflict (not stated). Fonseca items each single-source; ranking No. 46 unverified.
+- No requirements.txt exists in the repo.
+
+---
+
+## Previous Run: 2026-12-22
 
 | Step | Status | Notes |
 |------|--------|-------|
