@@ -3,6 +3,14 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 24, 2026
+
+| 2026-12-24 | Six Kings Slam Opens Dec. 27 in Riyadh: Start Times, Field and What Changed | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 23 Six Kings Slam bracket shifts) |
+| 2026-12-24 | Four Australian Open Wildcards Confirmed: Dellavedova, Schoolkate, Inglis and Micic | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 23 Australian Open 2027 withdrawals) |
+| 2026-12-24 | Serena Williams and the Last Australian Open Wildcard: What Tennis Australia Has Said | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-24 | Brisbane International 2027: Rybakina, Andreeva and Sabalenka Lead a Loaded WTA Field | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-24 | Jannik Sinner's Knee Recovery: What Is Known About His 2027 Return | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 22 Sinner return estimates) |
+
 ## December 23, 2026
 
 | 2026-12-23 | Six Kings Slam Bracket Shifts Again: Reported Replacements Reshape the Dec. 27 Quarterfinals in Riyadh | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 18 Six Kings Slam nine days out) |

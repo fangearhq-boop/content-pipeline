@@ -1,6 +1,24 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-23
+## Current Run: 2026-12-24
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Facts from WebSearch summaries only; single-source/conflicting items attributed or excluded |
+| Story History Check | COMPLETE | S3, S4 NEW; S1, S2, S5 FOLLOW-UP |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories, all T2; bylines Ryan Calloway [S1,S4], Elena Voss [S2,S5], Marcus Cole [S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280), 5 FB long-form + 5 captions, 10 image concepts |
+| Articles (5) | COMPLETE | 400+ words each, no figure blocks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; both xlsx generated |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Six Kings Slam semifinal pairings conflict between sources (omitted); Netflix ET times via search summary. Serena Williams wildcard is rumor tied to an open slot, nothing announced. Brisbane field details from secondary summaries; Andreeva-to-No. 1 claim single-source. Sinner timeline estimates are press speculation.
+
+---
+
+## Previous Run: 2026-12-23
 
 | Step | Status | Notes |
 |------|--------|-------|

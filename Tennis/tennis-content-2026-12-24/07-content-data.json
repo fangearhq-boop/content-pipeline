@@ -1,0 +1,387 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-24",
+  "compiled_at": "2026-12-24T12:06:59.615351+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Six Kings Slam Opens Dec. 27 in Riyadh: Start Times, Field and What Changed",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Six Kings Slam opens Dec. 27 in Riyadh.\n\nNetflix lists Medvedev vs. Musetti at 11:30 a.m. ET, then Zverev vs. Ruud not before 1 p.m. ET. Ruud replaced Fritz, who withdrew with a training injury. Live only on Netflix.\n\n#TennisFanrecap #SixKingsSlam #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#SixKingsSlam",
+            "#ATP"
+          ],
+          "char_count": 252
+        }
+      ],
+      "facebook": {
+        "long_form": "Six Kings Slam play begins Sunday, Dec. 27, in Riyadh, and Netflix has published Eastern Time start times for the opening day.\n\nDaniil Medvedev meets Lorenzo Musetti at 11:30 a.m. ET, followed by Alexander Zverev against Casper Ruud, not before 1 p.m. ET. Carlos Alcaraz and Novak Djokovic begin on Dec. 28, according to Tennis Majors. The event streams live only on Netflix on Dec. 27, 28 and 30.\n\nRuud takes the place of Taylor Fritz, who withdrew with a training injury, while Musetti replaced Alex de Minaur and Medvedev replaced Jannik Sinner. Reports differ on the semifinal pairings, so we are not stating them here.\n\nWho are you picking to win it all?\n\n---",
+        "image_caption": "Six Kings Slam: Netflix lists Medvedev vs. Musetti at 11:30 a.m. ET and Zverev vs. Ruud not before 1 p.m. ET on Dec. 27 in Riyadh.",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-six-kings-slam-opens-dec-27-riyadh-start-times-field-changes.html",
+        "headline": "Six Kings Slam Opens Dec. 27 in Riyadh: Start Times, Field and What Changed",
+        "word_count": 501
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Six Kings Slam Dec. 27 Schedule\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Casper Ruud\n**Caption overlay:** \"Six Kings Slam Dec. 27 Schedule\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Casper Ruud\n**Caption overlay:** \"Six Kings Slam Dec. 27 Schedule\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Six Kings Slam Opens Dec. 27 in Riyadh: Start Times, Field and What Changed\n**Confidence:** MEDIUM\n- Netflix publishes Dec. 27 start times in Eastern Time: Daniil Medvedev vs. Lorenzo Musetti at 11:30 a.m. ET, then Alexander Zverev vs. Casper Ruud not before 1 p.m. ET (MEDIUM - Netflix listing per search summary)\n- The event streams live only on Netflix on Dec. 27, 28 and 30 (MEDIUM - Netflix Tudum)\n- Six-man field: Carlos Alcaraz, Novak Djokovic, Medvedev, Zverev, Musetti, Ruud (MEDIUM - Netflix, Tennis Majors)\n- Ruud replaces Taylor Fritz, who withdrew with a training injury (La Libre, Dec. 21); Musetti replaced Alex de Minaur; Medvedev replaced Jannik Sinner (MEDIUM)\n- Alcaraz and Djokovic start Dec. 28 per Tennis Majors; sources conflict on who each would face, so pairings are not stated (MEDIUM - conflict noted)\n- An older Netflix page version listed de Minaur and Learner Tien; superseded by the revised line-up (MEDIUM)\n**Sources:**\n- Netflix Tudum: Six Kings Slam 2026 - Date, Players, and How to Watch — https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026\n- Tennis Majors: Ruud replaces Fritz at the Six Kings Slam: the full Riyadh field and schedule — https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html\n- La Libre: Six Kings Slam - Taylor Fritz annonce son retrait sur blessure — https://www.lalibre.be/dernieres-depeches/2026/12/21/six-kings-slam-taylor-fritz-annonce-son-retrait-sur-blessure-a-une-semaine-de-levenement-I356QFHFWFCA7PCOJCYROFNYOA/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Six Kings Slam 2026 - Date, Players, and How to Watch",
+          "url": "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Netflix Tudum"
+        },
+        {
+          "name": "Ruud replaces Fritz at the Six Kings Slam: the full Riyadh field and schedule",
+          "url": "https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Majors"
+        },
+        {
+          "name": "Six Kings Slam - Taylor Fritz annonce son retrait sur blessure",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/six-kings-slam-taylor-fritz-annonce-son-retrait-sur-blessure-a-une-semaine-de-levenement-I356QFHFWFCA7PCOJCYROFNYOA/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "La Libre"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Four Australian Open Wildcards Confirmed: Dellavedova, Schoolkate, Inglis and Micic",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Tennis Australia has named four more Australian Open wildcards: Matthew Dellavedova, Tristan Schoolkate, Maddison Inglis and Elena Micic.\n\nMicic, 22, makes her Slam main-draw debut. Tennis Australia says Nick Kyrgios did not apply for a singles wildcard.\n\n#TennisFanrecap #AusOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#AusOpen"
+          ],
+          "char_count": 280
+        }
+      ],
+      "facebook": {
+        "long_form": "Four more Australian wildcards are set for the 2027 Australian Open, which begins Jan. 17.\n\nTennis Australia has given main-draw spots to Matthew Dellavedova, Tristan Schoolkate, Maddison Inglis and Elena Micic. The WTA says Inglis, 28, is entering her fifth main draw at her home Slam after reaching the last 16 in 2026, and Micic, 22, will make her Grand Slam main-draw debut. Cruz Hewitt and Moise Kouame received wildcards earlier this month.\n\nNick Kyrgios was not among the names. Tennis Australia says he did not apply for a singles wildcard. Matteo Berrettini has withdrawn, with an elbow injury cited in reports.\n\nWhich Australian wildcard are you most excited to watch?\n\n---",
+        "image_caption": "Australian Open 2027 wildcards: Dellavedova, Schoolkate, Inglis and Micic join Cruz Hewitt and Moise Kouame. Main draw begins Jan. 17.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-australian-open-2027-wildcards-dellavedova-schoolkate-inglis-micic.html",
+        "headline": "Four Australian Open Wildcards Confirmed: Dellavedova, Schoolkate, Inglis and Micic",
+        "word_count": 436
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Australian Open Wildcards Confirmed\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Maddison Inglis\n**Caption overlay:** \"Australian Open Wildcards Confirmed\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Maddison Inglis\n**Caption overlay:** \"Australian Open Wildcards Confirmed\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Four Australian Open Wildcards Confirmed: Dellavedova, Schoolkate, Inglis and Micic\n**Confidence:** MEDIUM\n- Matthew Dellavedova, Tristan Schoolkate, Maddison Inglis and Elena Micic received 2027 Australian Open main-draw wildcards (MEDIUM - Tennis Majors, WTA, Tennis Tour Talk)\n- Inglis is 28, is entering her fifth main draw at her home Slam, and reached the last 16 there in 2026, her best major result (MEDIUM - WTA summary)\n- Micic is 22 and will make her Grand Slam main-draw debut (MEDIUM - WTA summary)\n- Cruz Hewitt and Moise Kouame were handed wildcards earlier (Dec. 15) (MEDIUM - Al Jazeera)\n- Tennis Australia says Kyrgios did not apply for a singles wildcard (MEDIUM - multiple outlets)\n- Matteo Berrettini withdrew, citing an ongoing elbow injury; earlier Tennis Fanrecap coverage noted conflicting causes (MEDIUM - cause attributed)\n- Main draw begins Jan. 17 (HIGH - prior coverage)\n**Sources:**\n- Tennis Majors: Kyrgios misses out as Dellavedova, Schoolkate, Inglis and Micic get Australian Open 2027 wildcards — https://www.tennismajors.com/atp/kyrgios-misses-out-as-dellavedova-schoolkate-inglis-and-micic-get-australian-open-2027-wildcards-868420.html\n- WTA: Maddison Inglis, Elena Micic get Australian Open wild cards — https://www.wtatennis.com/news/4625837/maddison-inglis-elena-micic-get-australian-open-wild-cards\n- Al Jazeera: Moise Kouame and Lleyton Hewitt's son Cruz handed Australian Open wildcards — https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Kyrgios misses out as Dellavedova, Schoolkate, Inglis and Micic get Australian Open 2027 wildcards",
+          "url": "https://www.tennismajors.com/atp/kyrgios-misses-out-as-dellavedova-schoolkate-inglis-and-micic-get-australian-open-2027-wildcards-868420.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Majors"
+        },
+        {
+          "name": "Maddison Inglis, Elena Micic get Australian Open wild cards",
+          "url": "https://www.wtatennis.com/news/4625837/maddison-inglis-elena-micic-get-australian-open-wild-cards",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Moise Kouame and Lleyton Hewitt's son Cruz handed Australian Open wildcards",
+          "url": "https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Serena Williams and the Last Australian Open Wildcard: What Tennis Australia Has Said",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "One women's singles wildcard is still open at the 2027 Australian Open.\n\nCEO Andrew Abdo declined to say who applied but cited strong interest. Reports say it leaves the door open for Serena Williams. Nothing is announced.\n\n#TennisFanrecap #AusOpen #SerenaWilliams",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#AusOpen",
+            "#SerenaWilliams"
+          ],
+          "char_count": 264
+        }
+      ],
+      "facebook": {
+        "long_form": "Is there room for Serena Williams in Melbourne?\n\nReports based on Tennis Australia's wildcard announcements say one women's singles wildcard for the 2027 Australian Open has been held back. CEO Andrew Abdo declined to say who has applied but described strong interest. Coverage has framed the open place as leaving the door open for Serena Williams, 45, though no decision has been announced.\n\nVenus Williams already holds a wildcard. Nick Kyrgios did not apply for a singles wildcard, according to Tennis Australia, and a doubles wildcard remains possible, per reports. The main draw begins Jan. 17.\n\nWould you like to see Serena return?\n\n---",
+        "image_caption": "One women's wildcard remains open for the 2027 Australian Open. Tennis Australia has not said who applied. Main draw begins Jan. 17.",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-serena-williams-australian-open-last-wildcard-what-tennis-australia-said.html",
+        "headline": "Serena Williams and the Last Australian Open Wildcard: What Tennis Australia Has Said",
+        "word_count": 441
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Serena Williams Australian Open Wildcard Watch\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Serena Williams\n**Caption overlay:** \"Serena Williams Australian Open Wildcard Watch\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Serena Williams\n**Caption overlay:** \"Serena Williams Australian Open Wildcard Watch\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Serena Williams and the Last Australian Open Wildcard: What Tennis Australia Has Said\n**Confidence:** MEDIUM\n- One women's singles wildcard remains available for the 2027 Australian Open (MEDIUM - Reuters-based reports via Free Malaysia Today, Ahram)\n- Tennis Australia CEO Andrew Abdo declined to say who has applied but described strong interest (MEDIUM)\n- Reports describe the open place as leaving the door open for Serena Williams, 45 (MEDIUM - age as stated in search summary)\n- Venus Williams already holds a wildcard (MEDIUM - search summary)\n- Kyrgios did not apply for a singles wildcard per Tennis Australia; a doubles wildcard remains possible per reports (MEDIUM)\n- No decision on Williams has been announced as of Dec. 19 reports (MEDIUM)\n**Sources:**\n- Free Malaysia Today (Reuters): Kyrgios misses Australian Open wildcard, door open for Serena — https://freemalaysiatoday.com/category/sports/2026/12/18/kyrgios-misses-australian-open-wildcard-door-open-for-serena\n- Tennis Up To Date: Australian Open confirms five more wildcards as Serena Williams, Kyrgios and Draper remain unconfirmed — https://tennisuptodate.com/tennis-news/australian-open-confirms-five-more-wildcards-as-serena-williams-kyrgios-and-draper-remain-unconfirmed",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Kyrgios misses Australian Open wildcard, door open for Serena",
+          "url": "https://freemalaysiatoday.com/category/sports/2026/12/18/kyrgios-misses-australian-open-wildcard-door-open-for-serena",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Free Malaysia Today (Reuters)"
+        },
+        {
+          "name": "Australian Open confirms five more wildcards as Serena Williams, Kyrgios and Draper remain unconfirmed",
+          "url": "https://tennisuptodate.com/tennis-news/australian-open-confirms-five-more-wildcards-as-serena-williams-kyrgios-and-draper-remain-unconfirmed",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Brisbane International 2027: Rybakina, Andreeva and Sabalenka Lead a Loaded WTA Field",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Brisbane International 2027 (Jan. 3-10) has a loaded WTA field: Rybakina, Andreeva and Sabalenka, with Pegula, Muchova, Swiatek and Osaka also reported.\n\nTennis365 says Andreeva could chase the No. 1 ranking.\n\n#TennisFanrecap #BrisbaneInternational #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#BrisbaneInternational",
+            "#WTA"
+          ],
+          "char_count": 253
+        }
+      ],
+      "facebook": {
+        "long_form": "The Brisbane International field for 2027 is in, and the WTA side looks strong.\n\nThe tournament runs Jan. 3-10 at Queensland Tennis Centre. Elena Rybakina (No. 1), Mirra Andreeva (No. 2) and Aryna Sabalenka (No. 3) lead the WTA 500 entry, with Jessica Pegula, Karolina Muchova, Iga Swiatek, Naomi Osaka and Leylah Fernandez also reported. Tennis365 says Andreeva could challenge Rybakina for the top ranking.\n\nOn the men's side, Alexander Zverev and Daniil Medvedev are confirmed, with Alex de Minaur also announced. Brisbane is one of the final events that count toward Australian Open seedings, which are based on rankings as of Jan. 11.\n\nWho wins in Brisbane?\n\n---",
+        "image_caption": "Brisbane International 2027, Jan. 3-10: Rybakina, Andreeva and Sabalenka lead a WTA field Tennis Australia calls the best in event history.",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-brisbane-international-2027-rybakina-andreeva-sabalenka-loaded-wta-field.html",
+        "headline": "Brisbane International 2027: Rybakina, Andreeva and Sabalenka Lead a Loaded WTA Field",
+        "word_count": 426
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Brisbane International 2027 Field\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Mirra Andreeva\n**Caption overlay:** \"Brisbane International 2027 Field\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Mirra Andreeva\n**Caption overlay:** \"Brisbane International 2027 Field\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Brisbane International 2027: Rybakina, Andreeva and Sabalenka Lead a Loaded WTA Field\n**Confidence:** MEDIUM\n- Brisbane International runs Jan. 3-10, 2027, at Queensland Tennis Centre; qualifying reported for Jan. 1-2 (provisional) (MEDIUM - search summary)\n- Tennis Australia lists Elena Rybakina No. 1, Mirra Andreeva No. 2 and Aryna Sabalenka No. 3 among the WTA 500 entrants and calls it the best line-up in event history (MEDIUM - Tennis Australia release per summary)\n- Also reported: Jessica Pegula No. 5, Karolina Muchova No. 8, Iga Swiatek, Naomi Osaka, Leylah Fernandez, Diana Shnaider (MEDIUM)\n- Alexander Zverev and Daniil Medvedev (defending men's champion per report) are confirmed; Alex de Minaur announced (MEDIUM)\n- Australian Open seedings use rankings as of Jan. 11; Brisbane, United Cup and Auckland are the final contributing events (MEDIUM)\n- Tennis365 reports Andreeva has a chance to overtake Rybakina at No. 1 (MEDIUM - single headline)\n**Sources:**\n- WTA: Rybakina, Andreeva, Sabalenka headline loaded Brisbane field — https://wtatennis.com/news/4621171/elena-rybakina-mirra-andreeva-aryna-sabalenka-headline-loaded-brisbane-field\n- Tennis365: Mirra Andreeva has chance to topple Elena Rybakina at No 1 as Brisbane reveals stacked field — https://www.tennis365.com/wta-tour/mirra-andreeva-chance-topple-elena-rybakina-no-1-brisbane-reveals-stacked-field\n- Tennis Tour Talk: Brisbane International 2027 Full Field Announced — https://tennistourtalk.com/139782/brisbane-international-2027-full-field-announced",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Rybakina, Andreeva, Sabalenka headline loaded Brisbane field",
+          "url": "https://wtatennis.com/news/4621171/elena-rybakina-mirra-andreeva-aryna-sabalenka-headline-loaded-brisbane-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Mirra Andreeva has chance to topple Elena Rybakina at No 1 as Brisbane reveals stacked field",
+          "url": "https://www.tennis365.com/wta-tour/mirra-andreeva-chance-topple-elena-rybakina-no-1-brisbane-reveals-stacked-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Brisbane International 2027 Full Field Announced",
+          "url": "https://tennistourtalk.com/139782/brisbane-international-2027-full-field-announced",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Tour Talk"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Jannik Sinner's Knee Recovery: What Is Known About His 2027 Return",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Jannik Sinner has no official comeback date after right knee surgery on Nov. 24.\n\nEstimates run from about three months to longer, and Tennis Up To Date quotes a surgeon calling the shortest timeline optimistic. He is out of the Australian Open.\n\n#TennisFanrecap #Sinner #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Sinner",
+            "#ATP"
+          ],
+          "char_count": 275
+        }
+      ],
+      "facebook": {
+        "long_form": "Jannik Sinner's return date is still a question mark.\n\nHe had right knee surgery on Nov. 24 in Turku, Finland, and Tennis Australia has said he will miss the 2027 Australian Open. No official comeback date has been confirmed. One estimate says about three months, with a return to training before Indian Wells, while another points to March. Tennis Up To Date quotes a surgeon who called the three-month timeline optimistic and raised the possibility of a longer absence.\n\nOne report says Sinner appeared in public without crutches and names Monte Carlo as a target. Indian Wells, Miami and Monte Carlo are all being discussed, but these are estimates, not announcements.\n\nWhen do you think we see him back?\n\n---",
+        "image_caption": "Jannik Sinner has no confirmed comeback date after Nov. 24 knee surgery. Estimates range from three months to longer.",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-jannik-sinner-knee-recovery-what-is-known-2027-return.html",
+        "headline": "Jannik Sinner&#x27;s Knee Recovery: What Is Known About His 2027 Return",
+        "word_count": 449
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Sinner Knee Recovery Timeline\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Jannik Sinner\n**Caption overlay:** \"Sinner Knee Recovery Timeline\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Jannik Sinner\n**Caption overlay:** \"Sinner Knee Recovery Timeline\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Jannik Sinner's Knee Recovery: What Is Known About His 2027 Return\n**Confidence:** MEDIUM\n- Sinner had right knee surgery on Nov. 24, 2026, in Turku, Finland (MEDIUM - tracker site and news summaries)\n- Tennis Australia has said Sinner will not play the 2027 Australian Open (HIGH - AP/WRAL, prior coverage)\n- No official comeback date has been confirmed; one tracker updated Dec. 22 lists it as not confirmed (MEDIUM)\n- One estimate puts recovery at about three months, with return to training before Indian Wells; another suggests March 2027 (MEDIUM - press estimates)\n- Tennis Up To Date quotes a surgeon calling the three-month timeline optimistic and raising a possible six-month absence (MEDIUM - single outlet)\n- A report says he appeared at San Siro without crutches and names Monte Carlo as a target; Indian Wells, Miami and Monte Carlo are discussed (MEDIUM - single report)\n**Sources:**\n- Tennis Up To Date: Jannik Sinner faces possible six-month absence as surgeon casts doubt on initial recovery timeline — https://tennisuptodate.com/atp/jannik-sinner-faces-possible-six-month-absence-as-surgeon-casts-doubt-on-initial-recovery-timeline\n- Al Jazeera: Sinner uncertain for Australian Open after undergoing knee surgery — https://www.aljazeera.com/sports/2026/11/25/sinner-uncertain-for-australian-open-after-undergoing-knee-surgery\n- WRAL (AP): Australian Open says Jannik Sinner won't play the first Grand Slam tennis tournament of 2027 — https://www.wral.com/news/ap/2f04d-australian-open-says-jannik-sinner-wont-play-the-first-grand-slam-tennis-tournament-of-2027/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Jannik Sinner faces possible six-month absence as surgeon casts doubt on initial recovery timeline",
+          "url": "https://tennisuptodate.com/atp/jannik-sinner-faces-possible-six-month-absence-as-surgeon-casts-doubt-on-initial-recovery-timeline",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "Sinner uncertain for Australian Open after undergoing knee surgery",
+          "url": "https://www.aljazeera.com/sports/2026/11/25/sinner-uncertain-for-australian-open-after-undergoing-knee-surgery",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Al Jazeera"
+        },
+        {
+          "name": "Australian Open says Jannik Sinner won't play the first Grand Slam tennis tournament of 2027",
+          "url": "https://www.wral.com/news/ap/2f04d-australian-open-says-jannik-sinner-wont-play-the-first-grand-slam-tennis-tournament-of-2027/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WRAL (AP)"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
