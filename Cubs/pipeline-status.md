@@ -1,6 +1,13 @@
-# Cubs Pipeline Status — Updated 2026-12-22
+# Cubs Pipeline Status — Updated 2026-12-24
 
 ## Latest Run
+- **Date:** 2026-12-24 (Thursday, Christmas Eve — Off day, MLB Lockout Day 23). SILENT DAY.
+- **Stories:** 0 | **X posts:** 0
+- **Status:** ✅ Complete. 07-content-data.json valid (empty stories).
+- **Insights applied (snapshot 2026-12-17T08:30Z, 11 findings, 7 days stale):** none actionable — no drafts produced. Documented in 02-story-analysis.md.
+- **Note:** No source <24h; no new bargaining since Dec 17. MLB reply to House Democrats not yet published.
+
+## Previous Run
 - **Date:** 2026-12-22 (Tuesday — Off day, MLB Lockout Day 21). SILENT DAY.
 - **Stories:** 0 | **X posts:** 0
 - **Status:** ✅ Complete. 07-content-data.json valid (empty stories, same as 12-20). Dashboards generated.

@@ -11443,3 +11443,6 @@ Each day's stories are appended at the top (newest first).
 - **Angle:** RECAP — no talks since Dec 17, MLB reply to House Democrats due today, Cubs minors-only moves.
 - **Tier:** 1 (recap)
 - **Content Produced:** X Text Post (1 post — 9:30 PM CT, 201 chars)
+
+## 2026-12-24 (Thursday — Christmas Eve, Off day, Lockout Day 23)
+- No stories. Silent day: no source <24h; no new CBA session since Dec 17. No filler produced.
