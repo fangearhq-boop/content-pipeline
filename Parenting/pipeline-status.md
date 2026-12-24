@@ -1,6 +1,25 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-23
+## Current Run: 2026-12-24
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Thursday, so Weekend Family Roundup (S1) included with the 3 required springsdaily links. Facts from WebSearch summaries only. No new CPSC recalls after Dec. 10; no December 2026 D11/D20/D49 news found |
+| Story History Check | COMPLETE | All NEW or NEW ANGLE; S2 follows Dec 21 closures |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (2 T1, 2 T2, 1 T3); bylines Sarah Morales [S1,S3,S5], Jamie Rivera [S2,S4]. niche-config.yaml has no article_bylines key; same two pen names as prior runs |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 530-620 words each incl. headings, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche Parenting` is the valid niche name; the prompt's `COS` is not) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Roundup lacks Dec. 26-27 showtimes for White Christmas and Christmas Day hours for Skate in the Park (call numbers given). Electric Safari end time 8:30 p.m. (zoo alerts page) conflicts with earlier 7:30 p.m. listing; price $19.75-$24.75 is from earlier coverage. S3 safety facts from CPSC tips via search summary plus secondary reports. S5 has no December 2026 El Paso County flu data; AAP shot recommendation via CIDRAP headline, date unverified. S4 is evergreen humor with no factual claims.
+- No requirements.txt exists in the repo.
+
+---
+
+## Previous Run: 2026-12-23
 
 | Step | Status | Notes |
 |------|--------|-------|

@@ -2,6 +2,16 @@
 
 ---
 
+## December 24, 2026
+
+| 2026-12-24 | Things to Do with Kids in Colorado Springs This Weekend (Dec. 25–27) — Christmas weekend is quieter than the weeks before it, but a few COS options are still running, including one free pick and a few ticketed ones. Sources: cmzoo.org, downtowncs.com, fac.coloradocollege.edu, gardenofgods.com, northpolecolorado.com, visitcos.com | T1 | X×1, FB, Article | Sarah Morales; NEW STORY (Thursday Weekend Family Roundup) |
+| 2026-12-24 | Christmas Day in COS: What's Open for Families, From the Zoo to Skate in the Park — Cheyenne Mountain Zoo is open Dec. 25, The North Pole's season ends today, and a few other COS details still need a phone call. Sources: cmzoo.org, downtowncs.com, northpolecolorado.com, visitcos.com | T1 | X×1, FB, Article | Jamie Rivera; FOLLOW-UP (Dec 21 COS winter break closures) |
+| 2026-12-24 | After the Unwrapping: A Quick Safety Check on Button Batteries, Magnets, and Water Beads — Three small things in new toys can cause serious harm if swallowed. Here's a short checklist for the hours after the wrapping paper comes off. Sources: azfamily.com, contemporarypediatrics.com, cpsc.gov, pirg.org | T2 | X×1, FB, Article | Sarah Morales; NEW ANGLE (Dec 23 December recall check) |
+| 2026-12-24 | The Day After Christmas in COS: A Realistic Plan for Parents Who Are Running on Cookies — Everyone is tired, everyone has a new toy, and nobody has put on real pants. Here's a gentle plan for Dec. 26. Sources: none | T3 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-24 | Flu Season and Winter Break: What COS Families Should Know About Shots, Symptoms, and Staying Home — Winter gatherings bring germs, and health officials say flu typically worsens through winter. Here's what we could confirm for COS families, and what we couldn't. Sources: cidrap.umn.edu, elpasocountyhealth.org, uchealth.org | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+
+---
+
 ## December 23, 2026
 
 | 2026-12-23 | Garden of the Gods in Winter: Hours, Trails, and What COS Families Should Check Before Bundling Up — Free entry, winter park hours 5 a.m.-9 p.m. through Apr. 30, Visitor & Nature Center 9-5; waterline notice conflict. Sources: gardenofgods.com, coloradosprings.gov | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
