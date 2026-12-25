@@ -2,6 +2,14 @@
 
 ---
 
+## December 25, 2026
+
+| 2026-12-25 | Things to Do with Kids in Colorado Springs This Weekend (Dec. 26–27) — Winter break weekend in COS has a few shows and light displays still running, with one day trip worth planning around. Sources: axios.com, cmzoo.org, fac.coloradocollege.edu, visitcos.com | T1 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-25 | D11 Winter Break: Students Return Jan. 6, and What COS Parents Should Check for D20 and D49 — Calendar listings show D11 students returning Jan. 6, 2027, but we couldn't find D20 and D49 dates. Sources: agendahero.com, educounty.net | T1 | X×1, FB, Article | Jamie Rivera; FOLLOW-UP (Dec 21 COS winter break closures) |
+| 2026-12-25 | Harppa Expands High Chair Recall: What COS Parents Should Check — CPSC says about 13,299 Harppa 4-in-1 convertible high chairs violate the high chair standard, with a free replacement offered. Sources: cpsc.gov, wjla.com | T2 | X×1, FB, Article | Sarah Morales; NEW ANGLE (Dec 23 December recall check) |
+| 2026-12-25 | A New Tablet or Phone Under the Tree? What the AAP's 2026 Screen Time Guidance Says — The AAP says time limits alone no longer cover kids' digital health, and the focus now is on how devices are designed and used. Sources: aap.org, abcnews.com, edsurge.com, healthychildren.org | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-25 | How to Check Whether a Toy or Baby Product Has Been Recalled, With December Examples — A quick routine for checking recalls on gifts and hand-me-downs, using three December CPSC-related examples. Sources: cpsc.gov, katu.com, parentingpatch.com | T3 | X×1, FB, Article | Jamie Rivera; NEW ANGLE (Dec 23 December recall check) |
+
 ## December 24, 2026
 
 | 2026-12-24 | Things to Do with Kids in Colorado Springs This Weekend (Dec. 25–27) — Christmas weekend is quieter than the weeks before it, but a few COS options are still running, including one free pick and a few ticketed ones. Sources: cmzoo.org, downtowncs.com, fac.coloradocollege.edu, gardenofgods.com, northpolecolorado.com, visitcos.com | T1 | X×1, FB, Article | Sarah Morales; NEW STORY (Thursday Weekend Family Roundup) |

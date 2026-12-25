@@ -1,0 +1,462 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-25",
+  "compiled_at": "2026-12-25T12:10:44.824889+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Things to Do with Kids in Colorado Springs This Weekend (Dec. 26–27)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "COS families: Dec. 26-27 still has options. White Christmas at the Fine Arts Center ends Dec. 27 (adults from $31). Electric Safari runs through Jan. 1. Confirm hours first.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 241
+        }
+      ],
+      "facebook": {
+        "long_form": "Winter break weekend in COS? You've still got a few choices. 🎄\n\nIrving Berlin's White Christmas at the Colorado Springs Fine Arts Center wraps up Dec. 27, with adult tickets listed from $31. Cheyenne Mountain Zoo's Electric Safari runs through Jan. 1, 2027, with evening hours starting at 5 p.m. Listings differ on the end time, so check the zoo's alerts page before you leave the house. If you're up for a drive, Winter Wonderettes at the Butte Theater in Cripple Creek runs through Dec. 27, with tickets listed from free to $30.\n\nOne more thing to put on your calendar: look into Noon Year's Eve options for Dec. 31 now, since the early-in-the-day countdowns tend to fill up. ⛰️\n\nWhat's on your family's list this weekend?\n\n---",
+        "image_caption": "Dec. 26-27 in COS: White Christmas ends Dec. 27, Electric Safari runs through Jan. 1, and Winter Wonderettes in Cripple Creek ends Dec. 27. Confirm hours first. 🎄",
+        "posting_time": "8:00 AM MT"
+      },
+      "article": {
+        "filename": "article-01-things-to-do-kids-cos-dec-26-27-white-christmas-electric-safari.html",
+        "headline": "Things to Do with Kids in Colorado Springs This Weekend (Dec. 26–27)",
+        "word_count": 564
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Things to Do with Kids in Colorado Springs This Weekend (Dec. 26–27)\n\n**Image 1A (X/Twitter — 1200x675)**\nFamily in winter coats walking toward a softly lit theater entrance at dusk, a child holding a parent's hand, warm festive mood, golden marquee glow against deep blue sky, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 1B (Facebook — 1200x630)**\nChild's mittened hand holding a paper ticket beside a cup of hot cocoa on a wooden railing with blurred string lights behind, cozy mood, warm gold light, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Things to Do with Kids in Colorado Springs This Weekend (Dec. 26–27)\n**Confidence:** MEDIUM\n- White Christmas at the Colorado Springs Fine Arts Center runs through Dec. 27; adult tickets from $31; no kid pricing listed (MEDIUM - search summary of listing, Axios)\n- Cheyenne Mountain Zoo Electric Safari runs Dec. 2, 2026 - Jan. 1, 2027, closed Dec. 24; evening hours listed as 5-7:30 p.m. in one listing and 5-8:30 p.m. on the zoo alerts page per earlier research (MEDIUM - conflict noted, not stated as fact)\n- Winter Wonderettes at the Butte Theater, Cripple Creek, through Dec. 27, 1 p.m. or 7 p.m. on selected dates, tickets free to $30; Cripple Creek is about an hour's drive (MEDIUM - single listing)\n- Pikes Peak Children's Museum Noon New Year's Eve starting 10 a.m. on a Thursday Dec. 31: date stamp unclear, so stated only as a lead to confirm (LOW - not used as fact)\n- No confirmed Dec. 26-27 family event found beyond the above; older Kwanzaa and Christkindlmarket results were prior-year (excluded)\n**Sources:**\n- Colorado Springs Fine Arts Center: Irving Berlin's White Christmas — https://fac.coloradocollege.edu/theatre-events/irving-berlins-white-christmas/ [OFFICIAL]\n- Cheyenne Mountain Zoo: Alerts — https://www.cmzoo.org/alerts [OFFICIAL]\n- Visit COS: Top Winter Holiday Events in 2026 — https://www.visitcos.com/events/holidays/christmas/ [OFFICIAL]\n- Axios Colorado Springs: Holiday events in Colorado Springs this weekend — https://www.axios.com/local/colorado-springs/2026/12/10/holiday-events-colorado-springs-weekend",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Irving Berlin's White Christmas",
+          "url": "https://fac.coloradocollege.edu/theatre-events/irving-berlins-white-christmas/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Colorado Springs Fine Arts Center"
+        },
+        {
+          "name": "Alerts",
+          "url": "https://www.cmzoo.org/alerts",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Cheyenne Mountain Zoo"
+        },
+        {
+          "name": "Top Winter Holiday Events in 2026",
+          "url": "https://www.visitcos.com/events/holidays/christmas/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Visit COS"
+        },
+        {
+          "name": "Holiday events in Colorado Springs this weekend",
+          "url": "https://www.axios.com/local/colorado-springs/2026/12/10/holiday-events-colorado-springs-weekend",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Axios Colorado Springs"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "D11 Winter Break: Students Return Jan. 6, and What COS Parents Should Check for D20 and D49",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "COS parents: D11's 2026-27 calendar lists winter break Dec. 21-31, with students back Jan. 6, 2027. Teachers return Jan. 4. D20 and D49 dates are unconfirmed; check your district.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 247
+        }
+      ],
+      "facebook": {
+        "long_form": "Counting down the days until school starts again? Here's what we could confirm. 📅\n\nCalendar listings for Colorado Springs School District 11 show winter break running Dec. 21 through Dec. 31, 2026. Teachers return Jan. 4 for a work day, there's a professional learning day on Jan. 5, and students go back Jan. 6, 2027. D11 also lists Jan. 18 as a Martin Luther King Jr. Day closure.\n\nWe couldn't find reliable dates for D20 or D49 in our search, so check your district's official calendar before you plan child care or travel. Two calendar sites agree on the D11 dates, but the district's own page is the final word.\n\nHow are your winter break plans holding up?\n\n---",
+        "image_caption": "D11 students return Jan. 6, 2027, according to calendar listings. Teachers are back Jan. 4. Check D20 and D49 calendars directly. 📅",
+        "posting_time": "10:00 AM MT"
+      },
+      "article": {
+        "filename": "article-02-d11-winter-break-students-return-jan-6-what-cos-parents-should-know.html",
+        "headline": "D11 Winter Break: Students Return Jan. 6, and What COS Parents Should Check for D20 and D49",
+        "word_count": 546
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "D11 Winter Break: Students Return Jan. 6, and What COS Parents Should Check for D20 and D49\n\n**Image 2A (X/Twitter — 1200x675)**\nCozy kitchen table with a paper wall calendar, colored pencils, and a child's backpack by the door, soft morning window light, calm hopeful mood, teal and warm gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 2B (Facebook — 1200x630)**\nStack of notebooks and a lunchbox on a counter beside a mug of coffee, gentle winter light, tidy and hopeful mood, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "D11 Winter Break: Students Return Jan. 6, and What COS Parents Should Check for D20 and D49\n**Confidence:** MEDIUM\n- D11 2026-27 winter break runs Dec. 21 through Dec. 31, 2026 (MEDIUM - AgendaHero and EduCounty calendar listings agree; district page not opened)\n- Teachers return Jan. 4 (work day); Jan. 5 professional learning day; students return Jan. 6, 2027 (MEDIUM - same two calendar sites)\n- D11 MLK Day closure Jan. 18, 2027 (MEDIUM - same sites)\n- D20 and D49 dates not found; stated as not confirmed (no claim made)\n- No official D11 page was opened; story may be held for an official link\n**Sources:**\n- AgendaHero: 2026-27 Colorado Springs School District 11 Calendar — https://agendahero.com/page/co-colorado-springs11-2026-27\n- EduCounty: Colorado Springs District 11 school calendar — https://educounty.net/calendars/colorado/colorado-springs-district-11/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "2026-27 Colorado Springs School District 11 Calendar",
+          "url": "https://agendahero.com/page/co-colorado-springs11-2026-27",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "AgendaHero"
+        },
+        {
+          "name": "Colorado Springs District 11 school calendar",
+          "url": "https://educounty.net/calendars/colorado/colorado-springs-district-11/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "EduCounty"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Harppa Expands High Chair Recall: What COS Parents Should Check",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "COS parents: CPSC says about 13,299 Harppa 4-in-1 high chairs (BHC001) lack a required restraint, and a child's head can get trapped. Stop using them; Harppa offers a free replacement.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 252
+        }
+      ],
+      "facebook": {
+        "long_form": "Have a high chair from Amazon? Take a minute to check the brand. 🪑\n\nThe Consumer Product Safety Commission says about 13,299 Harppa 4-in-1 convertible high chairs, Model BHC001, violate the mandatory high chair standard. The chairs lack a required restraint system, and a child's head can become trapped in the gap between the seat and tray. No injuries have been reported.\n\nAmazon sold them from November 2023 through March 2025 for $67 to $110, according to the recall. Families who have one should stop using it and contact Harppa at 844-796-8168 or recall@harppababy.com for a free replacement. This expands an earlier recall of 4,300 5-in-1 models.\n\nDoes anyone in your family have a hand-me-down high chair that needs a check?\n\n---",
+        "image_caption": "CPSC: about 13,299 Harppa 4-in-1 convertible high chairs recalled. Stop using them and contact Harppa for a free replacement. 🪑",
+        "posting_time": "12:00 PM MT"
+      },
+      "article": {
+        "filename": "article-03-harppa-high-chair-recall-13299-what-cos-parents-should-do.html",
+        "headline": "Harppa Expands High Chair Recall: What COS Parents Should Check",
+        "word_count": 532
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Harppa Expands High Chair Recall: What COS Parents Should Check\n\n**Image 3A (X/Twitter — 1200x675)**\nBright sunny kitchen with an empty wooden high chair beside a table set with a small bowl and a sippy cup, calm and careful mood, soft window light, teal and warm coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 3B (Facebook — 1200x630)**\nParent's hands checking the underside of a baby high chair tray with a flashlight, careful and practical mood, warm light, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Harppa Expands High Chair Recall: What COS Parents Should Check\n**Confidence:** MEDIUM\n- CPSC expanded recall of about 13,299 Harppa 4-in-1 convertible high chairs, Model BHC001, announced Dec. 3, 2026 (MEDIUM - CPSC page and news coverage per search summaries)\n- Hazard: chairs violate the mandatory high chair standard; lack a required restraint system; a child's head can become trapped in the gap between seat and tray (MEDIUM - search summary of CPSC notice)\n- No injuries reported (MEDIUM)\n- Earlier recall of 4,300 5-in-1 models in October 2025 (MEDIUM)\n- Sold on Amazon Nov. 2023 - March 2025 for $67-$110 (MEDIUM)\n- Remedy: stop using and contact Harppa for a free replacement; 844-796-8168; recall@harppababy.com (MEDIUM - HIGH-priority contact claims; verify on the CPSC page before use)\n**Sources:**\n- CPSC: Harppa Expands Recall of Convertible High Chairs — https://www.cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs [OFFICIAL]\n- CPSC: 5-in-1 Convertible High Chairs Recalled (Harppa) — https://cpsc.gov/Recalls/2026/5-in-1-Convertible-High-Chairs-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violates-Mandatory-Standard-for-HighChairs-Imported-by-Harppa [OFFICIAL]\n- WJLA: More than 13,000 high chairs recalled over fall, entrapment risks — https://wjla.com/news/nation-world/more-than-13000-high-chairs-recalled-over-fall-entrapment-risks-harppa-brand-chinese-manufacturer-amazon-consumer-product-safety-replacement",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Harppa Expands Recall of Convertible High Chairs",
+          "url": "https://www.cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "5-in-1 Convertible High Chairs Recalled (Harppa)",
+          "url": "https://cpsc.gov/Recalls/2026/5-in-1-Convertible-High-Chairs-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violates-Mandatory-Standard-for-HighChairs-Imported-by-Harppa",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | f Convertible High Chairs",
+          "url": "https://www.cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "More than 13,000 high chairs recalled over fall, entrapment risks",
+          "url": "https://wjla.com/news/nation-world/more-than-13000-high-chairs-recalled-over-fall-entrapment-risks-harppa-brand-chinese-manufacturer-amazon-consumer-product-safety-replacement",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "WJLA"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "A New Tablet or Phone Under the Tree? What the AAP's 2026 Screen Time Guidance Says",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "COS parents: new devices today? The AAP's January 2026 guidance says screen time limits alone are no longer enough. Its focus is on quality of use and a family media plan, not just minutes.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 257
+        }
+      ],
+      "facebook": {
+        "long_form": "Did a new tablet or phone show up this morning? You're not alone. 🎁\n\nThe American Academy of Pediatrics released new guidance in January 2026 saying screen time limits alone aren't enough anymore. Instead of focusing only on minutes, the AAP points to how digital products are designed. Features like autoplay and endless scrolling can crowd out sleep, play, and family time. The guidance encourages families to build a media plan together, with parents and kids both helping set priorities.\n\nOne practical tip from EdSurge's coverage is to consider a shared family tablet instead of a device for each child.\n\nWhat's your family's rule for new devices?\n\n---",
+        "image_caption": "AAP guidance from January 2026: time limits alone aren't enough. Think quality of use and a family media plan. 🎁",
+        "posting_time": "3:00 PM MT"
+      },
+      "article": {
+        "filename": "article-04-new-tablet-or-phone-under-tree-aap-screen-time-guidance-cos-parents.html",
+        "headline": "A New Tablet or Phone Under the Tree? What the AAP&#x27;s 2026 Screen Time Guidance Says",
+        "word_count": 546
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "A New Tablet or Phone Under the Tree? What the AAP's 2026 Screen Time Guidance Says\n\n**Image 4A (X/Twitter — 1200x675)**\nParent and child sitting together on a couch with a tablet between them, soft lamp light and a blanket, warm connected mood, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 4B (Facebook — 1200x630)**\nFamily board game laid out on a living room rug next to a charging tablet on a side table, cozy evening light, playful mood, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "A New Tablet or Phone Under the Tree? What the AAP's 2026 Screen Time Guidance Says\n**Confidence:** MEDIUM\n- AAP released new guidance in January 2026 saying screen time limits alone are no longer sufficient (MEDIUM - ABC News, iHeart, AOL, EdSurge per search summaries)\n- Guidance focuses on platform design: engagement-driven features such as autoplay and endless scrolling can crowd out sleep, play and family time (MEDIUM - AAP policy explainer per search summary)\n- Recommends a family media plan with parents and children setting priorities (MEDIUM)\n- Shared family tablet tip comes from EdSurge, not the AAP (MEDIUM - single outlet)\n- No source linked the guidance specifically to holiday gifts; the holiday framing is ours\n**Sources:**\n- HealthyChildren.org: Helping Kids Thrive in a Digital World - AAP Policy Explained — https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-policy-explained.aspx [OFFICIAL]\n- AAP Voices: When the Phone Comes Between Us — https://www.aap.org/en/news-room/aap-voices/when-the-phone-comes-between-us2/ [OFFICIAL]\n- ABC News: New report says screen time limits for children are no longer enough — https://abcnews.com/US/new-report-screen-time-limits-children-longer/story?id=129368332\n- EdSurge: New AAP Screen Time Recommendations Focus Less on Screens, More on Family Time — https://edsurge.com/news/2026-02-05-new-aap-screen-time-recommendations-focus-less-on-screens-more-on-family-time",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Helping Kids Thrive in a Digital World - AAP Policy Explained",
+          "url": "https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-policy-explained.aspx",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "HealthyChildren.org"
+        },
+        {
+          "name": "When the Phone Comes Between Us",
+          "url": "https://www.aap.org/en/news-room/aap-voices/when-the-phone-comes-between-us2/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "AAP Voices"
+        },
+        {
+          "name": "| LOW | Organization | aap | he Phone Comes Between Us",
+          "url": "https://www.aap.org/en/news",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "New report says screen time limits for children are no longer enough",
+          "url": "https://abcnews.com/US/new-report-screen-time-limits-children-longer/story?id=129368332",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "ABC News"
+        },
+        {
+          "name": "New AAP Screen Time Recommendations Focus Less on Screens, More on Family Time",
+          "url": "https://edsurge.com/news/2026-02-05-new-aap-screen-time-recommendations-focus-less-on-screens-more-on-family-time",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "EdSurge"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "How to Check Whether a Toy or Baby Product Has Been Recalled, With December Examples",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "COS parents: new toy or hand-me-down? Search the product name at cpsc.gov/Recalls. December recalls include Rainbow Mystery Squishy Bun water bead toys and BRIGHTZ tassels.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 240
+        }
+      ],
+      "facebook": {
+        "long_form": "Before the new toys go in the toy box, take two minutes for a recall check. 🧸\n\nSearch the product name and brand on the CPSC recall page. If there's a match, CPSC's usual guidance is to stop using the product and contact the company for the remedy listed in the notice.\n\nDecember examples we found in search results: Rainbow Mystery Squishy Bun toys, recalled because the water beads inside expand beyond the size the mandatory standard allows, about 4,752 units, with no incidents reported at the time. KATU reported two other recalls on Dec. 10 for BRIGHTZ tassels and an \"I Spy\" board book, over battery and choking hazards. HABA USA also has a CPSC notice for Rainbow Rattle grasping and teething toys.\n\nWhat's the oddest hand-me-down your family has accepted?\n\n---",
+        "image_caption": "Quick recall check: search the product name at cpsc.gov/Recalls before kids play. December examples include Squishy Bun toys and BRIGHTZ tassels. 🧸",
+        "posting_time": "5:00 PM MT"
+      },
+      "article": {
+        "filename": "article-05-how-to-check-toy-baby-product-recall-cos-families-december-examples.html",
+        "headline": "How to Check Whether a Toy or Baby Product Has Been Recalled, With December Examples",
+        "word_count": 550
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "How to Check Whether a Toy or Baby Product Has Been Recalled, With December Examples\n\n**Image 5A (X/Twitter — 1200x675)**\nParent sitting on a living room floor surrounded by opened toys, holding a phone to check a product, relaxed careful mood, warm lamp light, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 5B (Facebook — 1200x630)**\nTidy toy shelf with colorful wooden blocks and a basket of stuffed animals, soft morning light, calm organized mood, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "How to Check Whether a Toy or Baby Product Has Been Recalled, With December Examples\n**Confidence:** MEDIUM\n- Rainbow Mystery Squishy Bun toys recalled; water beads expand beyond the size the mandatory standard allows; about 4,752 units; no incidents or injuries at the time of announcement; announced Dec. 10, 2026 (MEDIUM - news summary; another outlet says over 4,000)\n- BRIGHTZ tassels and an I Spy board book recalled over battery and choking hazards, reported by KATU, Dec. 10 (MEDIUM - single outlet; details beyond hazard not stated)\n- HABA USA Rainbow Rattle Grasping and Teething Toys: CPSC notice lists choking and ingestion hazards; recall date not found (MEDIUM - CPSC headline only)\n- CPSC general guidance to stop using recalled products and contact the company (MEDIUM - general, per recall notices)\n- Not verified against the official CPSC notices; flag for editor\n**Sources:**\n- CPSC: Recalls — https://www.cpsc.gov/Recalls [OFFICIAL]\n- CPSC: HABA USA Recalls Rainbow Rattle Grasping and Teething Toys — https://www.cpsc.gov/Recalls/2026/HABA-USA-Recalls-Rainbow-Rattle-Grasping-and-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-and-Ingestion-Hazards [OFFICIAL]\n- KATU: Two children's products recalled over battery, choking hazards — https://katu.com/news/local/two-childrens-products-recalled-over-battery-choking-hazards\n- Parenting Patch: CPSC Recalls Over 4,000 Rainbow Mystery Squishy Bun Toys — https://parentingpatch.com/cpsc-recalls-over-4000-rainbow-mystery-squishy-bun-toys-over-deadly-water-bead-risk-children/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Recalls",
+          "url": "https://www.cpsc.gov/Recalls",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "HABA USA Recalls Rainbow Rattle Grasping and Teething Toys",
+          "url": "https://www.cpsc.gov/Recalls/2026/HABA-USA-Recalls-Rainbow-Rattle-Grasping-and-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-and-Ingestion-Hazards",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "- CPSC: Recalls",
+          "url": "https://www.cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ],
+          "publisher": "| LOW | Organization | cpsc | ources"
+        },
+        {
+          "name": "Two children's products recalled over battery, choking hazards",
+          "url": "https://katu.com/news/local/two-childrens-products-recalled-over-battery-choking-hazards",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "KATU"
+        },
+        {
+          "name": "CPSC Recalls Over 4,000 Rainbow Mystery Squishy Bun Toys",
+          "url": "https://parentingpatch.com/cpsc-recalls-over-4000-rainbow-mystery-squishy-bun-toys-over-deadly-water-bead-risk-children/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Parenting Patch"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

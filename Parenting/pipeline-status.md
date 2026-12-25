@@ -1,6 +1,26 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-24
+## Current Run: 2026-12-25
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Friday, no Weekend Roundup required. Facts from WebSearch summaries only. D20/D49 break dates not found |
+| Story History Check | COMPLETE | S1, S3-S5 NEW/NEW ANGLE; S2 follows Dec 21 closures |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (2 T1, 2 T2, 1 T3); bylines Sarah Morales [S1,S3], Jamie Rivera [S2,S4,S5] (niche-config.yaml has no article_bylines key; same two pen names as prior runs) |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 522-552 words each incl. headings, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche Parenting` is the valid niche name; the prompt's `COS` is not) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** S2 D11 dates come from two calendar sites (AgendaHero, EduCounty), not the district page; may be held for an official link. S1 Electric Safari end time conflicts (7:30 vs 8:30 p.m.); Noon Year's Eve museum lead unconfirmed, not stated as fact; Winter Wonderettes from a single listing. S3 Harppa phone/email and CPSC URL are from search summaries; verify on the CPSC page. S4 relies on secondary coverage of the AAP Jan. 2026 guidance. S5 recall examples not verified against official notices; HABA recall date unknown.
+- No requirements.txt exists in the repo.
+
+---
+
+## Previous Run: 2026-12-24
+
 
 | Step | Status | Notes |
 |------|--------|-------|
