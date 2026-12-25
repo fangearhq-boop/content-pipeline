@@ -747,3 +747,6 @@
 ## 2026-12-23 — 2 stories, 2 X posts (insights-tuned)
 - Off day, lockout Day 22. Insights snapshot 2026-12-17 (stale 6 days): applied evening-only, emoji first line, ALL CAPS, stat, 1 hashtag (overrides "3 hashtags" rule — flagged).
 - Recap kept <=280 chars (hard rule) instead of >280 long-post precedent — flagged. bleachernation.com not fetchable (allowlist); Bolton details from search summaries, ERA omitted.
+
+## 2026-12-25 — 0 stories, 0 X posts (insights-tuned, none drafted)
+- Off day, lockout Day 24. Insights snapshot 2026-12-17 (stale 8 days), 11 findings read; nothing drafted so none applied. Zero-post compile valid. 10 queries, no fresh news.
