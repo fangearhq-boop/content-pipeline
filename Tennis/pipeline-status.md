@@ -1,6 +1,25 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-24
+## Current Run: 2026-12-25
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Facts from WebSearch summaries only; single-source/conflicting items attributed or excluded |
+| Story History Check | COMPLETE | S1 FOLLOW-UP; S2-S5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories; bylines Marcus Cole [S1,S4], Ryan Calloway [S2,S5], Elena Voss [S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280), 5 FB long-form + 5 captions, 10 image concepts |
+| Articles (5) | COMPLETE | 407-501 words, no figure blocks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; both xlsx generated; posting-window warnings (pre-existing format mismatch) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Source is search summaries only; United Cup groups not checked against official site; Mboko 1,645-points figure and surgery detail single-source (Tennis Up To Date); Goffin/Wawrinka final events conflict (omitted); Tennis365 "four Grand Slam winners" not named; Raducanu injury details not found (omitted).
+
+---
+
+## Previous Run: 2026-12-24
+
 
 | Step | Status | Notes |
 |------|--------|-------|

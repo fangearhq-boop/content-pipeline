@@ -3,6 +3,14 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 25, 2026
+
+| 2026-12-25 | Six Kings Slam Opens Sunday in Riyadh: Start Times, Field and Who Plays When | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 24 Six Kings Slam start times) |
+| 2026-12-25 | United Cup 2027 Groups Set: Who Plays in Perth and Sydney | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-25 | Victoria Mboko's Comeback: Where Her Knee Recovery Stands Before the United Cup | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-25 | Emma Raducanu Set to End Injury Layoff at the United Cup as Britain Meets France and Australia | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-25 | Tennis' Class of 2026: Wawrinka, Monfils and Bautista Agut Among the Players Who Retired | T3 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+
 ## December 24, 2026
 
 | 2026-12-24 | Six Kings Slam Opens Dec. 27 in Riyadh: Start Times, Field and What Changed | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 23 Six Kings Slam bracket shifts) |
