@@ -2,6 +2,14 @@
 
 ---
 
+## December 26, 2026
+
+| 2026-12-26 | Squishy Bun Toys Recalled Again: What COS Parents Should Check After the Holidays — CPSC announced a Dec. 10 recall of about 4,752 Rainbow Mystery Squishy Bun toys because the water beads inside expand larger than the toy standard allows. Sources: cpsc.gov, parentingpatch.com | T1 | X×1, FB, Article | Sarah Morales; FOLLOW-UP (Dec 24 water bead safety check) |
+| 2026-12-26 | Skating With Kids in COS: Skate in the Park, the Ice Hall, and Where to Check Hours First — Winter break skating options in COS include Skate in the Park at Acacia Park, public sessions at the World Arena Ice Hall, and Sertich Ice Center. Sources: gazette.com, springsmag.com, uchealth.org | T2 | X×1, FB, Article | Jamie Rivera; NEW ANGLE (Dec 24 Christmas Day open list) |
+| 2026-12-26 | New Year's Eve With Kids in COS: Planning a Noon Countdown and What to Confirm First — New Year's Eve falls on Thursday, Dec. 31, and COS families have early-countdown options, but 2026 details are still unconfirmed. Sources: koaa.com, visitcos.com | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-26 | Resetting Sleep Before D11 Students Return Jan. 6: What the Research Says About Screens in Bed — D11 students are scheduled back Jan. 6 per calendar listings, and studies link screen use in bed with poorer sleep. Sources: abcnews.com, agendahero.com, contemporarypediatrics.com, d49.org | T2 | X×1, FB, Article | Jamie Rivera; NEW ANGLE (Dec 25 AAP screen time guidance) |
+| 2026-12-26 | Five Days Left of Winter Break: A Low-Prep Boredom Menu for COS Families — A light, practical menu of low-prep activities for the last days of winter break, built around real calendar dates and no unconfirmed local claims. Sources: none | T3 | X×1, FB, Article | Sarah Morales; NEW STORY |
+
 ## December 25, 2026
 
 | 2026-12-25 | Things to Do with Kids in Colorado Springs This Weekend (Dec. 26–27) — Winter break weekend in COS has a few shows and light displays still running, with one day trip worth planning around. Sources: axios.com, cmzoo.org, fac.coloradocollege.edu, visitcos.com | T1 | X×1, FB, Article | Sarah Morales; NEW STORY |

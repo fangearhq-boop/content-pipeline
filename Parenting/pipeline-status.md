@@ -1,6 +1,25 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-25
+## Current Run: 2026-12-26
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Saturday, no Weekend Roundup required. Facts from WebSearch summaries only; D20 dates not found |
+| Story History Check | COMPLETE | S1 FOLLOW-UP; S2, S4 NEW ANGLE; S3, S5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (1 T1, 3 T2, 1 T3); bylines Sarah Morales [S1,S3,S5], Jamie Rivera [S2,S4] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 536-594 words each, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche COS` is not a valid folder; `--niche Parenting` is) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** S1 recall details from CPSC titles and search summaries; confirm on CPSC page, models/refund terms omitted. S2 no prices/hours found. S3 NYE 2026 details unconfirmed, past-year leads labeled as such. S4 D11 dates from calendar sites, AAP guidance date unclear (ABC News). S5 general advice, no local facts.
+
+---
+
+## Previous Run: 2026-12-25
+
 
 | Step | Status | Notes |
 |------|--------|-------|
