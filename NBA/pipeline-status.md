@@ -1,6 +1,23 @@
 # Hoop Heroes — Pipeline Status
 
-## Current Run: 2026-12-17 ✅ (Automated)
+## Current Run: 2026-12-26 ✅ (Automated)
+
+**Last run date:** 2026-12-26
+**Steps completed:** 1-13 (all content steps), WordPress BLOCKED (proxy: fanrumor.com not allowed), content-dashboards push BLOCKED (repo not in session scope)
+
+- Steps 1-9: ✅ 5 stories (Christmas Day slate), 8 X posts, 5 FB posts, 5 articles
+- Step 10: ✅ verify-facts.py — 23 claims, HIGH: 41
+- Step 10b/13: ✅ compile-content-data / generate-review-dashboard — 28 items
+- Step 14b/c: ⚠️ postplanner exports — 0 posts (known parsing issue)
+- Step 14d: ⚠️ publish-unified-dashboard — push blocked (403)
+- Step 15: ⚠️ publish-to-wordpress — blocked (403 on fanrumor.com via agent proxy)
+- Note: no requirements.txt exists in repo; pip install step skipped
+
+**Stories:** 1 Wembanyama 41 (Cole), 2 Celtics 131-85 Heat (Torres), 3 LeBron/Bronny 76ers-Lakers (Pierce), 4 Jokic 205th triple-double (Cole), 5 SGA/McCain Thunder-Wolves (Torres)
+
+---
+
+## Previous Run: 2026-12-17 ✅ (Automated)
 
 **Last run date:** 2026-12-17
 **Steps completed:** 1-13 (all content steps), WordPress BLOCKED (proxy policy), content-dashboards push BLOCKED (proxy policy)
