@@ -750,3 +750,7 @@
 
 ## 2026-12-25 — 0 stories, 0 X posts (insights-tuned, none drafted)
 - Off day, lockout Day 24. Insights snapshot 2026-12-17 (stale 8 days), 11 findings read; nothing drafted so none applied. Zero-post compile valid. 10 queries, no fresh news.
+
+## 2026-12-26 — 0 stories, 0 X posts (insights-tuned, none drafted)
+- Off day, lockout Day 25. Insights snapshot 2026-12-17 (stale 9 days), 11 findings read; nothing drafted so none applied. Zero-post compile valid. 6 queries, no fresh news (fewer than the 10 prompt minimum — search index returned nothing dated).
+- requirements.txt missing in repo (pip install failed, harmless). Scripts need `--niche Cubs`.

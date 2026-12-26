@@ -11449,3 +11449,6 @@ Each day's stories are appended at the top (newest first).
 
 ## 2026-12-25 (Friday — Christmas Day, Off day, Lockout Day 24)
 - No stories. Silent day: no source <24h; no new CBA session since Dec 17. No filler produced.
+
+## 2026-12-26 (Saturday — Off day, Lockout Day 25)
+- No stories. Silent day: no source <24h; no new CBA session since Dec 17. No filler produced.
