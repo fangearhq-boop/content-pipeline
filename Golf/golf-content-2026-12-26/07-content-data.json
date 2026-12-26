@@ -1,0 +1,327 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-26",
+  "compiled_at": "2026-12-26T11:18:37.279787+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "8:00 AM ET",
+      "description": "PGA Tour fall schedule",
+      "type": "News"
+    },
+    {
+      "time": "10:00 AM ET",
+      "description": "Tiger Woods exemption",
+      "type": "News"
+    },
+    {
+      "time": "12:00 PM ET",
+      "description": "PNC Championship recap",
+      "type": "Recap"
+    },
+    {
+      "time": "2:00 PM ET",
+      "description": "TGL Season 3 preview",
+      "type": "Preview"
+    },
+    {
+      "time": "4:00 PM ET",
+      "description": "2027 three-tour outlook",
+      "type": "Preview"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "PGA Tour Trims 2027 Fall Schedule to Six Events Ahead of 2028 Two-Tier Model",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "The Tour announced a six-event 2027 fall schedule, dropping the Austin Championship and the Mexico Open, as it prepares for a two-tier competitive model in 2028. The top 95 in the fall standings earn Championship Series status.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "The PGA Tour's 2027 fall schedule is down to six events.\n\nIt opens with the Biltmore Championship Asheville (Sept. 30-Oct. 3) and ends with the RSM Classic (Nov. 18-21). The Austin Championship and Mexico Open are off. ⛳\n\n#PGATour #Golf",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#PGATour",
+            "#Golf"
+          ],
+          "char_count": 236
+        },
+        {
+          "label": "Post 1-2",
+          "text": "What the 2027 fall means for 2028:\n\nThe top 95 in the fall standings earn Championship Series status. Nos. 96-175 get Challenger Series exemptions.\n\nSix events. Big stakes. #PGATour #Golf",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#PGATour",
+            "#Golf"
+          ],
+          "char_count": 187
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 8:00 AM ET\n\nThe PGA Tour's fall schedule is getting smaller. The Tour announced a six-event slate for the 2027 fall, down from eight, as it prepares to move to a two-tiered competitive model in 2028.\n\nThe lineup starts with the Biltmore Championship Asheville (September 30 to October 3), followed by the Bank of Utah Championship, the Baycurrent Classic, the World Wide Technology Championship and the Butterfield Bermuda Championship. The RSM Classic (November 18 to 21) closes it out. The Austin Championship and the VidantaWorld Mexico Open are off the calendar.\n\nThe stakes are higher than usual. The top 95 players in the fall standings earn Championship Series status for 2028, and players ranked 96 through 175 earn Challenger Series exemptions. Golf Channel will air all six events.\n\nIs a shorter fall good for the Tour or does it cost players chances?",
+        "image_caption": "Window: 1:00 PM ET\nSix events. The PGA Tour's 2027 fall schedule is its most condensed yet. ⛳",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-pga-tour-2027-fall-schedule-six-events-two-tier-2028.html",
+        "headline": "PGA Tour Trims 2027 Fall Schedule to Six Events Ahead of 2028 Two-Tier Model",
+        "word_count": 448
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "PGA Tour"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 1-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "PGA Tour 2027 fall schedule\n- Six events (down from eight): Biltmore Championship Asheville (Sept. 30-Oct. 3), Bank of Utah Championship (Oct. 7-10), Baycurrent Classic (Oct. 21-24), World Wide Technology Championship (Nov. 4-7), Butterfield Bermuda Championship (Nov. 11-14), RSM Classic (Nov. 18-21) [HIGH — Golf Channel, Yahoo, Forbes]\n- Austin Championship and VidantaWorld Mexico Open off the calendar [HIGH — Yahoo, EssentiallySports]\n- Top 95 in fall standings earn Championship Series status; Nos. 96-175 earn Challenger Series exemptions [MEDIUM — Golf Channel]\n- Two-tier model begins in 2028 [HIGH]\n- Golf Channel airs all six events [HIGH — Forbes]\n- Full 2028 schedule to be revealed on Golf Channel in February [MEDIUM — Particle]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Tiger Woods Takes Career Money Exemption for 2027 After Last-Place Hero Finish",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Woods activated his one-time top-25 career money exemption on Dec. 23 to keep PGA Tour status for 2027, after finishing last among 19 finishers at the Hero World Challenge at 12-over 300.",
+      "posting_window": "10:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Tiger Woods has activated his one-time career money exemption to keep his PGA Tour status for 2027.\n\nThe decision came Dec. 23, after he finished last among the 19 finishers at the Hero World Challenge at 12-over. ⛳\n\n#TigerWoods #PGATour #Golf",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#TigerWoods",
+            "#PGATour",
+            "#Golf"
+          ],
+          "char_count": 243
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Tiger Woods is not exempt for the 2027 U.S. Open at Pebble Beach (June 17-20). Reports say a USGA special exemption is likely.\n\nNothing is official yet. #TigerWoods #USOpen #Golf",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#TigerWoods",
+            "#USOpen",
+            "#Golf"
+          ],
+          "char_count": 178
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 10:00 AM ET\n\nTiger Woods will keep his PGA Tour status for 2027. The 15-time major champion activated his one-time top-25 career money exemption on December 23, and the PGA Tour confirmed the decision.\n\nThe move came after a difficult Hero World Challenge return, where Woods finished last among the 19 players who completed the event at 12-over par 300. He still called the week a success and said another U.S. Open is possible.\n\nHe is not currently exempt for the 2027 U.S. Open, which runs June 17 to 20 at Pebble Beach, and reports say he is likely to receive a special exemption from the USGA. Woods has also said 2027 is the last year he can use a special exemption to play Signature Events.\n\nWoods will be back in action Sunday when TGL Season 3 opens.",
+        "image_caption": "Window: 3:00 PM ET\nTiger Woods keeps his PGA Tour status for 2027. ⛳",
+        "posting_time": "10:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-tiger-woods-career-money-exemption-2027-hero-world-challenge.html",
+        "headline": "Tiger Woods Takes Career Money Exemption for 2027 After Last-Place Hero World Challenge",
+        "word_count": 440
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Tiger Woods"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 2-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Tiger Woods\n- Activated one-time top-25 career money exemption to keep PGA Tour status for 2027; decision made Wed. Dec. 23 [HIGH — Women's Golf Journal, PGA Tour confirmation reports]\n- Hero World Challenge: finished last among 19 players who completed the event at 12-over 300 [MEDIUM — Particle, Yahoo]\n- First competitive event since the 2024 Open Championship [MEDIUM — Yahoo]\n- Not exempt for 2027 U.S. Open (June 17-20, Pebble Beach); reports say a special USGA exemption is likely [MEDIUM — reports]\n- 2027 is last year he can use a special exemption for Signature Events [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "David and Brady Duval Win PNC Championship With Final-Round 59",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "The Duvals finished 27-under 117, three shots clear of Henrik and Karl Stenson, in an event the Woods family skipped for a second straight year.",
+      "posting_window": "12:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "David Duval and son Brady shot 59 in the final round to win the PNC Championship at 27-under, three shots ahead of Henrik and Karl Stenson.\n\nIt's David's second PNC title. 🏆\n\n#PNCChampionship #Golf",
+          "posting_time": "12:00 PM ET",
+          "tweet_type": "Recap",
+          "hashtags": [
+            "#PNCChampionship",
+            "#Golf"
+          ],
+          "char_count": 197
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 12:00 PM ET\n\nDavid Duval and his son Brady closed the PNC Championship with a final-round 59 to win at 27-under 117, three strokes ahead of Henrik Stenson and his son Karl.\n\nThe event, held December 19 and 20 at the Ritz-Carlton Golf Club in Orlando, was the second PNC title for David Duval. It was also the second straight year that Tiger and Charlie Woods did not play. Brooks Koepka and his father Bob finished 17-under.\n\nThe winning team split $200,000 of a $1,085,000 purse. What was your favorite moment from the week?",
+        "image_caption": "Window: 2:00 PM ET\nDavid and Brady Duval win the PNC Championship at 27-under. 🏆",
+        "posting_time": "12:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-duvals-win-pnc-championship-final-round-59.html",
+        "headline": "David and Brady Duval Win PNC Championship With Final-Round 59",
+        "word_count": 438
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "David Duval"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 3-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "PNC Championship\n- David and Brady Duval won at 27-under 117, three strokes ahead of Henrik and Karl Stenson; Ritz-Carlton Golf Club, Orlando, Dec. 19-20 [HIGH — Amateurgolf.com, Golf Today, Golf One Media; one Yahoo headline said 2 — treated as outlier]\n- Final round 59 [HIGH — Yahoo, Amateurgolf]\n- Tiger and Charlie Woods did not play; second straight year absent [HIGH — Yahoo]\n- Brooks Koepka and his father Bob finished 17-under, tied for tenth [MEDIUM]\n- Winning team share $200,000 of $1,085,000 purse [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "TGL Season 3 Opens Sunday With Woods, McIlroy and Koepka",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "A two-match doubleheader at SoFi Center opens the third TGL season Dec. 27: Boston Common vs. Motor City at 1 p.m. ET, then Jupiter Links vs. Los Angeles Golf Club at 3 p.m. ET.",
+      "posting_window": "2:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "TGL Season 3 tees off Sunday at SoFi Center.\n\n1 p.m. ET (ESPN): Boston Common vs. Motor City\n3 p.m. ET (ABC): Jupiter Links vs. Los Angeles Golf Club\n\nMcIlroy, Koepka and Woods' return to action. #TGL #Golf",
+          "posting_time": "2:00 PM ET",
+          "tweet_type": "Preview",
+          "hashtags": [
+            "#TGL",
+            "#Golf"
+          ],
+          "char_count": 206
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 2:00 PM ET\n\nTGL returns Sunday for its third season with a doubleheader at SoFi Center in Palm Beach Gardens, Florida.\n\nAt 1 p.m. ET on ESPN, Rory McIlroy's Boston Common Golf faces Motor City Golf Club, the league's first expansion franchise. Brooks Koepka plays for Motor City. At 3 p.m. ET on ABC, Tiger Woods' Jupiter Links Golf Club takes on defending champion Los Angeles Golf Club in a rematch of last March's SoFi Cup finals.\n\nWho are you watching first?",
+        "image_caption": "Window: 3:00 PM ET\nTGL Season 3 starts Sunday: McIlroy, Koepka and Woods all in action. ⛳",
+        "posting_time": "2:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-tgl-season-3-opens-sunday-woods-mcilroy-koepka.html",
+        "headline": "TGL Season 3 Opens Sunday With Woods, McIlroy and Koepka",
+        "word_count": 447
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Rory McIlroy"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 4-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "TGL Season 3\n- Opens Sunday, Dec. 27, 2026 at SoFi Center, Palm Beach Gardens, Fla. [HIGH — ESPN]\n- 1 p.m. ET Boston Common Golf (McIlroy) vs. Motor City Golf Club (ESPN); Motor City is the league's first expansion franchise; Koepka plays for Motor City [HIGH]\n- 3 p.m. ET Jupiter Links Golf Club (Woods) vs. Los Angeles Golf Club, defending champion (ABC) [HIGH — ESPN; Sky Sports lists Atlanta Drive instead, treated as outlier]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Three-Tour 2027 Outlook — PGA Tour Leaves Hawaii, LPGA Opens Feb. 1, LIV Is Gone",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "The PGA Tour begins on the mainland with The American Express Jan. 21-24; the LPGA's 33-event, $147M season opens Feb. 1-7 at Lake Nona; LIV Golf has no 2027 events after winding down.",
+      "posting_window": "4:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "2027 golf calendar:\n\nPGA Tour: opens Jan. 21-24 at The American Express. No Hawaii events.\nLPGA: Feb. 1-7 at Lake Nona. 33 events, $147M in prize money.\nLIV Golf: no 2027 events.\n\n#Golf #PGATour #LPGA",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "Preview",
+          "hashtags": [
+            "#Golf",
+            "#PGATour",
+            "#LPGA"
+          ],
+          "char_count": 200
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 4:00 PM ET\n\nThe 2027 golf calendar looks very different.\n\nThe PGA Tour will not return to Hawaii, with the Sentry and the Sony Open both off the schedule, the first time in 56 years without a Tour event in the state. The season opens with The American Express on January 21 to 24.\n\nThe LPGA's 2027 schedule has 33 events and a record-setting $147 million in total prize money, up $10 million. It opens with the Tournament of Champions at Lake Nona on February 1 to 7.\n\nLIV Golf will not be part of the picture. After filing for Chapter 11 on September 8, the league told a bankruptcy court on November 5 it would wind down operations, and it has no 2027 events.",
+        "image_caption": "Window: 5:00 PM ET\n2027 is almost here: the PGA Tour starts January 21, the LPGA on February 1. ⛳",
+        "posting_time": "4:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-2027-golf-outlook-pga-tour-no-hawaii-lpga-liv-gone.html",
+        "headline": "2027 Golf Outlook: PGA Tour Leaves Hawaii, LPGA Opens Feb. 1 and LIV Is Gone",
+        "word_count": 484
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "LPGA Tour"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 5-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Three-tour outlook\n- PGA Tour will not return to Hawaii in 2027: Sentry and Sony Open off; first time in 56 years without a PGA Tour event in the state [HIGH — Golf Channel, Yahoo, Golf.com]\n- 2027 season opens with The American Express, Jan. 21-24 (Palm Springs/La Quinta area) [HIGH]\n- Sentry to Torrey Pines, Jan. 27-30 [MEDIUM — Golf Channel; dates reported as unofficial elsewhere]\n- LPGA 2027: 33 events, $147M total purse (+$10M), announced Oct. 7; opens with Tournament of Champions at Lake Nona, Feb. 1-7; ends with CME Group Tour Championship Nov. 21 [HIGH — LPGA.com, Yahoo, Golf Digest]\n- LIV Golf: Chapter 11 filed Sept. 8; told court Nov. 5 it would wind down; PIF stopped funding; no 2027 events [HIGH — Boston Globe, AP, Sky Sports]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

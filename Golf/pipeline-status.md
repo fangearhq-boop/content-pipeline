@@ -1,6 +1,22 @@
 # Golf Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-17 ✅ (Automated)
+## Current Run: 2026-12-26 ✅ (Automated)
+
+**Last run date:** 2026-12-26
+**Steps completed:** 1-13 (all content steps), WordPress BLOCKED (proxy: fanrumor.com not allowed), content-dashboards push BLOCKED (repo not in session scope)
+
+- Steps 1-9: ✅ 5 stories, 7 X posts, 5 FB posts, 5 articles
+- Step 10: ✅ verify-facts.py — 42 claims, HIGH: 71
+- Step 10b/13: ✅ compile-content-data / generate-review-dashboard — 27 items
+- Step 14b/c: ⚠️ postplanner exports — 0 posts (known parsing issue)
+- Step 14d: ⚠️ publish-unified-dashboard — push blocked (403)
+- Step 15: ⚠️ publish-to-wordpress — blocked (403 on fanrumor.com via agent proxy)
+
+**Stories:** 1 PGA fall schedule (Calloway), 2 Woods exemption (Torres), 3 Duval PNC (Cole), 4 TGL Season 3 (Calloway), 5 2027 three-tour outlook (Torres)
+
+---
+
+## Previous Run: 2026-12-17 ✅ (Automated)
 
 **Last run date:** 2026-12-17
 **Steps completed:** 1-13 (all content steps), WordPress BLOCKED (proxy policy), content-dashboards push BLOCKED (proxy policy)
