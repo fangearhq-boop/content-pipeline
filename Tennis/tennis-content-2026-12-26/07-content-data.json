@@ -1,0 +1,394 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-26",
+  "compiled_at": "2026-12-26T12:06:58.478149+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Jannik Sinner's Return Plan: Monte Carlo Is the Reported Target After Knee Surgery",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Jannik Sinner is out of the Australian Open after knee surgery on Nov. 24.\n\nSky Sport Italy, via Tennis365, reports a racket by early March and a Monte Carlo target (starts April 4). A surgeon called a three-month plan slightly overambitious.\n\n#TennisFanrecap #Sinner #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Sinner",
+            "#ATP"
+          ],
+          "char_count": 272
+        }
+      ],
+      "facebook": {
+        "long_form": "Jannik Sinner will not play the Australian Open in January after right knee surgery on Nov. 24 in Finland, and the first outline of his comeback is taking shape.\n\nTennis Australia CEO Andrew Abdo told Reuters that Sinner's team confirmed he will not join the tournament. Sky Sport Italy, as cited by Tennis365, reports he will take a short break, ramp up rehab in February, pick up a racket between the end of February and early March, and aim for Monte Carlo, which starts April 4.\n\nThat is a report, not a guarantee. Surgeon Durham Weeks called a three-month target slightly overambitious, and other outlets have floated absences of four to six months.\n\nWhere do you expect Sinner to play first?\n\n---",
+        "image_caption": "Sinner is out of the Australian Open after knee surgery. One report targets Monte Carlo, starting April 4, for his return, but surgeons urge caution.",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-jannik-sinner-return-plan-monte-carlo-knee-surgery.html",
+        "headline": "Jannik Sinner's Return Plan: Monte Carlo Is the Reported Target After Knee Surgery",
+        "word_count": 465
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Sinner Return Plan\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Jannik Sinner\n**Caption overlay:** \"Sinner Return Plan\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Jannik Sinner\n**Caption overlay:** \"Sinner Return Plan\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Jannik Sinner's Return Plan: Monte Carlo Is the Reported Target After Knee Surgery\n**Confidence:** MEDIUM\n- Sinner had right knee surgery Nov. 24, 2026, in Finland after rehab did not resolve the problem (MEDIUM - search summary of ESPN-linked/ NY1 AP and Tennis365 coverage)\n- Tennis Australia CEO Andrew Abdo told Reuters Sinner will not join the Australian Open in January (MEDIUM - Al Jazeera, SCMP)\n- Sky Sport Italy, as cited by Tennis365: short holiday, rehab at greater intensity in February, racket between end of February and early March, goal of Monte Carlo (starts April 4) (MEDIUM - single report, attributed)\n- Surgeon Durham Weeks called a three-month target slightly overambitious (MEDIUM - search summary)\n- Estimates of total absence vary: up to four months (SCMP) to a possible six months (Tennis Up To Date) (MEDIUM)\n**Sources:**\n- Al Jazeera: Jannik Sinner ruled out of 2027 Australian Open after knee surgery — https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis\n- Tennis365: Jannik Sinner update: planned comeback tournament — https://www.tennis365.com/tennis-news/jannik-sinner-update-planned-comeback-tournament-monte-carlo-report\n- Tennis Up To Date: Sinner faces possible six-month absence — https://tennisuptodate.com/atp/jannik-sinner-faces-possible-six-month-absence-as-surgeon-casts-doubt-on-initial-recovery-timeline",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Jannik Sinner ruled out of 2027 Australian Open after knee surgery",
+          "url": "https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Al Jazeera"
+        },
+        {
+          "name": "Jannik Sinner update: planned comeback tournament",
+          "url": "https://www.tennis365.com/tennis-news/jannik-sinner-update-planned-comeback-tournament-monte-carlo-report",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Sinner faces possible six-month absence",
+          "url": "https://tennisuptodate.com/atp/jannik-sinner-faces-possible-six-month-absence-as-surgeon-casts-doubt-on-initial-recovery-timeline",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Novak Djokovic Opens 2027 in Adelaide, With Doha Reported Next",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Novak Djokovic will open his 2027 season at the Adelaide International, the week before the Australian Open.\n\nThe 39-year-old is chasing an 11th Melbourne title and a 25th Grand Slam. Doha is reported as his next stop after the Australian Open.\n\n#TennisFanrecap #Djokovic #AusOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Djokovic",
+            "#AusOpen"
+          ],
+          "char_count": 280
+        }
+      ],
+      "facebook": {
+        "long_form": "Novak Djokovic has confirmed he will begin his 2027 season at the Adelaide International, the ATP 250 played the week before the Australian Open.\n\nHe has called Adelaide an ideal tournament for preparation. His stated goal is an 11th Australian Open title and a 25th Grand Slam, and reports say he would make an Open-era record 22nd main-draw appearance in Melbourne.\n\nAfter the Australian Open, reports list Doha as his next stop in February. Sources differ on exact dates, so check the official tournament sites before planning.\n\nCan Djokovic still win in Melbourne?\n\n---",
+        "image_caption": "Djokovic opens 2027 at the Adelaide International, the week before the Australian Open. Doha is reported as his next stop after Melbourne.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-novak-djokovic-opens-2027-adelaide-doha-next.html",
+        "headline": "Novak Djokovic Opens 2027 in Adelaide, With Doha Reported Next",
+        "word_count": 404
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Djokovic Opens in Adelaide\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Novak Djokovic\n**Caption overlay:** \"Djokovic Opens in Adelaide\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Novak Djokovic\n**Caption overlay:** \"Djokovic Opens in Adelaide\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Novak Djokovic Opens 2027 in Adelaide, With Doha Reported Next\n**Confidence:** MEDIUM\n- Djokovic confirmed he will open 2027 at the Adelaide International, the ATP 250 held the week before the Australian Open (MEDIUM - Tennis365, Flashscore, Kuwait Times per search summaries)\n- Goal is an 11th Australian Open title and a 25th Grand Slam (MEDIUM)\n- Would make Open-era record 22nd main-draw appearance at the Australian Open (MEDIUM - single summary, attributed)\n- Adelaide Jan. 11-16 with Australian Open starting Jan. 17 per one summary; other sources give different dates (CONFLICT - hedged in copy)\n- Doha reported next after Melbourne; Feb. 15-20 or 15-21 depending on source (MEDIUM - dates not stated in copy)\n- Djokovic is 39 (MEDIUM - search summary)\n**Sources:**\n- Tennis365: Novak Djokovic's 2027 tennis schedule — https://www.tennis365.com/tennis-features/novak-djokovic-2027-tennis-schedule\n- Flashscore: Djokovic to return to Adelaide International in 2027 — https://www.flashscore.com/news/djokovic-to-return-to-adelaide-international-in-2027/bij5rfqR/\n- Tennis Up To Date: Djokovic won his last Australian Open after triumphing in Adelaide — https://tennisuptodate.com/atp/novak-djokovic-won-his-last-australian-open-after-triumphing-in-adelaide-now-he-is-going-back",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Novak Djokovic's 2027 tennis schedule",
+          "url": "https://www.tennis365.com/tennis-features/novak-djokovic-2027-tennis-schedule",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Djokovic to return to Adelaide International in 2027",
+          "url": "https://www.flashscore.com/news/djokovic-to-return-to-adelaide-international-in-2027/bij5rfqR/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Flashscore"
+        },
+        {
+          "name": "Djokovic won his last Australian Open after triumphing in Adelaide",
+          "url": "https://tennisuptodate.com/atp/novak-djokovic-won-his-last-australian-open-after-triumphing-in-adelaide-now-he-is-going-back",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Iga Swiatek Skips the United Cup for the First Time as Poland Leans on Chwalinska and Hurkacz",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Poland defends its United Cup title without Iga Swiatek for the first time.\n\nMaja Chwalinska joins Hubert Hurkacz, and Tennis Up To Date reports Swiatek will start 2027 at the Brisbane International. Poland is in Group E in Perth.\n\n#TennisFanrecap #UnitedCup",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#UnitedCup"
+          ],
+          "char_count": 258
+        }
+      ],
+      "facebook": {
+        "long_form": "Poland will defend its first United Cup title without Iga Swiatek.\n\nTennis Up To Date reports Swiatek is skipping the event for the first time and will start her 2027 season at the Brisbane International. Maja Chwalinska joins Hubert Hurkacz at the top of the Polish lineup, and the United Cup promoted the pair as a Poland Dream Team on Dec. 16.\n\nPoland beat Switzerland 2-1 in January's final for its first title after losing the 2024 and 2025 finals. This year it is in Group E in Perth with Germany and Switzerland.\n\nCan Poland repeat without Swiatek?\n\n---",
+        "image_caption": "Poland defends its United Cup title without Iga Swiatek. Maja Chwalinska joins Hubert Hurkacz in Perth.",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-iga-swiatek-skips-united-cup-poland-chwalinska-hurkacz.html",
+        "headline": "Iga Swiatek Skips the United Cup for the First Time as Poland Leans on Chwalinska and Hurkacz",
+        "word_count": 409
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Swiatek Skips United Cup\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Iga Swiatek\n**Caption overlay:** \"Swiatek Skips United Cup\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Iga Swiatek\n**Caption overlay:** \"Swiatek Skips United Cup\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Iga Swiatek Skips the United Cup for the First Time as Poland Leans on Chwalinska and Hurkacz\n**Confidence:** MEDIUM\n- Swiatek will skip the United Cup for the first time; reported to play the Brisbane International instead (MEDIUM - Tennis Up To Date)\n- Maja Chwalinska joins Hubert Hurkacz in Poland's lineup (MEDIUM - Tennis Up To Date, Tennis Tour Calendar)\n- Poland won its first United Cup title in January 2026, beating Switzerland 2-1 in the final, after losing the 2024 and 2025 finals (MEDIUM - The Star/Reuters, ESPN per search summaries)\n- United Cup posted a 'Poland Dream Team' clip Dec. 16 (MEDIUM)\n- Hurkacz praised Chwalinska (MEDIUM)\n- Poland is in Group E in Perth with Germany and Switzerland (from Dec 25 research, MEDIUM)\n**Sources:**\n- Tennis Up To Date: Iga Swiatek set to skip United Cup for first time — https://tennisuptodate.com/wta/iga-swiatek-set-to-skip-united-cup-for-first-time-with-different-event-chosen-to-commence-2027-campaign\n- Tennis Up To Date: No Iga Swiatek, no problem? Hurkacz heaps praise on Chwalinska — https://tennisuptodate.com/tennis-news/no-iga-swiatek-no-problem-hubert-hurkacz-heaps-praise-on-maja-chwalinska-ahead-of-united-cup\n- The Star: Poland beat Switzerland to win United Cup — https://www.thestar.com.my/sport/tennis/2026/01/11/tennis-third-time-lucky-as-poland-beat-switzerland-to-win-united-cup",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Iga Swiatek set to skip United Cup for first time",
+          "url": "https://tennisuptodate.com/wta/iga-swiatek-set-to-skip-united-cup-for-first-time-with-different-event-chosen-to-commence-2027-campaign",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "No Iga Swiatek, no problem? Hurkacz heaps praise on Chwalinska",
+          "url": "https://tennisuptodate.com/tennis-news/no-iga-swiatek-no-problem-hubert-hurkacz-heaps-praise-on-maja-chwalinska-ahead-of-united-cup",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "Poland beat Switzerland to win United Cup",
+          "url": "https://www.thestar.com.my/sport/tennis/2026/01/11/tennis-third-time-lucky-as-poland-beat-switzerland-to-win-united-cup",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "The Star"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Australian Open 2027 Picture: Alcaraz and Rybakina Defend, Sinner and Berrettini Are Out",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Australian Open 2027 is taking shape: Carlos Alcaraz and Elena Rybakina defend their titles.\n\nJannik Sinner is out after knee surgery. Matteo Berrettini has withdrawn with an elbow injury, per Sports Digest.\n\n#TennisFanrecap #AusOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#AusOpen"
+          ],
+          "char_count": 233
+        }
+      ],
+      "facebook": {
+        "long_form": "The Australian Open field is taking shape, and the biggest storyline is who will not be there.\n\nJannik Sinner is out after right knee surgery, and Tennis Australia confirmed he will not join the event. Matteo Berrettini has also withdrawn with an elbow injury, according to withdrawal lists.\n\nCarlos Alcaraz and Elena Rybakina enter as defending champions. Rybakina beat Aryna Sabalenka 6-4, 4-6, 6-4 in the 2026 women's final. Coverage points to Alcaraz and Alexander Zverev as the most likely men's finalists.\n\nWho wins in Melbourne?\n\n---",
+        "image_caption": "Australian Open 2027: Alcaraz and Rybakina defend, Sinner and Berrettini are out. Sabalenka was beaten by Rybakina in last year's final.",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-australian-open-2027-picture-alcaraz-rybakina-defend-sinner-berrettini-out.html",
+        "headline": "Australian Open 2027 Picture: Alcaraz and Rybakina Defend, Sinner and Berrettini Are Out",
+        "word_count": 419
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Australian Open Picture\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Carlos Alcaraz\n**Caption overlay:** \"Australian Open Picture\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Carlos Alcaraz\n**Caption overlay:** \"Australian Open Picture\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Australian Open 2027 Picture: Alcaraz and Rybakina Defend, Sinner and Berrettini Are Out\n**Confidence:** MEDIUM\n- Alcaraz is the defending men's champion (MEDIUM - search summary, one source; conflicts with a note that Sinner won 2024 and 2025 - not used)\n- Rybakina defending women's champion, beat Sabalenka 6-4, 4-6, 6-4 in 2026 final (HIGH - consistent with story history of Sept 12 research and multiple summaries)\n- Sinner out after knee surgery (HIGH - Tennis Australia CEO via Reuters)\n- Matteo Berrettini withdrew with an elbow injury (MEDIUM - single summary)\n- Madison Keys listed as withdrawn without a public reason (MEDIUM - single list; not used)\n- Alcaraz and Zverev seen as most likely men's finalists (MEDIUM - opinion, attributed)\n**Sources:**\n- Tennis365: 2027 Australian Open withdrawals — https://www.tennis365.com/tennis-news/2027-australian-open-withdrawals-5-stars-out-jannik-sinner-joined-big-names\n- Sports Digest: Australian Open 2027 players who have withdrawn — https://sportsdigest.in/australian-open-2027-players-who-have-withdrawn/232366/\n- Al Jazeera: Sinner ruled out of 2027 Australian Open — https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "2027 Australian Open withdrawals",
+          "url": "https://www.tennis365.com/tennis-news/2027-australian-open-withdrawals-5-stars-out-jannik-sinner-joined-big-names",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Australian Open 2027 players who have withdrawn",
+          "url": "https://sportsdigest.in/australian-open-2027-players-who-have-withdrawn/232366/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Sports Digest"
+        },
+        {
+          "name": "Sinner ruled out of 2027 Australian Open",
+          "url": "https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Six Kings Slam Starts Sunday in Riyadh: What to Know Before Medvedev Opens",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Six Kings Slam starts Sunday, Dec. 27 in Riyadh and runs through Dec. 30.\n\nNetflix lists Medvedev vs. Musetti at 11:30 a.m. ET, then Zverev vs. Ruud. Alcaraz and Djokovic start Dec. 28, per Tennis Majors. Sinner, the 2025 winner, is out.\n\n#TennisFanrecap #SixKingsSlam",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#SixKingsSlam"
+          ],
+          "char_count": 268
+        }
+      ],
+      "facebook": {
+        "long_form": "The Six Kings Slam opens this Sunday, Dec. 27, in Riyadh and runs through Dec. 30, with matches streaming on Netflix.\n\nNetflix lists Daniil Medvedev against Lorenzo Musetti at 11:30 a.m. ET, then Alexander Zverev against Casper Ruud not before 1 p.m. ET. Carlos Alcaraz and Novak Djokovic start Dec. 28, according to Tennis Majors. Ruud is in the field after Taylor Fritz withdrew injured.\n\nJannik Sinner beat Alcaraz in the 2025 final but is not in this year's field as he recovers from knee surgery.\n\nWho are you picking?\n\n---",
+        "image_caption": "Six Kings Slam opens Dec. 27 in Riyadh. Medvedev vs. Musetti at 11:30 a.m. ET, Alcaraz and Djokovic begin Dec. 28.",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-six-kings-slam-starts-sunday-riyadh-what-to-know.html",
+        "headline": "Six Kings Slam Starts Sunday in Riyadh: What to Know Before Medvedev Opens",
+        "word_count": 431
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Six Kings Slam Starts Sunday\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Daniil Medvedev\n**Caption overlay:** \"Six Kings Slam Starts Sunday\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Daniil Medvedev\n**Caption overlay:** \"Six Kings Slam Starts Sunday\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Six Kings Slam Starts Sunday in Riyadh: What to Know Before Medvedev Opens\n**Confidence:** MEDIUM\n- Six Kings Slam runs Dec. 27-30 (MEDIUM - Sofascore listing in search results)\n- Netflix start times: Medvedev vs. Musetti 11:30 a.m. ET, then Zverev vs. Ruud not before 1 p.m. ET (MEDIUM - Netflix Tudum listing per Dec 25 research; not re-verified today)\n- Alcaraz and Djokovic begin Dec. 28 (MEDIUM - Tennis Majors per Dec 25 research)\n- Ruud replaced Fritz, who withdrew injured (MEDIUM)\n- Sinner beat Alcaraz in the 2025 final (HIGH - SI, Arab News, CGTN, Free Press Journal); score 6-2, 6-4 per Free Press Journal summary (MEDIUM - not used)\n- Sinner not in 2026 field (HIGH - knee surgery Nov. 24)\n- Streams on Netflix (MEDIUM)\n**Sources:**\n- Netflix Tudum: How to watch Six Kings Slam — https://www.netflix.com/tudum/articles/how-to-watch-six-kings-slam-tennis-netflix-schedule\n- Tennis Majors: Ruud replaces Fritz at the Six Kings Slam — https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html\n- SI: Jannik Sinner beats Carlos Alcaraz to win Six Kings Slam title — https://www.si.com/onsi/serve/news/jannik-sinner-beats-carlos-alcaraz-to-win-6-million-six-kings-slam-title",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "How to watch Six Kings Slam",
+          "url": "https://www.netflix.com/tudum/articles/how-to-watch-six-kings-slam-tennis-netflix-schedule",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Netflix Tudum"
+        },
+        {
+          "name": "Ruud replaces Fritz at the Six Kings Slam",
+          "url": "https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Majors"
+        },
+        {
+          "name": "Jannik Sinner beats Carlos Alcaraz to win Six Kings Slam title",
+          "url": "https://www.si.com/onsi/serve/news/jannik-sinner-beats-carlos-alcaraz-to-win-6-million-six-kings-slam-title",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "SI"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

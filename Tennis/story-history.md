@@ -3,6 +3,14 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 26, 2026
+
+| 2026-12-26 | Jannik Sinner's Return Plan: Monte Carlo Is the Reported Target After Knee Surgery | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 24 Sinner knee recovery) |
+| 2026-12-26 | Novak Djokovic Opens 2027 in Adelaide, With Doha Reported Next | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-26 | Iga Swiatek Skips the United Cup for the First Time as Poland Leans on Chwalinska and Hurkacz | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-26 | Australian Open 2027 Picture: Alcaraz and Rybakina Defend, Sinner and Berrettini Are Out | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 24 Australian Open withdrawals) |
+| 2026-12-26 | Six Kings Slam Starts Sunday in Riyadh: What to Know Before Medvedev Opens | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 25 Six Kings Slam opens Sunday) |
+
 ## December 25, 2026
 
 | 2026-12-25 | Six Kings Slam Opens Sunday in Riyadh: Start Times, Field and Who Plays When | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 24 Six Kings Slam start times) |

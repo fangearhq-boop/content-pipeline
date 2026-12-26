@@ -1,6 +1,25 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-25
+## Current Run: 2026-12-26
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Facts from WebSearch summaries only; single-source/conflicting items attributed or excluded |
+| Story History Check | COMPLETE | S1, S4, S5 FOLLOW-UP; S2, S3 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories, all T2; bylines Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280), 5 FB long-form + 5 captions, 10 image concepts |
+| Articles (5) | COMPLETE | 404-465 words, no figure blocks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; both xlsx generated |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Search summaries only. Djokovic/Adelaide dates differ by source (hedged). Alcaraz as defending AO champion single-source. Swiatek-to-Brisbane single-source (Tennis Up To Date). Six Kings Slam times carried from Dec 25 Netflix listing, not re-verified. Sinner Monte Carlo target is one report (Sky Sport Italy via Tennis365).
+
+---
+
+## Previous Run: 2026-12-25
+
 
 | Step | Status | Notes |
 |------|--------|-------|
