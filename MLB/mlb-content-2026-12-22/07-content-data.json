@@ -1,0 +1,288 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-22",
+  "compiled_at": "2026-12-22T10:12:18.492945+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Lockout Ends 2026 With No Cap Deal — Talks Pushed to January",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "MLB and the MLBPA met for about an hour in New York on Dec. 17, their second session since the lockout began, and did not discuss the owners' salary cap proposal. Talks are expected to resume in January with no date set, and reports suggest the freeze could reach into the season.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "MLB and the MLBPA met for about an HOUR on Dec. 17.\n\nThey did not discuss the salary cap.\n\nTalks resume in January. No date set.\n\nThe lockout rolls into the new year. #BallparkBanter #MLB #Lockout",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#BallparkBanter",
+            "#MLB",
+            "#Lockout"
+          ],
+          "char_count": 196
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The cap fight in one line:\n\nMLB wants a $258.2M ceiling and $180.2M floor for 2028.\n\nThe union says no.\n\nUntil one side moves, nothing else matters. #BallparkBanter #MLB #HotStove",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#BallparkBanter",
+            "#MLB",
+            "#HotStove"
+          ],
+          "char_count": 179
+        }
+      ],
+      "facebook": {
+        "long_form": "Baseball will head into the new year locked out.\n\nMLB and the players' union met on Dec. 17 in New York for about an hour. It was their second session since the lockout began on Dec. 2, and, according to ESPN, they did not even discuss the owners' salary cap proposal. Instead, the talks centered on sports betting and transaction policies, and the union rejected MLB's earlier idea of a free-agent quiet period.\n\nThe cap remains the wall. MLB has proposed a hard cap of $258.2 million for 2028 with a floor of $180.2 million. The union has resisted it from the start, and interim MLBPA chief Bruce Meyer has said both sides remain far from a deal.\n\nNegotiations are expected to resume in January, though no date has been set, and some reports suggest the lockout could run into February or beyond. For fans, it means a quiet winter and real questions about how much of the offseason will be left when business reopens. What do you think it takes to break this stalemate?",
+        "image_caption": "Day after day, no cap talk. The lockout moves into 2027. ⚾",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-lockout-ends-2026-no-cap-deal.html",
+        "headline": "MLB Lockout Rolls Into 2027: The Dec. 17 Session Never Touched the Salary Cap",
+        "word_count": 449
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1",
+          "size_desc": "X/Twitter Post (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [
+            "LOCKED OUT / TALKS PUSHED TO JANUARY"
+          ],
+          "composition": "clean background for text overlay",
+          "usage": "Story 1 social"
+        },
+        {
+          "label": "Image 2",
+          "size_desc": "X/Twitter Post (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [
+            "THE CAP IS THE WALL"
+          ],
+          "composition": "clean background for text overlay",
+          "usage": "Story 1 social"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Dusty Baker and Bruce Bochy Elected to the Hall of Fame — Unanimously",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "The Contemporary Baseball Era Committee elected Dusty Baker and Bruce Bochy with all 16 votes on Dec. 6. They join the 2027 Hall of Fame class with induction set for July 25 in Cooperstown.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "SIXTEEN votes. SIXTEEN voters.\n\nDusty Baker and Bruce Bochy were both elected unanimously by the Contemporary Baseball Era Committee on Dec. 6.\n\nCooperstown awaits July 25. #BallparkBanter #MLB #HallOfFame",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#BallparkBanter",
+            "#MLB",
+            "#HallOfFame"
+          ],
+          "char_count": 205
+        }
+      ],
+      "facebook": {
+        "long_form": "Two of the game's most respected managers are headed to Cooperstown.\n\nOn Dec. 6, the Contemporary Baseball Era Committee elected Dusty Baker and Bruce Bochy, and the vote was not close. Each received all 16 votes from the committee's 16 members, well past the 12 needed. Lou Piniella finished second with seven votes, and Bill White received five.\n\nThey will be part of the Hall of Fame class of 2027, with the induction ceremony scheduled for July 25 in Cooperstown, New York. According to MLB.com, Bochy becomes the first member of the Hall born in France.\n\nIn a winter dominated by the lockout, it is a reminder of what the sport can celebrate when no one is arguing about money. Which of their teams do you remember best?",
+        "image_caption": "Unanimous. Dusty Baker and Bruce Bochy are Hall of Famers. ⚾",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-baker-bochy-hall-of-fame-unanimous.html",
+        "headline": "Dusty Baker and Bruce Bochy Are Hall of Famers, Elected Unanimously",
+        "word_count": 431
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3",
+          "size_desc": "X/Twitter Post (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [
+            "UNANIMOUS / BAKER AND BOCHY ARE HALL OF FAMERS"
+          ],
+          "composition": "clean background for text overlay",
+          "usage": "Story 2 social"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Skubal's $450 Million Deal With the Mets — Still the Biggest Contract of the Winter",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Tarik Skubal and the Mets agreed to a nine-year, $450 million contract just before the lockout, a record for a pitcher. With every other major league signing frozen, it is the contract the offseason will be measured against.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Tarik Skubal and the Mets: nine years, $450 MILLION.\n\nThat is $50 million a year, no opt-outs, a full no-trade clause.\n\nIt topped Yamamoto's $325M record for a pitcher.\n\nThe Mets finished last in the NL East. #BallparkBanter #Mets #HotStove",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#BallparkBanter",
+            "#Mets",
+            "#HotStove"
+          ],
+          "char_count": 240
+        }
+      ],
+      "facebook": {
+        "long_form": "With every other free-agent signing frozen by the lockout, one contract still sits at the top of the offseason: Tarik Skubal's deal with the Mets.\n\nThe nine-year, $450 million agreement averages $50 million a year and is a record for a pitcher, topping Yoshinobu Yamamoto's $325 million, 12-year deal with the Dodgers. It includes no opt-outs and a full no-trade clause, and about $30 million is deferred.\n\nThe Mets are buying a lot of future, and they needed to. They finished last in the NL East at 74-88 in 2026. The deal was reported just over a week before the Dec. 1 lockout deadline and made official days later.\n\nWith the freeze in place, the question is what the Mets do next when transactions reopen. Does a record ace fix a last-place team on his own?",
+        "image_caption": "$450 million. Nine years. The Mets' bet on Tarik Skubal. ⚾",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-skubal-mets-450-million-contract.html",
+        "headline": "Skubal&#x27;s $450 Million Contract Is the Winter&#x27;s Defining Deal",
+        "word_count": 439
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4",
+          "size_desc": "X/Twitter Post (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [
+            "$450 MILLION / SKUBAL'S RECORD DEAL"
+          ],
+          "composition": "clean background for text overlay",
+          "usage": "Story 3 social"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "2027 Hall of Fame Ballot — Posey and Lester Arrive; Utley's Final Stretch",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Buster Posey and Jon Lester are new to the BBWAA ballot, while Chase Utley and Andy Pettitte return. Utley is the only returnee who cleared 50% last year, and Félix Hernández jumped from 20.6% to 46.1%.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The 2027 Hall of Fame ballot is loaded.\n\nNew: Buster Posey, Jon Lester.\nBack: Chase Utley, Andy Pettitte.\n\nFélix Hernández jumped from 20.6% to 46.1% last year.\n\nWho gets in? #BallparkBanter #MLB #HallOfFame",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#BallparkBanter",
+            "#MLB",
+            "#HallOfFame"
+          ],
+          "char_count": 207
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2027 Baseball Hall of Fame ballot has real intrigue.\n\nBuster Posey and Jon Lester are new to the writers' ballot, while Chase Utley and Andy Pettitte return. Utley is the only returning player who received at least 50% of the vote in 2026. Félix Hernández also drew attention after going from 20.6% on his first ballot in 2025 to 46.1% in 2026. Brett Gardner, Ryan Zimmerman and Jake Arrieta are among the notable first-timers.\n\nCandidates need 75% to be elected. With Dusty Baker and Bruce Bochy already headed to Cooperstown through the Contemporary Baseball Era Committee, the July 25 induction class has two names. The writers' vote could add more. Who is your pick?",
+        "image_caption": "New names, old debates. The 2027 Hall of Fame ballot has Posey, Lester and Utley. ⚾",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-2027-hall-of-fame-ballot-posey-lester.html",
+        "headline": "The 2027 Hall of Fame Ballot: Posey and Lester Arrive, Utley Closes In",
+        "word_count": 422
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5",
+          "size_desc": "X/Twitter Post (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [
+            "THE 2027 BALLOT / POSEY, LESTER, UTLEY"
+          ],
+          "composition": "clean background for text overlay",
+          "usage": "Story 4 social"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "A Frozen Hot Stove — What the Lockout Has Stopped and What's Waiting",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "The lockout froze trades, major league signings and waivers, canceled the Dec. 7-9 Winter Meetings and postponed the Rule 5 draft's major league phase. Only the minor league phase and a Dec. 13 international bonus pool swap went through. Executives expect a trade wave when it ends.",
+      "posting_window": "5:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "What the lockout froze:\n\n• Trades\n• MLB free-agent signings\n• Waivers\n• Arbitration hearings\n• The Rule 5 MLB phase\n\nAnd the Winter Meetings were canceled.\n\nOne exec expects 10+ trades when it ends. #BallparkBanter #MLB #HotStove",
+          "posting_time": "5:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#BallparkBanter",
+            "#MLB",
+            "#HotStove"
+          ],
+          "char_count": 229
+        }
+      ],
+      "facebook": {
+        "long_form": "The Hot Stove is cold, and the lockout is the reason.\n\nSince the lockout began Dec. 2, major league transactions have been frozen: trades, free-agent signings, waivers, arbitration hearings and the major league phase of the Rule 5 Draft. The Winter Meetings, set for Dec. 7-9 in San Diego, were canceled outright.\n\nSome business has continued around the edges. The minor league phase of the Rule 5 Draft went ahead, with the Rockies taking right-hander Zach Messinger from the Yankees with the first pick. On Dec. 13, the Giants sent Evan Estévez and José Trevizo to the Yankees for international bonus pool space, a swap that sits outside the freeze.\n\nWhen the lockout ends, expect a rush. One executive reportedly predicted at least ten decent-sized trades in the first few weeks. Which team do you think moves first?",
+        "image_caption": "No trades. No signings. No Winter Meetings. The lockout has frozen the Hot Stove. ⚾",
+        "posting_time": "5:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-frozen-hot-stove-lockout-transactions.html",
+        "headline": "The Frozen Hot Stove: Everything the Lockout Has Stopped",
+        "word_count": 442
+      },
+      "image_concepts": [
+        {
+          "label": "Image 6",
+          "size_desc": "X/Twitter Post (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [
+            "THE HOT STOVE IS FROZEN"
+          ],
+          "composition": "clean background for text overlay",
+          "usage": "Story 5 social"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 6,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 6
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}
