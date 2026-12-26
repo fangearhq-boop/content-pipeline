@@ -49,6 +49,16 @@ Track previously covered stories to avoid repetition and maintain content freshn
 
 ---
 
+## December 20, 2026
+
+| 2026-12-20 | AO 2027 Wildcards — Reports from Dec. 18 say all eight men's singles wildcards for the 2027 Australian Open have been awarded, with one women's singles wildcard still to be allocated. Sources: tennistourtalk.com, tennismajors.com, aljazeera.com | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 17 wildcard watch) |
+| 2026-12-20 | United Cup 2027 — The fifth United Cup runs Jan. 1-10 across Perth and Sydney, with 18 nations in six groups and Great Britain drawn in Group D alongside France and Australia. Sources: lta.org.uk, tsn.ca, tennistourtalk.com | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-20 | Swiatek Skips United Cup — Iga Swiatek will begin her 2027 season at the Brisbane International, a WTA 500, and will not play the United Cup for the first time since the event launched. Sources: wtatennis.com, tennis365.com, tennisuptodate.com | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 19 Brisbane International field) |
+| 2026-12-20 | Osaka Brisbane Return — The WTA says Naomi Osaka, Elena Rybakina and Iga Swiatek will all start their 2027 seasons at the Brisbane International. Sources: wtatennis.com, wtatennis.com, tennis365.com | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 19 Brisbane field) |
+| 2026-12-20 | Kyrgios and Serena Wildcards — Reports say Nick Kyrgios will not play singles at the 2027 Australian Open, while the last women's wildcard is unannounced and Serena Williams has not been confirmed. Sources: english.ahram.org.eg, tennisuptodate.com, tennistourtalk.com | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 17 Williams/Kyrgios wildcard watch) |
+
+---
+
 ## December 19, 2026
 
 | 2026-12-19 | Hobart International 2027 initial entry list (WTA, Dec 17): 21 players; Stearns, Badosa, Sonmez named; defending champ Cocciaretto; second WTA 250 of season; main draw Jan 11-16 (sources vary on qualifying dates). Sources: wtatennis.com, tennistourtalk.com | T2 | X×1, FB, Article | Elena Voss; NEW STORY |

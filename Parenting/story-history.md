@@ -50,6 +50,16 @@
 
 ---
 
+## December 20, 2026
+
+| 2026-12-20 | Preppy Goose Pajama Recall — The CPSC says the recalled sets violate the mandatory children's sleepwear standard. Here's what's known, what isn't, and where to check. Sources: cpsc.gov, cpsc.gov, cpsc.gov | T1 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-20 | Magnet Toy Recall and Warning — The CPSC says swallowed magnets can cause serious internal injury. Here's what the recall and the new warning cover. Sources: cpsc.gov, cpsc.gov, nbcmontana.com | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-20 | CMZoo Electric Safari Holiday Hours — The zoo's alerts page lists changed hours and a Christmas Eve closure for Electric Safari. Here's what to confirm before you go. Sources: cmzoo.org, cmzoo.org | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-20 | D11 and D20 School Notes — A roundup of what recent reports say about District 11 and Academy District 20 as winter break begins. Sources: gazette.com, krdo.com, flashalert.net | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-20 | Recall Check Before You Wrap — Recent CPSC notices cover pajamas, magnets and board books. Here's a simple routine for checking gifts before they go under the tree. Sources: cpsc.gov, cpsc.gov | T3 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
+---
+
 ## December 19, 2026
 
 | 2026-12-19 | "I Spy a Fly" board book recall — Make Believe Ideas, ~17,200 copies; fly wings detach (choking); ISBN 9781836422594 / 9781836427131; sold Oct 2024–Jul 2026; no injuries; announced Dec 10; CPSC URL from search (page not opened); sources cpsc.gov, fox5atlanta.com | T1 | X×1, FB, Article | Sarah Morales; NEW STORY |

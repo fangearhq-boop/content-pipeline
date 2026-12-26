@@ -94,6 +94,24 @@
 
 ---
 
+## Previous Run: 2026-12-20
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Page fetches blocked; facts from WebSearch summaries only. CPSC/zoo URLs came from search results, pages not opened. Zoo hours MEDIUM-HIGH; D11/D20 items MEDIUM (Gazette/KRDO summaries); D11 free-meals single-source |
+| Story History Check | COMPLETE | All 5 NEW; Sunday, so no Thursday roundup |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (1 T1, 3 T2, 1 T3); bylines Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 516-570 words each, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (see output of run) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Preppy Goose sizes/units/sale dates not retrieved (omitted); D11 free-meals single-source; Gazette ratings are preliminary; no December D49 news found; S4 lacks an official source URL (will be held at ingest until one is added).
+
+---
+
 ## Previous Run: 2026-12-19
 
 | Step | Status | Notes |
