@@ -754,3 +754,8 @@
 ## 2026-12-26 — 0 stories, 0 X posts (insights-tuned, none drafted)
 - Off day, lockout Day 25. Insights snapshot 2026-12-17 (stale 9 days), 11 findings read; nothing drafted so none applied. Zero-post compile valid. 6 queries, no fresh news (fewer than the 10 prompt minimum — search index returned nothing dated).
 - requirements.txt missing in repo (pip install failed, harmless). Scripts need `--niche Cubs`.
+
+## 2026-12-27 — 1 story, 1 X post (insights-tuned)
+- Off day, lockout Day 26. Insights snapshot 2026-12-17 (stale 10 days), 11 findings read: applied evening slot (6:00 PM CT), emoji first line, ALL CAPS, stat; not applied: 260+ length (would be padding), hashtag_count=1 (prompt's exactly-3 rule followed — conflict flagged; earlier runs used 1).
+- bleachernation.com / mlbtraderumors.com not fetchable (network allowlist); payroll figure ($224.75M) from search snippet of BN 12-26, attributed in tweet; Spotrac shows ~$218.6M. MEDIUM confidence.
+- requirements.txt missing (harmless). Scripts need `--niche Cubs`. Validation clear, 07-content-data.json parses.

@@ -11452,3 +11452,10 @@ Each day's stories are appended at the top (newest first).
 
 ## 2026-12-26 (Saturday — Off day, Lockout Day 25)
 - No stories. Silent day: no source <24h; no new CBA session since Dec 17. No filler produced.
+
+## 2026-12-27 (Sunday — Off day, Lockout Day 26)
+
+### STORY 1: Cubs Payroll Check-In — Room Under the Tax Line
+- **Angle:** NEW STORY — Bleacher Nation 12-26: 2027 luxury-tax payroll ~$224.75M, ~$22M under the $247M line; tax status uncertain post-CBA; impact starter trade the likely path.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 229 chars)
