@@ -3,6 +3,14 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 27, 2026
+
+| 2026-12-27 | Six Kings Slam Opens in Riyadh With Alcaraz and Djokovic Waiting in the Semifinals | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-27 | Brisbane International 2027: Sabalenka Eyes a Three-Peat as Swiatek Makes Her Debut | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-27 | United Cup 2027 Draw: Gauff, Noskova and Chwalinska Headline Perth and Sydney Groups | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 26 Swiatek skips United Cup) |
+| 2026-12-27 | Auckland Opens 2027 With Svitolina, Jovic and Eala, While Mensik Defends the Men's Title | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-27 | Alcaraz Plans a Lighter 2027 After His Wrist Injury and Skips Tour Events Before the Australian Open | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 24-26 Australian Open picture) |
+
 ## December 26, 2026
 
 | 2026-12-26 | Jannik Sinner's Return Plan: Monte Carlo Is the Reported Target After Knee Surgery | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 24 Sinner knee recovery) |

@@ -1,0 +1,415 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-27",
+  "compiled_at": "2026-12-27T12:06:59.822935+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Six Kings Slam Opens in Riyadh With Alcaraz and Djokovic Waiting in the Semifinals",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "The Six Kings Slam opens in Riyadh with four quarterfinals: Zverev, Medvedev, Musetti and Ruud.\n\nAlcaraz and Djokovic hold byes into the semifinals. Sinner is not in the field. The Netflix event runs through at least Dec. 30, per listings.\n\n#TennisFanrecap #SixKingsSlam #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#SixKingsSlam",
+            "#ATP"
+          ],
+          "char_count": 275
+        }
+      ],
+      "facebook": {
+        "long_form": "The Six Kings Slam starts today in Riyadh with four quarterfinals: Alexander Zverev, Daniil Medvedev, Lorenzo Musetti and Casper Ruud play for a spot opposite the two men who skip the first round.\n\nCarlos Alcaraz and Novak Djokovic receive byes into the semifinals, according to Tennis Up To Date's draw coverage. Taylor Fritz and Alex de Minaur reportedly withdrew with late injuries, with Ruud and Musetti stepping in, and Jannik Sinner is not in the field after finishing his season hurt.\n\nThe event streams on Netflix. Sources differ on the exact final days, so check the official schedule before you plan your viewing.\n\nWho do you think reaches the final?\n\n---",
+        "image_caption": "The Six Kings Slam opens in Riyadh. Four quarterfinals today, with Alcaraz and Djokovic waiting in the semifinals.",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-six-kings-slam-opens-riyadh-alcaraz-djokovic-semifinal-byes.html",
+        "headline": "Six Kings Slam Opens in Riyadh With Alcaraz and Djokovic Waiting in the Semifinals",
+        "word_count": 420
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Six Kings Slam Opens\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Carlos Alcaraz\n**Caption overlay:** \"Six Kings Slam Opens\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Carlos Alcaraz\n**Caption overlay:** \"Six Kings Slam Opens\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Six Kings Slam Opens in Riyadh With Alcaraz and Djokovic Waiting in the Semifinals\n**Confidence:** MEDIUM\n- Six Kings Slam 2026 quarterfinals are listed for Sunday, Dec. 27; sources differ on the remaining days (one lists Dec. 27, 28 and 30; another has streaming Dec. 27-30) (MEDIUM - Tennis Up To Date, Netflix listing per search summaries; CONFLICT - hedged)\n- Alcaraz and Djokovic receive byes into the semifinals (MEDIUM - Tennis Up To Date draw story)\n- Zverev, Medvedev, Musetti and Ruud play the quarterfinals (MEDIUM - Tennis Up To Date, search summary)\n- Fritz and de Minaur withdrew with late injuries; Ruud and Musetti replaced them (MEDIUM - single summary, attributed)\n- Sinner is not in the field after ending 2026 with an injury (MEDIUM)\n- Event streams on Netflix (MEDIUM)\n- 2025 final: Sinner beat Alcaraz in straight sets (HIGH - Sky Sports, SI, Arab News)\n**Sources:**\n- Tennis Up To Date: Six Kings Slam draw confirmed as Alcaraz and Djokovic receive major advantage — https://tennisuptodate.com/atp/six-kings-slam-draw-confirmed-as-alcaraz-and-djokovic-receive-major-advantage\n- Tennis Up To Date: Six Kings Slam 2026 results, schedule, field — https://tennisuptodate.com/atp/six-kings-slam-2026-results-schedule-field-prize-money-history-and-format\n- Advanced Television: Six Kings Slam 2026 on Netflix this December — https://www.advanced-television.com/2026/10/19/six-kings-slam-2026-on-netflix-this-december/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Six Kings Slam draw confirmed as Alcaraz and Djokovic receive major advantage",
+          "url": "https://tennisuptodate.com/atp/six-kings-slam-draw-confirmed-as-alcaraz-and-djokovic-receive-major-advantage",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "Six Kings Slam 2026 results, schedule, field",
+          "url": "https://tennisuptodate.com/atp/six-kings-slam-2026-results-schedule-field-prize-money-history-and-format",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "Six Kings Slam 2026 on Netflix this December",
+          "url": "https://www.advanced-television.com/2026/10/19/six-kings-slam-2026-on-netflix-this-december/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Advanced Television"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Brisbane International 2027: Sabalenka Eyes a Three-Peat as Swiatek Makes Her Debut",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Brisbane International 2027 (Jan. 3-10) is stacked: Sabalenka chases a three-peat, Swiatek makes her Brisbane debut, and Rybakina, Andreeva and Pegula are in the field.\n\nTennis Up To Date counts seven top-10 players.\n\n#TennisFanrecap #WTA #Brisbane",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#WTA",
+            "#Brisbane"
+          ],
+          "char_count": 248
+        }
+      ],
+      "facebook": {
+        "long_form": "The Brisbane International field for 2027 is deep. Aryna Sabalenka is entered and, per the tournament's own account, is eyeing a three-peat, while Iga Swiatek makes her Brisbane debut after starting her season at the United Cup in each of the last four years.\n\nElena Rybakina, Mirra Andreeva, Jessica Pegula and Karolina Muchova are also in the field, and Tennis Up To Date counts seven top-10 players. Tennis365 notes Andreeva has a shot at overtaking Rybakina at No. 1.\n\nThe event runs Jan. 3-10, ahead of the Australian Open. Coco Gauff, Elina Svitolina and Linda Noskova are the top-10 names missing.\n\nCan anyone stop Sabalenka in Brisbane?\n\n---",
+        "image_caption": "Brisbane 2027 is stacked: Sabalenka eyes a three-peat, Swiatek debuts, and seven top-10 players are reported.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-brisbane-international-2027-sabalenka-three-peat-swiatek-debut.html",
+        "headline": "Brisbane International 2027: Sabalenka Eyes a Three-Peat as Swiatek Makes Her Debut",
+        "word_count": 484
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Brisbane 2027 Field\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Aryna Sabalenka\n**Caption overlay:** \"Brisbane 2027 Field\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Aryna Sabalenka\n**Caption overlay:** \"Brisbane 2027 Field\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Brisbane International 2027: Sabalenka Eyes a Three-Peat as Swiatek Makes Her Debut\n**Confidence:** MEDIUM\n- Brisbane International runs Jan. 3-10, 2027 at the Queensland Tennis Centre, alongside the United Cup and ahead of the Australian Open starting Jan. 17 (MEDIUM - Tennis Up To Date, single summary)\n- Field includes Sabalenka, Swiatek (Brisbane debut), Rybakina, Andreeva, Pegula and Muchova; seven top-10 players (MEDIUM - Tennis Up To Date, Tennis365)\n- Sabalenka is chasing a Brisbane three-peat per the tournament's account (MEDIUM - Tennis Up To Date)\n- Tennis365 headline says Andreeva has a chance to topple Rybakina at No. 1 (MEDIUM - headline only, attributed)\n- Gauff, Svitolina and Noskova are the top-10 players absent from Brisbane (MEDIUM)\n- Swiatek began her season at the United Cup the last four years (MEDIUM)\n**Sources:**\n- Tennis Up To Date: No gentle start to 2027 - Brisbane field — https://tennisuptodate.com/wta/no-gentle-start-to-2027-sabalenka-swiatek-and-rybakina-headline-formidable-brisbane-field-with-seven-top-10-players\n- Tennis365: Andreeva has chance to topple Rybakina at No. 1 as Brisbane reveals stacked field — https://www.tennis365.com/wta-tour/mirra-andreeva-chance-topple-elena-rybakina-no-1-brisbane-reveals-stacked-field\n- Tennis Up To Date: Where will Rybakina, Sabalenka, Swiatek and Gauff begin 2027 — https://tennisuptodate.com/wta/where-will-rybakina-sabalenka-swiatek-and-gauff-begin-2027-full-wta-schedule-before-australian-open",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "No gentle start to 2027 - Brisbane field",
+          "url": "https://tennisuptodate.com/wta/no-gentle-start-to-2027-sabalenka-swiatek-and-rybakina-headline-formidable-brisbane-field-with-seven-top-10-players",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "Andreeva has chance to topple Rybakina at No. 1 as Brisbane reveals stacked field",
+          "url": "https://www.tennis365.com/wta-tour/mirra-andreeva-chance-topple-elena-rybakina-no-1-brisbane-reveals-stacked-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Where will Rybakina, Sabalenka, Swiatek and Gauff begin 2027",
+          "url": "https://tennisuptodate.com/wta/where-will-rybakina-sabalenka-swiatek-and-gauff-begin-2027-full-wta-schedule-before-australian-open",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "United Cup 2027 Draw: Gauff, Noskova and Chwalinska Headline Perth and Sydney Groups",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "The 2027 United Cup draw is set. Perth group play runs Jan. 1-5, Sydney Jan. 2-6, with semifinals Jan. 9 and the final Jan. 10.\n\nGauff, Noskova and Chwalinska headline the field. Great Britain faces France and Australia.\n\n#TennisFanrecap #UnitedCup",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#UnitedCup"
+          ],
+          "char_count": 248
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2027 United Cup draw is out. Group play starts in Perth on Jan. 1 and in Sydney on Jan. 2, with each city hosting nine teams in round-robin groups.\n\nCoco Gauff, Linda Noskova and Maja Chwalinska headline the field, and the WTA lists the United States and Croatia in Group A. Great Britain, led by Emma Raducanu and Arthur Fery, is drawn with France and Australia in Group D.\n\nPer the official site, the semifinals are Jan. 9 and the final is Jan. 10 in Sydney.\n\nWhich group looks toughest to you?\n\n---",
+        "image_caption": "The 2027 United Cup draw is set: Perth from Jan. 1, Sydney from Jan. 2, final Jan. 10.",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-united-cup-2027-draw-gauff-noskova-chwalinska-perth-sydney.html",
+        "headline": "United Cup 2027 Draw: Gauff, Noskova and Chwalinska Headline Perth and Sydney Groups",
+        "word_count": 458
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "United Cup 2027 Draw\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Coco Gauff\n**Caption overlay:** \"United Cup 2027 Draw\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Coco Gauff\n**Caption overlay:** \"United Cup 2027 Draw\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "United Cup 2027 Draw: Gauff, Noskova and Chwalinska Headline Perth and Sydney Groups\n**Confidence:** MEDIUM\n- United Cup draw: Sydney and Perth each host nine teams in round-robin groups (MEDIUM - bet365 guide, WTA)\n- Perth (RAC Arena) group play Jan. 1-5, 2027, Groups A, C, E; Sydney (Ken Rosewall Arena) Jan. 2-6, Groups B, D, F (MEDIUM)\n- Semifinals Jan. 9 and final Jan. 10 in Sydney per official site as summarized (MEDIUM)\n- Group A (Perth) includes the United States and Croatia (MEDIUM - WTA listing as summarized)\n- Group D (Sydney) is Great Britain with France and Australia; Raducanu and Arthur Fery lead GB (MEDIUM - LTA)\n- Headline names: Gauff, Noskova, Chwalinska, Rune, Tsitsipas, Jodar (MEDIUM)\n- Groups C and E membership ambiguous in sources - not stated\n**Sources:**\n- WTA: United Cup draw - Gauff, Noskova, Chwalinska headline 2027 field — https://www.wtatennis.com/news/4607952/united-cup-draw-coco-gauff-linda-noskova-maja-chwalinska-headline-2027-field\n- LTA: GB drawn against France and Australia — https://www.lta.org.uk/fan-zone/united-cup/gb-drawn-against-france-and-australia-with-emma-raducanu-and-arthur-fery-set-to-star/\n- Tennis Up To Date: United Cup 2027 groups confirmed — https://tennisuptodate.com/tennis-news/united-cup-2027-groups-confirmed-as-coco-gauff-holger-rune-and-emma-raducanu-headline-star-studded-field\n- bet365: United Cup 2027 tournament guide — https://news.bet365.com/en-us/article/united-cup-2027-tournament-guide-dates-groups-format-and-how-to-watch/2026113021141991462",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "United Cup draw - Gauff, Noskova, Chwalinska headline 2027 field",
+          "url": "https://www.wtatennis.com/news/4607952/united-cup-draw-coco-gauff-linda-noskova-maja-chwalinska-headline-2027-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "GB drawn against France and Australia",
+          "url": "https://www.lta.org.uk/fan-zone/united-cup/gb-drawn-against-france-and-australia-with-emma-raducanu-and-arthur-fery-set-to-star/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "LTA"
+        },
+        {
+          "name": "United Cup 2027 groups confirmed",
+          "url": "https://tennisuptodate.com/tennis-news/united-cup-2027-groups-confirmed-as-coco-gauff-holger-rune-and-emma-raducanu-headline-star-studded-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "United Cup 2027 tournament guide",
+          "url": "https://news.bet365.com/en-us/article/united-cup-2027-tournament-guide-dates-groups-format-and-how-to-watch/2026113021141991462",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "bet365"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Auckland Opens 2027 With Svitolina, Jovic and Eala, While Mensik Defends the Men's Title",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Auckland will open 2027 with Elina Svitolina, Iva Jovic and Alexandra Eala on the women's side.\n\nOn the men's side, Tommy Paul and Jakub Mensik lead the entry list, and Mensik is the defending champion.\n\n#TennisFanrecap #ASBClassic #WTA #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#ASBClassic",
+            "#WTA",
+            "#ATP"
+          ],
+          "char_count": 241
+        }
+      ],
+      "facebook": {
+        "long_form": "Auckland will be an early stop for several rising names in 2027. The WTA says Elina Svitolina, Iva Jovic and Alexandra Eala will begin their seasons there, and Svitolina is the top-ranked direct entrant.\n\nOn the men's side, Tommy Paul and Jakub Mensik lead the ASB Classic entry list, with Mensik defending his title. Tennis Up To Date also notes Sloane Stephens, who climbed 946 ranking places in 2026, still faces qualifying.\n\nExact dates were not confirmed in the coverage we found, so check the tournament site.\n\nWho are you watching in Auckland?\n\n---",
+        "image_caption": "Svitolina, Jovic and Eala start 2027 in Auckland, and Mensik defends the men's title.",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-auckland-asb-classic-2027-svitolina-jovic-eala-mensik-defends.html",
+        "headline": "Auckland Opens 2027 With Svitolina, Jovic and Eala, While Mensik Defends the Men&#x27;s Title",
+        "word_count": 431
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Auckland 2027 Preview\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Elina Svitolina\n**Caption overlay:** \"Auckland 2027 Preview\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Elina Svitolina\n**Caption overlay:** \"Auckland 2027 Preview\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Auckland Opens 2027 With Svitolina, Jovic and Eala, While Mensik Defends the Men's Title\n**Confidence:** MEDIUM\n- Elina Svitolina, Iva Jovic and Alexandra Eala begin 2027 in Auckland (MEDIUM - WTA)\n- Svitolina is the top-ranked direct entrant and projected No. 1 seed (MEDIUM - Tennis Tour Calendar)\n- Men's ASB Classic: Tommy Paul and Jakub Mensik lead the entry list; Mensik is defending champion (MEDIUM - Tennis365, Tennis Tour Calendar)\n- Sloane Stephens faces qualifying in Auckland after climbing 946 ranking places in 2026 (MEDIUM - Tennis Up To Date headline)\n- Exact tournament dates not confirmed in search results - not stated\n**Sources:**\n- WTA: Svitolina, Jovic, Eala to begin 2027 seasons in Auckland — https://www.wtatennis.com/news/4621779/elina-svitolina-iva-jovic-alexandra-eala-to-begin-2027-seasons-in-auckland\n- Tennis365: ATP ASB Classic 2027 entry list — https://www.tennis365.com/tennis-news/atp-asb-classic-2027-entry-list-tommy-paul-jakub-mensik\n- Tennis Up To Date: Sloane Stephens climbed 946 ranking places in 2026 — https://tennisuptodate.com/wta/sloane-stephens-climbed-946-ranking-places-in-2026-and-still-faces-qualifying-in-auckland",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Svitolina, Jovic, Eala to begin 2027 seasons in Auckland",
+          "url": "https://www.wtatennis.com/news/4621779/elina-svitolina-iva-jovic-alexandra-eala-to-begin-2027-seasons-in-auckland",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "ATP ASB Classic 2027 entry list",
+          "url": "https://www.tennis365.com/tennis-news/atp-asb-classic-2027-entry-list-tommy-paul-jakub-mensik",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Sloane Stephens climbed 946 ranking places in 2026",
+          "url": "https://tennisuptodate.com/wta/sloane-stephens-climbed-946-ranking-places-in-2026-and-still-faces-qualifying-in-auckland",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Alcaraz Plans a Lighter 2027 After His Wrist Injury and Skips Tour Events Before the Australian Open",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Carlos Alcaraz says he will play fewer tournaments in 2027 and put health first after the wrist injury that cost him the clay season.\n\nTennis365 reports no tour event on his schedule before the Australian Open.\n\n#TennisFanrecap #Alcaraz #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Alcaraz",
+            "#ATP"
+          ],
+          "char_count": 241
+        }
+      ],
+      "facebook": {
+        "long_form": "Carlos Alcaraz wants 2027 to be about staying healthy. After a right wrist injury ended his clay season and kept him out for roughly four months before the US Open, he says he will play fewer tournaments and take more breaks.\n\nTennis365 reports he has no tour event before the Australian Open, and coverage lists Barcelona and Rotterdam as planned stops. One report says he closed 2026 with titles in Tokyo, Vienna, Paris and Turin.\n\nThe schedule is still tentative.\n\nIs a lighter calendar the right call?\n\n---",
+        "image_caption": "Alcaraz plans a lighter 2027 after his wrist injury, with no tour event reported before the Australian Open.",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-alcaraz-lighter-2027-wrist-injury-no-events-before-australian-open.html",
+        "headline": "Alcaraz Plans a Lighter 2027 After His Wrist Injury and Skips Tour Events Before the Australian Open",
+        "word_count": 459
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Alcaraz 2027 Plan\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Carlos Alcaraz\n**Caption overlay:** \"Alcaraz 2027 Plan\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Carlos Alcaraz\n**Caption overlay:** \"Alcaraz 2027 Plan\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Alcaraz Plans a Lighter 2027 After His Wrist Injury and Skips Tour Events Before the Australian Open\n**Confidence:** MEDIUM\n- Alcaraz's 2026 season was disrupted by a right wrist injury; he withdrew from the French Open and missed the clay season, with a roughly four-month layoff before returning at the US Open (MEDIUM - CBS Sports, Al Jazeera, TSN per summaries)\n- He finished 2026 with four straight titles: Tokyo, Vienna, Paris, Turin (MEDIUM - single summary, attributed)\n- He says he will play fewer tournaments and take more breaks; health is his top priority (MEDIUM - Tennis Up To Date, Bleacher Report)\n- Tennis365 reports he will not play a tour event before the Australian Open (MEDIUM - attributed)\n- Vacation block Nov. 30-Dec. 11 per Punto de Break (MEDIUM)\n- Barcelona and Rotterdam listed as planned commitments (MEDIUM - tentative)\n- Defending Australian Open champion status NOT verified - omitted\n**Sources:**\n- Tennis Up To Date: Carlos Alcaraz sets out ambitious plans for 2027 — https://tennisuptodate.com/atp/carlos-alcaraz-sets-out-ambitious-plans-for-2027-but-one-priority-stands-above-winning-grand-slam-titles\n- Tennis365: Alcaraz schedule before the 2027 Australian Open — https://www.tennis365.com/tennis-news/carlos-alcaraz-update-schedule-before-2027-australian-open\n- Al Jazeera: Alcaraz confirms US Open return after four-month injury layoff — https://www.aljazeera.com/sports/2026/8/20/carlos-alcaraz-confirms-us-open-return-after-four-month-injury-layoff\n- Punto de Break: Alcaraz's plan for preseason — https://www.puntodebreak.com/en/2026/11/30/alcarazs-plan-for-preseason-and-big-question-to-resolve",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Carlos Alcaraz sets out ambitious plans for 2027",
+          "url": "https://tennisuptodate.com/atp/carlos-alcaraz-sets-out-ambitious-plans-for-2027-but-one-priority-stands-above-winning-grand-slam-titles",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "Alcaraz schedule before the 2027 Australian Open",
+          "url": "https://www.tennis365.com/tennis-news/carlos-alcaraz-update-schedule-before-2027-australian-open",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Alcaraz confirms US Open return after four-month injury layoff",
+          "url": "https://www.aljazeera.com/sports/2026/8/20/carlos-alcaraz-confirms-us-open-return-after-four-month-injury-layoff",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Al Jazeera"
+        },
+        {
+          "name": "Alcaraz's plan for preseason",
+          "url": "https://www.puntodebreak.com/en/2026/11/30/alcarazs-plan-for-preseason-and-big-question-to-resolve",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Punto de Break"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

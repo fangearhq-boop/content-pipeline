@@ -1,6 +1,24 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-26
+## Current Run: 2026-12-27
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Facts from WebSearch summaries only; single-source/conflicting items attributed or excluded |
+| Story History Check | COMPLETE | S3, S5 FOLLOW-UP; S1, S2, S4 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories, all T2; bylines Ryan Calloway [S1,S4], Elena Voss [S2,S5], Marcus Cole [S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280), 5 FB long-form + 5 captions, 10 image concepts |
+| Articles (5) | COMPLETE | 417-472 words, no figure blocks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; both xlsx generated; posting-window warnings (pre-existing format mismatch) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Search summaries only. Six Kings Slam remaining days conflict by source; quarterfinal pairings and prize money not stated. United Cup Groups C/E membership not confirmed. Brisbane details single-source (Tennis Up To Date). Auckland dates not confirmed. Alcaraz "defending Australian Open champion" claim from Dec 26 could not be re-verified and was left out; his 4-title finish (Tokyo, Vienna, Paris, Turin) is a single summary.
+
+---
+
+## Previous Run: 2026-12-26
 
 | Step | Status | Notes |
 |------|--------|-------|
