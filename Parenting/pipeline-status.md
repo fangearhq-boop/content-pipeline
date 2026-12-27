@@ -1,6 +1,24 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-26
+## Current Run: 2026-12-27
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Sunday, no Weekend Roundup required. Facts from WebSearch summaries only; no Dec 2026 D11/D20/D49 news or new AAP study found |
+| Story History Check | COMPLETE | S3 FOLLOW-UP; S1, S2, S4, S5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (1 T1, 3 T2, 1 T3); bylines Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 507-553 words each, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche Parenting` is the valid folder name, not COS) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** S1 recall counts (381/230/9,236) and Dec. 17 date from search summaries; injury counts conflicted and were omitted. S2 Bashert (135 units) and LMANKBK details from summaries; confirm on CPSC pages. S3 family NYE listings may be from 2025; museum date unconfirmed. S4 hours from park/zoo sites via summaries; no prices found. S5 uses a mountain (I-70) forecast, not a COS forecast, and says so.
+
+---
+
+## Previous Run: 2026-12-26
 
 | Step | Status | Notes |
 |------|--------|-------|

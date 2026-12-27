@@ -2,6 +2,14 @@
 
 ---
 
+## December 27, 2026
+
+| 2026-12-27 | Swing Seats Recalled After Detaching From Vuly Play Playground Sets: A Backyard Check for COS Families — CPSC says Vuly Play swing seats can detach from playground equipment, creating a fall hazard; a free replacement seat is offered. Sources: cpsc.gov, parentingpatch.com | T1 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-27 | Mattress Flammability Recalls and a CPSC Warning: What COS Parents Should Check Before Bedtime — CPSC recalled Bashert mattresses and warned consumers to stop using LMANKBK mattresses over the federal flammability standard. Sources: cpsc.gov | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-27 | New Year's Eve With Kids in COS: Early Countdown Options and What Still Needs Confirming — Early New Year's Eve countdowns for kids are listed in COS, but most 2026 details are still unconfirmed and the official VisitCOS list leans toward adult events. Sources: koaa.com, visitcos.com, gazette.com | T2 | X×1, FB, Article | Jamie Rivera; FOLLOW-UP (Dec 26 New Year's Eve with kids) |
+| 2026-12-27 | Winter Break Outing Cheat Sheet for COS Families: Garden of the Gods and Cheyenne Mountain Zoo Hours — Winter hours for Garden of the Gods and Cheyenne Mountain Zoo, plus the zoo's e-ticket rule and Acacia Park skating through New Year's Eve. Sources: cmzoo.org, gardenofgods.com, uchealth.org | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-27 | Dry Weekend, Possible Snow Near New Year's: A Car and Coat Checklist for COS Families — A mountain forecast shows dry weather through Dec. 29 and snow chances in the last days of 2026; this is a practical checklist, not a COS forecast. Sources: opensnow.com | T3 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
 ## December 26, 2026
 
 | 2026-12-26 | Squishy Bun Toys Recalled Again: What COS Parents Should Check After the Holidays — CPSC announced a Dec. 10 recall of about 4,752 Rainbow Mystery Squishy Bun toys because the water beads inside expand larger than the toy standard allows. Sources: cpsc.gov, parentingpatch.com | T1 | X×1, FB, Article | Sarah Morales; FOLLOW-UP (Dec 24 water bead safety check) |
