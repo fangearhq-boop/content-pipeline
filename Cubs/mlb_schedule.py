@@ -557,11 +557,23 @@ def load_publishable_items(content_folder: str) -> list[tuple[str, str]]:
             if text.strip():
                 items.append((f"articles/{name}", text))
     data_path = os.path.join(content_folder, "07-content-data.json")
-    if os.path.isfile(data_path):
+    if os.path.isfile(data_path) and not _content_data_is_stale(content_folder, data_path):
         with open(data_path, encoding="utf-8") as handle:
             payload = json.load(handle)
         items.extend(_items_from_content_data(payload))
     return items
+
+
+def _content_data_is_stale(content_folder: str, data_path: str) -> bool:
+    """07-content-data.json is compiled from the markdown in Step 10b, after this
+    check. A copy older than the markdown is from an earlier compile and would
+    fail already-corrected text, so it is skipped (Step 10b rebuilds it)."""
+    newest = 0.0
+    for name in PUBLISHABLE_FILES:
+        path = os.path.join(content_folder, name)
+        if os.path.isfile(path):
+            newest = max(newest, os.path.getmtime(path))
+    return newest > 0 and os.path.getmtime(data_path) + 2 < newest
 
 
 def _items_from_content_data(payload: dict) -> list[tuple[str, str]]:

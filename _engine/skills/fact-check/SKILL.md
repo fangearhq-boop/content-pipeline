@@ -50,8 +50,10 @@ entry can be generated for the correct date. The skill handles this distinction
 through verification modes.
 
 **3. Verify before you assert.**
-Every claim must be checked against a web source before marking it correct or incorrect.
-"This looks right to me" is not verification. Search for it.
+Every claim must be checked against a web source (or the official league feed) before
+marking it correct or incorrect. "This looks right to me" is not verification. Search
+for it. Prior research, story-history.md, earlier briefs and memory are never a source
+(see principle 6).
 
 **4. Track what you checked.**
 The output always includes how many entries were verified, how many errors were found,
@@ -66,6 +68,24 @@ publishes the wrong time. Use the official feed. For MLB, that is the Stats API
 `gameDate` (UTC) converted to the niche's home zone, `venue.name` on that game, and
 that game's box score. The Cubs brief enforces the time and the ballpark with
 `Cubs/mlb_schedule.py`. A mismatch is unverified until the copy matches the script.
+
+**6. No unbacked roster counts.**
+Every roster, rotation, starter-count, injury or return claim must trace to the official
+league feed (MLB Stats API via Cubs/mlb_roster.py) or a cited article from this run.
+Prior research, story-history.md, earlier briefs and memory are never a source.
+
+A fact-check log line like "confirmed from previous research" or "from prior pipeline
+context" is a FAIL, not a PASS. So is "math correct" on a count whose parts were never
+sourced: adding up six names proves the arithmetic, not that six starters exist. The
+Cubs fact-check runs `Cubs/mlb_roster.py` (from `verify-facts.py`). A HOLD there clears
+only when the copy matches the feed, or when a human (never the pipeline model) adds an
+entry to `roster-clearances.json` in the content folder naming the claim, a source URL
+that is cited in this run's research notes, and themselves as approver (see the HARD
+RULE in `Cubs/research-playbook.md`). What this caught: on Nov 27 and Nov 28, 2026 posts
+said "TWO starters for Opening Day", "That's SIX starters" and "Steele (TJ rehab)" from
+stale story-history lines, while the run's own cited article said Steele "is set to
+rejoin the club this spring" and named Assad, Cabrera and Garrett for the last rotation
+spot. The logs marked them PASS.
 
 ---
 
@@ -199,7 +219,10 @@ do a second search with different terms.
   corrections can salvage it or if removal is cleaner.
 - **Fabricated:** No evidence the event happened. Write a removal.
 - **Unverifiable:** Can't find sources either way. Flag in the summary but don't
-  correct — absence of evidence isn't evidence of absence.
+  correct — absence of evidence isn't evidence of absence. In daily pipeline content
+  (Mode 2), an unverifiable roster, rotation, starter-count, injury or return claim is
+  a FAIL: cut it or source it (principle 6). "Confirmed from previous research" or
+  "from prior pipeline context" means unverifiable, not correct.
 
 ### Step 4: Write corrections
 
@@ -264,6 +287,12 @@ exist to fill specific calendar slots — moving them defeats the purpose.
 For daily pipeline content:
 ```
 Include the source URL where you verified or disproved each claim.
+A source is the official league feed or an article cited in this run. Prior
+research, story-history.md, earlier briefs and memory are never a source: a
+result like "confirmed from previous research" or "from prior pipeline
+context" is a FAIL, not a PASS. Roster, rotation, starter-count, injury and
+return claims must match Cubs/mlb_roster.py (MLB Stats API) or this run's
+cited article.
 ```
 
 ---

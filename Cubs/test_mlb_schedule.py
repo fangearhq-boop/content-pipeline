@@ -376,6 +376,26 @@ def test_content_data_post_text_is_checked_and_posting_time_is_not():
     assert not any("6:30 PM CT" in issue for issue in issues)
 
 
+def test_stale_content_data_from_an_earlier_compile_is_skipped():
+    import json as _json
+    import time as _time
+
+    payload = {"stories": [{"story_num": 1, "x_posts": [{"text": OCT4_TWEET}]}]}
+    with tempfile.TemporaryDirectory() as folder:
+        data_path = os.path.join(folder, "07-content-data.json")
+        with open(data_path, "w", encoding="utf-8") as handle:
+            _json.dump(payload, handle)
+        old = _time.time() - 3600
+        os.utime(data_path, (old, old))
+        with open(os.path.join(folder, "03-social-posts-x.md"), "w", encoding="utf-8") as handle:
+            handle.write(OCT4_TWEET_FIXED + "\n")
+        stale = sched.check_content_folder(folder, "2026-10-04", fetch=lambda _d: OCT4)
+        os.utime(data_path, None)
+        fresh = sched.check_content_folder(folder, "2026-10-04", fetch=lambda _d: OCT4)
+    assert stale["blocking"] is False
+    assert fresh["blocking"] is True
+
+
 def test_fact_check_log_includes_the_official_schedule_section():
     engine_scripts = os.path.join(os.path.dirname(__file__), "..", "_engine", "scripts")
     path = os.path.join(engine_scripts, "verify-facts.py")
