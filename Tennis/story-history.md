@@ -3,6 +3,14 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 28, 2026
+
+| 2026-12-28 | Six Kings Slam Semifinals Set: Djokovic Meets Zverev and Alcaraz Faces Musetti | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 27 Six Kings Slam opens) |
+| 2026-12-28 | Djokovic Confirms Adelaide for 2027 and Targets a Record 22nd Australian Open Appearance | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 26 Djokovic opens 2027 in Adelaide) |
+| 2026-12-28 | Andreeva Leads Adelaide Entry List While Hobart Posts an Early Field Ahead of the Australian Open | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-28 | Sinner Ruled Out of the 2027 Australian Open: Where His Knee Recovery Stands | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 26 Sinner return plan) |
+| 2026-12-28 | Beyond Djokovic: Davidovich Fokina, Cerundolo and Khachanov Fill Out the Adelaide Men's Field | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+
 ## December 27, 2026
 
 | 2026-12-27 | Six Kings Slam Opens in Riyadh With Alcaraz and Djokovic Waiting in the Semifinals | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
