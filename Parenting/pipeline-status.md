@@ -1,6 +1,24 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-27
+## Current Run: 2026-12-28
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Monday, no Weekend Roundup required. Facts from WebSearch summaries only; cpsc.gov not fetchable (host not in session's allowed domains), so no CPSC story today |
+| Story History Check | COMPLETE | S1 NEW ANGLE, S2 FOLLOW-UP; S3, S4, S5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (4 T2, 1 T3); bylines Sarah Morales [S1,S3], Jamie Rivera [S2,S4,S5] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 508-563 words each, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche Parenting` is the valid name; `COS` is not a folder) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** All from search summaries. S1 zoo camp dates conflict (zoo page vs. third-party), Dog Days single listing, alerts page mixes years. S2 D11 committee, underused-schools and free-meals details single-source; flashalert not confirmed as official. S3 AAP divorce report: full report not read, only title/description. S4 AAP flu details from CIDRAP + search summary; no local flu data. S5 AAP page via summary; no COS snow report/forecast found. D20/D49 December news not found.
+
+---
+
+## Previous Run: 2026-12-27
 
 | Step | Status | Notes |
 |------|--------|-------|

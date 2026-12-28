@@ -2,6 +2,14 @@
 
 ---
 
+## December 28, 2026
+
+| 2026-12-28 | Cheyenne Mountain Zoo Electric Safari and Winter Break Camps: What COS Families Should Confirm This Week — The zoo lists Electric Safari nights through Jan. 1 with advance tickets required, plus winter break day camps that sources date differently. Sources: cmzoo.org | T2 | X×1, FB, Article | Sarah Morales; NEW ANGLE (Dec 27 zoo hours) |
+| 2026-12-28 | D11 Bond Oversight Committee and Underused Schools: What COS Parents Should Know Before Students Return — D11 says a new Citizens' Bond Oversight Committee will be appointed in late January and that it is not closing schools. Sources: krdo.com, flashalert.net | T2 | X×1, FB, Article | Jamie Rivera; FOLLOW-UP (Dec 25 D11 winter break) |
+| 2026-12-28 | AAP Updates Its Guidance for Families Going Through Separation and Divorce — The December 2026 issue of Pediatrics carries an updated AAP clinical report with age-specific tables and advice for parents. Sources: healthychildren.org | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-28 | AAP 2026-27 Flu Guidance: What It Says About Vaccinating Children 6 Months and Older — The AAP recommends flu vaccine for all children 6 months and older and lays out when antivirals are advised. Sources: healthychildren.org, cidrap.umn.edu | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-28 | Sledding Safety for COS Families: A Checklist Built on AAP Winter Safety Guidance — The AAP says kids under 12 should be supervised and suggests a slope without obstructions and with a flat runoff. Sources: healthychildren.org, kidshealth.org, vumc.org | T3 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
 ## December 27, 2026
 
 | 2026-12-27 | Swing Seats Recalled After Detaching From Vuly Play Playground Sets: A Backyard Check for COS Families — CPSC says Vuly Play swing seats can detach from playground equipment, creating a fall hazard; a free replacement seat is offered. Sources: cpsc.gov, parentingpatch.com | T1 | X×1, FB, Article | Jamie Rivera; NEW STORY |
