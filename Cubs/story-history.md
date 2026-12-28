@@ -11459,3 +11459,6 @@ Each day's stories are appended at the top (newest first).
 - **Angle:** NEW STORY — Bleacher Nation 12-26: 2027 luxury-tax payroll ~$224.75M, ~$22M under the $247M line; tax status uncertain post-CBA; impact starter trade the likely path.
 - **Tier:** 2
 - **Content Produced:** X Text Post (1 post — 6:00 PM CT, 229 chars)
+
+## 2026-12-28 (Monday — Off day, Lockout Day 27)
+- No stories. Silent day: no verifiable source <24h; no new CBA session since Dec 17. No filler produced.

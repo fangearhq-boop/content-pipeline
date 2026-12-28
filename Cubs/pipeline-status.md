@@ -1,5 +1,13 @@
-# Cubs Pipeline Status — Updated 2026-12-24
+# Cubs Pipeline Status — Updated 2026-12-28
 
+## Latest Run
+- **Date:** 2026-12-28 (Monday — Off day, MLB Lockout Day 27). SILENT DAY.
+- **Stories:** 0 | **X posts:** 0
+- **Status:** ✅ Complete. 07-content-data.json valid (empty stories). Dashboards generated.
+- **Insights applied (snapshot 2026-12-17T08:30Z, 11 findings, 11 days stale):** none actionable — no drafts produced. Documented in 02-story-analysis.md.
+- **Note:** No source <24h verifiable; no new bargaining since Dec 17. Cubs front-office-priorities item (ESPN via Cubbies Crib) held back: date unverified. bleachernation.com / cubbiescrib.com not fetchable from this session (network allowlist). Prompt's `compile-content-data.py Cubs cubs-content DATE` syntax is outdated; actual CLI is `--niche Cubs DATE`.
+
+## Previous Run
 ## Latest Run
 - **Date:** 2026-12-24 (Thursday, Christmas Eve — Off day, MLB Lockout Day 23). SILENT DAY.
 - **Stories:** 0 | **X posts:** 0
