@@ -1,0 +1,358 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-29",
+  "compiled_at": "2026-12-29T11:19:51.511233+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "8:00 AM ET",
+      "description": "OWGR Removes LIV Golf From Eligible Tours",
+      "type": "News"
+    },
+    {
+      "time": "10:00 AM ET",
+      "description": "DeChambeau Opens 2027 in Dubai",
+      "type": "News"
+    },
+    {
+      "time": "12:00 PM ET",
+      "description": "TGL Season 3 Opening Day Results",
+      "type": "Recap"
+    },
+    {
+      "time": "2:00 PM ET",
+      "description": "Genesis Invitational May Leave Riviera",
+      "type": "News"
+    },
+    {
+      "time": "4:00 PM ET",
+      "description": "New York Golf Club Wins First WTGL Title",
+      "type": "Recap"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "World Ranking Drops LIV Golf as an Eligible Tour After the League's Collapse",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "The Official World Golf Ranking has removed LIV Golf from its list of eligible tours with immediate effect because the league has stopped operating, ending a brief period in which LIV events awarded ranking points.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "The Official World Golf Ranking has removed LIV Golf from its list of eligible tours, effective immediately.\n\nThe reason: LIV has stopped operating. OWGR says no other changes are planned for 2027. ⛳\n\n#LIVGolf #OWGR #Golf",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#LIVGolf",
+            "#OWGR",
+            "#Golf"
+          ],
+          "char_count": 221
+        },
+        {
+          "label": "Post 1-2",
+          "text": "LIV had only recently started earning world ranking points, and only for its top 10 finishers.\n\nNow the points are gone. Any successor league would have to reapply for OWGR eligibility. #LIVGolf #Golf",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#LIVGolf",
+            "#Golf"
+          ],
+          "char_count": 200
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 8:00 AM ET\n\nThe Official World Golf Ranking has formally closed the book on LIV Golf.\n\nReports published on December 28 say the OWGR has removed LIV from its list of eligible tours with immediate effect because the league has stopped operating. LIV is in bankruptcy proceedings, and a planned successor backed by BC Partners did not move forward. The ranking body said no other changes are planned for 2027.\n\nLIV had only recently started earning world ranking points after years of denials. Points were awarded to the top 10 finishers because the fields averaged around 57 players. Any future version of the league would need to reapply for eligibility.\n\nWhat happens to LIV's biggest names now?",
+        "image_caption": "Window: 1:00 PM ET\nLIV Golf is no longer an eligible tour for the world ranking. Any successor would have to reapply. ⛳",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-owgr-removes-liv-golf-eligible-tours-after-collapse.html",
+        "headline": "World Ranking Drops LIV Golf as an Eligible Tour After the League's Collapse",
+        "word_count": 437
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Jon Rahm LIV Golf"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 1-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "OWGR Removes LIV Golf From Eligible Tours\n- OWGR removed LIV Golf from its Eligible Tours with immediate effect because the tour has stopped operating [HIGH — Golf Channel, Yahoo Sports, Manila Times]\n- LIV was in bankruptcy proceedings [HIGH]\n- OWGR said no other changes are in store for 2027 [HIGH]\n- OWGR had begun awarding LIV points this year, only to the top 10 finishers, because fields averaged about 57 players [MEDIUM — Golf Channel]\n- Any successor league would have to reapply for eligibility [MEDIUM]\n- LIV announced on Nov. 5, 2026 that it was folding; a planned 'LIV 2.0' backed by BC Partners was dropped [MEDIUM — multiple reports]\n- Exact posting date of the OWGR notice differs between reports, so it is not stated [LOW]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Bryson DeChambeau Will Open 2027 at the Hero Dubai Desert Classic as a DP World Tour Member",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "DeChambeau will begin his 2027 season at the Hero Dubai Desert Classic on Jan. 21-24 as a fully exempt DP World Tour member, with LIV Golf folded and his PGA Tour status unresolved.",
+      "posting_window": "10:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Bryson DeChambeau will open 2027 at the Hero Dubai Desert Classic, Jan. 21-24.\n\nHe's a fully exempt DP World Tour member for the new season. He won in Dubai in 2019 by seven shots. ⛳\n\n#DPWorldTour #Golf",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#DPWorldTour",
+            "#Golf"
+          ],
+          "char_count": 202
+        },
+        {
+          "label": "Post 2-2",
+          "text": "DeChambeau's DP World Tour status comes from his 2024 U.S. Open win at Pinehurst No. 2.\n\nWith LIV Golf folded, Dubai is where his 2027 season starts. #DPWorldTour #Golf",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#DPWorldTour",
+            "#Golf"
+          ],
+          "char_count": 168
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 10:00 AM ET\n\nBryson DeChambeau now has a date for his 2027 debut, and it is in Dubai.\n\nThe DP World Tour confirmed on December 28 that DeChambeau will play the Hero Dubai Desert Classic from January 21 to 24 at Emirates Golf Club. He is a first-year, fully exempt DP World Tour member, a status tied to his 2024 U.S. Open win at Pinehurst No. 2.\n\nHe knows the event. DeChambeau won it in 2019 by seven shots with a tournament-record 24-under-par total, and he has not played it since 2020. His arrival comes after LIV Golf, where he competed in recent years, folded last month.\n\nHe remains ineligible for the PGA Tour for now, according to reports. Where do you expect him to play the majors?",
+        "image_caption": "Window: 3:00 PM ET\nBryson DeChambeau returns to Dubai on Jan. 21-24 as a DP World Tour member. ⛳",
+        "posting_time": "10:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-bryson-dechambeau-opens-2027-hero-dubai-desert-classic-dp-world-tour.html",
+        "headline": "Bryson DeChambeau Will Open 2027 at the Hero Dubai Desert Classic as a DP World Tour Member",
+        "word_count": 429
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Bryson DeChambeau LIV Golf"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 2-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "DeChambeau Opens 2027 in Dubai\n- DeChambeau will play the Hero Dubai Desert Classic, Jan. 21-24, 2027, at Emirates Golf Club [HIGH — Yahoo Sports, Reuters/Field Level Media, The Golf News Net]\n- The DP World Tour confirmed his participation; announced Dec. 28 [HIGH]\n- Fully exempt DP World Tour member for 2027 on Category 1 status from his 2024 U.S. Open win at Pinehurst No. 2 [MEDIUM — Particle, Golf News Net]\n- Won the event in 2019 by seven shots at 24-under, a tournament record per reports; has not played it since 2020 [MEDIUM]\n- Remains ineligible for the PGA Tour; reported one-year suspension scheduled to end Aug. 2027 [MEDIUM — single outlet]",
+        "sources": "- Sources differ on whether Dubai is his first DP World Tour start or first start overall in 2027 [LOW — not stated as fact]"
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "TGL Season 3 Opens With Motor City Beating Boston and Los Angeles Edging Tiger Woods' Jupiter",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Motor City beat Boston Common 9-3 behind Jackson Koivun and Brooks Koepka, and defending champion Los Angeles edged Tiger Woods' Jupiter Links 7-5 in the Dec. 27 doubleheader at SoFi Center.",
+      "posting_window": "12:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "TGL Season 3 is underway.\n\nMotor City 9, Boston Common 3. Los Angeles 7, Jupiter Links 5.\n\nTiger Woods and Rory McIlroy both lost their openers. Motor City's Jackson Koivun was the star with his putter. ⛳\n\n#TGL #Golf",
+          "posting_time": "12:00 PM ET",
+          "tweet_type": "Recap",
+          "hashtags": [
+            "#TGL",
+            "#Golf"
+          ],
+          "char_count": 216
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Tiger Woods returned to TGL for Season 3 and lost the opening singles match to Sahith Theegala as Jupiter fell 7-5 to the defending champion Los Angeles.\n\nWoods says his back feels better. #TGL #Golf",
+          "posting_time": "12:00 PM ET",
+          "tweet_type": "Recap",
+          "hashtags": [
+            "#TGL",
+            "#Golf"
+          ],
+          "char_count": 199
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 12:00 PM ET\n\nTGL is back, and Season 3 opened with some surprises.\n\nIn Sunday's doubleheader at SoFi Center in Palm Beach Gardens, expansion franchise Motor City beat Rory McIlroy's Boston Common 9-3. Jackson Koivun's putting was the highlight, and Brooks Koepka was also on the winning side. In the second match, defending champion Los Angeles Golf Club beat Tiger Woods' Jupiter Links 7-5.\n\nWoods, who sat out Season 2, played alongside Max Homa and Tom Kim and lost the opening singles match to Sahith Theegala. He said his back feels better, though he cannot put in the practice hours he once did.\n\nThe regular season runs through February 23, with the playoffs in March. Who is your pick for the title?",
+        "image_caption": "Window: 5:00 PM ET\nMotor City 9, Boston Common 3. Los Angeles 7, Jupiter Links 5. TGL Season 3 is here. ⛳",
+        "posting_time": "12:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-tgl-season-3-opener-motor-city-boston-los-angeles-jupiter.html",
+        "headline": "TGL Season 3 Opens With Motor City Beating Boston and Los Angeles Edging Tiger Woods' Jupiter",
+        "word_count": 391
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Jackson Koivun PGA Tour"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 3-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "TGL Season 3 Opening Day Results\n- Season 3 opened Dec. 27, 2026 with a doubleheader at SoFi Center, Palm Beach Gardens, Florida [HIGH — Golf Digest, ESPN, Particle]\n- Motor City 9, Boston Common 3; Jackson Koivun's putting was the standout; Brooks Koepka also on Motor City [HIGH]\n- Los Angeles Golf Club 7, Jupiter Links 5; LA is defending champion [HIGH]\n- Woods, who sat out Season 2, played with Max Homa and Tom Kim; lost the opening singles match to Sahith Theegala [MEDIUM]\n- Woods said his back feels better but he cannot practice as he once did [MEDIUM]\n- Regular season is 14 matches Dec. 27 through Feb. 23, 2027, with playoffs in March [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Genesis Invitational Reportedly Set to Leave Riviera After 2027 as PGA Tour Shapes 2028 Schedule",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Front Office Sports and others report the Genesis Invitational is signaling it will leave Riviera after the February 2027 tournament, possibly for PGA National in 2028, because of the Los Angeles Olympics. Nothing is official.",
+      "posting_window": "2:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "The Genesis Invitational is reportedly set to leave Riviera after the February tournament.\n\nThe reports say PGA National in Florida could host in 2028, in part because Riviera is the 2028 Olympic golf venue. Nothing is official. ⛳\n\n#GenesisInvitational #PGATour",
+          "posting_time": "2:00 PM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#GenesisInvitational",
+            "#PGATour"
+          ],
+          "char_count": 261
+        },
+        {
+          "label": "Post 4-2",
+          "text": "Tiger Woods has not confirmed reports that his Genesis Invitational may leave Riviera.\n\nRory McIlroy backed the move. The PGA Tour's 2028 schedule is expected Feb. 22. #PGATour #Golf",
+          "posting_time": "2:00 PM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#PGATour",
+            "#Golf"
+          ],
+          "char_count": 182
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 2:00 PM ET\n\nOne of the PGA Tour's most iconic stops may be changing homes.\n\nFront Office Sports reports the Genesis Invitational is signaling it will leave Riviera Country Club after this February's tournament. Sports Business Journal reported the event would move to PGA National in Palm Beach Gardens, Florida, in 2028, not far from where Tiger Woods lives in Jupiter.\n\nThe reported reason is the Olympics. Riviera hosts the 2028 Los Angeles Olympic golf competition, which conflicts with the Genesis Invitational's usual slot. The PGA Tour has not confirmed a deal, Woods declined to address the reports, and Rory McIlroy backed the shift.\n\nThe 2027 event, scheduled for February 18 to 21, would be the last at Riviera for the foreseeable future if the move happens. Should it stay in Los Angeles?",
+        "image_caption": "Window: 7:00 PM ET\nThe Genesis Invitational may be leaving Riviera after February. Nothing has been confirmed. ⛳",
+        "posting_time": "2:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-genesis-invitational-reportedly-leaving-riviera-2028-pga-national.html",
+        "headline": "Genesis Invitational Reportedly Set to Leave Riviera After 2027 as PGA Tour Shapes 2028 Schedule",
+        "word_count": 391
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Tiger Woods PGA Tour"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 4-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Genesis Invitational May Leave Riviera\n- Front Office Sports reports the Genesis Invitational is signaling it will leave Riviera Country Club after February's tournament [HIGH — Front Office Sports, Yahoo Sports, GolfMagic]\n- Sports Business Journal reported it would move to PGA National in Palm Beach Gardens, Florida in 2028 [MEDIUM]\n- The PGA Tour has not confirmed; Woods declined to address it; Rory McIlroy backed the move [MEDIUM]\n- Riviera hosts the 2028 Los Angeles Olympic golf competition, conflicting with the event's usual slot [MEDIUM]\n- 2027 edition is Feb. 18-21 [MEDIUM]\n- PGA Tour's full 2028 schedule is due Feb. 22, 2027 [MEDIUM — single outlet]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "New York Golf Club Sweeps Motor City to Win Inaugural WTGL SoFi Cup",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "New York Golf Club, the No. 3 seed, swept top-seeded Motor City 2-0 at SoFi Center to win the first WTGL SoFi Cup on Dec. 24, with Yana Wilson sinking the decisive putt in Match 1.",
+      "posting_window": "4:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5-1",
+          "text": "New York Golf Club has won the first WTGL SoFi Cup.\n\nThe No. 3 seed swept top-seeded Motor City 2-0, winning 4-1 and then 7-3. Yana Wilson made an 18-foot par putt to seal Match 1. 🏆\n\n#WTGL #LPGA",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "Recap",
+          "hashtags": [
+            "#WTGL",
+            "#LPGA"
+          ],
+          "char_count": 195
+        },
+        {
+          "label": "Post 5-2",
+          "text": "The inaugural WTGL champions earned $5.17M from an $11M purse.\n\nMotor City had won its first three matches of the season. New York handed them their only defeats. #WTGL #LPGA",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "Recap",
+          "hashtags": [
+            "#WTGL",
+            "#LPGA"
+          ],
+          "char_count": 174
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 4:00 PM ET\n\nThe women's TGL has its first champion.\n\nNew York Golf Club, the No. 3 seed, swept top-seeded Motor City in the best-of-three WTGL Finals at SoFi Center on December 24 to win the inaugural SoFi Cup. New York took Match 1 by a score of 4-1 when Yana Wilson sank an 18-foot par putt on the 14th hole, then won Match 2 by 7-3. Some outlets report that Motor City conceded the second match, and accounts differ on the details.\n\nNew York earned $5.17 million from the $11 million purse and Motor City received $2.67 million. Motor City had won its first three matches of the season and was the first team to qualify for the playoffs, but New York handed it its only defeats of the inaugural season.\n\nRose Zhang and Wilson are among the champions. What's next for the league?",
+        "image_caption": "Window: 9:00 PM ET\nNew York Golf Club are the first WTGL SoFi Cup champions. 🏆",
+        "posting_time": "4:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-new-york-golf-club-wins-inaugural-wtgl-sofi-cup.html",
+        "headline": "New York Golf Club Sweeps Motor City to Win Inaugural WTGL SoFi Cup",
+        "word_count": 420
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Rose Zhang LPGA"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 5-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "New York Golf Club Wins First WTGL Title\n- New York Golf Club won the inaugural WTGL SoFi Cup by sweeping Motor City 2-0, Dec. 24, 2026 [HIGH — Yahoo Sports, Just Women's Sports, FOGOLF]\n- Match 1: New York 4, Motor City 1; Yana Wilson made an 18-foot par putt on the 14th to seal it [HIGH]\n- Match 2: New York 7, Motor City 3 [HIGH]\n- Motor City conceded the second match per some outlets [MEDIUM — accounts differ on details]\n- New York earned $5.17 million from an $11 million purse; Motor City $2.67 million [MEDIUM]\n- New York was the No. 3 seed; Motor City was the top seed and had won its first three matches [MEDIUM]\n- Rose Zhang and Yana Wilson are New York teammates [MEDIUM — Athlon headline]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 10,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

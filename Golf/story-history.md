@@ -1847,3 +1847,40 @@ Tracking published stories to avoid repeats and maintain coverage breadth.
 - **Key facts:** No Hawaii events (first time in 56 years); AmEx Jan 21-24; LPGA 33 events $147M, opens Feb 1-7 Lake Nona; LIV no 2027 events
 - **Byline:** Jake Torres
 - **Status:** FOLLOW UP (2026-12-17 LIV collapse)
+
+## 2026-12-29
+
+### STORY 1: OWGR Removes LIV Golf From Eligible Tours After Collapse
+- **Tier:** 1
+- **Category:** LIV Golf / OWGR / Rankings
+- **Key facts:** Removed with immediate effect; LIV stopped operating; points had gone only to top 10 finishers; successor must reapply
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Bryson DeChambeau Opens 2027 at Hero Dubai Desert Classic as DP World Tour Member
+- **Tier:** 1
+- **Category:** Bryson DeChambeau / DP World Tour / Hero Dubai Desert Classic
+- **Key facts:** Jan 21-24 Emirates GC; won 2019 by seven; fully exempt via 2024 U.S. Open; PGA Tour ineligible per reports
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: TGL Season 3 Opens — Motor City 9-3 Boston, LA 7-5 Jupiter
+- **Tier:** 2
+- **Category:** TGL / Tiger Woods / Jackson Koivun / Rory McIlroy
+- **Key facts:** Dec 27 SoFi Center doubleheader; Woods lost opening singles to Theegala; regular season through Feb 23
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Genesis Invitational Reportedly Leaving Riviera After 2027
+- **Tier:** 2
+- **Category:** Genesis Invitational / Riviera / PGA National / 2028 Schedule
+- **Key facts:** Unconfirmed; Olympics conflict; 2027 edition Feb 18-21; 2028 schedule due Feb 22
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: New York Golf Club Wins Inaugural WTGL SoFi Cup
+- **Tier:** 2
+- **Category:** WTGL / LPGA / Yana Wilson / Rose Zhang
+- **Key facts:** Swept Motor City 2-0 (4-1, 7-3); $5.17M of $11M purse; No. 3 seed
+- **Byline:** Jake Torres
+- **Status:** NEW
