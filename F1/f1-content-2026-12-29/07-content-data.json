@@ -1,0 +1,360 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-29",
+  "compiled_at": "2026-12-29T11:17:33.710854+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "8:00 AM ET",
+      "description": "Verstappen Considered Retiring Over 2026 Rules",
+      "type": "News"
+    },
+    {
+      "time": "10:00 AM ET",
+      "description": "Ferrari Approaches Horner for Team Principal",
+      "type": "News"
+    },
+    {
+      "time": "12:00 PM ET",
+      "description": "Forbes Highest-Paid F1 Drivers 2026",
+      "type": "Stat / List"
+    },
+    {
+      "time": "2:00 PM ET",
+      "description": "Alpine Rebrands as Gucci Racing Alpine",
+      "type": "News"
+    },
+    {
+      "time": "4:00 PM ET",
+      "description": "Honda F1 Future Undecided, Aston Martin Rumors",
+      "type": "News / Analysis"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Verstappen Reveals He Seriously Considered Retiring Over F1's 2026 Rules",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "In an Autosport interview reported Dec. 27, Max Verstappen said he seriously thought about quitting early in 2026 because the new rules were 'unbearable,' and that uncertainty delayed his Red Bull contract extension.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Max Verstappen says he seriously considered quitting F1 early in 2026.\n\nCalling the new rules \"unbearable,\" he told Autosport he even told people at home it might be his final year.\n\nHe later re-signed with Red Bull through 2030. 😳\n\n#F1 #Verstappen #RedBullRacing",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#F1",
+            "#Verstappen",
+            "#RedBullRacing"
+          ],
+          "char_count": 263
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Verstappen says he discussed his frustration with his wife, his father and his manager, and had many conversations with F1 and the FIA about fixing the 2026 rules.\n\nHis doubts delayed contract talks with Red Bull. #F1 #Verstappen",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#F1",
+            "#Verstappen"
+          ],
+          "char_count": 229
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 8:00 AM ET\n\nMax Verstappen has revealed just how close he came to walking away from Formula 1.\n\nIn an interview with Autosport, reported on December 27, Verstappen said he seriously thought about retiring quite often at the start of the 2026 season and even told people at home it might be his final year. He called the situation \"unbearable\" and said he had many conversations with F1 and the FIA about the need to fix the new rules, particularly the engine formula.\n\nHe shared those thoughts with his wife, his father and his manager. His uncertainty about the sport's direction delayed contract extension talks with Red Bull, and he eventually re-signed through the 2030 season in August.\n\nReports differ on exactly what changed his mind, but progress at Red Bull played a role. Would F1 be the same without him?",
+        "image_caption": "Window: 1:00 PM ET\nMax Verstappen says he seriously considered retiring in 2026 over the new rules. He re-signed with Red Bull through 2030. 🏎️",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-verstappen-considered-retiring-2026-rules-unbearable.html",
+        "headline": "Verstappen Reveals He Seriously Considered Retiring Over F1's 2026 Rules",
+        "word_count": 422
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Max Verstappen Red Bull"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 1-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Verstappen Considered Retiring Over 2026 Rules\n- Verstappen said he seriously considered retiring, quite often at the start of the 2026 season [HIGH — PlanetF1, RacingNews365, NST; all citing Autosport]\n- Called the situation 'unbearable' and said he told people at home it might be his final year [HIGH]\n- Shared thoughts with his wife, father and manager; cited decline in racing quality [MEDIUM]\n- His uncertainty delayed contract talks; he re-signed with Red Bull in August through 2030 [MEDIUM — multiple secondary outlets]",
+        "sources": "- Sources differ on why he stayed (Red Bull progress; power unit changes for Miami; Red Bull Powertrains-Ford progress) [MEDIUM]"
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Ferrari Reportedly Approaches Christian Horner as Team Principal Search Drags On",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Reports say Ferrari has approached Christian Horner and that chairman John Elkann is pushing for him, but leadership is divided and one report says a decision may slip to January. Nothing is confirmed.",
+      "posting_window": "10:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Ferrari has reportedly approached Christian Horner about becoming team principal.\n\nItalian reports say chairman John Elkann is pushing for him, but senior leadership is said to be divided.\n\nNothing has been confirmed. 🔴\n\n#F1 #Ferrari",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#F1",
+            "#Ferrari"
+          ],
+          "char_count": 233
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Fred Vasseur announced Dec. 14 he was leaving Ferrari.\n\nOne report says the decision on his successor may slip to January. A Ferrari spokesperson says a replacement will be named before the season starts in March.\n\n#Ferrari #F1",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#Ferrari",
+            "#F1"
+          ],
+          "char_count": 227
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 10:00 AM ET\n\nFerrari's team principal search is heating up, and one name keeps coming back: Christian Horner.\n\nFred Vasseur announced on December 14 that he is leaving his role and will not lead Ferrari in 2027. Ferrari said it would consider both internal and external candidates. Since then, reports say the team has approached Horner, and Italian outlets claim chairman John Elkann is personally pushing for the former Red Bull boss. Other reports say senior leadership is divided over the idea.\n\nTiming is unclear. One report says a decision could slip to January, while a Ferrari spokesperson has said a replacement will be appointed before the season begins in March. Jerome d'Ambrosio and Massimo Rivola have also been mentioned. None of it is confirmed.\n\nIs Horner the right fit for Ferrari?",
+        "image_caption": "Window: 3:00 PM ET\nChristian Horner and Ferrari: reports say talks have taken place, but no decision has been confirmed. 🔴",
+        "posting_time": "10:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-ferrari-approach-horner-team-principal-decision-january.html",
+        "headline": "Ferrari Reportedly Approaches Christian Horner as Team Principal Search Drags On",
+        "word_count": 430
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Christian Horner Ferrari"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 2-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Ferrari Approaches Horner for Team Principal\n- Fred Vasseur announced on Monday, Dec. 14 that he is leaving as Ferrari team principal and will not lead the team in 2027 [HIGH]\n- Ferrari said it would consider internal and external candidates [HIGH]\n- Reports say Ferrari has approached Christian Horner; Italian reports say chairman John Elkann is pushing for him [MEDIUM — Yahoo Sports, F1inGenerale; unconfirmed]\n- Report says senior leadership is divided over Horner [MEDIUM]\n- One report says a decision is likely delayed until January; a Ferrari spokesperson said a replacement will be appointed before the season begins in March [MEDIUM]\n- Other names: Jerome d'Ambrosio, Massimo Rivola (no concrete offer per one report) [MEDIUM]\n- Williams angle is speculation, not reported talks [LOW]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Forbes: Verstappen Edges Hamilton by $1 Million as F1's Highest-Paid Driver in 2026",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Forbes estimates Verstappen earned $72.5 million to Hamilton's $71.5 million, while champion Kimi Antonelli ranks sixth at $29 million on the strength of a $24 million bonus.",
+      "posting_window": "12:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Forbes' highest-paid F1 drivers of 2026:\n\n1. Max Verstappen: $72.5M\n2. Lewis Hamilton: $71.5M\n3. Lando Norris: $44.5M\n4. Charles Leclerc: $31.5M\n\nThe top two are separated by about $1 million. 💰\n\n#F1 #Forbes",
+          "posting_time": "12:00 PM ET",
+          "tweet_type": "Stat / List",
+          "hashtags": [
+            "#F1",
+            "#Forbes"
+          ],
+          "char_count": 207
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Champion Kimi Antonelli ranks sixth on Forbes' F1 pay list at an estimated $29M.\n\nHis base is $5M. The other $24M is bonuses, the largest bonus total in the top ten. 🏆\n\n#F1 #Antonelli #Mercedes",
+          "posting_time": "12:00 PM ET",
+          "tweet_type": "Stat / List",
+          "hashtags": [
+            "#F1",
+            "#Antonelli",
+            "#Mercedes"
+          ],
+          "char_count": 193
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 12:00 PM ET\n\nForbes has released its 2026 ranking of Formula 1's highest-paid drivers, and the top spot was decided by a thin margin.\n\nMax Verstappen leads at an estimated $72.5 million, a $65 million salary plus $7.5 million in bonuses. Lewis Hamilton is second at $71.5 million, built on the biggest base salary on the grid at $70 million. Lando Norris is third at $44.5 million and Charles Leclerc is fourth at $31.5 million.\n\nThe newly crowned champion, Kimi Antonelli, ranks sixth at $29 million. His base pay is $5 million, but a $24 million bonus is the largest bonus total among the top ten.\n\nThe figures are estimates of on-track earnings and exclude sponsorships. The top ten together earned about $344.5 million, down from roughly $363 million in 2025. Is the champion underpaid?",
+        "image_caption": "Window: 5:00 PM ET\nVerstappen $72.5M, Hamilton $71.5M, Norris $44.5M. Forbes' 2026 F1 pay ranking. 💰",
+        "posting_time": "12:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-forbes-highest-paid-f1-drivers-verstappen-hamilton-antonelli.html",
+        "headline": "Forbes: Verstappen Edges Hamilton by $1 Million as F1's Highest-Paid Driver in 2026",
+        "word_count": 397
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Lewis Hamilton Ferrari"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 3-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Forbes Highest-Paid F1 Drivers 2026\n- Forbes (published Dec. 8, 2026) estimates Verstappen at about $72.5 million: $65M salary + $7.5M bonuses [HIGH — Forbes, GrandeEPremio, F1i]\n- Hamilton $71.5 million: $70M base, largest on the grid, + $1.5M bonuses [HIGH]\n- Lando Norris third at $44.5 million; Charles Leclerc fourth at $31.5 million [HIGH]\n- Kimi Antonelli, newly crowned champion, sixth at $29 million: $5M base + $24M bonus [HIGH]\n- Top ten earned about $344.5 million, down from roughly $363 million in 2025 [MEDIUM — outlets differ slightly]\n- Figures are estimates of on-track earnings and exclude sponsorships [HIGH]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Alpine Becomes Gucci Racing Alpine for 2027, Sets Feb. 17 Launch in Milan",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Alpine will race in 2027 as the Gucci Racing Alpine Formula One Team and unveil the A527 on Feb. 17 in Milan, the day before F1's collective season launch there.",
+      "posting_window": "2:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "Alpine's 2027 name is official: Gucci Racing Alpine Formula One Team.\n\nThe A527 will be unveiled on Feb. 17 in Milan, a day before F1's collective season launch there.\n\nPierre Gasly and Franco Colapinto will drive. 🏎️\n\n#F1 #Alpine",
+          "posting_time": "2:00 PM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#F1",
+            "#Alpine"
+          ],
+          "char_count": 230
+        },
+        {
+          "label": "Post 4-2",
+          "text": "Gucci is the first luxury fashion house to be an F1 team's title partner.\n\nIt replaces BWT at Alpine. Promo material for the launch shows black, gold and red-and-green accents, but the final livery has not been revealed. #F1 #Alpine",
+          "posting_time": "2:00 PM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#F1",
+            "#Alpine"
+          ],
+          "char_count": 232
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 2:00 PM ET\n\nAlpine's 2027 look is taking shape, and it is going to be stylish.\n\nThe team announced on December 22 that it will unveil its new car, the A527, on February 17, 2027, in Milan. That is one day before Formula 1's collective season launch event in the same city. From next season the team will race as the Gucci Racing Alpine Formula One Team, a name that already appears on the FIA's 2027 entry list. Gucci takes over from BWT as title sponsor and becomes the first luxury fashion house to be an F1 team's title partner.\n\nPierre Gasly and Franco Colapinto will drive. The livery has not been finalized, but promotional material features black, gold and Gucci's red and green accents. Will you miss the blue?",
+        "image_caption": "Window: 7:00 PM ET\nGucci Racing Alpine. The A527 arrives Feb. 17 in Milan. 🏎️",
+        "posting_time": "2:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-alpine-gucci-racing-2027-a527-launch-milan-february-17.html",
+        "headline": "Alpine Becomes Gucci Racing Alpine for 2027, Sets Feb. 17 Launch in Milan",
+        "word_count": 404
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Pierre Gasly Alpine"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 4-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Alpine Rebrands as Gucci Racing Alpine\n- The team will race in 2027 as 'Gucci Racing Alpine Formula One Team'; the 2027 FIA entry list shows the name [HIGH — PlanetF1, Yahoo Sports, Alpine media site]\n- Car is the A527; unveiling Feb. 17, 2027 in Milan, announced Dec. 22 [HIGH]\n- Launch is one day before F1's collective season launch event in Milan with all 11 teams [MEDIUM]\n- Gucci replaces BWT as title sponsor [MEDIUM]\n- Gucci is the first luxury fashion house to be a title partner of an F1 team [MEDIUM — Alpine, Hypebeast]\n- Drivers: Pierre Gasly and Franco Colapinto [HIGH]\n- Livery not final; promotional material shows black, gold and red/green accents [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Honda Says F1 Future Beyond 2030 Is Undecided as Aston Martin Exit Rumors Swirl",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Honda has not formally decided whether to stay in F1 under the planned 2030 V8 rules, and a former Honda engineer has warned the troubled Aston Martin partnership could force an exit. Honda's public stance is commitment.",
+      "posting_window": "4:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5-1",
+          "text": "Honda says it has not formally decided whether to stay in F1 under the planned 2030 V8 rules.\n\nA former Honda chief has warned the troubled Aston Martin partnership could force an exit, though HRC's president reportedly says Honda is not giving up. 🏁\n\n#F1 #Honda #AstonMartin",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "News / Analysis",
+          "hashtags": [
+            "#F1",
+            "#Honda",
+            "#AstonMartin"
+          ],
+          "char_count": 275
+        },
+        {
+          "label": "Post 5-2",
+          "text": "Reports say 2028 is the earliest Honda could split from Aston Martin, and that ending the deal early could be costly.\n\nHonda's public stance is commitment. 2027 looks like a key test. #F1 #AstonMartin",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "News / Analysis",
+          "hashtags": [
+            "#F1",
+            "#AstonMartin"
+          ],
+          "char_count": 200
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 4:00 PM ET\n\nHonda's future in Formula 1 is in the spotlight after a rough debut season with Aston Martin.\n\nHonda has admitted it has not formally decided whether it will remain in F1 under the planned 2030 V8 engine regulations. A former senior Honda figure, Yasuaki Asaki, has warned that the Aston Martin partnership could force another withdrawal. Spanish outlet MARCA reportedly says the earliest a split could happen is 2028, and that breaking the contract early could be very costly for the team.\n\nHonda's public stance is firm. HRC president Koji Watanabe has reportedly said the company is not giving up on F1. Aston Martin is also reshuffling its leadership, with Jonathan Wheatley set to take over as team principal in January.\n\nCan the partnership be turned around in 2027?",
+        "image_caption": "Window: 9:00 PM ET\nHonda says its F1 future is undecided, but publicly it is still committed to Aston Martin. 🏁",
+        "posting_time": "4:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-honda-f1-future-undecided-aston-martin-exit-rumors.html",
+        "headline": "Honda Says F1 Future Beyond 2030 Is Undecided as Aston Martin Exit Rumors Swirl",
+        "word_count": 423
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Fernando Alonso Aston Martin"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 5-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Honda F1 Future Undecided, Aston Martin Rumors\n- Honda has admitted it has not formally decided whether to remain in F1 under the planned 2030 V8 engine regulations [MEDIUM — Motorsport.com via NextGen-Auto; GPFans]\n- Former Honda chief Yasuaki Asaki has warned the Aston Martin partnership could force a withdrawal [MEDIUM]\n- MARCA reportedly says the earliest Honda could split with Aston Martin is 2028; ending early could be costly [LOW — relayed secondary]\n- HRC president Koji Watanabe reportedly said Honda is not giving up on F1 [MEDIUM — F1 Oversteer]\n- Mike Krack left Aston Martin; Jonathan Wheatley starts in January [HIGH — previously covered Dec. 26]\n- 2027 is widely seen as the key test for the partnership [LOW — analysis]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 10,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

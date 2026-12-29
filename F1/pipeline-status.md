@@ -1,6 +1,22 @@
 # F1 Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-26 ✅ (Automated)
+## Current Run: 2026-12-29 ✅ (Automated)
+
+**Last run date:** 2026-12-29
+**Steps completed:** 1-13 (all content steps); WordPress BLOCKED (proxy: fanrumor.com 403); content-dashboards push BLOCKED (403)
+
+- Steps 1-9: ✅ 5 stories, 10 X posts, 5 FB posts, 5 articles (Voss, Calloway, Cole, Voss, Calloway)
+- Step 10: ✅ verify-facts.py
+- Step 10b/13: ✅ compile-content-data / generate-review-dashboard — 30 items
+- Step 14b/c: ⚠️ postplanner exports — 0 posts (known parsing issue)
+- Step 14d: ⚠️ publish-unified-dashboard — push blocked (403)
+- Step 15: ⚠️ publish-to-wordpress — blocked (403 on fanrumor.com via agent proxy)
+
+**Stories:** 1 Verstappen retirement admission, 2 Ferrari/Horner reports, 3 Forbes pay list, 4 Gucci Racing Alpine, 5 Honda future
+
+---
+
+## Previous Run: 2026-12-26 ✅ (Automated)
 
 **Last run date:** 2026-12-26
 **Steps completed:** 1-13 (all content steps), WordPress BLOCKED (proxy: fanrumor.com not allowed), content-dashboards push BLOCKED (repo not in session scope)

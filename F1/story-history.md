@@ -2025,3 +2025,40 @@
 - **Key facts:** Single four-day test Feb 24-27 Bahrain; Bahrain GP Mar 12-14; leadership changes at Ferrari and Aston Martin
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+## 2026-12-29
+
+### STORY 1: Verstappen Reveals He Seriously Considered Retiring Over 2026 Rules
+- **Tier:** 1
+- **Category:** Max Verstappen / Red Bull / 2026 Regulations / Retirement
+- **Key facts:** Autosport interview reported Dec 27; "unbearable"; re-signed in August through 2030
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 2: Ferrari Reportedly Approaches Christian Horner as Team Principal Search Drags On
+- **Tier:** 1
+- **Category:** Ferrari / Christian Horner / Fred Vasseur / Team Principal
+- **Key facts:** Vasseur left Dec 14; Elkann reportedly pushing Horner; decision maybe January; spokesperson says before March; unconfirmed
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 3: Forbes Highest-Paid F1 Drivers 2026
+- **Tier:** 2
+- **Category:** Forbes / Verstappen / Hamilton / Antonelli / Driver Pay
+- **Key facts:** Verstappen $72.5M, Hamilton $71.5M, Norris $44.5M, Leclerc $31.5M, Antonelli $29M ($24M bonus)
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: Alpine Becomes Gucci Racing Alpine for 2027, Feb. 17 Milan Launch
+- **Tier:** 2
+- **Category:** Alpine / Gucci / A527 / Gasly / Colapinto
+- **Key facts:** Gucci replaces BWT; A527 unveiled Feb 17 in Milan; first luxury fashion title partner
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 5: Honda Says F1 Future Undecided as Aston Martin Exit Rumors Swirl
+- **Tier:** 2
+- **Category:** Honda / Aston Martin / 2030 V8 Rules
+- **Key facts:** No formal decision beyond 2030 rules; Asaki warning; MARCA 2028 earliest; HRC reportedly committed
+- **Byline:** Ryan Calloway
+- **Status:** NEW
