@@ -1,0 +1,290 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-29",
+  "compiled_at": "2026-12-29T10:11:50.758251+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Lockout Heads Into 2027 With No Movement",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "MLB's lockout will carry into 2027.\n\nThe final bargaining session of 2026 in New York produced no movement on the core economic issues, and no date is set for the next round.\n\nThe salary cap is still the wall. #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 214
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Where the MLB lockout stands:\n\n→ Began 12:01 a.m. ET on Dec. 2\n→ MLB proposal: $258.2M cap ceiling, $180.2M floor starting 2028\n→ MLBPA opposes a cap\n→ No next session scheduled\n\n#MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 183
+        }
+      ],
+      "facebook": {
+        "long_form": "MLB's lockout will carry into 2027. The final bargaining session of 2026 in New York produced no movement on the core economic issues, and no date has been set for the next round.\n\nOwners locked out players at 12:01 a.m. ET on Dec. 2. MLB's latest proposal calls for a salary cap ceiling of $258.2 million and a floor of $180.2 million starting in 2028. The players' union opposes a cap.\n\nTalks reportedly focused on secondary issues such as sports betting and transactions rather than the core economics. Talks are expected to resume after New Year's, but no session had been confirmed.\n\n---",
+        "image_caption": "",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-lockout-heads-into-2027.html",
+        "headline": "The MLB Lockout Heads Into 2027 With No Deal and No Date",
+        "word_count": 445
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 1B",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Manfred's 25-Page Reply to Congress",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Rob Manfred told 12 House Democrats in a 25-page letter that MLB has operated at a loss for the last seven seasons.\n\nThe reply included no figures, and the MLBPA called it full of \"distortions, mischaracterizations and omissions.\" #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 235
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Rep. Dave Min on Manfred's response: it \"fails to answer the key questions.\"\n\n12 House Democrats asked 9 questions on Dec. 10. MLB's reply arrived Dec. 23.\n\nThe antitrust exemption is back in the conversation. #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 214
+        }
+      ],
+      "facebook": {
+        "long_form": "Commissioner Rob Manfred answered Congress on Dec. 23.\n\nIn a 25-page letter to Rep. Dave Min (D-Calif.) and 11 other House Democrats, Manfred said MLB has operated at a loss for the last seven seasons. The letter did not include figures. The lawmakers had asked nine questions in a Dec. 10 letter and set a Dec. 23 deadline. Manfred also urged Congress to \"urge the MLBPA to seriously consider\" a salary cap.\n\nThe union called the reply full of \"usual distortions, mischaracterizations and omissions.\" Min said it \"fails to answer the key questions.\"\n\n---",
+        "image_caption": "",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-manfred-letter-to-congress.html",
+        "headline": "Manfred Tells Congress MLB Has Lost Money for Seven Straight Seasons",
+        "word_count": 460
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        },
+        {
+          "label": "Image 2B",
+          "size_desc": "Article Hero (1200x630)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Buster Posey Headlines the 2027 Hall of Fame Ballot",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Buster Posey is the headliner of the 2027 Hall of Fame ballot.\n\n2012 NL MVP. Three World Series titles. Seven All-Star selections. 158 HR.\n\nVoting ends Dec. 31. Results come in January. #SFGiants #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#SFGiants",
+            "#MLB"
+          ],
+          "char_count": 200
+        }
+      ],
+      "facebook": {
+        "long_form": "Buster Posey headlines the 2027 Hall of Fame ballot, a class with 14 first-time candidates. Posey is widely seen as a likely first-ballot inductee.\n\nHis case: the 2012 NL MVP, three World Series titles, seven All-Star selections, five Silver Slugger awards, a Gold Glove, the 2010 NL Rookie of the Year Award and 158 home runs. Joe Mauer, whose career drew comparisons, was elected on his first ballot in 2024.\n\nVoting ends Dec. 31 and the announcement is in January. Candidates need 75 percent.\n\n---",
+        "image_caption": "",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-buster-posey-hall-of-fame-ballot.html",
+        "headline": "Buster Posey Leads the 2027 Hall of Fame Ballot",
+        "word_count": 403
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "The Strangest Stats of 2026",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Odd stats from 2026:\n\n⚾ Joshua Báez: first player ever with 3 HR in his MLB debut (Cardinals, Aug. 15)\n⚾ Nationals: 38 blown saves by Sept. 8, an MLB single-season record\n⚾ Brewers: 103-59, a franchise record\n\n#MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB"
+          ],
+          "char_count": 214
+        }
+      ],
+      "facebook": {
+        "long_form": "A few numbers that stood out in 2026:\n\nJoshua Báez of the Cardinals became the first player in MLB history to hit three home runs in his debut, on Aug. 15 at Wrigley Field. He homered in each of his first three at-bats and finished 3-for-4 with five RBIs in an 8-4 win over the Cubs.\n\nThe Nationals set the single-season record for blown saves, reaching their 38th on Sept. 8 in a 5-4 loss to the Padres. The previous record belonged to the 2024 White Sox.\n\nThe Brewers went 103-59, a franchise record.\n\n---",
+        "image_caption": "",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-strangest-stats-of-2026.html",
+        "headline": "The Strangest Stats of the 2026 MLB Season",
+        "word_count": 417
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Pete Crow-Armstrong's 40-40 Season",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Pete Crow-Armstrong in 2026:\n\n45 HR\n41 SB\n107 RBI\n119 R\n.280/.372/.570\n\nThe first 40-40 season in Cubs history, and the seventh in MLB history. #Cubs #MLB",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#Cubs",
+            "#MLB"
+          ],
+          "char_count": 154
+        }
+      ],
+      "facebook": {
+        "long_form": "Pete Crow-Armstrong became the seventh player in MLB history with a 40-homer, 40-steal season, and the first Cub. He reached 40 steals on Sept. 24 against the Marlins at Wrigley Field in a 2-1 win that clinched a playoff berth.\n\nHis final line: 45 home runs (tied with Kyle Schwarber for the MLB lead), 41 stolen bases, 107 RBIs, 119 runs and a .280/.372/.570 slash line.\n\nThe other 40-40 members are Jose Canseco, Barry Bonds, Alex Rodriguez, Alfonso Soriano, Ronald Acuña Jr. and Shohei Ohtani.\n\n---",
+        "image_caption": "",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-pete-crow-armstrong-40-40.html",
+        "headline": "Pete Crow-Armstrong's 40-40 Season, by the Numbers",
+        "word_count": 451
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [],
+          "text_overlay": [],
+          "composition": "",
+          "usage": ""
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 7
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

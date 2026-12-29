@@ -1346,6 +1346,44 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## Pipeline Run: 2026-12-29
+
+### Story 1: Lockout Heads Into 2027 With No Movement
+- **Date:** 2026-12-29
+- **Tier:** 1
+- **Classification:** FOLLOW UP
+- **Angle:** Final 2026 session no movement; cap $258.2M / floor $180.2M from 2028; no next date.
+- **Content Produced:** Article (article-01, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+
+### Story 2: Manfred's 25-Page Reply to Congress
+- **Date:** 2026-12-29
+- **Tier:** 1
+- **Classification:** FOLLOW UP
+- **Angle:** Seven straight seasons of losses claimed, no figures; MLBPA and Rep. Min pushback.
+- **Content Produced:** Article (article-02, Jake Torres), 2 X posts, FB long-form + caption, 2 image concepts
+
+### Story 3: Buster Posey Headlines the 2027 HOF Ballot
+- **Date:** 2026-12-29
+- **Tier:** 2
+- **Classification:** FOLLOW UP
+- **Content Produced:** Article (article-03, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:** HOF results mid-January
+
+### Story 4: The Strangest Stats of 2026
+- **Date:** 2026-12-29
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Joshua Baez 3-HR debut; Nationals blown-save record (38th, Sept 8); Brewers 103-59.
+- **Content Produced:** Article (article-04, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+
+### Story 5: Pete Crow-Armstrong's 40-40 Season
+- **Date:** 2026-12-29
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Content Produced:** Article (article-05, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+
+---
+
 ## Pipeline Run: 2026-11-19
 
 ### Story 1: Owners Meetings Finale — Manfred "Can't Imagine" Deal Without Cap, 12 Days Remain
