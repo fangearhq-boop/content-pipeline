@@ -3,6 +3,22 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 29, 2026
+
+| 2026-12-29 | Djokovic Beats Zverev in Straight Sets to Reach the Six Kings Slam Final Against Musetti | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 28 Six Kings Slam semifinals set) |
+| 2026-12-29 | Musetti Upsets Alcaraz in the Six Kings Slam Semifinal to Set Up a Final With Djokovic | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-29 | After the Six Kings Slam, Alcaraz Heads Back to Murcia Before a Melbourne Run of Exhibitions | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 27 Alcaraz lighter 2027 plan) |
+| 2026-12-29 | Brisbane 2027 Field: Rybakina, Andreeva and Sabalenka Lead Seven Top-10 Players | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 27 Brisbane 2027 preview) |
+| 2026-12-29 | Auckland's ATP Field: Tommy Paul Projected No. 1 Seed as Defending Champion Mensik Returns | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 27 Auckland 2027 preview) |
+
+## December 29, 2026
+
+| 2026-12-29 | Djokovic Beats Zverev in Straight Sets to Reach the Six Kings Slam Final Against Musetti | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 28 Six Kings Slam semifinals set) |
+| 2026-12-29 | Musetti Upsets Alcaraz in the Six Kings Slam Semifinal to Set Up a Final With Djokovic | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-29 | After the Six Kings Slam, Alcaraz Heads Back to Murcia Before a Melbourne Run of Exhibitions | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 27 Alcaraz lighter 2027 plan) |
+| 2026-12-29 | Brisbane 2027 Field: Rybakina, Andreeva and Sabalenka Lead Seven Top-10 Players | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 27 Brisbane 2027 preview) |
+| 2026-12-29 | Auckland's ATP Field: Tommy Paul Projected No. 1 Seed as Defending Champion Mensik Returns | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 27 Auckland 2027 preview) |
+
 ## December 28, 2026
 
 | 2026-12-28 | Six Kings Slam Semifinals Set: Djokovic Meets Zverev and Alcaraz Faces Musetti | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 27 Six Kings Slam opens) |

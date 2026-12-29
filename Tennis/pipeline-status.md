@@ -1,7 +1,24 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-28
+## Current Run: 2026-12-29
 
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Facts from WebSearch summaries only; single-source items attributed |
+| Story History Check | COMPLETE | S1 FOLLOW-UP, S2 NEW, S3-S5 FOLLOW-UP |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories, all T2; bylines Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280), 5 FB long-form + 5 captions, 10 image concepts |
+| Articles (5) | COMPLETE | 414-457 words, no figure blocks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; both xlsx generated; posting-window warnings (pre-existing) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Search summaries only. Djokovic-Zverev 6-3, 6-4 widely reported; Musetti-Alcaraz 6-4, 7-5 and Djokovic break-point stats single-source. Zverev "physical issues" from one outlet. Alcaraz exhibition dates single outlet group; "defending champion" not independently verified. Brisbane/Auckland lists preliminary; Auckland wildcard names not found.
+
+---
+
+## Previous Run: 2026-12-28
 | Step | Status | Notes |
 |------|--------|-------|
 | Research (web search) | COMPLETE | Facts from WebSearch summaries only; single-source/conflicting items attributed or excluded |

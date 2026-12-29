@@ -1,0 +1,397 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-29",
+  "compiled_at": "2026-12-29T12:06:59.916011+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Djokovic Beats Zverev in Straight Sets to Reach the Six Kings Slam Final Against Musetti",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Novak Djokovic beat Alexander Zverev 6-3, 6-4 in the Six Kings Slam semifinal in Riyadh and will face Lorenzo Musetti in Wednesday's final.\n\nOne report says he faced no break points. The champion earns $6 million.\n\n#TennisFanrecap #SixKingsSlam #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#SixKingsSlam",
+            "#ATP"
+          ],
+          "char_count": 249
+        }
+      ],
+      "facebook": {
+        "long_form": "Novak Djokovic is into the Six Kings Slam final.\n\nHe beat Alexander Zverev 6-3, 6-4 on Monday in Riyadh, according to multiple reports, and will face Lorenzo Musetti on Wednesday, Dec. 30. One report says Djokovic faced no break points and converted one of six chances in each set. Another outlet said Zverev appeared limited by physical issues, though that is one account.\n\nThe champion earns $6 million, and the exhibition-style event awards no ATP ranking points.\n\nCan Musetti pull off a second straight upset?\n\n---",
+        "image_caption": "Djokovic beats Zverev 6-3, 6-4 and meets Musetti in the Six Kings Slam final on Wednesday.",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-djokovic-beats-zverev-six-kings-slam-final-musetti.html",
+        "headline": "Djokovic Beats Zverev in Straight Sets to Reach the Six Kings Slam Final Against Musetti",
+        "word_count": 457
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Djokovic Beats Zverev\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Novak Djokovic\n**Caption overlay:** \"Djokovic Beats Zverev\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Novak Djokovic\n**Caption overlay:** \"Djokovic Beats Zverev\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Djokovic Beats Zverev in Straight Sets to Reach the Six Kings Slam Final Against Musetti\n**Confidence:** MEDIUM\n- Djokovic d. Zverev 6-3, 6-4 in the semifinal on Monday, Dec. 28 (MEDIUM - IANS, Xinhua, Free Press Journal summaries agree)\n- Final vs. Musetti Wednesday, Dec. 30 (MEDIUM)\n- Djokovic faced no break points; broke once per set from six chances (MEDIUM - single report, attributed)\n- Zverev appeared limited by physical issues (LOW - one outlet, attributed)\n- $6 million to champion, no ATP ranking points (MEDIUM)\n**Sources:**\n- IANS: Djokovic beats Zverev to face Musetti in Six Kings Slam final — https://ianslive.in/djokovic-beats-zverev-to-face-musetti-in-six-kings-slam-final--20261229090425\n- Xinhua: Djokovic beats Zverev to face Musetti in Six Kings Slam final — https://english.news.cn/20261229/3f39353d86654d2e9b9b2a9ab3db3861/c.html\n- Middle East Online: Djokovic beats Zverev to reach first Six Kings Slam final — https://middle-east-online.com/en/djokovic-beats-zverev-reach-first-six-kings-slam-final",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Djokovic beats Zverev to face Musetti in Six Kings Slam final",
+          "url": "https://ianslive.in/djokovic-beats-zverev-to-face-musetti-in-six-kings-slam-final--20261229090425",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "IANS"
+        },
+        {
+          "name": "Djokovic beats Zverev to face Musetti in Six Kings Slam final",
+          "url": "https://english.news.cn/20261229/3f39353d86654d2e9b9b2a9ab3db3861/c.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Xinhua"
+        },
+        {
+          "name": "Djokovic beats Zverev to reach first Six Kings Slam final",
+          "url": "https://middle-east-online.com/en/djokovic-beats-zverev-reach-first-six-kings-slam-final",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Middle East Online"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Musetti Upsets Alcaraz in the Six Kings Slam Semifinal to Set Up a Final With Djokovic",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Lorenzo Musetti upset Carlos Alcaraz 6-4, 7-5 in the Six Kings Slam semifinal, per a Xinhua-carried report, and will play Novak Djokovic in Wednesday's final in Riyadh.\n\nMusetti beat Daniil Medvedev in the quarterfinals Sunday.\n\n#TennisFanrecap #SixKingsSlam #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#SixKingsSlam",
+            "#ATP"
+          ],
+          "char_count": 263
+        }
+      ],
+      "facebook": {
+        "long_form": "Lorenzo Musetti has pulled off the upset of the Six Kings Slam.\n\nHe beat Carlos Alcaraz 6-4, 7-5 in the semifinal in Riyadh, according to a report carried by Xinhua, and now meets Novak Djokovic in the final on Wednesday, Dec. 30. Musetti arrived in the field as a late replacement and beat Daniil Medvedev in Sunday's quarterfinals.\n\nAlcaraz had a bye into the semifinals. The event pays $6 million to the champion and awards no ranking points.\n\nDid you expect Musetti to get this far?\n\n---",
+        "image_caption": "Musetti beats Alcaraz 6-4, 7-5 in Riyadh and reaches the Six Kings Slam final against Djokovic.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-musetti-upsets-alcaraz-six-kings-slam-semifinal.html",
+        "headline": "Musetti Upsets Alcaraz in the Six Kings Slam Semifinal to Set Up a Final With Djokovic",
+        "word_count": 423
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Musetti Upsets Alcaraz\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Lorenzo Musetti\n**Caption overlay:** \"Musetti Upsets Alcaraz\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Lorenzo Musetti\n**Caption overlay:** \"Musetti Upsets Alcaraz\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Musetti Upsets Alcaraz in the Six Kings Slam Semifinal to Set Up a Final With Djokovic\n**Confidence:** MEDIUM\n- Musetti d. Alcaraz 6-4, 7-5 in the semifinal (MEDIUM - single report carried by Xinhua/IANS)\n- Musetti d. Medvedev in the quarterfinals Sunday (HIGH - multiple outlets; score not stated)\n- Musetti replaced de Minaur in the field (MEDIUM - Tennis Majors, carried from Dec 28 research)\n- Alcaraz had a bye into the semifinals (MEDIUM)\n- Final vs. Djokovic Wednesday, Dec. 30; $6 million to champion (MEDIUM)\n**Sources:**\n- Xinhua: Djokovic beats Zverev to face Musetti in Six Kings Slam final — https://english.news.cn/20261229/3f39353d86654d2e9b9b2a9ab3db3861/c.html\n- Sky Sports: Zverev sets up Djokovic semi-final, Musetti to face Alcaraz — https://www.skysports.com/tennis/news/13627869/six-kings-slam-alexander-zverev-sets-up-novak-djokovic-semi-final-lorenzo-musetti-to-face-carlos-alcaraz\n- Tennis365: Alcaraz and Djokovic discover who they will play in Six Kings Slam — https://www.tennis365.com/tennis-news/carlos-alcaraz-novak-djokovic-six-kings-slam",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Djokovic beats Zverev to face Musetti in Six Kings Slam final",
+          "url": "https://english.news.cn/20261229/3f39353d86654d2e9b9b2a9ab3db3861/c.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Xinhua"
+        },
+        {
+          "name": "Zverev sets up Djokovic semi-final, Musetti to face Alcaraz",
+          "url": "https://www.skysports.com/tennis/news/13627869/six-kings-slam-alexander-zverev-sets-up-novak-djokovic-semi-final-lorenzo-musetti-to-face-carlos-alcaraz",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Sky Sports"
+        },
+        {
+          "name": "Alcaraz and Djokovic discover who they will play in Six Kings Slam",
+          "url": "https://www.tennis365.com/tennis-news/carlos-alcaraz-novak-djokovic-six-kings-slam",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "After the Six Kings Slam, Alcaraz Heads Back to Murcia Before a Melbourne Run of Exhibitions",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Carlos Alcaraz's plan after the Six Kings Slam, per Tennis365: back to Murcia for a second preseason block, fly to Australia Jan. 8, then exhibitions vs. Ruud (Jan. 12) and de Minaur (Jan. 14).\n\nThe Australian Open starts Jan. 17.\n\n#TennisFanrecap #Alcaraz #AusOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Alcaraz",
+            "#AusOpen"
+          ],
+          "char_count": 265
+        }
+      ],
+      "facebook": {
+        "long_form": "Carlos Alcaraz's road to Melbourne is mapped out, according to Tennis365 and Tennis Up To Date.\n\nAfter the Six Kings Slam, he is reported to return to Murcia for a second preseason block, then travel to Australia on Jan. 8. He is not expected to play a tour event before the Australian Open, which runs Jan. 17-31. Reported exhibitions in Melbourne include Casper Ruud on Jan. 12, the 1 Point Slam on Jan. 13 and Alex de Minaur on Jan. 14.\n\nIs an exhibitions-only lead-in enough preparation?\n\n---",
+        "image_caption": "Alcaraz's reported plan: Murcia, then Australia on Jan. 8, with Melbourne exhibitions before the Open.",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-alcaraz-after-six-kings-slam-murcia-melbourne-exhibitions.html",
+        "headline": "After the Six Kings Slam, Alcaraz Heads Back to Murcia Before a Melbourne Run of Exhibitions",
+        "word_count": 438
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Alcaraz Melbourne Plan\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Carlos Alcaraz\n**Caption overlay:** \"Alcaraz Melbourne Plan\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Carlos Alcaraz\n**Caption overlay:** \"Alcaraz Melbourne Plan\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "After the Six Kings Slam, Alcaraz Heads Back to Murcia Before a Melbourne Run of Exhibitions\n**Confidence:** MEDIUM\n- No competitive tournament before the Australian Open (MEDIUM - Tennis365 summary)\n- Return to Murcia after Six Kings Slam for second preseason block; travel to Australia Jan. 8 (MEDIUM - Tennis365/Tennis Up To Date summaries)\n- Exhibitions: Ruud Jan. 12, 1 Point Slam Jan. 13, de Minaur Jan. 14 (MEDIUM - single outlet group, attributed)\n- Australian Open Jan. 17-31 (MEDIUM)\n- Conflicting December exhibition reports - omitted (CONFLICT)\n**Sources:**\n- Tennis365: Carlos Alcaraz update, schedule before 2027 Australian Open — https://www.tennis365.com/tennis-news/carlos-alcaraz-update-schedule-before-2027-australian-open\n- Tennis Up To Date: From Saudi Arabia to Melbourne, Alcaraz's schedule — https://tennisuptodate.com/atp/from-saudi-arabia-to-melbourne-carlos-alcarazs-demanding-schedule-ahead-of-australian-open-unveiled\n- Tennis365: Alcaraz's plans before 2027 Australian Open, 5 exhibitions — https://www.tennis365.com/tennis-news/carlos-alcarazs-plans-before-2027-australian-open-exhibition-events",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Carlos Alcaraz update, schedule before 2027 Australian Open",
+          "url": "https://www.tennis365.com/tennis-news/carlos-alcaraz-update-schedule-before-2027-australian-open",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "From Saudi Arabia to Melbourne, Alcaraz's schedule",
+          "url": "https://tennisuptodate.com/atp/from-saudi-arabia-to-melbourne-carlos-alcarazs-demanding-schedule-ahead-of-australian-open-unveiled",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "Alcaraz's plans before 2027 Australian Open, 5 exhibitions",
+          "url": "https://www.tennis365.com/tennis-news/carlos-alcarazs-plans-before-2027-australian-open-exhibition-events",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Brisbane 2027 Field: Rybakina, Andreeva and Sabalenka Lead Seven Top-10 Players",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Brisbane International (Jan. 3-10): No. 1 Elena Rybakina, No. 2 Mirra Andreeva and No. 3 Aryna Sabalenka lead a field with seven top-10 players, per Tennis Australia and the WTA.\n\nJessica Pegula and Karolina Muchova are listed too.\n\n#TennisFanrecap #WTA #Brisbane",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#WTA",
+            "#Brisbane"
+          ],
+          "char_count": 263
+        }
+      ],
+      "facebook": {
+        "long_form": "The Brisbane International field is stacked.\n\nA Tennis Australia release dated Dec. 9 lists No. 1 Elena Rybakina, No. 2 Mirra Andreeva, No. 3 Aryna Sabalenka, No. 5 Jessica Pegula and No. 8 Karolina Muchova, and the WTA says seven top-10 players will compete. The tournament runs Jan. 3-10 at the Queensland Tennis Centre. Tennis365 reports Andreeva has a chance to overtake Rybakina at No. 1.\n\nRankings shown are as of the entry list and will change.\n\nWho wins in Brisbane?\n\n---",
+        "image_caption": "Rybakina, Andreeva and Sabalenka headline a Brisbane field with seven top-10 players, Jan. 3-10.",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-brisbane-international-2027-wta-field-rybakina-andreeva-sabalenka.html",
+        "headline": "Brisbane 2027 Field: Rybakina, Andreeva and Sabalenka Lead Seven Top-10 Players",
+        "word_count": 414
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Brisbane WTA Field\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Elena Rybakina\n**Caption overlay:** \"Brisbane WTA Field\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Elena Rybakina\n**Caption overlay:** \"Brisbane WTA Field\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Brisbane 2027 Field: Rybakina, Andreeva and Sabalenka Lead Seven Top-10 Players\n**Confidence:** MEDIUM\n- Brisbane International Jan. 3-10 at Queensland Tennis Centre (MEDIUM - Tennis Australia release per search summary)\n- Rybakina No. 1, Andreeva No. 2, Sabalenka No. 3, Pegula No. 5, Muchova No. 8 at time of entry list (MEDIUM)\n- Seven top-10 players in the field (MEDIUM - WTA)\n- Also named: Shnaider, Osaka, Fernandez, Zheng Qinwen (No. 22), Anisimova (No. 23); Tatjana Maria (No. 65) final direct entrant (MEDIUM - WTA entry-list story)\n- Andreeva has a chance to overtake Rybakina at No. 1 (MEDIUM - Tennis365 headline)\n- Gauff not found in 2027 field sources (omitted)\n**Sources:**\n- WTA: Rybakina, Andreeva, Sabalenka headline loaded Brisbane field — https://wtatennis.com/news/4621171/elena-rybakina-mirra-andreeva-aryna-sabalenka-headline-loaded-brisbane-field\n- Tennis365: Andreeva has chance to topple Rybakina at No 1 as Brisbane reveals stacked field — https://www.tennis365.com/wta-tour/mirra-andreeva-chance-topple-elena-rybakina-no-1-brisbane-reveals-stacked-field\n- Tennis Up To Date: No gentle start to 2027, Brisbane field with seven top-10 players — https://tennisuptodate.com/wta/no-gentle-start-to-2027-sabalenka-swiatek-and-rybakina-headline-formidable-brisbane-field-with-seven-top-10-players",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Rybakina, Andreeva, Sabalenka headline loaded Brisbane field",
+          "url": "https://wtatennis.com/news/4621171/elena-rybakina-mirra-andreeva-aryna-sabalenka-headline-loaded-brisbane-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Andreeva has chance to topple Rybakina at No 1 as Brisbane reveals stacked field",
+          "url": "https://www.tennis365.com/wta-tour/mirra-andreeva-chance-topple-elena-rybakina-no-1-brisbane-reveals-stacked-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "No gentle start to 2027, Brisbane field with seven top-10 players",
+          "url": "https://tennisuptodate.com/wta/no-gentle-start-to-2027-sabalenka-swiatek-and-rybakina-headline-formidable-brisbane-field-with-seven-top-10-players",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Auckland's ATP Field: Tommy Paul Projected No. 1 Seed as Defending Champion Mensik Returns",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "ASB Classic men's field (Jan. 4-10): Tommy Paul is the projected No. 1 seed, with defending champion Jakub Mensik and Brandon Nakashima also among three top-20 entrants, per Tennis365.\n\nThe entry list is subject to change.\n\n#TennisFanrecap #ATP #Auckland",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#ATP",
+            "#Auckland"
+          ],
+          "char_count": 254
+        }
+      ],
+      "facebook": {
+        "long_form": "Auckland's men's field is taking shape.\n\nThe initial ASB Classic acceptance list, announced Dec. 16, is led by American Tommy Paul, who is listed with an entry ranking of 13 and is the projected No. 1 seed. Defending champion Jakub Mensik and Brandon Nakashima are also reported among three top-20 players. Tennis365 says there are two NextGen wildcards but does not name them in the material we found.\n\nThe tournament runs Jan. 4-10, and the list can change.\n\nCan Mensik defend his title?\n\n---",
+        "image_caption": "Paul, Mensik and Nakashima lead the ASB Classic men's entry list, Jan. 4-10 in Auckland.",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-asb-classic-2027-atp-field-paul-mensik-nakashima.html",
+        "headline": "Auckland's ATP Field: Tommy Paul Projected No. 1 Seed as Defending Champion Mensik Returns",
+        "word_count": 444
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Auckland ATP Field\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Tommy Paul\n**Caption overlay:** \"Auckland ATP Field\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Tommy Paul\n**Caption overlay:** \"Auckland ATP Field\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Auckland's ATP Field: Tommy Paul Projected No. 1 Seed as Defending Champion Mensik Returns\n**Confidence:** MEDIUM\n- ASB Classic ATP entry list: Paul, defending champion Mensik, Nakashima among three top-20 players (MEDIUM - Tennis365 / Tennis Tour Calendar)\n- Paul entry ranking 13, projected No. 1 seed (MEDIUM)\n- Initial acceptance list announced Dec. 16 (MEDIUM - single source)\n- Two NextGen wildcards, names not found (MEDIUM)\n- Event dates Jan. 4-10 (MEDIUM)\n- WTA: Svitolina defending champion, Jovic, Eala; list announced Dec. 10 (MEDIUM)\n**Sources:**\n- Tennis365: ATP ASB Classic 2027 Entry List — https://www.tennis365.com/tennis-news/atp-asb-classic-2027-entry-list-tommy-paul-jakub-mensik\n- Tennis Tour Calendar: ATP ASB Classic entry list — https://tennistourcalendar.com/atp-asb-classic-entry-list/\n- WTA: Svitolina, Jovic, Eala to begin 2027 seasons in Auckland — https://www.wtatennis.com/news/4621779/elina-svitolina-iva-jovic-alexandra-eala-to-begin-2027-seasons-in-auckland",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ATP ASB Classic 2027 Entry List",
+          "url": "https://www.tennis365.com/tennis-news/atp-asb-classic-2027-entry-list-tommy-paul-jakub-mensik",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "ATP ASB Classic entry list",
+          "url": "https://tennistourcalendar.com/atp-asb-classic-entry-list/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Tour Calendar"
+        },
+        {
+          "name": "Svitolina, Jovic, Eala to begin 2027 seasons in Auckland",
+          "url": "https://www.wtatennis.com/news/4621779/elina-svitolina-iva-jovic-alexandra-eala-to-begin-2027-seasons-in-auckland",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
