@@ -1,0 +1,255 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-29",
+  "compiled_at": "2026-12-29T10:08:50.085291+00:00",
+  "niche": {
+    "brand_name": "I Love Softball",
+    "brand_short": "ILS",
+    "content_prefix": "softball-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Saylor Davis — Still No Reported Destination",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Saylor Davis announced Dec. 1 she was entering the transfer portal.\n\nThree years of eligibility left.\n\nNo new school has surfaced in the reporting we've found.\n\nThe window closed. The decision hasn't gone public.\n\n#SoftballTwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#SoftballTwitter"
+          ],
+          "char_count": 230
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Where does Saylor Davis pitch in 2027?\n\nThe former Oklahoma State pitcher entered the portal Dec. 1 with three years of eligibility.\n\nCommitments aren't tied to the window, so this one can break any day.\n\n#SoftballTwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#SoftballTwitter"
+          ],
+          "char_count": 221
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-01-saylor-davis-no-destination-yet.html",
+        "headline": "Saylor Davis Still Has No Reported Destination as 2026 Ends",
+        "word_count": 471
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Saylor Davis — Still No Reported Destination\n\n#### Image Concept 1 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** A dramatic, moody softball pitching mound at dusk, empty stadium with soft lights, long shadows across the clay, wide angle from behind home plate. Cinematic, deep blues and oranges, no text, no people, no logos.\n**Canva Text Overlay:** \"STILL DECIDING\" / \"SAYLOR DAVIS\"\n**Suggested Posting:** Story 1, 9:00 AM slot\n\n#### Image Concept 2 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Clean minimal sports background, deep navy with subtle softball stitching motif, gradient to lighter blue at the bottom. No people, no text.\n**Canva Text Overlay:** \"THREE YEARS LEFT\" / \"No destination announced yet\"\n**Suggested Posting:** Story 1, 2:00 PM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "December Portal By the Numbers",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "December softball portal, per the collegesoftball.app tracker (as of Dec. 8):\n\n147 entries\n142 committed\n4 still in the portal\n1 withdrawn\n\nNext D1 window: June 14-28, 2027.\n\n#SoftballTwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#SoftballTwitter"
+          ],
+          "char_count": 191
+        },
+        {
+          "label": "Post 2-2",
+          "text": "142 of 147 portal entries had committed by Dec. 8.\n\nThat's about 97%.\n\nTrackers don't all agree on the final count, but the pace was historic for a 15-day window.\n\n#SoftballTwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#SoftballTwitter"
+          ],
+          "char_count": 180
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-02-december-portal-by-the-numbers.html",
+        "headline": "The December Softball Transfer Portal by the Numbers",
+        "word_count": 436
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "December Portal By the Numbers\n\n#### Image Concept 3 (Social — 1080×1350)\n**Story:** 2\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Clean white and green infographic-style background, softball and diamond line motifs, geometric grid, no text, no people.\n**Canva Text Overlay:** \"147 ENTRIES / 142 COMMITTED\" / \"As of Dec. 8\"\n**Suggested Posting:** Story 2, 1:00 PM slot\n\n#### Image Concept 4 (Social — 1080×1350)\n**Story:** 2\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Wide-angle empty softball stadium on a sunny afternoon, green grass, warm golden light, no logos, no people, top quarter clear for text.\n**Canva Text Overlay:** \"NEXT WINDOW\" / \"June 14-28, 2027\"\n**Suggested Posting:** Story 2, 4:00 PM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Texas Went Back-to-Back — What the 2026 Title Looked Like",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Back-to-back.\n\nTexas swept Texas Tech in the 2026 WCWS finals, 7-3 and 4-1.\n\nTeagan Kavan became the first player to win Most Outstanding Player in consecutive years.\n\n#HookEm #SoftballTwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#HookEm",
+            "#SoftballTwitter"
+          ],
+          "char_count": 192
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-03-texas-back-to-back-2026-wcws.html",
+        "headline": "How Texas Won Back-to-Back Women's College World Series Titles",
+        "word_count": 448
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Texas Went Back-to-Back\n\n#### Image Concept 5 (Social — 1080×1350)\n**Story:** 3\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Close-up of a gold trophy on a softball infield dirt at sunset, warm light, blurred stadium background, no text, no people, no logos.\n**Canva Text Overlay:** \"BACK-TO-BACK\" / \"2026 WCWS Champions\"\n**Suggested Posting:** Story 3, 5:30 PM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Japan Takes the 2026 All-Star Series From Team USA",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Japan won the 2026 All-Star Series over Team USA, 2-1.\n\nUSA took the opener 11-7 in 11 innings in Nagoya.\n\nJapan closed it out 7-5 in Naha on Nov. 22.\n\n#TeamUSA #SoftballTwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TeamUSA",
+            "#SoftballTwitter"
+          ],
+          "char_count": 177
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-04-japan-wins-2026-all-star-series.html",
+        "headline": "Japan Takes the 2026 All-Star Series From Team USA, 2-1",
+        "word_count": 393
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Japan Takes the All-Star Series\n\n#### Image Concept 6 (Social — 1080×1350)\n**Story:** 4\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Softball resting on home plate in a floodlit stadium at night, dramatic shadows, no text, no people, no logos, space for overlay at top.\n**Canva Text Overlay:** \"JAPAN 2, USA 1\" / \"2026 All-Star Series\"\n**Suggested Posting:** Story 4, 8:00 PM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "The AUSL Heads Into Its Third Year With MLB Money",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The Brewers are the first MLB club to invest directly in the AUSL.\n\nThey joined Ryan Sanders Baseball in the league's investor group in June.\n\nSix teams. 50 exclusive ESPN games a year.\n\n#AUSL #SoftballTwitter",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#AUSL",
+            "#SoftballTwitter"
+          ],
+          "char_count": 209
+        }
+      ],
+      "facebook": {
+        "long_form": "",
+        "image_caption": "",
+        "posting_time": ""
+      },
+      "article": {
+        "filename": "article-05-ausl-brewers-mlb-investment.html",
+        "headline": "The AUSL Adds MLB Money: What the Brewers Investment Means",
+        "word_count": 400
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "The AUSL Heads Into Year Three With MLB Money\n\n#### Image Concept 7 (Social — 1080×1350)\n**Story:** 5\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Professional ballpark at twilight viewed from the outfield, infield groomed, stadium lights glowing, deep blues and purples, no text, no people, no logos.\n**Canva Text Overlay:** \"AUSL\" / \"Six teams. 50 ESPN games.\"\n**Suggested Posting:** Story 5, 9:00 AM slot"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 0,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
