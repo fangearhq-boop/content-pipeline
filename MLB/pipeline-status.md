@@ -1,5 +1,13 @@
 # Ballpark Banter Pipeline Status
 
+## Pipeline Run: 2026-12-29
+- **Date**: 2026-12-29
+- **Steps Completed**: Full pipeline (Steps 1-15) — lockout stalemate (final 2026 session, no date set); Manfred 25-page Congress reply Dec 23; Posey 2027 HOF ballot; strangest 2026 stats; PCA 40-40. Articles by Marcus Cole/Jake Torres/Ryan Calloway/Marcus Cole/Jake Torres. verify-facts, compile (5 stories, 7 tweets, 5 articles), dashboard, PostPlanner exports (standard + TOBI) done. All tweets under 280.
+- **WordPress**: BLOCKED — fanrumor.com:443 rejected by agent proxy (403). Articles NOT published as drafts.
+- **Dashboard Published**: push failed (content-dashboards not authorized — known restriction)
+- **Source caveats**: Search summaries produced two wrong facts (Nationals "42" blown saves — verified 38th on Sept 8; "Chase Baez" — actually Joshua Baez); both corrected. Nationals final blown-save total unverified. HOF results date conflicts (Jan 17 vs Jan 19).
+- **Git Push**: see commit
+
 ## Pipeline Run: 2026-12-17
 - **Date**: 2026-12-17
 - **Steps Completed**: Full pipeline (Steps 1–15) — research (WebSearch extended; 5 stories HIGH confidence; KEY FACTS: CBA lockout Day 16/Dec 17 session at MLBPA HQ NY = last before holiday/Dec 10 session <1hr no progress/MLBPA rejected 154-game season and best-of-7 DS/raised pre-arb pool to $115M HIGH; MLBPA on board with playoff re-seeding in DS/both sides want No.1 seed vs worst remaining record/details differ/full package rejected (tied to salary cap) HIGH; 12 House Dems led by Rep. Dave Min/9 questions/Dec 23 deadline/financial records all 30 clubs/DOJ April 2026 filed to limit antitrust exemption HIGH; Posey 2027 HOF ballot first year/.302 158HR 45WAR OPS+129 (2nd all-time catchers)/NL MVP 2012/3x WS/Mauer first ballot 2024 76.1%/results Jan 19 MLB Network HIGH; 2021-22 lockout 99 days Dec2-Mar10/P&C Feb13/OD March25/46+ FAs frozen/MiLB signings only HIGH), brief (5 stories), research notes, story analysis, X posts (7; all verified under 280), FB posts (5 stories), image concepts (8 items), image manifest (8 entries not_started), articles (5; Ryan Calloway/Marcus Cole/Jake Torres/Ryan Calloway/Marcus Cole), fact-check (verify-facts.py ran; 32 claims; image warnings non-blocking; all 5 stories present), compile (content-data.json; 5 stories, 6 tweets, 5 FB posts, 5 articles, 7 images; 26 dashboard items; all clear), dashboard (review-dashboard.html generated; 26 items), PostPlanner exports (standard 7 posts bb-postplanner-2026-12-17.xlsx + TOBI bb-postplanner-tobi-2026-12-17.xlsx). WordPress publish blocked (403 proxy restriction — known issue). Dashboard push failed (content-dashboards not authorized — known restriction). Story history updated.
