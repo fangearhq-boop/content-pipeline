@@ -1,7 +1,24 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-28
+## Current Run: 2026-12-29
 
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Tuesday, no Weekend Roundup required. Facts from WebSearch summaries; cpsc.gov not fetchable but CPSC recall titles/URLs came from search results; no D20/D49 news or local forecast found |
+| Story History Check | COMPLETE | S4 FOLLOW-UP; S1, S2, S3, S5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (4 T2, 1 T3); bylines Jamie Rivera [S1,S4], Sarah Morales [S2,S3,S5] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 509-620 words each, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Search summaries only. Harppa sale dates/prices differ by outlet; 4-in-1 vs 5-in-1 naming differs. Vuly sales dates single news report. NYE listings lack locations/times/prices. D11 dates from third-party calendars (one conflicting listing). AAP digital guidance not opened; release date unknown.
+
+---
+
+## Previous Run: 2026-12-28
 | Step | Status | Notes |
 |------|--------|-------|
 | Research (web search) | COMPLETE | Monday, no Weekend Roundup required. Facts from WebSearch summaries only; cpsc.gov not fetchable (host not in session's allowed domains), so no CPSC story today |

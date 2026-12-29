@@ -2,6 +2,14 @@
 
 ---
 
+## December 29, 2026
+
+| 2026-12-29 | CPSC Recall: Vuly Play Swing Seats Can Detach, and COS Backyard Playsets May Be Affected — American Play is recalling swing seats sold with Vuly Max 2.1 and Quest 2.1 playsets, with 381 reports of the seat coming off. Sources: cpsc.gov | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-29 | CPSC Expands Harppa High Chair Recall to About 13,300 Chairs: What COS Parents Should Check — The CPSC says the convertible high chairs violate the mandatory high chair standard and pose a risk of serious injury or death. Sources: cbsaustin.com, cpsc.gov | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-29 | New Year's Eve With Kids in COS: Noon Countdowns and Family Options Worth Confirming Before You Go — A Colorado Parks and Wildlife noon countdown and two family arcades are among the listings, though details vary by source. Sources: cpw.state.co.us, visitcos.com | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-29 | D11 Students Return Jan. 6: A Back-to-School Checklist for COS Parents, With the Dates to Confirm — Calendar listings put winter break at Dec. 21 through Jan. 1, with teachers back Jan. 4 and Martin Luther King Jr. Day on Jan. 18. Sources: agendahero.com, flashalert.net | T2 | X×1, FB, Article | Jamie Rivera; FOLLOW-UP (Dec 25 D11 winter break; Dec 28 D11 bond committee) |
+| 2026-12-29 | Screen Time Over Winter Break: What the AAP's Newer Digital Guidance Says and How COS Families Can Use It — The AAP's updated media recommendations shift from counting minutes to looking at the whole digital environment, according to its parent site. Sources: healthychildren.org | T3 | X×1, FB, Article | Sarah Morales; NEW STORY |
+
 ## December 28, 2026
 
 | 2026-12-28 | Cheyenne Mountain Zoo Electric Safari and Winter Break Camps: What COS Families Should Confirm This Week — The zoo lists Electric Safari nights through Jan. 1 with advance tickets required, plus winter break day camps that sources date differently. Sources: cmzoo.org | T2 | X×1, FB, Article | Sarah Morales; NEW ANGLE (Dec 27 zoo hours) |
