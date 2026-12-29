@@ -767,3 +767,7 @@
 - Off day, lockout Day 26. Insights snapshot 2026-12-17 (stale 10 days), 11 findings read: applied evening slot (6:00 PM CT), emoji first line, ALL CAPS, stat; not applied: 260+ length (would be padding), hashtag_count=1 (prompt's exactly-3 rule followed — conflict flagged; earlier runs used 1).
 - bleachernation.com / mlbtraderumors.com not fetchable (network allowlist); payroll figure ($224.75M) from search snippet of BN 12-26, attributed in tweet; Spotrac shows ~$218.6M. MEDIUM confidence.
 - requirements.txt missing (harmless). Scripts need `--niche Cubs`. Validation clear, 07-content-data.json parses.
+
+## 2026-12-29 — 1 story, 1 X post (insights-tuned)
+- Off day, lockout Day 28. Insights snapshot 2026-12-17 (stale 12 days): applied evening slot (6:00 PM CT), emoji first line, ALL CAPS, stat; not applied: 260+ length (padding), hashtag_count=1 (prompt's exactly-3 rule followed — conflict flagged).
+- nbcsports/heavy/forbes not fetchable (allowlist); Sanchez 6-foot-6 and K totals from search snippets, MEDIUM. series-context/insights snapshots not refreshed since 12-17 — game-monitor writer may be stalled. requirements.txt missing (harmless).

@@ -11462,3 +11462,10 @@ Each day's stories are appended at the top (newest first).
 
 ## 2026-12-28 (Monday — Off day, Lockout Day 27)
 - No stories. Silent day: no verifiable source <24h; no new CBA session since Dec 17. No filler produced.
+
+## 2026-12-29 (Tuesday — Off day, Lockout Day 28)
+
+### STORY 1: Cubs Sign RHP Franklin Sanchez (minors)
+- **Angle:** NEW STORY — 26-year-old 6-foot-6 righty, 167 K in 133 1/3 MiLB IP; lockout-proof minors deal.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 214 chars)
