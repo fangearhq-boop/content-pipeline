@@ -2421,3 +2421,40 @@
 - **Key facts:** SGA 38; McCain season-high 31; first Thunder teammates with 30+ each on Christmas; Saturday 8-game slate lookahead
 - **Byline:** Jake Torres
 - **Status:** NEW
+
+## 2026-12-29
+
+### STORY 1: Celtics Beat Cavaliers 134-120 for 12th Straight Win
+- **Tier:** 1
+- **Category:** Boston Celtics / Payton Pritchard / Cleveland Cavaliers / Win Streaks
+- **Key facts:** Pritchard 28pts 7 threes; 12th straight, longest since 2017-18
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 2: Spurs Hit 20 Threes, Rout Hawks 132-96 Without Wembanyama
+- **Tier:** 1
+- **Category:** San Antonio Spurs / Dylan Harper / Victor Wembanyama injury / Atlanta Hawks
+- **Key facts:** Harper 26/8ast, Castle 24, Bryant career-high 21; 28-6; Wemby left ankle sprain, evaluated daily
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Hornets Erase 22-Point Deficit, Beat Heat 129-123
+- **Tier:** 2
+- **Category:** Charlotte Hornets / Brandon Miller / Miami Heat
+- **Key facts:** Miller 33pts 9-of-9 FT; 4th straight win; 13-18; Heat 3rd straight loss
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 4: Knicks Beat Nets for 16th Straight Time, 115-106
+- **Tier:** 2
+- **Category:** New York Knicks / Brooklyn Nets / Jalen Brunson / Mikal Bridges
+- **Key facts:** Brunson 27, Bridges 27, Towns 24/13; 21-2 fourth-quarter run; Nets last win Jan. 28, 2023
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 5: Cooper Flagg 41 Points, 15 Assists — Mavericks Beat Suns 117-109
+- **Tier:** 2
+- **Category:** Dallas Mavericks / Cooper Flagg / Phoenix Suns / Milestones
+- **Key facts:** Youngest in NBA history with 40+ pts and 15+ ast; 13-of-23 FG, 15-of-16 FT; Doncic only other Maverick (twice)
+- **Byline:** Marcus Cole
+- **Status:** NEW

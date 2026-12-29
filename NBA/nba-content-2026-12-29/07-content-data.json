@@ -1,0 +1,340 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-29",
+  "compiled_at": "2026-12-29T11:12:57.886703+00:00",
+  "niche": {
+    "brand_name": "Hoop Heroes",
+    "brand_short": "HH",
+    "content_prefix": "nba-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "9:00 AM ET",
+      "description": "Celtics win streak hits 12",
+      "type": "Recap"
+    },
+    {
+      "time": "11:00 AM ET",
+      "description": "Spurs rout Hawks without Wembanyama",
+      "type": "Recap"
+    },
+    {
+      "time": "1:00 PM ET",
+      "description": "Hornets comeback in Miami",
+      "type": "Recap"
+    },
+    {
+      "time": "3:00 PM ET",
+      "description": "Knicks-Nets rivalry streak",
+      "type": "Recap"
+    },
+    {
+      "time": "4:00 PM ET",
+      "description": "Flagg's historic 40-and-15",
+      "type": "Milestone"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Celtics Beat Cavaliers 134-120 for 12th Straight Win as Pritchard Hits Seven Threes",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Payton Pritchard scored 28 points with seven three-pointers as Boston extended the NBA's longest active win streak to 12 games, its longest since 2017-18.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Payton Pritchard: 28 points, seven threes.\n\nCeltics 134, Cavaliers 120. Boston has won 12 straight, the longest streak for the franchise since 2017-18. 🍀\n\n#Celtics #NBA #HoopHeroes",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "Recap / Streak",
+          "hashtags": [
+            "#Celtics",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 180
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Cleveland came in on a four-game win streak.\n\nBoston ended it with a 14-point win and extended the NBA's longest active streak to 12 games.\n\nThe East has a problem. #Celtics #NBA",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "Recap / Streak",
+          "hashtags": [
+            "#Celtics",
+            "#NBA"
+          ],
+          "char_count": 178
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 9:00 AM ET\n\nThe Boston Celtics keep stacking wins, and Monday night against Cleveland was win No. 12.\n\nBoston beat the Cavaliers 134-120 for its 12th straight victory, the longest active win streak in the NBA and the franchise's longest since 2017-18. Payton Pritchard led the way with 28 points, including seven three-pointers.\n\nCleveland had arrived on a four-game winning streak after beating Washington on Sunday, but Boston won by 14 to end that run.\n\nIs anyone in the East going to stop this team?",
+        "image_caption": "Window: 12:00 PM ET\nCeltics 134, Cavaliers 120. Twelve straight wins and seven threes from Payton Pritchard. 🍀",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-celtics-12th-straight-pritchard-seven-threes.html",
+        "headline": "Celtics Top Cavaliers 134-120 for 12th Straight Win as Pritchard Hits Seven Threes",
+        "word_count": 444
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Payton Pritchard Boston Celtics"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 1-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Celtics 134, Cavaliers 120\n- Final: Boston 134, Cleveland 120, Mon. Dec. 28, 2026 [HIGH — ESPN recap, search summaries]\n- Payton Pritchard 28 points, seven three-pointers [HIGH]\n- Boston's 12th straight win, the NBA's longest active streak [MEDIUM — single search summary]\n- Longest Celtics streak since 2017-18 [MEDIUM]\n- Cleveland had won four straight entering (beat Washington 123-104 on Dec. 27) [HIGH]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Spurs Hit 20 Threes, Rout Hawks 132-96 Without Wembanyama",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "With Victor Wembanyama out with a sprained left ankle, Dylan Harper (26 points, 8 assists) and Stephon Castle (24) led San Antonio to a 36-point win and a 28-6 record.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "No Wembanyama. No problem.\n\nThe Spurs hit 20 threes and beat the Hawks 132-96. Dylan Harper had 26 points and 8 assists, Stephon Castle added 24.\n\nSan Antonio is 28-6. #GoSpursGo #NBA #HoopHeroes",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "Recap / Injury",
+          "hashtags": [
+            "#GoSpursGo",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 195
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Victor Wembanyama is dealing with a sprained left ankle, suffered landing on Karl-Anthony Towns' foot on Christmas.\n\nCoach Mitch Johnson says he will be evaluated daily. No return date yet. #GoSpursGo #NBA",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "Recap / Injury",
+          "hashtags": [
+            "#GoSpursGo",
+            "#NBA"
+          ],
+          "char_count": 205
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 11:00 AM ET\n\nThe San Antonio Spurs showed the NBA they are more than one superstar.\n\nWith Victor Wembanyama sidelined by a sprained left ankle, the Spurs hit 20 three-pointers and routed the Atlanta Hawks 132-96. Dylan Harper scored 26 points with eight assists, Stephon Castle added 24, and Carter Bryant set a career high with 21.\n\nWembanyama hurt the ankle landing on Karl-Anthony Towns' foot in San Antonio's Christmas win over New York. Coach Mitch Johnson said his status will be evaluated daily, and no return date has been announced.\n\nThe Spurs are 28-6, the best record in the NBA, and have won five straight. How long can they hold that spot if Wemby misses time?",
+        "image_caption": "Window: 2:00 PM ET\nSpurs 132, Hawks 96. Harper, Castle and Bryant carry San Antonio to 28-6. 🔥",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-spurs-hawks-132-96-without-wembanyama.html",
+        "headline": "Spurs Hit 20 Threes, Rout Hawks 132-96 Without Wembanyama",
+        "word_count": 455
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Dylan Harper San Antonio Spurs"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 2-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Spurs 132, Hawks 96\n- Final: San Antonio 132, Atlanta 96, Sun. Dec. 27, 2026 [HIGH — ESPN, CBS News, TheScore]\n- Dylan Harper 26 points and 8 assists; Stephon Castle 24; Carter Bryant career-high 21 [HIGH]\n- Spurs made 20 three-pointers [HIGH — CBS Atlanta headline]\n- Spurs led 65-41 at halftime [MEDIUM]\n- Wembanyama out with a left ankle sprain suffered landing on Karl-Anthony Towns' foot in the Christmas win over New York; coach Mitch Johnson said he will be evaluated daily [HIGH — Yahoo, AP]\n- Spurs improved to 28-6, fifth straight win [HIGH]\n- No return date confirmed [HIGH]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Hornets Erase 22-Point Deficit, Beat Heat 129-123 Behind Brandon Miller's 33",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Charlotte rallied from 22 down in Miami for its fourth straight win; Miller was a perfect 9-of-9 at the line.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Down 22 in Miami. Won by 6.\n\nBrandon Miller scored 33 and went 9-for-9 at the line as the Hornets beat the Heat 129-123 for their fourth straight win. 🐝\n\n#Hornets #NBA #HoopHeroes",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "Recap / Comeback",
+          "hashtags": [
+            "#Hornets",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 179
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 1:00 PM ET\n\nThe Charlotte Hornets are quietly one of the hottest teams in the league.\n\nOn Sunday they erased a 22-point deficit to beat the Miami Heat 129-123, their fourth straight win. Brandon Miller scored 33 points and made all nine of his free throws. Grayson Allen added 24, Grant Williams 19 and Dennis Schroder 17.\n\nGiannis Antetokounmpo had 27 points and 10 rebounds for Miami, which has now lost three in a row. Charlotte improved to 13-18.\n\nIs this a real playoff push or a hot streak?",
+        "image_caption": "Window: 3:00 PM ET\nBrandon Miller: 33 points, 9-for-9 at the line, and a 22-point comeback. 🐝",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-hornets-rally-22-down-heat-brandon-miller-33.html",
+        "headline": "Hornets Erase 22-Point Deficit, Beat Heat 129-123 Behind Brandon Miller's 33",
+        "word_count": 387
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Brandon Miller Charlotte Hornets"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 3-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Hornets 129, Heat 123\n- Final: Charlotte 129, Miami 123, Sun. Dec. 27, 2026 [HIGH — ESPN, Yahoo, TheScore]\n- Charlotte trailed by 22 [HIGH]\n- Brandon Miller 33 points, 9-of-9 free throws [HIGH]\n- Grayson Allen 24, Grant Williams 19, Dennis Schroder 17 [MEDIUM]\n- Hornets' fourth straight win, 13-18 [HIGH]\n- Miami's third straight loss; Giannis Antetokounmpo 27 points, 10 rebounds [MEDIUM]\n- Venue not stated (sources conflict)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Knicks Beat Nets for 16th Straight Time, 115-106, to End Four-Game Skid",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Jalen Brunson and Mikal Bridges each scored 27 and New York closed on a 21-2 run; Brooklyn has not beaten the Knicks since Jan. 28, 2023.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Knicks 115, Nets 106.\n\nThat is 16 straight wins over Brooklyn. The Nets haven't beaten New York since Jan. 28, 2023.\n\nBrunson and Bridges scored 27 each, and the Knicks ended a four-game skid. #Knicks #NBA #HoopHeroes",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "Recap / Streak",
+          "hashtags": [
+            "#Knicks",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 217
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 3:00 PM ET\n\nSome rivalries are more one-sided than others.\n\nThe New York Knicks beat the Brooklyn Nets 115-106 at Madison Square Garden on Sunday, their 16th straight win over Brooklyn. The Nets have not beaten the Knicks since Jan. 28, 2023.\n\nJalen Brunson and Mikal Bridges each scored 27 points, and Karl-Anthony Towns had 24 points and 13 rebounds. New York closed the game on a 21-2 run in the fourth quarter to end a four-game losing streak.\n\nBrunson briefly appeared to hurt his right shoulder in a collision late in the second quarter, but he returned to the game.",
+        "image_caption": "Window: 5:00 PM ET\nKnicks 115, Nets 106. Sixteen straight over Brooklyn. 🗽",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-knicks-nets-16th-straight-brunson-bridges-27.html",
+        "headline": "Knicks Beat Nets for 16th Straight Time, 115-106, to End Four-Game Skid",
+        "word_count": 412
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Jalen Brunson New York Knicks"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 4-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Knicks 115, Nets 106\n- Final: New York 115, Brooklyn 106, Sun. Dec. 27, 2026, Madison Square Garden [HIGH — ABC/AP, CBS, Yahoo]\n- 16th straight Knicks win over Brooklyn; Nets last won Jan. 28, 2023 [HIGH]\n- Brunson 27, Bridges 27, Towns 24 points and 13 rebounds [HIGH]\n- 21-2 fourth-quarter run [MEDIUM]\n- Ended a four-game skid [HIGH]\n- Brunson collided with Noah Clowney late in the second quarter, appeared to hurt right shoulder, returned [HIGH — Yahoo, roundtable]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Cooper Flagg Becomes Youngest Ever With 40 Points and 15 Assists in Mavericks Win",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Flagg, 20, had 41 points and 15 assists in a 117-109 comeback over the Suns, a feat only Luka Doncic has done for Dallas.",
+      "posting_window": "4:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5-1",
+          "text": "Cooper Flagg: 41 points, 15 assists.\n\nAt 20, he is the youngest player in NBA history with a 40-and-15 game, per the NBA. The Mavericks beat the Suns 117-109 after trailing by 14. #MFFL #NBA #HoopHeroes",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "Milestone stat",
+          "hashtags": [
+            "#MFFL",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 202
+        },
+        {
+          "label": "Post 5-2",
+          "text": "Only two players in Mavericks history have had 40 points and 15 assists in a game: Luka Doncic (twice) and Cooper Flagg.\n\nFlagg did it at 20 years old. #MFFL #NBA",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "Milestone stat",
+          "hashtags": [
+            "#MFFL",
+            "#NBA"
+          ],
+          "char_count": 162
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 4:00 PM ET\n\nCooper Flagg is rewriting what a 20-year-old can do in the NBA.\n\nOn Saturday he scored 41 points with 15 assists as the Dallas Mavericks rallied from 14 down to beat the Phoenix Suns 117-109. He is the youngest player in NBA history with at least 40 points and 15 assists in a game, according to the NBA. Only Luka Doncic, twice, has done it before for Dallas.\n\nFlagg shot 13-of-23 from the field and 15-of-16 at the line. He also had six turnovers, a number he called \"terrible\" after the game. Three days earlier he had 39 points and 15 assists in a win at Sacramento.",
+        "image_caption": "Window: 6:00 PM ET\n41 points. 15 assists. 20 years old. Cooper Flagg made NBA history. 🏀",
+        "posting_time": "4:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-cooper-flagg-41-points-15-assists-youngest-nba-history.html",
+        "headline": "Cooper Flagg Becomes Youngest Player in NBA History With 40 Points and 15 Assists",
+        "word_count": 396
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Cooper Flagg Dallas Mavericks"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 5-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Mavericks 117, Suns 109\n- Final: Dallas 117, Phoenix 109, Sat. Dec. 26, 2026 [HIGH]\n- Cooper Flagg 41 points, 15 assists; youngest player in NBA history with 40+ points and 15+ assists, per the NBA [HIGH — Yahoo, NBC DFW, Bleacher Report]\n- Flagg is 20 [HIGH]\n- Only Mavs besides Flagg with 40+/15+ is Luka Doncic (twice) [HIGH]\n- 13-of-23 FG, 15-of-16 FT, 6 turnovers [HIGH]\n- Mavs trailed by 14 in third quarter, closed on 15-2 run, shot 56.3% [MEDIUM]\n- Daniel Gafford alley-oop from Flagg broke 109-109 tie with 1:29 left [MEDIUM]\n- Prior game: 39 points, 15 assists in 117-111 win at Sacramento [HIGH]\n- Fourth straight Mavs win [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}
