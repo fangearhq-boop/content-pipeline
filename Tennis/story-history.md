@@ -3,6 +3,66 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 28, 2026
+
+| 2026-12-28 | Six Kings Slam Semifinals Set: Djokovic Meets Zverev and Alcaraz Faces Musetti | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 27 Six Kings Slam opens) |
+| 2026-12-28 | Djokovic Confirms Adelaide for 2027 and Targets a Record 22nd Australian Open Appearance | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 26 Djokovic opens 2027 in Adelaide) |
+| 2026-12-28 | Andreeva Leads Adelaide Entry List While Hobart Posts an Early Field Ahead of the Australian Open | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-28 | Sinner Ruled Out of the 2027 Australian Open: Where His Knee Recovery Stands | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 26 Sinner return plan) |
+| 2026-12-28 | Beyond Djokovic: Davidovich Fokina, Cerundolo and Khachanov Fill Out the Adelaide Men's Field | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+
+## December 27, 2026
+
+| 2026-12-27 | Six Kings Slam Opens in Riyadh With Alcaraz and Djokovic Waiting in the Semifinals | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-27 | Brisbane International 2027: Sabalenka Eyes a Three-Peat as Swiatek Makes Her Debut | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-27 | United Cup 2027 Draw: Gauff, Noskova and Chwalinska Headline Perth and Sydney Groups | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 26 Swiatek skips United Cup) |
+| 2026-12-27 | Auckland Opens 2027 With Svitolina, Jovic and Eala, While Mensik Defends the Men's Title | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-27 | Alcaraz Plans a Lighter 2027 After His Wrist Injury and Skips Tour Events Before the Australian Open | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 24-26 Australian Open picture) |
+
+## December 26, 2026
+
+| 2026-12-26 | Jannik Sinner's Return Plan: Monte Carlo Is the Reported Target After Knee Surgery | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 24 Sinner knee recovery) |
+| 2026-12-26 | Novak Djokovic Opens 2027 in Adelaide, With Doha Reported Next | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-26 | Iga Swiatek Skips the United Cup for the First Time as Poland Leans on Chwalinska and Hurkacz | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-26 | Australian Open 2027 Picture: Alcaraz and Rybakina Defend, Sinner and Berrettini Are Out | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 24 Australian Open withdrawals) |
+| 2026-12-26 | Six Kings Slam Starts Sunday in Riyadh: What to Know Before Medvedev Opens | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 25 Six Kings Slam opens Sunday) |
+
+## December 25, 2026
+
+| 2026-12-25 | Six Kings Slam Opens Sunday in Riyadh: Start Times, Field and Who Plays When | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 24 Six Kings Slam start times) |
+| 2026-12-25 | United Cup 2027 Groups Set: Who Plays in Perth and Sydney | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-25 | Victoria Mboko's Comeback: Where Her Knee Recovery Stands Before the United Cup | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-25 | Emma Raducanu Set to End Injury Layoff at the United Cup as Britain Meets France and Australia | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-25 | Tennis' Class of 2026: Wawrinka, Monfils and Bautista Agut Among the Players Who Retired | T3 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+
+## December 24, 2026
+
+| 2026-12-24 | Six Kings Slam Opens Dec. 27 in Riyadh: Start Times, Field and What Changed | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 23 Six Kings Slam bracket shifts) |
+| 2026-12-24 | Four Australian Open Wildcards Confirmed: Dellavedova, Schoolkate, Inglis and Micic | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 23 Australian Open 2027 withdrawals) |
+| 2026-12-24 | Serena Williams and the Last Australian Open Wildcard: What Tennis Australia Has Said | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-24 | Brisbane International 2027: Rybakina, Andreeva and Sabalenka Lead a Loaded WTA Field | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |
+| 2026-12-24 | Jannik Sinner's Knee Recovery: What Is Known About His 2027 Return | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 22 Sinner return estimates) |
+
+## December 23, 2026
+
+| 2026-12-23 | Six Kings Slam Bracket Shifts Again: Reported Replacements Reshape the Dec. 27 Quarterfinals in Riyadh | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 18 Six Kings Slam nine days out) |
+| 2026-12-23 | Jack Draper Faces Australian Open Qualifying: No Wildcard, No Protected Ranking | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 19 Draper start-of-2027 return) |
+| 2026-12-23 | Australian Open 2027 Withdrawals: Who Is Out and Who Is Reported to Move Into the Men's Draw | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 21 Berrettini withdrawal) |
+| 2026-12-23 | Alex Eala Opens 2027 in Auckland: ASB Classic Commitment and a Reported Abu Dhabi Return | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 10 Eala Manila homecoming dilemma) |
+| 2026-12-23 | Joao Fonseca's 2027 Plan: Brisbane Debut, a Left Knee Issue and the Australian Open Target | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+
+---
+
+## December 22, 2026
+
+| 2026-12-22 | Hong Kong Tennis Open 2027: Bublik Defends, Ruud, Musetti, Rublev and Khachanov Headline the First Entries | T2 | X×1, FB, Article | Marcus Cole; NEW STORY |
+| 2026-12-22 | Sinner's Knee Recovery: What Is Known After the Nov. 24 Surgery and What Is Still Guesswork | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 18 Sinner Australian Open absence) |
+| 2026-12-22 | Alcaraz Skips Every Warm-Up Event Before Melbourne: Reported Exhibitions, a Second Training Block and a Jan. 8 Departure | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-22 | Ben Shelton and Juan Carlos Ferrero: What Is Known About the 2027 Coaching Partnership | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 5 2027 ATP coaching carousel) |
+| 2026-12-22 | Naomi Osaka Returns to Brisbane for the First Time Since 2024 as She Opens Her 2027 Season | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 19 Brisbane International 2027 field) |
+
+---
+
 ## December 21, 2026
 
 | 2026-12-21 | United Cup 2027 Groups Set: Gauff, Raducanu and Rune Headline the 18-Nation Field | T2 | X×1, FB, Article | Ryan Calloway; NEW STORY |

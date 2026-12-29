@@ -1,6 +1,22 @@
 # F1 Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-17 ✅ (Automated)
+## Current Run: 2026-12-26 ✅ (Automated)
+
+**Last run date:** 2026-12-26
+**Steps completed:** 1-13 (all content steps), WordPress BLOCKED (proxy: fanrumor.com not allowed), content-dashboards push BLOCKED (repo not in session scope)
+
+- Steps 1-9: ✅ 5 stories, 8 X posts, 5 FB posts, 5 articles
+- Step 10: ✅ verify-facts.py — 28 claims, HIGH: 51
+- Step 10b/13: ✅ compile-content-data / generate-review-dashboard — 28 items
+- Step 14b/c: ⚠️ postplanner exports — 0 posts (known parsing issue)
+- Step 14d: ⚠️ publish-unified-dashboard — push blocked (403)
+- Step 15: ⚠️ publish-to-wordpress — blocked (403 on fanrumor.com via agent proxy)
+
+**Stories:** 1 Ferrari TP search (Calloway), 2 Aston Martin Wheatley/Cowell (Cole), 3 Norris penalty review (Voss), 4 Haas Camara (Calloway), 5 2027 preview (Cole)
+
+---
+
+## Previous Run: 2026-12-17 ✅ (Automated)
 
 **Last run date:** 2026-12-17
 **Steps completed:** 1-13 (all content steps), WordPress BLOCKED (proxy policy), content-dashboards push BLOCKED (proxy policy)

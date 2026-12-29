@@ -1,0 +1,335 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-26",
+  "compiled_at": "2026-12-26T11:15:58.665085+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "8:00 AM ET",
+      "description": "Ferrari team principal search",
+      "type": "News"
+    },
+    {
+      "time": "10:00 AM ET",
+      "description": "Aston Martin leadership change",
+      "type": "News"
+    },
+    {
+      "time": "12:00 PM ET",
+      "description": "Norris penalty review rejected",
+      "type": "News"
+    },
+    {
+      "time": "2:00 PM ET",
+      "description": "Haas 2027 line-up",
+      "type": "News"
+    },
+    {
+      "time": "4:00 PM ET",
+      "description": "2027 season preview",
+      "type": "Preview"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Ferrari Wants \"Leadership, Not a Big Name\" as Team Principal Search Continues",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "CEO Benedetto Vigna, interim team principal, says Ferrari wants leadership rather than a big name, that the new boss will keep Vasseur's autonomy, and that chairman John Elkann will help make the final call. Massimo Rivola is the most-reported candidate; nothing is confirmed.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Ferrari's next team principal: \"leadership, not a big name,\" says CEO Benedetto Vigna.\n\nHe also says the new boss will keep the same autonomy Fred Vasseur had.\n\nNo successor has been named yet. 🔴\n\n#F1 #Ferrari",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#F1",
+            "#Ferrari"
+          ],
+          "char_count": 209
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Ferrari is weighing whether to split the general manager and team principal roles.\n\nChairman John Elkann will be directly involved in choosing Vasseur's successor, with the call expected before the 2027 opener.\n\n#Ferrari #F1",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#Ferrari",
+            "#F1"
+          ],
+          "char_count": 224
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 8:00 AM ET\n\nFerrari still doesn't have a permanent team principal, but CEO Benedetto Vigna has said a lot about what the Scuderia is looking for.\n\nVigna, who is serving as interim team principal after Fred Vasseur resigned on December 14, said Ferrari wants \"leadership, not a big name.\" He also said the next team principal will have the same autonomy Vasseur had. Chairman John Elkann will be directly involved in the selection, and Ferrari is evaluating whether to separate the general manager and team principal roles.\n\nNames are circulating. Massimo Rivola, the CEO of Aprilia Racing, is the one most often reported, and Christian Horner, Antonello Coletta and Andrea Stella have also been linked. None of that is confirmed. Jerome d'Ambrosio remains deputy team principal.\n\nFerrari wants the job filled before the 2027 season opener. Who should get the call?",
+        "image_caption": "Window: 1:00 PM ET\nFerrari's next team principal search: \"leadership, not a big name.\" The decision is expected before the 2027 opener. 🔴",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-ferrari-team-principal-search-vigna-leadership-not-big-name.html",
+        "headline": "Ferrari Wants 'Leadership, Not a Big Name' as Team Principal Search Continues",
+        "word_count": 497
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Benedetto Vigna Ferrari"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 1-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Ferrari team principal search\n- Vasseur resigned Dec. 14, 2026, citing personal reasons; CEO Benedetto Vigna interim [HIGH]\n- Vigna: \"leadership, not a big name\" [HIGH — Racer, Racingnews365]\n- Next team principal to have the same autonomy Vasseur had [HIGH — Racer, Yahoo, Scuderiafans]\n- Chairman John Elkann directly involved in selection; Vigna and Elkann make final decision [MEDIUM — Racer]\n- Ferrari evaluating separating the general manager and team principal roles [MEDIUM]\n- Permanent appointment intended before 2027 season opener [HIGH]\n- Massimo Rivola (Aprilia Racing CEO) most-reported candidate; offer reported by GPFans but unconfirmed; Horner, Coletta, Stella also linked [LOW — reports only, stated as unconfirmed]\n- Jerome d'Ambrosio remains deputy team principal [HIGH]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Aston Martin Names Jonathan Wheatley Team Principal as Cowell Exits",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Wheatley becomes Aston Martin team principal on Jan. 1, 2027. Andy Cowell leaves at the end of December and David George joins as technical director for power unit integration, with a focus on the Honda relationship.",
+      "posting_window": "10:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Jonathan Wheatley becomes Aston Martin team principal on Jan. 1.\n\nAndy Cowell leaves at the end of December. David George joins as technical director for power unit integration, with the Honda relationship his focus.\n\n#F1 #AstonMartin",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#F1",
+            "#AstonMartin"
+          ],
+          "char_count": 234
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Aston Martin's 2027 reset:\n\nNew team principal: Jonathan Wheatley\nNew power unit integration chief: David George\nNew Managing Director of Performance and Technical: Enrico Cardile\n\nBig changes before a big year. 🟢 #AstonMartinF1 #F1",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#AstonMartinF1",
+            "#F1"
+          ],
+          "char_count": 232
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 10:00 AM ET\n\nAston Martin is overhauling its leadership heading into 2027.\n\nThe team announced on December 21 that Jonathan Wheatley will become team principal on January 1, 2027. Andy Cowell is leaving the team at the end of December, and Aston Martin did not give a reason. Enrico Cardile moves into the role of Managing Director of Performance and Technical.\n\nDavid George also joins in January as Technical Director of Power Unit Integration and Performance, reporting to Cardile. His main job is the relationship with Honda, including integration work aimed at improving power output and reliability.\n\nA new boss, a new power unit lead and a new structure, all before the first pre-season test. Can Aston Martin turn the reshuffle into progress?",
+        "image_caption": "Window: 3:00 PM ET\nJonathan Wheatley takes over as Aston Martin team principal on January 1. 🟢",
+        "posting_time": "10:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-aston-martin-wheatley-team-principal-cowell-exits.html",
+        "headline": "Aston Martin Names Jonathan Wheatley Team Principal as Andy Cowell Exits",
+        "word_count": 460
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Jonathan Wheatley Aston Martin"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 2-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Aston Martin\n- Jonathan Wheatley becomes team principal Jan. 1, 2027 [HIGH — Formula1.com, Motorsport Week]\n- Enrico Cardile becomes Managing Director of Performance and Technical [MEDIUM]\n- Andy Cowell leaves at end of December [HIGH]; no reason given [HIGH]\n- David George joins January 2027 as Technical Director of Power Unit Integration & Performance, reporting to CTO Cardile; focus on Honda relationship [HIGH]\n- Announced Dec. 21, 2026 [HIGH]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "McLaren Fail to Overturn Norris Penalty — Red Bull Keep Third by One Point",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "The stewards rejected McLaren's right-of-review petition over Lando Norris's five-second Abu Dhabi penalty, leaving Red Bull third in the constructors' standings, 485 points to 484.",
+      "posting_window": "12:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "McLaren's bid to overturn Lando Norris's Abu Dhabi penalty has been rejected by the stewards.\n\nRed Bull keeps third in the constructors' championship: 485 points to McLaren's 484.\n\nOne point. 😬\n\n#F1 #McLaren #RedBull",
+          "posting_time": "12:00 PM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#F1",
+            "#McLaren",
+            "#RedBull"
+          ],
+          "char_count": 216
+        },
+        {
+          "label": "Post 3-2",
+          "text": "McLaren says it will keep working with the FIA for clarification and consistency in future incidents.\n\nThe Norris five-second penalty stands, and so does Red Bull's one-point edge for P3. #F1 #McLaren",
+          "posting_time": "12:00 PM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#F1",
+            "#McLaren"
+          ],
+          "char_count": 200
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 12:00 PM ET\n\nMcLaren's attempt to overturn Lando Norris's five-second penalty from the Abu Dhabi Grand Prix has failed.\n\nThe stewards rejected McLaren's right-of-review petition. The team had pointed to footage from Norris's 360-degree onboard camera, but the stewards did not find it significant. The result is that Red Bull keeps third place in the constructors' championship with 485 points, one point ahead of McLaren's 484.\n\nMcLaren said it will continue to work with the FIA to seek clarification and greater consistency for drivers, teams and stewards in future incidents.\n\nOne point. One penalty. A lot of prize money and prestige. Was the right call made?",
+        "image_caption": "Window: 2:00 PM ET\nRed Bull finishes third in the constructors' championship, one point ahead of McLaren. 485 to 484.",
+        "posting_time": "12:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-mclaren-fail-overturn-norris-penalty-red-bull-keep-third.html",
+        "headline": "McLaren Fail to Overturn Norris Penalty as Red Bull Keep Third by One Point",
+        "word_count": 439
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Lando Norris McLaren"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 3-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Norris penalty\n- Stewards rejected McLaren's right-of-review petition over Norris's five-second Abu Dhabi GP penalty [HIGH — ESPN, TSN, Sky]\n- Red Bull third in constructors', 485 points to McLaren's 484 [HIGH — ESPN, TSN]\n- Penalty related to leaving the track and gaining an advantage in a battle with George Russell [MEDIUM]\n- McLaren cited 360-degree onboard camera footage; stewards found it not significant [MEDIUM]\n- McLaren said it will continue to engage with the FIA for clarification and consistency [HIGH]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Haas Completes 2027 Grid With Bearman and Rookie Rafael Camara",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Camara replaces Esteban Ocon at Haas alongside Oliver Bearman, completing the 22-driver 2027 grid with a single full-time rookie.",
+      "posting_window": "2:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Haas is set for 2027: Oliver Bearman stays, and Ferrari academy driver Rafael Camara replaces Esteban Ocon.\n\nCamara will be the only full-time rookie on the grid. 🏁\n\n#F1 #Haas",
+          "posting_time": "2:00 PM ET",
+          "tweet_type": "News",
+          "hashtags": [
+            "#F1",
+            "#Haas"
+          ],
+          "char_count": 175
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 2:00 PM ET\n\nHaas has confirmed its 2027 driver line-up: Oliver Bearman stays, and Ferrari academy driver Rafael Camara joins on a multi-year deal to replace Esteban Ocon.\n\nCamara leads the F2 championship and stood in for Ocon in the final two rounds of 2026. He is set to be the only full-time rookie on the 2027 grid, and the signing completes the 22-driver, 11-team lineup. Bearman scored 23 of Haas's 31 points in 2026.\n\nHow will the rookie fare against Bearman?",
+        "image_caption": "Window: 4:00 PM ET\nRafael Camara joins Oliver Bearman at Haas for 2027. 🏁",
+        "posting_time": "2:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-haas-confirm-rafael-camara-bearman-2027-line-up.html",
+        "headline": "Haas Completes 2027 Line-Up With Rookie Rafael Camara Alongside Oliver Bearman",
+        "word_count": 451
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Oliver Bearman Haas"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 4-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Haas\n- Rafael Camara replaces Esteban Ocon at Haas for 2027; multi-year deal; Ferrari academy driver leading F2 [HIGH — ESPN, PlanetF1]\n- Oliver Bearman remains; scored 23 of Haas's 31 points in 2026 [MEDIUM — Racingnews365]\n- Camara stood in for Ocon in final two rounds of 2026 [MEDIUM — ESPN]\n- Camara is the only full-time rookie on the 2027 grid; 22 drivers, 11 teams [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "2027 Season Preview — Single Bahrain Test Feb. 24-27, Opener Mar. 12-14",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "F1 returns to one four-day pre-season test in Bahrain before the Bahrain Grand Prix, with leadership changes at Ferrari and Aston Martin the main storyline.",
+      "posting_window": "4:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "2027 F1 pre-season testing: Bahrain, Feb. 24-27. One test. Four days.\n\nThe Bahrain Grand Prix follows Mar. 12-14.\n\nFerrari and Aston Martin both head into the year in leadership transition. #F1",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "Preview",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 193
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 4:00 PM ET\n\nThe 2027 Formula 1 season is closer than it feels.\n\nPre-season testing runs at the Bahrain International Circuit from February 24 to 27, a single four-day test rather than the two sessions used in 2026. The Bahrain Grand Prix follows March 12 to 14.\n\nThe grid is essentially set at 22 drivers across 11 teams, with Rafael Camara the only full-time rookie. The big questions are off the track: who will run Ferrari, and how will Aston Martin's new leadership change its fortunes?\n\nWhat are you most looking forward to in 2027?",
+        "image_caption": "Window: 5:00 PM ET\nTesting starts February 24 in Bahrain. The 2027 season is on its way. 🏁",
+        "posting_time": "4:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-2027-f1-season-preview-bahrain-testing-leadership-changes.html",
+        "headline": "2027 F1 Season Preview: One Bahrain Test, a Settled Grid and Leadership Questions",
+        "word_count": 459
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Formula 1 Bahrain"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 5-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 preview\n- Pre-season testing: Bahrain International Circuit, Feb. 24-27, 2027, four days, single test [HIGH — multiple]\n- Bahrain Grand Prix Mar. 12-14, 2027 [HIGH — Sky, multiple]\n- Max Verstappen narrowly topped Forbes' 2026 earnings list ($72.5M vs Hamilton $71.5M) [MEDIUM — not used]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

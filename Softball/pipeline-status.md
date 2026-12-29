@@ -1,5 +1,13 @@
 # Softball Pipeline Status
 
+## Pipeline Run: 2026-12-29
+- **Date**: 2026-12-29
+- **Steps Completed**: Full pipeline (Steps 1-15) — offseason, thin news. 5 stories (Davis no reported destination; portal by the numbers per Dec 8 tracker; Texas back-to-back WCWS look-back; Japan won All-Star Series 2-1; AUSL Brewers/Ryan Sanders investment). Articles by Emily Rawlings/Jordan Reeves/Sarah Mitchell/Emily Rawlings/Jordan Reeves. verify-facts, compile (5 stories, 7 tweets, 5 articles), dashboard, PostPlanner exports (standard + TOBI) done. All tweets under 280.
+- **WordPress**: BLOCKED — fanrumor.com:443 rejected by agent proxy (403). Articles NOT published as drafts; re-run publish-to-wordpress.py manually.
+- **Dashboard Published**: push failed (content-dashboards not authorized — known restriction)
+- **Source caveats**: Portal counts MEDIUM (single tracker; Dec 17 files said 149). Japan series middle-game numbering conflicts across sources and was omitted.
+- **DATA ERROR FLAG**: Pipeline files for Dec 8-17 attribute Teagan Kavan (2x WCWS MOP) to Oklahoma. 2026 WCWS reporting (MLB.com etc.) shows Kavan pitched for Texas. Also Dec 17 "Arizona frontrunner" Davis claims were not re-verified on Dec 29. Review earlier published/scheduled content.
+
 ## Pipeline Run: 2026-12-22
 - **Date**: 2026-12-22
 - **Steps Completed**: Full pipeline except WordPress publish — research (WebSearch; 5 stories; verified facts only: Texas Tech promoted Tara Archibald co-head coach Nov 17 (staff directory)/Glasco extension through 2030 MEDIUM; Texas Tech hired Cottrill+Pendley Jul 27; Texas beat Texas Tech 4-1 in WCWS G2 Jun 4, Kavan first 2x WCWS MOP; Saint Leo DII champs 5-2 over McKendree Jun 3, 54-3-1; Big 12 2027 schedule Mar 11–May 8, tourney May 13-15 Devon Park), brief, notes, analysis, X posts (6, all under 280), FB posts (5), image concepts (6), manifest, articles (5; Emily Rawlings/Jordan Reeves/Sarah Mitchell/Emily Rawlings/Jordan Reeves), fact-check, compile, dashboard (26 items), PostPlanner exports (6 posts + TOBI).

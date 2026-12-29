@@ -1808,3 +1808,42 @@ Tracking published stories to avoid repeats and maintain coverage breadth.
 - **Key facts:** Sigg secured final PGA Tour card at Q-School (last day Dec 13); Rico Hoey Q-School medalist; LPGA 2027 prize fund $147M (up $10M from 2026); Scheffler POY expected (5th straight record); landmark year for LIV Golf collapse
 - **Byline:** Jake Torres
 - **Status:** NEW
+
+---
+
+## 2026-12-26
+
+### STORY 1: PGA Tour Trims 2027 Fall Schedule to Six Events Ahead of 2028 Two-Tier Model
+- **Tier:** 1
+- **Category:** PGA Tour / 2027 Fall Schedule / 2028 Championship Series / Challenger Series
+- **Key facts:** Six events (Biltmore Asheville to RSM Classic); Austin Championship and Mexico Open dropped; top 95 earn Championship Series status
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Tiger Woods Takes Career Money Exemption for 2027
+- **Tier:** 1
+- **Category:** Tiger Woods / PGA Tour / Hero World Challenge / U.S. Open Pebble Beach
+- **Key facts:** Activated exemption Dec 23; last of 19 finishers at Hero (12-over 300); not exempt for 2027 U.S. Open; USGA exemption expected per reports
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: David and Brady Duval Win PNC Championship With Final-Round 59
+- **Tier:** 2
+- **Category:** PNC Championship / David Duval / Brady Duval / Henrik Stenson
+- **Key facts:** 27-under 117; won by three; final round 59; Woods family absent 2nd straight year
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: TGL Season 3 Opens Sunday With Woods, McIlroy and Koepka
+- **Tier:** 2
+- **Category:** TGL / Tiger Woods / Rory McIlroy / Brooks Koepka / Motor City
+- **Key facts:** Dec 27 doubleheader at SoFi Center; Boston Common vs Motor City 1pm ET; Jupiter Links vs Los Angeles GC 3pm ET; five-player rosters
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: 2027 Golf Outlook — PGA Tour Leaves Hawaii, LPGA Opens Feb. 1, LIV Is Gone
+- **Tier:** 2
+- **Category:** PGA Tour / LPGA / LIV Golf / 2027 Calendar
+- **Key facts:** No Hawaii events (first time in 56 years); AmEx Jan 21-24; LPGA 33 events $147M, opens Feb 1-7 Lake Nona; LIV no 2027 events
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP (2026-12-17 LIV collapse)

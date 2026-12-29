@@ -3,6 +3,50 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2026-12-29
+
+### Story 1: Saylor Davis — Still No Reported Destination
+- **Date:** 2026-12-29
+- **Tier:** 1
+- **Classification:** FOLLOW UP
+- **Angle:** Davis entered portal Dec 1, three years eligibility; no commitment found in reporting reviewed Dec 29.
+- **Content Produced:** Article (article-01, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:** Commitment announcement
+
+### Story 2: December Portal By the Numbers
+- **Date:** 2026-12-29
+- **Tier:** 1
+- **Classification:** FOLLOW UP
+- **Angle:** collegesoftball.app tracker (Dec 8): 147 entries / 142 committed / 4 in portal / 1 withdrawn; counts conflict across trackers. Next window June 14-28, 2027.
+- **Content Produced:** Article (article-02, Jordan Reeves), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:** Final tally
+
+### Story 3: Texas Went Back-to-Back — 2026 WCWS Look Back
+- **Date:** 2026-12-29
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Texas swept Texas Tech 7-3, 4-1; Kavan first back-to-back MOP.
+- **Content Produced:** Article (article-03, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:** January preseason polls
+
+### Story 4: Japan Takes the 2026 All-Star Series
+- **Date:** 2026-12-29
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** USA won opener 11-7 (11 inn); Japan won series 2-1, 7-5 on Nov 22 in Naha.
+- **Content Produced:** Article (article-04, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:** 2027 international schedule
+
+### Story 5: AUSL Adds MLB Money
+- **Date:** 2026-12-29
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Brewers + Ryan Sanders Baseball investment (June 4); six teams; ESPN 50 games/yr.
+- **Content Produced:** Article (article-05, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:** 2027 AUSL schedule
+
+---
+
 ## Pipeline Run: 2026-12-17
 
 ### Story 1: Saylor Davis — The Wait Continues After the Portal Closes

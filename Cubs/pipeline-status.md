@@ -1,6 +1,21 @@
-# Cubs Pipeline Status — Updated 2026-12-22
+# Cubs Pipeline Status — Updated 2026-12-28
 
 ## Latest Run
+- **Date:** 2026-12-28 (Monday — Off day, MLB Lockout Day 27). SILENT DAY.
+- **Stories:** 0 | **X posts:** 0
+- **Status:** ✅ Complete. 07-content-data.json valid (empty stories). Dashboards generated.
+- **Insights applied (snapshot 2026-12-17T08:30Z, 11 findings, 11 days stale):** none actionable — no drafts produced. Documented in 02-story-analysis.md.
+- **Note:** No source <24h verifiable; no new bargaining since Dec 17. Cubs front-office-priorities item (ESPN via Cubbies Crib) held back: date unverified. bleachernation.com / cubbiescrib.com not fetchable from this session (network allowlist). Prompt's `compile-content-data.py Cubs cubs-content DATE` syntax is outdated; actual CLI is `--niche Cubs DATE`.
+
+## Previous Run
+## Latest Run
+- **Date:** 2026-12-24 (Thursday, Christmas Eve — Off day, MLB Lockout Day 23). SILENT DAY.
+- **Stories:** 0 | **X posts:** 0
+- **Status:** ✅ Complete. 07-content-data.json valid (empty stories).
+- **Insights applied (snapshot 2026-12-17T08:30Z, 11 findings, 7 days stale):** none actionable — no drafts produced. Documented in 02-story-analysis.md.
+- **Note:** No source <24h; no new bargaining since Dec 17. MLB reply to House Democrats not yet published.
+
+## Previous Run
 - **Date:** 2026-12-22 (Tuesday — Off day, MLB Lockout Day 21). SILENT DAY.
 - **Stories:** 0 | **X posts:** 0
 - **Status:** ✅ Complete. 07-content-data.json valid (empty stories, same as 12-20). Dashboards generated.
@@ -736,3 +751,23 @@
 ## 2026-12-21 — 2 stories, 2 X posts (insights-tuned)
 - Off day, lockout Day 20. Insights snapshot 2026-12-17 (stale 4 days): applied evening-only, emoji first line, ALL CAPS, stat, recap_longform, 1 hashtag (overrides "3 hashtags" rule — flagged).
 - sports.yahoo.com not fetchable from session; Hummel Triple-A stat line single-sourced. Compile warns recap >280 chars (intentional X Premium long post, as 12-18/12-19).
+
+## 2026-12-23 — 2 stories, 2 X posts (insights-tuned)
+- Off day, lockout Day 22. Insights snapshot 2026-12-17 (stale 6 days): applied evening-only, emoji first line, ALL CAPS, stat, 1 hashtag (overrides "3 hashtags" rule — flagged).
+- Recap kept <=280 chars (hard rule) instead of >280 long-post precedent — flagged. bleachernation.com not fetchable (allowlist); Bolton details from search summaries, ERA omitted.
+
+## 2026-12-25 — 0 stories, 0 X posts (insights-tuned, none drafted)
+- Off day, lockout Day 24. Insights snapshot 2026-12-17 (stale 8 days), 11 findings read; nothing drafted so none applied. Zero-post compile valid. 10 queries, no fresh news.
+
+## 2026-12-26 — 0 stories, 0 X posts (insights-tuned, none drafted)
+- Off day, lockout Day 25. Insights snapshot 2026-12-17 (stale 9 days), 11 findings read; nothing drafted so none applied. Zero-post compile valid. 6 queries, no fresh news (fewer than the 10 prompt minimum — search index returned nothing dated).
+- requirements.txt missing in repo (pip install failed, harmless). Scripts need `--niche Cubs`.
+
+## 2026-12-27 — 1 story, 1 X post (insights-tuned)
+- Off day, lockout Day 26. Insights snapshot 2026-12-17 (stale 10 days), 11 findings read: applied evening slot (6:00 PM CT), emoji first line, ALL CAPS, stat; not applied: 260+ length (would be padding), hashtag_count=1 (prompt's exactly-3 rule followed — conflict flagged; earlier runs used 1).
+- bleachernation.com / mlbtraderumors.com not fetchable (network allowlist); payroll figure ($224.75M) from search snippet of BN 12-26, attributed in tweet; Spotrac shows ~$218.6M. MEDIUM confidence.
+- requirements.txt missing (harmless). Scripts need `--niche Cubs`. Validation clear, 07-content-data.json parses.
+
+## 2026-12-29 — 1 story, 1 X post (insights-tuned)
+- Off day, lockout Day 28. Insights snapshot 2026-12-17 (stale 12 days): applied evening slot (6:00 PM CT), emoji first line, ALL CAPS, stat; not applied: 260+ length (padding), hashtag_count=1 (prompt's exactly-3 rule followed — conflict flagged).
+- nbcsports/heavy/forbes not fetchable (allowlist); Sanchez 6-foot-6 and K totals from search snippets, MEDIUM. series-context/insights snapshots not refreshed since 12-17 — game-monitor writer may be stalled. requirements.txt missing (harmless).

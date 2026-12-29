@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-27",
+  "compiled_at": "2026-12-27T09:09:33.259726+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Cubs Payroll Check-In — Room Under the Tax Line (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "~$224.75M luxury-tax payroll vs $247M line; rotation arm + CBA uncertainty kicker.",
+      "posting_window": "6:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "💰 PAYROLL CHECK: Bleacher Nation puts the Cubs' 2027 luxury-tax payroll at $224.75M, roughly $22M under the $247M line.\n\nThat's room for a real rotation arm, if the new CBA keeps a tax at all. Lockout Day 26.\n\n#Cubs #MLB #Lockout",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs",
+            "#MLB",
+            "#Lockout"
+          ],
+          "char_count": 229
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 1,
+    "x_posts_count": 1,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

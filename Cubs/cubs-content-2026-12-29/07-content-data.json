@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-29",
+  "compiled_at": "2026-12-29T09:09:42.129128+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Cubs Sign RHP Franklin Sanchez (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "Lockout-proof minors deal; 167 K in 133 1/3 MiLB IP; 6-foot-6.",
+      "posting_window": "6:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "🔥 SIGNED: Cubs add RHP Franklin Sanchez, 26, on a minor league deal.\n\nThe 6-foot-6 righty has 167 STRIKEOUTS in 133 1/3 minor league innings. Cheap arm, real upside, no lockout problem. Day 28.\n\n#Cubs #MLB #Lockout",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs",
+            "#MLB",
+            "#Lockout"
+          ],
+          "char_count": 214
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 1,
+    "x_posts_count": 1,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

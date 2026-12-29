@@ -1,0 +1,336 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-26",
+  "compiled_at": "2026-12-26T11:13:12.695147+00:00",
+  "niche": {
+    "brand_name": "Hoop Heroes",
+    "brand_short": "HH",
+    "content_prefix": "nba-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "9:00 AM ET",
+      "description": "Christmas Day recaps: Spurs-Knicks, Celtics-Heat",
+      "type": "Recap"
+    },
+    {
+      "time": "11:00 AM ET",
+      "description": "LeBron/Bronny and 76ers comeback",
+      "type": "Recap"
+    },
+    {
+      "time": "1:00 PM ET",
+      "description": "Jokic triple-double",
+      "type": "Milestone"
+    },
+    {
+      "time": "4:00 PM ET",
+      "description": "Thunder-Wolves, Saturday lookahead",
+      "type": "Recap"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Wembanyama Scores 41 as Spurs Edge Knicks 93-91 in Christmas Finals Rematch",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Wembanyama scored 18 of his 41 points in the fourth quarter as San Antonio held off a late New York rally at Madison Square Garden and improved to an NBA-best 27-6.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "41 points. 13 rebounds. 18 in the fourth quarter.\n\nVictor Wembanyama carried the Spurs past the Knicks 93-91 in a Christmas Finals rematch at MSG.\n\nSan Antonio is 27-6, the best record in the NBA. 🔥\n\n#GoSpursGo #NBA #HoopHeroes",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "Recap",
+          "hashtags": [
+            "#GoSpursGo",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 227
+        },
+        {
+          "label": "Post 1-2",
+          "text": "The Spurs led by 16. The Knicks tied it at 79.\n\nThen Wemby took over. 19 made free throws, a four-point play that sent Towns to the bench with six fouls, and a 93-91 win.\n\nChristmas belongs to San Antonio. #GoSpursGo #NBA",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "Recap",
+          "hashtags": [
+            "#GoSpursGo",
+            "#NBA"
+          ],
+          "char_count": 221
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 9:00 AM ET\n\nChristmas Day at Madison Square Garden gave us an NBA Finals rematch, and Victor Wembanyama made sure it was worth the wait.\n\nWembanyama finished with 41 points and 13 rebounds, including 18 in the fourth quarter, as the San Antonio Spurs held off the New York Knicks 93-91. San Antonio led by 16 before New York rallied to tie the game at 79-all.\n\nThe game turned late. Wembanyama hit a four-point play that sent Karl-Anthony Towns to the bench with his sixth foul, and he made 19 free throws on the night to keep New York at arm's length. Jalen Brunson led the Knicks with 32 points.\n\nThe win improved the Spurs to 27-6, the best record in the NBA. Where do they rank among the title favorites right now?",
+        "image_caption": "Window: 1:00 PM ET\n41 points, 13 rebounds and the win in a Finals rematch. Victor Wembanyama and the 27-6 Spurs own the NBA's best record. 🏆",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-wembanyama-41-spurs-knicks-christmas-finals-rematch.html",
+        "headline": "Wembanyama Scores 41 as Spurs Hold Off Knicks 93-91 in Christmas Finals Rematch",
+        "word_count": 504
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Victor Wembanyama San Antonio Spurs"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 1-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Spurs 93, Knicks 91\n- Final: San Antonio 93, New York 91, Madison Square Garden, Fri. Dec. 25, 2026 [HIGH — ESPN, NBA.com, Yahoo]\n- Wembanyama 41 points, 13 rebounds [HIGH]\n- 18 of his points came in the fourth quarter [MEDIUM — NewsBreak/Yahoo summaries]\n- 19 free throws made [HIGH — multiple recaps; attempts reported as 22 by two outlets and 24 by one, so attempts are not used]\n- Spurs led by 16; Knicks tied it at 79-79 [MEDIUM]\n- Karl-Anthony Towns fouled out after Wembanyama's four-point play [HIGH — Bleacher Report, Hoops Wire]\n- Jalen Brunson 32 points for New York [HIGH]\n- Spurs improve to 27-6, the NBA's best record [HIGH — Fox News, Yahoo]\n- First meeting since the NBA Finals [HIGH — ESPN, IBTimes]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Celtics Rout Heat 131-85 — Biggest Christmas Blowout Since 1960",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Boston won by 46, the second-largest margin in NBA Christmas history, for an 11th straight win. Jayson Tatum passed Bob Cousy as Boston's all-time Christmas scoring leader.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Celtics 131, Heat 85.\n\nThat 46-point margin is the second-largest in NBA Christmas history. Only the 1960 Syracuse Nationals won by more.\n\nBoston has won 11 straight. 🍀\n\n#Celtics #NBA #HoopHeroes",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "Recap / Record",
+          "hashtags": [
+            "#Celtics",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 195
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Jayson Tatum: 30 points, 9 assists, 4 steals. Didn't play the fourth quarter.\n\nHe also passed Bob Cousy as the Celtics' all-time Christmas Day scoring leader.\n\nMerry Christmas, Boston. #Celtics #NBA",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "Recap / Record",
+          "hashtags": [
+            "#Celtics",
+            "#NBA"
+          ],
+          "char_count": 198
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 9:00 AM ET\n\nThe Boston Celtics gave their home crowd a Christmas gift nobody saw coming: a 131-85 demolition of the Miami Heat.\n\nThe 46-point margin is the second-largest in NBA Christmas Day history. Only the Syracuse Nationals' 162-100 win over the Knicks in 1960 was bigger. Boston outscored Miami in every quarter, built a lead as large as 50 points and knocked down 21 three-pointers.\n\nJayson Tatum led the way with 30 points, nine assists and four steals, and he sat out the entire fourth quarter. Along the way he passed Bob Cousy as the Celtics' all-time leading scorer on Christmas Day.\n\nThe win was Boston's 11th in a row. Is anyone in the East going to stop this team?",
+        "image_caption": "Window: 12:00 PM ET\nCeltics 131, Heat 85. A 46-point Christmas blowout and 11 straight wins. 🍀",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-celtics-131-heat-85-biggest-christmas-blowout-since-1960.html",
+        "headline": "Celtics Rout Heat 131-85 in Biggest Christmas Blowout Since 1960",
+        "word_count": 476
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Jayson Tatum Boston Celtics"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 2-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Celtics 131, Heat 85\n- Final: Boston 131, Miami 85, TD Garden, Dec. 25 [HIGH]\n- Margin of 46 points: second-largest in NBA Christmas history, behind Syracuse's 162-100 win over the Knicks in 1960 [HIGH — NBA.com, Yahoo, Houston Chronicle]\n- Quarter scores: Boston 33-27-33-38; Miami 24-17-18-26 [HIGH — NBA.com game summary]\n- Lead reached 50 [HIGH — multiple]\n- Tatum 30 points, 9 assists; sat out the entire fourth quarter [HIGH]\n- Tatum passed Bob Cousy as Boston's Christmas Day scoring leader [HIGH — Yahoo, hardwoodhoudini, boston.com; career totals differ by source so not stated]\n- Boston 11th straight win [HIGH]\n- Boston made 21 threes [HIGH]\n- Erik Spoelstra's nine-game Christmas winning streak ended [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "LeBron Wins in L.A. Return — 76ers Rally Past Lakers 126-104, and He Guards Bronny",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Philadelphia overcame a 15-point deficit and outscored the Lakers 31-16 in the fourth. LeBron James (24 pts, 12 reb, 6 ast) played a record 21st Christmas game and shared the floor with son Bronny in an NBA first.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "LeBron James in Los Angeles, in a Sixers jersey, on Christmas.\n\n24 points, 12 rebounds, 6 assists. Philadelphia trailed by 15 and won 126-104.\n\nHis record 21st Christmas game. Quite a way to come home. #Sixers #NBA #HoopHeroes",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "Recap / Milestone",
+          "hashtags": [
+            "#Sixers",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 226
+        },
+        {
+          "label": "Post 3-2",
+          "text": "LeBron vs. Bronny.\n\nIn the fourth quarter, LeBron and Bronny James became the first father and son to play against each other in an NBA game. Bronny checked him. The fadeaway missed.\n\nHistory. 👀 #Sixers #LakeShow #NBA",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "Recap / Milestone",
+          "hashtags": [
+            "#Sixers",
+            "#LakeShow",
+            "#NBA"
+          ],
+          "char_count": 217
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 11:00 AM ET\n\nLeBron James came home for Christmas wearing the wrong uniform, and he still got the last word.\n\nIn his first game back in Los Angeles since signing with the Philadelphia 76ers, James scored 24 points with 12 rebounds and six assists in Philadelphia's 126-104 win over the Lakers. It was his record 21st Christmas Day game. The 76ers overcame a 15-point deficit and outscored Los Angeles 31-16 in the fourth quarter, with Joel Embiid out and Luka Doncic sidelined by illness on the other side.\n\nLate in the game, Sixers coach Nick Nurse sent LeBron back in, and Bronny James checked his father. LeBron's fadeaway missed, but the two became the first father and son to play against each other in an NBA game.\n\nTyrese Maxey added 29 points for Philadelphia.",
+        "image_caption": "Window: 3:00 PM ET\nLeBron vs. Bronny. A first in NBA history, on Christmas Day. 👀",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-03-lebron-james-76ers-rally-past-lakers-126-104-bronny.html",
+        "headline": "LeBron James and 76ers Rally Past Lakers 126-104 as LeBron Faces Bronny",
+        "word_count": 436
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "LeBron James Philadelphia 76ers"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 3-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "76ers 126, Lakers 104\n- Final: Philadelphia 126, Los Angeles 104, Dec. 25 [HIGH — ESPN]\n- LeBron James 24 points, 12 rebounds, 6 assists; his 21st Christmas game, a record [HIGH — ESPN, AP]\n- First game back in Los Angeles since signing with Philadelphia [HIGH]\n- Tyrese Maxey 29 points [MEDIUM — single outlet]\n- 76ers overcame 15-point deficit, outscored L.A. 31-16 in the fourth [MEDIUM — NBC Sports Philadelphia]\n- Joel Embiid and Luka Doncic (illness) did not play [HIGH — Yahoo, AP]\n- LeBron and Bronny became the first father and son to play against each other in an NBA game; Nurse checked LeBron in at 4:44, Bronny checked him with 4:30 left, LeBron's fadeaway missed [HIGH — AP, NBA.com, Yahoo]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Jokic Posts 205th Triple-Double as Nuggets Beat Warriors 116-108",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Jokic (22 pts, 14 reb, 14 ast) recorded his third Christmas triple-double, second all-time behind Oscar Robertson, and sits four shy of Westbrook's career record of 209.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "22 points. 14 rebounds. 14 assists. On 13 shots.\n\nNikola Jokic's 205th career triple-double lifts Denver past Golden State 116-108.\n\nThird on Christmas, second all-time behind Oscar Robertson. Four shy of Westbrook's 209. 🃏\n\n#MileHighBasketball #NBA #HoopHeroes",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "Milestone stat",
+          "hashtags": [
+            "#MileHighBasketball",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 261
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 1:00 PM ET\n\nNikola Jokic made a Christmas night in San Francisco look routine.\n\nHe finished with 22 points, 14 rebounds and 14 assists on just 13 shots as the Denver Nuggets beat the Golden State Warriors 116-108. It was the 205th regular-season triple-double of his career and his third on Christmas Day, which moves him second all-time on that list behind Oscar Robertson, who has four.\n\nJamal Murray scored 27 points, and when Stephen Curry's three-pointer with 6:52 left cut the lead to 103-92, Murray answered to steady Denver. Curry finished with 23.\n\nRussell Westbrook's career record is 209 triple-doubles. Jokic is four away. How long until he catches him?",
+        "image_caption": "Window: 2:00 PM ET\n205 career triple-doubles and counting. Four more ties Westbrook. 🃏",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-jokic-205th-triple-double-nuggets-warriors-116-108.html",
+        "headline": "Jokic Posts 205th Triple-Double as Nuggets Beat Warriors 116-108 on Christmas",
+        "word_count": 468
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Nikola Jokic Denver Nuggets"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 4-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Nuggets 116, Warriors 108\n- Final: Denver 116, Golden State 108, San Francisco, Dec. 25 [HIGH]\n- Jokic 22 points, 14 rebounds, 14 assists on 13 shots; 205th career regular-season triple-double [HIGH — ABC/AP, Chronicle]\n- Third Christmas triple-double, second all-time behind Oscar Robertson (four) [HIGH — Yahoo, Yardbarker]\n- Westbrook's career record is 209 [HIGH — Yardbarker]\n- Jamal Murray 27 points on 9-of-24 [HIGH — AP, CBS; one Yahoo snippet claiming 39 is treated as an error]\n- Stephen Curry 23 points; his three with 6:52 left cut Denver's lead to 103-92 [HIGH]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "SGA, McCain Both Top 30 as Thunder Beat Wolves 114-107",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Short-handed Oklahoma City got 38 from Shai Gilgeous-Alexander and a season-high 31 from Jared McCain, and Minnesota played without Anthony Edwards. NBA returns Saturday with eight games.",
+      "posting_window": "4:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Shai Gilgeous-Alexander: 38.\nJared McCain: a season-high 31.\n\nThe Thunder, short-handed, beat Minnesota 114-107 on Christmas with a 12-0 run to open the fourth.\n\nFirst Thunder teammates with 30+ each on Christmas. ⚡\n\n#ThunderUp #NBA #HoopHeroes",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "Recap / Lookahead",
+          "hashtags": [
+            "#ThunderUp",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 244
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 4:00 PM ET\n\nOklahoma City didn't have its full roster on Christmas, and it didn't matter.\n\nShai Gilgeous-Alexander scored 38 points and Jared McCain added a season-high 31, including five three-pointers, as the Thunder beat the Minnesota Timberwolves 114-107. They are the first pair of Thunder teammates to each score 30 or more in a Christmas Day game. Minnesota led at halftime and played without Anthony Edwards, but Oklahoma City opened the fourth quarter on a 12-0 run.\n\nThe NBA is back Saturday with eight games, including Phoenix at Dallas at 8:00 PM ET on NBA TV.",
+        "image_caption": "Window: 5:00 PM ET\n38 for SGA, 31 for McCain, and a Thunder win on Christmas. ⚡",
+        "posting_time": "4:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-thunder-beat-timberwolves-114-107-sga-mccain-christmas.html",
+        "headline": "Gilgeous-Alexander, McCain Each Top 30 as Thunder Beat Timberwolves 114-107",
+        "word_count": 456
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Shai Gilgeous-Alexander Oklahoma City Thunder"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 5-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Thunder 114, Timberwolves 107\n- Final: Oklahoma City 114, Minnesota 107, Minneapolis, Dec. 25 [HIGH]\n- Shai Gilgeous-Alexander 38 points [HIGH — CBS/AP, Bleacher Report]\n- Jared McCain 31 points, season high, 5-of-9 from three [HIGH]\n- First Thunder teammates to each score 30+ on Christmas [MEDIUM — single outlet]\n- Minnesota missing Anthony Edwards; Thunder without four key players [MEDIUM]\n- Minnesota led at halftime; OKC opened fourth on a 12-0 run [MEDIUM]\n- Saturday Dec. 26: eight games, including Suns at Mavericks, 8:00 PM ET on NBA TV [HIGH — NBA.com, multiple]\n## Unusual/Milestone Stats (Category 9)\n- Celtics' 46-point Christmas margin: largest since 1960 [HIGH]\n- Jokic: second all-time in Christmas triple-doubles; 4 shy of Westbrook's 209 [HIGH]\n- LeBron-Bronny: first father-son opponents in NBA history [HIGH]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

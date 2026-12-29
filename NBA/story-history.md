@@ -2382,3 +2382,42 @@
 - **Key facts:** Mavs at Sixers 7:30pm ET; Flagg coming off 35pts; 76ers 1st in Atlantic Division; Dallas 3-game streak
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-12-26
+
+### STORY 1: Wembanyama Scores 41 as Spurs Edge Knicks 93-91 (Christmas Finals Rematch)
+- **Tier:** 1
+- **Category:** San Antonio Spurs / Victor Wembanyama / New York Knicks / Christmas Day
+- **Key facts:** Wembanyama 41pts 13reb, 18 in 4th; 19 FTM; Brunson 32; Spurs 27-6, NBA-best
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 2: Celtics Rout Heat 131-85 — Biggest Christmas Blowout Since 1960
+- **Tier:** 1
+- **Category:** Boston Celtics / Jayson Tatum / Miami Heat / Christmas Day / Records
+- **Key facts:** 46-pt margin, 2nd-largest on Christmas; Tatum 30pts, passes Cousy for Boston Christmas scoring lead; 11th straight win; 21 threes
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 3: 76ers Rally Past Lakers 126-104 as LeBron Faces Bronny
+- **Tier:** 1
+- **Category:** Philadelphia 76ers / LeBron James / Los Angeles Lakers / Bronny James / Christmas Day
+- **Key facts:** LeBron 24/12/6, record 21st Christmas game; Sixers rally from 15 down; first father-son opponents in NBA game
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
+### STORY 4: Jokic Posts 205th Triple-Double as Nuggets Beat Warriors 116-108
+- **Tier:** 2
+- **Category:** Denver Nuggets / Nikola Jokic / Golden State Warriors / Milestones
+- **Key facts:** 22pts 14reb 14ast on 13 shots; 3rd Christmas triple-double (2nd all-time behind Robertson); 4 shy of Westbrook's 209; Murray 27
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 5: Gilgeous-Alexander, McCain Each Top 30 as Thunder Beat Wolves 114-107
+- **Tier:** 2
+- **Category:** Oklahoma City Thunder / Shai Gilgeous-Alexander / Jared McCain / Minnesota Timberwolves / Christmas Day
+- **Key facts:** SGA 38; McCain season-high 31; first Thunder teammates with 30+ each on Christmas; Saturday 8-game slate lookahead
+- **Byline:** Jake Torres
+- **Status:** NEW

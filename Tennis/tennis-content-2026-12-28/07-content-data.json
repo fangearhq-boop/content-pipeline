@@ -1,0 +1,397 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-28",
+  "compiled_at": "2026-12-28T12:06:50.622719+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Six Kings Slam Semifinals Set: Djokovic Meets Zverev and Alcaraz Faces Musetti",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "The Six Kings Slam semifinals are set in Riyadh: Djokovic vs. Zverev and Alcaraz vs. Musetti on Monday.\n\nZverev beat Ruud 7-6 (5), 6-3 on Sunday, and Musetti got past Medvedev. The final is scheduled for Dec. 30, per reports.\n\n#TennisFanrecap #SixKingsSlam #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#SixKingsSlam",
+            "#ATP"
+          ],
+          "char_count": 261
+        }
+      ],
+      "facebook": {
+        "long_form": "Sunday's quarterfinals at the Six Kings Slam are done, and the semifinals are set for Monday in Riyadh.\n\nAlexander Zverev beat Casper Ruud 7-6 (5), 6-3, according to Tennis Majors, and Lorenzo Musetti beat Daniil Medvedev in the opening match. Sources differ on the Medvedev-Musetti set scores, so we are not printing them.\n\nThat sets up Novak Djokovic against Zverev and Carlos Alcaraz against Musetti, with the final scheduled for Dec. 30. Alcaraz and Djokovic had byes into this round.\n\nWho wins the title?\n\n---",
+        "image_caption": "Six Kings Slam semifinals: Djokovic vs. Zverev and Alcaraz vs. Musetti on Monday in Riyadh.",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-six-kings-slam-semifinals-djokovic-zverev-alcaraz-musetti.html",
+        "headline": "Six Kings Slam Semifinals Set: Djokovic Meets Zverev and Alcaraz Faces Musetti",
+        "word_count": 485
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Six Kings Slam Semifinals\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Novak Djokovic\n**Caption overlay:** \"Six Kings Slam Semifinals\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Novak Djokovic\n**Caption overlay:** \"Six Kings Slam Semifinals\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Six Kings Slam Semifinals Set: Djokovic Meets Zverev and Alcaraz Faces Musetti\n**Confidence:** MEDIUM\n- Zverev beat Ruud 7-6 (5), 6-3 in the second quarterfinal (MEDIUM - Tennis Majors headline/summary, single source)\n- Musetti beat Medvedev in the opening quarterfinal; set scores conflict between sources, so not stated (MEDIUM - CONFLICT, omitted)\n- Semifinals Monday, Dec. 28: Djokovic vs. Zverev and Alcaraz vs. Musetti (MEDIUM)\n- Final scheduled for Dec. 30 (MEDIUM)\n- Ruud replaced Fritz and Musetti replaced de Minaur in the field (MEDIUM - Tennis Majors, Tennis Up To Date)\n**Sources:**\n- Tennis Majors: Zverev beats Ruud and sets up Six Kings Slam semi-final with Djokovic — https://www.tennismajors.com/atp/zverev-beats-ruud-and-sets-up-six-kings-slam-semi-final-with-djokovic-868544.html\n- Tennis Majors: Ruud replaces Fritz at the Six Kings Slam — https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html\n- Tennis Up To Date: Six Kings Slam 2026 results, schedule, field — https://tennisuptodate.com/atp/six-kings-slam-2026-results-schedule-field-prize-money-history-and-format",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Zverev beats Ruud and sets up Six Kings Slam semi-final with Djokovic",
+          "url": "https://www.tennismajors.com/atp/zverev-beats-ruud-and-sets-up-six-kings-slam-semi-final-with-djokovic-868544.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Majors"
+        },
+        {
+          "name": "Ruud replaces Fritz at the Six Kings Slam",
+          "url": "https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Majors"
+        },
+        {
+          "name": "Six Kings Slam 2026 results, schedule, field",
+          "url": "https://tennisuptodate.com/atp/six-kings-slam-2026-results-schedule-field-prize-money-history-and-format",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Djokovic Confirms Adelaide for 2027 and Targets a Record 22nd Australian Open Appearance",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Novak Djokovic will open 2027 at the Adelaide International (Jan. 11-16), his warm-up for the Australian Open starting Jan. 17.\n\nHe is bidding for an 11th Melbourne title and a reported record 22nd main-draw appearance.\n\n#TennisFanrecap #Djokovic #AdelaideInternational",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Djokovic",
+            "#AdelaideInternational"
+          ],
+          "char_count": 269
+        }
+      ],
+      "facebook": {
+        "long_form": "Novak Djokovic has confirmed he will start his 2027 season at the Adelaide International, the ATP 250 held Jan. 11-16.\n\n\"I choose Adelaide to start my season in 2027 as an ideal tournament for preparation ahead of the Australian Open,\" he said, according to coverage of the announcement. The Australian Open begins Jan. 17.\n\nGulf Today frames it as the start of his bid for an 11th Melbourne crown, and one report says it would be a record 22nd main-draw appearance at the tournament.\n\nCan Djokovic win in Melbourne again?\n\n---",
+        "image_caption": "Djokovic starts 2027 in Adelaide, Jan. 11-16, ahead of the Australian Open on Jan. 17.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-djokovic-adelaide-international-2027-record-22nd-australian-open.html",
+        "headline": "Djokovic Confirms Adelaide for 2027 and Targets a Record 22nd Australian Open Appearance",
+        "word_count": 453
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Djokovic Adelaide 2027\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Novak Djokovic\n**Caption overlay:** \"Djokovic Adelaide 2027\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Novak Djokovic\n**Caption overlay:** \"Djokovic Adelaide 2027\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Djokovic Confirms Adelaide for 2027 and Targets a Record 22nd Australian Open Appearance\n**Confidence:** MEDIUM\n- Djokovic will start 2027 at the Adelaide International, an ATP 250, Jan. 11-16 (MEDIUM - ATP Tour news item, Tennis Australia release per search summary)\n- Quote: 'I choose Adelaide to start my season in 2027 as an ideal tournament for preparation ahead of the Australian Open' (MEDIUM - search summary)\n- Australian Open begins Jan. 17 (MEDIUM)\n- Open-era record 22nd main-draw Australian Open appearance (MEDIUM - single summary, attributed)\n- Bid for 11th Australian Open crown per Gulf Today headline (MEDIUM)\n- Djokovic Adelaide title history conflicts between sources - omitted (CONFLICT)\n**Sources:**\n- ATP Tour: Djokovic returns to Adelaide 2027 — https://www.atptour.com/en/news/djokovic-returns-to-adelaide-2027\n- Tennis365: ATP Adelaide 2027 entry list — https://www.tennis365.com/tennis-features/atp-adelaide-2027-entry-list-novak-djokovic-headlines-six-top-30-stars\n- Gulf Today: Djokovic to start bid for 11th Australian Open crown in Adelaide — https://www.gulftoday.ae/sport/2026/12/16/djokovic-to-start-bid-for-11th-australian-open-crown-in-adelaide",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Djokovic returns to Adelaide 2027",
+          "url": "https://www.atptour.com/en/news/djokovic-returns-to-adelaide-2027",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "ATP Tour"
+        },
+        {
+          "name": "ATP Adelaide 2027 entry list",
+          "url": "https://www.tennis365.com/tennis-features/atp-adelaide-2027-entry-list-novak-djokovic-headlines-six-top-30-stars",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Djokovic to start bid for 11th Australian Open crown in Adelaide",
+          "url": "https://www.gulftoday.ae/sport/2026/12/16/djokovic-to-start-bid-for-11th-australian-open-crown-in-adelaide",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Gulf Today"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Andreeva Leads Adelaide Entry List While Hobart Posts an Early Field Ahead of the Australian Open",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Mirra Andreeva leads the Adelaide International entry list as defending champion, with Karolina Muchova and Maja Chwalinska set to debut, per the WTA.\n\nHobart's early field includes Stearns and Samsonova. The Australian Open starts Jan. 17.\n\n#TennisFanrecap #WTA #Adelaide",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#WTA",
+            "#Adelaide"
+          ],
+          "char_count": 272
+        }
+      ],
+      "facebook": {
+        "long_form": "The WTA has released early entry lists for the final week before the Australian Open.\n\nIn Adelaide, Mirra Andreeva leads the field as defending champion, and Karolina Muchova and Maja Chwalinska are set to make their debuts at the event. In Hobart, an initial 21-player list includes Peyton Stearns, Xinyu Wang, Liudmila Samsonova and Magda Linette.\n\nBoth lists are preliminary and can change, and sources differ on Hobart's exact dates, so check the tournament site. The Australian Open begins Jan. 17.\n\nWho are you watching in Adelaide?\n\n---",
+        "image_caption": "Andreeva leads Adelaide; Muchova and Chwalinska debut. Hobart posts an early field too.",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-adelaide-hobart-wta-2027-entry-lists-andreeva-muchova-chwalinska.html",
+        "headline": "Andreeva Leads Adelaide Entry List While Hobart Posts an Early Field Ahead of the Australian Open",
+        "word_count": 429
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Adelaide and Hobart WTA Fields\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Mirra Andreeva\n**Caption overlay:** \"Adelaide and Hobart WTA Fields\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Mirra Andreeva\n**Caption overlay:** \"Adelaide and Hobart WTA Fields\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Andreeva Leads Adelaide Entry List While Hobart Posts an Early Field Ahead of the Australian Open\n**Confidence:** MEDIUM\n- Mirra Andreeva leads the Adelaide International WTA entry list (MEDIUM - WTA news item)\n- Andreeva is the defending Adelaide champion (MEDIUM - search summary of Tennis Australia coverage)\n- Karolina Muchova and Maja Chwalinska will debut at Adelaide (MEDIUM - WTA headline)\n- Hobart International initial 21-player list includes Peyton Stearns (No. 37), Xinyu Wang (No. 38), Liudmila Samsonova (No. 40), Magda Linette (No. 43) (MEDIUM - tournament release per search summary)\n- Hobart dates differ between sources (Jan. 9-16 vs Jan. 11-16) - stated as week before AO only (CONFLICT)\n- Australian Open begins Jan. 17 (MEDIUM)\n**Sources:**\n- WTA: Mirra Andreeva leads Adelaide entry list, Karolina Muchova, Maja Chwalinska to debut — https://www.wtatennis.com/news/4624211/mirra-andreeva-leads-adelaide-entry-list-karolina-muchova-maja-chwalinska-to-debut\n- WTA: Hobart International entry list — https://wtatennis.com/news/4624291/hobart-international-entry-list-peyton-stearns-paula-badosa-zeynep-sonmez-among-initial-field\n- Tennis Up To Date: Where will Rybakina, Sabalenka, Swiatek and Gauff begin 2027 — https://tennisuptodate.com/wta/where-will-rybakina-sabalenka-swiatek-and-gauff-begin-2027-full-wta-schedule-before-australian-open",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Mirra Andreeva leads Adelaide entry list, Karolina Muchova, Maja Chwalinska to debut",
+          "url": "https://www.wtatennis.com/news/4624211/mirra-andreeva-leads-adelaide-entry-list-karolina-muchova-maja-chwalinska-to-debut",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Hobart International entry list",
+          "url": "https://wtatennis.com/news/4624291/hobart-international-entry-list-peyton-stearns-paula-badosa-zeynep-sonmez-among-initial-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Where will Rybakina, Sabalenka, Swiatek and Gauff begin 2027",
+          "url": "https://tennisuptodate.com/wta/where-will-rybakina-sabalenka-swiatek-and-gauff-begin-2027-full-wta-schedule-before-australian-open",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Sinner Ruled Out of the 2027 Australian Open: Where His Knee Recovery Stands",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Jannik Sinner will miss the 2027 Australian Open after right knee surgery, organizers confirmed in November.\n\nReports cite roughly three months of recovery, with Indian Wells in March the most-mentioned target. Sinner has not given a timeline.\n\n#TennisFanrecap #Sinner #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Sinner",
+            "#ATP"
+          ],
+          "char_count": 273
+        }
+      ],
+      "facebook": {
+        "long_form": "Jannik Sinner will not play the Australian Open in 2027. Organizers confirmed on Nov. 26 that he is out after surgery on his right knee.\n\nSinner described the operation as minor, aimed at his iliotibial band, after other treatments failed. Reports estimate about three months of recovery, and Indian Wells in March is the most-cited comeback target, but Sinner has not given a timeline himself. Earlier coverage we ran mentioned Monte Carlo, so the date remains unsettled.\n\nTennis Australia CEO Andrew Abdo said Sinner is \"looking forward to returning for AO 2028.\"\n\nWhere do you think he returns?\n\n---",
+        "image_caption": "Sinner is out of the 2027 Australian Open after knee surgery. March is the most-cited return window.",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-sinner-out-of-australian-open-2027-knee-surgery-indian-wells-target.html",
+        "headline": "Sinner Ruled Out of the 2027 Australian Open: Where His Knee Recovery Stands",
+        "word_count": 445
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Sinner Knee Surgery Timeline\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Jannik Sinner\n**Caption overlay:** \"Sinner Knee Surgery Timeline\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Jannik Sinner\n**Caption overlay:** \"Sinner Knee Surgery Timeline\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Sinner Ruled Out of the 2027 Australian Open: Where His Knee Recovery Stands\n**Confidence:** MEDIUM\n- Australian Open organizers confirmed Nov. 26 that Sinner will not play the 2027 tournament (MEDIUM - Al Jazeera, Fox Sports/AP, TSN)\n- Sinner had right knee surgery described by him as minor, to improve his iliotibial band, after other treatments failed (MEDIUM - Al Jazeera summary)\n- Recovery estimated at about three months; Indian Wells in March is the most cited target (MEDIUM - The Athletic as cited in search summary; ESTIMATE)\n- Tennis Australia CEO Andrew Abdo quote: 'Jannik loves competing here in Melbourne and is looking forward to returning for AO 2028' (MEDIUM)\n- Dec 26 coverage reported Monte Carlo as a target - differs; attributed (CONFLICT)\n- Not played since winning Wimbledon in July 2026 (MEDIUM - single summary)\n**Sources:**\n- Al Jazeera: Jannik Sinner ruled out of 2027 Australian Open after knee surgery — https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis\n- Fox Sports (AP): Australian Open says Jannik Sinner won't play the first Grand Slam of 2027 — https://www.foxsports.com/articles/tennis/australian-open-says-jannik-sinner-wont-play-the-first-grand-slam-tennis-tournament-of-2027\n- Tennis Up To Date: We tried everything, Sinner explains why he underwent knee surgery — https://tennisuptodate.com/atp/we-tried-everything-jannik-sinner-explains-why-he-finally-underwent-knee-surgery",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Jannik Sinner ruled out of 2027 Australian Open after knee surgery",
+          "url": "https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Al Jazeera"
+        },
+        {
+          "name": "Australian Open says Jannik Sinner won't play the first Grand Slam of 2027",
+          "url": "https://www.foxsports.com/articles/tennis/australian-open-says-jannik-sinner-wont-play-the-first-grand-slam-tennis-tournament-of-2027",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Fox Sports (AP)"
+        },
+        {
+          "name": "We tried everything, Sinner explains why he underwent knee surgery",
+          "url": "https://tennisuptodate.com/atp/we-tried-everything-jannik-sinner-explains-why-he-finally-underwent-knee-surgery",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Beyond Djokovic: Davidovich Fokina, Cerundolo and Khachanov Fill Out the Adelaide Men's Field",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The Adelaide ATP field behind Novak Djokovic: Tennis365 counts six top-30 players, with Davidovich Fokina, Cerundolo and Khachanov named.\n\nOther outlets add Griekspoor, Shapovalov and Arnaldi. The ATP 250 runs Jan. 11-16, partial list only.\n\n#TennisFanrecap #ATP #Adelaide",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#ATP",
+            "#Adelaide"
+          ],
+          "char_count": 272
+        }
+      ],
+      "facebook": {
+        "long_form": "Novak Djokovic headlines the Adelaide International, but he won't be alone in a competitive field.\n\nTennis365 counts six top-30 players on the entry list and names Alejandro Davidovich Fokina, Francisco Cerundolo and Karen Khachanov. Other outlets add Tallon Griekspoor, Denis Shapovalov and Matteo Arnaldi, among others. We found no complete official list, so treat these names as partial.\n\nThe ATP 250 runs Jan. 11-16, the week before the Australian Open.\n\nWho could upset Djokovic in Adelaide?\n\n---",
+        "image_caption": "Beyond Djokovic: Davidovich Fokina, Cerundolo and Khachanov are among the Adelaide entries.",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-adelaide-international-2027-atp-field-davidovich-fokina-cerundolo-khachanov.html",
+        "headline": "Beyond Djokovic: Davidovich Fokina, Cerundolo and Khachanov Fill Out the Adelaide Men's Field",
+        "word_count": 442
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Adelaide ATP Field\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Karen Khachanov\n**Caption overlay:** \"Adelaide ATP Field\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Karen Khachanov\n**Caption overlay:** \"Adelaide ATP Field\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Beyond Djokovic: Davidovich Fokina, Cerundolo and Khachanov Fill Out the Adelaide Men's Field\n**Confidence:** MEDIUM\n- Tennis365 headline: six top-30 players feature on the Adelaide 2027 ATP entry list (MEDIUM)\n- Names reported: Alejandro Davidovich Fokina, Francisco Cerundolo, Karen Khachanov (MEDIUM - search summary of Tennis365)\n- Additional names reported by Tenngrand: Botic van de Zandschulp, Nuno Borges, Zizou Bergs, Quentin Halys, Tallon Griekspoor, Denis Shapovalov (MEDIUM - single source)\n- OA Sport lists Matteo Arnaldi (MEDIUM - single source)\n- Event Jan. 11-16 at The Drive, ATP 250 (MEDIUM)\n- Entry lists are partial and may change (CAVEAT)\n**Sources:**\n- Tennis365: ATP Adelaide 2027 entry list — https://www.tennis365.com/tennis-features/atp-adelaide-2027-entry-list-novak-djokovic-headlines-six-top-30-stars\n- OA Sport: ATP Adelaide 2027, l'entry list completa — https://www.oasport.it/2026/12/atp-adelaide-2027-lentry-list-completa-novak-djokovic-apre-la-stagione-ce-matteo-arnaldi/\n- Tenngrand: Djokovic to begin Australian Open preparation in Adelaide — https://tenngrand.com/djokovic-to-begin-australian-open-preparation-in-adelaide/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ATP Adelaide 2027 entry list",
+          "url": "https://www.tennis365.com/tennis-features/atp-adelaide-2027-entry-list-novak-djokovic-headlines-six-top-30-stars",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "ATP Adelaide 2027, l'entry list completa",
+          "url": "https://www.oasport.it/2026/12/atp-adelaide-2027-lentry-list-completa-novak-djokovic-apre-la-stagione-ce-matteo-arnaldi/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "OA Sport"
+        },
+        {
+          "name": "Djokovic to begin Australian Open preparation in Adelaide",
+          "url": "https://tenngrand.com/djokovic-to-begin-australian-open-preparation-in-adelaide/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tenngrand"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

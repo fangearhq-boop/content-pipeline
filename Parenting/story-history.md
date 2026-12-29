@@ -2,6 +2,68 @@
 
 ---
 
+## December 28, 2026
+
+| 2026-12-28 | Cheyenne Mountain Zoo Electric Safari and Winter Break Camps: What COS Families Should Confirm This Week — The zoo lists Electric Safari nights through Jan. 1 with advance tickets required, plus winter break day camps that sources date differently. Sources: cmzoo.org | T2 | X×1, FB, Article | Sarah Morales; NEW ANGLE (Dec 27 zoo hours) |
+| 2026-12-28 | D11 Bond Oversight Committee and Underused Schools: What COS Parents Should Know Before Students Return — D11 says a new Citizens' Bond Oversight Committee will be appointed in late January and that it is not closing schools. Sources: krdo.com, flashalert.net | T2 | X×1, FB, Article | Jamie Rivera; FOLLOW-UP (Dec 25 D11 winter break) |
+| 2026-12-28 | AAP Updates Its Guidance for Families Going Through Separation and Divorce — The December 2026 issue of Pediatrics carries an updated AAP clinical report with age-specific tables and advice for parents. Sources: healthychildren.org | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-28 | AAP 2026-27 Flu Guidance: What It Says About Vaccinating Children 6 Months and Older — The AAP recommends flu vaccine for all children 6 months and older and lays out when antivirals are advised. Sources: healthychildren.org, cidrap.umn.edu | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-28 | Sledding Safety for COS Families: A Checklist Built on AAP Winter Safety Guidance — The AAP says kids under 12 should be supervised and suggests a slope without obstructions and with a flat runoff. Sources: healthychildren.org, kidshealth.org, vumc.org | T3 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
+## December 27, 2026
+
+| 2026-12-27 | Swing Seats Recalled After Detaching From Vuly Play Playground Sets: A Backyard Check for COS Families — CPSC says Vuly Play swing seats can detach from playground equipment, creating a fall hazard; a free replacement seat is offered. Sources: cpsc.gov, parentingpatch.com | T1 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-27 | Mattress Flammability Recalls and a CPSC Warning: What COS Parents Should Check Before Bedtime — CPSC recalled Bashert mattresses and warned consumers to stop using LMANKBK mattresses over the federal flammability standard. Sources: cpsc.gov | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-27 | New Year's Eve With Kids in COS: Early Countdown Options and What Still Needs Confirming — Early New Year's Eve countdowns for kids are listed in COS, but most 2026 details are still unconfirmed and the official VisitCOS list leans toward adult events. Sources: koaa.com, visitcos.com, gazette.com | T2 | X×1, FB, Article | Jamie Rivera; FOLLOW-UP (Dec 26 New Year's Eve with kids) |
+| 2026-12-27 | Winter Break Outing Cheat Sheet for COS Families: Garden of the Gods and Cheyenne Mountain Zoo Hours — Winter hours for Garden of the Gods and Cheyenne Mountain Zoo, plus the zoo's e-ticket rule and Acacia Park skating through New Year's Eve. Sources: cmzoo.org, gardenofgods.com, uchealth.org | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-27 | Dry Weekend, Possible Snow Near New Year's: A Car and Coat Checklist for COS Families — A mountain forecast shows dry weather through Dec. 29 and snow chances in the last days of 2026; this is a practical checklist, not a COS forecast. Sources: opensnow.com | T3 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+
+## December 26, 2026
+
+| 2026-12-26 | Squishy Bun Toys Recalled Again: What COS Parents Should Check After the Holidays — CPSC announced a Dec. 10 recall of about 4,752 Rainbow Mystery Squishy Bun toys because the water beads inside expand larger than the toy standard allows. Sources: cpsc.gov, parentingpatch.com | T1 | X×1, FB, Article | Sarah Morales; FOLLOW-UP (Dec 24 water bead safety check) |
+| 2026-12-26 | Skating With Kids in COS: Skate in the Park, the Ice Hall, and Where to Check Hours First — Winter break skating options in COS include Skate in the Park at Acacia Park, public sessions at the World Arena Ice Hall, and Sertich Ice Center. Sources: gazette.com, springsmag.com, uchealth.org | T2 | X×1, FB, Article | Jamie Rivera; NEW ANGLE (Dec 24 Christmas Day open list) |
+| 2026-12-26 | New Year's Eve With Kids in COS: Planning a Noon Countdown and What to Confirm First — New Year's Eve falls on Thursday, Dec. 31, and COS families have early-countdown options, but 2026 details are still unconfirmed. Sources: koaa.com, visitcos.com | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-26 | Resetting Sleep Before D11 Students Return Jan. 6: What the Research Says About Screens in Bed — D11 students are scheduled back Jan. 6 per calendar listings, and studies link screen use in bed with poorer sleep. Sources: abcnews.com, agendahero.com, contemporarypediatrics.com, d49.org | T2 | X×1, FB, Article | Jamie Rivera; NEW ANGLE (Dec 25 AAP screen time guidance) |
+| 2026-12-26 | Five Days Left of Winter Break: A Low-Prep Boredom Menu for COS Families — A light, practical menu of low-prep activities for the last days of winter break, built around real calendar dates and no unconfirmed local claims. Sources: none | T3 | X×1, FB, Article | Sarah Morales; NEW STORY |
+
+## December 25, 2026
+
+| 2026-12-25 | Things to Do with Kids in Colorado Springs This Weekend (Dec. 26–27) — Winter break weekend in COS has a few shows and light displays still running, with one day trip worth planning around. Sources: axios.com, cmzoo.org, fac.coloradocollege.edu, visitcos.com | T1 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-25 | D11 Winter Break: Students Return Jan. 6, and What COS Parents Should Check for D20 and D49 — Calendar listings show D11 students returning Jan. 6, 2027, but we couldn't find D20 and D49 dates. Sources: agendahero.com, educounty.net | T1 | X×1, FB, Article | Jamie Rivera; FOLLOW-UP (Dec 21 COS winter break closures) |
+| 2026-12-25 | Harppa Expands High Chair Recall: What COS Parents Should Check — CPSC says about 13,299 Harppa 4-in-1 convertible high chairs violate the high chair standard, with a free replacement offered. Sources: cpsc.gov, wjla.com | T2 | X×1, FB, Article | Sarah Morales; NEW ANGLE (Dec 23 December recall check) |
+| 2026-12-25 | A New Tablet or Phone Under the Tree? What the AAP's 2026 Screen Time Guidance Says — The AAP says time limits alone no longer cover kids' digital health, and the focus now is on how devices are designed and used. Sources: aap.org, abcnews.com, edsurge.com, healthychildren.org | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-25 | How to Check Whether a Toy or Baby Product Has Been Recalled, With December Examples — A quick routine for checking recalls on gifts and hand-me-downs, using three December CPSC-related examples. Sources: cpsc.gov, katu.com, parentingpatch.com | T3 | X×1, FB, Article | Jamie Rivera; NEW ANGLE (Dec 23 December recall check) |
+
+## December 24, 2026
+
+| 2026-12-24 | Things to Do with Kids in Colorado Springs This Weekend (Dec. 25–27) — Christmas weekend is quieter than the weeks before it, but a few COS options are still running, including one free pick and a few ticketed ones. Sources: cmzoo.org, downtowncs.com, fac.coloradocollege.edu, gardenofgods.com, northpolecolorado.com, visitcos.com | T1 | X×1, FB, Article | Sarah Morales; NEW STORY (Thursday Weekend Family Roundup) |
+| 2026-12-24 | Christmas Day in COS: What's Open for Families, From the Zoo to Skate in the Park — Cheyenne Mountain Zoo is open Dec. 25, The North Pole's season ends today, and a few other COS details still need a phone call. Sources: cmzoo.org, downtowncs.com, northpolecolorado.com, visitcos.com | T1 | X×1, FB, Article | Jamie Rivera; FOLLOW-UP (Dec 21 COS winter break closures) |
+| 2026-12-24 | After the Unwrapping: A Quick Safety Check on Button Batteries, Magnets, and Water Beads — Three small things in new toys can cause serious harm if swallowed. Here's a short checklist for the hours after the wrapping paper comes off. Sources: azfamily.com, contemporarypediatrics.com, cpsc.gov, pirg.org | T2 | X×1, FB, Article | Sarah Morales; NEW ANGLE (Dec 23 December recall check) |
+| 2026-12-24 | The Day After Christmas in COS: A Realistic Plan for Parents Who Are Running on Cookies — Everyone is tired, everyone has a new toy, and nobody has put on real pants. Here's a gentle plan for Dec. 26. Sources: none | T3 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-24 | Flu Season and Winter Break: What COS Families Should Know About Shots, Symptoms, and Staying Home — Winter gatherings bring germs, and health officials say flu typically worsens through winter. Here's what we could confirm for COS families, and what we couldn't. Sources: cidrap.umn.edu, elpasocountyhealth.org, uchealth.org | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+
+---
+
+## December 23, 2026
+
+| 2026-12-23 | Garden of the Gods in Winter: Hours, Trails, and What COS Families Should Check Before Bundling Up — Free entry, winter park hours 5 a.m.-9 p.m. through Apr. 30, Visitor & Nature Center 9-5; waterline notice conflict. Sources: gardenofgods.com, coloradosprings.gov | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-23 | Skate in the Park Is Back at Acacia Park: What COS Families Should Know About Price and Hours — Acacia Park, 115 E. Platte Ave.; $15 with skates, kids 4 and under free with paying adult; hours unconfirmed. Sources: gazette.com, downtowncs.com | T2 | X×1, FB, Article | Jamie Rivera; FOLLOW-UP (Dec 18 winter break activities) |
+| 2026-12-23 | Noon Year's Eve in COS: Two Leads Worth Confirming for Thursday, Dec. 31 — CPW noon countdown listing; Pikes Peak Children's Museum annual party unconfirmed for 2026. Sources: cpw.state.co.us, mychildsmuseum.org | T2 | X×1, FB, Article | Sarah Morales; FOLLOW-UP (Dec 19 New Year's Eve with kids) |
+| 2026-12-23 | Before the Wrapping Paper Goes: A December Recall Check for New Kids' Gear — Harppa high chairs, I Spy a Fly, 509 helmets, StreamerBrightz tassels, TooyBing, T-Shirt Guys squishy toys. Sources: cpsc.gov | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY (roundup of Dec 12-19 recalls) |
+| 2026-12-23 | Snow Math for Kids: What Counts as a White Christmas in COS, and How to Measure It — 1 inch on the ground Christmas morning; 2 accumulating, 2 trace in 25 years; 2016 rain. Sources: axios.com, weather.gov | T3 | X×1, FB, Article | Sarah Morales; NEW ANGLE (Dec 22 weather outlook) |
+
+---
+
+## December 22, 2026
+
+| 2026-12-22 | COS Christmas Week Weather: Colder Air and a Chance of Snow Are in the Outlook, So Plan Your Trips Now — Forecasters expect colder air and possible snow in COS this week. Here's what the outlooks say and how to plan around them. Sources: www.axios.com, www.visitcos.com | T1 | X×1, FB, Article | Sarah Morales; FOLLOW-UP (Dec 19 white Christmas odds) |
+| 2026-12-22 | PPLD Storytimes Continue This Week in COS: What to Confirm Before You Go During Winter Break — Pikes Peak Library District branches list storytimes today in Fountain and Monument. Here's how to check hours before winter break outings. Sources: ppld.librarymarket.com, ppld.org, ppld.org | T3 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-22 | D11 Offers No-Cost Meals to All Students This School Year: What COS Families Should Know When Classes Resume — Colorado Springs School District 11 says lunch, and breakfast at schools that serve it, is free for all students in 2026-27. Sources: www.d11.org, flashalert.net | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+| 2026-12-22 | White Christmas at the Fine Arts Center Wraps Up Dec. 27: What COS Families Should Check Before Buying Tickets — Irving Berlin's White Christmas runs through Dec. 27 at the Fine Arts Center. Here's what's confirmed and what families should ask. Sources: fac.coloradocollege.edu, www.visitcos.com | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |
+| 2026-12-22 | Winter Break Screens and Sleep: What Two Small Studies Suggest for COS Parents — Two small studies point to links between screens and sleep in children. Neither proves cause, but they offer talking points for winter break. Sources: www.wjgnet.com, www.contemporarypediatrics.com | T2 | X×1, FB, Article | Sarah Morales; NEW STORY |
+
+---
+
 ## December 21, 2026
 
 | 2026-12-21 | COS Winter Break Closures: What to Confirm Before Christmas Eve and Christmas Day — Zoo lights, the North Pole, libraries and city offices all have holiday schedules. Here's what we could confirm and what to double-check. Sources: www.visitcos.com, www.uchealth.org, ppld.org, coloradosprings.gov | T1 | X×1, FB, Article | Jamie Rivera; NEW STORY |

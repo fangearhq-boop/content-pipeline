@@ -1,0 +1,445 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-24",
+  "compiled_at": "2026-12-24T12:11:01.894073+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Things to Do with Kids in Colorado Springs This Weekend (Dec. 25–27)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "COS families: Christmas weekend (Dec. 25-27) still has options. Electric Safari runs 5-8:30 p.m. Dec. 25, White Christmas ends Dec. 27, and Garden of the Gods is free.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 235
+        }
+      ],
+      "facebook": {
+        "long_form": "Christmas weekend in COS is quieter, but you've still got choices. 🎄\n\nCheyenne Mountain Zoo lists Electric Safari at 5 to 8:30 p.m. on Dec. 25, with advance tickets required. Irving Berlin's White Christmas at the Fine Arts Center wraps up Dec. 27, and Skate in the Park at Acacia Park lists $15 with skates, with kids 4 and under free with a paying adult. Garden of the Gods is free if you just need to get everyone outside. ⛰️\n\nThe North Pole in Cascade closes for the season Dec. 24, so today is the last day. Always confirm Christmas Day hours before you go.\n\nWhat's on your family's weekend list?\n\n---",
+        "image_caption": "Christmas weekend in COS: Electric Safari Dec. 25, White Christmas through Dec. 27, Skate in the Park, and free Garden of the Gods. Confirm hours first. 🎄",
+        "posting_time": "8:00 AM MT"
+      },
+      "article": {
+        "filename": "article-01-things-to-do-kids-cos-weekend-dec-25-27.html",
+        "headline": "Things to Do with Kids in Colorado Springs This Weekend (Dec. 25–27)",
+        "word_count": 630
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Things to Do with Kids in Colorado Springs This Weekend (Dec. 25–27)\n\n**Image 1A (X/Twitter — 1200x675)**\nFamily bundled in coats walking under strings of warm holiday lights at dusk, a child pointing ahead, festive and cozy mood, golden lantern glow against deep blue sky, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 1B (Facebook — 1200x630)**\nChild's mittened hand holding a paper ticket and a hot cocoa cup beside a softly lit outdoor path, cozy mood, warm gold light, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Things to Do with Kids in Colorado Springs This Weekend (Dec. 25–27)\n**Confidence:** MEDIUM\n- Cheyenne Mountain Zoo alerts page: zoo open 9 a.m.-3 p.m. Dec. 25, last timed tickets 1 p.m.; Electric Safari 5-8:30 p.m. Dec. 25 (members early entry 4 p.m.); Electric Safari dates Dec. 2-23 and Dec. 25-Jan. 1, 2027; advance tickets required (MEDIUM - search summary of official page; an earlier listing said 5-7:30 p.m.)\n- Electric Safari price listed at $19.75-$24.75 earlier this month depending on membership (MEDIUM - Dec 17 coverage)\n- White Christmas at the Fine Arts Center runs Nov. 19-Dec. 27, JiGaSa Theatre; adult tickets from $31; Axios lists ages 5 and older; no Dec. 26-27 showtimes found (MEDIUM)\n- Skate in the Park, 115 E. Platte Ave.; $15 includes skates, ages 4 and under free with paying adult; tickets on site only; Christmas Day hours unconfirmed (MEDIUM)\n- Garden of the Gods free entry; park winter hours 5 a.m.-9 p.m. through Apr. 30 per Dec 23 research (MEDIUM)\n- The North Pole in Cascade season ends Dec. 24 (MEDIUM - VisitCOS, official site)\n**Sources:**\n- Cheyenne Mountain Zoo: Alerts (holiday hours, Electric Safari dates) — https://www.cmzoo.org/alerts [OFFICIAL]\n- Colorado Springs Fine Arts Center: Irving Berlin's White Christmas — https://fac.coloradocollege.edu/theatre-events/irving-berlins-white-christmas/ [OFFICIAL]\n- Downtown Colorado Springs: Skate in the Park — https://downtowncs.com/skate/ [OFFICIAL]\n- Garden of the Gods Park: winter hours — https://gardenofgods.com/?p=1657 [OFFICIAL]\n- North Pole Colorado: official site — https://northpolecolorado.com/ [OFFICIAL]\n- Visit COS: Top Winter Holiday Events in 2026 — https://www.visitcos.com/events/holidays/christmas/ [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Alerts (holiday hours, Electric Safari dates)",
+          "url": "https://www.cmzoo.org/alerts",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Cheyenne Mountain Zoo"
+        },
+        {
+          "name": "Irving Berlin's White Christmas",
+          "url": "https://fac.coloradocollege.edu/theatre-events/irving-berlins-white-christmas/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Colorado Springs Fine Arts Center"
+        },
+        {
+          "name": "Skate in the Park",
+          "url": "https://downtowncs.com/skate/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "06-fact-check-log.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Downtown Colorado Springs"
+        },
+        {
+          "name": "winter hours",
+          "url": "https://gardenofgods.com/?p=1657",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Garden of the Gods Park"
+        },
+        {
+          "name": "official site",
+          "url": "https://northpolecolorado.com/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "North Pole Colorado"
+        },
+        {
+          "name": "Top Winter Holiday Events in 2026",
+          "url": "https://www.visitcos.com/events/holidays/christmas/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Visit COS"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Christmas Day in COS: What's Open for Families, From the Zoo to Skate in the Park",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "COS families: the zoo lists 9 a.m.-3 p.m. today and Dec. 25. Electric Safari is closed tonight and runs 5-8:30 p.m. Dec. 25. The North Pole closes at 4 p.m. today for the season.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 246
+        }
+      ],
+      "facebook": {
+        "long_form": "Last-minute plans for Christmas Eve and Christmas Day? Here's what we could confirm. 🎅\n\nCheyenne Mountain Zoo lists hours of 9 a.m. to 3 p.m. today and tomorrow, with last timed tickets at 1 p.m. on Christmas Day. Electric Safari is closed tonight and runs from 5 to 8:30 p.m. on Dec. 25, with advance tickets required. The North Pole in Cascade closes for the season today at 4 p.m.\n\nWe couldn't find Christmas Day hours for Skate in the Park, so call the Acacia Hub at 719-385-6521 before you head downtown. ⛸️\n\nWhat's your family's Christmas Day tradition?\n\n---",
+        "image_caption": "COS Christmas hours: zoo 9 a.m.-3 p.m. Dec. 24 and 25, Electric Safari 5-8:30 p.m. Dec. 25, and The North Pole closes today at 4 p.m. 🎅",
+        "posting_time": "10:00 AM MT"
+      },
+      "article": {
+        "filename": "article-02-christmas-day-cos-whats-open-families-zoo-skating.html",
+        "headline": "Christmas Day in COS: What&#x27;s Open for Families, From the Zoo to Skate in the Park",
+        "word_count": 586
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Christmas Day in COS: What's Open for Families, From the Zoo to Skate in the Park\n\n**Image 2A (X/Twitter — 1200x675)**\nFamily walking toward a zoo entrance on a crisp winter morning with softly lit holiday garlands, parent holding a child's hand, warm cheerful mood, golden morning light, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 2B (Facebook — 1200x630)**\nWooden holiday sign beside a snowy path with a warm lantern glow, empty of text, calm festive mood, dusk light, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Christmas Day in COS: What's Open for Families, From the Zoo to Skate in the Park\n**Confidence:** MEDIUM\n- Zoo hours 9 a.m.-3 p.m. Dec. 24 and Dec. 25; Electric Safari closed Dec. 24; Electric Safari open 5-8:30 p.m. Dec. 25; last timed tickets 1 p.m.; advance tickets required (MEDIUM - cmzoo.org alerts summary)\n- The North Pole season ends Dec. 24; closes at 4 p.m.; VisitCOS says last entry 4 p.m. Christmas Eve; closed Tuesdays and Wednesdays; timed reservations on peak days (MEDIUM)\n- Skate in the Park: Christmas Day hours not found; call Acacia Hub 719-385-6521 (MEDIUM)\n- Fine Arts Center White Christmas runs through Dec. 27 (MEDIUM)\n**Sources:**\n- Cheyenne Mountain Zoo: Alerts — https://www.cmzoo.org/alerts [OFFICIAL]\n- North Pole Colorado: official site — https://northpolecolorado.com/ [OFFICIAL]\n- Downtown Colorado Springs: Skate in the Park — https://downtowncs.com/skate/ [OFFICIAL]\n- Visit COS: Top Winter Holiday Events in 2026 — https://www.visitcos.com/events/holidays/christmas/ [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Alerts",
+          "url": "https://www.cmzoo.org/alerts",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Cheyenne Mountain Zoo"
+        },
+        {
+          "name": "official site",
+          "url": "https://northpolecolorado.com/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "North Pole Colorado"
+        },
+        {
+          "name": "Skate in the Park",
+          "url": "https://downtowncs.com/skate/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Downtown Colorado Springs"
+        },
+        {
+          "name": "Top Winter Holiday Events in 2026",
+          "url": "https://www.visitcos.com/events/holidays/christmas/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Visit COS"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "After the Unwrapping: A Quick Safety Check on Button Batteries, Magnets, and Water Beads",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "COS parents: after unwrapping, check new toys for loose button batteries, small magnets, and water beads. CPSC says to toss plastic packaging right away and check recalls on secondhand gifts.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 259
+        }
+      ],
+      "facebook": {
+        "long_form": "The wrapping paper is everywhere, and so are the small parts. 🎁\n\nCPSC's holiday guidance says to check toys often for broken or sharp pieces, especially toys with small magnets, water beads, or small batteries, and to throw away plastic packaging right after unwrapping. Consumer Reports notes that a swallowed button battery can cause severe burns in as little as two hours, so make sure battery compartments are screwed shut. Remote controls count too.\n\nIf your family bought secondhand gifts online, CPSC suggests checking CPSC.gov/recalls first. If a child swallows a battery or more than one magnet, seek emergency care right away. 🚨\n\nWhat's the strangest thing you found in the gift pile this year?\n\n---",
+        "image_caption": "After the unwrapping: check for loose button batteries, small magnets, and water beads, and toss plastic packaging right away. 🎁",
+        "posting_time": "12:00 PM MT"
+      },
+      "article": {
+        "filename": "article-03-after-unwrapping-safety-check-button-batteries-magnets-water-beads.html",
+        "headline": "After the Unwrapping: A Quick Safety Check on Button Batteries, Magnets, and Water Beads",
+        "word_count": 581
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "After the Unwrapping: A Quick Safety Check on Button Batteries, Magnets, and Water Beads\n\n**Image 3A (X/Twitter — 1200x675)**\nOverhead view of a parent's hands tightening a small screw on a toy battery compartment on a cozy living room rug with crumpled wrapping paper nearby, warm mood, soft window light, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 3B (Facebook — 1200x630)**\nChild's new wooden toys arranged on a rug beside a bowl of ribbon scraps, calm careful mood, warm afternoon light, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "After the Unwrapping: A Quick Safety Check on Button Batteries, Magnets, and Water Beads\n**Confidence:** MEDIUM\n- CPSC holiday guidance: check toys often for broken or sharp pieces, especially toys with small magnets, water beads, or small batteries; discard plastic packaging right after unwrapping; check CPSC.gov/recalls before buying secondhand online (MEDIUM - search summary)\n- Consumer Reports list (via azfamily): swallowed button batteries can cause severe burns in as little as two hours; check that battery compartments are secured; multiple swallowed magnets can attract inside the body (MEDIUM)\n- Contemporary Pediatrics (Dec. 22): button batteries power remote controls and other household items; confirm lids are tight (MEDIUM)\n- PIRG Trouble in Toyland 2026 counts 110 toy recalls from Nov. 1, 2025 through Oct. 31, 2026 and flags toys that violate standards for button batteries, magnets and water beads (MEDIUM)\n- Report incidents at SaferProducts.gov (MEDIUM)\n**Sources:**\n- CPSC: Don't Be Left Out in the Cold This Holiday Season with Unsafe Presents — https://cpsc.gov/Newsroom/News-Releases/2026/Dont-Be-Left-Out-in-the-Cold-This-Holiday-Season-with-Unsafe-Presents-Buy-from-Trusted-Sources [OFFICIAL]\n- Contemporary Pediatrics: Holiday toy safety, choking, button batteries and riding toy risks (Dec. 22, 2026) — https://www.contemporarypediatrics.com/view/holiday-toy-safety-choking-button-batteries-and-riding-toy-risks\n- azfamily: Holiday toy safety: 5 types of gifts parents should check (Dec. 15, 2026) — https://www.azfamily.com/2026/12/15/holiday-toy-safety-5-types-gifts-parents-should-check/\n- PIRG: Trouble in Toyland 2026 — https://pirg.org/newjersey/center/resources/trouble-in-toyland-2026/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Don't Be Left Out in the Cold This Holiday Season with Unsafe Presents",
+          "url": "https://cpsc.gov/Newsroom/News-Releases/2026/Dont-Be-Left-Out-in-the-Cold-This-Holiday-Season-with-Unsafe-Presents-Buy-from-Trusted-Sources",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | y Season with Unsafe Presents",
+          "url": "https://cpsc.gov/Newsro",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "Holiday toy safety, choking, button batteries and riding toy risks (Dec. 22, 2026)",
+          "url": "https://www.contemporarypediatrics.com/view/holiday-toy-safety-choking-button-batteries-and-riding-toy-risks",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Contemporary Pediatrics"
+        },
+        {
+          "name": "Holiday toy safety: 5 types of gifts parents should check (Dec. 15, 2026)",
+          "url": "https://www.azfamily.com/2026/12/15/holiday-toy-safety-5-types-gifts-parents-should-check/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "azfamily"
+        },
+        {
+          "name": "Trouble in Toyland 2026",
+          "url": "https://pirg.org/newjersey/center/resources/trouble-in-toyland-2026/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "PIRG"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "The Day After Christmas in COS: A Realistic Plan for Parents Who Are Running on Cookies",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "COS parents: Dec. 26 plan. One outing, one nap, one dinner that comes out of a box. The new toys will do most of the work. Lower the bar and call it a win.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 223
+        }
+      ],
+      "facebook": {
+        "long_form": "Dec. 26 is not the day to be ambitious. 😄\n\nHere's our COS parent plan: one outing, maybe a walk with the new scooter or a short loop outdoors, one quiet hour while the new toys get their moment, and a dinner that comes out of a box. Leftover cookies count as breakfast, and nobody has to find the matching socks.\n\nThe goal is to get through the day with everyone fed, a little tired, and still speaking to each other. Anything beyond that is a bonus. ☕\n\nWhat's your family's day-after-Christmas survival move?\n\n---",
+        "image_caption": "Dec. 26 plan for COS parents: one outing, one quiet hour, one easy dinner. Lower the bar and enjoy the day. 😄",
+        "posting_time": "3:00 PM MT"
+      },
+      "article": {
+        "filename": "article-04-day-after-christmas-cos-realistic-plan-parents-cookies.html",
+        "headline": "The Day After Christmas in COS: A Realistic Plan for Parents Who Are Running on Cookies",
+        "word_count": 550
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "The Day After Christmas in COS: A Realistic Plan for Parents Who Are Running on Cookies\n\n**Image 4A (X/Twitter — 1200x675)**\nCozy living room with a family in pajamas on a couch among new toys and a half-empty plate of cookies, relaxed funny mood, soft morning light, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 4B (Facebook — 1200x630)**\nParent with a mug of coffee sitting on the floor among scattered building blocks and wrapping paper, humorous tired-but-happy mood, warm window light, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "The Day After Christmas in COS: A Realistic Plan for Parents Who Are Running on Cookies\n**Confidence:** MEDIUM\n- Evergreen humor piece; no verifiable factual claims about events, prices or hours (LOW stakes)\n**Sources:**\n- None (evergreen)",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Flu Season and Winter Break: What COS Families Should Know About Shots, Symptoms, and Staying Home",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "COS parents: flu typically worsens through winter, UCHealth says, and cases rose early this season. The AAP recommends flu shots for all children 6 months and older. Ask your pediatrician.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 256
+        }
+      ],
+      "facebook": {
+        "long_form": "Winter break means more gatherings, and more germs. 🤧\n\nUCHealth reports that flu cases rose early in Colorado this season and typically get worse in late fall and winter, when RSV and COVID-19 also circulate. The American Academy of Pediatrics recommends a flu vaccine for all children 6 months and older, according to CIDRAP. We couldn't find December 2026 flu numbers for El Paso County, so check El Paso County Public Health for current updates.\n\nLast season, county health officials described flu activity as very high by January. If your child is sick, staying home protects the family next door. 🏡\n\nHave you gotten flu shots for the family yet?\n\n---",
+        "image_caption": "Flu typically worsens through winter, UCHealth says. The AAP recommends flu shots for kids 6 months and older. Talk with your pediatrician. 🤧",
+        "posting_time": "5:00 PM MT"
+      },
+      "article": {
+        "filename": "article-05-flu-season-winter-break-cos-families-shots-symptoms-staying-home.html",
+        "headline": "Flu Season and Winter Break: What COS Families Should Know About Shots, Symptoms, and Staying Home",
+        "word_count": 590
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Flu Season and Winter Break: What COS Families Should Know About Shots, Symptoms, and Staying Home\n\n**Image 5A (X/Twitter — 1200x675)**\nParent gently holding a child's hand in a bright pediatrician's waiting room with a small bandage on the child's arm, caring reassuring mood, soft daylight, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 5B (Facebook — 1200x630)**\nThermometer, tissues, and a cup of tea on a wooden table beside a window with winter light, calm mood, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Flu Season and Winter Break: What COS Families Should Know About Shots, Symptoms, and Staying Home\n**Confidence:** MEDIUM\n- UCHealth reports flu cases rose early this 2026-27 season in Colorado and typically get worse in late fall and winter, when RSV and COVID-19 also circulate (MEDIUM - search summary)\n- CIDRAP headline: AAP recommends flu vaccine for all children 6 months and older (MEDIUM - recommendation date not verified)\n- Last season, El Paso County Public Health described flu as 'way high' in January 2026 with about 20% of tests positive; RSV not far behind (MEDIUM - prior season context)\n- CPR: RSV typically peaks in January and February (MEDIUM)\n- No December 2026 El Paso County flu data was found (HIGH - search result)\n**Sources:**\n- UCHealth: Flu season in Colorado, cases — https://uchealth.org/today/flu-season-colorado-cases/\n- El Paso County Public Health: Stay well this flu season — https://www.elpasocountyhealth.org/news/stay-well-this-flu-season/ [OFFICIAL]\n- CIDRAP: Pediatrics group recommends flu vaccine for all children 6 months and older — https://www.cidrap.umn.edu/childhood-vaccines/pediatrics-group-recommends-flu-vaccine-all-children-6-months-and-older",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Stay well this flu season",
+          "url": "https://www.elpasocountyhealth.org/news/stay-well-this-flu-season/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "El Paso County Public Health"
+        },
+        {
+          "name": "Pediatrics group recommends flu vaccine for all children 6 months and older",
+          "url": "https://www.cidrap.umn.edu/childhood-vaccines/pediatrics-group-recommends-flu-vaccine-all-children-6-months-and-older",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CIDRAP"
+        },
+        {
+          "name": "Flu season in Colorado, cases",
+          "url": "https://uchealth.org/today/flu-season-colorado-cases/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "UCHealth"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

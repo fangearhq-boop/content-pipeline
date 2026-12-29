@@ -1,0 +1,29 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-24",
+  "compiled_at": "2026-12-24T09:08:56.356594+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [],
+  "pipeline_stats": {
+    "total_stories": 0,
+    "x_posts_count": 0,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

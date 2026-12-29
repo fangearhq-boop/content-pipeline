@@ -1,6 +1,137 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-21
+## Current Run: 2026-12-28
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Monday, no Weekend Roundup required. Facts from WebSearch summaries only; cpsc.gov not fetchable (host not in session's allowed domains), so no CPSC story today |
+| Story History Check | COMPLETE | S1 NEW ANGLE, S2 FOLLOW-UP; S3, S4, S5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (4 T2, 1 T3); bylines Sarah Morales [S1,S3], Jamie Rivera [S2,S4,S5] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 508-563 words each, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche Parenting` is the valid name; `COS` is not a folder) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** All from search summaries. S1 zoo camp dates conflict (zoo page vs. third-party), Dog Days single listing, alerts page mixes years. S2 D11 committee, underused-schools and free-meals details single-source; flashalert not confirmed as official. S3 AAP divorce report: full report not read, only title/description. S4 AAP flu details from CIDRAP + search summary; no local flu data. S5 AAP page via summary; no COS snow report/forecast found. D20/D49 December news not found.
+
+---
+
+## Previous Run: 2026-12-27
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Sunday, no Weekend Roundup required. Facts from WebSearch summaries only; no Dec 2026 D11/D20/D49 news or new AAP study found |
+| Story History Check | COMPLETE | S3 FOLLOW-UP; S1, S2, S4, S5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (1 T1, 3 T2, 1 T3); bylines Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 507-553 words each, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche Parenting` is the valid folder name, not COS) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** S1 recall counts (381/230/9,236) and Dec. 17 date from search summaries; injury counts conflicted and were omitted. S2 Bashert (135 units) and LMANKBK details from summaries; confirm on CPSC pages. S3 family NYE listings may be from 2025; museum date unconfirmed. S4 hours from park/zoo sites via summaries; no prices found. S5 uses a mountain (I-70) forecast, not a COS forecast, and says so.
+
+---
+
+## Previous Run: 2026-12-26
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Saturday, no Weekend Roundup required. Facts from WebSearch summaries only; D20 dates not found |
+| Story History Check | COMPLETE | S1 FOLLOW-UP; S2, S4 NEW ANGLE; S3, S5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (1 T1, 3 T2, 1 T3); bylines Sarah Morales [S1,S3,S5], Jamie Rivera [S2,S4] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 536-594 words each, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche COS` is not a valid folder; `--niche Parenting` is) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** S1 recall details from CPSC titles and search summaries; confirm on CPSC page, models/refund terms omitted. S2 no prices/hours found. S3 NYE 2026 details unconfirmed, past-year leads labeled as such. S4 D11 dates from calendar sites, AAP guidance date unclear (ABC News). S5 general advice, no local facts.
+
+---
+
+## Previous Run: 2026-12-25
+
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Friday, no Weekend Roundup required. Facts from WebSearch summaries only. D20/D49 break dates not found |
+| Story History Check | COMPLETE | S1, S3-S5 NEW/NEW ANGLE; S2 follows Dec 21 closures |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (2 T1, 2 T2, 1 T3); bylines Sarah Morales [S1,S3], Jamie Rivera [S2,S4,S5] (niche-config.yaml has no article_bylines key; same two pen names as prior runs) |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 522-552 words each incl. headings, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche Parenting` is the valid niche name; the prompt's `COS` is not) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** S2 D11 dates come from two calendar sites (AgendaHero, EduCounty), not the district page; may be held for an official link. S1 Electric Safari end time conflicts (7:30 vs 8:30 p.m.); Noon Year's Eve museum lead unconfirmed, not stated as fact; Winter Wonderettes from a single listing. S3 Harppa phone/email and CPSC URL are from search summaries; verify on the CPSC page. S4 relies on secondary coverage of the AAP Jan. 2026 guidance. S5 recall examples not verified against official notices; HABA recall date unknown.
+- No requirements.txt exists in the repo.
+
+---
+
+## Previous Run: 2026-12-24
+
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Thursday, so Weekend Family Roundup (S1) included with the 3 required springsdaily links. Facts from WebSearch summaries only. No new CPSC recalls after Dec. 10; no December 2026 D11/D20/D49 news found |
+| Story History Check | COMPLETE | All NEW or NEW ANGLE; S2 follows Dec 21 closures |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (2 T1, 2 T2, 1 T3); bylines Sarah Morales [S1,S3,S5], Jamie Rivera [S2,S4]. niche-config.yaml has no article_bylines key; same two pen names as prior runs |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 530-620 words each incl. headings, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche Parenting` is the valid niche name; the prompt's `COS` is not) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Roundup lacks Dec. 26-27 showtimes for White Christmas and Christmas Day hours for Skate in the Park (call numbers given). Electric Safari end time 8:30 p.m. (zoo alerts page) conflicts with earlier 7:30 p.m. listing; price $19.75-$24.75 is from earlier coverage. S3 safety facts from CPSC tips via search summary plus secondary reports. S5 has no December 2026 El Paso County flu data; AAP shot recommendation via CIDRAP headline, date unverified. S4 is evergreen humor with no factual claims.
+- No requirements.txt exists in the repo.
+
+---
+
+## Previous Run: 2026-12-23
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Wednesday, so no Thursday roundup. Page fetches blocked (cpsc.gov, coloradosprings.gov, mychildsmuseum.org unresolvable); facts from WebSearch summaries only. No new CPSC recalls after Dec. 10 found; no Dec. 2026 D11/D20/D49 news found |
+| Story History Check | COMPLETE | S1, S4, S5 NEW/NEW ANGLE; S2, S3 FOLLOW-UP. UPK 2027-28 skipped (already covered Dec 13/16) |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (4 T2, 1 T3); bylines Sarah Morales [S1,S3,S5], Jamie Rivera [S2,S4]. niche-config.yaml has no article_bylines key; same two pen names as prior runs |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | ~510-580 words each, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche Parenting` is the valid niche name; `COS` is not) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Skate in the Park 2026-27 hours/prices unconfirmed (Gazette headline only; $15 from recent listings; military discount conflicts). Garden of the Gods: city page waterline notice vs. Oct 2025 article saying project complete. Noon Year's Eve: CPW listing location/price unseen; Pikes Peak Children's Museum 2026 details not found. Recall roundup facts carried from Dec 12-19 research notes (CPSC URLs from search). White Christmas facts single-source (Axios, NWS summary); no forecast newer than Dec. 17 found.
+- No requirements.txt exists in the repo.
+
+---
+
+## Previous Run: 2026-12-22
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Page fetches not used; facts from WebSearch summaries only. Tuesday, so no Thursday roundup. No new D20/D49 December news and no new CPSC recalls beyond Dec. 3 items (already covered) |
+| Story History Check | COMPLETE | S1 FOLLOW-UP (Dec 19 white Christmas odds); S2-S5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (1 T1, 3 T2, 1 T3); bylines Sarah Morales [S1,S3,S5], Jamie Rivera [S2,S4] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 510-578 words each incl. headings, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress. `--niche COS` is not a valid folder name; `--niche Parenting` is correct |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Weather story rests on one Dec. 17 Axios article (no current forecast found). PPLD storytime listings (Dec. 22, Fountain/Monument) from search summaries, branches not confirmed. FAC White Christmas prices/showtimes/age guidance not found (an unverified $31 snippet omitted). D11 meals: breakfast school list and phone number not found. Screen/sleep story relies on a search summary of a 70-patient Spanish study; paper not opened.
+
+---
+
+## Previous Run: 2026-12-21
 
 | Step | Status | Notes |
 |------|--------|-------|

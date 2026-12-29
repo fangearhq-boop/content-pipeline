@@ -1986,3 +1986,42 @@
 - **Key facts:** Antonelli defends at 20; Ferrari TBD TP; Lambiase to McLaren mid-2027; Hart with Verstappen; McCullough to Red Bull
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+---
+
+## 2026-12-26
+
+### STORY 1: Ferrari Wants "Leadership, Not a Big Name" as Team Principal Search Continues
+- **Tier:** 1
+- **Category:** Ferrari / Benedetto Vigna / Team Principal Search / Vasseur
+- **Key facts:** Vigna interim TP; "leadership, not a big name"; same autonomy as Vasseur; Elkann involved; GM/TP split under evaluation; Rivola reported (unconfirmed)
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP (2026-12-17)
+
+### STORY 2: Aston Martin Names Jonathan Wheatley Team Principal as Cowell Exits
+- **Tier:** 1
+- **Category:** Aston Martin / Jonathan Wheatley / Andy Cowell / David George / Honda
+- **Key facts:** Wheatley TP Jan 1 2027; Cowell leaves end of Dec; George TD power unit integration; Cardile MD Performance & Technical
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 3: McLaren Fail to Overturn Norris Penalty — Red Bull Keep Third by One Point
+- **Tier:** 1
+- **Category:** McLaren / Lando Norris / Red Bull / Constructors' Championship / Abu Dhabi GP
+- **Key facts:** Right-of-review rejected; Red Bull 485, McLaren 484
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 4: Haas Completes 2027 Grid With Bearman and Rookie Rafael Camara
+- **Tier:** 2
+- **Category:** Haas / Rafael Camara / Oliver Bearman / Esteban Ocon / 2027 Grid
+- **Key facts:** Camara replaces Ocon; multi-year; only full-time rookie; Bearman 23 of Haas's 31 pts
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: 2027 Season Preview — Single Bahrain Test Feb. 24-27
+- **Tier:** 2
+- **Category:** F1 2027 / Pre-Season Testing / Bahrain GP
+- **Key facts:** Single four-day test Feb 24-27 Bahrain; Bahrain GP Mar 12-14; leadership changes at Ferrari and Aston Martin
+- **Byline:** Marcus Cole
+- **Status:** NEW

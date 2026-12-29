@@ -1,0 +1,3 @@
+# Raw Research — 2026-12-25
+Queries (10): Cubs news Dec 25; MLB lockout CBA update; Cubs minor league deals/Iowa; Cubs prospects (Knoxville/South Bend/Myrtle Beach); Cardinals/Brewers lockout; Cubs trade rumors (Hoerner/Bregman); Cubs Hoyer/Counsell lockout; MLB-MLBPA January session/House Dems; Cubs Rule 5/winter ball; Happ free agency.
+Findings: nothing dated within 24h. Most recent: Dec 17 final session of year (tsn.ca), Dec 11 Democrats letter (deadline Dec 23, no reply text found), Cardinals cancelled 2027 Caravan (ky3.com, 12-11). Prospect reports latest Sept 2. Nothing newsworthy and new.

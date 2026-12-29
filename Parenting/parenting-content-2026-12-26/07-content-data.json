@@ -1,0 +1,403 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-26",
+  "compiled_at": "2026-12-26T12:10:08.632256+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Squishy Bun Toys Recalled Again: What COS Parents Should Check After the Holidays",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "COS parents: CPSC announced a Dec. 10 recall of about 4,752 Rainbow Mystery Squishy Bun toys. Their water beads expand larger than allowed, a swallowing hazard. Check the toy bin.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 247
+        }
+      ],
+      "facebook": {
+        "long_form": "If your kids unwrapped a squishy toy this week, it's worth a quick look at the recall list. 🔍\n\nThe Consumer Product Safety Commission announced a Dec. 10 recall of about 4,752 Rainbow Mystery Squishy Bun toys sold by The T-Shirt Guys. The agency says the water beads inside can expand larger than the toy safety standard allows, which creates a serious ingestion risk for young children. Earlier this fall, CPSC also announced recalls of similar squishy bun toys from other sellers, so more than one brand is involved.\n\nThe sources we found reported no injuries at the time of the announcement. Model numbers, refund steps, and where the toys were sold are spelled out in the official notice, so start there. 🧸\n\nDid any squishy toys show up in your house this season?\n\n---",
+        "image_caption": "CPSC announced a Dec. 10 recall of about 4,752 Rainbow Mystery Squishy Bun toys over expanding water beads. Check the official notice for models and remedies. 🔍",
+        "posting_time": "8:00 AM MT"
+      },
+      "article": {
+        "filename": "article-01-squishy-bun-toys-recalled-water-beads-what-cos-parents-should-check.html",
+        "headline": "Squishy Bun Toys Recalled Again: What COS Parents Should Check After the Holidays",
+        "word_count": 561
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Squishy Bun Toys Recalled Again: What COS Parents Should Check After the Holidays\n\n**Image 1A (X/Twitter — 1200x675)**\nParent's hands sorting colorful soft toys on a living room rug beside a small basket, warm morning light, winter window behind, mood careful and calm, teal and coral palette, no text, no logos, no brand names, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 1B (Facebook — 1200x630)**\nClose view of a child's toy bin on a wooden floor with a parent's hand holding a phone beside it, soft natural light, calm mood, teal and soft gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Squishy Bun Toys Recalled Again: What COS Parents Should Check After the Holidays\n**Confidence:** MEDIUM\n- The T-Shirt Guys recalled about 4,752 squishy toys announced Dec. 10, 2026 because water beads expand beyond the size the standard allows (MEDIUM - CPSC notice and Parenting Patch per search summaries)\n- Earlier 2026 CPSC recalls of similar squishy bun toys: OKK Trading, about 7,200 units, Sept. 3; Toyworld168, about 276 units, Sept. 17 (MEDIUM - CPSC titles and search summary; colors conflicted, not used)\n- CPSC has also warned consumers to stop using squishy toys from sellers that have not agreed to a recall (MEDIUM - CPSC warning titles)\n- No injuries reported at announcement per sources found (MEDIUM)\n- Refund and model details differ by source; readers sent to the CPSC notice (not stated as fact)\n**Sources:**\n- CPSC: The T-Shirt Guys Recalls Squishy Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion — https://cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys [OFFICIAL]\n- CPSC: OKK Trading Recalls Rainbow Mystery Squishy Bun Toys — https://cpsc.gov/Recalls/2026/OKK-Trading-Recalls-Rainbow-Mystery-Squishy-Bun-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys [OFFICIAL]\n- Parenting Patch: CPSC Recalls Over 4,000 Rainbow Mystery Squishy Bun Toys — https://parentingpatch.com/cpsc-recalls-over-4000-rainbow-mystery-squishy-bun-toys-over-deadly-water-bead-risk-children/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "The T-Shirt Guys Recalls Squishy Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion",
+          "url": "https://cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "OKK Trading Recalls Rainbow Mystery Squishy Bun Toys",
+          "url": "https://cpsc.gov/Recalls/2026/OKK-Trading-Recalls-Rainbow-Mystery-Squishy-Bun-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | ath from Water Bead Ingestion",
+          "url": "https://cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "CPSC Recalls Over 4,000 Rainbow Mystery Squishy Bun Toys",
+          "url": "https://parentingpatch.com/cpsc-recalls-over-4000-rainbow-mystery-squishy-bun-toys-over-deadly-water-bead-risk-children/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Parenting Patch"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Skating With Kids in COS: Skate in the Park, the Ice Hall, and Where to Check Hours First",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "COS families: skating options include Skate in the Park at Acacia Park, plus public sessions at the World Arena Ice Hall and Sertich Ice Center. Check hours first.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 231
+        }
+      ],
+      "facebook": {
+        "long_form": "Looking for something that gets the kids moving before school starts back up? ⛸️\n\nSkate in the Park has returned to Acacia Park downtown for another winter season, and city parks official Andrew Rummel told the Gazette that roughly 40,000 people skate there each season. Indoor options include public skating sessions at the World Arena Ice Hall and the Sertich Ice Center at Memorial Park.\n\nWe couldn't confirm prices, age rules, or this week's exact hours, so check the rink's schedule page or call before you go. A quick call saves a cold trip. 🧤\n\nDo your kids skate, or do they mostly hold the wall?\n\n---",
+        "image_caption": "Skating in COS this winter break: Skate in the Park at Acacia Park, plus indoor public sessions at the World Arena Ice Hall and Sertich Ice Center. Confirm hours first. ⛸️",
+        "posting_time": "10:00 AM MT"
+      },
+      "article": {
+        "filename": "article-02-skating-with-kids-cos-skate-in-the-park-ice-hall-hours.html",
+        "headline": "Skating With Kids in COS: Skate in the Park, the Ice Hall, and Where to Check Hours First",
+        "word_count": 594
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Skating With Kids in COS: Skate in the Park, the Ice Hall, and Where to Check Hours First\n\n**Image 2A (X/Twitter — 1200x675)**\nChildren and a parent skating on an outdoor downtown rink at dusk with softly glowing string lights and mountains faint in the distance, joyful mood, blue hour lighting, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 2B (Facebook — 1200x630)**\nPair of small child's ice skates and mittens on a rink-side bench with blurred lights behind, cozy winter mood, warm gold light, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Skating With Kids in COS: Skate in the Park, the Ice Hall, and Where to Check Hours First\n**Confidence:** MEDIUM\n- Skate in the Park returned to Acacia Park downtown for another winter season (HIGH - Gazette, Nov. 11, 2026)\n- City parks official Andrew Rummel said roughly 40,000 people skate each season (MEDIUM - Gazette per search summary)\n- Schedule posted at DowntownCS.com/Skate; older city announcement listed a season through Jan. 31, 2026-season dates may differ (MEDIUM - not stated as fact)\n- World Arena Ice Hall has public skating sessions all winter (MEDIUM - UCHealth guide per search summary)\n- Sertich Ice Center at Memorial Park offers public skating, sessions and memberships (MEDIUM - UCHealth guide)\n- Prices, ages, and Dec. 26-31 hours not found (not stated)\n**Sources:**\n- Gazette: Skate in the Park returns, bringing holiday tradition downtown — https://gazette.com/2026/11/11/skate-in-the-park-returns-bringing-holiday-tradition-downtown/\n- UCHealth: Things to do in Colorado Springs in the winter — https://www.uchealth.org/today/things-to-do-in-colorado-springs-in-the-winter/\n- Springs Magazine: Where to Find Ice Skating in Colorado Springs — https://springsmag.com/ice-skating-in-colorado-springs/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Skate in the Park returns, bringing holiday tradition downtown",
+          "url": "https://gazette.com/2026/11/11/skate-in-the-park-returns-bringing-holiday-tradition-downtown/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Gazette"
+        },
+        {
+          "name": "Things to do in Colorado Springs in the winter",
+          "url": "https://www.uchealth.org/today/things-to-do-in-colorado-springs-in-the-winter/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "UCHealth"
+        },
+        {
+          "name": "Where to Find Ice Skating in Colorado Springs",
+          "url": "https://springsmag.com/ice-skating-in-colorado-springs/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Springs Magazine"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "New Year's Eve With Kids in COS: Planning a Noon Countdown and What to Confirm First",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "COS families: New Year's Eve is Thursday, Dec. 31. Past years offered noon countdowns for kids, but we couldn't confirm 2026 details. Check VisitCOS first.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 223
+        }
+      ],
+      "facebook": {
+        "long_form": "Want a New Year's Eve that doesn't end at midnight with an overtired seven-year-old? 🎈\n\nNew Year's Eve falls on Thursday, Dec. 31. In past years, COS has offered noon countdowns, including a balloon drop at the Pikes Peak Children's Museum, and some early-evening community countdowns. We couldn't confirm 2026 times, prices, or registration, so treat those as leads, not plans.\n\nVisitCOS keeps a 2026 New Year's Eve events page, which is the best place to start. If you find a noon event, call to ask about ticket limits, because early-in-the-day countdowns tend to fill up. 🎉\n\nWhat's your family's cutoff time on New Year's Eve?\n\n---",
+        "image_caption": "New Year's Eve is Thursday, Dec. 31. Past years offered noon and early countdowns for COS kids. We couldn't confirm 2026 details, so check VisitCOS first. 🎈",
+        "posting_time": "12:00 PM MT"
+      },
+      "article": {
+        "filename": "article-03-new-years-eve-with-kids-cos-noon-countdown-what-to-confirm.html",
+        "headline": "New Year&#x27;s Eve With Kids in COS: Planning a Noon Countdown and What to Confirm First",
+        "word_count": 576
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "New Year's Eve With Kids in COS: Planning a Noon Countdown and What to Confirm First\n\n**Image 3A (X/Twitter — 1200x675)**\nFamily of four in cozy winter clothes holding paper party hats and a small string of balloons by a living room window at midday, festive but calm mood, soft gold light, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 3B (Facebook — 1200x630)**\nHandful of silver and teal balloons floating up against a pale winter sky with warm sunlight, celebratory mood, teal and soft gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "New Year's Eve With Kids in COS: Planning a Noon Countdown and What to Confirm First\n**Confidence:** MEDIUM\n- New Year's Eve 2026 is Thursday, Dec. 31 (HIGH - calendar)\n- VisitCOS maintains a 2026 New Year's Eve events page that lists the Glen Eyrie New Year's Eve Gala and other events (MEDIUM - search summary)\n- Pikes Peak Children's Museum has hosted a Noon New Year's Eve with a balloon drop at noon in past years; a Gazette listing said a 10 a.m. start, year unclear (LOW - past-year, not stated as 2026 fact)\n- Earlier community countdowns in Old Colorado City have run 8-9 p.m. in past years (LOW - past-year, not stated as fact)\n- Dave & Buster's and Main Event have advertised family NYE events in past years (LOW - not used)\n**Sources:**\n- Visit COS: New Year's Eve 2026 Events — https://www.visitcos.com/events/holidays/new-years-eve/ [OFFICIAL]\n- KOAA: Noon Year's Eve events held in Colorado Springs ahead of 2026 — https://www.koaa.com/around-town/noon-years-eve-events-held-in-colorado-springs-ahead-of-2026",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "New Year's Eve 2026 Events",
+          "url": "https://www.visitcos.com/events/holidays/new-years-eve/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Visit COS"
+        },
+        {
+          "name": "Noon Year's Eve events held in Colorado Springs ahead of 2026",
+          "url": "https://www.koaa.com/around-town/noon-years-eve-events-held-in-colorado-springs-ahead-of-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "KOAA"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Resetting Sleep Before D11 Students Return Jan. 6: What the Research Says About Screens in Bed",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "COS parents: D11 listings show students back Jan. 6. A 2024 JAMA Pediatrics study linked screen use in bed, especially gaming, to poorer sleep. Start the reset now.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 232
+        }
+      ],
+      "facebook": {
+        "long_form": "Winter break sleep schedules are rarely pretty, and school is closer than it feels. 😴\n\nCalendar listings show D11 students returning Jan. 6, 2027, with teachers back Jan. 4 and Jan. 5 set aside for professional learning. We couldn't confirm D20 and D49 dates, so check your own district's calendar.\n\nOn screens, a 2024 JAMA Pediatrics study found that screen use in bed, especially interactive or gaming use, was linked to sleep impairment, while screen use before bed in general was not. That points to a simple first step: move devices out of the bedroom, then shift bedtime earlier in small steps. 🌙\n\nWhat's your family's toughest part of the back-to-school reset?\n\n---",
+        "image_caption": "D11 students return Jan. 6, per calendar listings. A 2024 study linked screens in bed with poorer sleep, so start the bedtime reset now. 😴",
+        "posting_time": "3:00 PM MT"
+      },
+      "article": {
+        "filename": "article-04-resetting-sleep-before-d11-return-jan-6-screens-in-bed-research.html",
+        "headline": "Resetting Sleep Before D11 Students Return Jan. 6: What the Research Says About Screens in Bed",
+        "word_count": 574
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Resetting Sleep Before D11 Students Return Jan. 6: What the Research Says About Screens in Bed\n\n**Image 4A (X/Twitter — 1200x675)**\nChild's bedroom at dusk with a tidy bed, a small lamp glowing, a stack of books on the nightstand, and a tablet charging on a dresser across the room, calm mood, warm lamp light and deep blue window, teal and gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 4B (Facebook — 1200x630)**\nParent tucking a blanket around a child in bed with a soft night light, peaceful mood, warm amber glow, teal and soft gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Resetting Sleep Before D11 Students Return Jan. 6: What the Research Says About Screens in Bed\n**Confidence:** MEDIUM\n- D11 2026-27 calendar listings show winter break Dec. 21-31, 2026, teacher work day Jan. 4, professional learning day Jan. 5, students return Jan. 6, 2027 (MEDIUM - AgendaHero, EduCounty; district page not opened)\n- D49 calendar page listed a return of 1/5 but mixed years, so unconfirmed; D20 not found (MEDIUM - not stated as fact)\n- A 2024 JAMA Pediatrics study found screen use in bed, especially interactive or gaming use, was linked to sleep impairment, while screen use before bed in general was not (MEDIUM - Contemporary Pediatrics per search summary)\n- A 2019 AAP release covered a Pediatrics study of 4,524 U.S. children; those meeting sleep, screen, and activity recommendations showed lower impulsivity (MEDIUM - AAP release per search summary)\n- ABC News reports new AAP guidance says screen-time limits alone are no longer enough; exact publication date unclear (MEDIUM)\n**Sources:**\n- AgendaHero: 2026-27 Colorado Springs School District 11 Calendar — https://agendahero.com/page/co-colorado-springs11-2026-27\n- D49: Calendar At-A-Glance — https://www.d49.org/discover-d49/district-calendar/calendar-glance [OFFICIAL]\n- ABC News: New report says screen time limits for children are no longer enough — https://abcnews.com/US/new-report-screen-time-limits-children-longer/story?id=129368332\n- Contemporary Pediatrics: Study - not all screen time before bed is associated with impacted sleep — https://www.contemporarypediatrics.com/view/study-not-all-screen-time-before-bed-is-associated-with-impacted-sleep",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Calendar At-A-Glance",
+          "url": "https://www.d49.org/discover-d49/district-calendar/calendar-glance",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "D49"
+        },
+        {
+          "name": "Calendar At-A-Glance",
+          "url": "https://www.d49.org/discove",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ],
+          "publisher": "| MEDIUM | School District | d49 | D49"
+        },
+        {
+          "name": "2026-27 Colorado Springs School District 11 Calendar",
+          "url": "https://agendahero.com/page/co-colorado-springs11-2026-27",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "AgendaHero"
+        },
+        {
+          "name": "New report says screen time limits for children are no longer enough",
+          "url": "https://abcnews.com/US/new-report-screen-time-limits-children-longer/story?id=129368332",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "ABC News"
+        },
+        {
+          "name": "Study - not all screen time before bed is associated with impacted sleep",
+          "url": "https://www.contemporarypediatrics.com/view/study-not-all-screen-time-before-bed-is-associated-with-impacted-sleep",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Contemporary Pediatrics"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Five Days Left of Winter Break: A Low-Prep Boredom Menu for COS Families",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "COS parents: five days of winter break left. Our low-prep boredom menu has five ideas that need almost no shopping. Pick one a day and call it a plan.\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 218
+        }
+      ],
+      "facebook": {
+        "long_form": "Five days of winter break left, and the novelty of the new toys has worn off. 😅\n\nWe put together a low-prep boredom menu for COS families: a blanket fort day, a kitchen taste test, a donation sort to make room for new gifts, a bedroom camp-out, and a family walk to burn off energy. Nothing on the list needs a ticket, a reservation, or a long shopping trip.\n\nPick one a day and let the kids choose the order. The goal isn't a perfect break, just a calmer one. 🏕️\n\nWhich one would your kids pick first?\n\n---",
+        "image_caption": "Five days of winter break left. Our low-prep boredom menu: blanket forts, a taste test, a donation sort, a camp-out, and a walk. 😅",
+        "posting_time": "5:00 PM MT"
+      },
+      "article": {
+        "filename": "article-05-five-days-left-winter-break-low-prep-boredom-menu-cos-families.html",
+        "headline": "Five Days Left of Winter Break: A Low-Prep Boredom Menu for COS Families",
+        "word_count": 536
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Five Days Left of Winter Break: A Low-Prep Boredom Menu for COS Families\n\n**Image 5A (X/Twitter — 1200x675)**\nLiving room blanket fort made of couch cushions and string lights with two children peeking out holding a flashlight, playful cozy mood, warm gold glow, teal and coral palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style, diverse families\n\n**Image 5B (Facebook — 1200x630)**\nKitchen table with small bowls of fruit and crackers arranged for a kids' taste test with paper score cards, bright mood, soft daylight, teal and soft gold palette, no text, no logos, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Five Days Left of Winter Break: A Low-Prep Boredom Menu for COS Families\n**Confidence:** MEDIUM\n- D11 winter break listed as Dec. 21-31, 2026 with students back Jan. 6 (MEDIUM - calendar listings)\n- Remaining content is general suggestions, not factual claims\n**Sources:**\n- none (general advice)",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
