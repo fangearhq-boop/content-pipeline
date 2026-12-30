@@ -2,6 +2,14 @@
 
 ---
 
+## December 30, 2026
+
+| 2026-12-30 | Electric Safari at Cheyenne Mountain Zoo Runs Through Jan. 1: What COS Families Need to Book Ahead — The zoo lists a 5 p.m. general opening, a 4 to 5 p.m. member hour, and an 8:30 p.m. close, and says some nights sell out. Sources: www.cmzoo.org, www.cmzoo.org | Local Events | T2 | Jamie Rivera; NEW STORY |
+| 2026-12-30 | Youth 509 and Polaris Tactical 2.0 Helmets Recalled Over Lead: What COS Parents Should Check — The recall covers youth sizes S, M, and L and says no injuries have been reported. Sources: www.medicaldaily.com, katu.com, openclassactions.com | National Parenting | T2 | Sarah Morales; NEW STORY |
+| 2026-12-30 | Rechargeable Hand Warmers Recalled Again: What COS Families Should Know Before the Next Cold Snap — The CPSC lists fire and burn hazards, with a refund or $50 store credit offered. Sources: www.cpsc.gov, cpsc.gov, www.cpsc.gov | National Parenting | T2 | Jamie Rivera; NEW STORY |
+| 2026-12-30 | AAP Updates Its Guidance for Children and Families Affected by Parental Substance Use: What COS Parents Should Know — The AAP says a positive drug test alone does not prove a parent can't care for a child safely. Sources: www.aap.org, www.healthychildren.org | National Parenting | T2 | Sarah Morales; NEW STORY |
+| 2026-12-30 | Academy D20 Heads Into the Second Semester With an Interim Superintendent: What COS Families Should Know — District leadership, facilities work, and state ratings are among the items families may see in January. Sources: gazettedev.gazette.com, www.koaa.com, www.asd20.org, gazette.com | Local News | T3 | Jamie Rivera; NEW STORY |
+
 ## December 29, 2026
 
 | 2026-12-29 | CPSC Recall: Vuly Play Swing Seats Can Detach, and COS Backyard Playsets May Be Affected — American Play is recalling swing seats sold with Vuly Max 2.1 and Quest 2.1 playsets, with 381 reports of the seat coming off. Sources: cpsc.gov | T2 | X×1, FB, Article | Jamie Rivera; NEW STORY |

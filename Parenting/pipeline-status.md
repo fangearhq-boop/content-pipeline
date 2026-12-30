@@ -1,6 +1,24 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-29
+## Current Run: 2026-12-30
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Wednesday, no Weekend Roundup required (Thursday Dec 31 is the next one). Facts from WebSearch summaries; cpsc.gov not fetched; no December D11/D49 news, no 2026 local forecast found |
+| Story History Check | COMPLETE | All 5 NEW (S1 follows Dec 29 NYE theme) |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories (4 T2, 1 T3); bylines Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4] (no article_bylines key in Parenting niche-config; used established pen names) |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280 with URL=23, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 533-600 words each, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche Parenting`; `COS` is not a folder) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Search summaries only. S2 helmet recall has NO official cpsc.gov link (news URLs only; may be held by springs-daily ingest); announced Dec 3, voluntary-recall Aug 7 date single-source. S3 CLAM recall CPSC URL has a 2027 path with a Dec 17, 2026 date; verify. S4 AAP full report not read; "1 in 4 children" single secondary source; no local resources named. S5 D20 leadership items from May 2026 coverage; D11 renovation item single-source. Electric Safari schedule from zoo alerts page via summary; 2026 prices not found; PPCM Noon Year's Eve 2026 details unconfirmed.
+
+---
+
+## Previous Run: 2026-12-29
 
 | Step | Status | Notes |
 |------|--------|-------|
