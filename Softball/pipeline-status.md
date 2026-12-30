@@ -1,5 +1,13 @@
 # Softball Pipeline Status
 
+## Pipeline Run: 2026-12-30
+- **Date**: 2026-12-30
+- **Steps Completed**: Full pipeline (Steps 1-15) — offseason. 5 stories (Earleywine to Tennessee Jun 9; Fremin to Texas Jun 18; Texas Tech Cottrill/Pendley Jul 27; Davis still no destination; AUSL expansion outlook). Articles by Sarah Mitchell/Emily Rawlings/Jordan Reeves/Sarah Mitchell/Emily Rawlings. verify-facts, compile (5 stories, 7 tweets, 5 FB, 5 articles), dashboard, PostPlanner exports (standard + TOBI) done. All tweets under 280.
+- **WordPress**: BLOCKED — fanrumor.com:443 rejected by agent proxy (403, network policy). Articles NOT published as drafts; re-run `publish-to-wordpress.py --niche Softball 2026-12-30 --images --status draft` from an allowed network.
+- **Dashboard Published**: push failed (content-dashboards not authorized — known restriction)
+- **Source caveats**: WebFetch to si.com blocked; facts from search results only. Pendley/Glasco USSSA Pride link, Veach/Kowalik exits MEDIUM (single summary). Fremin SLU tenure length omitted (sources conflict). No 2027 AUSL schedule found.
+- **Git Push**: see commit
+
 ## Pipeline Run: 2026-12-29
 - **Date**: 2026-12-29
 - **Steps Completed**: Full pipeline (Steps 1-15) — offseason, thin news. 5 stories (Davis no reported destination; portal by the numbers per Dec 8 tracker; Texas back-to-back WCWS look-back; Japan won All-Star Series 2-1; AUSL Brewers/Ryan Sanders investment). Articles by Emily Rawlings/Jordan Reeves/Sarah Mitchell/Emily Rawlings/Jordan Reeves. verify-facts, compile (5 stories, 7 tweets, 5 articles), dashboard, PostPlanner exports (standard + TOBI) done. All tweets under 280.

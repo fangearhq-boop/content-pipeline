@@ -1,0 +1,253 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-30",
+  "compiled_at": "2026-12-30T10:10:40.085651+00:00",
+  "niche": {
+    "brand_name": "I Love Softball",
+    "brand_short": "ILS",
+    "content_prefix": "softball-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Tennessee's Hitting Coach Came From the Champs — Earleywine's Move to Knoxville",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Tennessee announced June 9, 2026 that Ehren Earleywine, Texas's associate head coach and hitting coach on the 2026 national-title staff, was joining the Vols in the same two roles. A veteran former head coach at Georgia Tech and Missouri.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Ehren Earleywine helped Texas win the 2026 national title as its associate head coach and hitting coach.\n\nTennessee hired him on June 9 to do the same job in Knoxville.\n\nA former head coach at Georgia Tech and Missouri now runs the Vols' offense.\n\n#Vols #SoftballTwitter",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Vols",
+            "#SoftballTwitter"
+          ],
+          "char_count": 270
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Texas won the 2026 WCWS with Ehren Earleywine running the offense.\n\nSix months later he is on staff at Tennessee.\n\nStaff moves rarely get the headlines players do, but they shape 2027 lineups.\n\n#Vols #HookEm #SoftballTwitter",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Vols",
+            "#HookEm",
+            "#SoftballTwitter"
+          ],
+          "char_count": 224
+        }
+      ],
+      "facebook": {
+        "long_form": "Tennessee made one of the biggest assistant coach moves of the 2026 offseason.\n\nOn June 9, the Vols announced the hire of Ehren Earleywine, who had been associate head coach and hitting coach at Texas, the 2026 Women's College World Series champion. He now holds the same two roles at Tennessee.\n\nEarleywine was a head coach for 14 seasons, at Georgia Tech and then Missouri, and spent 2024 as an assistant at Ole Miss before moving to Texas.",
+        "image_caption": "From Texas's title staff to Knoxville. Ehren Earleywine now leads the Vols' offense. 🥎",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-earleywine-tennessee-hitting-coach.html",
+        "headline": "Ehren Earleywine Brings a Title-Winning Offense Résumé to Tennessee",
+        "word_count": 487
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Tennessee's Hitting Coach Came From the Champs — Earleywine's Move to Knoxville\n\n#### Image Concept 1 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Moody wide shot of an empty college softball dugout at dusk with orange light along the bench, shallow depth of field, cinematic, no people, no text, no logos\n**Canva Text Overlay:** \"NEW HITTING COACH\" / \"From the national champs to Knoxville\"\n**Suggested Posting:** Story 1, 9:00 AM slot\n\n#### Image Concept 2 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Clean orange and white gradient background with subtle softball stitching motif, minimal, no people, no text\n**Canva Text Overlay:** \"STAFF MOVE\" / \"Earleywine joins Tennessee\"\n**Suggested Posting:** Story 1, 11:00 AM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Rick Fremin Leaves Southeastern Louisiana to Join Mike White at Texas",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Texas announced June 18, 2026 that Southeastern Louisiana head coach Rick Fremin was joining its staff as associate head coach for 2027. Southeastern opened a national search the same week.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Texas hired Rick Fremin as associate head coach on June 18.\n\nHe led Southeastern Louisiana to three straight NCAA Tournaments from 2024 to 2026.\n\nCareer head coaching record: 698-410-1.\n\n#HookEm #SoftballTwitter",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#HookEm",
+            "#SoftballTwitter"
+          ],
+          "char_count": 211
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Rick Fremin was a three-time Louisiana Coach of the Year and went 348-197 at Southeastern Louisiana.\n\nNow he joins Mike White's staff at Texas, the reigning national champion.\n\n#HookEm #SoftballTwitter",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#HookEm",
+            "#SoftballTwitter"
+          ],
+          "char_count": 201
+        }
+      ],
+      "facebook": {
+        "long_form": "Texas reloaded its coaching staff in June with a notable hire.\n\nOn June 18, Mike White announced Rick Fremin as associate head coach. Fremin led Southeastern Louisiana to three straight NCAA Tournament appearances from 2024 through 2026 and finished his head coaching career with a 698-410-1 record, including 348-197 at Southeastern.\n\nSoutheastern's athletic director said the school would begin a national search for its next head coach right away.",
+        "image_caption": "Three straight NCAA Tournaments at Southeastern Louisiana. Now Rick Fremin is a Longhorn. 🥎",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-fremin-texas-associate-head-coach.html",
+        "headline": "Rick Fremin Leaves Southeastern Louisiana for Texas",
+        "word_count": 453
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Rick Fremin Leaves Southeastern Louisiana to Join Mike White at Texas\n\n#### Image Concept 3 (Social — 1080×1350)\n**Story:** 2\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Wide angle of a sunlit softball field at golden hour with burnt orange tones, empty stands, cinematic, no people, no text, no logos\n**Canva Text Overlay:** \"NEW ASSOCIATE HEAD COACH\" / \"Rick Fremin to Texas\"\n**Suggested Posting:** Story 2, 1:00 PM slot\n\n#### Image Concept 4 (Social — 1080×1350)\n**Story:** 2\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Clean burnt orange and cream gradient background with subtle diamond line motif, no people, no text\n**Canva Text Overlay:** \"698-410-1\" / \"Fremin's career record\"\n**Suggested Posting:** Story 2, 3:00 PM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Texas Tech Fills Its Staff With Jeff Cottrill and Shelby Pendley",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Texas Tech announced July 27, 2026 that Jeff Cottrill and Shelby Pendley were joining the staff for 2027 after the national runner-up lost two assistants.",
+      "posting_window": "5:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Texas Tech filled out its softball staff on July 27, adding Jeff Cottrill and Shelby Pendley.\n\nThe Red Raiders finished 2026 at 61-10 and reached the national finals for the second straight year.\n\n#WreckEm #SoftballTwitter",
+          "posting_time": "5:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#WreckEm",
+            "#SoftballTwitter"
+          ],
+          "char_count": 222
+        }
+      ],
+      "facebook": {
+        "long_form": "Texas Tech added two assistant coaches ahead of the 2027 season.\n\nOn July 27, the Red Raiders announced Jeff Cottrill, who spent 2026 at Houston and was Missouri's hitting coach in 2023 and 2024, and Shelby Pendley, a former Oklahoma player who has coached at New Mexico, Jackson State and Belhaven.\n\nTexas Tech went 61-10 in 2026 and was the national runner-up for the second straight year.",
+        "image_caption": "Two new assistants in Lubbock after a 61-10 season. 🥎",
+        "posting_time": "5:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-texas-tech-cottrill-pendley.html",
+        "headline": "Texas Tech Adds Jeff Cottrill and Shelby Pendley to Its Staff",
+        "word_count": 453
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Texas Tech Fills Its Staff With Jeff Cottrill and Shelby Pendley\n\n#### Image Concept 5 (Social — 1080×1350)\n**Story:** 3\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Dusk shot of an empty softball infield with red and black color accents, stadium lights glowing, cinematic, no people, no text, no logos\n**Canva Text Overlay:** \"TWO NEW ASSISTANTS\" / \"Cottrill and Pendley join Texas Tech\"\n**Suggested Posting:** Story 3, 5:30 PM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Saylor Davis Still Has No Reported Destination",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Davis announced she would enter the portal Dec 1 with three years of eligibility. A fresh search on Dec 30 again found no report of a commitment.",
+      "posting_window": "8:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "No new school has been reported for Saylor Davis as of Dec. 30.\n\nShe announced Dec. 1 she was entering the portal, with three years of eligibility left.\n\nStill one of the names to watch heading into 2027.\n\n#SoftballTwitter",
+          "posting_time": "8:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#SoftballTwitter"
+          ],
+          "char_count": 222
+        }
+      ],
+      "facebook": {
+        "long_form": "Saylor Davis still has not been reported at a new school.\n\nThe pitcher announced on X that she would enter the transfer portal on Dec. 1, with three years of eligibility remaining. In searches on Dec. 30, no commitment had been reported.\n\nA decision can come at any time, so this one is worth watching into the new year.",
+        "image_caption": "Three years of eligibility. Still no reported destination for Saylor Davis. 🥎",
+        "posting_time": "8:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-saylor-davis-still-no-destination.html",
+        "headline": "Saylor Davis Still Has No Reported Destination",
+        "word_count": 467
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Saylor Davis Still Has No Reported Destination\n\n#### Image Concept 6 (Social — 1080×1350)\n**Story:** 4\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Quiet empty softball pitching circle at twilight, deep blue palette, soft light, no people, no text, no logos\n**Canva Text Overlay:** \"STILL WAITING\" / \"Saylor Davis\"\n**Suggested Posting:** Story 4, 8:00 PM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "AUSL Looks Beyond Six Teams: What Kim Ng Said About Expansion",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "The AUSL played its 2026 season with six teams and a 25-game schedule that opened June 9. Commissioner Kim Ng said the league will do due diligence on new sites, with California and Atlanta on her wish list. No 2027 schedule or expansion has been announced in searches.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The AUSL played 2026 with six teams and 25 games each.\n\nCommissioner Kim Ng says she'd love a team in California and is interested in Atlanta.\n\nLast year's schedule came out Jan. 13. No 2027 schedule or expansion news yet.\n\n#AUSL #SoftballTwitter",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#AUSL",
+            "#SoftballTwitter"
+          ],
+          "char_count": 246
+        }
+      ],
+      "facebook": {
+        "long_form": "Where does the AUSL go from here?\n\nThe league played its 2026 season with six teams, each playing 25 games, and opened June 9. Commissioner Kim Ng said the league will do its due diligence on potential new sites, and named California and Atlanta as places she is interested in.\n\nNo 2027 schedule or expansion announcement has been found yet. Last year's schedule was released Jan. 13.",
+        "image_caption": "Six teams, 25 games each, and a commissioner with eyes on California and Atlanta. 🥎",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-05-ausl-expansion-kim-ng.html",
+        "headline": "The AUSL After Year Two: Kim Ng&#x27;s Expansion Outlook",
+        "word_count": 447
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "AUSL Looks Beyond Six Teams: What Kim Ng Said About Expansion\n\n#### Image Concept 7 (Social — 1080×1350)\n**Story:** 5\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Bright modern softball stadium under blue sky, wide shot, vibrant teal and gold accents, no people, no text, no logos\n**Canva Text Overlay:** \"AUSL EXPANSION\" / \"Where next?\"\n**Suggested Posting:** Story 5, 9:00 AM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

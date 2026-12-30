@@ -3,6 +3,48 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2026-12-30
+
+### Story 1: Tennessee Hires Ehren Earleywine From Texas
+- **Date:** 2026-12-30
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Tennessee hired Texas associate head coach/hitting coach Ehren Earleywine on June 9, 2026, five days after Texas won the 2026 WCWS.
+- **Content Produced:** Article (article-01, Sarah Mitchell), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:** Tennessee 2027 lineup; preseason polls
+
+### Story 2: Rick Fremin Leaves Southeastern Louisiana for Texas
+- **Date:** 2026-12-30
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Texas announced Fremin as associate head coach June 18, 2026 (698-410-1 career; 3 straight NCAA Tournaments at SLU). SLU opened national search.
+- **Content Produced:** Article (article-02, Emily Rawlings), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:** Southeastern's new head coach
+
+### Story 3: Texas Tech Adds Cottrill and Pendley
+- **Date:** 2026-12-30
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** July 27, 2026 assistant hires after Veach/Kowalik exits; Texas Tech 61-10 runner-up.
+- **Content Produced:** Article (article-03, Jordan Reeves), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:** Texas Tech preseason ranking
+
+### Story 4: Saylor Davis Still No Reported Destination
+- **Date:** 2026-12-30
+- **Tier:** 2
+- **Classification:** FOLLOW UP (Dec 29)
+- **Angle:** No commitment found in Dec 30 searches; commitments not tied to window.
+- **Content Produced:** Article (article-04, Sarah Mitchell), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:** Commitment announcement
+
+### Story 5: AUSL Expansion Outlook
+- **Date:** 2026-12-30
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Kim Ng on due diligence for new sites (California, Atlanta); 2026 was 6 teams x 25 games; 2026 schedule came Jan 13. No 2027 schedule found.
+- **Content Produced:** Article (article-05, Emily Rawlings), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:** 2027 AUSL schedule/expansion
+
 ## Pipeline Run: 2026-12-29
 
 ### Story 1: Saylor Davis — Still No Reported Destination
