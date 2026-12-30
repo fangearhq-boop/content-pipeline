@@ -3,6 +3,14 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 30, 2026
+
+| 2026-12-30 | Djokovic and Musetti Meet in the Six Kings Slam Final Today in Riyadh | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 29 Six Kings Slam final set) |
+| 2026-12-30 | Adelaide 2027: Djokovic Heads a Men's Field With Six Top-30 Players | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 28 Djokovic Adelaide / Adelaide men's field) |
+| 2026-12-30 | Andreeva Returns to Adelaide as Defending Champion With Muchova and Chwalinska Making Debuts | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 28 Andreeva Adelaide entry list) |
+| 2026-12-30 | United Cup 2027: How the 18-Nation Field Reaches the Quarterfinals in Perth and Sydney | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 27 United Cup 2027 draw) |
+| 2026-12-30 | Australian Open 2027: Cilic and Shevchenko Fill Spots as Sinner and Berrettini Withdraw, and Keys Is Not Entered | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 26 Australian Open 2027 picture) |
+
 ## December 29, 2026
 
 | 2026-12-29 | Djokovic Beats Zverev in Straight Sets to Reach the Six Kings Slam Final Against Musetti | T2 | X×1, FB, Article | Elena Voss; FOLLOW-UP (Dec 28 Six Kings Slam semifinals set) |

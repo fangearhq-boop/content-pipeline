@@ -1,6 +1,24 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-29
+## Current Run: 2026-12-30
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Facts from WebSearch summaries only; tennis365.com unreachable for fetch; single-source items attributed |
+| Story History Check | COMPLETE | All 5 FOLLOW-UP |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories, all T2; bylines Ryan Calloway [S1,S4], Elena Voss [S2,S5], Marcus Cole [S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280), 5 FB long-form + 5 captions, 10 image concepts |
+| Articles (5) | COMPLETE | ~400-450 words, no figure blocks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; both xlsx generated; posting-window warnings (pre-existing) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Search summaries only. Six Kings Slam final (Dec 30, ~1 p.m. ET) not yet played at research time; articles are previews. Final start time from a single listing. Djokovic ranking (No. 12) single report, attributed. Adelaide lists described as initial vs. full by different sources. United Cup end date conflicts (WTA Jan 10 vs ATP Jan 11); US roster single listing. Cilic/Shevchenko replacements from one list; Keys replacement not found.
+
+---
+
+## Previous Run: 2026-12-29
 
 | Step | Status | Notes |
 |------|--------|-------|
