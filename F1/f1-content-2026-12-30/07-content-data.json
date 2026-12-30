@@ -1,0 +1,326 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-30",
+  "compiled_at": "2026-12-30T11:15:03.408957+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "8:00 AM ET",
+      "description": "Verstappen tops team-boss poll",
+      "type": "Rankings"
+    },
+    {
+      "time": "10:00 AM ET",
+      "description": "Ferrari-Horner update",
+      "type": "Rumor"
+    },
+    {
+      "time": "12:00 PM ET",
+      "description": "Record 7.2M attendance",
+      "type": "Stats"
+    },
+    {
+      "time": "2:00 PM ET",
+      "description": "Red Bull extends Wache, Hodgkinson",
+      "type": "Team news"
+    },
+    {
+      "time": "4:00 PM ET",
+      "description": "FIA on 2026 rules",
+      "type": "Regulations"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Team Bosses Vote Verstappen Best Driver of 2026 for Sixth Straight Year, Ahead of Champion Antonelli",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "In F1.com's anonymous poll of team principals, Max Verstappen ranked No. 1 for a sixth straight year, with 2026 champion Kimi Antonelli second.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Kimi Antonelli won the 2026 title.\n\nMax Verstappen still topped F1.com's team-boss poll for a sixth straight year, with Antonelli second. 🏆\n\n#F1 #Verstappen #Antonelli",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "Season review / Rankings",
+          "hashtags": [
+            "#F1",
+            "#Verstappen",
+            "#Antonelli"
+          ],
+          "char_count": 167
+        },
+        {
+          "label": "Post 1-2",
+          "text": "In the same team-principal poll, Lando Norris reportedly ranked third and Lewis Hamilton fourth.\n\nVerstappen finished second in the 2026 championship but still got the bosses' vote. #F1 #Verstappen",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "Season review / Rankings",
+          "hashtags": [
+            "#F1",
+            "#Verstappen"
+          ],
+          "char_count": 197
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 8:00 AM ET\n\nKimi Antonelli is the world champion. Max Verstappen is still the driver the team bosses rate highest.\n\nIn F1.com's annual anonymous poll of team principals, Verstappen was ranked the best driver of 2026 for the sixth straight year. Antonelli, who won the championship, came second. Verstappen finished second in the standings.\n\nLando Norris reportedly placed third and Lewis Hamilton fourth.\n\nIs the bosses' vote the right measure, or should the champion always come first?",
+        "image_caption": "Window: 1:00 PM ET\nMax Verstappen tops the team bosses' poll for a sixth straight year. 🏎️",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-verstappen-tops-team-boss-poll-sixth-year.html",
+        "headline": "Team Bosses Vote Verstappen Best Driver of 2026 for Sixth Straight Year, Ahead of Champion Antonelli",
+        "word_count": 333
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Max Verstappen Red Bull"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 1-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Team Bosses' Top Drivers of 2026\n- F1.com's annual anonymous poll of team principals ranked Max Verstappen No. 1 for a sixth straight year [HIGH — F1.com, Yahoo, RacingNews365, Speedweek]\n- Kimi Antonelli, the 2026 world champion, ranked second [HIGH]\n- Lando Norris third, Lewis Hamilton fourth per one ranking source [MEDIUM]\n- Verstappen finished second in the championship [HIGH]\n- Reports differ on how many team bosses voted (11 per F1.com; nine per Yahoo) [conflict — not used]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Ferrari Approached Horner Over Team Principal Role, Reports Say; No Offer Yet",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "BBC-reported approach, exploratory talks, internal disagreements and Massimo Rivola as another candidate; Ferrari wants a new principal in place by March.",
+      "posting_window": "10:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Ferrari has reportedly approached Christian Horner about its team principal role, per the BBC.\n\nExploratory talks have happened, but no offer has been made. Vasseur resigned Dec. 14. #F1 #Ferrari #Horner",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "Breaking / Rumor",
+          "hashtags": [
+            "#F1",
+            "#Ferrari",
+            "#Horner"
+          ],
+          "char_count": 203
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Reported obstacles in Ferrari's search: disagreements inside senior management and Horner's demands for more control.\n\nMassimo Rivola is reportedly another candidate. A new boss is due by March. #F1 #Ferrari",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "Breaking / Rumor",
+          "hashtags": [
+            "#F1",
+            "#Ferrari"
+          ],
+          "char_count": 207
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 10:00 AM ET\n\nFerrari's search for a new team principal now reportedly includes Christian Horner.\n\nAccording to the BBC, Ferrari has approached Horner and held exploratory talks, but no offer has been made and neither side has confirmed the talks. Reported obstacles include disagreements inside Ferrari's senior management and Horner's demands for greater control. Massimo Rivola is reportedly another candidate.\n\nFrederic Vasseur resigned on Dec. 14. Ferrari has said a new team principal will be in place by the start of the 2027 season in March.",
+        "image_caption": "Window: 3:00 PM ET\nFerrari's team principal search continues. 🔴",
+        "posting_time": "10:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-ferrari-approaches-horner-team-principal-search.html",
+        "headline": "Ferrari Approached Horner Over Team Principal Role, Reports Say; No Offer Yet",
+        "word_count": 315
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Christian Horner"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 2-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Ferrari and Horner\n- Frederic Vasseur resigned Dec. 14 [HIGH]\n- Ferrari approached Christian Horner and held exploratory talks; no offer made; neither side confirmed (BBC via RaceFans/News.gp; Sky Sports) [MEDIUM]\n- Obstacles per BBC: disagreements within Ferrari senior management and Horner's demands for greater control [MEDIUM]\n- Massimo Rivola reported as another candidate [MEDIUM]\n- Ferrari has said a new team principal will be in place by the start of the 2027 season in March [MEDIUM]\n- No credible reports found of pay terms [n/a]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "F1 Reports Record 7.2 Million Fans at 2026 Races",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "F1's end-of-season report: 7.2 million spectators across 23 Grands Prix, up about 6%, with record social video views.",
+      "posting_window": "12:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "F1 says a record 7.2 million fans attended the 2026 season across 23 races, up about 6% despite one fewer Grand Prix.\n\nSocial video views hit 29 billion. 📈\n\n#F1 #Formula1",
+          "posting_time": "12:00 PM ET",
+          "tweet_type": "Business / Stats",
+          "hashtags": [
+            "#F1",
+            "#Formula1"
+          ],
+          "char_count": 170
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 12:00 PM ET\n\nFormula 1 says 2026 was its best-attended season yet.\n\nIn its end-of-season report, F1 reported about 7.2 million fans across 23 Grands Prix, up roughly 6% on 2025 despite one fewer race. The British Grand Prix drew the biggest crowd at 564,000, followed by Australia at 484,000 and Austin at 467,000. Social video views rose 64% to a record 29 billion.\n\nThe figures come from F1's own report and have not been independently audited.",
+        "image_caption": "Window: 5:00 PM ET\nRecord crowds in 2026: 7.2 million fans across 23 races. 📈",
+        "posting_time": "12:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-f1-record-7-2-million-fans-2026-season.html",
+        "headline": "F1 Reports Record 7.2 Million Fans at 2026 Races",
+        "word_count": 263
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Kimi Antonelli Mercedes"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 3-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Record Attendance\n- F1 end-of-season report released Dec. 21, 2026 [MEDIUM]\n- About 7.2 million attended across 23 Grands Prix, up roughly 6% on 2025 despite one fewer race [HIGH — multiple outlets]\n- All races sold out; 31 consecutive sold-out events; 14 Grands Prix set attendance records [MEDIUM]\n- British GP largest at 564,000; Australia 484,000; Austin 467,000 [MEDIUM]\n- Social video views up 64% to a record 29 billion; social following above 132 million [MEDIUM]\n- Figures come from F1's own report, not independently audited [HIGH]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Red Bull Extends Technical Director Pierre Wache and Engine Chief Ben Hodgkinson",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Red Bull announced Dec. 28 new long-term deals for the two key technical leaders after its first season with its own engine.",
+      "posting_window": "2:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Red Bull has extended technical director Pierre Wache and Red Bull Ford Powertrains boss Ben Hodgkinson.\n\nContract lengths were not disclosed. Team principal Laurent Mekies called them fundamental. #F1 #RedBullRacing",
+          "posting_time": "2:00 PM ET",
+          "tweet_type": "Team news",
+          "hashtags": [
+            "#F1",
+            "#RedBullRacing"
+          ],
+          "char_count": 216
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 2:00 PM ET\n\nRed Bull is locking in its technical leadership.\n\nThe team announced on Dec. 28 that technical director Pierre Wache and Ben Hodgkinson, head of Red Bull Ford Powertrains, have signed new contracts. Lengths were not disclosed. Wache joined Red Bull in 2013 and became technical director in 2018. Hodgkinson joined in 2022 to lead the in-house engine program.\n\nTeam principal Laurent Mekies called the pair fundamental to what Red Bull is building.",
+        "image_caption": "Window: 6:00 PM ET\nRed Bull extends Pierre Wache and Ben Hodgkinson. 🐂",
+        "posting_time": "2:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-red-bull-extends-wache-hodgkinson.html",
+        "headline": "Red Bull Extends Technical Director Pierre Wache and Engine Chief Ben Hodgkinson",
+        "word_count": 273
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Laurent Mekies Red Bull"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 4-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Red Bull Extensions\n- Red Bull announced Dec. 28, 2026 new contracts for technical director Pierre Wache and Ben Hodgkinson, head of Red Bull Ford Powertrains [HIGH — Yahoo, Crash.net, Pitpass]\n- Contract lengths not disclosed [HIGH]\n- Wache joined Red Bull in 2013, technical director since 2018; Hodgkinson joined in 2022 [MEDIUM]\n- Team principal Laurent Mekies called them fundamental to what Red Bull is building [MEDIUM]\n- Mekies reportedly signed through 2031; Verstappen through 2030 [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "FIA Admits 2026 Rules Are \"Extremely Complex,\" Plans Changes for 2027 and Beyond",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "FIA single-seater director Nikolas Tombazis said energy management is far more complex than intended.",
+      "posting_window": "4:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "FIA single-seater director Nikolas Tombazis on 2026's cars:\n\n\"Extremely complex in terms of energy management... much higher than we wanted.\"\n\nThe FIA plans gradual changes for 2027, 2028 and 2030. #F1 #FIA",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "Regulations",
+          "hashtags": [
+            "#F1",
+            "#FIA"
+          ],
+          "char_count": 206
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 4:00 PM ET\n\nThe FIA has admitted the 2026 cars are more complicated than it intended.\n\nSingle-seater director Nikolas Tombazis said: \"The cars are extremely complex in terms of energy management, and that is a level of complexity that is much higher than we wanted.\" He said the objective is to return to much simpler cars in that respect, with gradual changes planned for 2027, 2028 and 2030.",
+        "image_caption": "Window: 7:00 PM ET\nThe FIA says 2026's energy management is \"extremely complex.\" ⚙️",
+        "posting_time": "4:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-fia-tombazis-2026-rules-extremely-complex.html",
+        "headline": "FIA Admits 2026 Rules Are \"Extremely Complex,\" Plans Changes for 2027 and Beyond",
+        "word_count": 255
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Lando Norris McLaren"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 5-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "FIA on 2026 Rules\n- FIA single-seater director Nikolas Tombazis: \"The cars are extremely complex in terms of energy management, and that is a level of complexity that is much higher than we wanted\" [HIGH — GrandPrix247, others]\n- FIA objective is to return to much simpler cars in this respect [MEDIUM]\n- Plans to improve the regulations gradually for 2027, 2028 and 2030 [MEDIUM]\n- V8 return kept for 2030 [MEDIUM]; exact power split ratio reported inconsistently (60:40 vs 58/42) — not used",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

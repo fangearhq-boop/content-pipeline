@@ -2062,3 +2062,40 @@
 - **Key facts:** No formal decision beyond 2030 rules; Asaki warning; MARCA 2028 earliest; HRC reportedly committed
 - **Byline:** Ryan Calloway
 - **Status:** NEW
+
+## 2026-12-30
+
+### STORY 1: Team Bosses Vote Verstappen Best Driver of 2026 for Sixth Straight Year
+- **Tier:** 1
+- **Category:** Verstappen / Antonelli / F1.com team principal poll
+- **Key facts:** Verstappen No. 1 six straight years; champion Antonelli second; Norris third, Hamilton fourth (one source)
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 2: Ferrari Approached Horner Over Team Principal Role
+- **Tier:** 1
+- **Category:** Ferrari / Christian Horner / Vasseur / Rivola
+- **Key facts:** BBC: exploratory talks, no offer; obstacles are management disagreements and control; new TP by March
+- **Byline:** Elena Voss
+- **Status:** FOLLOW UP
+
+### STORY 3: F1 Reports Record 7.2 Million Fans at 2026 Races
+- **Tier:** 2
+- **Category:** F1 attendance / season review
+- **Key facts:** 23 GPs, up ~6%, 31 straight sellouts, British GP 564,000, 29bn social video views
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 4: Red Bull Extends Wache and Hodgkinson
+- **Tier:** 2
+- **Category:** Red Bull / Pierre Wache / Ben Hodgkinson
+- **Key facts:** Announced Dec 28; lengths undisclosed; Mekies called them fundamental
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 5: FIA's Tombazis Admits 2026 Rules "Extremely Complex"
+- **Tier:** 2
+- **Category:** FIA / Nikolas Tombazis / 2026 regulations
+- **Key facts:** Quote on energy management; gradual changes for 2027, 2028, 2030
+- **Byline:** Elena Voss
+- **Status:** NEW
