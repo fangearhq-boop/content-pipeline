@@ -1,6 +1,23 @@
 # Hoop Heroes — Pipeline Status
 
-## Current Run: 2026-12-29 ✅ (Automated)
+## Current Run: 2026-12-30 ✅ (Automated)
+
+**Last run date:** 2026-12-30
+**Steps completed:** 1-13 (all content steps); WordPress BLOCKED (fanrumor.com 403 via agent proxy); content-dashboards push BLOCKED (repo not in session scope)
+
+- Steps 1-9: ✅ 5 stories, 8 X posts, 5 FB posts, 5 articles (Torres, Cole, Pierce, Torres, Cole)
+- Step 10: ✅ verify-facts.py — 24 claims, HIGH: 38
+- Step 10b/13: ✅ compile-content-data / generate-review-dashboard — 28 items
+- Step 14b/c: ⚠️ postplanner exports — 0 posts (known parsing issue)
+- Step 14d: ⚠️ publish-unified-dashboard — push blocked (403)
+- Step 15: ⚠️ publish-to-wordpress — blocked (403 on fanrumor.com)
+- Note: page fetches blocked; facts from multi-outlet search summaries. Article word counts ~270-380 (below 400 min).
+
+**Stories:** 1 SGA 40 return (Thunder 116-104 Bucks), 2 Wemby return (Spurs 123-104 Grizzlies), 3 Flagg 39-pt triple-double (Mavs 115-99 Heat), 4 Doncic 40/Grimes 7-of-7 (Lakers 131-113 Rockets), 5 Pacers rally from 23 (120-118 Clippers)
+
+---
+
+## Previous Run: 2026-12-29 ✅ (Automated)
 
 **Last run date:** 2026-12-29
 **Steps completed:** 1-13 (all content steps); WordPress BLOCKED (proxy: fanrumor.com 403)

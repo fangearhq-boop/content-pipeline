@@ -2458,3 +2458,40 @@
 - **Key facts:** Youngest in NBA history with 40+ pts and 15+ ast; 13-of-23 FG, 15-of-16 FT; Doncic only other Maverick (twice)
 - **Byline:** Marcus Cole
 - **Status:** NEW
+
+## 2026-12-30
+
+### STORY 1: SGA Scores 40 in Return From Injury — Thunder Beat Bucks 116-104
+- **Tier:** 1
+- **Category:** Oklahoma City Thunder / Shai Gilgeous-Alexander / Milwaukee Bucks
+- **Key facts:** 40 pts, 9 ast, return from sprained ankle; Thunder 4th straight; Bucks 11 straight losses
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 2: Wembanyama Returns — 25 Points, 7 Blocks, Spurs Beat Grizzlies 123-104
+- **Tier:** 1
+- **Category:** San Antonio Spurs / Victor Wembanyama / Memphis Grizzlies
+- **Key facts:** 25 pts 9 reb 7 blk in ~28 min; sixth straight win; missed Sunday vs Atlanta
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: Flagg 39-Point Triple-Double, Mavericks Beat Heat 115-99
+- **Tier:** 1
+- **Category:** Dallas Mavericks / Cooper Flagg / Miami Heat / Milestones
+- **Key facts:** 39/11/10, 2nd career triple-double in 100th game; right biceps injury, X-rays negative
+- **Byline:** Damon Pierce
+- **Status:** FOLLOW UP
+
+### STORY 4: Doncic Returns With 40, Lakers Beat Rockets 131-113
+- **Tier:** 2
+- **Category:** Los Angeles Lakers / Luka Doncic / Quentin Grimes / Houston Rockets
+- **Key facts:** 40 pts 10 ast; Grimes 7-of-7 threes ties Lakers record
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 5: Pacers Rally From 23 Down, Beat Clippers 120-118
+- **Tier:** 2
+- **Category:** Indiana Pacers / Kelly Oubre Jr. / LA Clippers
+- **Key facts:** Oubre corner three with 7.7s left; Siakam 26; Pacers won 4th quarter 40-21
+- **Byline:** Marcus Cole
+- **Status:** NEW

@@ -1,0 +1,340 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-30",
+  "compiled_at": "2026-12-30T11:12:59.843882+00:00",
+  "niche": {
+    "brand_name": "Hoop Heroes",
+    "brand_short": "HH",
+    "content_prefix": "nba-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "9:00 AM ET",
+      "description": "SGA returns with 40",
+      "type": "Recap"
+    },
+    {
+      "time": "11:00 AM ET",
+      "description": "Wembanyama returns",
+      "type": "Recap"
+    },
+    {
+      "time": "1:00 PM ET",
+      "description": "Flagg triple-double",
+      "type": "Milestone"
+    },
+    {
+      "time": "3:00 PM ET",
+      "description": "Doncic back, Grimes record",
+      "type": "Recap"
+    },
+    {
+      "time": "4:00 PM ET",
+      "description": "Pacers comeback",
+      "type": "Recap"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Shai Gilgeous-Alexander Scores 40 in Return From Injury as Thunder Beat Bucks 116-104",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Gilgeous-Alexander returned from a sprained ankle with 40 points and nine assists as Oklahoma City won its fourth straight and sent Milwaukee to an 11th consecutive loss.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Shai Gilgeous-Alexander is back.\n\n40 points, nine assists, three steals and one turnover in his return from a sprained ankle as the Thunder beat the Bucks 116-104. #Thunder #NBA #HoopHeroes",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "Recap / Injury return",
+          "hashtags": [
+            "#Thunder",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 189
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Oklahoma City has won four straight, tying its longest streak of the season.\n\nMilwaukee has lost 11 in a row. #Thunder #NBA",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "Recap / Injury return",
+          "hashtags": [
+            "#Thunder",
+            "#NBA"
+          ],
+          "char_count": 123
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 9:00 AM ET\n\nShai Gilgeous-Alexander did not need a tune-up game.\n\nBack from a sprained ankle, he scored 40 points with nine assists, three steals and a block on Tuesday night as the Oklahoma City Thunder beat the Milwaukee Bucks 116-104. He committed just one turnover.\n\nThe Thunder led by 24 early in the third quarter, and Milwaukee never got closer than eight in the fourth. Brayden Burries scored 24 for the Bucks, who have lost 11 in a row.\n\nOklahoma City has won four straight. Is there any team that wants to see a healthy SGA?",
+        "image_caption": "Window: 12:00 PM ET\nThunder 116, Bucks 104. SGA returns with 40 points and nine assists. ⚡",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-sga-40-points-return-thunder-beat-bucks.html",
+        "headline": "Gilgeous-Alexander Scores 40 in Return From Injury as Thunder Beat Bucks 116-104",
+        "word_count": 378
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Shai Gilgeous-Alexander Oklahoma City Thunder"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 1-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Thunder 116, Bucks 104\n- Final: Oklahoma City 116, Milwaukee 104, Tue. Dec. 29, 2026, Paycom Center [HIGH — ESPN, Yahoo, AP]\n- Shai Gilgeous-Alexander 40 points, returning from a sprained ankle; nine assists, three steals, one block, one turnover [HIGH]\n- Thunder led by 24 early in the third; Milwaukee cut it to 11 entering the fourth, never closer than eight after [MEDIUM]\n- Brayden Burries 24 points for Milwaukee [MEDIUM]\n- Bucks' losing streak reached 11 games [MEDIUM]\n- Thunder's fourth straight win, tying their longest streak of the season [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Wembanyama Returns With 25 Points and Seven Blocks as Spurs Beat Grizzlies 123-104",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Victor Wembanyama came back from a left ankle sprain and San Antonio won its sixth straight.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Victor Wembanyama is back from the ankle sprain.\n\n25 points, nine rebounds, seven blocks in under 28 minutes as the Spurs beat the Grizzlies 123-104 for their sixth straight win. #GoSpursGo #NBA #HoopHeroes",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "Recap / Injury return",
+          "hashtags": [
+            "#GoSpursGo",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 206
+        },
+        {
+          "label": "Post 2-2",
+          "text": "San Antonio outscored Memphis 41-18 in the second quarter and never looked back.\n\nWemby missed Sunday's win over Atlanta. He didn't miss a beat Tuesday. #GoSpursGo #NBA",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "Recap / Injury return",
+          "hashtags": [
+            "#GoSpursGo",
+            "#NBA"
+          ],
+          "char_count": 168
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 11:00 AM ET\n\nVictor Wembanyama is back, and the Memphis Grizzlies felt it.\n\nReturning from a left ankle sprain, Wembanyama had 25 points, nine rebounds and seven blocks in almost 28 minutes as the San Antonio Spurs beat Memphis 123-104. It was the Spurs' sixth straight win.\n\nSan Antonio outscored the Grizzlies 41-18 in the second quarter to take control. Wembanyama had missed Sunday's win over Atlanta.\n\nDoes anyone in the West have an answer for a healthy Spurs team?",
+        "image_caption": "Window: 2:00 PM ET\nSpurs 123, Grizzlies 104. Wemby returns with seven blocks. 🔥",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-wembanyama-returns-7-blocks-spurs-beat-grizzlies.html",
+        "headline": "Wembanyama Returns With 25 Points and Seven Blocks as Spurs Beat Grizzlies 123-104",
+        "word_count": 364
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Victor Wembanyama San Antonio Spurs"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 2-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Spurs 123, Grizzlies 104\n- Final: San Antonio 123, Memphis 104, Tue. Dec. 29, 2026 [HIGH — ESPN, AP, Yahoo]\n- Victor Wembanyama 25 points, 9 rebounds, 7 blocks in almost 28 minutes, returning from left ankle sprain; missed Sunday's win over Atlanta [HIGH]\n- Spurs' sixth straight win [HIGH]\n- Spurs outscored Memphis 41-18 in the second quarter [MEDIUM]\n- Spurs record 29-6 per ESPN/TalkBasket (some outlets said 28-6) [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Cooper Flagg Posts 39-Point Triple-Double, Then Leaves With Arm Injury as Mavericks Beat Heat 115-99",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Flagg recorded his second career triple-double in his 100th game; X-rays on his right biceps were negative.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Cooper Flagg: 39 points, 11 rebounds, 10 assists, 3 steals, 3 blocks.\n\nHis second career triple-double came in his 100th NBA game as the Mavericks beat the Heat 115-99. #MFFL #NBA #HoopHeroes",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "Milestone stat / Injury",
+          "hashtags": [
+            "#MFFL",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 191
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Flagg left the game late with a right biceps injury. X-rays were negative, per coach Dusty May, and Flagg said he expects it's a bruise. #MFFL #NBA",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "Milestone stat / Injury",
+          "hashtags": [
+            "#MFFL",
+            "#NBA"
+          ],
+          "char_count": 147
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 1:00 PM ET\n\nCooper Flagg picked a good night for the second triple-double of his career.\n\nIn his 100th NBA game, Flagg scored 39 points with 11 rebounds, 10 assists, three steals and three blocks as the Dallas Mavericks beat the Miami Heat 115-99. He shot 13-of-29 and made five of eight threes.\n\nDallas lost most of a 26-point lead before the Heat cut it to 100-97 with 5:49 left. The Mavericks then scored 12 straight points.\n\nFlagg left late with a right biceps injury. Coach Dusty May said X-rays were negative, and Flagg said he expects it's a bruise.",
+        "image_caption": "Window: 6:00 PM ET\n39 points, 11 rebounds, 10 assists. Cooper Flagg's second career triple-double. 🏀",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-cooper-flagg-39-point-triple-double-mavericks-heat.html",
+        "headline": "Cooper Flagg Posts 39-Point Triple-Double, Leaves With Arm Injury as Mavericks Beat Heat 115-99",
+        "word_count": 363
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Cooper Flagg Dallas Mavericks"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 3-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Mavericks 115, Heat 99\n- Final: Dallas 115, Miami 99, Tue. Dec. 29, 2026, in Dallas [HIGH — AP, multiple outlets]\n- Cooper Flagg 39 points, 11 rebounds, 10 assists, 3 steals, 3 blocks; 13-of-29 FG, 5-of-8 3PT [HIGH]\n- Second career triple-double, in his 100th game [HIGH]\n- 27 first-half points, a career high for a half (AP corrected from 26) [MEDIUM]\n- Dallas lost most of a 26-point lead; Heat cut it to 100-97 with 5:49 left; Dallas then scored 12 straight [HIGH]\n- Santi Aldama 24, Naji Marshall 15; Giannis Antetokounmpo held to 12 [MEDIUM]\n- Coach Dusty May: injury to Flagg's right biceps, X-rays negative; Flagg expects a bruise [HIGH]\n- Dallas 20-11, five-game win streak; Miami 20-13, fourth straight loss [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Luka Doncic Returns With 40 as Lakers Beat Rockets 131-113; Grimes Ties Franchise Record",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Doncic scored 40 in his first game back, and Quentin Grimes went 7-of-7 from three to tie a Lakers record.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Luka Doncic returned and scored 40 with 10 assists. Quentin Grimes went 7-for-7 from three, tying a Lakers franchise record.\n\nLakers 131, Rockets 113. #LakeShow #NBA #HoopHeroes",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "Recap / Franchise record",
+          "hashtags": [
+            "#LakeShow",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 177
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 3:00 PM ET\n\nLuka Doncic is back, and he picked up right where he left off.\n\nDoncic scored 40 points with 10 assists, including 18 in the first quarter, in his first game after missing two with a right quadriceps contusion. The Lakers beat the Houston Rockets 131-113.\n\nQuentin Grimes added 21 off the bench and made all seven of his three-point attempts, tying a Lakers franchise record. Austin Reaves had 19 points and seven assists. Alperen Sengun scored 30 for Houston.",
+        "image_caption": "Window: 5:00 PM ET\nLakers 131, Rockets 113. Luka is back with 40. 💜💛",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-doncic-returns-40-lakers-beat-rockets-grimes-record.html",
+        "headline": "Doncic Returns With 40 as Lakers Beat Rockets 131-113; Grimes Ties Franchise Record",
+        "word_count": 299
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Luka Doncic Los Angeles Lakers"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 4-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Lakers 131, Rockets 113\n- Final: Los Angeles 131, Houston 113, Tue. Dec. 29, 2026, Crypto.com Arena [HIGH — ESPN, multiple]\n- Luka Doncic 40 points, 10 assists, 18 in first quarter; first game back after two missed games (right quadriceps contusion; flu per his representatives) [HIGH]\n- Quentin Grimes 21 off the bench, 7-of-7 on threes, tying a Lakers franchise record [HIGH]\n- Austin Reaves 19 points, 7 assists [MEDIUM]\n- Alperen Sengun 30 points, 8 rebounds, 6 assists; Reed Sheppard season-high 23 [MEDIUM]\n- Lakers led for good with 2:22 left in second quarter; won Q3 34-24, Q4 37-30 [MEDIUM]\n- Team records conflicting across sources — not used",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Pacers Erase 23-Point Deficit, Beat Clippers 120-118 on Kelly Oubre Jr.'s Late Three",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Oubre's corner three with 7.7 seconds left capped a second-half comeback in Indiana.",
+      "posting_window": "4:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Down 23, the Pacers won it.\n\nKelly Oubre Jr. hit the go-ahead corner three with 7.7 seconds left and Indiana beat the Clippers 120-118. Pascal Siakam had 26. #Pacers #NBA #HoopHeroes",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "Recap / Comeback",
+          "hashtags": [
+            "#Pacers",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 182
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 4:00 PM ET\n\nThe Indiana Pacers were down 23 and refused to quit.\n\nKelly Oubre Jr. hit a corner three with 7.7 seconds left to give Indiana a 120-118 win over the Los Angeles Clippers. Pascal Siakam scored 26 and Oubre added 19, with Tyrese Haliburton sidelined.\n\nThe Clippers led 67-48 at halftime, but Indiana won the fourth quarter 40-21. Brandon Ingram's final shot missed for Los Angeles.",
+        "image_caption": "Window: 6:00 PM ET\nPacers 120, Clippers 118. Oubre's three caps a 23-point comeback. 🔥",
+        "posting_time": "4:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-pacers-23-point-comeback-oubre-three-clippers.html",
+        "headline": "Pacers Erase 23-Point Deficit, Beat Clippers 120-118 on Kelly Oubre Jr.'s Late Three",
+        "word_count": 273
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Kelly Oubre Jr. Indiana Pacers"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 5-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Pacers 120, Clippers 118\n- Final: Indiana 120, LA Clippers 118, Tue. Dec. 29, 2026, Gainbridge Fieldhouse [HIGH — AP/WaPo, ABC7, theScore]\n- Kelly Oubre Jr. go-ahead corner three with 7.7 seconds left; Brandon Ingram's last shot missed [HIGH]\n- Pacers overcame a 23-point deficit [HIGH — Yahoo, others; in-game deficit sizes vary by outlet]\n- Clippers led 67-48 at halftime (37-18 second quarter); Indiana won the fourth 40-21 [MEDIUM]\n- Pascal Siakam 26, Oubre 19; Tyrese Haliburton out [HIGH]\n- Pacers 15-18, third win in four; Clippers one win since Dec. 1 [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}
