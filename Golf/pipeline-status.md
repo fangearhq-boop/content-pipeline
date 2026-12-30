@@ -1,6 +1,21 @@
 # Golf Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-29 ✅ (Automated)
+## Current Run: 2026-12-30 ✅ (Automated)
+
+**Last run date:** 2026-12-30
+**Steps completed:** 1-13 (all content steps); WordPress BLOCKED (fanrumor.com 403 via agent proxy); content-dashboards push BLOCKED (403)
+
+- Steps 1-9: ✅ 5 stories, 7 X posts, 5 FB posts, 5 articles (Cole, Calloway, Torres, Cole, Calloway)
+- Step 14b/c: ⚠️ postplanner exports — 0 posts (known parsing issue)
+- Step 14d: ⚠️ publish-unified-dashboard — push blocked (403)
+- Step 15: ⚠️ publish-to-wordpress — blocked (403 on fanrumor.com)
+- Note: page fetches blocked; facts from multi-outlet search summaries. Article word counts ~240-310 (below 400 min).
+
+**Stories:** 1 DeChambeau/Gooch LIV claims, 2 LPGA 2027 schedule, 3 PGA Tour 2027 calendar, 4 2026 in review, 5 Tiger Woods comeback year
+
+---
+
+## Previous Run: 2026-12-29 ✅ (Automated)
 
 **Last run date:** 2026-12-29
 **Steps completed:** 1-13 (all content steps); WordPress BLOCKED (proxy: fanrumor.com 403); content-dashboards push BLOCKED (403)

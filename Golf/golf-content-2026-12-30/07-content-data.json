@@ -1,0 +1,326 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-30",
+  "compiled_at": "2026-12-30T11:17:13.718413+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "8:00 AM ET",
+      "description": "LIV claims behind vendors",
+      "type": "Business"
+    },
+    {
+      "time": "10:00 AM ET",
+      "description": "LPGA 2027 schedule",
+      "type": "Schedule"
+    },
+    {
+      "time": "12:00 PM ET",
+      "description": "PGA Tour 2027 calendar",
+      "type": "Schedule"
+    },
+    {
+      "time": "2:00 PM ET",
+      "description": "2026 year in review",
+      "type": "Review"
+    },
+    {
+      "time": "4:00 PM ET",
+      "description": "Tiger Woods comeback year",
+      "type": "Feature"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "DeChambeau and Gooch Move LIV Bankruptcy Claims Behind Vendors Ahead of Jan. 7 Hearing",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Bryson DeChambeau and Talor Gooch reportedly moved to subordinate their LIV Golf claims so unpaid vendors are paid first.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Bryson DeChambeau and Talor Gooch have reportedly moved to subordinate their LIV Golf bankruptcy claims so unpaid vendors are paid first.\n\nDeChambeau's claim is about $15 million. The wind-down hearing is Jan. 7. #LIVGolf #Golf #DeChambeau",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "Breaking / Business",
+          "hashtags": [
+            "#LIVGolf",
+            "#Golf",
+            "#DeChambeau"
+          ],
+          "char_count": 239
+        },
+        {
+          "label": "Post 1-2",
+          "text": "LIV Golf owes about $550 million in unsecured claims, including roughly $230 million in unpaid player wages, per reports.\n\nThe Financial Times put the recovery pool at up to $30 million. #LIVGolf #Golf",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "Breaking / Business",
+          "hashtags": [
+            "#LIVGolf",
+            "#Golf"
+          ],
+          "char_count": 201
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 8:00 AM ET\n\nTwo of LIV Golf's biggest names are reportedly stepping aside for the small businesses.\n\nBryson DeChambeau and Talor Gooch have filed to subordinate their LIV Golf bankruptcy claims, according to reports citing the Financial Times. DeChambeau's claim is about $15 million and Gooch's is about $25 million. Subordination moves the claims behind other creditors rather than erasing them, leaving more of a small recovery pool for vendors.\n\nLIV owes about $550 million in unsecured claims, with roughly $230 million of that in unpaid player wages. A hearing on the wind-down plan is set for Jan. 7 in New Jersey federal bankruptcy court.",
+        "image_caption": "Window: 1:00 PM ET\nDeChambeau and Gooch move their LIV claims behind vendors. 📄",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-dechambeau-gooch-liv-bankruptcy-claims-vendors.html",
+        "headline": "DeChambeau and Gooch Move LIV Bankruptcy Claims Behind Vendors Ahead of Jan. 7 Hearing",
+        "word_count": 313
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Bryson DeChambeau"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 1-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "LIV bankruptcy claims\n- Bryson DeChambeau and Talor Gooch filed paperwork to subordinate their claims (reports cite the Financial Times); more players expected to follow [MEDIUM — Yahoo, ABC/AP, Golf Digest]\n- DeChambeau's claim about $15 million; Gooch $25 million; Dustin Johnson $42 million [MEDIUM — Golf Digest]\n- Subordination moves claims behind other creditors; it does not erase them [HIGH]\n- LIV owes about $550 million in unsecured claims, $230 million of it unpaid player wages [MEDIUM]\n- FT put the recovery pool for unsecured creditors at up to $30 million vs about $500 million in claims [MEDIUM]\n- Hearing on wind-down plan Jan. 7, New Jersey federal bankruptcy court [HIGH]\n- PIF decided in April to stop funding after 2026; LIV announced Nov. 5 that it was folding [MEDIUM]\n- Reed and Hatton reportedly negotiating similar moves [LOW — not used]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "LPGA Announces 2027 Schedule With Record $147 Million Purse",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "33 events, a $10 million purse increase and 12,000 fewer travel miles, with majors at Houston, Toledo and Bethesda.",
+      "posting_window": "10:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "The LPGA's 2027 schedule is out: 33 events and a projected $147 million in total prize money, up $10 million and the largest in tour history. ⛳\n\n#LPGA #WomensGolf",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "Schedule / News",
+          "hashtags": [
+            "#LPGA",
+            "#WomensGolf"
+          ],
+          "char_count": 162
+        },
+        {
+          "label": "Post 2-2",
+          "text": "LPGA 2027 majors: the Chevron at Memorial Park in Houston, the U.S. Women's Open at Inverness Club in Toledo and the KPMG Women's PGA at Congressional.\n\nThe schedule also cuts 12,000 travel miles. #LPGA",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "Schedule / News",
+          "hashtags": [
+            "#LPGA"
+          ],
+          "char_count": 202
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 10:00 AM ET\n\nThe LPGA's 2027 schedule is here, and the money is up.\n\nThe tour will play 33 events with a projected total purse of $147 million, up $10 million from 2026 and the largest in its history. The schedule also cuts 12,000 travel miles. The season opens with the Tournament of Champions in Orlando in early February and visits Hawaii for two weeks in March.\n\nThe majors: the Chevron Championship at Memorial Park in Houston, the U.S. Women's Open at Inverness Club in Toledo, Ohio, and the KPMG Women's PGA Championship at Congressional Country Club in Bethesda, Maryland.",
+        "image_caption": "Window: 3:00 PM ET\nLPGA 2027: 33 events, $147 million. ⛳",
+        "posting_time": "10:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-lpga-2027-schedule-147-million-purse.html",
+        "headline": "LPGA Announces 2027 Schedule With Record $147 Million Purse",
+        "word_count": 243
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Nelly Korda"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 2-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "LPGA 2027 schedule\n- 33 events, same as 2026; projected purse $147 million, up $10 million, largest in history [HIGH — LPGA.com, Golf Digest, Yahoo]\n- 12,000 fewer travel miles [HIGH]\n- Opens with Tournament of Champions in Orlando in early February [MEDIUM]\n- Two-week Hawaii stretch in March: Nanea Cup and Lotte Championship at Kapalua (dates conflict) [MEDIUM]\n- Chevron Championship at Memorial Park, Houston; U.S. Women's Open at Inverness Club, Toledo; KPMG Women's PGA at Congressional, Bethesda [HIGH]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "PGA Tour's 2027 Calendar: No Hawaii Events, Sentry Moves to Torrey Pines",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "For the first time in 56 years the Tour will not visit Hawaii, and the San Diego event becomes The Sentry.",
+      "posting_window": "12:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "For the first time in 56 years, the PGA Tour will not play an event in Hawaii in 2027.\n\nThe San Diego stop becomes The Sentry after Farmers ended its 15-year title sponsorship. #PGATour #Golf",
+          "posting_time": "12:00 PM ET",
+          "tweet_type": "Schedule / Season preview",
+          "hashtags": [
+            "#PGATour",
+            "#Golf"
+          ],
+          "char_count": 191
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 12:00 PM ET\n\nThe PGA Tour's 2027 season looks different, starting with the map.\n\nFor the first time in 56 years, the Tour will not play in Hawaii. The Sentry will not return to Kapalua, and the Tour said it will share more schedule details later. The San Diego event at Torrey Pines, formerly the Farmers Insurance Open, becomes The Sentry after Farmers ended a 15-year title sponsorship.\n\nOutlets list slightly different dates for the opening events, so check PGATour.com for the final calendar.",
+        "image_caption": "Window: 5:00 PM ET\nThe 2027 PGA Tour has no Hawaii stop for the first time in 56 years. 🌺",
+        "posting_time": "12:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-pga-tour-2027-no-hawaii-sentry-torrey-pines.html",
+        "headline": "PGA Tour's 2027 Calendar: No Hawaii Events, and The Sentry Moves to Torrey Pines",
+        "word_count": 274
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Scottie Scheffler"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 3-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "PGA Tour 2027\n- Tour will not hold an event in Hawaii in 2027, first time in 56 years (announced in April 2026) [HIGH — ESPN, Hawaii Public Radio]\n- The Sentry will not return to Kapalua [HIGH]\n- Torrey Pines event rebrands as The Sentry after Farmers ended a 15-year title sponsorship; official Torrey Pines site gives Jan. 27-30 (other outlet Jan. 25-30) [MEDIUM]\n- Season opener listed as The American Express Jan. 21-24 (dates vary) [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Golf's 2026 in Review: McIlroy's Back-to-Back Masters, Korda's Majors, LIV's Collapse",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Year-end look back at the biggest moments of 2026.",
+      "posting_window": "2:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Golf's 2026 in one thread:\n\nRory McIlroy won back-to-back Masters. Nelly Korda won the first two majors of the year. LIV Golf folded. Tiger Woods returned.\n\nWhat was the moment of the year? #Golf #McIlroy #Korda",
+          "posting_time": "2:00 PM ET",
+          "tweet_type": "Year in review",
+          "hashtags": [
+            "#Golf",
+            "#McIlroy",
+            "#Korda"
+          ],
+          "char_count": 211
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 2:00 PM ET\n\n2026 gave golf fans plenty to remember.\n\nRory McIlroy won his second straight Masters, one stroke ahead of Scottie Scheffler, and became the first back-to-back winner since Tiger Woods in 2002. He also won a record-tying eighth Race to Dubai title. Nelly Korda won the first two majors of the year. Aaron Rai won the PGA Championship, and Scheffler was PGA Tour Player of the Year again.\n\nOff the course, LIV Golf folded and the PGA Tour was overhauled. Which moment will you remember most?",
+        "image_caption": "Window: 6:00 PM ET\nBack-to-back Masters, double majors, LIV's end: golf's 2026. 🏆",
+        "posting_time": "2:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-golf-2026-year-in-review-mcilroy-korda-liv.html",
+        "headline": "Golf's 2026 in Review: McIlroy's Back-to-Back Masters, Korda's Majors, LIV's Collapse",
+        "word_count": 247
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Rory McIlroy"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 4-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2026 in review\n- Rory McIlroy won a second straight Masters by one stroke over Scottie Scheffler; first back-to-back winner since Tiger Woods in 2002 [MEDIUM — summary of NBC/Golf Post]\n- McIlroy won the Race to Dubai Nov. 15, record-tying eighth [HIGH — ESPN, Yahoo, RTE, PGA Tour]\n- Nelly Korda won the first two majors of the year, first since Inbee Park in 2013; Rolex ANNIKA Major Award [MEDIUM]\n- Aaron Rai won the PGA Championship; Scheffler PGA Tour Player of the Year fifth straight [MEDIUM]\n- LIV disbanded; PGA Tour overhaul [HIGH]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Tiger Woods' Comeback Year Ends With a Last-Place Hero World Challenge and TGL Loss",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Woods returned after more than two years away, struggled at the Hero World Challenge and next plays TGL on Jan. 10.",
+      "posting_window": "4:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Tiger Woods finished last at the Hero World Challenge, shooting a three-over 75 to end 12-over.\n\nHe is exempt into three majors and next plays TGL on Jan. 10 on ABC. #TigerWoods #TGL #Golf",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "Feature",
+          "hashtags": [
+            "#TigerWoods",
+            "#TGL",
+            "#Golf"
+          ],
+          "char_count": 188
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 4:00 PM ET\n\nTiger Woods' 2026 comeback year ended on a hard note.\n\nAt the Hero World Challenge in December, Woods shot a three-over 75 and finished last, 12-over after 72 holes. Later in the month, his Jupiter Links team lost to Los Angeles Golf Club in the TGL Season 3 opener on Dec. 27.\n\nWoods is already exempt into three majors and is expected to receive a special exemption into the U.S. Open. His next TGL match is Jan. 10 at 4 p.m. ET on ABC against Motor City.",
+        "image_caption": "Window: 7:00 PM ET\nTiger Woods ended his comeback year at the Hero World Challenge. ⛳",
+        "posting_time": "4:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-tiger-woods-comeback-year-hero-world-challenge-tgl.html",
+        "headline": "Tiger Woods' Comeback Year Ends With a Last-Place Hero World Challenge and a TGL Loss",
+        "word_count": 262
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Tiger Woods"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 5-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Tiger Woods\n- Returned after more than two years away [MEDIUM]\n- Hero World Challenge in December: three-over 75 to finish last at 12-over after 72 holes [MEDIUM — NBC, The National]\n- Exempt into three majors; expected special exemption into U.S. Open (NBC) [MEDIUM]\n- TGL Season 3 opener Dec. 27: Los Angeles Golf Club beat Jupiter Links (Woods, Max Homa, Tom Kim) [HIGH]\n- Next Jupiter match: Motor City on Jan. 10, 2027, 4 p.m. ET on ABC [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

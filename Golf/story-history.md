@@ -1884,3 +1884,40 @@ Tracking published stories to avoid repeats and maintain coverage breadth.
 - **Key facts:** Swept Motor City 2-0 (4-1, 7-3); $5.17M of $11M purse; No. 3 seed
 - **Byline:** Jake Torres
 - **Status:** NEW
+
+## 2026-12-30
+
+### STORY 1: DeChambeau and Gooch Move LIV Bankruptcy Claims Behind Vendors
+- **Tier:** 1
+- **Category:** LIV Golf / Bryson DeChambeau / Talor Gooch / bankruptcy
+- **Key facts:** Subordinate claims ($15M, $25M); ~$550M unsecured claims; Jan 7 hearing; pool up to $30M (FT)
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 2: LPGA Announces 2027 Schedule, Record $147M Purse
+- **Tier:** 1
+- **Category:** LPGA / 2027 schedule
+- **Key facts:** 33 events, +$10M, 12,000 fewer miles; majors Houston, Toledo, Bethesda
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 3: PGA Tour 2027 — No Hawaii, Sentry Moves to Torrey Pines
+- **Tier:** 2
+- **Category:** PGA Tour / Sentry / Torrey Pines / Hawaii
+- **Key facts:** First time in 56 years no Hawaii event; Farmers ended 15-year sponsorship; dates vary by outlet
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 4: Golf's 2026 in Review
+- **Tier:** 2
+- **Category:** McIlroy / Korda / Rai / Scheffler / LIV
+- **Key facts:** Back-to-back Masters; record-tying 8th Race to Dubai; Korda first two majors
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 5: Tiger Woods' Comeback Year Ends Hard
+- **Tier:** 2
+- **Category:** Tiger Woods / Hero World Challenge / TGL
+- **Key facts:** Last at Hero, 12-over; exempt into three majors; TGL Jan 10 vs Motor City
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
