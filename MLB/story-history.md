@@ -1346,6 +1346,48 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## Pipeline Run: 2026-12-30
+
+### Story 1: Jacob Misiorowski's Season in Numbers (105.5 mph, 66 pitches at 100+)
+- **Date:** 2026-12-30
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** MLB.com Statcast roundup; led majors in ERA and strikeouts.
+- **Content Produced:** Article (article-01, Ryan Calloway), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:** Post-lockout follow-ups
+
+### Story 2: Statcast Feats of 2026 (Witt 14.13s IPHR, Carroll 10.82s triple, De La Cruz 102.0 mph assist, 474-ft HRs)
+- **Date:** 2026-12-30
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** MLB.com top Statcast plays.
+- **Content Produced:** Article (article-02, Marcus Cole), 2 X posts, FB long-form + caption, 2 image concepts
+- **Follow-Up Opportunities:** Post-lockout follow-ups
+
+### Story 3: 2026 Rookie Class Best Since 1947 by fWAR
+- **Date:** 2026-12-30
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** 128.6 fWAR, 12.9% of league WAR; 31 rookies 2+ WAR.
+- **Content Produced:** Article (article-03, Jake Torres), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:** Post-lockout follow-ups
+
+### Story 4: Chase Utley's Hall of Fame Climb (28.8% to 59.1%)
+- **Date:** 2026-12-30
+- **Tier:** 2
+- **Classification:** NEW STORY (holdover angle; Dec 29 covered Posey)
+- **Angle:** Voting closes Dec 31; results Jan 19 on MLB Network.
+- **Content Produced:** Article (article-04, Ryan Calloway), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:** Post-lockout follow-ups
+
+### Story 5: Seven Players Hit No. 300 in 2026
+- **Date:** 2026-12-30
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Ties 2009 and 2004 single-season record.
+- **Content Produced:** Article (article-05, Marcus Cole), 1 X post, FB long-form + caption, 1 image concept
+- **Follow-Up Opportunities:** Post-lockout follow-ups
+
 ## Pipeline Run: 2026-12-29
 
 ### Story 1: Lockout Heads Into 2027 With No Movement

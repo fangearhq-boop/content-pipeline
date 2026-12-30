@@ -1,5 +1,13 @@
 # Ballpark Banter Pipeline Status
 
+## Pipeline Run: 2026-12-30
+- **Date**: 2026-12-30
+- **Steps Completed**: Full pipeline (Steps 1-15) — lockout offseason, no games. 5 stories from year-end MLB.com roundups (Misiorowski Statcast extremes; Statcast feats; 2026 rookie class by fWAR; Utley HOF trend; seven 300-HR milestones). Articles by Ryan Calloway/Marcus Cole/Jake Torres/Ryan Calloway/Marcus Cole. verify-facts, compile (5 stories, 7 tweets, 5 FB, 5 articles), dashboard, PostPlanner exports (standard + TOBI) done. All tweets under 280.
+- **WordPress**: BLOCKED — fanrumor.com:443 rejected by agent proxy (403, network policy). Articles NOT published as drafts; re-run `publish-to-wordpress.py --niche MLB 2026-12-30 --images --status draft` from an allowed network.
+- **Dashboard Published**: push failed (content-dashboards not authorized — known restriction)
+- **Source caveats**: Most stats MEDIUM (single MLB.com roundup via search excerpts, attributed in copy). Misiorowski ERA 1.80 (MLB.com) vs 1.86 pre-final weekend (BR). Statcast plays: teams/Trevino first name omitted. WebFetch blocked, search only.
+- **Git Push**: see commit
+
 ## Pipeline Run: 2026-12-29
 - **Date**: 2026-12-29
 - **Steps Completed**: Full pipeline (Steps 1-15) — lockout stalemate (final 2026 session, no date set); Manfred 25-page Congress reply Dec 23; Posey 2027 HOF ballot; strangest 2026 stats; PCA 40-40. Articles by Marcus Cole/Jake Torres/Ryan Calloway/Marcus Cole/Jake Torres. verify-facts, compile (5 stories, 7 tweets, 5 articles), dashboard, PostPlanner exports (standard + TOBI) done. All tweets under 280.
