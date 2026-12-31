@@ -4,6 +4,38 @@ This file tracks all stories covered by the MLB content pipeline.
 Each day's stories are appended at the top (newest first).
 ---
 
+## December 31, 2026
+
+### Story 1: Joshua Báez's Debut for the Ages
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Three HRs in MLB debut Aug. 15, 2026, first ever; Cardinals 8-4 at Wrigley.
+- **Content Produced:** Article (article-01, Jake Torres), X post(s), FB long-form + caption, image concept
+
+### Story 2: Yordan Alvarez Wins the Batting Title but Falls Short of the Triple Crown
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** .316 AL batting title; 42 HR/106 RBI vs Alonso 43/113.
+- **Content Produced:** Article (article-02, Ryan Calloway), X post(s), FB long-form + caption, image concept
+
+### Story 3: Franchise Firsts: Brewers 103 Wins, Angels 100 Losses
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Brewers 103-59 franchise record; Angels 62-100 first 100-loss season.
+- **Content Produced:** Article (article-03, Marcus Cole), X post(s), FB long-form + caption, image concept
+
+### Story 4: The Astros Win the AL West at 81-81
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Astros 81-81 won division; Rangers 80-82 lost 6-4 to Twins on final day.
+- **Content Produced:** Article (article-04, Jake Torres), X post(s), FB long-form + caption, image concept
+
+### Story 5: MLB's Lockout Ends 2026 With No Deal on the Salary Cap
+- **Tier:** 2
+- **Classification:** FOLLOW UP
+- **Angle:** Dec. 18 report: year's last session no cap movement; MLB Congress response Dec. 23.
+- **Content Produced:** Article (article-05, Ryan Calloway), X post(s), FB long-form + caption, image concept
+
 ## December 17, 2026
 
 ### Story 1: Dec. 17 CBA Session — The Last Before the Holiday Break

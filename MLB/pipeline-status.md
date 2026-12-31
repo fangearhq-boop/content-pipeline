@@ -1,5 +1,13 @@
 # Ballpark Banter Pipeline Status
 
+## Pipeline Run: 2026-12-31
+- **Date**: 2026-12-31
+- **Steps Completed**: Full pipeline (Steps 1-15) — lockout offseason, no games. 5 stories (Báez 3-HR debut; Alvarez batting title/Triple Crown miss; Brewers 103 wins/Angels 100 losses; Astros 81-81 AL West; lockout year-end). Articles by Jake Torres/Ryan Calloway/Marcus Cole/Jake Torres/Ryan Calloway. verify-facts, compile (5 stories, 6 tweets, 5 FB, 5 articles), dashboard, PostPlanner exports (standard + TOBI) done. All tweets under 280.
+- **WordPress**: BLOCKED — fanrumor.com:443 rejected by agent proxy (403, network policy). Articles NOT published as drafts; re-run `publish-to-wordpress.py --niche MLB 2026-12-31 --images --status draft` from an allowed network.
+- **Dashboard Published**: push failed (content-dashboards 403 — known restriction)
+- **Source caveats**: Search summaries only. Alvarez/Alonso final HR/RBI numbers MEDIUM (single summary); Astros "worst division winner" attributed, not verified; Red Sox claim and Alvarez MVP claim omitted; no lockout news found after Dec 18/23.
+- **Git Push**: see commit
+
 ## Pipeline Run: 2026-12-30
 - **Date**: 2026-12-30
 - **Steps Completed**: Full pipeline (Steps 1-15) — lockout offseason, no games. 5 stories from year-end MLB.com roundups (Misiorowski Statcast extremes; Statcast feats; 2026 rookie class by fWAR; Utley HOF trend; seven 300-HR milestones). Articles by Ryan Calloway/Marcus Cole/Jake Torres/Ryan Calloway/Marcus Cole. verify-facts, compile (5 stories, 7 tweets, 5 FB, 5 articles), dashboard, PostPlanner exports (standard + TOBI) done. All tweets under 280.

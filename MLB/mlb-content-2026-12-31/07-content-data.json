@@ -1,0 +1,361 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-31",
+  "compiled_at": "2026-12-31T10:11:51.133804+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Joshua Báez's Debut for the Ages: Three Homers in His First Three At-Bats",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "On Aug. 15, 2026 Cardinals rookie Joshua Báez became the first player in MLB history to hit three home runs in his big-league debut, in an 8-4 win at Wrigley Field.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Joshua Báez had never played in the majors before Aug. 15.\n\nHe hit three home runs in his debut, the first player ever to do it, in an 8-4 Cardinals win at Wrigley Field.\n\nThe first came on the first pitch he saw.\n\n#STLCards #MLB",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#STLCards",
+            "#MLB"
+          ],
+          "char_count": 229
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Joshua Báez led Triple-A with 34 home runs before his call-up.\n\nIn his first game for the Cardinals he went 3-for-4 with five RBIs and three homers.\n\n#STLCards #MLB",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#STLCards",
+            "#MLB"
+          ],
+          "char_count": 164
+        }
+      ],
+      "facebook": {
+        "long_form": "One of the wildest single games of the 2026 season came on Aug. 15 at Wrigley Field.\n\nCardinals rookie Joshua Báez, called up from Triple-A Memphis that day, homered on the first pitch he saw in the majors, a 449-foot shot off Matthew Boyd. He added two more and finished 3-for-4 with five RBIs in an 8-4 win over the Cubs.\n\nMLB says he is the first player to hit three home runs in his debut.",
+        "image_caption": "Three swings, three home runs. Joshua Báez's debut is the stuff of baseball legend. ⚾",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-baez-three-homer-debut.html",
+        "headline": "Joshua Báez's Debut for the Ages: Three Homers in His First Three At-Bats",
+        "word_count": 434
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Joshua Báez's Debut for the Ages: Three Homers in His First Three At-Bats\n\n#### Image Concept 1 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Empty classic ballpark at golden hour with ivy-covered outfield wall, cinematic\n**Canva Text Overlay:** \"3 HRS IN HIS DEBUT\" / \"Joshua Báez makes history\"\n**Suggested Posting:** Story 1, 9:00 AM slot\n\n#### Image Concept 2 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Clean cardinal red and cream gradient background with subtle baseball stitching motif, minimal\n**Canva Text Overlay:** \"FIRST EVER\" / \"3 homers in an MLB debut\"\n**Suggested Posting:** Story 1, 11:00 AM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/joshua-baez-mlb-debut",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "espn.com",
+          "url": "https://www.espn.com/mlb/story/_/id/49621644/cardinals-rookie-joshua-baez-makes-history-3-hrs-debut",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nbcsports.com",
+          "url": "https://www.nbcsports.com/mlb/news/joshua-baez-of-the-cardinals-hits-3-homers-in-his-first-3-at-bats-in-a-historic-major-league-debut",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Yordan Alvarez Wins the Batting Title but Falls Short of the Triple Crown",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Alvarez led MLB with a .316 average but finished one homer and seven RBIs behind AL leader Pete Alonso, ending a chase for the first Triple Crown since 2012.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Yordan Alvarez led MLB with a .316 average in 2026.\n\nHe finished with 42 home runs and 106 RBIs, just short of the Triple Crown chase MLB.com tracked in September.\n\nThe last Triple Crown winner: Miguel Cabrera in 2012.\n\n#Astros #MLB",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Astros",
+            "#MLB"
+          ],
+          "char_count": 232
+        }
+      ],
+      "facebook": {
+        "long_form": "Yordan Alvarez came close to something baseball has not seen since 2012.\n\nThe Astros slugger led MLB with a .316 batting average, but finished with 42 home runs and 106 RBIs, second in the American League in both categories to Pete Alonso's 43 and 113, per final-leaders coverage.\n\nNo Triple Crown winner has emerged since Miguel Cabrera did it in 2012.",
+        "image_caption": "A batting title, but not the Triple Crown. Yordan Alvarez's 2026 was one for the ages anyway. ⚾",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-alvarez-batting-title-triple-crown-chase.html",
+        "headline": "Yordan Alvarez Wins the Batting Title but Falls Short of the Triple Crown",
+        "word_count": 431
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Yordan Alvarez Wins the Batting Title but Falls Short of the Triple Crown\n\n#### Image Concept 3 (Social — 1080×1350)\n**Story:** 2\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Baseball bat leaning on a dugout rail at sunset with warm orange light, cinematic\n**Canva Text Overlay:** \"BATTING CHAMP\" / \"Alvarez hits .316 in 2026\"\n**Suggested Posting:** Story 2, 11:00 AM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/2026-mlb-regular-season-stat-leaders",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/yordan-alvarez-2026-triple-crown-chase-updates",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "roundtable.io",
+          "url": "https://roundtable.io/sports/mlb/astros/opinion/yordan-alvarez-wins-the-batting-title-comes-up-short-in-the-triple-crown-race",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Franchise Firsts: Brewers Win 103 While the Angels Lose 100 for the First Time",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "The Brewers set a franchise record with 103 wins and the best record in baseball; the Angels finished 62-100, the first 100-loss season in franchise history.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "2026 franchise history, both ways:\n\nBrewers: 103-59, a franchise record and the best record in baseball.\n\nAngels: 62-100, the first 100-loss season in club history.\n\n#ThisIsMyCrew #Angels #MLB",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#ThisIsMyCrew",
+            "#Angels",
+            "#MLB"
+          ],
+          "char_count": 192
+        }
+      ],
+      "facebook": {
+        "long_form": "Two franchises made history in 2026, for very different reasons.\n\nThe Brewers finished 103-59, a franchise record, with baseball's best record for the second straight year and a fourth straight division title.\n\nThe Angels finished 62-100 after dropping their final game to Seattle, the first 100-loss season in franchise history.",
+        "image_caption": "Best record in baseball, and the first 100-loss season in Angels history. Two franchise firsts in 2026. ⚾",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-brewers-103-wins-angels-100-losses.html",
+        "headline": "Franchise Firsts: Brewers Win 103 While the Angels Lose 100 for the First Time",
+        "word_count": 421
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Franchise Firsts: Brewers Win 103 While the Angels Lose 100 for the First Time\n\n#### Image Concept 4 (Social — 1080×1350)\n**Story:** 3\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Split scene of a bright sunlit ballpark on the left and a dim empty ballpark on the right, cinematic\n**Canva Text Overlay:** \"FRANCHISE FIRSTS\" / \"Brewers 103 wins / Angels 100 losses\"\n**Suggested Posting:** Story 3, 1:00 PM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "fox11online.com",
+          "url": "https://fox11online.com/sports/brewers-and-mlb/story/brewers-cap-off-103-win-season-pushing-for-more",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/twins/news/brewers-win-100th-game-of-2026-season",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "roundtable.io",
+          "url": "https://roundtable.io/sports/mlb/angels/news/los-angeles-angels-make-wrong-kind-of-history-in-2026-season",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "The Astros Win the AL West at 81-81 as the Rangers Fall One Game Short",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Houston won the AL West at 81-81 on the final day; Texas lost 6-4 to Minnesota and finished 80-82, one game back, missing the playoffs for a third straight year.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The 2026 AL West came down to the last day.\n\nAstros: beat the Athletics 9-0, finish 81-81, win the division.\n\nRangers: lose 6-4 to the Twins, finish 80-82, one game back.\n\n#Astros #Rangers #MLB",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Astros",
+            "#Rangers",
+            "#MLB"
+          ],
+          "char_count": 193
+        }
+      ],
+      "facebook": {
+        "long_form": "The AL West was decided by a single game on the final day of 2026.\n\nThe Astros beat the Athletics 9-0 to finish 81-81 and win the division. The Rangers lost 6-4 to the Twins, finished 80-82 and missed the playoffs for a third straight year.\n\nCoverage described Houston as the worst division winner in baseball history.",
+        "image_caption": "81-81 was enough to win the AL West. One game made all the difference in 2026. ⚾",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-astros-81-81-rangers-final-day.html",
+        "headline": "The Astros Win the AL West at 81-81 as the Rangers Fall One Game Short",
+        "word_count": 415
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "The Astros Win the AL West at 81-81 as the Rangers Fall One Game Short\n\n#### Image Concept 5 (Social — 1080×1350)\n**Story:** 4\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Empty ballpark scoreboard glowing at dusk, tight and tense mood, cinematic\n**Canva Text Overlay:** \"81-81\" / \"Astros win the AL West\"\n**Suggested Posting:** Story 4, 3:00 PM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://mlb.com/news/rangers-eliminated-from-postseason-race-with-loss",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "nbcsports.com",
+          "url": "https://www.nbcsports.com/mlb/news/texas-rangers-disappointed-after-stumbling-on-final-weekend-of-season-and-missing-playoffs",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "spectrumlocalnews.com",
+          "url": "https://spectrumlocalnews.com/tx/south-texas-el-paso/sports/2026/09/28/rangers-stumble-on-final-weekend-of-season",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "MLB's Lockout Ends 2026 With No Deal on the Salary Cap",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "The last bargaining session of 2026 produced no breakthrough on the owners' proposed salary cap, and MLB answered a Congressional inquiry on Dec. 23.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "MLB's lockout enters 2027 without a deal.\n\nThe CBA expired Dec. 1, and the final bargaining meeting of the year, the second since the lockout began, ended with no movement on the owners' proposed salary cap.\n\n#MLB #MLBLockout",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#MLBLockout"
+          ],
+          "char_count": 225
+        }
+      ],
+      "facebook": {
+        "long_form": "The calendar turns, but the lockout does not.\n\nMLB's collective bargaining agreement expired at 11:59 p.m. ET on Dec. 1, and the owners locked out the players almost immediately. The final bargaining session of the year, reported Dec. 18, produced no real movement on the owners' proposed salary cap, which the union strongly opposes.\n\nOn Dec. 23, MLB also issued a response to a Congressional inquiry about the lockout.",
+        "image_caption": "Happy New Year, baseball fans. The lockout is still on. ⚾",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-05-lockout-ends-2026-no-deal.html",
+        "headline": "MLB's Lockout Ends 2026 With No Deal on the Salary Cap",
+        "word_count": 433
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "MLB's Lockout Ends 2026 With No Deal on the Salary Cap\n\n#### Image Concept 6 (Social — 1080×1350)\n**Story:** 5\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Closed ballpark gates with a chain at dusk, quiet and cold, cinematic\n**Canva Text Overlay:** \"LOCKOUT CONTINUES\" / \"No deal on the salary cap\"\n**Suggested Posting:** Story 5, 9:00 AM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "deseret.com",
+          "url": "https://www.deseret.com/sports/2026/12/18/mlb-lockout-talks-end-year-with-no-salary-cap-deal/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 6,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}
