@@ -1,6 +1,25 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-30
+## Current Run: 2026-12-31
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Thursday: Weekend Family Roundup is Story 1. Facts from WebSearch summaries; page fetches blocked; no local forecast and no confirmed Jan. 2-3 family events found |
+| Story History Check | COMPLETE | All 5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories T2; bylines Sarah Morales [S1,S3,S5], Jamie Rivera [S2,S4] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | 510-571 words, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche Parenting`; `COS` is not a folder) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Roundup has only 5 picks (Mueller First Day Hikes, downtown ArtWalk, Skate in the Park, Electric Safari last night, Garden of the Gods); Jan. 2-3 events not found; Skate in the Park $15 and Jan. 31 close are single-source, hours not found; Mueller registration status conflicts. S2-S4 CPSC details from search summaries (cpsc.gov URLs have 2027 paths with Dec. 2026 dates; verify). S4 sale details/injuries not found. S5 D11 date from third-party calendar sites; D20 day and D49 calendar not found.
+
+---
+
+## Previous Run: 2026-12-30
+
 
 | Step | Status | Notes |
 |------|--------|-------|

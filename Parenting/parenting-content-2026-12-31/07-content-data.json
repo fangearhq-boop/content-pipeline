@@ -1,0 +1,430 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-31",
+  "compiled_at": "2026-12-31T12:10:43.643520+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Things to Do with Kids in Colorado Springs This Weekend (Jan. 1–3)",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Weekend plan for COS families, Jan. 1-3: Mueller First Day Hikes (free with park pass), free First Friday ArtWalk 5-9 p.m., Skate in the Park.\n\nFull list: https://springsdaily.com/events/this-weekend-with-kids\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 239
+        }
+      ],
+      "facebook": {
+        "long_form": "Looking for something to do with the kids over New Year's Day weekend? 🎿\n\nThe strongest free pick we could confirm is the First Day Hikes event at Mueller State Park on Friday, Jan. 1, from 9 a.m. to 3 p.m. Guided hikes are free with a park pass, and the Visitor Center serves vegetarian chili and hot cocoa. One hike is aimed at ages 6 to 12, so check registration before you go.\n\nDowntown's First Friday ArtWalk runs 5 to 9 p.m. on Jan. 1 and is free. Skate in the Park at Acacia Park is open through Jan. 31, with children 4 and under skating free with a paying adult. ⛸️\n\nWe didn't find confirmed family events for Jan. 2 and 3, so Garden of the Gods is a free backup. 🌲\n\nWhat's on your family's New Year's Day plan?\n\n---",
+        "image_caption": "New Year's Day weekend in COS: free First Day Hikes at Mueller, a free ArtWalk, and Skate in the Park. ⛸️",
+        "posting_time": "8:00 AM MT"
+      },
+      "article": {
+        "filename": "article-01-things-to-do-with-kids-colorado-springs-this-weekend-jan-1-3.html",
+        "headline": "Things to Do with Kids in Colorado Springs This Weekend (Jan. 1–3)",
+        "word_count": 583
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Things to Do with Kids in Colorado Springs This Weekend (Jan. 1–3)\n\n**Image 1A (X/Twitter — 1200x675)**\nWarm winter scene of a family in snow boots walking a pine-lined trail in the Colorado foothills, soft morning light, cheerful New Year's Day mood, teal and soft gold palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n**Image 1B (Facebook — 1200x630)**\nOutdoor ice rink in a city park at dusk with string lights and small skaters as soft silhouettes, festive cozy mood, warm coral and teal palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Things to Do with Kids in Colorado Springs This Weekend (Jan. 1–3)\n**Confidence:** MEDIUM\n- Mueller State Park First Day Hikes & Chili Fundraiser: Friday, Jan. 1, 2027, 9 a.m.-3 p.m.; guided hikes free with a park pass; vegetarian chili and hot cocoa at the Visitor Center (MEDIUM - CPW listing via search summary)\n- Annual Elk Meadow First Day Hike aimed at ages 6-12, all welcome; compass keychain; advance online registration listed (MEDIUM); registration status inconsistent between pages\n- Gratitude Hike 1-2:30 p.m. from School Pond Trailhead (MEDIUM); park line 719-687-2366 (MEDIUM)\n- Downtown First Friday ArtWalk Jan. 1, 5-9 p.m., free (MEDIUM - downtowncs.com listing via summary); kid-specific activities not found\n- Skate in the Park, Acacia Park, 115 E. Platte Ave.; open through Jan. 31, 2027 per one visitor guide; $15 with skates per one article; children 4 and under free with paying adult; tickets in person only; hours not found (MEDIUM/LOW - single sources)\n- Garden of the Gods is free to visit (MEDIUM - general visitor guide); no January hours or programming found\n- Cheyenne Mountain Zoo Electric Safari runs through Jan. 1; 5 p.m. general opening, 8:30 p.m. close; timed tickets required (MEDIUM - zoo alerts page via summary on Dec. 30)\n- No Jan. 2-3 family events with confirmed details found; no local forecast for the weekend found\n**Sources:**\n- Colorado Parks and Wildlife: Mueller First Day Hikes & Chili Fundraiser — https://cpw.state.co.us/event/2027/01/mueller-first-day-hikes-chili-fundraiser [OFFICIAL]\n- Downtown Colorado Springs: First Friday Art Walk — https://www.downtowncs.com/?p=47813 [OFFICIAL]\n- Downtown Colorado Springs: Skate in the Park — https://downtowncs.com/event/skate/ [OFFICIAL]\n- Cheyenne Mountain Zoo: Alerts — https://www.cmzoo.org/alerts [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Mueller First Day Hikes & Chili Fundraiser",
+          "url": "https://cpw.state.co.us/event/2027/01/mueller-first-day-hikes-chili-fundraiser",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Colorado Parks and Wildlife"
+        },
+        {
+          "name": "First Friday Art Walk",
+          "url": "https://www.downtowncs.com/?p=47813",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Downtown Colorado Springs"
+        },
+        {
+          "name": "Skate in the Park",
+          "url": "https://downtowncs.com/event/skate/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Downtown Colorado Springs"
+        },
+        {
+          "name": "Alerts",
+          "url": "https://www.cmzoo.org/alerts",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Cheyenne Mountain Zoo"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Vuly Play Swing Seats Recalled After Reports of Seats Detaching: What COS Families With Backyard Playsets Should Check",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Recall: Vuly Play Max 2.1 swing sets and Quest 2.1 monkey bar playsets. The seat can detach, creating a fall risk. 230 U.S. reports, per CPSC.\n\nStop using the seats and contact Vuly Play for a free replacement.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": {
+        "long_form": "If there's a Vuly Play playset in your backyard, take a look at it this week. 🛝\n\nThe Consumer Product Safety Commission announced a Dec. 17 recall covering Vuly Play Max 2.1 swing sets and Quest 2.1 monkey bar playsets sold on Vulyplay.com from October 2025 through September 2026. The swing seat can detach, which creates a fall hazard. A summary of the notice reports 381 incidents worldwide, 230 of them in the U.S.\n\nFamilies are told to stop using the seats and contact Vuly Play for a free replacement. We couldn't confirm an injury count, so read the full notice at cpsc.gov for the details. 🔍\n\nDo you know whether your family's playset is on the list?\n\n---",
+        "image_caption": "Vuly Play swing seats recalled: the seat can detach. Stop using and request a free replacement. 🛝",
+        "posting_time": "10:00 AM MT"
+      },
+      "article": {
+        "filename": "article-02-vuly-play-swing-seat-recall-cos-families.html",
+        "headline": "Vuly Play Swing Seats Recalled After Reports of Seats Detaching: What COS Families With Backyard Playsets Should Check",
+        "word_count": 553
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Vuly Play Swing Seats Recalled After Reports of Seats Detaching: What COS Families With Backyard Playsets Should Check\n\n**Image 2A (X/Twitter — 1200x675)**\nBackyard wooden swing set dusted with snow at golden hour, empty swing seat in the foreground, careful safety-check mood, teal and soft gold palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n**Image 2B (Facebook — 1200x630)**\nClose view of a child-size swing seat and chain on a frosty morning, quiet cautious mood, warm coral and teal palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Vuly Play Swing Seats Recalled After Reports of Seats Detaching: What COS Families With Backyard Playsets Should Check\n**Confidence:** MEDIUM\n- CPSC recall dated Dec. 17, 2026: American Play recalls Vuly Play children's playground equipment (Max 2.1 swing sets, Quest 2.1 monkey bar playsets) for fall hazard; seat can detach (MEDIUM - search summary of CPSC page)\n- 381 reports worldwide, 230 in the U.S. (MEDIUM - single summary)\n- Sold at Vulyplay.com Oct. 2025-Sept. 2026; made in China (MEDIUM)\n- Remedy: stop using seats, contact Vuly Play for a free replacement (MEDIUM)\n- Recall number 27-137 (MEDIUM); injury count not found\n**Sources:**\n- CPSC: American Play Recalls Vuly Play Children's Playground Equipment — https://cpsc.gov/Recalls/2027/American-Play-Recalls-Vuly-Play-Childrens-Playground-Equipment-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "American Play Recalls Vuly Play Children's Playground Equipment",
+          "url": "https://cpsc.gov/Recalls/2027/American-Play-Recalls-Vuly-Play-Childrens-Playground-Equipment-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | ildren's Playground Equipment",
+          "url": "https://cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Harppa Expands High Chair Recall to About 13,300 Chairs Sold on Amazon: What COS Parents Should Check",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Recall expanded: about 13,300 Harppa 4-in-1 convertible high chairs (model BHC001) sold on Amazon. No attached restraint, plus a head-entrapment risk. No injuries reported.\n\nStop using it and request a replacement.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 275
+        }
+      ],
+      "facebook": {
+        "long_form": "Parents of babies and toddlers, this one is worth a quick check. 🍼\n\nHarppa expanded a recall on Dec. 3 to cover about 13,299 4-in-1 convertible high chairs, model BHC001, sold on Amazon from November 2023 through March 2025 for $67 to $110. The Consumer Product Safety Commission says the chairs violate the mandatory federal standard for high chairs. They lack a permanently attached restraint, which raises the risk of a fall, and a child's head can become trapped between the seat and tray.\n\nNo injuries have been reported. Families should stop using the chair and contact Harppa for a free replacement, which requires order details and proof of destruction. 📦\n\nDo you still have a high chair from an online order?\n\n---",
+        "image_caption": "About 13,300 Harppa 4-in-1 high chairs recalled over fall and entrapment risks. Check your model. 🍼",
+        "posting_time": "12:00 PM MT"
+      },
+      "article": {
+        "filename": "article-03-harppa-high-chair-recall-expanded-cos-parents.html",
+        "headline": "Harppa Expands High Chair Recall to About 13,300 Chairs Sold on Amazon: What COS Parents Should Check",
+        "word_count": 528
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Harppa Expands High Chair Recall to About 13,300 Chairs Sold on Amazon: What COS Parents Should Check\n\n**Image 3A (X/Twitter — 1200x675)**\nEmpty wooden high chair in a bright, tidy kitchen with soft morning window light, careful safety-check mood, teal and soft gold palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n**Image 3B (Facebook — 1200x630)**\nBaby spoon and bowl on a kitchen table beside an unoccupied high chair tray, gentle cautious mood, warm coral and teal palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Harppa Expands High Chair Recall to About 13,300 Chairs Sold on Amazon: What COS Parents Should Check\n**Confidence:** MEDIUM\n- Dec. 3, 2026: Harppa expands recall to about 13,299 4-in-1 convertible high chairs (model BHC001) (MEDIUM - multiple news summaries, CPSC page title)\n- Sold on Amazon Nov. 2023 through March 2025 for $67-$110 (MEDIUM)\n- Hazards: no permanently attached restraint system; head entrapment between seat and tray; violates federal high chair standard (MEDIUM)\n- No injuries reported (MEDIUM)\n- Remedy: stop using, contact Harppa for a free replacement; requires order info or tracking label photo and proof of destruction (MEDIUM)\n- Earlier Oct. 2025 recall covered about 4,300 5-in-1 models (MEDIUM); recall number 27-112 (single source)\n**Sources:**\n- CPSC: Harppa Expands Recall of Convertible High Chairs — https://www.cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs\n- CPSC: 5-in-1 Convertible High Chairs Recalled (Harppa) — https://cpsc.gov/Recalls/2026/5-in-1-Convertible-High-Chairs-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violates-Mandatory-Standard-for-HighChairs-Imported-by-Harppa",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Harppa Expands Recall of Convertible High Chairs",
+          "url": "https://www.cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "5-in-1 Convertible High Chairs Recalled (Harppa)",
+          "url": "https://cpsc.gov/Recalls/2026/5-in-1-Convertible-High-Chairs-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violates-Mandatory-Standard-for-HighChairs-Imported-by-Harppa",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | f Convertible High Chairs",
+          "url": "https://www.cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Squishy Toys With Water Beads Recalled Again: What COS Parents Need to Know About the Ingestion Risk",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Recall: about 4,752 squishy toys from The T-Shirt Guys (models TC-613, 02176-7). The water beads inside expand larger than the toy standard allows, an ingestion risk.\n\nCheck your toy bins.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 249
+        }
+      ],
+      "facebook": {
+        "long_form": "Check the toy bin, especially the squishies. 🧸\n\nThe Consumer Product Safety Commission announced a Dec. 10 recall of about 4,752 squishy toys from The T-Shirt Guys, models TC-613 and 02176-7. The agency says the water beads inside expand larger than the mandatory toy standard allows, which creates a risk of serious injury or death if a child swallows one. We couldn't find where the toys were sold or any injury reports.\n\nThis follows earlier September recalls of Rainbow Mystery Squishy Bun toys from OKK Trading and Toyworld168. Families are generally told to write RECALLED on the toy, dispose of it, and email a photo to the company for a refund. 📧\n\nDid any squishies show up in your house over the holidays?\n\n---",
+        "image_caption": "Squishy toys with water beads recalled again. Check the toy bin and read the CPSC notice. 🧸",
+        "posting_time": "3:00 PM MT"
+      },
+      "article": {
+        "filename": "article-04-squishy-toys-water-bead-recall-cos-parents.html",
+        "headline": "Squishy Toys With Water Beads Recalled Again: What COS Parents Need to Know About the Ingestion Risk",
+        "word_count": 569
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Squishy Toys With Water Beads Recalled Again: What COS Parents Need to Know About the Ingestion Risk\n\n**Image 4A (X/Twitter — 1200x675)**\nColorful soft squishy toys scattered on a pale playroom rug, bright but careful safety-check mood, teal and soft gold palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n**Image 4B (Facebook — 1200x630)**\nToy bin partly open on a playroom floor in soft window light, gentle cautious mood, warm coral and teal palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Squishy Toys With Water Beads Recalled Again: What COS Parents Need to Know About the Ingestion Risk\n**Confidence:** MEDIUM\n- Dec. 10, 2026: The T-Shirt Guys recall about 4,752 squishy toys (models TC-613 and 02176-7) for water bead ingestion hazard; violate mandatory standard for toys (MEDIUM - search summary of CPSC page title/details)\n- Where and when sold NOT found; injuries not found (NOTE)\n- Related: OKK Trading recalled about 7,200 Rainbow Mystery Squishy Bun toys Sept. 3, 2026 (MEDIUM); Toyworld168 recall Sept. 17, 2026 (MEDIUM)\n- CPSC warnings (not recalls) for Kaizou Group and Ivyapingdianpu squishy toys (MEDIUM)\n- Standard consumer instruction: write RECALLED on toy and container, dispose, email photo for refund (MEDIUM - summary)\n**Sources:**\n- CPSC: The T-Shirt Guys Recalls Squishy Toys — https://cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys\n- CPSC: OKK Trading Recalls Rainbow Mystery Squishy Bun Toys — https://cpsc.gov/Recalls/2026/OKK-Trading-Recalls-Rainbow-Mystery-Squishy-Bun-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys\n- CPSC: Toyworld168 Recalls Rainbow Mystery Squishy Bun Toys — https://www.cpsc.gov/Recalls/2026/Toyworld168-Recalls-Rainbow-Mystery-Squishy-Bun-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "The T-Shirt Guys Recalls Squishy Toys",
+          "url": "https://cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "OKK Trading Recalls Rainbow Mystery Squishy Bun Toys",
+          "url": "https://cpsc.gov/Recalls/2026/OKK-Trading-Recalls-Rainbow-Mystery-Squishy-Bun-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "Toyworld168 Recalls Rainbow Mystery Squishy Bun Toys",
+          "url": "https://www.cpsc.gov/Recalls/2026/Toyworld168-Recalls-Rainbow-Mystery-Squishy-Bun-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | irt Guys Recalls Squishy Toys",
+          "url": "https://cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "D11 Students Return Jan. 6 After Winter Break: What COS Families Should Check for D11, D20, and D49",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Winter break is almost over. Two calendar sites list Wednesday, Jan. 6 as D11's first day for students, with teachers back Jan. 4. We couldn't confirm D20 or D49 dates, so check your district's own calendar.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 268
+        }
+      ],
+      "facebook": {
+        "long_form": "Winter break is winding down. 📅\n\nTwo third-party calendar sites list Wednesday, Jan. 6, 2027 as the first day back for D11 students, with teachers returning Jan. 4 and a professional learning day on Jan. 5. We couldn't confirm the exact return day for Academy D20, which lists the start of Semester 2 in January, and we didn't find a 2026-27 calendar for D49.\n\nBecause those sites aren't the districts' own pages, double-check the date with your school before you set alarms. 🎒\n\nHow many days of break does your family have left?\n\n---",
+        "image_caption": "D11 students are listed to return Jan. 6. Check D20 and D49 dates on the district sites. 📅",
+        "posting_time": "5:00 PM MT"
+      },
+      "article": {
+        "filename": "article-05-d11-students-return-jan-6-winter-break-cos-families.html",
+        "headline": "D11 Students Return Jan. 6 After Winter Break: What COS Families Should Check for D11, D20, and D49",
+        "word_count": 528
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "D11 Students Return Jan. 6 After Winter Break: What COS Families Should Check for D11, D20, and D49\n\n**Image 5A (X/Twitter — 1200x675)**\nBackpacks hanging on hooks by a front door on a snowy morning, soft window light, calm back-to-school mood, teal and soft gold palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n**Image 5B (Facebook — 1200x630)**\nKitchen wall calendar with a bright marker circle around a date beside a lunchbox, cozy planning mood, warm coral and teal palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "D11 Students Return Jan. 6 After Winter Break: What COS Families Should Check for D11, D20, and D49\n**Confidence:** MEDIUM\n- D11 2026-27 calendar: winter break Dec. 21-Dec. 31, 2026; teachers return Jan. 4; professional learning day Jan. 5; students return Jan. 6, 2027 (MEDIUM - two third-party calendar sites; not the district's own page)\n- D20: Semester 2 begins, all students return in January 2027; exact day NOT found (NOTE); other pages show 2025-26 dates and were not used\n- D49: no 2026-27 calendar found (NOTE)\n- Mueller State Park storytime Friday, Jan. 8 (MEDIUM) - not used in article\n**Sources:**\n- AgendaHero: 2026-27 Colorado Springs School District 11 Calendar — https://agendahero.com/page/co-colorado-springs11-2026-27\n- AgendaHero: 2026-27 Academy School District No. 20 Calendar — https://agendahero.com/page/co-academy-school-district-no-20-2026-27\n- D49: Calendar At-A-Glance — https://www.d49.org/discover-d49/district-calendar/calendar-glance [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Calendar At-A-Glance",
+          "url": "https://www.d49.org/discover-d49/district-calendar/calendar-glance",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "D49"
+        },
+        {
+          "name": "Calendar At-A-Glance",
+          "url": "https://www.d49.org/discove",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ],
+          "publisher": "| MEDIUM | School District | d49 | D49"
+        },
+        {
+          "name": "2026-27 Colorado Springs School District 11 Calendar",
+          "url": "https://agendahero.com/page/co-colorado-springs11-2026-27",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "AgendaHero"
+        },
+        {
+          "name": "2026-27 Academy School District No. 20 Calendar",
+          "url": "https://agendahero.com/page/co-academy-school-district-no-20-2026-27",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "AgendaHero"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

@@ -2,6 +2,14 @@
 
 ---
 
+## December 31, 2026
+
+| 2026-12-31 | Things to Do with Kids in Colorado Springs This Weekend (Jan. 1–3) — Weekend Family Roundup; Mueller First Day Hikes, downtown ArtWalk, Skate in the Park. Sarah Morales; NEW STORY; Local Events |
+| 2026-12-31 | Vuly Play Swing Seats Recalled After Reports of Seats Detaching — CPSC Dec. 17 recall of Max 2.1 swing sets and Quest 2.1 playsets. Jamie Rivera; NEW STORY; National Parenting |
+| 2026-12-31 | Harppa Expands High Chair Recall to About 13,300 Chairs Sold on Amazon — Dec. 3 expansion, model BHC001. Sarah Morales; NEW STORY; National Parenting |
+| 2026-12-31 | Squishy Toys With Water Beads Recalled Again — The T-Shirt Guys, about 4,752 units, Dec. 10. Jamie Rivera; NEW STORY; National Parenting |
+| 2026-12-31 | D11 Students Return Jan. 6 After Winter Break — D20 and D49 dates unconfirmed. Sarah Morales; NEW STORY; Local News |
+
 ## December 30, 2026
 
 | 2026-12-30 | Electric Safari at Cheyenne Mountain Zoo Runs Through Jan. 1: What COS Families Need to Book Ahead — The zoo lists a 5 p.m. general opening, a 4 to 5 p.m. member hour, and an 8:30 p.m. close, and says some nights sell out. Sources: www.cmzoo.org, www.cmzoo.org | Local Events | T2 | Jamie Rivera; NEW STORY |
