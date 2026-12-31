@@ -3,6 +3,14 @@
 Track previously covered stories to avoid repetition and maintain content freshness.
 
 
+## December 31, 2026
+
+| 2026-12-31 | Musetti Beats Djokovic in a Third-Set Tiebreak to Win the Six Kings Slam in Riyadh | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 30 Six Kings Slam final preview) |
+| 2026-12-31 | Alcaraz Beats Zverev in the Six Kings Slam Third-Place Match as His Right Knee Stays in Focus | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 29 Alcaraz Murcia and Melbourne exhibitions) |
+| 2026-12-31 | Auckland 2027: Svitolina, Jovic and Eala Lead the ASB Classic Women's Entry List | T2 | X×1, FB, Article | Elena Voss; NEW STORY |
+| 2026-12-31 | Rybakina Starts 2027 as World No. 1, but Andreeva and Sabalenka Meet Her in Brisbane | T2 | X×1, FB, Article | Marcus Cole; FOLLOW-UP (Dec 29 Brisbane 2027 field) |
+| 2026-12-31 | Sinner Is Out of the 2027 Australian Open After Knee Surgery With No Return Timeline | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 30 Australian Open 2027 replacements) |
+
 ## December 30, 2026
 
 | 2026-12-30 | Djokovic and Musetti Meet in the Six Kings Slam Final Today in Riyadh | T2 | X×1, FB, Article | Ryan Calloway; FOLLOW-UP (Dec 29 Six Kings Slam final set) |

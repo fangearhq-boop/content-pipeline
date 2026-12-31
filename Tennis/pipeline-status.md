@@ -1,6 +1,25 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-30
+## Current Run: 2026-12-31
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Facts from WebSearch summaries only; page fetches blocked (tennismajors, tennis365, essentiallysports not resolvable) |
+| Story History Check | COMPLETE | S1, S2, S4, S5 FOLLOW-UP; S3 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories, all T2; bylines Marcus Cole [S1,S4], Ryan Calloway [S2,S5], Elena Voss [S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280), 5 FB long-form + 5 captions, 10 image concepts |
+| Articles (5) | COMPLETE | ~375-455 words incl. headings, no figure blocks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; both xlsx generated; posting-window warnings (pre-existing) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Search summaries only. Six Kings final score/details from several outlets' summaries; double-fault and Djokovic early-break details single-source. Musetti No. 27 ranking single-source. Alcaraz knee comments from French/Spanish summaries. Auckland women's list initial; dates for women's event not confirmed. Rybakina 293-point lead single-source (Tennis365). Sinner return timeline is speculation.
+
+---
+
+## Previous Run: 2026-12-30
+
 
 | Step | Status | Notes |
 |------|--------|-------|

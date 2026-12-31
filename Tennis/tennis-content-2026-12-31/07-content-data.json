@@ -1,0 +1,397 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-31",
+  "compiled_at": "2026-12-31T12:06:58.607028+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Musetti Beats Djokovic in a Third-Set Tiebreak to Win the Six Kings Slam in Riyadh",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "Lorenzo Musetti wins the Six Kings Slam. He beat Novak Djokovic 6-2, 5-7, 7-6(4) in Riyadh in almost three hours.\n\nMusetti, a late replacement for Alex de Minaur, also beat Medvedev and Alcaraz. Reported prize: $6 million.\n\n#TennisFanrecap #SixKingsSlam #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#SixKingsSlam",
+            "#ATP"
+          ],
+          "char_count": 258
+        }
+      ],
+      "facebook": {
+        "long_form": "Lorenzo Musetti is the Six Kings Slam champion.\n\nThe Italian beat Novak Djokovic 6-2, 5-7, 7-6(4) in the final in Riyadh on Wednesday, Dec. 30, in a match that lasted almost three hours. Musetti entered the field as a late replacement for the injured Alex de Minaur, then beat Daniil Medvedev in the quarterfinals and Carlos Alcaraz in the semifinals before taking down Djokovic.\n\nDjokovic broke early in the third set, but Musetti broke straight back and won the tiebreak. Reports say Djokovic called him the deserved winner. The champion collects a reported $6 million, though the event awards no ranking points.\n\nWas this the biggest result of Musetti's career?\n\n---",
+        "image_caption": "Lorenzo Musetti beats Novak Djokovic to win the Six Kings Slam in Riyadh.",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-musetti-beats-djokovic-six-kings-slam-final.html",
+        "headline": "Musetti Beats Djokovic in a Third-Set Tiebreak to Win the Six Kings Slam in Riyadh",
+        "word_count": 470
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Musetti Beats Djokovic in a Third-Set Tiebreak to Win the Six Kings Slam in Riyadh\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Lorenzo Musetti\n**Caption overlay:** \"Six Kings Slam Champion\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Novak Djokovic\n**Caption overlay:** \"Six Kings Slam Final\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Musetti Beats Djokovic in a Third-Set Tiebreak to Win the Six Kings Slam in Riyadh\n**Confidence:** MEDIUM\n- Musetti d. Djokovic 6-2, 5-7, 7-6(7-4) in the Six Kings Slam final, Wednesday, Dec. 30, Riyadh (MEDIUM - Flashscore, Arab News, Xinhua, Tennis Majors headlines)\n- Final lasted almost three hours; prize $6 million / 5.6 million euros (MEDIUM - search summary)\n- Musetti was a late replacement for injured Alex de Minaur (MEDIUM)\n- Musetti beat Medvedev in the quarterfinals and Alcaraz 6-4, 7-5 in the semifinals (MEDIUM)\n- Djokovic broke early in the third set to lead 2-0; Musetti broke straight back (MEDIUM - single summary)\n- Djokovic called Musetti the deserved winner (MEDIUM - single summary)\n- Alcaraz beat Zverev 6-3, 6-1 in the third-place match (MEDIUM)\n- Event awards no ATP ranking points (MEDIUM)\n**Sources:**\n- Flashscore: Musetti downs Djokovic to win final — https://www.flashscore.com/news/tennis-six-kings-slam-musetti-downs-djokovic-to-win-final-alcaraz-takes-third/23Hf7yLl/\n- Arab News: Musetti downs Djokovic to win lucrative Six Kings Slam — https://www.arabnews.com/tennis/musetti-downs-djokovic-to-win-lucrative-six-kings-slam-3018363\n- Xinhua: Musetti beats Djokovic to win Six Kings Slam — https://english.news.cn/20261231/b088ebfb70a34580a6171722b750fd4a/c.html",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Musetti downs Djokovic to win final",
+          "url": "https://www.flashscore.com/news/tennis-six-kings-slam-musetti-downs-djokovic-to-win-final-alcaraz-takes-third/23Hf7yLl/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Flashscore"
+        },
+        {
+          "name": "Musetti downs Djokovic to win lucrative Six Kings Slam",
+          "url": "https://www.arabnews.com/tennis/musetti-downs-djokovic-to-win-lucrative-six-kings-slam-3018363",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Arab News"
+        },
+        {
+          "name": "Musetti beats Djokovic to win Six Kings Slam",
+          "url": "https://english.news.cn/20261231/b088ebfb70a34580a6171722b750fd4a/c.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Xinhua"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Alcaraz Beats Zverev in the Six Kings Slam Third-Place Match as His Right Knee Stays in Focus",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Carlos Alcaraz finishes third at the Six Kings Slam, beating Alexander Zverev 6-3, 6-1.\n\nHe said earlier this week his right knee had worried him, though not as the reason for losing to Musetti. His health will shape the 2027 schedule.\n\n#TennisFanrecap #Alcaraz #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Alcaraz",
+            "#ATP"
+          ],
+          "char_count": 266
+        }
+      ],
+      "facebook": {
+        "long_form": "Carlos Alcaraz ended his Six Kings Slam in Riyadh with a win.\n\nAfter losing 6-4, 7-5 to Lorenzo Musetti in the semifinals, Alcaraz beat Alexander Zverev 6-3, 6-1 in the third-place match on Wednesday, Dec. 30. Reports say Musetti did not face a break point in the semifinal.\n\nThe bigger story may be the knee. Alcaraz said he had been a bit worried about his right knee and had treatment after the holidays, though he said that was not why he lost. He also said his health will guide his 2027 schedule and that he could skip tournaments if needed.\n\nHow much should fans worry about the knee?\n\n---",
+        "image_caption": "Alcaraz beats Zverev 6-3, 6-1 for third place at the Six Kings Slam.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-alcaraz-beats-zverev-third-place-right-knee.html",
+        "headline": "Alcaraz Beats Zverev in the Six Kings Slam Third-Place Match as His Right Knee Stays in Focus",
+        "word_count": 427
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Alcaraz Beats Zverev in the Six Kings Slam Third-Place Match as His Right Knee Stays in Focus\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Carlos Alcaraz\n**Caption overlay:** \"Alcaraz Takes Third\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Alexander Zverev\n**Caption overlay:** \"Six Kings Slam Third Place\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Alcaraz Beats Zverev in the Six Kings Slam Third-Place Match as His Right Knee Stays in Focus\n**Confidence:** MEDIUM\n- Alcaraz d. Zverev 6-3, 6-1 in the Six Kings Slam third-place match, Dec. 30 (MEDIUM - Flashscore, Arab News summaries)\n- Alcaraz lost to Musetti 6-4, 7-5 in the semifinal; Musetti faced no break points (MEDIUM - Tennis Majors headline/summary)\n- Alcaraz said he was a bit worried about his right knee and had treatment sessions after the holidays; said it was not the reason for the loss (MEDIUM - single summary, dhnet / El Tiempo headlines)\n- Alcaraz played with tape on right knee (MEDIUM - single summary)\n- Alcaraz said his health will guide his 2027 schedule and he could skip tournaments (MEDIUM - single summary)\n- Zverev is world No. 1 (MEDIUM)\n**Sources:**\n- Flashscore: Musetti downs Djokovic to win final, Alcaraz takes third — https://www.flashscore.com/news/tennis-six-kings-slam-musetti-downs-djokovic-to-win-final-alcaraz-takes-third/23Hf7yLl/\n- DH Net: Alcaraz, inquietude concernant mon genou droit — https://www.dhnet.be/sports/tennis/2026/12/28/defaite-surprise-de-carlos-alcaraz-au-six-kings-slam-de-linquietude-concernant-mon-genou-droit-WTUNNNQCE5FDXFEIH4UO6HUVXA/\n- Tennis Majors: Musetti never faces a break point, beats Alcaraz — https://www.tennismajors.com/atp/musetti-never-faces-a-break-point-beats-alcaraz-and-reaches-the-six-kings-slam-final-868551.html",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Musetti downs Djokovic to win final, Alcaraz takes third",
+          "url": "https://www.flashscore.com/news/tennis-six-kings-slam-musetti-downs-djokovic-to-win-final-alcaraz-takes-third/23Hf7yLl/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Flashscore"
+        },
+        {
+          "name": "Alcaraz, inquietude concernant mon genou droit",
+          "url": "https://www.dhnet.be/sports/tennis/2026/12/28/defaite-surprise-de-carlos-alcaraz-au-six-kings-slam-de-linquietude-concernant-mon-genou-droit-WTUNNNQCE5FDXFEIH4UO6HUVXA/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "DH Net"
+        },
+        {
+          "name": "Musetti never faces a break point, beats Alcaraz",
+          "url": "https://www.tennismajors.com/atp/musetti-never-faces-a-break-point-beats-alcaraz-and-reaches-the-six-kings-slam-final-868551.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Majors"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Auckland 2027: Svitolina, Jovic and Eala Lead the ASB Classic Women's Entry List",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Auckland's initial WTA list is out: defending champion Elina Svitolina leads, with Iva Jovic and Alexandra Eala also named.\n\n22 direct entrants, cutoff at No. 101. Sloane Stephens is in the qualifying mix, per reports.\n\n#TennisFanrecap #WTA #ASBClassic",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#WTA",
+            "#ASBClassic"
+          ],
+          "char_count": 252
+        }
+      ],
+      "facebook": {
+        "long_form": "Elina Svitolina is heading back to Auckland as defending champion.\n\nThe initial WTA entry list for the 2027 ASB Classic, announced Dec. 10, includes 22 direct entrants. Svitolina is the top-ranked name, and Iva Jovic and Alexandra Eala are among the headliners. Anna Blinkova holds the last direct spot, which puts the opening ranking cutoff at No. 101. As with any early list, it can change.\n\nSloane Stephens is reported to be on the qualifying list, along with Lys and Podoroska, and Stephens and Lys are said to be fighting for one of six qualifying spots.\n\nWho do you have winning in Auckland?\n\n---",
+        "image_caption": "Svitolina, Jovic and Eala lead the initial ASB Classic women's field in Auckland.",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-auckland-2027-women-entry-list-svitolina-jovic-eala.html",
+        "headline": "Auckland 2027: Svitolina, Jovic and Eala Lead the ASB Classic Women's Entry List",
+        "word_count": 417
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Auckland 2027: Svitolina, Jovic and Eala Lead the ASB Classic Women's Entry List\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Elina Svitolina\n**Caption overlay:** \"Auckland 2027\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Alexandra Eala\n**Caption overlay:** \"Auckland Entry List\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Auckland 2027: Svitolina, Jovic and Eala Lead the ASB Classic Women's Entry List\n**Confidence:** MEDIUM\n- Initial WTA ASB Classic 2027 entry list announced Dec. 10: 22 direct entrants (MEDIUM - Tennis Tour Calendar summary)\n- Svitolina top-ranked entrant and defending champion; Iva Jovic and Alexandra Eala among lead names (MEDIUM - Tennis Tour Calendar, WTA headline)\n- Anna Blinkova last direct entry; opening cutoff No. 101; list subject to change (MEDIUM - single source)\n- Sloane Stephens, Lys and Podoroska on qualifying list; Stephens and Lys compete for one of six qualifying places (MEDIUM - Tennis Up To Date headline/summary)\n- ATP ASB Classic set for Jan. 4-10, 2027 (MEDIUM - Tennis365 on ATP event); women's dates not separately confirmed\n**Sources:**\n- WTA: Svitolina, Jovic, Eala to begin 2027 seasons in Auckland — https://www.wtatennis.com/news/4621779/elina-svitolina-iva-jovic-alexandra-eala-to-begin-2027-seasons-in-auckland\n- Tennis Tour Calendar: WTA ASB Classic 2027 entry list — https://tennistourcalendar.com/wta-asb-classic-entry-list/\n- Tennis Up To Date: Sloane Stephens climbed 946 ranking places in 2026 — https://tennisuptodate.com/wta/sloane-stephens-climbed-946-ranking-places-in-2026-and-still-faces-qualifying-in-auckland",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Svitolina, Jovic, Eala to begin 2027 seasons in Auckland",
+          "url": "https://www.wtatennis.com/news/4621779/elina-svitolina-iva-jovic-alexandra-eala-to-begin-2027-seasons-in-auckland",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "WTA ASB Classic 2027 entry list",
+          "url": "https://tennistourcalendar.com/wta-asb-classic-entry-list/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Tour Calendar"
+        },
+        {
+          "name": "Sloane Stephens climbed 946 ranking places in 2026",
+          "url": "https://tennisuptodate.com/wta/sloane-stephens-climbed-946-ranking-places-in-2026-and-still-faces-qualifying-in-auckland",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Rybakina Starts 2027 as World No. 1, but Andreeva and Sabalenka Meet Her in Brisbane",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Elena Rybakina starts 2027 at No. 1 with a reported 293-point lead over Mirra Andreeva. Aryna Sabalenka is No. 3.\n\nAll three play Brisbane, Jan. 3-10, so the top spot could start moving right away.\n\n#TennisFanrecap #WTA #Brisbane",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#WTA",
+            "#Brisbane"
+          ],
+          "char_count": 229
+        }
+      ],
+      "facebook": {
+        "long_form": "The race for No. 1 in women's tennis starts in Brisbane.\n\nElena Rybakina finished 2026 at the top, and Tennis365 reports she begins 2027 with a 293-point lead over Mirra Andreeva. The WTA's field release lists Andreeva at No. 2 and Aryna Sabalenka at No. 3, and all three are entered in the Brisbane International, Jan. 3-10 at the Queensland Tennis Centre. Seven top-10 players are in the field, and Sabalenka is the two-time defending champion.\n\nThe Australian Open seedings will be based on the rankings from Jan. 11, so the top spot is still up for grabs.\n\nWho holds No. 1 on Jan. 11?\n\n---",
+        "image_caption": "Rybakina, Andreeva and Sabalenka all play Brisbane as the No. 1 race opens.",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-rybakina-no-1-race-andreeva-sabalenka-brisbane.html",
+        "headline": "Rybakina Starts 2027 as World No. 1, but Andreeva and Sabalenka Meet Her in Brisbane",
+        "word_count": 423
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Rybakina Starts 2027 as World No. 1, but Andreeva and Sabalenka Meet Her in Brisbane\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Elena Rybakina\n**Caption overlay:** \"No. 1 Race\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Mirra Andreeva\n**Caption overlay:** \"Brisbane 2027\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Rybakina Starts 2027 as World No. 1, but Andreeva and Sabalenka Meet Her in Brisbane\n**Confidence:** MEDIUM\n- Rybakina finished 2026 as No. 1 and starts 2027 with a 293-point lead over Andreeva (MEDIUM - Tennis365 headline/summary)\n- WTA field release lists Rybakina No. 1, Andreeva No. 2, Sabalenka No. 3 (MEDIUM - WTA via summary)\n- All three in Brisbane International, Jan. 3-10, Queensland Tennis Centre (MEDIUM)\n- Seven top-10 players in the field; Sabalenka two-time defending champion (MEDIUM)\n- Australian Open seedings based on Jan. 11 rankings (MEDIUM - summary)\n- Women's singles draw 48 players, 16 seeds get first-round byes (MEDIUM)\n- One outlet (Tennis Up To Date) conflicts on Sabalenka's ranking; treated as outlier\n**Sources:**\n- Tennis365: Andreeva has chance to topple Rybakina at No. 1 as Brisbane reveals stacked field — https://www.tennis365.com/wta-tour/mirra-andreeva-chance-topple-elena-rybakina-no-1-brisbane-reveals-stacked-field\n- WTA: Rybakina, Andreeva, Sabalenka headline loaded Brisbane field — https://wtatennis.com/news/4621171/elena-rybakina-mirra-andreeva-aryna-sabalenka-headline-loaded-brisbane-field\n- Tennis Tour Talk: Brisbane International 2027 full field announced — https://tennistourtalk.com/139782/brisbane-international-2027-full-field-announced",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Andreeva has chance to topple Rybakina at No. 1 as Brisbane reveals stacked field",
+          "url": "https://www.tennis365.com/wta-tour/mirra-andreeva-chance-topple-elena-rybakina-no-1-brisbane-reveals-stacked-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Rybakina, Andreeva, Sabalenka headline loaded Brisbane field",
+          "url": "https://wtatennis.com/news/4621171/elena-rybakina-mirra-andreeva-aryna-sabalenka-headline-loaded-brisbane-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Brisbane International 2027 full field announced",
+          "url": "https://tennistourtalk.com/139782/brisbane-international-2027-full-field-announced",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Tour Talk"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Sinner Is Out of the 2027 Australian Open After Knee Surgery With No Return Timeline",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Jannik Sinner will miss the 2027 Australian Open, which starts Jan. 17, after knee surgery, per Tennis Australia.\n\nHe has not played since defending Wimbledon in July and no return date has been given. Any comeback timeline is speculation.\n\n#TennisFanrecap #Sinner #AusOpen",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Sinner",
+            "#AusOpen"
+          ],
+          "char_count": 273
+        }
+      ],
+      "facebook": {
+        "long_form": "Jannik Sinner will not play the Australian Open in January.\n\nTennis Australia confirmed the two-time champion, who won in 2024 and 2025, is out of the tournament that starts Jan. 17. Sinner has said he had a minor operation on his right knee after other treatments failed, and he has not given a return date. Tennis Australia CEO Andrew Abdo said Sinner is looking forward to coming back in 2028.\n\nSinner has not played since defending his Wimbledon title in July, and Alexander Zverev has since taken the No. 1 ranking. Some experts guess he could return around Indian Wells and Miami, but that is speculation.\n\nWho becomes the favorite in Melbourne without him?\n\n---",
+        "image_caption": "Jannik Sinner is out of the 2027 Australian Open after right knee surgery.",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-sinner-out-australian-open-2027-knee-surgery.html",
+        "headline": "Sinner Is Out of the 2027 Australian Open After Knee Surgery With No Return Timeline",
+        "word_count": 427
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Sinner Is Out of the 2027 Australian Open After Knee Surgery With No Return Timeline\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Jannik Sinner\n**Caption overlay:** \"Out of the Australian Open\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Jannik Sinner\n**Caption overlay:** \"Knee Surgery\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Sinner Is Out of the 2027 Australian Open After Knee Surgery With No Return Timeline\n**Confidence:** MEDIUM\n- Australian Open (starts Jan. 17) says Sinner will not play the 2027 tournament (HIGH - Fox Sports/AP, TSN, Sky Sports, Al Jazeera)\n- Sinner said he had a 'minor' operation on his right knee after other treatments failed; no timeline given (MEDIUM - summary)\n- Tennis Australia CEO Andrew Abdo said Sinner is looking forward to returning in 2028 (MEDIUM - summary)\n- Sinner has not played since defending Wimbledon title in July; lost No. 1 to Zverev (MEDIUM - summary)\n- Experts speculate absence could last three months, earliest return Indian Wells/Miami in Feb-March (LOW - speculation)\n- Sinner won AO in 2024 and 2025 (MEDIUM)\n- Berrettini separately withdrew, listed as elbow injury by Tennis365 (MEDIUM - cause conflicts elsewhere)\n**Sources:**\n- Fox Sports (AP): Australian Open says Sinner won't play — https://www.foxsports.com/articles/tennis/australian-open-says-jannik-sinner-wont-play-the-first-grand-slam-tennis-tournament-of-2027\n- Al Jazeera: Sinner ruled out of 2027 Australian Open after knee surgery — https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis\n- Tennis365: 2027 Australian Open withdrawals, 5 stars already out — https://www.tennis365.com/tennis-news/2027-australian-open-withdrawals-5-stars-out-jannik-sinner-joined-big-names",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Australian Open says Sinner won't play",
+          "url": "https://www.foxsports.com/articles/tennis/australian-open-says-jannik-sinner-wont-play-the-first-grand-slam-tennis-tournament-of-2027",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Fox Sports (AP)"
+        },
+        {
+          "name": "Sinner ruled out of 2027 Australian Open after knee surgery",
+          "url": "https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Al Jazeera"
+        },
+        {
+          "name": "2027 Australian Open withdrawals, 5 stars already out",
+          "url": "https://www.tennis365.com/tennis-news/2027-australian-open-withdrawals-5-stars-out-jannik-sinner-joined-big-names",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
