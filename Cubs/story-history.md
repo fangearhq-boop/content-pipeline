@@ -11472,3 +11472,6 @@ Each day's stories are appended at the top (newest first).
 
 ## 2026-12-30 (Wednesday — Off day, Lockout Day 29)
 - No stories. Silent day: no verifiable source <24h; no new CBA session. No filler produced.
+
+## 2026-12-31 (Thursday — Off day, Lockout Day 30)
+- No stories. Silent day: no verifiable source <24h; no new CBA session. No filler produced.

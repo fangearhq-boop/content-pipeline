@@ -1,4 +1,13 @@
-# Cubs Pipeline Status — Updated 2026-12-28
+# Cubs Pipeline Status — Updated 2026-12-31
+
+## Latest Run
+- **Date:** 2026-12-31 (Thursday — Off day, MLB Lockout Day 30). SILENT DAY.
+- **Stories:** 0 | **X posts:** 0
+- **Status:** ✅ Complete. 07-content-data.json valid (empty stories). Dashboard generated.
+- **Insights applied (snapshot 2026-12-17T08:30Z, 11 findings, 14 days stale):** none actionable — no drafts produced. Documented in 02-story-analysis.md.
+- **Note:** No source <24h verifiable. Snapshots in Cubs/_data have not refreshed since 12-17. requirements.txt is absent, and the CLI syntax is `--niche Cubs DATE`.
+
+## Previous Run
 
 ## Latest Run
 - **Date:** 2026-12-28 (Monday — Off day, MLB Lockout Day 27). SILENT DAY.
