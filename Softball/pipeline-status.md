@@ -1,5 +1,14 @@
 # Softball Pipeline Status
 
+## Pipeline Run: 2026-12-31
+- **Date**: 2026-12-31
+- **Steps Completed**: Full pipeline (Steps 1-15) — offseason, no new Dec 30-31 news found. 5 stories (Zaleski to Utah State; Jenna Hall to Illinois; Matt Lisle to Southern Utah; AUSL championship on ABC at Davis Diamond; 2027 WCWS June 3-11 Devon Park). Articles by Jordan Reeves/Sarah Mitchell/Emily Rawlings/Jordan Reeves/Sarah Mitchell. verify-facts, compile (5 stories, 7 tweets, 5 FB, 5 articles), dashboard, PostPlanner exports (standard + TOBI) done. All tweets under 280.
+- **WordPress**: BLOCKED — fanrumor.com:443 rejected by agent proxy (403, network policy). Articles NOT published as drafts; re-run `publish-to-wordpress.py --niche Softball 2026-12-31 --images --status draft` from an allowed network.
+- **Dashboard Published**: push failed (content-dashboards 403 — known restriction)
+- **Source caveats**: Search summaries only. AUSL champion not confirmed (omitted); WCWS June 3-11 2027 dates and Kavan stat line MEDIUM (single summary). Zaleski title count conflicts; omitted.
+- **DATA ERROR CONFIRMED**: Kavan pitched for Texas in 2026 WCWS (texaslonghorns.com, MLB.com, SI); Dec 8-17 files list her at Oklahoma. Review earlier content.
+- **Git Push**: see commit
+
 ## Pipeline Run: 2026-12-30
 - **Date**: 2026-12-30
 - **Steps Completed**: Full pipeline (Steps 1-15) — offseason. 5 stories (Earleywine to Tennessee Jun 9; Fremin to Texas Jun 18; Texas Tech Cottrill/Pendley Jul 27; Davis still no destination; AUSL expansion outlook). Articles by Sarah Mitchell/Emily Rawlings/Jordan Reeves/Sarah Mitchell/Emily Rawlings. verify-facts, compile (5 stories, 7 tweets, 5 FB, 5 articles), dashboard, PostPlanner exports (standard + TOBI) done. All tweets under 280.

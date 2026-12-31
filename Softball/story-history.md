@@ -3,6 +3,43 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2026-12-31
+
+### Story 1: Kristen Zaleski Leaves Texas to Become Utah State's Head Coach
+- **Date:** 2026-12-31
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Utah State named Zaleski 11th head coach June 18, 2026; formerly Texas associate head coach.
+- **Content Produced:** Article (article-01, Jordan Reeves), X posts, FB long-form + caption, image concept(s)
+
+### Story 2: Illinois Brings Back an Illini Great: Jenna Hall Named Head Coach
+- **Date:** 2026-12-31
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Illinois hired Hall June 2, 2026; first-team NFCA All-American 2006; four years at Ohio.
+- **Content Produced:** Article (article-02, Sarah Mitchell), X posts, FB long-form + caption, image concept(s)
+
+### Story 3: Southern Utah Hires Matt Lisle, Founder of The Hitting Vault
+- **Date:** 2026-12-31
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Eighth head coach, announced early Aug. 2026; Big Sky return.
+- **Content Produced:** Article (article-03, Emily Rawlings), X posts, FB long-form + caption, image concept(s)
+
+### Story 4: Pro Softball on ABC: The AUSL Championship Came to College Station
+- **Date:** 2026-12-31
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** 2026 AUSL Championship at Davis Diamond; opener on ABC; champion unconfirmed.
+- **Content Produced:** Article (article-04, Jordan Reeves), X posts, FB long-form + caption, image concept(s)
+
+### Story 5: The Road to Oklahoma City: 2027 WCWS Set for June 3-11 at Devon Park
+- **Date:** 2026-12-31
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** NCAA calendar; Texas two-time defending champ; Kavan pitched for Texas (corrects earlier files).
+- **Content Produced:** Article (article-05, Sarah Mitchell), X posts, FB long-form + caption, image concept(s)
+
 ## Pipeline Run: 2026-12-30
 
 ### Story 1: Tennessee Hires Ehren Earleywine From Texas

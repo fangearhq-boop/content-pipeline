@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-31",
+  "compiled_at": "2026-12-31T10:09:14.550102+00:00",
+  "niche": {
+    "brand_name": "I Love Softball",
+    "brand_short": "ILS",
+    "content_prefix": "softball-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Kristen Zaleski Leaves Texas to Become Utah State's Head Coach",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Utah State announced June 18, 2026 that Kristen Zaleski, Texas's associate head coach, is its 11th head softball coach, leading the Aggies in 2027.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Utah State hired Kristen Zaleski as its head softball coach on June 18.\n\nShe was promoted to associate head coach at Texas in February 2026 and joined the Longhorns staff in 2022.\n\nShe becomes the 11th head coach in Aggies history.\n\n#AggieNation #SoftballTwitter",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#AggieNation",
+            "#SoftballTwitter"
+          ],
+          "char_count": 262
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Before Texas, Kristen Zaleski spent nine seasons (2010-19) as head coach at Temple College.\n\nNow she takes over Utah State for 2027.\n\n#AggieNation #HookEm #SoftballTwitter",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#AggieNation",
+            "#HookEm",
+            "#SoftballTwitter"
+          ],
+          "char_count": 171
+        }
+      ],
+      "facebook": {
+        "long_form": "Utah State made a significant head-coaching hire in June.\n\nOn June 18, Athletics Director Cameron Walker announced Kristen Zaleski as the Aggies' 11th head softball coach. Zaleski spent nine seasons as head coach at Temple College (2010-19), joined Texas as an assistant in 2022 and was promoted to associate head coach in February 2026.\n\nShe will lead Utah State in 2027.",
+        "image_caption": "From Texas's staff to Utah State. Kristen Zaleski is now the head coach at Utah State. 🥎",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-zaleski-utah-state-head-coach.html",
+        "headline": "Kristen Zaleski Leaves Texas to Become Utah State's Head Coach",
+        "word_count": 494
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Kristen Zaleski Leaves Texas to Become Utah State's Head Coach\n\n#### Image Concept 1 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Wide empty softball field at dusk with deep blue and orange sky, cinematic\n**Canva Text Overlay:** \"NEW HEAD COACH\" / \"Kristen Zaleski to Utah State\"\n**Suggested Posting:** Story 1, 9:00 AM slot\n\n#### Image Concept 2 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Clean navy and white gradient background with subtle softball stitching motif, minimal\n**Canva Text Overlay:** \"COACHING HIRE\" / \"Zaleski leads Utah State in 2027\"\n**Suggested Posting:** Story 1, 11:00 AM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "utahstateaggies.com",
+          "url": "https://utahstateaggies.com/news/2026/6/18/kristen-zaleski-hired-as-utah-state-head-softball-coach.aspx",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "texaslonghorns.com",
+          "url": "https://texaslonghorns.com/news/2026/2/3/softballs-zaleski-promoted-to-associate-head-coach",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Illinois Brings Back an Illini Great: Jenna Hall Named Head Coach",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Illinois announced June 2, 2026 that former All-American Jenna Hall is its new head softball coach, returning after four years leading Ohio University.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Illinois named Jenna Hall its head softball coach on June 2.\n\nHall was a first-team NFCA All-American for the Illini in 2006 and returns after four years as head coach at Ohio University.\n\n#Illini #SoftballTwitter",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Illini",
+            "#SoftballTwitter"
+          ],
+          "char_count": 213
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Jenna Hall's first staff addition at Illinois: Lilli Piper, announced June 15.\n\nPiper will assist with the offense and oversee infielders and catchers.\n\n#Illini #SoftballTwitter",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Illini",
+            "#SoftballTwitter"
+          ],
+          "char_count": 177
+        }
+      ],
+      "facebook": {
+        "long_form": "Jenna Hall is coming home.\n\nOn June 2, Illinois announced the former Illini All-American as its new head softball coach. Hall was a first-team NFCA All-American as a senior in 2006 and comes back to Champaign after four years leading Ohio University.\n\nOn June 15 she added Lilli Piper as an assistant to assist with the offense and oversee infielders and catchers.",
+        "image_caption": "An Illini great is back in Champaign. Jenna Hall is Illinois's new head softball coach. 🥎",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-illinois-jenna-hall-head-coach.html",
+        "headline": "Illinois Brings Back an Illini Great: Jenna Hall Named Head Coach",
+        "word_count": 426
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Illinois Brings Back an Illini Great: Jenna Hall Named Head Coach\n\n#### Image Concept 3 (Social — 1080×1350)\n**Story:** 2\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Empty college softball stadium at golden hour with orange and blue tones, cinematic\n**Canva Text Overlay:** \"WELCOME HOME\" / \"Jenna Hall named Illinois head coach\"\n**Suggested Posting:** Story 2, 1:00 PM slot\n\n#### Image Concept 4 (Social — 1080×1350)\n**Story:** 2\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Clean orange and navy gradient background with subtle diamond line motif, minimal\n**Canva Text Overlay:** \"NEW STAFF\" / \"Piper joins Hall at Illinois\"\n**Suggested Posting:** Story 2, 3:00 PM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "fightingillini.com",
+          "url": "https://fightingillini.com/news/2026/6/2/fighting-illini-great-jenna-hall-hired-as-head-softball-coach",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "fightingillini.com",
+          "url": "https://fightingillini.com/news/2026/6/15/lilli-piper-joins-illinois-softball-staff-as-assistant-coach",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Southern Utah Hires Matt Lisle, Founder of The Hitting Vault",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Southern Utah named Matt Lisle, a coach with a large online following, its eighth head softball coach in August 2026 as the Thunderbirds prepare to return to the Big Sky Conference.",
+      "posting_window": "5:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Southern Utah named Matt Lisle its eighth head softball coach in August.\n\nLisle founded The Hitting Vault, and the school says he has more than 3 million social media followers.\n\nThe Thunderbirds return to the Big Sky in 2027.\n\n#SUUSoftball #SoftballTwitter",
+          "posting_time": "5:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#SUUSoftball",
+            "#SoftballTwitter"
+          ],
+          "char_count": 257
+        }
+      ],
+      "facebook": {
+        "long_form": "Southern Utah made one of the most attention-grabbing softball hires of the summer.\n\nIn early August, Athletics Director Myndee Kay Larsen announced Matt Lisle as the eighth head coach in program history. Lisle founded The Hitting Vault, which the school calls the sport's largest online platform for hitting instruction, and wrote the book Dear Coach.\n\nThe Thunderbirds are preparing for their first season back in the Big Sky Conference.",
+        "image_caption": "The Hitting Vault founder is now a head coach. Matt Lisle leads Southern Utah. 🥎",
+        "posting_time": "5:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-southern-utah-matt-lisle.html",
+        "headline": "Southern Utah Hires Matt Lisle, Founder of The Hitting Vault",
+        "word_count": 403
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Southern Utah Hires Matt Lisle, Founder of The Hitting Vault\n\n#### Image Concept 5 (Social — 1080×1350)\n**Story:** 3\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Softball resting in the dirt near home plate at sunrise with warm red tones, cinematic\n**Canva Text Overlay:** \"NEW HEAD COACH\" / \"Matt Lisle to Southern Utah\"\n**Suggested Posting:** Story 3, 5:30 PM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "suutbirds.com",
+          "url": "https://suutbirds.com/news/2026/8/5/southern-utah-names-matt-lisle-head-softball-coach.aspx",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "suutbirds.com",
+          "url": "https://suutbirds.com/news/2026/8/26/staci-chambers-brings-championship-experience-to-thunderbirds-softball-staff.aspx",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Pro Softball on ABC: The AUSL Championship Came to College Station",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "The AUSL's 2026 championship series was played at Texas A&M's Davis Diamond in July, with the opening game on ABC, billed as the first professional softball game on U.S. broadcast television.",
+      "posting_window": "8:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The 2026 AUSL Championship was played at Texas A&M's Davis Diamond in College Station.\n\nThe league billed it as the first softball game ever on broadcast television, with the opener on ABC.\n\n#AUSL #SoftballTwitter",
+          "posting_time": "8:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#AUSL",
+            "#SoftballTwitter"
+          ],
+          "char_count": 213
+        }
+      ],
+      "facebook": {
+        "long_form": "Pro softball reached a new stage in July.\n\nThe AUSL's 2026 championship was held at Texas A&M's Davis Diamond in College Station, and the league announced the final weekend would include the first softball game ever on broadcast television. The series opened on ABC.\n\nThe Utah Talons and Chicago Bandits met for the title.",
+        "image_caption": "College Station hosted pro softball's biggest weekend of 2026, with ABC cameras on hand. 🥎",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-ausl-championship-abc-college-station.html",
+        "headline": "Pro Softball on ABC: The AUSL Championship Came to College Station",
+        "word_count": 439
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Pro Softball on ABC: The AUSL Championship Came to College Station\n\n#### Image Concept 6 (Social — 1080×1350)\n**Story:** 4\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Large college softball stadium at twilight with warm stadium lights glowing, cinematic\n**Canva Text Overlay:** \"PRO SOFTBALL ON ABC\" / \"AUSL Championship at Davis Diamond\"\n**Suggested Posting:** Story 4, 8:00 PM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "theausl.com",
+          "url": "https://theausl.com/news/2026-ausl-championship-texas-am-davis-diamond-college-station/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "12thman.com",
+          "url": "https://12thman.com/news/2026/4/16/softball-texas-am-to-host-ausl-championship-at-davis-diamond",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "The Road to Oklahoma City: 2027 WCWS Set for June 3-11 at Devon Park",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "The NCAA lists the 2027 Division I Softball Championship for June 3-11 at Devon Park in Oklahoma City, with Texas the two-time defending champion after beating Texas Tech in the 2026 finals.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Mark the calendar: the NCAA lists the 2027 Division I Softball Championship for June 3-11 at Devon Park in Oklahoma City.\n\nTexas is the two-time defending champion after beating Texas Tech 4-1 in the 2026 clincher.\n\n#WCWS #HookEm #SoftballTwitter",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#WCWS",
+            "#HookEm",
+            "#SoftballTwitter"
+          ],
+          "char_count": 246
+        }
+      ],
+      "facebook": {
+        "long_form": "Happy New Year, softball fans. The finish line for the 2027 season is already on the calendar.\n\nThe NCAA lists the Division I Softball Championship for June 3-11, 2027 at Devon Park in Oklahoma City. Texas enters as the two-time defending champion after sweeping Texas Tech in the 2026 finals, with a 4-1 clincher on June 4.",
+        "image_caption": "June 3-11 in Oklahoma City. The 2027 road to the WCWS starts now. 🥎",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-05-2027-wcws-devon-park-texas-defending.html",
+        "headline": "The Road to Oklahoma City: 2027 WCWS Set for June 3-11 at Devon Park",
+        "word_count": 418
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "The Road to Oklahoma City: 2027 WCWS Set for June 3-11 at Devon Park\n\n#### Image Concept 7 (Social — 1080×1350)\n**Story:** 5\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Aerial view of a softball stadium at sunset with warm light and clear sky, cinematic\n**Canva Text Overlay:** \"2027 WCWS\" / \"June 3-11 at Devon Park\"\n**Suggested Posting:** Story 5, 9:00 AM slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "ncaa.com",
+          "url": "https://www.ncaa.com/sports/softball/d1",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "texaslonghorns.com",
+          "url": "https://texaslonghorns.com/news/2026/6/5/softball-wins-back-to-back-womens-college-world-series",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/amp/news/texas-beats-texas-tech-in-women-s-college-world-series.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}
