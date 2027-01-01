@@ -1,0 +1,329 @@
+{
+  "schema_version": "2.0",
+  "date": "2027-01-01",
+  "compiled_at": "2027-01-01T11:13:02.756467+00:00",
+  "niche": {
+    "brand_name": "Hoop Heroes",
+    "brand_short": "HH",
+    "content_prefix": "nba-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "9:00 AM ET",
+      "description": "Wembanyama franchise record",
+      "type": "Recap"
+    },
+    {
+      "time": "11:00 AM ET",
+      "description": "Celtics 13th straight",
+      "type": "Recap"
+    },
+    {
+      "time": "1:00 PM ET",
+      "description": "Doncic and Reaves beat Pelicans",
+      "type": "Recap"
+    },
+    {
+      "time": "3:00 PM ET",
+      "description": "Hawks hand Bucks 12th straight loss",
+      "type": "Recap"
+    },
+    {
+      "time": "4:00 PM ET",
+      "description": "Booker, Bridges top 76ers",
+      "type": "Recap"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Wembanyama Breaks Gervin's Spurs Record as San Antonio Routs Hornets 115-93",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Wembanyama's 31 points made it 19 straight games with 25 or more, a new franchise record, and the Spurs won their seventh straight to reach 30-6.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Victor Wembanyama scored 31 with 13 rebounds and four blocks as the Spurs beat the Hornets 115-93 for their seventh straight win.\n\nIt was his 19th straight game with 25+ points, a franchise record. #GoSpursGo #NBA #HoopHeroes",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "Recap / Franchise record",
+          "hashtags": [
+            "#GoSpursGo",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 225
+        },
+        {
+          "label": "Post 1-2",
+          "text": "George Gervin's Spurs record of 18 straight 25-point games stood since 1980.\n\nWembanyama passed it on New Year's Eve. Stephon Castle added 28 points and 14 assists. #GoSpursGo #NBA",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "Recap / Franchise record",
+          "hashtags": [
+            "#GoSpursGo",
+            "#NBA"
+          ],
+          "char_count": 180
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 9:00 AM ET\n\nVictor Wembanyama rewrote a Spurs record book page that had stood since 1980.\n\nHe scored 31 points with 13 rebounds and four blocks on New Year's Eve as San Antonio beat Charlotte 115-93. It was his 19th straight game with 25 or more points, passing George Gervin's mark of 18.\n\nStephon Castle added 28 points and 14 assists, and the Spurs won their seventh straight to improve to a league-best 30-6.\n\nHow high can this streak go?",
+        "image_caption": "Window: 12:00 PM ET\nSpurs 115, Hornets 93. Wemby's 19th straight 25-point game is a franchise record. 🏀",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-wembanyama-breaks-gervin-record-spurs-beat-hornets.html",
+        "headline": "Wembanyama Breaks Gervin's Spurs Record as San Antonio Routs Hornets 115-93",
+        "word_count": 410
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Victor Wembanyama San Antonio Spurs"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 1-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Spurs 115, Hornets 93\n- Final: San Antonio 115, Charlotte 93, Thu. Dec. 31, 2026, Spectrum Center [HIGH — Yahoo, ABC/AP, CBS, Yardbarker]\n- Victor Wembanyama 31 points, 13 rebounds, 4 blocks [HIGH]\n- Stephon Castle 28 points, 14 assists (ties career high) [HIGH]\n- Spurs' seventh straight win; league-best 30-6 [HIGH]\n- Wembanyama's 19th straight game with 25+ points, a franchise record, passing George Gervin's 18 set in 1980 [HIGH — Yahoo, CBS, ABC]\n- Charlotte's five-game winning streak ended; Grayson Allen led Charlotte with 18 [MEDIUM]\n- De'Aaron Fox and Keldon Johnson out for San Antonio; Kon Knueppel and Coby White out for Charlotte [MEDIUM]\n- Spurs play Jan. 1 in Washington [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Celtics Beat Bulls 115-100 for 13th Straight Win, Finish Perfect December",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Payton Pritchard scored 27 off the bench and Boston's streak became its longest since 2017-18.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Celtics 115, Bulls 100.\n\nPayton Pritchard scored 27 off the bench, Paul George added 25, and Boston won its 13th straight, its longest streak since 2017-18. #DifferentHere #NBA #HoopHeroes",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "Recap / Streak",
+          "hashtags": [
+            "#DifferentHere",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 188
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Jayson Tatum scored 18 of his 24 points in the third quarter and added 10 assists as Boston pulled away after blowing a 17-point lead, using a 21-7 run. #DifferentHere #NBA",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "Recap / Streak",
+          "hashtags": [
+            "#DifferentHere",
+            "#NBA"
+          ],
+          "char_count": 172
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 11:00 AM ET\n\nThe Celtics closed out December without a loss.\n\nPayton Pritchard scored 27 off the bench and Paul George had 25 as Boston beat Chicago 115-100 for its 13th straight win, its longest streak since 2017-18. Jayson Tatum scored 18 of his 24 points in the third quarter.\n\nBoston blew a 17-point lead in the second quarter, then pulled away with a 21-7 run.\n\nIs Boston the team to beat in the East?",
+        "image_caption": "Window: 2:00 PM ET\nCeltics 115, Bulls 100. Thirteen straight wins. ☘️",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-celtics-beat-bulls-13th-straight-win.html",
+        "headline": "Celtics Beat Bulls 115-100 for 13th Straight Win, Their Longest Streak Since 2017-18",
+        "word_count": 441
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Payton Pritchard Boston Celtics"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 2-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Celtics 115, Bulls 100\n- Final: Boston 115, Chicago 100, Wed. Dec. 30, 2026, in Chicago [HIGH — WHDH/AP, ESPN, Yahoo, Inquirer]\n- Payton Pritchard 27 points off the bench; Paul George 25; Jayson Tatum 24 points and 10 assists, 18 points in third quarter [HIGH]\n- 13th straight win, longest streak since 16 straight in 2017-18 [HIGH]\n- Celtics blew a 17-point second-quarter lead, then used a 21-7 third-quarter run [MEDIUM]\n- Norman Powell 17 for Chicago; Bulls shot 34.8% [MEDIUM]\n- Undefeated December (reports differ on franchise history context; not used) [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Doncic and Reaves Combine for 69 as Lakers Hold Off Pelicans 116-111",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Luka Doncic had 36 points and 11 assists, Austin Reaves scored 33, and Los Angeles closed 2026 with its third straight win.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Luka Doncic: 36 points, 11 assists.\nAustin Reaves: 33 points.\n\nThe Lakers held off the Pelicans 116-111 on New Year's Eve for their third straight win and moved to 26-8. #LakeShow #NBA #HoopHeroes",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "Recap",
+          "hashtags": [
+            "#LakeShow",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 196
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 1:00 PM ET\n\nLuka Doncic and Austin Reaves closed out 2026 with 69 points between them.\n\nDoncic had 36 points and 11 assists, and Reaves scored 33 as the Lakers beat New Orleans 116-111. The Pelicans trimmed a 10-point halftime deficit to five in the final seconds, but could not get closer.\n\nLos Angeles is 26-8 and has won three in a row.",
+        "image_caption": "Window: 4:00 PM ET\nLakers 116, Pelicans 111. Luka and Reaves combine for 69. 💜💛",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-doncic-reaves-lead-lakers-past-pelicans.html",
+        "headline": "Doncic and Reaves Combine for 69 as Lakers Hold Off Pelicans 116-111",
+        "word_count": 462
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Luka Doncic Los Angeles Lakers"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 3-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Lakers 116, Pelicans 111\n- Final: Los Angeles 116, New Orleans 111, Thu. Dec. 31, 2026, Smoothie King Center [HIGH — CBS/AP, SportsNewsReport, AOL, Express Gazette]\n- Luka Doncic 36 points, 11 assists; Austin Reaves 33 points [HIGH]\n- Lakers improve to 26-8; third straight win [HIGH]\n- New Orleans' 10th straight loss, without Zion Williamson [MEDIUM]\n- Lakers led 69-59 at halftime; Pelicans cut it to five with 8 seconds left; Reaves three with 23.3 seconds left [MEDIUM]\n- Walker Kessler out for Lakers with illness [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Hawks Beat Bucks 128-111 as Milwaukee's Losing Streak Hits 12",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Nickeil Alexander-Walker hit 6 of 7 threes for 32 points, and Dyson Daniels had seven steals.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Nickeil Alexander-Walker hit 6 of 7 threes for 32 points as the Hawks beat the Bucks 128-111.\n\nMilwaukee has lost 12 straight and is 5-30. #TrueToAtlanta #NBA #HoopHeroes",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "Recap / Streak",
+          "hashtags": [
+            "#TrueToAtlanta",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 170
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 3:00 PM ET\n\nAtlanta finished 2026 with a flourish.\n\nNickeil Alexander-Walker made six of seven threes and scored 32 as the Hawks beat Milwaukee 128-111. Dyson Daniels added seven steals, and Atlanta improved to 20-13.\n\nThe Bucks have lost 12 straight and sit at 5-30. Kel'el Ware had 29 points and 13 rebounds, and rookie Brayden Burries scored 26.",
+        "image_caption": "Window: 6:00 PM ET\nHawks 128, Bucks 111. Alexander-Walker drains six threes. 🔥",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-hawks-beat-bucks-128-111-12th-straight-loss.html",
+        "headline": "Hawks Beat Bucks 128-111 as Milwaukee's Losing Streak Reaches 12 Games",
+        "word_count": 353
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Nickeil Alexander-Walker Atlanta Hawks"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 4-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Hawks 128, Bucks 111\n- Final: Atlanta 128, Milwaukee 111, Thu. Dec. 31, 2026, State Farm Arena [HIGH — Yahoo, Inquirer, GMA, TalkBasket]\n- Nickeil Alexander-Walker 32 points, 6-of-7 threes; Hawks now 20-13 [HIGH]\n- Bucks' 12th straight loss; record 5-30 [HIGH]\n- Kel'el Ware 29 points, 13 rebounds; Brayden Burries 26 points, 5 assists; Nate Ament 17 [MEDIUM]\n- Dyson Daniels 10 points, 11 rebounds, 7 steals; 102 steals on the season, leads NBA [MEDIUM]\n- Hawks overcame a 10-0 start by Milwaukee [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Booker's Late Three Lifts Suns Past LeBron-Less 76ers 123-117",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Devin Booker scored 36 and Miles Bridges a season-high 33 as Phoenix made 21 threes while LeBron James sat on his 42nd birthday.",
+      "posting_window": "4:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Devin Booker scored 36 and hit a step-back three with 17 seconds left. Miles Bridges added a season-high 33.\n\nSuns 123, 76ers 117, with LeBron James resting on his 42nd birthday. #Suns #NBA #HoopHeroes",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "Recap / Performance",
+          "hashtags": [
+            "#Suns",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 201
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 4:00 PM ET\n\nDevin Booker saved his biggest shot for the end.\n\nBooker scored 36 and hit a step-back three with 17 seconds left as Phoenix beat Philadelphia 123-117. Miles Bridges scored a season-high 33, and the Suns made 21 threes.\n\nLeBron James sat out on his 42nd birthday, and Joel Embiid was also out for the 76ers.",
+        "image_caption": "Window: 7:00 PM ET\nSuns 123, 76ers 117. Booker drops 36. ☀️",
+        "posting_time": "4:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-booker-bridges-suns-beat-76ers-without-lebron.html",
+        "headline": "Booker's Late Three Lifts Suns Past LeBron-Less 76ers 123-117",
+        "word_count": 326
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Devin Booker Phoenix Suns"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 5-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Suns 123, 76ers 117\n- Final: Phoenix 123, Philadelphia 117, Wed. Dec. 30, 2026 [HIGH — Houston Chronicle/AP, Inquirer, Geo.tv, Bright Side of the Sun]\n- Devin Booker 36 points, step-back three with 17 seconds left; Miles Bridges season-high 33 [HIGH]\n- Suns made 21 threes [MEDIUM]\n- LeBron James sat out (rest, back) on his 42nd birthday; Joel Embiid also out; Dillon Brooks out for Phoenix [HIGH]\n- Phoenix 17-16; Philadelphia 22-12 [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

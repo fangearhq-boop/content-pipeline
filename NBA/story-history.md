@@ -2,6 +2,43 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2027-01-01
+
+### STORY 1: Wembanyama Breaks Gervin's Spurs Record as Spurs Rout Hornets 115-93
+- **Tier:** 1
+- **Category:** San Antonio Spurs / Victor Wembanyama / Charlotte Hornets
+- **Key facts:** Dec 31; Wemby 31 pts 13 reb 4 blk; 19th straight 25+ game, franchise record (Gervin 18, 1980); Castle 28 pts 14 ast; 7th straight win, 30-6
+- **Byline:** Damon Pierce
+- **Status:** FOLLOW UP
+
+### STORY 2: Celtics Beat Bulls 115-100 for 13th Straight Win
+- **Tier:** 1
+- **Category:** Boston Celtics / Chicago Bulls / Payton Pritchard
+- **Key facts:** Dec 30; Pritchard 27 off bench, George 25, Tatum 24 and 10 ast; longest streak since 2017-18; undefeated December
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: Doncic and Reaves Combine for 69 as Lakers Beat Pelicans 116-111
+- **Tier:** 2
+- **Category:** Los Angeles Lakers / New Orleans Pelicans
+- **Key facts:** Dec 31; Doncic 36 pts 11 ast, Reaves 33; Lakers 26-8, third straight win; Pelicans 10th straight loss
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 4: Hawks Beat Bucks 128-111 as Milwaukee Loses 12th Straight
+- **Tier:** 2
+- **Category:** Atlanta Hawks / Milwaukee Bucks
+- **Key facts:** Dec 31; Alexander-Walker 32 pts, 6-of-7 threes; Daniels 7 stl; Bucks 5-30, 12 straight losses
+- **Byline:** Damon Pierce
+- **Status:** FOLLOW UP
+
+### STORY 5: Booker's Late Three Lifts Suns Past LeBron-Less 76ers 123-117
+- **Tier:** 2
+- **Category:** Phoenix Suns / Philadelphia 76ers / Devin Booker
+- **Key facts:** Dec 30; Booker 36, step-back three with 17s left; Bridges season-high 33; 21 threes; LeBron rested on 42nd birthday
+- **Byline:** Jake Torres
+- **Status:** NEW
+
 ## 2026-12-13
 
 ### STORY 1: Celtics Win First NBA Cup 94-84 Over Spurs — Tatum MVP

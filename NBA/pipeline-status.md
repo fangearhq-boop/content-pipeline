@@ -1,5 +1,22 @@
 # Hoop Heroes — Pipeline Status
 
+## Current Run: 2027-01-01 ⚠️ (Automated)
+
+**Last run date:** 2027-01-01
+**Steps completed:** 1-13 (all content steps); WordPress BLOCKED (fanrumor.com 403 via agent proxy); content-dashboards push BLOCKED (repo not in session scope)
+
+- Steps 1-9: ✅ 5 stories, 7 X posts, 5 FB posts, 5 articles (Pierce, Torres, Cole, Pierce, Torres)
+- Step 10: ✅ verify-facts.py — 26 claims, HIGH: 42 (image-manifest warnings only)
+- Step 10b/13: ✅ compile-content-data / generate-review-dashboard — 27 items
+- Step 14b/c: ⚠️ postplanner exports — 0 posts (known FB parsing issue)
+- Step 14d: ⚠️ publish-unified-dashboard — push blocked (403)
+- Step 15: ⚠️ publish-to-wordpress — blocked (403 on fanrumor.com)
+- Note: page fetches blocked (nba.com, landofbasketball.com not allowed); facts from multi-outlet search summaries. Articles 4 and 5 are ~330-350 words (below 400 min).
+
+**Stories:** 1 Wemby 19th straight 25+ game, Spurs 115-93 Hornets, 2 Celtics 13th straight (115-100 Bulls), 3 Lakers 116-111 Pelicans, 4 Hawks 128-111 Bucks (12th straight loss), 5 Suns 123-117 76ers (Booker 36)
+
+---
+
 ## Current Run: 2026-12-30 ✅ (Automated)
 
 **Last run date:** 2026-12-30
