@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.0",
+  "date": "2027-01-01",
+  "compiled_at": "2027-01-01T09:09:27.734595+00:00",
+  "niche": {
+    "brand_name": "Chicago Cubs Fan HQ",
+    "brand_short": "Cubs",
+    "content_prefix": "cubs-content",
+    "platforms": [
+      "x_twitter"
+    ],
+    "timezone": "CT",
+    "photo_source": "none"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Lockout Enters 2027 — Final 2026 CBA Session, No Deal (Tier 2)",
+      "tier": 0,
+      "status": "",
+      "angle": "Year-end status check: no deal, economics not discussed, cap proposal numbers, $285K ratification-bonus carrot with Feb. 1 deadline.",
+      "posting_window": "6:00 PM CT",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "🚨 LOCKOUT DAY 31: MLB and the MLBPA closed out 2026 with NO deal.\n\nThursday's final session moved nothing; economics weren't discussed. MLB's cap plan: $258.2M ceiling, $180.2M floor. The carrot: up to $285,000 per player if a deal lands by Feb. 1.\n\n#Cubs #MLB #Lockout",
+          "posting_time": "6:00 PM CT",
+          "tweet_type": "standard",
+          "hashtags": [
+            "#Cubs",
+            "#MLB",
+            "#Lockout"
+          ],
+          "char_count": 269
+        }
+      ],
+      "facebook": null,
+      "article": null,
+      "image_concepts": null,
+      "fact_check": null,
+      "research": null,
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 1,
+    "x_posts_count": 1,
+    "facebook_posts_count": 0,
+    "articles_count": 0,
+    "image_concepts_count": 0
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

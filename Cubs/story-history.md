@@ -11475,3 +11475,10 @@ Each day's stories are appended at the top (newest first).
 
 ## 2026-12-31 (Thursday — Off day, Lockout Day 30)
 - No stories. Silent day: no verifiable source <24h; no new CBA session. No filler produced.
+
+## 2027-01-01 (Friday — New Year's Day, Off day, Lockout Day 31)
+
+### STORY 1: Lockout Enters 2027 — Final 2026 CBA Session, No Deal
+- **Angle:** NEW STORY — MLB/MLBPA final 2026 session Dec 31, no movement; cap proposal $258.2M/$180.2M; up-to-$285K ratification bonus if deal by Feb. 1.
+- **Tier:** 2
+- **Content Produced:** X Text Post (1 post — 6:00 PM CT, 269 chars)

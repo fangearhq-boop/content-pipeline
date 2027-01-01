@@ -783,3 +783,7 @@
 
 ## 2026-12-30 — 0 stories, 0 X posts (insights-tuned, none drafted)
 - Off day, lockout Day 29. Insights snapshot 2026-12-17 (stale 13 days), 11 findings read; nothing drafted so none applied. Zero-post compile valid. 10 queries, no fresh news. Snapshots not refreshed since 12-17 — game-monitor writer may be stalled. requirements.txt missing (harmless).
+
+## 2027-01-01 — 1 story, 1 X post (insights-tuned)
+- Off day, lockout Day 31. Insights snapshot 2026-12-17 (stale 15 days), 11 findings read: applied evening slot (6:00 PM CT), emoji first line, ALL CAPS, stat; not applied: 260+ length (padding), hashtag_count=1 (prompt's exactly-3 rule followed — conflict flagged).
+- Story from Dec 31 final CBA session (ESPN/Yahoo/CBS/MLB.com letter); article pages not fetched, details from search summaries, MEDIUM-HIGH. Snapshots not refreshed since 12-17 — game-monitor writer may be stalled. requirements.txt and Cubs/SKILL.md missing (harmless). 07-content-data.json parses, validation clear.
