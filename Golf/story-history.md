@@ -2,6 +2,43 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2027-01-01
+
+### STORY 1: Brian Rolapp Takes Over as PGA Tour Commissioner as Jay Monahan's Decade Ends
+- **Tier:** 1
+- **Category:** PGA Tour / Brian Rolapp / Jay Monahan
+- **Key facts:** Rolapp commissioner Jan 1 2027; Monahan commissioner since 2017; Rolapp ex-NFL chief media and business officer
+- **Byline:** Jake Torres
+- **Status:** NEW STORY
+
+### STORY 2: DeChambeau Gives Up $15 Million LIV Claim, Is 'Forever Released' From League
+- **Tier:** 1
+- **Category:** LIV Golf / Bryson DeChambeau / Bankruptcy
+- **Key facts:** DeChambeau gives up ~$15M claim, released from LIV, keeps Crushers GC IP; filed ~Dec 29
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 3: LIV Golf Heads to Jan. 7 Confirmation Hearing With $550 Million in Claims and a $30 Million Offer
+- **Tier:** 2
+- **Category:** LIV Golf / Bankruptcy / PIF
+- **Key facts:** Confirmation hearing Jan 7 2027; $550M+ unsecured claims; PIF $30M offer reported; $495M PIF secured loan
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 4: Scheffler Opens 2027 Defending Title at The American Express After 27-Under Win
+- **Tier:** 2
+- **Category:** Scottie Scheffler / The American Express / 2027 PGA Tour
+- **Key facts:** Scheffler won 2026 Amex at -27 (261); 2027 edition Jan 21-24 at PGA West/La Quinta
+- **Byline:** Jake Torres
+- **Status:** NEW STORY
+
+### STORY 5: LPGA Opens 2027 With Tournament of Champions in Orlando; Schedule Has 33 Events and Over $147 Million
+- **Tier:** 3
+- **Category:** LPGA / 2027 Schedule
+- **Key facts:** LPGA 2027: 33 events, $147M+; opener Tournament of Champions in Orlando in February; Lotte to Kapalua Plantation
+- **Byline:** Marcus Cole
+- **Status:** NEW STORY
+
 ## 2026-12-15
 
 ### STORY 1: PNC Championship Preview — Koepka Debuts, Tiger Woods Out

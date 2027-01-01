@@ -1,0 +1,336 @@
+{
+  "schema_version": "2.0",
+  "date": "2027-01-01",
+  "compiled_at": "2027-01-01T11:17:20.666567+00:00",
+  "niche": {
+    "brand_name": "Golf Fanrecap",
+    "brand_short": "GFR",
+    "content_prefix": "golf-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "8:00 AM ET",
+      "description": "Rolapp becomes PGA Tour commissioner",
+      "type": "Breaking / Leadership"
+    },
+    {
+      "time": "10:30 AM ET",
+      "description": "DeChambeau released from LIV",
+      "type": "Breaking / Settlement"
+    },
+    {
+      "time": "1:00 PM ET",
+      "description": "LIV confirmation hearing Jan. 7",
+      "type": "Business / Legal"
+    },
+    {
+      "time": "3:30 PM ET",
+      "description": "Scheffler defends American Express title",
+      "type": "Preview"
+    },
+    {
+      "time": "6:00 PM ET",
+      "description": "LPGA 2027 schedule",
+      "type": "Evergreen / Schedule"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Brian Rolapp Takes Over as PGA Tour Commissioner as Jay Monahan's Decade Ends",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Brian Rolapp, the former NFL media chief, becomes PGA Tour commissioner on Jan. 1, 2027, succeeding Jay Monahan.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Brian Rolapp becomes PGA Tour commissioner today, taking over from Jay Monahan.\n\nMonahan led the tour from 2017. Rolapp, hired as CEO in June 2025, was the NFL's chief media and business officer. ⛳ #PGATour #Golf",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "Breaking / Leadership",
+          "hashtags": [
+            "#PGATour",
+            "#Golf"
+          ],
+          "char_count": 212
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Jay Monahan has served as PGA Tour commissioner since 2017, succeeding Tim Finchem. He exits at the end of 2026.\n\nBrian Rolapp takes over Jan. 1, 2027. #PGATour #Golf",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "Breaking / Leadership",
+          "hashtags": [
+            "#PGATour",
+            "#Golf"
+          ],
+          "char_count": 166
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 8:00 AM ET\n\nA new commissioner takes charge of the PGA Tour today.\n\nBrian Rolapp, the former NFL chief media and business officer, becomes commissioner on Jan. 1, 2027, succeeding Jay Monahan, who led the tour since 2017. Rolapp was hired as the tour's CEO in June 2025.\n\nMonahan's tenure spanned the rise of LIV Golf and the fractured sport that followed.\n\nWhat is the first thing you'd like Rolapp to fix?",
+        "image_caption": "Window: 1:00 PM ET\nRolapp takes over as PGA Tour commissioner. A new era starts today. ⛳",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-brian-rolapp-takes-over-pga-tour-commissioner-monahan-exits.html",
+        "headline": "Brian Rolapp Takes Over as PGA Tour Commissioner as Jay Monahan's Decade Ends",
+        "word_count": 315
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Brian Rolapp PGA Tour"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 1-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Rolapp becomes PGA Tour commissioner\n- Brian Rolapp takes over as PGA Tour commissioner on Jan. 1, 2027, after Jay Monahan exits at the end of 2026 [HIGH — CBS Sports, TSN, NBC Sports, Golf Digest]\n- Monahan has served as commissioner since 2017, succeeding Tim Finchem [HIGH]\n- Rolapp was hired as the PGA Tour's first CEO in June 2025; he was the NFL's chief media and business officer [HIGH]\n- Monahan will remain board chairman for The First Tee [MEDIUM — single summary]\n- Monahan said the rollout of the leadership announcement was his biggest regret, calling it mishandled [MEDIUM — PGA Tour.com interview summary]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "DeChambeau Gives Up $15 Million LIV Claim, Is 'Forever Released' From League",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Bryson DeChambeau traded his roughly $15 million bankruptcy claim for a release from LIV and the rights to Crushers GC intellectual property.",
+      "posting_window": "10:30 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Bryson DeChambeau has given up his roughly $15 million claim in LIV Golf's bankruptcy.\n\nCourt documents say he is \"fully and forever released\" from the league. He keeps the IP tied to Crushers GC. #LIVGolf #Golf",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "Breaking / Settlement",
+          "hashtags": [
+            "#LIVGolf",
+            "#Golf"
+          ],
+          "char_count": 211
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Talor Gooch, with a roughly $25 million claim, reached a similar deal with LIV. Patrick Reed and Tyrrell Hatton are expected to follow, according to reports. #LIVGolf #Golf",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "Breaking / Settlement",
+          "hashtags": [
+            "#LIVGolf",
+            "#Golf"
+          ],
+          "char_count": 172
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 10:30 AM ET\n\nBryson DeChambeau is free.\n\nCourt documents filed around Dec. 29 show DeChambeau gave up his roughly $15 million claim in LIV Golf's bankruptcy. In return, he is \"fully and forever released\" from service to the league and keeps the trademarks and IP for his Crushers GC franchise.\n\nTalor Gooch reached a similar deal, and Patrick Reed and Tyrrell Hatton are expected to follow, per reports.\n\nSmart move or too much to give up?",
+        "image_caption": "Window: 3:30 PM ET\nDeChambeau gives up a $15M claim for his freedom from LIV. ⛳",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-dechambeau-gives-up-15-million-liv-claim-released.html",
+        "headline": "DeChambeau Gives Up $15 Million LIV Claim, Is 'Forever Released' From League",
+        "word_count": 291
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Bryson DeChambeau"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 2-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "DeChambeau released from LIV\n- DeChambeau settlement filed in New Jersey bankruptcy court around Dec. 29, 2026 [HIGH — ESPN, AP, Front Office Sports, Al Jazeera]\n- He gives up a claim of about $15 million ($14.95 million per Front Office Sports) filed through BAD Enterprises [HIGH]\n- Front Office Sports reports claim converted to a $10 million subordinated claim; figures not verified against the filing [MEDIUM]\n- ESPN reading of the documents: he is 'fully and forever released and discharged' from service and may join any professional golf tour [HIGH]\n- He retains trademarks and IP tied to Crushers GC [HIGH]\n- Talor Gooch (about $25 million claim) reached a similar deal; Patrick Reed ($6.375 million) and Tyrrell Hatton ($14 million) expected to follow [MEDIUM]\n- He will play the DP World Tour in 2027 while serving a PGA Tour suspension [MEDIUM — single summary]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "LIV Golf Heads to Jan. 7 Confirmation Hearing With $550 Million in Claims and a $30 Million Offer",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Creditors holding more than $550 million in claims wait on the court's Jan. 7 decision on LIV's wind-down plan.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "LIV Golf's Chapter 11 confirmation hearing is set for Jan. 7 in New Jersey.\n\nMore than $550 million in unsecured claims have been filed, including $230 million from players, per reports. #LIVGolf #Golf",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "Business / Legal",
+          "hashtags": [
+            "#LIVGolf",
+            "#Golf"
+          ],
+          "char_count": 201
+        },
+        {
+          "label": "Post 3-2",
+          "text": "The Saudi PIF reportedly offered $30 million to settle LIV Golf's unsecured debts. PIF's own $495 million claim is structured as a secured loan. #LIVGolf #Golf",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "Business / Legal",
+          "hashtags": [
+            "#LIVGolf",
+            "#Golf"
+          ],
+          "char_count": 159
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 1:00 PM ET\n\nOne week from a decision on LIV Golf's future.\n\nThe league's Chapter 11 wind-down plan faces a confirmation hearing in New Jersey on Jan. 7. Votes and objections were due Dec. 28, though the vote tally has not been reported.\n\nMore than $550 million in unsecured claims have been filed, including $230 million from players. The Saudi PIF reportedly offered $30 million to settle the unsecured debts, and its own $495 million claim is structured as a secured loan.\n\nWhat happens to the players?",
+        "image_caption": "Window: 5:00 PM ET\nLIV's confirmation hearing is Jan. 7. $550M in claims are waiting. ⚖️",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-liv-golf-jan-7-confirmation-hearing-claims-pif-offer.html",
+        "headline": "LIV Golf Heads to Jan. 7 Confirmation Hearing With $550 Million in Claims and a $30 Million Offer",
+        "word_count": 271
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "LIV Golf"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 3-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "LIV confirmation hearing Jan. 7\n- LIV filed a Chapter 11 wind-down plan in New Jersey; disclosure statement conditionally approved Nov. 24; votes and objections due Dec. 28; confirmation hearing Jan. 7, 2027 (case No. 26-20189) [HIGH — Bankruptcy Observer, NBC Sports, Yahoo]\n- More than $550 million in unsecured claims submitted, including $230 million from players [MEDIUM — single summary]\n- Saudi PIF holds the largest claim; $495 million structured as a secured loan [MEDIUM]\n- PIF reportedly offered $30 million to settle unsecured debts [MEDIUM — EssentiallySports]\n- Vote tally not found in search results [n/a]\n- Jon Rahm opted in October not to file a creditor claim [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Scheffler Opens 2027 Defending Title at The American Express After 27-Under Win",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Scottie Scheffler is the defending champion at The American Express, Jan. 21-24 at PGA West, after winning in 2026 at 27 under.",
+      "posting_window": "3:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Scottie Scheffler is the defending champion at The American Express, Jan. 21-24 in La Quinta.\n\nHe won the 2026 edition at 27 under (261). #PGATour #Scheffler #Golf",
+          "posting_time": "3:30 PM ET",
+          "tweet_type": "Preview",
+          "hashtags": [
+            "#PGATour",
+            "#Scheffler",
+            "#Golf"
+          ],
+          "char_count": 163
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 3:30 PM ET\n\nScottie Scheffler has a title to defend.\n\nThe American Express is scheduled for Jan. 21-24 in La Quinta, California, over the Pete Dye Stadium Course and Nicklaus Tournament Course at PGA West and La Quinta Country Club. Scheffler won the 2026 edition at 27 under, with a 261 total.\n\nThe Sentry, which moves to Torrey Pines in 2027, follows later in January.\n\nCan he repeat?",
+        "image_caption": "Window: 6:00 PM ET\nScheffler won the 2026 Amex at 27 under. Can he repeat? ⛳",
+        "posting_time": "3:30 PM ET"
+      },
+      "article": {
+        "filename": "article-04-scheffler-defends-american-express-title-2027.html",
+        "headline": "Scheffler Opens 2027 Defending Title at The American Express After 27-Under Win",
+        "word_count": 238
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Scottie Scheffler"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 4-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Scheffler defends American Express title\n- The American Express is scheduled for Jan. 21-24, 2027 at La Quinta, California [MEDIUM — PGA Tour event page and one preview; earlier announcements said Jan. 18-24]\n- Courses: Pete Dye Stadium Course and Nicklaus Tournament Course at PGA West, and La Quinta Country Club [HIGH]\n- Scottie Scheffler won the 2026 edition at 27 under (261) [HIGH — PGA Tour past champions]\n- The Sentry, moved to Torrey Pines, follows in late January; dates differ between sources and are not used [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "LPGA Opens 2027 With Tournament of Champions in Orlando; Schedule Has 33 Events and Over $147 Million",
+      "tier": 3,
+      "status": "NEW STORY",
+      "angle": "The LPGA's 2027 schedule has 33 events and over $147 million in prize money, opening in February at Lake Nona.",
+      "posting_window": "6:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The LPGA's 2027 schedule has 33 events and more than $147 million in prize money.\n\nThe season opens in February with the Tournament of Champions at Lake Nona in Orlando. #LPGA #Golf",
+          "posting_time": "6:00 PM ET",
+          "tweet_type": "Evergreen / Schedule",
+          "hashtags": [
+            "#LPGA",
+            "#Golf"
+          ],
+          "char_count": 181
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 6:00 PM ET\n\nThe LPGA's 2027 season is almost here.\n\nThe tour's schedule features 33 events and more than $147 million in total prize money. The season opens in February with the Hilton Grand Vacations Tournament of Champions at Lake Nona Golf & Country Club in Orlando, moved from its usual January slot.\n\nThe Hawaii swing follows in March, with the Lotte Championship moving to the Plantation Course at Kapalua.\n\nWho wins the opener?",
+        "image_caption": "Window: 8:30 PM ET\nLPGA 2027: 33 events, $147M+ in prize money. Opens in February. ⛳",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-lpga-2027-schedule-33-events-147-million-tournament-of-champions.html",
+        "headline": "LPGA Opens 2027 With Tournament of Champions in Orlando; Schedule Has 33 Events and Over $147 Million",
+        "word_count": 251
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Jeeno Thitikul"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 5-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "LPGA 2027 schedule\n- LPGA released 2027 schedule on Oct. 7, 2026: 33 events and a total prize fund of over $147 million [HIGH — Golf Digest, Golf Channel, Boston Globe, Star-Advertiser]\n- Season opens with the Hilton Grand Vacations Tournament of Champions at Lake Nona Golf & Country Club in Orlando, in February [HIGH on month; sources disagree on exact dates: Feb. 1-7 vs Feb. 4-7]\n- The Hawaii swing follows in March; Lotte Championship moves to the Plantation Course at Kapalua [MEDIUM]\n- Jeeno Thitikul won the CME three-peat at Tiburon (earlier Golf Fanrecap story) [n/a]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

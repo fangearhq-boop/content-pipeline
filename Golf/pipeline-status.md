@@ -1,5 +1,21 @@
 # Golf Fanrecap — Pipeline Status
 
+## Current Run: 2027-01-01 ⚠️ (Automated)
+
+**Last run date:** 2027-01-01
+**Steps completed:** 1-13 (all content steps); WordPress BLOCKED (fanrumor.com 403 via agent proxy); content-dashboards push BLOCKED (403)
+
+- Steps 1-9: ✅ 5 stories, 7 X posts, 5 FB posts, 5 articles (Torres, Cole, Calloway, Torres, Cole)
+- Step 10/10b/13: ✅ verify-facts, compile-content-data, generate-review-dashboard
+- Step 14b/c: ⚠️ postplanner exports — 0 posts (known parsing issue)
+- Step 14d: ⚠️ publish-unified-dashboard — push blocked (403)
+- Step 15: ⚠️ publish-to-wordpress — blocked (403 on fanrumor.com)
+- Note: page fetches blocked; facts from multi-outlet search summaries (some sources conflict on event dates; noted in research notes). Article word counts ~240-320 (below 400 min).
+
+**Stories:** 1 Rolapp becomes PGA Tour commissioner, 2 DeChambeau released from LIV, 3 LIV Jan. 7 confirmation hearing, 4 Scheffler defends American Express, 5 LPGA 2027 schedule
+
+---
+
 ## Current Run: 2026-12-30 ✅ (Automated)
 
 **Last run date:** 2026-12-30
