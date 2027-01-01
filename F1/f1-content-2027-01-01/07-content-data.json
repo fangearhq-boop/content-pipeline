@@ -1,0 +1,344 @@
+{
+  "schema_version": "2.0",
+  "date": "2027-01-01",
+  "compiled_at": "2027-01-01T11:15:29.943279+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "8:00 AM ET",
+      "description": "Norris MBE in New Year Honours",
+      "type": "Breaking / Honours"
+    },
+    {
+      "time": "10:00 AM ET",
+      "description": "FIA wants GM to take Cadillac control",
+      "type": "Business / Ownership"
+    },
+    {
+      "time": "12:00 PM ET",
+      "description": "TKO F1 takeover prediction",
+      "type": "Business / Rumor"
+    },
+    {
+      "time": "2:00 PM ET",
+      "description": "2027 season countdown",
+      "type": "Preview / Rules"
+    },
+    {
+      "time": "5:00 PM ET",
+      "description": "Antonelli's 2027 title defense",
+      "type": "Evergreen / Preview"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Lando Norris Appointed MBE in King's 2027 New Year Honours",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "The 2025 world champion appeared on the King's New Year Honours list, announced Dec. 30, after being left off the previous two lists.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Lando Norris has been appointed an MBE in the King's 2027 New Year Honours.\n\nThe 2025 F1 world champion was left off the previous two lists, according to earlier coverage. 🏆 #F1 #LandoNorris #McLaren",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "Breaking / Honours",
+          "hashtags": [
+            "#F1",
+            "#LandoNorris",
+            "#McLaren"
+          ],
+          "char_count": 199
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Jonny Bairstow and Chris Woakes are also among the sports names on the 2027 New Year Honours list alongside F1's Lando Norris, who was made an MBE. #F1 #LandoNorris",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "Breaking / Honours",
+          "hashtags": [
+            "#F1",
+            "#LandoNorris"
+          ],
+          "char_count": 164
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 8:00 AM ET\n\nLando Norris has a new letters after his name.\n\nThe McLaren driver and 2025 Formula 1 world champion was appointed an MBE in the King's 2027 New Year Honours, announced Dec. 30. Earlier coverage had noted he was left off the 2025 and 2026 lists.\n\nJonny Bairstow and Chris Woakes were among the other sports figures honoured.\n\nWhat would you say to Lando?",
+        "image_caption": "Window: 1:00 PM ET\nLando Norris is now an MBE. Congratulations to the 2025 world champion! 🇬🇧",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-lando-norris-appointed-mbe-new-year-honours.html",
+        "headline": "Lando Norris Appointed MBE in King's 2027 New Year Honours",
+        "word_count": 299
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Lando Norris McLaren"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 1-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Norris MBE in New Year Honours\n- Lando Norris appointed MBE in the 2027 New Year Honours, announced Dec. 30, 2026 [HIGH — Sky Sports, RacingNews365, Reuters/The Star, PinkNews]\n- Norris is recognised as the 2025 F1 world champion [HIGH]\n- Earlier coverage of the 2025 and 2026 lists reported Norris had been left off [MEDIUM]\n- Cricketers Jonny Bairstow and Chris Woakes also among sports honourees [MEDIUM — Sky Sports]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "FIA Pushes General Motors to Take Majority Stake in Cadillac F1 Team",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "FIA president Mohammed Ben Sulayem confirmed contact with GM about taking control of the team; no deal has been announced.",
+      "posting_window": "10:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "FIA president Mohammed Ben Sulayem says the FIA is in contact with General Motors about GM taking a majority stake in Cadillac F1.\n\nNo sale or change of control has been announced. #F1 #Cadillac",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "Business / Ownership",
+          "hashtags": [
+            "#F1",
+            "#Cadillac"
+          ],
+          "char_count": 194
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Reported Cadillac F1 ownership: TWG Global about 67%, GM about 30%. Those figures are unofficial.\n\nThe FIA wants GM, a manufacturer, to take control. Toto Wolff and Zak Brown have criticized a quick sale. #F1 #Cadillac",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "Business / Ownership",
+          "hashtags": [
+            "#F1",
+            "#Cadillac"
+          ],
+          "char_count": 218
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 10:00 AM ET\n\nThe FIA wants a car maker in charge at Cadillac.\n\nFIA president Mohammed Ben Sulayem has confirmed that the governing body's legal team is in contact with General Motors about GM taking a majority stake in the Cadillac F1 team. He said he has spoken to GM President Mark Reuss.\n\nReports put TWG Global at about 67% of the team and GM at about 30%, though those figures are unofficial. Toto Wolff and Zak Brown have criticized the idea of a quick sale. No deal has been announced.\n\nShould manufacturers own their teams?",
+        "image_caption": "Window: 2:00 PM ET\nThe FIA is talking to GM about Cadillac control. No deal yet. 🏁",
+        "posting_time": "10:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-fia-pushes-gm-majority-stake-cadillac-f1.html",
+        "headline": "FIA Pushes General Motors to Take Majority Stake in Cadillac F1 Team",
+        "word_count": 290
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Cadillac Formula 1"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 2-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "FIA wants GM to take Cadillac control\n- FIA president Mohammed Ben Sulayem says the FIA's legal team is in contact with GM and he has spoken to GM President Mark Reuss [HIGH — The Race, Motor1, BVM Sports]\n- Ben Sulayem wants GM, a manufacturer, to take control of Cadillac F1 [HIGH]\n- Reported ownership: TWG Global about 67%, GM about 30%, Cadillac F1 CEO Dan Towriss about 3% (unofficial figures) [MEDIUM]\n- Toto Wolff and Zak Brown have criticised a quick sale [MEDIUM — The Race]\n- No sale or change of control announced [HIGH — GPblog]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "TKO Takeover of Formula 1 Tops Media Executives' 2027 Predictions Despite Denial",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "A CNBC survey ranks a TKO purchase of F1 the No. 1 prediction for 2027, though TKO calls reports of talks 'categorically false'.",
+      "posting_window": "12:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Media executives ranked a TKO takeover of Formula 1 the No. 1 prediction for 2027 in a CNBC survey.\n\nTKO has called reports of talks \"categorically false.\" #F1",
+          "posting_time": "12:00 PM ET",
+          "tweet_type": "Business / Rumor",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 159
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Semafor reported on Dec. 10 that TKO and Liberty Media held early F1 acquisition talks. TKO denied it. F1 is valued at roughly $28 billion. #F1",
+          "posting_time": "12:00 PM ET",
+          "tweet_type": "Business / Rumor",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 143
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 12:00 PM ET\n\nWill UFC's parent company buy Formula 1?\n\nA CNBC survey of anonymous media executives ranked a TKO takeover of F1 the No. 1 prediction for 2027. The talk started on Dec. 10, when Semafor reported that TKO and Liberty Media had held preliminary discussions.\n\nTKO denied it, calling the reporting \"categorically false.\" F1 is valued at roughly $28 billion.\n\nWould you like to see it?",
+        "image_caption": "Window: 5:00 PM ET\nTKO says no talks. Media executives still predict a takeover. 💰",
+        "posting_time": "12:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-tko-formula-1-takeover-tops-2027-predictions.html",
+        "headline": "TKO Takeover of Formula 1 Tops Media Executives' 2027 Predictions Despite Denial",
+        "word_count": 263
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Formula 1 Grand Prix"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 3-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "TKO F1 takeover prediction\n- Semafor reported on Dec. 10, 2026 that TKO and Liberty Media held preliminary F1 acquisition discussions [HIGH — Newsquawk, multiple]\n- TKO denied talks, calling the report 'categorically false' [HIGH]\n- A CNBC survey of anonymous media executives ranked a TKO takeover of F1 the No. 1 prediction for 2027 [MEDIUM — single aggregated summary]\n- F1 valued at roughly $28 billion [MEDIUM]\n- Ari Emanuel has said Endeavor came close to buying F1 in 2016 but walked away over price [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "F1 2027 Countdown: Bahrain Sprint Opener, Testing Feb. 24-27 and More Engine Power",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "The 2027 season opens with a sprint in Bahrain, and rule changes shift the power unit split from about 53/47 to 58/42.",
+      "posting_window": "2:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "The 2027 F1 season opens in Bahrain on March 14, with a sprint on the opening weekend.\n\nPre-season testing is set for Feb. 24-27 at the same circuit. #F1",
+          "posting_time": "2:00 PM ET",
+          "tweet_type": "Preview / Rules",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 153
+        },
+        {
+          "label": "Post 4-2",
+          "text": "2027 power unit rules move F1 from about a 53/47 to a 58/42 combustion-electric split, with combustion output rising to 420kW.\n\nA 60/40 split follows in 2028. #F1",
+          "posting_time": "2:00 PM ET",
+          "tweet_type": "Preview / Rules",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 162
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 2:00 PM ET\n\nFormula 1 is less than three months from the 2027 opener.\n\nThe season starts in Bahrain on the weekend of March 12-14, with a sprint on the opening weekend. Pre-season testing runs Feb. 24-27 at the same circuit. The calendar has 24 Grands Prix in 22 countries, though Middle East dates remain under review.\n\nOn the technical side, new power unit rules shift the split from about 53/47 to 58/42 in favor of combustion power.\n\nWhat are you most looking forward to?",
+        "image_caption": "Window: 6:00 PM ET\nBahrain opens 2027 with a sprint. Testing starts Feb. 24. 🏎️",
+        "posting_time": "2:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-f1-2027-countdown-bahrain-sprint-opener-engine-changes.html",
+        "headline": "F1 2027 Countdown: Bahrain Sprint Opener, Testing Feb. 24-27 and More Engine Power",
+        "word_count": 311
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Kimi Antonelli Mercedes"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 4-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 season countdown\n- 2027 calendar has 24 Grands Prix in 22 countries, announced Sept. 16, 2026 [HIGH — Formula1.com, news outlets]\n- Season opens in Bahrain on the weekend of March 12-14, with a sprint, the first time a season has begun with a sprint [MEDIUM — single summary]\n- Pre-season testing at Bahrain Feb. 24-27; Saudi Arabia follows March 19-21 [MEDIUM]\n- WMSC ratified power unit changes: combustion output rises to 420kW in 2027 from 400kW; split moves from about 53/47 to 58/42; 60/40 in 2028 [HIGH on split — The Race, Autosport, Racer; electric figures differ between sources and are not used]\n- Middle East dates under review due to regional conflict [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Antonelli Faces Verstappen Challenge as 2027 Title Defense Looms",
+      "tier": 3,
+      "status": "FOLLOW UP",
+      "angle": "Season previews expect Kimi Antonelli, champion at 20, to face a strong challenge from Max Verstappen, who won the Abu Dhabi finale.",
+      "posting_window": "5:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Kimi Antonelli won the 2026 world championship at 20.\n\nMax Verstappen won the Abu Dhabi finale, and season previews expect the Red Bull driver to challenge Antonelli in 2027. #F1 #Antonelli #Verstappen",
+          "posting_time": "5:00 PM ET",
+          "tweet_type": "Evergreen / Preview",
+          "hashtags": [
+            "#F1",
+            "#Antonelli",
+            "#Verstappen"
+          ],
+          "char_count": 201
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 5:00 PM ET\n\nCan Kimi Antonelli defend his crown?\n\nThe Mercedes driver won the 2026 drivers' championship at age 20. Max Verstappen won the season-ending Abu Dhabi Grand Prix, and season previews expect the Red Bull driver to challenge Antonelli in 2027.\n\nThe season opens in Bahrain on March 14.\n\nWho are you backing?",
+        "image_caption": "Window: 8:00 PM ET\nAntonelli vs. Verstappen in 2027? The title fight could start in Bahrain. 🏆",
+        "posting_time": "5:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-antonelli-verstappen-2027-title-defense-preview.html",
+        "headline": "Antonelli Faces Verstappen Challenge as 2027 Title Defense Looms",
+        "word_count": 240
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Kimi Antonelli Mercedes"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 5-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Antonelli's 2027 title defense\n- Kimi Antonelli won the 2026 drivers' title at age 20 [HIGH — multiple]\n- Max Verstappen won the season-ending Abu Dhabi Grand Prix [HIGH]\n- Season previews expect Antonelli to face a strong challenge from Verstappen in 2027 [MEDIUM — AFP preview]\n- Verstappen dominated the second half of 2026 as Red Bull's in-house power unit surprised onlookers [MEDIUM]\n- Hamilton remains at Ferrari for a third year [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 9,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

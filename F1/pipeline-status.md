@@ -1,5 +1,22 @@
 # F1 Fanrecap — Pipeline Status
 
+## Current Run: 2027-01-01 ⚠️ (Automated)
+
+**Last run date:** 2027-01-01
+**Steps completed:** 1-13 (all content steps); WordPress BLOCKED (fanrumor.com 403 via agent proxy); content-dashboards push BLOCKED (403)
+
+- Steps 1-9: ✅ 5 stories, 8 X posts, 5 FB posts, 5 articles (Calloway, Cole, Voss, Calloway, Cole)
+- Step 10: ✅ verify-facts.py — 23 claims, HIGH: 48
+- Step 10b/13: ✅ compile-content-data / generate-review-dashboard — 29 items
+- Step 14b/c: ⚠️ postplanner exports — 0 posts (known parsing issue)
+- Step 14d: ⚠️ publish-unified-dashboard — push blocked (403)
+- Step 15: ⚠️ publish-to-wordpress — blocked (403 on fanrumor.com)
+- Note: offseason; page fetches blocked; facts from multi-outlet search summaries. Article word counts ~240-310 (below 400 min).
+
+**Stories:** 1 Norris MBE, 2 FIA/GM Cadillac stake push, 3 TKO takeover prediction, 4 2027 countdown (Bahrain sprint opener, 58/42 PU split), 5 Antonelli vs Verstappen 2027 preview
+
+---
+
 ## Current Run: 2026-12-30 ✅ (Automated)
 
 **Last run date:** 2026-12-30

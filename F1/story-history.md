@@ -2,6 +2,43 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2027-01-01
+
+### STORY 1: Lando Norris Appointed MBE in King's 2027 New Year Honours
+- **Tier:** 1
+- **Category:** Lando Norris / McLaren / New Year Honours
+- **Key facts:** Norris MBE announced Dec 30 2026 in 2027 New Year Honours; 2025 world champion
+- **Byline:** Ryan Calloway
+- **Status:** NEW STORY
+
+### STORY 2: FIA Pushes General Motors to Take Majority Stake in Cadillac F1 Team
+- **Tier:** 1
+- **Category:** Cadillac F1 / General Motors / FIA
+- **Key facts:** FIA in talks with GM on Cadillac majority stake; no deal announced; ownership figures unofficial
+- **Byline:** Marcus Cole
+- **Status:** NEW STORY
+
+### STORY 3: TKO Takeover of Formula 1 Tops Media Executives' 2027 Predictions Despite Denial
+- **Tier:** 2
+- **Category:** Formula 1 / TKO / Liberty Media
+- **Key facts:** Semafor Dec 10 report; TKO denial; CNBC survey predicts takeover; valuation about $28B
+- **Byline:** Elena Voss
+- **Status:** NEW STORY
+
+### STORY 4: F1 2027 Countdown: Bahrain Sprint Opener, Testing Feb. 24-27 and More Engine Power
+- **Tier:** 2
+- **Category:** 2027 Season / Regulations / Bahrain
+- **Key facts:** Bahrain opener March 12-14 with sprint; testing Feb 24-27; 58/42 power split in 2027
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
+### STORY 5: Antonelli Faces Verstappen Challenge as 2027 Title Defense Looms
+- **Tier:** 3
+- **Category:** Kimi Antonelli / Max Verstappen / 2027 Preview
+- **Key facts:** Antonelli 2026 champion at 20; Verstappen won Abu Dhabi finale; previews expect 2027 duel
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
 ## 2026-12-14
 
 ### STORY 1: Red Bull Plans Near-Total 2027 Car Redesign — High-Stakes Bet
