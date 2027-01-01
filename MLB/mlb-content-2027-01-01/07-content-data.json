@@ -1,0 +1,386 @@
+{
+  "schema_version": "2.0",
+  "date": "2027-01-01",
+  "compiled_at": "2027-01-01T10:11:48.056626+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "The Nationals Set the MLB Record for Blown Saves",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "On Sept. 8, 2026 the Nationals blew a 4-1 eighth-inning lead at San Diego, their 38th blown save, a new MLB single-season record.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "The Nationals set the MLB single-season record for blown saves on Sept. 8, blowing a 4-1 lead in the eighth inning in a 5-4 loss at San Diego.\n\nIt was their 38th blown save of 2026.\n\n#Nationals #MLB",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Nationals",
+            "#MLB"
+          ],
+          "char_count": 198
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Manny Machado's two-run single tied it and Luis Campusano's hit put San Diego ahead in the eighth inning on Sept. 8, the game that gave the Nationals a record 38th blown save.\n\n#Padres #MLB",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Padres",
+            "#MLB"
+          ],
+          "char_count": 189
+        }
+      ],
+      "facebook": {
+        "long_form": "The Washington Nationals made history for the wrong reason on Sept. 8.\n\nLeading San Diego 4-1 entering the eighth inning, the Nationals gave up the lead in a 5-4 loss. It was their 38th blown save of the season, an MLB single-season record. Manny Machado tied the game with a two-run single, and Luis Campusano drove in the go-ahead run.\n\nThe Nationals were 67-80 at the time and had lost six straight.",
+        "image_caption": "A record no team wants: 38 blown saves for the 2026 Nationals. ⚾",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-nationals-record-38-blown-saves.html",
+        "headline": "The Nationals Set the MLB Record for Blown Saves",
+        "word_count": 450
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "The Nationals Set the MLB Record for Blown Saves\n\n#### Image Concept 1 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Empty baseball bullpen bench at dusk with a lone glove, moody blue light, cinematic\n**Canva Text Overlay:** \"RECORD BLOWN SAVES\" / \"Nationals: 38 in 2026\"\n**Suggested Posting:** Story 1, 9:00 AM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "The Nationals Set the MLB Record for Blown Saves\nFACT: Washington lost 5-4 at San Diego on Sept. 8, 2026, blowing a 4-1 lead entering the eighth inning; it was their 38th blown save of the season, an MLB single-season record (HIGH — MLB.com, CBS Sports, Newsweek)\nFACT: Manny Machado tied the game with a two-run single in the eighth and Luis Campusano drove in the go-ahead run; Adrian Morejon pitched the ninth for his third save (HIGH — TSN/AP recap, MLB.com)\nFACT: The Nationals were 67-80, 0-5 on their Southern California trip and had lost six straight, the last five by one or two runs (HIGH — AP recap)\nFACT: The previous record belonged to the 2024 White Sox; outlets differ on its exact number (36 vs. 37), so it is not stated (MEDIUM — conflict flagged)\nFACT: MLB.com's offseason coverage says improving the bullpen is a top priority for Washington heading into 2027 (MEDIUM — MLB.com headline via search summary)",
+        "sources": "SOURCE: https://www.mlb.com/news/nationals-set-record-with-38th-blown-save-in-loss-to-padres\nSOURCE: https://www.mlb.com/news/nationals-looking-to-improve-bullpen-after-2026"
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/nationals-set-record-with-38th-blown-save-in-loss-to-padres",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/nationals-looking-to-improve-bullpen-after-2026",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Jacob Misiorowski's 66-Pitch 100 MPH Night",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "On July 26, 2026 Brewers righty Jacob Misiorowski threw 66 pitches of 100 mph or harder in one game, a pitch-tracking-era record, while opening the game with seven straight strikeouts.",
+      "posting_window": "10:30 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Jacob Misiorowski threw 66 pitches at 100 mph or harder in one start on July 26, a record since pitch tracking began in 2008.\n\nHe threw 83 pitches total and topped out at 104.7 mph.\n\n#ThisIsMyCrew #MLB",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#ThisIsMyCrew",
+            "#MLB"
+          ],
+          "char_count": 201
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Jacob Misiorowski struck out the first seven batters of the game on July 26, a Brewers franchise record.\n\nThe previous mark was six, by Quinn Priester. Milwaukee won 11-2.\n\n#ThisIsMyCrew #MLB",
+          "posting_time": "10:30 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#ThisIsMyCrew",
+            "#MLB"
+          ],
+          "char_count": 191
+        }
+      ],
+      "facebook": {
+        "long_form": "Jacob Misiorowski keeps rewriting what a starting pitcher can do.\n\nIn a July 26 start, the Brewers right-hander threw 66 pitches at 100 mph or harder out of 83, a record since pitch tracking began in 2008. He topped out at 104.7 mph and struck out the first seven batters of the game, a Brewers franchise record.\n\nMilwaukee won 11-2. Misiorowski finished the year with a 1.80 ERA and 252 strikeouts.",
+        "image_caption": "66 pitches at 100+ mph in one game. Jacob Misiorowski is different. ⚾",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-misiorowski-66-pitches-100-mph.html",
+        "headline": "Jacob Misiorowski's 66-Pitch 100 MPH Night",
+        "word_count": 497
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Jacob Misiorowski's 66-Pitch 100 MPH Night\n\n#### Image Concept 2 (Social — 1080×1350)\n**Story:** 2\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Baseball leaving a pitcher's hand under stadium lights with motion trails, dramatic and dark, cinematic\n**Canva Text Overlay:** \"100+ MPH, 66 TIMES\" / \"Misiorowski's record night\"\n**Suggested Posting:** Story 2, 10:30 AM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Jacob Misiorowski's 66-Pitch 100 MPH Night\nFACT: Jacob Misiorowski threw 66 pitches of at least 100 mph in a July 2026 start, a record since pitch tracking began in 2008; he threw 83 pitches in the outing (MEDIUM — MLB.com/AP via search summary)\nFACT: All 66 were four-seam fastballs, and his top velocity was 104.7 mph (MEDIUM — search summary)\nFACT: He broke his own record; the prior mark was 58 pitches at 100+ mph on June 12 in a 15-strikeout game against the Phillies (MEDIUM — AP/MLB.com summaries (another report cites 57 on May 25))\nFACT: He struck out the first seven batters of the game, a Brewers franchise record; the previous mark was six by Quinn Priester (HIGH — MLB.com headline, AP)\nFACT: The Brewers won 11-2; manager Pat Murphy ended the outing as the club monitored his workload (MEDIUM — search summary)\nFACT: Misiorowski finished 2026 leading MLB with a 1.80 ERA and 252 strikeouts and held hitters to a .157 average, the lowest by a qualified starter on record (HIGH — Fox Sports, MLB.com)",
+        "sources": "SOURCE: https://www.mlb.com/news/jacob-misiorowski-strikes-out-seven-straight-to-begin-game\nSOURCE: https://www.foxsports.com/stories/mlb/brewers-ace-jacob-misiorowski-100-mph-by-the-numbers"
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/jacob-misiorowski-strikes-out-seven-straight-to-begin-game",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "foxsports.com",
+          "url": "https://www.foxsports.com/stories/mlb/brewers-ace-jacob-misiorowski-100-mph-by-the-numbers",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Three Rookies Hit 30 Homers for the First Time in MLB History",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Sal Stewart, Munetaka Murakami and Kazuma Okamoto made 2026 the first season with three rookies each hitting 30 home runs.",
+      "posting_window": "12:30 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "2026 is the first season in MLB history with three rookies who each hit 30 home runs: Sal Stewart, Munetaka Murakami and Kazuma Okamoto.\n\nThere had been 10 pairs before this year.\n\n#MLB #Rookies",
+          "posting_time": "12:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#Rookies"
+          ],
+          "char_count": 194
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Kazuma Okamoto is the first Blue Jays rookie to hit 30 home runs in a season.\n\nHe joined Sal Stewart of the Reds and Munetaka Murakami of the White Sox at 30 in 2026.\n\n#BlueJays #MLB",
+          "posting_time": "12:30 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#BlueJays",
+            "#MLB"
+          ],
+          "char_count": 182
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2026 rookie class hit with power unlike any before it.\n\nAccording to MLB.com, Sal Stewart of the Reds, Munetaka Murakami of the White Sox and Kazuma Okamoto of the Blue Jays each reached 30 home runs, making it the first season with three rookies at that mark. Before this year there had been 10 pairs of 30-homer rookies, most recently Adolis García and Ryan Mountcastle in 2021.\n\nOkamoto is the first Blue Jays rookie to do it.",
+        "image_caption": "Three rookies, three 30-homer seasons. 2026 made history. ⚾",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-three-rookies-30-homers-first-time.html",
+        "headline": "Three Rookies Hit 30 Homers for the First Time in MLB History",
+        "word_count": 493
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Three Rookies Hit 30 Homers for the First Time in MLB History\n\n#### Image Concept 3 (Social — 1080×1350)\n**Story:** 3\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Three baseball bats crossed in front of a stadium light glow at night, cinematic\n**Canva Text Overlay:** \"ROOKIE POWER\" / \"Three 30-HR rookies in 2026\"\n**Suggested Posting:** Story 3, 12:30 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Three Rookies Hit 30 Homers for the First Time in MLB History\nFACT: MLB reported Sept. 9, 2026 that Sal Stewart (Reds), Munetaka Murakami (White Sox) and Kazuma Okamoto (Blue Jays) each reached 30 home runs, the first season with three rookies at that mark (HIGH — MLB.com)\nFACT: Okamoto is the first Blue Jays rookie to hit 30 home runs in a season (HIGH — MLB.com)\nFACT: Before 2026 there were 10 pairs of 30-homer rookies in a season, most recently Adolis García (31) and Ryan Mountcastle (33) in 2021 (HIGH — MLB.com)\nFACT: Murakami was the first Japanese-born rookie to hit 30 home runs in a season (MEDIUM — Flashscore summary)\nFACT: Murakami tied the MLB rookie record with a home run in a fifth straight game (HIGH — ESPN, Fox Sports, NBC Sports headlines)",
+        "sources": "SOURCE: https://www.mlb.com/news/sal-stewart-munetaka-murakami-kazuma-okamoto-first-trio-of-rookies-to-hit-30-homers"
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/sal-stewart-munetaka-murakami-kazuma-okamoto-first-trio-of-rookies-to-hit-30-homers",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "José Ramírez Passes a Guardians Record That Stood Since 1918",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "On April 6, 2026 José Ramírez appeared in his 1,620th game with Cleveland, passing Terry Turner's franchise record that had stood since 1918.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4-1",
+          "text": "José Ramírez played in his 1,620th game as a Guardian on April 6, passing Terry Turner's franchise record of 1,619.\n\nThe record had stood since 1918.\n\n#ForTheLand #MLB",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#ForTheLand",
+            "#MLB"
+          ],
+          "char_count": 167
+        },
+        {
+          "label": "Post 4-2",
+          "text": "José Ramírez's 2026 Guardians milestones: the franchise record for games played, his 300th steal and his 1,000th RBI.\n\nOnly Earl Averill had reached 1,000 RBIs with the club before him.\n\n#ForTheLand #MLB",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#ForTheLand",
+            "#MLB"
+          ],
+          "char_count": 203
+        }
+      ],
+      "facebook": {
+        "long_form": "A Cleveland record that stood for more than a century is José Ramírez's now.\n\nOn April 6, Ramírez appeared in his 1,620th game as a Guardian, passing Terry Turner's franchise mark of 1,619, set in 1918. He later stole his 300th base, becoming the second player in club history with 300 steals behind Kenny Lofton, and reached 1,000 RBIs, joining Earl Averill.",
+        "image_caption": "Record holder. José Ramírez passes Terry Turner's 1918 mark. ⚾",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-jose-ramirez-guardians-games-played-record.html",
+        "headline": "José Ramírez Passes a Guardians Record That Stood Since 1918",
+        "word_count": 485
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "José Ramírez Passes a Guardians Record That Stood Since 1918\n\n#### Image Concept 4 (Social — 1080×1350)\n**Story:** 4\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Vintage-style baseball scorebook page beside a glove under warm light, shallow depth of field\n**Canva Text Overlay:** \"FRANCHISE RECORD\" / \"José Ramírez, 1,620 games\"\n**Suggested Posting:** Story 4, 3:00 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "José Ramírez Passes a Guardians Record That Stood Since 1918\nFACT: José Ramírez played his 1,620th game as a Guardian on April 6, 2026 against the Royals, passing Terry Turner's franchise record of 1,619, which had stood since 1918 (HIGH — MLB.com, TSN)\nFACT: He is the only active player to lead a franchise in games played (MEDIUM — MLB.com summary)\nFACT: On May 2 he recorded his 300th career stolen base, making him the second player in Cleveland history with 300 steals, behind Kenny Lofton (452) (HIGH — MLB.com headline)\nFACT: He reached 1,000 career RBIs with a solo homer against the Athletics, joining Earl Averill as the only players in club history to reach the mark (HIGH — MLB.com headline and summary)\nFACT: He hit his 400th career double against the Mariners on March 28 (MEDIUM — MLB.com summary)",
+        "sources": "SOURCE: https://www.mlb.com/news/jose-ramirez-cleveland-franchise-leader-in-games-played\nSOURCE: https://www.mlb.com/news/jose-ramirez-records-300th-major-league-stolen-base\nSOURCE: https://www.mlb.com/news/jose-ramirez-homers-for-1-000-career-rbis"
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/jose-ramirez-cleveland-franchise-leader-in-games-played",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/jose-ramirez-records-300th-major-league-stolen-base",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/jose-ramirez-homers-for-1-000-career-rbis",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "A Record 15 Players Homered in Their MLB Debuts in 2026",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "MLB.com reported that a record 15 players homered in their regular-season debuts in 2026, a list that includes Cardinals rookie Joshua Báez's three-homer debut.",
+      "posting_window": "6:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5-1",
+          "text": "A record 15 players homered in their MLB regular-season debuts in 2026, per MLB.com.\n\nThe previous single-season high was 13, set in 2022.\n\n#MLB #Rookies",
+          "posting_time": "6:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#MLB",
+            "#Rookies"
+          ],
+          "char_count": 153
+        },
+        {
+          "label": "Post 5-2",
+          "text": "The most extreme debut of 2026: Joshua Báez hit three home runs for the Cardinals on Aug. 15, the first player ever to do it.\n\nHe went 3-for-4 with five RBIs in an 8-4 win at Wrigley Field.\n\n#STLCards #MLB",
+          "posting_time": "6:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#STLCards",
+            "#MLB"
+          ],
+          "char_count": 205
+        }
+      ],
+      "facebook": {
+        "long_form": "Debut home runs went from rare to routine in 2026.\n\nAccording to MLB.com, a record 15 players homered in their regular-season debuts this year, passing the previous single-season high of 13 from 2022. The most memorable of them: Cardinals rookie Joshua Báez, who hit three home runs in his debut on Aug. 15, the first player in MLB history to do so.",
+        "image_caption": "15 debut home runs in 2026, a new MLB record. ⚾",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-record-15-debut-home-runs-2026.html",
+        "headline": "A Record 15 Players Homered in Their MLB Debuts in 2026",
+        "word_count": 443
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "A Record 15 Players Homered in Their MLB Debuts in 2026\n\n#### Image Concept 5 (Social — 1080×1350)\n**Story:** 5\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Baseball flying toward empty stands under bright stadium lights, frozen motion, cinematic\n**Canva Text Overlay:** \"RECORD 15\" / \"Debut home runs in 2026\"\n**Suggested Posting:** Story 5, 6:00 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "A Record 15 Players Homered in Their MLB Debuts in 2026\nFACT: MLB.com reported in early September 2026 that 15 players had homered in their regular-season debuts, the most in a season in MLB history, passing 2022's total of 13 (MEDIUM — MLB.com headline via search summary)\nFACT: Joshua Báez of the Cardinals hit three home runs in his MLB debut on Aug. 15, 2026, the first player to do so, in an 8-4 win at Wrigley Field (HIGH — MLB.com, ESPN, CBS Sports, NBC Sports)\nFACT: Báez finished 3-for-4 with five RBIs and had led Triple-A with 34 home runs before his call-up (HIGH — MLB.com, ESPN)\nFACT: One summary says it was the only day in MLB history with at least three players homering in their debuts (MEDIUM — Elias-based roundup via search summary; not used in articles)",
+        "sources": "SOURCE: https://www.mlb.com/news/record-number-of-rookies-hitting-home-runs-in-debuts\nSOURCE: https://www.mlb.com/news/mlb-rookies-record-production-2026-season"
+      },
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/record-number-of-rookies-hitting-home-runs-in-debuts",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/mlb-rookies-record-production-2026-season",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 10,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

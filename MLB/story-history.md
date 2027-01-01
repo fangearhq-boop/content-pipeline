@@ -4,6 +4,38 @@ This file tracks all stories covered by the MLB content pipeline.
 Each day's stories are appended at the top (newest first).
 ---
 
+## January 1, 2027
+
+### Story 1: The Nationals Set the MLB Record for Blown Saves
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Sept. 8, 2026: 38th blown save, MLB single-season record; 5-4 loss at San Diego after leading 4-1.
+- **Content Produced:** Article (article-01, Marcus Cole), X post(s), FB long-form + caption, image concept
+
+### Story 2: Jacob Misiorowski's 66-Pitch 100 MPH Night
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** July 26, 2026: 66 of 83 pitches at 100+ mph (record); first seven batters struck out (Brewers record).
+- **Content Produced:** Article (article-02, Jake Torres), X post(s), FB long-form + caption, image concept
+
+### Story 3: Three Rookies Hit 30 Homers for the First Time in MLB History
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Stewart (Reds), Murakami (White Sox), Okamoto (Blue Jays); first season with three 30-HR rookies.
+- **Content Produced:** Article (article-03, Ryan Calloway), X post(s), FB long-form + caption, image concept
+
+### Story 4: José Ramírez Passes a Guardians Record That Stood Since 1918
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** April 6, 2026: 1,620th game passes Terry Turner; 300 SB; 1,000 RBI.
+- **Content Produced:** Article (article-04, Marcus Cole), X post(s), FB long-form + caption, image concept
+
+### Story 5: A Record 15 Players Homered in Their MLB Debuts in 2026
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** MLB.com: record 15 debut HRs (prev. 13 in 2022); Báez three-homer debut Aug. 15.
+- **Content Produced:** Article (article-05, Jake Torres), X post(s), FB long-form + caption, image concept
+
 ## December 31, 2026
 
 ### Story 1: Joshua Báez's Debut for the Ages
