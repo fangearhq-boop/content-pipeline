@@ -1,0 +1,346 @@
+{
+  "schema_version": "2.0",
+  "date": "2027-01-01",
+  "compiled_at": "2027-01-01T10:08:51.137977+00:00",
+  "niche": {
+    "brand_name": "I Love Softball",
+    "brand_short": "ILS",
+    "content_prefix": "softball-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "DJ Gasso Takes the Reins at Tulsa",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Tulsa announced June 5, 2026 that DJ Gasso, Arkansas's hitting coach and the son of Oklahoma's Patty Gasso, is the seventh head softball coach in program history.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Tulsa named DJ Gasso its seventh head softball coach on June 5.\n\nGasso spent the previous three seasons as Arkansas's hitting coach under Courtney Deifel.\n\n#TulsaSoftball #SoftballTwitter",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#TulsaSoftball",
+            "#SoftballTwitter"
+          ],
+          "char_count": 187
+        },
+        {
+          "label": "Post 1-2",
+          "text": "DJ Gasso filled out his Tulsa staff on June 15 with Amber Fiser and Ryan Wondrasek.\n\nHis first signing class followed July 22: eight transfers.\n\n#TulsaSoftball #SoftballTwitter",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#TulsaSoftball",
+            "#SoftballTwitter"
+          ],
+          "char_count": 176
+        }
+      ],
+      "facebook": {
+        "long_form": "Tulsa has a new head softball coach with a familiar last name.\n\nOn June 5, Athletics Director Justin Moore announced DJ Gasso as the seventh head coach in program history. Gasso spent the previous three seasons as Arkansas's hitting coach under Courtney Deifel, and he is the son of Oklahoma head coach Patty Gasso.\n\nHe filled out his staff on June 15 with Amber Fiser and Ryan Wondrasek, then announced an eight-player transfer class on July 22.",
+        "image_caption": "DJ Gasso is now leading the Tulsa softball program. 🥎",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-dj-gasso-tulsa-head-coach.html",
+        "headline": "DJ Gasso Takes the Reins at Tulsa",
+        "word_count": 420
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "DJ Gasso Takes the Reins at Tulsa\n\n#### Image Concept 1 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Wide empty softball field at dusk with deep blue and orange sky, cinematic\n**Canva Text Overlay:** \"NEW HEAD COACH\" / \"DJ Gasso to Tulsa\"\n**Suggested Posting:** Story 1, 9:00 AM ET slot\n\n---\n\n#### Image Concept 2 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Clean navy and white gradient background with subtle softball stitching motif, minimal\n**Canva Text Overlay:** \"TULSA SOFTBALL\" / \"Gasso named 7th head coach\"\n**Suggested Posting:** Story 1, 11:00 AM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "tulsahurricane.com",
+          "url": "https://tulsahurricane.com/news/2026/6/5/tulsa-tabs-dj-gasso-as-head-softball-coach",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tulsahurricane.com",
+          "url": "https://tulsahurricane.com/news/2026/6/15/softball-gasso-announces-remainder-of-coaching-staff",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "tulsahurricane.com",
+          "url": "https://tulsahurricane.com/news/2026/7/22/tulsa-softball-announces-transfer-class",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Justin Shults Leaves Boise State for Arkansas",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "One day of staff moves: Boise State announced June 9, 2026 that head coach Justin Shults was leaving to become Arkansas's associate head coach and hitting coach, filling the role DJ Gasso vacated.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Arkansas named Justin Shults its associate head coach and hitting coach on June 9.\n\nShults arrives from Boise State, where he went 167-102, the best winning percentage (.621) of any head coach in program history.\n\n#Hogs #SoftballTwitter",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Hogs",
+            "#SoftballTwitter"
+          ],
+          "char_count": 236
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Same day Justin Shults left Boise State for Arkansas, the Broncos named Terra McGowan interim head coach.\n\nMcGowan joined the staff in June 2024 and coaches catchers and hitters.\n\n#BroncoNation #SoftballTwitter",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#BroncoNation",
+            "#SoftballTwitter"
+          ],
+          "char_count": 210
+        }
+      ],
+      "facebook": {
+        "long_form": "A head coach moved to an assistant's chair, and it made sense for both sides.\n\nOn June 9, Arkansas named Justin Shults its associate head coach and hitting coach. He had led Boise State to a 167-102 record, and his .621 winning percentage is the best of any head coach in Broncos softball history.\n\nBoise State named assistant Terra McGowan interim head coach the same day.",
+        "image_caption": "Justin Shults heads from Boise State to Arkansas. 🥎",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-justin-shults-boise-state-arkansas.html",
+        "headline": "Justin Shults Leaves Boise State for Arkansas",
+        "word_count": 445
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Justin Shults Leaves Boise State for Arkansas\n\n#### Image Concept 3 (Social — 1080×1350)\n**Story:** 2\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Softball dugout bench with bats and helmets in warm afternoon light, shallow depth of field\n**Canva Text Overlay:** \"COACHING MOVE\" / \"Shults to Arkansas\"\n**Suggested Posting:** Story 2, 11:00 AM ET slot\n\n---\n\n#### Image Concept 4 (Social — 1080×1350)\n**Story:** 2\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Clean crimson and white gradient background with subtle softball stitching motif, minimal\n**Canva Text Overlay:** \"ASSOCIATE HEAD COACH\" / \"Justin Shults joins Arkansas\"\n**Suggested Posting:** Story 2, 3:00 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "broncosports.com",
+          "url": "https://broncosports.com/news/2026/6/9/justin-shults-resigns-as-boise-state-head-softball-coach",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "arkansasrazorbacks.com",
+          "url": "https://arkansasrazorbacks.com/justin-shults-named-associate-head-softball-coach/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Frank Reed Retires From Chattanooga After 25 Seasons",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Frank Reed announced his retirement June 22, 2026 with an 824-581-1 record at Chattanooga.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Frank Reed retired after 25 seasons leading Chattanooga softball.\n\nHis record at UTC: 824-581-1, including 300-169 in Southern Conference play. The school lists 10 SoCon regular-season titles.\n\n#Mocs #SoftballTwitter",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Mocs",
+            "#SoftballTwitter"
+          ],
+          "char_count": 216
+        }
+      ],
+      "facebook": {
+        "long_form": "A longtime Southern Conference coach has hung it up.\n\nFrank Reed announced his retirement after 25 seasons leading Chattanooga softball. He went 824-581-1 at UTC since taking over in 2002, including 300-169 in Southern Conference play. The school lists 10 SoCon regular-season championships.",
+        "image_caption": "Twenty-five seasons, 824 wins at Chattanooga. Congratulations, Frank Reed. 🥎",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-frank-reed-retires-chattanooga-softball.html",
+        "headline": "Frank Reed Retires From Chattanooga After 25 Seasons",
+        "word_count": 449
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Frank Reed Retires From Chattanooga After 25 Seasons\n\n#### Image Concept 5 (Social — 1080×1350)\n**Story:** 3\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Softball resting on home plate at golden hour, empty stadium stands blurred behind\n**Canva Text Overlay:** \"25 SEASONS\" / \"Frank Reed retires from Chattanooga\"\n**Suggested Posting:** Story 3, 1:00 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "gomocs.com",
+          "url": "https://gomocs.com/news/2026/6/22/softball-reed-retires-with-a-championship-legacy.aspx",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "timesfreepress.com",
+          "url": "https://www.timesfreepress.com/news/2026/jun/22/legendary-coach-frank-reed-retires-from-utc/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Donald Pickett Returns to Chattanooga as Head Coach",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "A 2005 UTC graduate and former Reed assistant, Donald Pickett was named the fifth head coach in Mocs softball history.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Donald Pickett, a 2005 UTC graduate and former Frank Reed assistant, is Chattanooga's fifth head softball coach.\n\nHe spent 15 seasons (2009-23) as head coach at Northwestern State.\n\n#Mocs #SoftballTwitter",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Mocs",
+            "#SoftballTwitter"
+          ],
+          "char_count": 204
+        }
+      ],
+      "facebook": {
+        "long_form": "Chattanooga went with a familiar face to follow Frank Reed.\n\nDonald Pickett, a 2005 UTC graduate and former Reed assistant, was named the fifth head coach in Mocs softball history. He spent 15 seasons (2009-23) as head coach at Northwestern State.",
+        "image_caption": "Donald Pickett is the new head coach at Chattanooga. 🥎",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-donald-pickett-chattanooga-head-coach.html",
+        "headline": "Donald Pickett Returns to Chattanooga as Head Coach",
+        "word_count": 436
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Donald Pickett Returns to Chattanooga as Head Coach\n\n#### Image Concept 6 (Social — 1080×1350)\n**Story:** 4\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Softball field outfield grass at sunrise with long shadows, cinematic and calm\n**Canva Text Overlay:** \"NEW HEAD COACH\" / \"Donald Pickett leads Chattanooga\"\n**Suggested Posting:** Story 4, 3:00 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "timesfreepress.com",
+          "url": "https://www.timesfreepress.com/news/2026/jul/30/former-utc-softball-assistant-donald-pickett",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gomocs.com",
+          "url": "https://gomocs.com/staff-directory/donald-pickett/913",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Susan Cassidy-Lyke Wins CAA Coach of the Year in Her First Hofstra Season",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Hired in July 2025 after 20 years at Molloy, Cassidy-Lyke was named CAA Coach of the Year in her first season at Hofstra.",
+      "posting_window": "8:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Year one at Hofstra: CAA Coach of the Year for Susan Cassidy-Lyke.\n\nSeven Pride players earned All-CAA or CAA All-Rookie honors. She arrived after 20 years at Molloy.\n\n#HofstraPride #SoftballTwitter",
+          "posting_time": "8:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#HofstraPride",
+            "#SoftballTwitter"
+          ],
+          "char_count": 198
+        }
+      ],
+      "facebook": {
+        "long_form": "A first-year head coach made an immediate mark.\n\nSusan Cassidy-Lyke was named CAA Coach of the Year in her first season at Hofstra, and seven Pride players earned All-CAA or CAA All-Rookie honors. She came to Hofstra after 20 years leading softball at Molloy.",
+        "image_caption": "CAA Coach of the Year in year one. Congratulations, Susan Cassidy-Lyke. 🥎",
+        "posting_time": "8:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-susan-cassidy-lyke-hofstra-coach-of-the-year.html",
+        "headline": "Susan Cassidy-Lyke Wins CAA Coach of the Year in Her First Hofstra Season",
+        "word_count": 474
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Susan Cassidy-Lyke Wins CAA Coach of the Year in Her First Hofstra Season\n\n#### Image Concept 7 (Social — 1080×1350)\n**Story:** 5\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Softball bats leaning against a chain-link fence at sunset, warm tones\n**Canva Text Overlay:** \"COACH OF THE YEAR\" / \"Susan Cassidy-Lyke, Hofstra\"\n**Suggested Posting:** Story 5, 8:00 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "gohofstra.com",
+          "url": "https://gohofstra.com/news/2026/5/5/softball-cassidy-lyke-named-coach-of-the-year-seven-collect-all-caa-honors.aspx",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gohofstra.com",
+          "url": "https://gohofstra.com/news/2025/8/14/softball-nikki-amodeo-elevated-to-associate-head-coach.aspx",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

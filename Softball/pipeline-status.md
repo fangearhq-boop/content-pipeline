@@ -1,5 +1,13 @@
 # Softball Pipeline Status
 
+## Pipeline Run: 2027-01-01
+- **Date**: 2027-01-01
+- **Steps Completed**: Full pipeline (Steps 1-15) — offseason, no January 2027 news found in searches. 5 stories (DJ Gasso to Tulsa; Justin Shults Boise State to Arkansas; Frank Reed retires from Chattanooga; Donald Pickett named Chattanooga coach; Susan Cassidy-Lyke CAA Coach of the Year at Hofstra). Articles by Emily Rawlings/Jordan Reeves/Sarah Mitchell/Emily Rawlings/Jordan Reeves. verify-facts, compile (5 stories, 7 tweets, 5 FB, 5 articles), dashboard (27 items), PostPlanner exports (standard + TOBI) done. All tweets under 280.
+- **WordPress**: BLOCKED — fanrumor.com:443 rejected by agent proxy (403, network policy). Articles NOT published as drafts; re-run `publish-to-wordpress.py --niche Softball 2027-01-01 --images --status draft` from an allowed network.
+- **Dashboard Published**: push failed (content-dashboards 403 — known restriction)
+- **Source caveats**: Search summaries only. Pickett hire date (July 20 vs 30) and Reed tournament-title count conflict; both omitted. Reed 1,300-win figure MEDIUM. verify-facts image warnings are non-blocking.
+- **Git Push**: see commit
+
 ## Pipeline Run: 2026-12-31
 - **Date**: 2026-12-31
 - **Steps Completed**: Full pipeline (Steps 1-15) — offseason, no new Dec 30-31 news found. 5 stories (Zaleski to Utah State; Jenna Hall to Illinois; Matt Lisle to Southern Utah; AUSL championship on ABC at Davis Diamond; 2027 WCWS June 3-11 Devon Park). Articles by Jordan Reeves/Sarah Mitchell/Emily Rawlings/Jordan Reeves/Sarah Mitchell. verify-facts, compile (5 stories, 7 tweets, 5 FB, 5 articles), dashboard, PostPlanner exports (standard + TOBI) done. All tweets under 280.

@@ -3,6 +3,43 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2027-01-01
+
+### Story 1: DJ Gasso Takes the Reins at Tulsa
+- **Date:** 2027-01-01
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Tulsa named Gasso seventh head coach June 5, 2026; three seasons as Arkansas hitting coach; staff June 15; eight-player transfer class July 22.
+- **Content Produced:** Article (article-01, Emily Rawlings), X posts, FB long-form + caption, image concept(s)
+
+### Story 2: Justin Shults Leaves Boise State for Arkansas
+- **Date:** 2027-01-01
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Shults left Boise State (167-102, .621) for Arkansas associate head coach/hitting coach June 9, 2026; Terra McGowan interim.
+- **Content Produced:** Article (article-02, Jordan Reeves), X posts, FB long-form + caption, image concept(s)
+
+### Story 3: Frank Reed Retires From Chattanooga After 25 Seasons
+- **Date:** 2027-01-01
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Reed retired June 22, 2026; 824-581-1 at UTC; 300-169 SoCon; 10 regular-season titles per school.
+- **Content Produced:** Article (article-03, Sarah Mitchell), X posts, FB long-form + caption, image concept(s)
+
+### Story 4: Donald Pickett Returns to Chattanooga as Head Coach
+- **Date:** 2027-01-01
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** 2005 UTC grad, former Reed assistant, 15 seasons at Northwestern State; fifth Mocs head coach (July 2026).
+- **Content Produced:** Article (article-04, Emily Rawlings), X posts, FB long-form + caption, image concept(s)
+
+### Story 5: Susan Cassidy-Lyke Wins CAA Coach of the Year in Her First Hofstra Season
+- **Date:** 2027-01-01
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Hired July 2025 after 20 years at Molloy; CAA Coach of the Year 2026; seven All-CAA/All-Rookie.
+- **Content Produced:** Article (article-05, Jordan Reeves), X posts, FB long-form + caption, image concept(s)
+
 ## Pipeline Run: 2026-12-31
 
 ### Story 1: Kristen Zaleski Leaves Texas to Become Utah State's Head Coach
