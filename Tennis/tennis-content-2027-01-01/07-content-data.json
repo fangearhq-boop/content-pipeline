@@ -1,0 +1,397 @@
+{
+  "schema_version": "2.0",
+  "date": "2027-01-01",
+  "compiled_at": "2027-01-01T12:07:31.006013+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "United Cup 2027 Opens in Perth and Sydney With Poland Defending the Title",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "The United Cup is underway. The 2027 edition runs Jan. 1-10 in Perth and Sydney, with 18 nations in six groups of three.\n\nPoland opens its title defense against Switzerland, the team it beat in last year's final.\n\n#TennisFanrecap #UnitedCup #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#UnitedCup",
+            "#WTA"
+          ],
+          "char_count": 245
+        }
+      ],
+      "facebook": {
+        "long_form": "The United Cup is back, and Poland starts as the team to beat.\n\nThe 2027 event runs Jan. 1-10 across Perth and Sydney. Eighteen nations are split into six groups of three, with nine teams in each city. The group winners in each city, plus the best runner-up in each, move on to the quarterfinals. Perth group matches are at RAC Arena through Jan. 5, and Sydney group matches are at Ken Rosewall Arena from Jan. 2 to 6. The semifinals and final are in Sydney on Jan. 9 and 10.\n\nPoland, last year's champion, opens against Switzerland, the team it beat in the final. Iga Swiatek is skipping the event to open her season in Brisbane, and Germany is without Alexander Zverev. Coco Gauff, Linda Noskova and Emma Raducanu are among the Grand Slam champions entered.\n\nWhich nation goes deepest this year?\n\n---",
+        "image_caption": "The United Cup opens in Perth and Sydney, with Poland defending its title.",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-united-cup-2027-opens-perth-sydney-poland-defends.html",
+        "headline": "United Cup 2027 Opens in Perth and Sydney With Poland Defending the Title",
+        "word_count": 452
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "United Cup 2027 Opens in Perth and Sydney With Poland Defending the Title\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Coco Gauff\n**Caption overlay:** \"United Cup 2027\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Iga Swiatek\n**Caption overlay:** \"United Cup Opens\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "United Cup 2027 Opens in Perth and Sydney With Poland Defending the Title\n**Confidence:** MEDIUM\n- United Cup 2027 runs Jan. 1-10 across Perth and Sydney (MEDIUM - WTA, Tennis Nerd summaries)\n- 18 nations in six groups of three; nine teams in each city (MEDIUM)\n- Group winners in each city plus the best runner-up in each advance to the quarterfinals (MEDIUM)\n- Perth group matches Jan. 1-5 at RAC Arena; Sydney group matches Jan. 2-6 at Ken Rosewall Arena; semifinals and final in Sydney Jan. 9 and 10 (MEDIUM)\n- Poland is the defending champion after beating Switzerland in last year's final; Poland opens against Switzerland in Perth (MEDIUM)\n- United States won in 2023 and 2025 (MEDIUM)\n- Ties are best-of-three: men's singles, women's singles, mixed doubles (MEDIUM)\n- Gauff, Noskova and Raducanu among Grand Slam champions entered; Swiatek skips to open in Brisbane; Germany without Zverev; Switzerland lean on Bencic (MEDIUM)\n- Top seeds: USA, Czechia, Canada, France, Poland, Belgium (MEDIUM - one summary); edition number conflicts between sources so it is not stated\n**Sources:**\n- WTA: United Cup 2027 preview, format, schedule and groups — https://www.wtatennis.com/news/4623639/united-cup-2027-preview-format-schedule-groups-and-everything-you-need-to-know\n- Tennis Nerd: United Cup 2027 preview — https://tennisnerd.net/news/united-cup-2027-preview-teams-groups-and-matches-to-watch/71394\n- WTA: United Cup draw, Gauff, Noskova, Chwalinska headline 2027 field — https://www.wtatennis.com/news/4607952/united-cup-draw-coco-gauff-linda-noskova-maja-chwalinska-headline-2027-field",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "United Cup 2027 preview, format, schedule and groups",
+          "url": "https://www.wtatennis.com/news/4623639/united-cup-2027-preview-format-schedule-groups-and-everything-you-need-to-know",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "United Cup 2027 preview",
+          "url": "https://tennisnerd.net/news/united-cup-2027-preview-teams-groups-and-matches-to-watch/71394",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Nerd"
+        },
+        {
+          "name": "United Cup draw, Gauff, Noskova, Chwalinska headline 2027 field",
+          "url": "https://www.wtatennis.com/news/4607952/united-cup-draw-coco-gauff-linda-noskova-maja-chwalinska-headline-2027-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Swiatek, Rybakina and Osaka Open 2027 in Brisbane as Sabalenka Eyes a Third Straight Title",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Brisbane looks loaded. Iga Swiatek, Elena Rybakina and Naomi Osaka all open 2027 at the WTA 500 event, Jan. 3-10, with seven top-10 players in the field.\n\nAryna Sabalenka, a two-time defending champion, is going for a third straight title.\n\n#TennisFanrecap #Brisbane #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Brisbane",
+            "#WTA"
+          ],
+          "char_count": 271
+        }
+      ],
+      "facebook": {
+        "long_form": "The first week of the WTA season has a stacked field in Brisbane.\n\nIga Swiatek, Elena Rybakina and Naomi Osaka are all scheduled to open 2027 at the Brisbane International, which runs Jan. 3-10 at the Queensland Tennis Centre. Seven of the world's top 10 are expected. The WTA's field release lists Rybakina at No. 1, Mirra Andreeva at No. 2 and Aryna Sabalenka at No. 3.\n\nSabalenka is the two-time defending champion and is chasing a third straight title. Swiatek is reported to be making her Brisbane debut after skipping the United Cup, and Osaka, ranked No. 17 according to one report, returns to a tournament where she reached the semifinals in 2019 and 2020.\n\nWho wins Brisbane?\n\n---",
+        "image_caption": "Swiatek, Rybakina and Osaka open 2027 in Brisbane, with Sabalenka chasing a third title.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-swiatek-rybakina-osaka-open-2027-brisbane-sabalenka-three-peat.html",
+        "headline": "Swiatek, Rybakina and Osaka Open 2027 in Brisbane as Sabalenka Eyes a Third Straight Title",
+        "word_count": 444
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Swiatek, Rybakina and Osaka Open 2027 in Brisbane as Sabalenka Eyes a Third Straight Title\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Iga Swiatek\n**Caption overlay:** \"Brisbane Opens 2027\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Aryna Sabalenka\n**Caption overlay:** \"Brisbane Field\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Swiatek, Rybakina and Osaka Open 2027 in Brisbane as Sabalenka Eyes a Third Straight Title\n**Confidence:** MEDIUM\n- Swiatek, Rybakina and Osaka are all scheduled to open 2027 at the WTA 500 Brisbane International (MEDIUM - WTA headline, summaries)\n- Event runs Jan. 3-10, 2027 at Queensland Tennis Centre (MEDIUM)\n- Seven of the world's top 10 are in the field (MEDIUM)\n- Sabalenka is two-time defending champion, going for a third straight title (MEDIUM)\n- WTA field release lists Rybakina No. 1, Andreeva No. 2, Sabalenka No. 3; one preview gives a different Rybakina ranking and is treated as an outlier (MEDIUM)\n- Swiatek skips the United Cup for the first time since its start, per an AFP-sourced summary; described as her Brisbane debut (MEDIUM - single summary)\n- Osaka ranked No. 17, returning to Brisbane; reached semifinals there in 2019 and 2020 (MEDIUM - single summary)\n- Draw ceremony date differs between sources (Jan. 1 vs schedule confirmed Jan. 2) so it is not stated (MEDIUM)\n**Sources:**\n- WTA: Swiatek, Rybakina, Osaka will start 2027 seasons in Brisbane — https://wtatennis.com/news/4612073/iga-swiatek-elena-rybakina-naomi-osaka-will-start-2027-seasons-in-brisbane\n- Tennis Up To Date: Sabalenka, Swiatek and Rybakina headline formidable Brisbane field — https://tennisuptodate.com/wta/no-gentle-start-to-2027-sabalenka-swiatek-and-rybakina-headline-formidable-brisbane-field-with-seven-top-10-players\n- Gulf Daily News: Sabalenka eyes hat trick in Brisbane — https://www.gdnonline.com/Details/1415439/Sabalenka-eyes-hat-trick-in-Brisbane",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Swiatek, Rybakina, Osaka will start 2027 seasons in Brisbane",
+          "url": "https://wtatennis.com/news/4612073/iga-swiatek-elena-rybakina-naomi-osaka-will-start-2027-seasons-in-brisbane",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Sabalenka, Swiatek and Rybakina headline formidable Brisbane field",
+          "url": "https://tennisuptodate.com/wta/no-gentle-start-to-2027-sabalenka-swiatek-and-rybakina-headline-formidable-brisbane-field-with-seven-top-10-players",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "Sabalenka eyes hat trick in Brisbane",
+          "url": "https://www.gdnonline.com/Details/1415439/Sabalenka-eyes-hat-trick-in-Brisbane",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Gulf Daily News"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Djokovic Opens 2027 in Adelaide, Where the Entry List Features Six Top-30 Men",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Novak Djokovic will open his 2027 season at the Adelaide International, Jan. 11-16, the week before the Australian Open.\n\nHe won Adelaide in 2023 and took the Melbourne title right after. The entry list has six top-30 men, per Tennis365.\n\n#TennisFanrecap #Djokovic #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Djokovic",
+            "#ATP"
+          ],
+          "char_count": 269
+        }
+      ],
+      "facebook": {
+        "long_form": "Novak Djokovic has picked his Australian Open tune-up: Adelaide.\n\nHe confirmed in mid-December that he will open his 2027 season at the Adelaide International, an ATP 250 played Jan. 11-16 at The Drive. The Australian Open starts Jan. 17. Adelaide has a good history for him. He won it in 2023 and then won his 10th Australian Open and 22nd Grand Slam title.\n\nTennis365 says six top-30 men are on the entry list, with Alejandro Davidovich Fokina, Francisco Cerundolo and Karen Khachanov among the names. One listing has Djokovic at No. 12. Defending champion Tomas Machac is not on the list, and the list is described as initial.\n\nDoes a week of match play help him in Melbourne?\n\n---",
+        "image_caption": "Djokovic will open his 2027 season at the Adelaide International, Jan. 11-16.",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-djokovic-opens-2027-season-adelaide-international-entry-list.html",
+        "headline": "Djokovic Opens 2027 in Adelaide, Where the Entry List Features Six Top-30 Men",
+        "word_count": 392
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Djokovic Opens 2027 in Adelaide, Where the Entry List Features Six Top-30 Men\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Novak Djokovic\n**Caption overlay:** \"Djokovic in Adelaide\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Karen Khachanov\n**Caption overlay:** \"Adelaide Entry List\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Djokovic Opens 2027 in Adelaide, Where the Entry List Features Six Top-30 Men\n**Confidence:** MEDIUM\n- Djokovic confirmed in mid-December 2026 he will start 2027 at the Adelaide International (MEDIUM - Flashscore, Tennis365, dhnet, others)\n- Adelaide International is an ATP 250, Jan. 11-16, 2027 at The Drive (MEDIUM)\n- Australian Open begins Jan. 17 (HIGH)\n- Djokovic won Adelaide in 2023 and then won his 10th Australian Open and 22nd Grand Slam (MEDIUM - Tennis Up To Date, Deccan Chronicle headline)\n- He is entered for a record 22nd Australian Open main-draw appearance (MEDIUM - single summary)\n- Entry list has six top-30 players incl. Davidovich Fokina, Cerundolo and Khachanov (MEDIUM - Tennis365 summary); described as initial\n- One listing gives Djokovic's ranking as No. 12 (LOW/MEDIUM - single report, attributed)\n- Defending champion Tomas Machac is not on the 2027 list (MEDIUM); he beat Ugo Humbert in the 2026 final (MEDIUM)\n- Todd Woodbridge questioned whether Djokovic has enough match practice for seven best-of-five matches (MEDIUM - summary)\n**Sources:**\n- Tennis365: ATP Adelaide 2027 entry list, Djokovic headlines six top-30 stars — https://www.tennis365.com/tennis-features/atp-adelaide-2027-entry-list-novak-djokovic-headlines-six-top-30-stars\n- Flashscore: Djokovic to return to Adelaide International in 2027 — https://www.flashscore.com.ng/news/djokovic-to-return-to-adelaide-international-in-2027/bij5rfqR/\n- Tennis Up To Date: Djokovic won his last Australian Open after triumphing in Adelaide — https://tennisuptodate.com/atp/novak-djokovic-won-his-last-australian-open-after-triumphing-in-adelaide-now-he-is-going-back",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ATP Adelaide 2027 entry list, Djokovic headlines six top-30 stars",
+          "url": "https://www.tennis365.com/tennis-features/atp-adelaide-2027-entry-list-novak-djokovic-headlines-six-top-30-stars",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Djokovic to return to Adelaide International in 2027",
+          "url": "https://www.flashscore.com.ng/news/djokovic-to-return-to-adelaide-international-in-2027/bij5rfqR/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Flashscore"
+        },
+        {
+          "name": "Djokovic won his last Australian Open after triumphing in Adelaide",
+          "url": "https://tennisuptodate.com/atp/novak-djokovic-won-his-last-australian-open-after-triumphing-in-adelaide-now-he-is-going-back",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Auckland 2027 Men's Entry List: Tommy Paul Leads, Defending Champion Mensik Returns",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "The ATP event in Auckland has its 2027 entry list. Tommy Paul, No. 13, is the projected top seed, with defending champion Jakub Mensik also in.\n\nNo top-10 players are entered. Moise Kouame and Martin Landaluce got wildcards.\n\n#TennisFanrecap #ASBClassic #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#ASBClassic",
+            "#ATP"
+          ],
+          "char_count": 258
+        }
+      ],
+      "facebook": {
+        "long_form": "Auckland's men's field is open this year.\n\nThe initial entry list for the ATP ASB Classic has Tommy Paul, ranked No. 13, as the highest-ranked entrant and projected top seed. Defending champion Jakub Mensik is in, along with Brandon Nakashima, and Sebastian Baez, last year's runner-up, is the ninth seed. No top-10 players are entered.\n\nTwo NextGen Finals players, Moise Kouame and Martin Landaluce, received main-draw wildcards, and one New Zealand wildcard was still listed as to be confirmed. Tennis365 has the event running Jan. 4-10. The list will change as entries, withdrawals and replacements are confirmed.\n\nCan Mensik defend his title?\n\n---",
+        "image_caption": "Tommy Paul leads the ATP Auckland entry list, with Mensik defending his title.",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-atp-auckland-2027-entry-list-tommy-paul-mensik-baez.html",
+        "headline": "Auckland 2027 Men&#x27;s Entry List: Tommy Paul Leads, Defending Champion Mensik Returns",
+        "word_count": 412
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Auckland 2027 Men's Entry List: Tommy Paul Leads, Defending Champion Mensik Returns\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Tommy Paul\n**Caption overlay:** \"Auckland 2027\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Jakub Mensik\n**Caption overlay:** \"ASB Classic Field\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Auckland 2027 Men's Entry List: Tommy Paul Leads, Defending Champion Mensik Returns\n**Confidence:** MEDIUM\n- Tommy Paul is highest-ranked entrant at No. 13 and projected first seed (MEDIUM - search summary of Tennis365/Tennis Tour Calendar)\n- Defending champion Jakub Mensik and Brandon Nakashima are in the field (MEDIUM)\n- No top-10 players entered (MEDIUM)\n- Sebastian Baez, last year's runner-up, is ninth seed (MEDIUM)\n- Wildcards Moise Kouame and Martin Landaluce, both NextGen Finals players; a Tennis NZ wildcard is listed as TBC (MEDIUM)\n- Event dates reported as Jan. 4-10, 2027 by Tennis365 summary; another source gave Jan. 11-16 for main draw and is treated as a conflict (MEDIUM)\n- List is an initial acceptance list and will change (MEDIUM)\n**Sources:**\n- Tennis365: ATP ASB Classic 2027 entry list, Paul and Mensik top seeds — https://www.tennis365.com/tennis-news/atp-asb-classic-2027-entry-list-tommy-paul-jakub-mensik\n- Tennis Tour Calendar: ATP ASB Classic 2027 entry list — https://tennistourcalendar.com/atp-asb-classic-entry-list/\n- Tennis Up To Date: ASB Classic WTA 2027 entry list — https://tennisuptodate.com/wta/asb-classic-wta-2027-entry-list-when-is-the-draw-and-schedule-confirmed-prize-money-and-history",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "ATP ASB Classic 2027 entry list, Paul and Mensik top seeds",
+          "url": "https://www.tennis365.com/tennis-news/atp-asb-classic-2027-entry-list-tommy-paul-jakub-mensik",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "ATP ASB Classic 2027 entry list",
+          "url": "https://tennistourcalendar.com/atp-asb-classic-entry-list/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Tour Calendar"
+        },
+        {
+          "name": "ASB Classic WTA 2027 entry list",
+          "url": "https://tennisuptodate.com/wta/asb-classic-wta-2027-entry-list-when-is-the-draw-and-schedule-confirmed-prize-money-and-history",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Keys Out, Sinner Out: Both 2025 Australian Open Champions Will Miss the 2027 Event",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Both 2025 Australian Open champions will miss the 2027 event. Madison Keys confirmed in December she will skip it, and Jannik Sinner is out after knee surgery.\n\nThe main draw starts Jan. 17. Keys gave no reason.\n\n#TennisFanrecap #AusOpen #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#AusOpen",
+            "#WTA"
+          ],
+          "char_count": 242
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2027 Australian Open will start without either of its 2025 singles champions.\n\nMadison Keys confirmed in December that she will miss the tournament. She did not give a specific reason, and the WTA quoted her saying she will be back on court soon. Flashscore reported she was the only top-20 player missing from the entry list. Jannik Sinner, the 2025 men's champion, is also out after right knee surgery, as Tennis Australia confirmed.\n\nMatteo Berrettini has also withdrawn, although reports differ on the cause. The main draw begins Jan. 17.\n\nWhich absence hurts the tournament more?\n\n---",
+        "image_caption": "Keys and Sinner, the 2025 Australian Open champions, will both miss the 2027 event.",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-keys-sinner-miss-australian-open-2027-both-2025-champions-out.html",
+        "headline": "Keys Out, Sinner Out: Both 2025 Australian Open Champions Will Miss the 2027 Event",
+        "word_count": 414
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Keys Out, Sinner Out: Both 2025 Australian Open Champions Will Miss the 2027 Event\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Madison Keys\n**Caption overlay:** \"Australian Open Absences\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Jannik Sinner\n**Caption overlay:** \"Champions Out\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Keys Out, Sinner Out: Both 2025 Australian Open Champions Will Miss the 2027 Event\n**Confidence:** MEDIUM\n- Keys confirmed in December 2026 she will miss the 2027 Australian Open (HIGH - WTA, Flashscore, Inquirer, News Tribune)\n- Keys was the 2025 Australian Open champion (HIGH)\n- Keys was the only top-20 player missing from the entry list (MEDIUM - search summary)\n- No specific reason was announced; Keys said she is working to be back competing soon (MEDIUM)\n- Sinner is out of the 2027 Australian Open after right knee surgery (HIGH - previously reported)\n- Sinner won the 2025 men's title (MEDIUM - previous notes)\n- First time since 2019 the men's main draw will not include Sinner (MEDIUM - single summary)\n- Berrettini also out; cause reported differently; replacements Cilic and Shevchenko from one list (MEDIUM/LOW)\n- Main draw begins Jan. 17, 2027 (HIGH)\n**Sources:**\n- WTA: Madison Keys to miss Australian Open, says she'll be back on court soon — https://wtatennis.com/news/4621266/madison-keys-to-miss-australian-open-says-shell-be-back-on-court-soon\n- Flashscore: Former champion Madison Keys to miss 2027 tournament — https://www.flashscore.com/news/tennis-australian-open-wta-singles-former-champion-madison-keys-to-miss-2027-tournament/EBQjc2Fk/\n- Tennis365: 2027 Australian Open withdrawals, 5 stars already out — https://www.tennis365.com/tennis-news/2027-australian-open-withdrawals-5-stars-out-jannik-sinner-joined-big-names",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Madison Keys to miss Australian Open, says she'll be back on court soon",
+          "url": "https://wtatennis.com/news/4621266/madison-keys-to-miss-australian-open-says-shell-be-back-on-court-soon",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Former champion Madison Keys to miss 2027 tournament",
+          "url": "https://www.flashscore.com/news/tennis-australian-open-wta-singles-former-champion-madison-keys-to-miss-2027-tournament/EBQjc2Fk/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Flashscore"
+        },
+        {
+          "name": "2027 Australian Open withdrawals, 5 stars already out",
+          "url": "https://www.tennis365.com/tennis-news/2027-australian-open-withdrawals-5-stars-out-jannik-sinner-joined-big-names",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}

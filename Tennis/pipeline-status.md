@@ -1,6 +1,25 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2026-12-31
+## Current Run: 2027-01-01
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Facts from WebSearch summaries only; page fetches blocked (tennis365, wtatennis not resolvable) |
+| Story History Check | COMPLETE | S1 NEW; S2-S5 FOLLOW-UP |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories, all T2; bylines Elena Voss [S1,S4], Marcus Cole [S2,S5], Ryan Calloway [S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280), 5 FB long-form + 5 captions, 10 image concepts |
+| Articles (5) | COMPLETE | ~390-450 words incl. headings, no figure blocks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; both xlsx generated; posting-window warnings (pre-existing) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Search summaries only. United Cup edition number conflicts between sources (omitted). Rybakina No. 1 per WTA release; one preview differs. Swiatek Brisbane debut and Osaka No. 17 single-source. Djokovic No. 12 single listing. Auckland ATP dates conflict (Jan. 4-10 used; another source says Jan. 11-16). Berrettini withdrawal cause and Cilic/Shevchenko replacements single-source. Keys gave no reason for skipping AO.
+
+---
+
+## Previous Run: 2026-12-31
+
 
 | Step | Status | Notes |
 |------|--------|-------|

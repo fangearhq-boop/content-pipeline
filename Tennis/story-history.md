@@ -3258,3 +3258,51 @@ Track previously covered stories to avoid repetition and maintain content freshn
 - **Byline:** Marcus Cole
 - **Key Facts:** Ashe 1972 US Open final (HIGH — per sources); Washington 1996 Wimbledon final (HIGH); Arthur Ashe Stadium named for Ashe (HIGH)
 - **Follow-Up Opportunities:** Men's final result / Shelton win would amplify this story enormously
+
+## 2027-01-01
+
+### Story 1: United Cup 2027 Opens in Perth and Sydney With Poland Defending the Title
+- **Date:** 2027-01-01
+- **Angle:** NEW STORY — The 18-nation United Cup runs Jan. 1-10, with Poland opening its defense against Switzerland.
+- **Content Produced:** Article, 1 X Text Post, Facebook Long-Form, Facebook Image Caption, 2 Image Concepts
+- **Tier:** 2
+- **Byline:** Elena Voss
+- **Key Facts:** United Cup 2027 runs Jan. 1-10 across Perth and Sydney (MEDIUM - WTA, Tennis Nerd summaries); 18 nations in six groups of three; nine teams in each city (MEDIUM); Group winners in each city plus the best runner-up in each advance to the quarterfinals (MEDIUM); Perth group matches Jan. 1-5 at RAC Arena; Sydney group matches Jan. 2-6 at Ken Rosewall Arena; semifinals and final in Sydney Jan. 9 and 10 (MEDIUM)
+- **Follow-Up Opportunities:** Results, draw and entry-list updates
+
+### Story 2: Swiatek, Rybakina and Osaka Open 2027 in Brisbane as Sabalenka Eyes a Third Straight Title
+- **Date:** 2027-01-01
+- **Angle:** FOLLOW-UP (Dec 31 S4 Rybakina and Brisbane field) — The WTA 500 in Brisbane runs Jan. 3-10 with seven top-10 players, led by two-time defending champion Sabalenka.
+- **Content Produced:** Article, 1 X Text Post, Facebook Long-Form, Facebook Image Caption, 2 Image Concepts
+- **Tier:** 2
+- **Byline:** Marcus Cole
+- **Key Facts:** Swiatek, Rybakina and Osaka are all scheduled to open 2027 at the WTA 500 Brisbane International (MEDIUM - WTA headline, summaries); Event runs Jan. 3-10, 2027 at Queensland Tennis Centre (MEDIUM); Seven of the world's top 10 are in the field (MEDIUM); Sabalenka is two-time defending champion, going for a third straight title (MEDIUM)
+- **Follow-Up Opportunities:** Results, draw and entry-list updates
+
+### Story 3: Djokovic Opens 2027 in Adelaide, Where the Entry List Features Six Top-30 Men
+- **Date:** 2027-01-01
+- **Angle:** FOLLOW-UP (Dec 31 Djokovic Adelaide reference in S1 article) — Djokovic plans to play the Adelaide International, Jan. 11-16, a week before the Australian Open begins.
+- **Content Produced:** Article, 1 X Text Post, Facebook Long-Form, Facebook Image Caption, 2 Image Concepts
+- **Tier:** 2
+- **Byline:** Ryan Calloway
+- **Key Facts:** Djokovic confirmed in mid-December 2026 he will start 2027 at the Adelaide International (MEDIUM - Flashscore, Tennis365, dhnet, others); Adelaide International is an ATP 250, Jan. 11-16, 2027 at The Drive (MEDIUM); Australian Open begins Jan. 17 (HIGH); Djokovic won Adelaide in 2023 and then won his 10th Australian Open and 22nd Grand Slam (MEDIUM - Tennis Up To Date, Deccan Chronicle headline)
+- **Follow-Up Opportunities:** Results, draw and entry-list updates
+
+### Story 4: Auckland 2027 Men's Entry List: Tommy Paul Leads, Defending Champion Mensik Returns
+- **Date:** 2027-01-01
+- **Angle:** FOLLOW-UP (Dec 31 S3 Auckland women's entry list) — Paul, ranked No. 13, is the projected top seed at the ASB Classic, with no top-10 players entered.
+- **Content Produced:** Article, 1 X Text Post, Facebook Long-Form, Facebook Image Caption, 2 Image Concepts
+- **Tier:** 2
+- **Byline:** Elena Voss
+- **Key Facts:** Tommy Paul is highest-ranked entrant at No. 13 and projected first seed (MEDIUM - search summary of Tennis365/Tennis Tour Calendar); Defending champion Jakub Mensik and Brandon Nakashima are in the field (MEDIUM); No top-10 players entered (MEDIUM); Sebastian Baez, last year's runner-up, is ninth seed (MEDIUM)
+- **Follow-Up Opportunities:** Results, draw and entry-list updates
+
+### Story 5: Keys Out, Sinner Out: Both 2025 Australian Open Champions Will Miss the 2027 Event
+- **Date:** 2027-01-01
+- **Angle:** FOLLOW-UP (Dec 31 S5 Sinner out of Australian Open) — Madison Keys confirmed in December that she will skip the Australian Open, which starts Jan. 17.
+- **Content Produced:** Article, 1 X Text Post, Facebook Long-Form, Facebook Image Caption, 2 Image Concepts
+- **Tier:** 2
+- **Byline:** Marcus Cole
+- **Key Facts:** Keys confirmed in December 2026 she will miss the 2027 Australian Open (HIGH - WTA, Flashscore, Inquirer, News Tribune); Keys was the 2025 Australian Open champion (HIGH); Keys was the only top-20 player missing from the entry list (MEDIUM - search summary); No specific reason was announced; Keys said she is working to be back competing soon (MEDIUM)
+- **Follow-Up Opportunities:** Results, draw and entry-list updates
+
