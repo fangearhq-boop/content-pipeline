@@ -10751,3 +10751,56 @@
 - **Key Facts (HIGH):** Halloween Oct 31 2026; Boo at Zoo remaining dates Oct 17, 23–25, 30–31; advance tickets cmzoo.org; GOG trunk-or-treat Oct 25 free
 - **Follow-Up Opportunity:** Halloween recap Nov 1; trunk-or-treat roundup
 
+
+## 2027-01-01
+
+### Story 1: New Colorado Teen Driver Education Rule Starts Today: What COS Families With Future Drivers Need to Know
+- **Date:** 2027-01-01
+- **Content Pillar:** Local News
+- **Angle:** NEW STORY — Starting Jan. 1, 2027, teens ages 15 to 17 must finish a 30-hour driver education course before getting a learner's permit.
+- **Byline:** Jamie Rivera
+- **Content Produced:** Article + 1 X Post + FB Long-Form + FB Image Caption + 2 Image Concepts (Gemini base_only)
+- **Tier:** 2
+- **Key Facts (MEDIUM):** HB24-1021 (motor vehicle minor driver education) takes effect Jan. 1, 2027 (MEDIUM - CDOT and Colorado DMV pages via search summary); Applicants ages 15 to 17 must complete a 30-hour driver education course before receiving an instruction (learner's) permit (MEDIUM - CDOT, DMV summaries); The course can be taken online or in person; online courses must be department-approved (MEDIUM)
+- **Follow-Up Opportunity:** Updates from official sources
+
+### Story 2: Harkla Sensory Swing Recall: What COS Families Should Check Before Hanging One Again
+- **Date:** 2027-01-01
+- **Content Pillar:** National Parenting
+- **Angle:** NEW STORY — About 25,541 compression swings sold in the U.S. were recalled after ceiling hooks separated, with 14 injuries reported.
+- **Byline:** Sarah Morales
+- **Content Produced:** Article + 1 X Post + FB Long-Form + FB Image Caption + 2 Image Concepts (Gemini base_only)
+- **Tier:** 2
+- **Key Facts (MEDIUM):** CPSC recall of about 25,541 Harkla children's compression sensory swings in the U.S.; recall number 27-060; announced Oct. 29, 2026; Fast Track (MEDIUM - search summary of CPSC page and Medical Daily; date is not current, so the article frames it as a still-open recall); Another 5,534 sold in Canada (MEDIUM); Hazard: the ceiling hook can separate from its plate, causing a fall (MEDIUM)
+- **Follow-Up Opportunity:** Updates from official sources
+
+### Story 3: Winter Plans for COS Families: First Day Hikes Today, Snowflake Storytime Jan. 8, and Acacia Park Skating
+- **Date:** 2027-01-01
+- **Content Pillar:** Local Events
+- **Angle:** NEW STORY — Mueller State Park hosts a New Year's Day hike and a Jan. 8 snowflake storytime, and Acacia Park's rink is open through Jan. 31.
+- **Byline:** Jamie Rivera
+- **Content Produced:** Article + 1 X Post + FB Long-Form + FB Image Caption + 2 Image Concepts (Gemini base_only)
+- **Tier:** 2
+- **Key Facts (MEDIUM):** Mueller State Park Storytime-Snowflakes: Friday, Jan. 8, 2027, 10 to 11 a.m.; free with a park pass; winter snowflake-themed storytime with books, crafts and activities; aimed at ages 4 to 8, all welcome; adults attend with children (MEDIUM - CPW listing via search summary; registration status conflicts between summaries, so readers are told to confirm); Mueller State Park is near Woodland Park, outside Colorado Springs proper (MEDIUM); Mueller First Day Hikes & Chili Fundraiser: Friday, Jan. 1, 2027, 9 a.m. to 3 p.m.; guided hikes free with a park pass; chili and cocoa at the Visitor Center (MEDIUM - carried from Dec. 31 research)
+- **Follow-Up Opportunity:** Updates from official sources
+
+### Story 4: AAP Screen Guidance for the New Year: Why Device-Free Bedrooms Matter More Than Minutes as School Routines Restart
+- **Date:** 2027-01-01
+- **Content Pillar:** National Parenting
+- **Angle:** NEW STORY — The AAP's digital media guidance says time limits alone aren't enough and recommends keeping devices out of bedrooms at night.
+- **Byline:** Sarah Morales
+- **Content Produced:** Article + 1 X Post + FB Long-Form + FB Image Caption + 2 Image Concepts (Gemini base_only)
+- **Tier:** 2
+- **Key Facts (MEDIUM):** AAP updated digital media guidance (policy statement plus technical report) released in January 2026; says screen-time limits alone are no longer enough (MEDIUM - ABC News, AAP pages via search summary; release month from iHeart Jan. 20, 2026 dateline); AAP says features such as autoplay, endless scrolling and targeted ads can crowd out sleep, play and family time (MEDIUM); Sleep: keep devices out of bedrooms at night, avoid screens before bed, charge devices outside the bedroom, set a device curfew about an hour before bed (MEDIUM)
+- **Follow-Up Opportunity:** Updates from official sources
+
+### Story 5: Garden of the Gods in Winter: What COS Families Should Know About Hours, Snow, and the Visitor Center
+- **Date:** 2027-01-01
+- **Content Pillar:** Evergreen
+- **Angle:** NEW STORY — The park is open 5 a.m. to 9 p.m. through April 30, while the Visitor and Nature Center is closed on New Year's Day.
+- **Byline:** Jamie Rivera
+- **Content Produced:** Article + 1 X Post + FB Long-Form + FB Image Caption + 2 Image Concepts (Gemini base_only)
+- **Tier:** 2
+- **Key Facts (MEDIUM):** Garden of the Gods Park is open daily 5 a.m. to 9 p.m. from Nov. 1 to April 30 (MEDIUM - park website via search summary; may be outdated); Visitor & Nature Center is open 9 a.m. to 5 p.m. in winter and closed on Thanksgiving, Christmas and New Year's Day (MEDIUM - gardenofgods.com and Visit Colorado Springs listings); Park ground status on New Year's Day not confirmed (MEDIUM)
+- **Follow-Up Opportunity:** Updates from official sources
+

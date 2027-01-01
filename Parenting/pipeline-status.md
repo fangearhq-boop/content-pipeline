@@ -1,6 +1,25 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2026-12-31
+## Current Run: 2027-01-01
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Friday: no Weekend Family Roundup required (next Thursday, Jan. 7). Facts from WebSearch summaries; page fetches blocked; no local forecast found; no D11/D20/D49 news found |
+| Story History Check | COMPLETE | All 5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories T2; bylines Jamie Rivera [S1,S3,S5], Sarah Morales [S2,S4] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | ~520-600 words, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche Parenting`; `COS` is not a folder) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Search summaries only; CPSC/CDOT/DMV pages not fetched. S1 teen-driver age cutoff for 18-20 group differs between DMV releases (20 vs 21); course cost, providers and certificate validity not found. S2 Harkla recall was announced Oct. 29, 2026 (not new); counts from search summary. S3 Mueller storytime registration status conflicts between summaries; Acacia $15 price not used as fact. S4 AAP guidance is from January 2026 (not new); framed as New Year reset. S5 park hours from a possibly outdated listing; New Year's Day park-grounds status unconfirmed; no current closure notice or forecast.
+
+---
+
+## Previous Run: 2026-12-31
+
 
 | Step | Status | Notes |
 |------|--------|-------|

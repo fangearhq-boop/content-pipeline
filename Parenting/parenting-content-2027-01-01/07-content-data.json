@@ -1,0 +1,450 @@
+{
+  "schema_version": "2.0",
+  "date": "2027-01-01",
+  "compiled_at": "2027-01-01T12:11:20.274089+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "New Colorado Teen Driver Education Rule Starts Today: What COS Families With Future Drivers Need to Know",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "New Colorado rule starts today: teens ages 15 to 17 must finish a 30-hour driver education course before getting a learner's permit. Applies to permit applications from Jan. 1, 2027 on. Details: CDOT.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 261
+        }
+      ],
+      "facebook": {
+        "long_form": "A new Colorado rule for teen drivers starts today. 🚗\n\nUnder HB24-1021, anyone ages 15 to 17 applying for a learner's permit on or after Jan. 1, 2027 must first finish a 30-hour driver education course. The course can be taken online or in person. Applicants ages 18 to 20 can choose the 30-hour course or a shorter four-hour driver awareness program, which has to be taken in person. Teens who already have a permit aren't affected.\n\nCDOT says teen crash fatalities in Colorado have increased 91% over the last decade, which is part of the reason for the change. We couldn't find course prices or COS providers yet, so check the Colorado DMV page before you sign up. 📋\n\nHave a teen in your house who's getting close to permit age?\n\n---",
+        "image_caption": "Starting today, Colorado teens ages 15 to 17 need a 30-hour driver education course before a learner's permit.",
+        "posting_time": "8:00 AM MT"
+      },
+      "article": {
+        "filename": "article-01-colorado-teen-driver-education-law-jan-1-2027-cos-families.html",
+        "headline": "New Colorado Teen Driver Education Rule Starts Today: What COS Families With Future Drivers Need to Know",
+        "word_count": 663
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "New Colorado Teen Driver Education Rule Starts Today: What COS Families With Future Drivers Need to Know\n\n**Image 1A (X/Twitter — 1200x675)**\nTeenager in the driver's seat of a parked car in winter, a parent in the passenger seat, snowy Colorado foothills visible through the windshield, hopeful mood, soft morning light, teal and soft gold palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n**Image 1B (Facebook — 1200x630)**\nClose view of a steering wheel and a winter road leading toward the mountains near Colorado Springs, calm focused mood, warm coral and teal palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "New Colorado Teen Driver Education Rule Starts Today: What COS Families With Future Drivers Need to Know\n**Confidence:** MEDIUM\n- HB24-1021 (motor vehicle minor driver education) takes effect Jan. 1, 2027 (MEDIUM - CDOT and Colorado DMV pages via search summary)\n- Applicants ages 15 to 17 must complete a 30-hour driver education course before receiving an instruction (learner's) permit (MEDIUM - CDOT, DMV summaries)\n- The course can be taken online or in person; online courses must be department-approved (MEDIUM)\n- Applicants ages 18 to 20 may choose the 30-hour course or a shorter 4-hour driver awareness program, which must be taken in person; one DMV release gives the upper age as 21, so the age cutoff is attributed to the DMV summary and flagged (MEDIUM)\n- Rules apply to anyone applying for a Colorado instruction permit on or after Jan. 1, 2027; people who got a permit before that date are not affected (MEDIUM)\n- CDOT reported teen crash fatalities increased 91% over the last decade (MEDIUM - CDOT and KOAA headlines)\n- Course cost and COS provider availability not found\n**Sources:**\n- CDOT: New young drivers education law goes into effect Jan. 1, 2027 — https://www.codot.gov/news/2026/october-2026-news/new-young-drivers-education-law-begins-jan1-2027 [OFFICIAL]\n- Colorado DMV: HB24-1021 Motor Vehicle Minor Driver Education — https://dmv.colorado.gov/hb24-1021-motor-vehicle-minor-driver-education [OFFICIAL]\n- Colorado General Assembly: HB24-1021 — https://leg.colorado.gov/bills/HB24-1021 [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "New young drivers education law goes into effect Jan. 1, 2027",
+          "url": "https://www.codot.gov/news/2026/october-2026-news/new-young-drivers-education-law-begins-jan1-2027",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CDOT"
+        },
+        {
+          "name": "HB24-1021 Motor Vehicle Minor Driver Education",
+          "url": "https://dmv.colorado.gov/hb24-1021-motor-vehicle-minor-driver-education",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Colorado DMV"
+        },
+        {
+          "name": "HB24-1021",
+          "url": "https://leg.colorado.gov/bills/HB24-1021",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Colorado General Assembly"
+        },
+        {
+          "name": "| LOW | URL Reference | dmv.colorado.gov | ehicle Minor Driver Education",
+          "url": "https://dmv.colorado.go",
+          "official": false,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "HB24-1021",
+          "url": "https://leg.colorado.go",
+          "official": false,
+          "found_in": [
+            "06-fact-check-log.md"
+          ],
+          "publisher": "| LOW | URL Reference | leg.colorado.gov | o General Assembly"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Harkla Sensory Swing Recall: What COS Families Should Check Before Hanging One Again",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Recall: about 25,541 Harkla children's compression sensory swings in the U.S. The ceiling hook can separate and cause a fall. 14 injuries reported, including two concussions. Free repair kit offered. See cpsc.gov.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 274
+        }
+      ],
+      "facebook": {
+        "long_form": "If your family has a sensory swing hanging from a ceiling, it's worth a quick look today. 🔍\n\nThe Consumer Product Safety Commission recalled about 25,541 Harkla children's compression sensory swings sold in the U.S. The ceiling hook can separate from its plate, which can cause a fall. Harkla has received 29 reports of the hook separating, including 14 injuries: two concussions, a broken arm, and bumps and bruises.\n\nThe recall covers swings with a blue fabric seat and a four-hole ceiling hook, with SKU LS-COMP-1BLU or LS-COMP-1BLU-SW on the packaging. Swings with a two-hole hook aren't included. Stop using the swing until it's repaired, and request a free repair kit from Harkla. ✅\n\nDid you know about this recall?\n\n---",
+        "image_caption": "Harkla recalled about 25,541 sensory swings because the ceiling hook can separate. A free repair kit is available.",
+        "posting_time": "10:00 AM MT"
+      },
+      "article": {
+        "filename": "article-02-harkla-sensory-swing-recall-ceiling-hook-cos-families.html",
+        "headline": "Harkla Sensory Swing Recall: What COS Families Should Check Before Hanging One Again",
+        "word_count": 653
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Harkla Sensory Swing Recall: What COS Families Should Check Before Hanging One Again\n\n**Image 2A (X/Twitter — 1200x675)**\nChild's sensory swing hanging in a bright playroom corner with a soft blue seat, safety-check mood, natural window light, teal and soft gold palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n**Image 2B (Facebook — 1200x630)**\nClose view of a ceiling mount and hook above a cozy family playroom, careful inspection mood, warm coral and teal palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Harkla Sensory Swing Recall: What COS Families Should Check Before Hanging One Again\n**Confidence:** MEDIUM\n- CPSC recall of about 25,541 Harkla children's compression sensory swings in the U.S.; recall number 27-060; announced Oct. 29, 2026; Fast Track (MEDIUM - search summary of CPSC page and Medical Daily; date is not current, so the article frames it as a still-open recall)\n- Another 5,534 sold in Canada (MEDIUM)\n- Hazard: the ceiling hook can separate from its plate, causing a fall (MEDIUM)\n- 29 reports of the hook separating, including 14 injuries: two concussions, a broken arm, bumps and bruises (MEDIUM - single summary chain)\n- Recalled: blue fabric seat with four-hole ceiling hook; SKU LS-COMP-1BLU or LS-COMP-1BLU-SW on packaging; two-hole hooks not included (MEDIUM)\n- Sold March 2020 through December 2025 for $100 to $130 at Sensory Tool House, Hammer & Jacks, Loaded Sensory, Renew (Faire), Amazon.com and Harkla.co (MEDIUM)\n- Remedy: stop using the swing until repaired; request a free repair kit; Harkla phone 844-442-7552 (MEDIUM)\n- Health Canada's sales period (March 2020 to April 2025) differs from the U.S. notice (through December 2025) (MEDIUM)\n**Sources:**\n- CPSC: Harkla Recalls Children's Sensory Swings Due to Risk of Serious Injury from Fall Hazard — https://cpsc.gov/Recalls/2027/Harkla-Recalls-Childrens-Sensory-Swings-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard [OFFICIAL]\n- Medical Daily: Harkla recalls 25,541 sensory swings — https://www.medicaldaily.com/harkla-sensory-swing-recall-ceiling-hook-injuries-480649\n- Parenting Patch: Harkla recalls children's sensory swings — https://parentingpatch.com/?p=349051",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Harkla Recalls Children's Sensory Swings Due to Risk of Serious Injury from Fall Hazard",
+          "url": "https://cpsc.gov/Recalls/2027/Harkla-Recalls-Childrens-Sensory-Swings-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | rious Injury from Fall Hazard",
+          "url": "https://cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "Harkla recalls 25,541 sensory swings",
+          "url": "https://www.medicaldaily.com/harkla-sensory-swing-recall-ceiling-hook-injuries-480649",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Medical Daily"
+        },
+        {
+          "name": "Harkla recalls children's sensory swings",
+          "url": "https://parentingpatch.com/?p=349051",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Parenting Patch"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Winter Plans for COS Families: First Day Hikes Today, Snowflake Storytime Jan. 8, and Acacia Park Skating",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "COS families: Mueller State Park has snowflake-themed storytime Fri., Jan. 8, 10-11 a.m. (ages 4-8, free with park pass). Acacia Park's rink is open through Jan. 31. First Friday ArtWalk is free tonight, 5-9 p.m.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 273
+        }
+      ],
+      "facebook": {
+        "long_form": "Winter break isn't over yet, and there are a few easy ways to get kids outside. ⛄\n\nMueller State Park is hosting a snowflake-themed storytime on Friday, Jan. 8, from 10 to 11 a.m. It's aimed at ages 4 to 8, though all are welcome, and it's free with a park pass. Mueller is near Woodland Park, outside COS proper, and the listing may require registration, so confirm before you go. 📚\n\nCloser to home, the Acacia Park outdoor rink is open through Jan. 31, and kids 4 and under skate free with a paying adult. Tickets are sold in person at the rink only. ⛸️ Tonight, the downtown First Friday ArtWalk runs 5 to 9 p.m. and it's free.\n\nWhich one is on your list?\n\n---",
+        "image_caption": "Snowflake storytime at Mueller Jan. 8, skating at Acacia Park through Jan. 31, and a free ArtWalk tonight.",
+        "posting_time": "12:00 PM MT"
+      },
+      "article": {
+        "filename": "article-03-winter-family-plans-cos-mueller-storytime-acacia-skating-first-day-hikes.html",
+        "headline": "Winter Plans for COS Families: First Day Hikes Today, Snowflake Storytime Jan. 8, and Acacia Park Skating",
+        "word_count": 587
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Winter Plans for COS Families: First Day Hikes Today, Snowflake Storytime Jan. 8, and Acacia Park Skating\n\n**Image 3A (X/Twitter — 1200x675)**\nChildren in snow boots and mittens listening to a story outdoors under snowy pines at a Colorado state park, cozy winter mood, soft light, teal and soft gold palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n**Image 3B (Facebook — 1200x630)**\nOutdoor ice rink in a downtown park at dusk with string lights and small skaters as soft silhouettes, festive mood, warm coral and teal palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Winter Plans for COS Families: First Day Hikes Today, Snowflake Storytime Jan. 8, and Acacia Park Skating\n**Confidence:** MEDIUM\n- Mueller State Park Storytime-Snowflakes: Friday, Jan. 8, 2027, 10 to 11 a.m.; free with a park pass; winter snowflake-themed storytime with books, crafts and activities; aimed at ages 4 to 8, all welcome; adults attend with children (MEDIUM - CPW listing via search summary; registration status conflicts between summaries, so readers are told to confirm)\n- Mueller State Park is near Woodland Park, outside Colorado Springs proper (MEDIUM)\n- Mueller First Day Hikes & Chili Fundraiser: Friday, Jan. 1, 2027, 9 a.m. to 3 p.m.; guided hikes free with a park pass; chili and cocoa at the Visitor Center (MEDIUM - carried from Dec. 31 research)\n- Acacia Park outdoor rink open Nov. 13, 2026 through Jan. 31, 2027; children 4 and under skate free with a paying adult; tickets in person at the rink only (MEDIUM)\n- One earlier report lists skating at $15 with skates (LOW/MEDIUM - single source, attributed)\n- Downtown First Friday ArtWalk Jan. 1, 5 to 9 p.m., free (MEDIUM - carried from Dec. 31 research)\n- No local forecast found\n**Sources:**\n- Colorado Parks and Wildlife: Mueller Storytime-Snowflakes — https://cpw.state.co.us/event/2027/01/mueller-storytime-snowflakes [OFFICIAL]\n- Colorado Parks and Wildlife: Mueller First Day Hikes & Chili Fundraiser — https://cpw.state.co.us/event/2027/01/mueller-first-day-hikes-chili-fundraiser [OFFICIAL]\n- Downtown Colorado Springs: Skate in the Park — https://downtowncs.com/event/skate/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Mueller Storytime-Snowflakes",
+          "url": "https://cpw.state.co.us/event/2027/01/mueller-storytime-snowflakes",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Colorado Parks and Wildlife"
+        },
+        {
+          "name": "Mueller First Day Hikes & Chili Fundraiser",
+          "url": "https://cpw.state.co.us/event/2027/01/mueller-first-day-hikes-chili-fundraiser",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Colorado Parks and Wildlife"
+        },
+        {
+          "name": "Skate in the Park",
+          "url": "https://downtowncs.com/event/skate/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Downtown Colorado Springs"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "AAP Screen Guidance for the New Year: Why Device-Free Bedrooms Matter More Than Minutes as School Routines Restart",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Routine check: the AAP says screen-time limits alone aren't enough. Its guidance also says to keep devices out of bedrooms at night, charge them elsewhere, and set a device curfew about an hour before bed.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 266
+        }
+      ],
+      "facebook": {
+        "long_form": "New year, new routines. If school mornings have been rough, the bedroom might be a good place to start. 😴\n\nThe American Academy of Pediatrics' updated digital media guidance says screen-time limits alone are no longer enough. It points to features like autoplay, endless scrolling, and targeted ads that can crowd out sleep, play, and family time. For sleep, the AAP says devices should stay out of bedrooms at night, screens should be avoided before bed, and devices should charge outside the bedroom. It suggests a device curfew about an hour before bedtime.\n\nFor younger kids, the guidance says to avoid screens under 18 months except video chatting, and to limit ages 2 to 5 to one hour a day of high-quality media. 📵\n\nWhere does your family charge its devices at night?\n\n---",
+        "image_caption": "The AAP says screen time limits aren't enough. Devices out of bedrooms is a good place to start.",
+        "posting_time": "3:00 PM MT"
+      },
+      "article": {
+        "filename": "article-04-aap-digital-media-guidance-device-free-bedrooms-school-routine-cos.html",
+        "headline": "AAP Screen Guidance for the New Year: Why Device-Free Bedrooms Matter More Than Minutes as School Routines Restart",
+        "word_count": 654
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "AAP Screen Guidance for the New Year: Why Device-Free Bedrooms Matter More Than Minutes as School Routines Restart\n\n**Image 4A (X/Twitter — 1200x675)**\nFamily charging station with phones and tablets in a tidy kitchen nook at night while a child's bedroom glows softly in the background, calm mood, teal and soft gold palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n**Image 4B (Facebook — 1200x630)**\nCozy child's bedroom with a lamp and a stack of books on the nightstand, no screens, peaceful bedtime mood, warm coral and teal palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "AAP Screen Guidance for the New Year: Why Device-Free Bedrooms Matter More Than Minutes as School Routines Restart\n**Confidence:** MEDIUM\n- AAP updated digital media guidance (policy statement plus technical report) released in January 2026; says screen-time limits alone are no longer enough (MEDIUM - ABC News, AAP pages via search summary; release month from iHeart Jan. 20, 2026 dateline)\n- AAP says features such as autoplay, endless scrolling and targeted ads can crowd out sleep, play and family time (MEDIUM)\n- Sleep: keep devices out of bedrooms at night, avoid screens before bed, charge devices outside the bedroom, set a device curfew about an hour before bed (MEDIUM)\n- Under 18 months: avoid screens except video chatting; ages 2 to 5: limit to one hour per day of high-quality media; ages 6 and older: prioritize sleep, physical activity and other health behaviors (MEDIUM)\n- Guidance is based on a review of hundreds of studies per one summary (LOW/MEDIUM - single summary, not stated as fact in the article)\n- This is not new as of today; article frames it as a New Year reset (editor flag)\n**Sources:**\n- HealthyChildren.org: Helping Kids Thrive in a Digital World, AAP Policy Explained — https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx [OFFICIAL]\n- AAP: Connecting policy to practice, how to implement the new AAP digital media guidelines — https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/ [OFFICIAL]\n- ABC News: New report says screen time limits for children are no longer enough — https://abcnews.com/US/new-report-screen-time-limits-children-longer/story?id=129368332",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Helping Kids Thrive in a Digital World, AAP Policy Explained",
+          "url": "https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "HealthyChildren.org"
+        },
+        {
+          "name": "Connecting policy to practice, how to implement the new AAP digital media guidelines",
+          "url": "https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "AAP"
+        },
+        {
+          "name": "| LOW | Organization | aap | digital media guidelines",
+          "url": "https://www.aap.org/en/patie",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "New report says screen time limits for children are no longer enough",
+          "url": "https://abcnews.com/US/new-report-screen-time-limits-children-longer/story?id=129368332",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "ABC News"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Garden of the Gods in Winter: What COS Families Should Know About Hours, Snow, and the Visitor Center",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Garden of the Gods is free and open 5 a.m.-9 p.m. through April 30, but the Visitor & Nature Center is closed today. After big snow, the city has closed the park to vehicles while trails stayed open. Check first.\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 273
+        }
+      ],
+      "facebook": {
+        "long_form": "Garden of the Gods is a great winter outing, with a few things worth knowing first. 🌲\n\nAccording to the park's website, it's open daily from 5 a.m. to 9 p.m. from Nov. 1 through April 30, and it's free to visit. The Visitor & Nature Center is open 9 a.m. to 5 p.m. in winter, but it's closed today for New Year's Day. Call 719-634-6666 to confirm details.\n\nSnow can change your plans. In January 2026, the city closed the park to vehicle traffic after 12-plus inches of snow, while trails stayed open. We didn't find a current closure notice, so check before you leave. ❄️\n\nWhat's your family's favorite winter trail in COS?\n\n---",
+        "image_caption": "Garden of the Gods is free and open daily, but check snow closures and Visitor Center hours before you go.",
+        "posting_time": "5:00 PM MT"
+      },
+      "article": {
+        "filename": "article-05-garden-of-the-gods-winter-visit-cos-families-hours-snow-closures.html",
+        "headline": "Garden of the Gods in Winter: What COS Families Should Know About Hours, Snow, and the Visitor Center",
+        "word_count": 648
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Garden of the Gods in Winter: What COS Families Should Know About Hours, Snow, and the Visitor Center\n\n**Image 5A (X/Twitter — 1200x675)**\nRed sandstone rock formations dusted with snow at golden hour with a family in winter coats walking a trail in the foreground, peaceful mood, teal and soft gold palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n**Image 5B (Facebook — 1200x630)**\nSnowy trail winding past tall red rocks under a pale blue winter sky, calm adventurous mood, warm coral and teal palette, no text, no logos, no brand names, no watermarks, clean bottom third for text overlay, photorealistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Garden of the Gods in Winter: What COS Families Should Know About Hours, Snow, and the Visitor Center\n**Confidence:** MEDIUM\n- Garden of the Gods Park is open daily 5 a.m. to 9 p.m. from Nov. 1 to April 30 (MEDIUM - park website via search summary; may be outdated)\n- Visitor & Nature Center is open 9 a.m. to 5 p.m. in winter and closed on Thanksgiving, Christmas and New Year's Day (MEDIUM - gardenofgods.com and Visit Colorado Springs listings)\n- Park ground status on New Year's Day not confirmed (MEDIUM)\n- Park phone 719-634-6666 (MEDIUM - search summary)\n- In January 2026, the city closed Garden of the Gods to vehicle traffic after 12-plus inches of snow; trails stayed open (MEDIUM - Denver Gazette headline and summary)\n- Garden of the Gods is free to visit (MEDIUM - carried from Dec. 31 research)\n- NWS climate summary: average high and low in COS on Jan. 1 are 44 and 18 degrees; average 4.9 inches of snow through January (MEDIUM - search summary of NWS climate data)\n- No current forecast or closure notice found\n**Sources:**\n- City of Colorado Springs: Garden of the Gods Park — https://coloradosprings.gov/gog [OFFICIAL]\n- Garden of the Gods: Visitor & Nature Center — https://gardenofgods.com/?p=1671\n- Denver Gazette: Iconic Colorado park closed to vehicle traffic after city gets 12-plus inches of snow — https://www.denvergazette.com/2026/01/09/iconic-colorado-park-closed-to-vehicle-traffic-after-city-gets-12-plus-inches-of-snow/",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Garden of the Gods Park",
+          "url": "https://coloradosprings.gov/gog",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "City of Colorado Springs"
+        },
+        {
+          "name": "Visitor & Nature Center",
+          "url": "https://gardenofgods.com/?p=1671",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Garden of the Gods"
+        },
+        {
+          "name": "Iconic Colorado park closed to vehicle traffic after city gets 12-plus inches of snow",
+          "url": "https://www.denvergazette.com/2026/01/09/iconic-colorado-park-closed-to-vehicle-traffic-after-city-gets-12-plus-inches-of-snow/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Denver Gazette"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
