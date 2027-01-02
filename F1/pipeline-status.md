@@ -1,5 +1,20 @@
 # F1 Fanrecap — Pipeline Status
 
+## Current Run: 2027-01-02 ⚠️ (Automated)
+
+**Last run date:** 2027-01-02
+**Steps completed:** 1-13 (all content steps); WordPress BLOCKED (fanrumor.com 403 via agent proxy); content-dashboards push BLOCKED (403)
+
+- Steps 1-9: ✅ 5 stories, 8 X posts, 5 FB posts, 5 articles (Voss, Calloway, Cole, Voss, Calloway)
+- Step 10-13: ✅ verify-facts (image-manifest warnings only), compile-content-data, generate-review-dashboard
+- Step 14b/c: ⚠️ postplanner exports — 0 posts (known parsing issue)
+- Step 14d/15: ⚠️ unified dashboard push and WordPress publish blocked (403)
+- Note: offseason; page fetches blocked; facts from multi-outlet search summaries. Article word counts ~250-300 (below 400 min). Alpine's exact 2027 team name and Williams' full-car-vs-livery launch were conflicting across sources and worded cautiously.
+
+**Stories:** 1 Ferrari TP search after Vasseur resignation, 2 Williams FW50 Feb 8, 3 2027 entry list numbers, 4 F1 Live Milan Feb 18, 5 2027 cars simulator feedback
+
+---
+
 ## Current Run: 2027-01-01 ⚠️ (Automated)
 
 **Last run date:** 2027-01-01

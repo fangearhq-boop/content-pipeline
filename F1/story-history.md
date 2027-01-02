@@ -2,6 +2,43 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2027-01-02
+
+### STORY 1: Ferrari's Team Principal Search Continues After Vasseur's Shock Resignation
+- **Tier:** 1
+- **Category:** Scuderia Ferrari / Fred Vasseur / Benedetto Vigna
+- **Key facts:** Vasseur resigned Dec 14; Vigna interim; Horner linked; successor targeted before 2027
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 2: Williams Skips FW49, Will Launch FW50 on Feb. 8
+- **Tier:** 1
+- **Category:** Williams / 2027 launches
+- **Key facts:** Feb 8 launch, 50th anniversary of 1977 incorporation; FW50 name
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 3: FIA 2027 Entry List: No. 1 Disappears, Norris Returns to No. 4
+- **Tier:** 1
+- **Category:** FIA / Lando Norris / Kimi Antonelli / Haas
+- **Key facts:** Antonelli keeps 12; Norris No. 4; Camara No. 50 at Haas
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: F1 Live Milan Set for Feb. 18 With All 11 Teams and 22 Drivers
+- **Tier:** 2
+- **Category:** Formula 1 / Milan launch
+- **Key facts:** Unipol Dome Feb 18; mandatory; liveries unveiled
+- **Byline:** Elena Voss
+- **Status:** NEW
+
+### STORY 5: FIA Says Drivers See Noticeable Difference in 2027 Cars on Simulator
+- **Tier:** 2
+- **Category:** FIA / 2027 rules
+- **Key facts:** Fuel energy flow +5%; electrical deployment 350 to 300 kW
+- **Byline:** Ryan Calloway
+- **Status:** FOLLOW UP
+
 ## 2027-01-01
 
 ### STORY 1: Lando Norris Appointed MBE in King's 2027 New Year Honours

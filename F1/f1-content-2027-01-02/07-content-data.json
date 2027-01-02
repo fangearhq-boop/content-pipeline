@@ -1,0 +1,337 @@
+{
+  "schema_version": "2.0",
+  "date": "2027-01-02",
+  "compiled_at": "2027-01-02T11:15:11.759355+00:00",
+  "niche": {
+    "brand_name": "F1 Fanrecap",
+    "brand_short": "F1FR",
+    "content_prefix": "f1-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "8:00 AM ET",
+      "description": "Ferrari team principal search",
+      "type": "News"
+    },
+    {
+      "time": "10:00 AM ET",
+      "description": "Williams FW50 launch date",
+      "type": "News"
+    },
+    {
+      "time": "12:00 PM ET",
+      "description": "2027 entry list numbers",
+      "type": "News"
+    },
+    {
+      "time": "2:00 PM ET",
+      "description": "F1 Live Milan",
+      "type": "Preview"
+    },
+    {
+      "time": "4:00 PM ET",
+      "description": "2027 cars simulator feedback",
+      "type": "Preview"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Ferrari's Team Principal Search Continues After Vasseur's Shock Resignation",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Fred Vasseur resigned as Ferrari team principal on Dec. 14 for personal reasons, CEO Benedetto Vigna is overseeing the team, and Ferrari aims to name a successor before the 2027 season.",
+      "posting_window": "8:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Ferrari still has no permanent team principal.\n\nFred Vasseur resigned on Dec. 14 for personal reasons, and CEO Benedetto Vigna is overseeing the team. Ferrari wants a successor in place before the 2027 season. #F1 #Ferrari",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "Breaking / Leadership",
+          "hashtags": [
+            "#F1",
+            "#Ferrari"
+          ],
+          "char_count": 222
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Christian Horner is the name linked most often to the Ferrari job, and CEO Benedetto Vigna has not ruled him out.\n\nVigna says the team needs leadership, not big names. #F1 #Ferrari #ChristianHorner",
+          "posting_time": "8:00 AM ET",
+          "tweet_type": "Breaking / Leadership",
+          "hashtags": [
+            "#F1",
+            "#Ferrari",
+            "#ChristianHorner"
+          ],
+          "char_count": 197
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 8:00 AM ET\n\nFerrari is starting 2027 without a permanent team principal.\n\nFred Vasseur resigned on Dec. 14 for personal reasons, ending a four-year run that began in January 2023. CEO Benedetto Vigna is overseeing the team for now, and Ferrari says it wants a replacement in place before the season starts. Christian Horner has been linked most often, and Vigna has not ruled him out.\n\nWho should run Ferrari in 2027?",
+        "image_caption": "Window: 11:00 AM ET\nFerrari is searching for a new team principal. 🔴",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-ferrari-team-principal-search-after-vasseur-resignation.html",
+        "headline": "Ferrari's Team Principal Search Continues After Vasseur's Shock Resignation",
+        "word_count": 323
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Scuderia Ferrari Formula 1"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 1-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Ferrari team principal search\n- Fred Vasseur resigned as Ferrari team principal with immediate effect \"for personal reasons\" on Dec. 14, 2026, about a week after the Abu Dhabi finale [HIGH — Formula1.com, The Race, RaceFans, Racer, Crash.net]\n- He took over from Mattia Binotto in January 2023 and led Ferrari for four seasons [HIGH]\n- Ferrari CEO Benedetto Vigna is overseeing team activities on an interim basis [HIGH]\n- Ferrari aims to appoint a replacement before the 2027 season, open to internal and external candidates [HIGH]\n- Vigna said the team needs leadership, not big names [HIGH — Gulf Today, Racer]\n- Christian Horner has been heavily linked; Vigna declined to rule him out [HIGH]; Horner reportedly wants to report to John Elkann [MEDIUM — single report]\n- Other names linked: Massimo Rivola, Antonello Coletta, Andrea Stella (outside bet) [MEDIUM — speculation]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "Williams Skips FW49, Will Launch FW50 on Feb. 8",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Williams is the first team to set a 2027 launch date and is jumping a car number to mark the 50th anniversary of its founding.",
+      "posting_window": "10:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Williams will launch its 2027 car on Feb. 8, the first team to set a date.\n\nIt is skipping FW49 and calling the car the FW50 to mark 50 years since the team was founded in 1977. #F1 #Williams",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "News / Launch",
+          "hashtags": [
+            "#F1",
+            "#Williams"
+          ],
+          "char_count": 191
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Feb. 8 is the date Williams Grand Prix Engineering was incorporated in 1977.\n\nThe team will unveil the FW50 in London, ahead of F1's Milan show on Feb. 18. #F1 #Williams",
+          "posting_time": "10:00 AM ET",
+          "tweet_type": "News / Launch",
+          "hashtags": [
+            "#F1",
+            "#Williams"
+          ],
+          "char_count": 169
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 10:00 AM ET\n\nWilliams is first out of the gate for 2027.\n\nThe team will launch on Feb. 8, 50 years to the day since Williams Grand Prix Engineering was incorporated. It is also skipping a number, so the new car will be the FW50 instead of the FW49.",
+        "image_caption": "Window: 1:00 PM ET\nWilliams sets Feb. 8 for the FW50. 🔵",
+        "posting_time": "10:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-williams-skips-fw49-will-launch-fw50-on-feb-8.html",
+        "headline": "Williams Skips FW49, Will Launch FW50 on Feb. 8",
+        "word_count": 280
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Williams Racing Formula 1"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 2-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Williams FW50\n- Williams will unveil its 2027 livery/car on Feb. 8, 2027, the first team to set a date [HIGH — PlanetF1, GPFans, GPblog, RacingNews365, Autosport]\n- Date marks the 50th anniversary of Williams Grand Prix Engineering's incorporation in 1977 [HIGH]\n- Car will be named FW50, skipping FW49 [HIGH]",
+        "sources": "- Sources disagree on whether full car or only livery is shown Feb. 8 (Autosport: livery; PlanetF1 quotes James Vowles: launch FW50) [conflict — worded carefully]\n- Launch is in London; W50 Live fan event at 26 Leake Street from Feb. 11 to Feb. 28 [MEDIUM]"
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "FIA 2027 Entry List: No. 1 Disappears, Norris Returns to No. 4",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Antonelli keeps No. 12 as champion, Norris goes back to No. 4, and Rafael Camara takes No. 50 at Haas.",
+      "posting_window": "12:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "The FIA's 2027 entry list has no No. 1.\n\nKimi Antonelli keeps No. 12, and Lando Norris goes back to No. 4 at McLaren. #F1 #Antonelli #LandoNorris #McLaren",
+          "posting_time": "12:00 PM ET",
+          "tweet_type": "News / Entry list",
+          "hashtags": [
+            "#F1",
+            "#Antonelli",
+            "#LandoNorris",
+            "#McLaren"
+          ],
+          "char_count": 154
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Haas is the only team with a new driver pairing for 2027.\n\nRafael Camara replaces Esteban Ocon and takes No. 50 on the FIA entry list. #F1 #Haas",
+          "posting_time": "12:00 PM ET",
+          "tweet_type": "News / Entry list",
+          "hashtags": [
+            "#F1",
+            "#Haas"
+          ],
+          "char_count": 144
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 12:00 PM ET\n\nThere will be no No. 1 on the 2027 grid.\n\nThe FIA's official entry list shows Kimi Antonelli keeping No. 12 and Lando Norris returning to his old No. 4. Rafael Camara joins Haas in place of Esteban Ocon.",
+        "image_caption": "Window: 3:00 PM ET\nNorris goes back to No. 4. 🧡",
+        "posting_time": "12:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-fia-2027-entry-list-no-1-absent-norris-returns-to-no-4.html",
+        "headline": "FIA 2027 Entry List: No. 1 Disappears as Norris Returns to No. 4",
+        "word_count": 271
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Lando Norris McLaren"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 3-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "FIA 2027 entry list\n- FIA published the official 2027 entry list [HIGH]\n- Antonelli keeps No. 12; Norris returns to No. 4; No. 1 is absent from the grid [HIGH — Motorsport.com, Sky Italia, Folha, TVP]\n- Rafael Camara takes No. 50 at Haas [MEDIUM — GPblog, TVP]\n- Haas is the only team with a different pairing vs. start of 2026 (Camara replaces Ocon) [HIGH — Formula1.com, TSN]\n- Alpine carries Gucci title-sponsor branding; exact team name wording differs by outlet [MEDIUM — not quoted exactly]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "F1 Live Milan Set for Feb. 18 With All 11 Teams and 22 Drivers",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "A mandatory season launch show at the Unipol Dome will unveil every 2027 livery.",
+      "posting_window": "2:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "F1 Live Milan is set for Feb. 18 at the Unipol Dome.\n\nAll 11 teams and 22 drivers are due to attend, and every 2027 livery is expected to be unveiled. #F1 #F1Live",
+          "posting_time": "2:00 PM ET",
+          "tweet_type": "Preview / Event",
+          "hashtags": [
+            "#F1",
+            "#F1Live"
+          ],
+          "char_count": 162
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 2:00 PM ET\n\nAll 22 drivers, one stage.\n\nF1 Live Milan takes place on Feb. 18 at the Unipol Dome. All 11 teams are required to attend, and every 2027 livery is due to be unveiled.",
+        "image_caption": "Window: 5:00 PM ET\nMilan will open the 2027 season on Feb. 18. 🏁",
+        "posting_time": "2:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-f1-live-milan-feb-18-all-teams-and-drivers.html",
+        "headline": "F1 Live Milan Set for Feb. 18 With All 11 Teams and 22 Drivers",
+        "word_count": 214
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Formula 1 Grand Prix"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 4-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "F1 Live Milan\n- F1 The Show / F1 Live Milan on Feb. 18, 2027 at Unipol Dome [HIGH — Il Sole 24 Ore, Quotidiano, Racer, Crash.net]\n- All 11 teams, 22 drivers attend; attendance mandatory; liveries unveiled [HIGH]\n- Public ticket sales opened Dec. 10 [MEDIUM]\n- Wider F1 Live Milan events run Feb. 18-20 [MEDIUM]\n- Teams may still hold separate launches [HIGH]\n- Pre-season testing in Bahrain Feb. 24-27; season opener at Bahrain Mar. 14 [MEDIUM — one summary; Jan. 1 run used same testing dates]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "FIA Says Drivers Notice \"Noticeable Difference\" in 2027 Cars on Simulator",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Early simulator feedback on the 2027 rule tweaks, a five percent increase in fuel energy flow and a cut in maximum electrical deployment from 350 kW to 300 kW.",
+      "posting_window": "4:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The FIA says drivers who tried the 2027 cars in the simulator report a noticeable difference.\n\nFuel energy flow goes up 5 percent, and maximum electrical deployment drops from 350 kW to 300 kW. #F1",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "Preview / Rules",
+          "hashtags": [
+            "#F1"
+          ],
+          "char_count": 197
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 4:00 PM ET\n\nEarly word on the 2027 cars is positive.\n\nThe FIA says drivers who tried the cars in the simulator report a noticeable difference. Fuel energy flow increases 5 percent, while maximum electrical deployment falls from 350 kW to 300 kW.",
+        "image_caption": "Window: 7:00 PM ET\nThe 2027 cars get an early thumbs up. 🏎️",
+        "posting_time": "4:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-fia-says-2027-cars-make-noticeable-difference-in-simulator.html",
+        "headline": "FIA Says Drivers See \"Noticeable Difference\" in 2027 Cars on Simulator",
+        "word_count": 208
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Kimi Antonelli Mercedes"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 5-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "2027 car feedback\n- FIA single-seater director said drivers who tried 2027 cars in the simulator say it makes a noticeable difference [HIGH — SportBible, Yahoo summary]\n- Maximum fuel energy flow up 5 percent [HIGH — Crash.net/Yahoo summary]\n- Maximum electrical deployment down from 350 kW to 300 kW [HIGH]\n- Lewis Hamilton's 2028 plans an open question [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}
