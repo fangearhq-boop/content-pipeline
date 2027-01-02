@@ -1,6 +1,24 @@
 # COS Parenting — Pipeline Status
 
-## Current Run: 2027-01-01
+## Current Run: 2027-01-02
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Saturday: no Weekend Family Roundup required (next Thursday, Jan. 7). Facts from WebSearch summaries; page fetches blocked (cpsc.gov not resolvable); no local forecast; no D20/D49 calendar found |
+| Story History Check | COMPLETE | All 5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories T2; bylines Sarah Morales [S1,S3,S5], Jamie Rivera [S2,S4] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280, 4 hashtags), 5 FB long-form + captions, 10 Gemini prompts |
+| Articles (5) | COMPLETE | ~500-630 words incl. What's Next, no figure blocks, 0 exclamation marks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; cosp xlsx + TOBI generated; posting-window warnings (known) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress (`--niche Parenting`; `--niche COS` errors: folder not found) |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Search summaries only; CPSC pages not fetched. S1 D11 dates from third-party calendar sites (no official D11 page opened); D20/D49 dates not found. S2 recall counts/prices from search summary. S3 flu figures are from fall 2026 reporting; 2025-26 child death count conflicts between sources (attributed). S4 museum hours/address/age pricing not found. S5 law details from secondary compilations only (Denver7, Recording Law, El-Balad); no official state list found; verify before publishing. No requirements.txt in repo.
+
+---
+
+## Previous Run: 2027-01-01
 
 | Step | Status | Notes |
 |------|--------|-------|

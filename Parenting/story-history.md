@@ -10804,3 +10804,56 @@
 - **Key Facts (MEDIUM):** Garden of the Gods Park is open daily 5 a.m. to 9 p.m. from Nov. 1 to April 30 (MEDIUM - park website via search summary; may be outdated); Visitor & Nature Center is open 9 a.m. to 5 p.m. in winter and closed on Thanksgiving, Christmas and New Year's Day (MEDIUM - gardenofgods.com and Visit Colorado Springs listings); Park ground status on New Year's Day not confirmed (MEDIUM)
 - **Follow-Up Opportunity:** Updates from official sources
 
+
+## 2027-01-02
+
+### Story 1: D11 Students Return Jan. 6: What COS Families Should Know as Winter Break Ends
+- **Date:** 2027-01-02
+- **Content Pillar:** Local News
+- **Angle:** NEW STORY — District 11 students go back to class Wednesday, Jan. 6, after two no-student days for staff on Jan. 4 and 5.
+- **Byline:** Sarah Morales
+- **Content Produced:** Article + 1 X Post + FB Long-Form + FB Image Caption + 2 Image Concepts (Gemini base_only)
+- **Tier:** 2
+- **Key Facts (MEDIUM):** D11 winter break runs Dec. 21 through Jan. 1 (MEDIUM - two calendar sites and a district PDF via search summary); Teacher work day Monday, Jan. 4 and professional learning day Tuesday, Jan. 5; no student attendance on either (MEDIUM); D11 students return Wednesday, Jan. 6, 2027 (MEDIUM - three calendar listings agree); No 2026-27 winter break dates found for D20 or D49; families told to check district websites (LOW - absence of data); Official D11 page not opened; calendar sites are third-party
+- **Follow-Up Opportunity:** Updates from official sources
+
+### Story 2: Two Year-End CPSC Recalls: Majabike Teething Toy Sets and CHAOZI0 Undertale Plush Toys
+- **Date:** 2027-01-02
+- **Content Pillar:** National Parenting
+- **Angle:** NEW STORY — A teething set sold on Amazon poses a choking risk, and a plush toy violates the federal phthalates ban.
+- **Byline:** Jamie Rivera
+- **Content Produced:** Article + 1 X Post + FB Long-Form + FB Image Caption + 2 Image Concepts (Gemini base_only)
+- **Tier:** 2
+- **Key Facts (MEDIUM):** Majabike Montessori baby teething toy sets (7-in-1) recalled Dec. 31, 2026; silicone strings can lodge in a child's throat, choking risk; about 9,992 units; sold on Amazon for about $30; remedy is a refund (MEDIUM - search summary of CPSC page; page not opened); Recall states the set violates the mandatory standard for toys (MEDIUM); CHAOZI0 Undertale flower plush toys recalled Dec. 31, 2026 for phthalate exposure, violating the federal phthalates ban; about 522 units; sold on Amazon for about $17; remedy is a refund (MEDIUM); No January 2027 children's recalls found; indexing lag possible; Recall dates and counts from search summary only; CPSC pages could not be fetched (host not allowed)
+- **Follow-Up Opportunity:** Updates from official sources
+
+### Story 3: Colorado's Flu Season Started Early: What COS Parents Should Know Heading Back to School
+- **Date:** 2027-01-02
+- **Content Pillar:** National Parenting
+- **Angle:** NEW STORY — State and local health officials said flu arrived earlier this season, and El Paso County has a communicable disease dashboard families can check.
+- **Byline:** Sarah Morales
+- **Content Produced:** Article + 1 X Post + FB Long-Form + FB Image Caption + 2 Image Concepts (Gemini base_only)
+- **Tier:** 2
+- **Key Facts (MEDIUM):** Colorado State Epidemiologist Rachel Herlihy said flu activity was rising nationally and Colorado was seeing cases earlier than last year (MEDIUM - Denver7 via search summary); El Paso County Public Health said flu numbers that usually rise around December or January were already climbing in October; flu, whooping cough and COVID-19 circulating together (MEDIUM); State confirmed first pediatric flu death of 2026-27, an elementary-aged child from outside the Denver metro area; no record of 2026-27 vaccination (MEDIUM); later counts not found; 2025-26 season: 5,931 flu-related hospitalizations, highest yearly total since tracking began in 2004; 1,169 involved children; eight children died (MEDIUM - single summary; another result lists a fifth child death as of Feb. 2026, so death count attributed and flagged); Flu, COVID-19 and RSV vaccines available through El Paso County Public Health, doctors' offices, pharmacies; about two weeks after vaccination for full protection (MEDIUM); El Paso County has a communicable disease dashboard with weekly updates (MEDIUM); No January 2027 local case totals found; figures are from fall 2026
+- **Follow-Up Opportunity:** Updates from official sources
+
+### Story 4: Saturdays at the U.S. Olympic and Paralympic Museum: Colorado Residents Pay $10 Through May 29
+- **Date:** 2027-01-02
+- **Content Pillar:** Local Events
+- **Angle:** NEW STORY — Colorado residents with a valid Colorado ID pay $10 on Saturdays, and out-of-state guests get 20% off regular admission.
+- **Byline:** Jamie Rivera
+- **Content Produced:** Article + 1 X Post + FB Long-Form + FB Image Caption + 2 Image Concepts (Gemini base_only)
+- **Tier:** 2
+- **Key Facts (MEDIUM):** Colorado residents pay $10 admission on Saturdays with a valid Colorado ID, through May 29, 2027 (MEDIUM - search summary of museum page; per-person/age limits not found); Out-of-state friends or family receive 20% off regular admission (MEDIUM); Acacia Park outdoor rink runs Nov. 13, 2026 through Jan. 31, 2027; tickets sold in person at the rink; children 4 and under skate free with a paying adult (MEDIUM - covered in Jan. 1 story); Pikes Peak Region community calendar lists family events (MEDIUM); Museum hours and address not found; not stated; Event listings mostly from earlier years; no confirmed Jan. 2-3 family events found
+- **Follow-Up Opportunity:** Updates from official sources
+
+### Story 5: New Colorado Laws for 2027: What COS Families Should Know About Kids Online and Health Coverage
+- **Date:** 2027-01-02
+- **Content Pillar:** Local News
+- **Angle:** NEW STORY — Several changes that took effect Jan. 1 touch families, from online protections for minors to Health First Colorado work reporting.
+- **Byline:** Sarah Morales
+- **Content Produced:** Article + 1 X Post + FB Long-Form + FB Image Caption + 2 Image Concepts (Gemini base_only)
+- **Tier:** 2
+- **Key Facts (MEDIUM):** Teens must finish a 30-hour driver education course before a learner's permit (covered Jan. 1; MEDIUM); Online operators must block sexual content and give parents tools to manage privacy and account settings for minors (LOW - secondary compilation, vague); Sales tax on downloaded and online software sold to the general public began Jan. 1; one source says it pays for the new child credit (LOW - single secondary source); Medicaid and Children's Basic Health Plan may not pay for AI-delivered psychotherapy for plans issued or renewed on or after Jan. 1, 2027 (LOW); Some adults 19-64 must report 80 hours a month of work, volunteering or school, or earn at least $580, for Health First Colorado (LOW - secondary; details not confirmed); Health facilities must give birthing parents a notice of respectful labor and childbirth components by Jan. 1, 2027 (LOW); State minimum wage $15.71 per hour and graduated income tax (LOW - not used); No official Colorado government list found; secondary compilations only - verify before relying on specifics
+- **Follow-Up Opportunity:** Updates from official sources
+

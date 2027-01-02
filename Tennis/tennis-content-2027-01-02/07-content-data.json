@@ -1,0 +1,397 @@
+{
+  "schema_version": "2.0",
+  "date": "2027-01-02",
+  "compiled_at": "2027-01-02T12:07:22.859680+00:00",
+  "niche": {
+    "brand_name": "Tennis Fanrecap",
+    "brand_short": "TFR",
+    "content_prefix": "tennis-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Australian Open 2027 Men's Entry List: Zverev Leads, Alcaraz Defends and Sinner Is Absent",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "The 2027 Australian Open men's entry list is out. Alexander Zverev heads it as world No. 1, and defending champion Carlos Alcaraz is second.\n\nJannik Sinner is absent. Novak Djokovic is set for a record 22nd main draw.\n\n#TennisFanrecap #AusOpen #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#AusOpen",
+            "#ATP"
+          ],
+          "char_count": 248
+        }
+      ],
+      "facebook": {
+        "long_form": "The Australian Open men's entry list is out, and the top of it looks different this year.\n\nAccording to Tennis365, Alexander Zverev leads the list as world No. 1. Defending champion Carlos Alcaraz is second, even though he is ranked No. 3, because Jannik Sinner is not on the list after knee surgery. Novak Djokovic is entered for his 22nd Australian Open main draw, which Tennis365 describes as an Open-era men's record.\n\nJack Draper, now ranked No. 158, has not played since Cincinnati in August. He and Grigor Dimitrov do not have direct entry and need a wildcard or a path through qualifying. The main draw starts Jan. 17.\n\nWho is your pick to win in Melbourne?\n\n---",
+        "image_caption": "Zverev leads the Australian Open entry list, with Alcaraz defending and Sinner absent.",
+        "posting_time": "8:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-australian-open-2027-mens-entry-list-zverev-alcaraz-sinner-absent.html",
+        "headline": "Australian Open 2027 Men's Entry List: Zverev Leads, Alcaraz Defends and Sinner Is Absent",
+        "word_count": 570
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Australian Open 2027 Men's Entry List: Zverev Leads, Alcaraz Defends and Sinner Is Absent\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Alexander Zverev\n**Caption overlay:** \"Australian Open Entry List\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Carlos Alcaraz\n**Caption overlay:** \"Defending Champion\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Australian Open 2027 Men's Entry List: Zverev Leads, Alcaraz Defends and Sinner Is Absent\n**Confidence:** MEDIUM\n- Alexander Zverev leads the men's entry list as world No. 1 (MEDIUM - Tennis365 summary)\n- Defending champion Carlos Alcaraz is second on the list, ranked No. 3, because world No. 2 Jannik Sinner is absent (MEDIUM)\n- Djokovic is entered for a 22nd Australian Open main draw, an Open-era men's record; listed 11th (MEDIUM - Tennis365)\n- Jack Draper, ranked No. 158, has not played since Cincinnati in August; he and Grigor Dimitrov lack direct entry and need a wildcard or qualifying (MEDIUM)\n- 99 of the top 100 men entered (MEDIUM); main draw begins Jan. 17; qualifying begins Jan. 11 (MEDIUM)\n- Entry list is pre-tournament and can change\n**Sources:**\n- Tennis365: Australian Open men's entry list, Zverev No 1, Djokovic to eclipse Federer, Draper needs wildcard — https://www.tennis365.com/australian-open/australian-open-mens-entry-list-zverev-djokovic-federer-record-draper-wildcard\n- ATP Tour: Australian Open 2027 entry list — https://www.atptour.com/en/news/australian-open-2027-entry-list\n- Tennis Nerd: 2027 Australian Open entry list is out — https://www.tennisnerd.net/news/2027-australian-open-entry-list-is-out/71120",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Australian Open men's entry list, Zverev No 1, Djokovic to eclipse Federer, Draper needs wildcard",
+          "url": "https://www.tennis365.com/australian-open/australian-open-mens-entry-list-zverev-djokovic-federer-record-draper-wildcard",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Australian Open 2027 entry list",
+          "url": "https://www.atptour.com/en/news/australian-open-2027-entry-list",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "ATP Tour"
+        },
+        {
+          "name": "2027 Australian Open entry list is out",
+          "url": "https://www.tennisnerd.net/news/2027-australian-open-entry-list-is-out/71120",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Nerd"
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Australian Open 2027 Women's Entry List: Rybakina Defends, Keys Is the Only Top-20 Absence",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Defending champion Elena Rybakina leads the 128-player Australian Open women's field. Mirra Andreeva, Aryna Sabalenka and Jessica Pegula are in too.\n\nMadison Keys is the only top-20 player absent, per the WTA.\n\n#TennisFanrecap #AusOpen #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#AusOpen",
+            "#WTA"
+          ],
+          "char_count": 240
+        }
+      ],
+      "facebook": {
+        "long_form": "The Australian Open women's entry list is out, and Elena Rybakina is at the top as the defending champion.\n\nThe WTA reports that Rybakina leads the 128-player field, joined by WTA Finals champion Mirra Andreeva, two-time Australian Open champion Aryna Sabalenka, Coco Gauff and Jessica Pegula. Emma Raducanu and Victoria Mboko are back on the list. Mboko missed the second half of the 2026 season with a knee injury, according to Tennis365.\n\nThe only top-20 player missing is 2025 champion Madison Keys. The main draw begins Jan. 17.\n\nWho is your pick for the women's title?\n\n---",
+        "image_caption": "Rybakina leads the Australian Open women's entry list as defending champion.",
+        "posting_time": "10:30 AM ET"
+      },
+      "article": {
+        "filename": "article-02-australian-open-2027-womens-entry-list-rybakina-defends-keys-only-top-20-absence.html",
+        "headline": "Australian Open 2027 Women's Entry List: Rybakina Defends, Keys Is the Only Top-20 Absence",
+        "word_count": 491
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Australian Open 2027 Women's Entry List: Rybakina Defends, Keys Is the Only Top-20 Absence\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Elena Rybakina\n**Caption overlay:** \"Women's Entry List\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Mirra Andreeva\n**Caption overlay:** \"Australian Open Field\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Australian Open 2027 Women's Entry List: Rybakina Defends, Keys Is the Only Top-20 Absence\n**Confidence:** MEDIUM\n- Defending champion Elena Rybakina, ranked No. 1, leads the 128-player field (MEDIUM - WTA)\n- Mirra Andreeva (WTA Finals champion), Aryna Sabalenka (two-time Australian Open champion), Coco Gauff and Jessica Pegula are named alongside (MEDIUM - Gauff named in WTA report only)\n- Madison Keys, 2025 champion, is the only top-20 player absent (MEDIUM)\n- Emma Raducanu and Victoria Mboko are back on the list; Mboko missed the second half of 2026 with a knee injury (MEDIUM - Tennis365)\n- 97 of the top 100 women entered; main draw begins Jan. 17 (MEDIUM)\n**Sources:**\n- WTA: Defending champion Elena Rybakina, Mirra Andreeva, Aryna Sabalenka lead Australian Open field — https://wtatennis.com/news/4620782/defending-champion-elena-rybakina-mirra-andreeva-aryna-sabalenka-lead-australian-open-field\n- Tennis365: Australian Open women's entry list, Raducanu and Mboko back, former champion missing — https://www.tennis365.com/australian-open/australian-open-womens-entry-list-emma-raducanu-victoria-mboko-back-former-melbourne-champion-missing\n- Tennis Tour Talk: Australian Open 2027 entry lists released — https://tennistourtalk.com/139780/australian-open-2027-entry-lists-released",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Defending champion Elena Rybakina, Mirra Andreeva, Aryna Sabalenka lead Australian Open field",
+          "url": "https://wtatennis.com/news/4620782/defending-champion-elena-rybakina-mirra-andreeva-aryna-sabalenka-lead-australian-open-field",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Australian Open women's entry list, Raducanu and Mboko back, former champion missing",
+          "url": "https://www.tennis365.com/australian-open/australian-open-womens-entry-list-emma-raducanu-victoria-mboko-back-former-melbourne-champion-missing",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis365"
+        },
+        {
+          "name": "Australian Open 2027 entry lists released",
+          "url": "https://tennistourtalk.com/139780/australian-open-2027-entry-lists-released",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Tour Talk"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Brisbane International 2027 Preview: A Combined WTA 500 and ATP 250, With Sabalenka Defending",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Brisbane opens Jan. 3 with a WTA 500 and an ATP 250 at the Queensland Tennis Centre.\n\nOrganisers say eight of the world's top 11 women and four of the top 11 men are entered. Aryna Sabalenka is the reigning champion.\n\n#TennisFanrecap #Brisbane #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#Brisbane",
+            "#WTA"
+          ],
+          "char_count": 248
+        }
+      ],
+      "facebook": {
+        "long_form": "Week one of the tennis season has a big stop in Brisbane.\n\nThe Brisbane International runs Jan. 3-10 at the Queensland Tennis Centre as a WTA 500 for the women and an ATP 250 for the men. Organisers say eight of the world's top 11 women and four of the top 11 men are entered. Aryna Sabalenka is the reigning champion, and Elena Rybakina, Mirra Andreeva, Jessica Pegula and Karolina Muchova are among the named entries.\n\nThe WTA's singles draw has 48 players. One ATP-focused preview gave Jan. 4 as the start date, so check the official schedule for the men's matches.\n\nWho do you have in Brisbane?\n\n---",
+        "image_caption": "Brisbane opens Jan. 3 with eight of the world's top 11 women entered.",
+        "posting_time": "12:30 PM ET"
+      },
+      "article": {
+        "filename": "article-03-brisbane-international-2027-preview-wta-500-atp-250-sabalenka-defends.html",
+        "headline": "Brisbane International 2027 Preview: A Combined WTA 500 and ATP 250, With Sabalenka Defending",
+        "word_count": 508
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Brisbane International 2027 Preview: A Combined WTA 500 and ATP 250, With Sabalenka Defending\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Aryna Sabalenka\n**Caption overlay:** \"Brisbane 2027\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Elena Rybakina\n**Caption overlay:** \"Brisbane Preview\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Brisbane International 2027 Preview: A Combined WTA 500 and ATP 250, With Sabalenka Defending\n**Confidence:** MEDIUM\n- Brisbane International runs Jan. 3-10, 2027 at the Queensland Tennis Centre (MEDIUM); one ATP-focused preview gives Jan. 4-10 (conflict noted)\n- WTA 500 for women, ATP 250 for men (MEDIUM)\n- WTA singles draw of 48, doubles 16 (MEDIUM)\n- Organisers say eight of the world's top 11 women and four of the top 11 men are entered (MEDIUM)\n- Sabalenka is the reigning champion; named women include Rybakina, Andreeva, Pegula, Muchova (MEDIUM)\n- WTA 500 winner earns 500 points, ATP 250 winner 250 (MEDIUM)\n- Prize money not confirmed; WTA preview total is a placeholder so it is not used\n- Seedings use rankings of Jan. 11 per one report - unsettled, omitted\n**Sources:**\n- WTA: Brisbane International 2027 preview, everything you need to know — https://www.wtatennis.com/news/4624459/brisbane-international-2027-preview-everything-you-need-to-know-dates-draws-prize-money\n- Tennis Up To Date: Brisbane International WTA 2027 entry list — https://tennisuptodate.com/wta/brisbane-international-wta-2027-entry-list-when-is-the-draw-and-schedule-confirmed-prize-money-and-history\n- Tennis Tour Talk: Brisbane International 2027 full field announced — https://tennistourtalk.com/139782/brisbane-international-2027-full-field-announced",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Brisbane International 2027 preview, everything you need to know",
+          "url": "https://www.wtatennis.com/news/4624459/brisbane-international-2027-preview-everything-you-need-to-know-dates-draws-prize-money",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Brisbane International WTA 2027 entry list",
+          "url": "https://tennisuptodate.com/wta/brisbane-international-wta-2027-entry-list-when-is-the-draw-and-schedule-confirmed-prize-money-and-history",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Up To Date"
+        },
+        {
+          "name": "Brisbane International 2027 full field announced",
+          "url": "https://tennistourtalk.com/139782/brisbane-international-2027-full-field-announced",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Tour Talk"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Hong Kong Tennis Open 2027: Bublik Returns as Defending Champion, With Ruud and Musetti in the Field",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Alexander Bublik returns to Hong Kong as defending champion. Casper Ruud is the highest-ranked entrant and Lorenzo Musetti has a direct acceptance, per reports.\n\nThe ATP 250 runs at Victoria Park. Reports differ on Matteo Berrettini.\n\n#TennisFanrecap #HongKongOpen #ATP",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#HongKongOpen",
+            "#ATP"
+          ],
+          "char_count": 269
+        }
+      ],
+      "facebook": {
+        "long_form": "The first ATP event of the year in Hong Kong has its early lineup.\n\nThe Standard reports that defending champion Alexander Bublik will return to Victoria Park for the Bank of China Hong Kong Tennis Open. An entry-list site says Casper Ruud is the highest-ranked initial entrant and that Lorenzo Musetti has a direct acceptance. The SCMP reports that Jerry Shang Juncheng has confirmed his participation. Hong Kong's Coleman Wong is the fourth alternate, with an entry ranking of No. 86.\n\nReports differ on Matteo Berrettini. The Standard lists him in the lineup, while the SCMP reports he has withdrawn. Andrey Rublev is named on the entry-list site, but The Standard's lineup does not mention him.\n\nWho do you like in Hong Kong?\n\n---",
+        "image_caption": "Bublik returns to Hong Kong as defending champion, with Ruud and Musetti in the field.",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-hong-kong-tennis-open-2027-bublik-defends-ruud-musetti-berrettini-question.html",
+        "headline": "Hong Kong Tennis Open 2027: Bublik Returns as Defending Champion, With Ruud and Musetti in the Field",
+        "word_count": 519
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Hong Kong Tennis Open 2027: Bublik Returns as Defending Champion, With Ruud and Musetti in the Field\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Alexander Bublik\n**Caption overlay:** \"Hong Kong Tennis Open\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Casper Ruud\n**Caption overlay:** \"Hong Kong Field\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Hong Kong Tennis Open 2027: Bublik Returns as Defending Champion, With Ruud and Musetti in the Field\n**Confidence:** MEDIUM\n- Defending champion Alexander Bublik returns to Victoria Park for the Bank of China Hong Kong Tennis Open 2027 (MEDIUM - The Standard)\n- Ruud is highest-ranked initial entrant; Musetti has a direct acceptance (MEDIUM - Tennis Tour Calendar)\n- Event is an ATP 250, Jan. 3-10 per a calendar site (MEDIUM - single source)\n- Coleman Wong of Hong Kong is the fourth alternate, entry ranking No. 86 (MEDIUM)\n- Jerry Shang confirmed his participation (MEDIUM - SCMP)\n- Berrettini: The Standard lists him in the lineup, SCMP reports his withdrawal - conflict, attributed\n- Rublev named on entry-list site but not in The Standard lineup - unconfirmed, flagged\n**Sources:**\n- The Standard (Hong Kong): Bublik returns as Hong Kong Tennis Open unveils star lineup — https://www.thestandard.com.hk/sports-updates/article/350294/Bublik-returns-as-Hong-Kong-Tennis-Open-unveils-star-lineup\n- Tennis Tour Calendar: ATP Hong Kong Open 2027 entry list — https://tennistourcalendar.com/atp-hong-kong-open-entry-list/\n- SCMP: Jerry Shang set for Hong Kong Tennis Open return — https://www.scmp.com/sport/tennis/article/3378858/jerry-shang-set-hong-kong-tennis-open-return-china-duo-among-new-entrants",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Bublik returns as Hong Kong Tennis Open unveils star lineup",
+          "url": "https://www.thestandard.com.hk/sports-updates/article/350294/Bublik-returns-as-Hong-Kong-Tennis-Open-unveils-star-lineup",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "The Standard (Hong Kong)"
+        },
+        {
+          "name": "ATP Hong Kong Open 2027 entry list",
+          "url": "https://tennistourcalendar.com/atp-hong-kong-open-entry-list/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Tour Calendar"
+        },
+        {
+          "name": "Jerry Shang set for Hong Kong Tennis Open return",
+          "url": "https://www.scmp.com/sport/tennis/article/3378858/jerry-shang-set-hong-kong-tennis-open-return-china-duo-among-new-entrants",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "SCMP"
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Australian Open 2027 Qualifying: Kenin, Stephens and Yastremska Headline, With Draper and Dimitrov on the Men's List",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The Australian Open qualifying entry lists are out. Sofia Kenin, Sloane Stephens and Dayana Yastremska headline the women's list, per the WTA.\n\nGrigor Dimitrov and Jack Draper lead the men. Qualifying begins Jan. 11.\n\n#TennisFanrecap #AusOpen #WTA",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#TennisFanrecap",
+            "#AusOpen",
+            "#WTA"
+          ],
+          "char_count": 247
+        }
+      ],
+      "facebook": {
+        "long_form": "The Australian Open qualifying entry lists are out, and they include some big names.\n\nDayana Yastremska tops the women's list at No. 103, one place short of direct entry. She reached the 2024 Australian Open semifinals from qualifying. Sloane Stephens, the 2017 US Open champion, is listed at No. 116, and 2020 Australian Open champion Sofia Kenin is at No. 189, though one outlet lists her at No. 191 from last season.\n\nOn the men's side, Grigor Dimitrov and Jack Draper lead the list, and Tennis Majors reports that Nick Kyrgios is not on it. Qualifying begins Jan. 11, and the main draw starts Jan. 17.\n\nWho do you expect to come through?\n\n---",
+        "image_caption": "Kenin, Stephens and Yastremska headline the Australian Open qualifying entry list.",
+        "posting_time": "6:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-australian-open-2027-qualifying-entry-lists-kenin-stephens-yastremska-draper-dimitrov.html",
+        "headline": "Australian Open 2027 Qualifying: Kenin, Stephens and Yastremska Headline, With Draper and Dimitrov on the Men's List",
+        "word_count": 480
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Australian Open 2027 Qualifying: Kenin, Stephens and Yastremska Headline, With Draper and Dimitrov on the Men's List\n\n#### Image 1 (Social — 1080x1350)\n**Type:** imagn\n**Search term:** Sloane Stephens\n**Caption overlay:** \"Australian Open Qualifying\"\n**Status:** not_started\n\n#### Image 2 (Article hero — 1200x630)\n**Type:** imagn\n**Search term:** Sofia Kenin\n**Caption overlay:** \"Qualifying Entry List\"\n**Status:** not_started\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Australian Open 2027 Qualifying: Kenin, Stephens and Yastremska Headline, With Draper and Dimitrov on the Men's List\n**Confidence:** MEDIUM\n- Entry lists released Dec. 22, 2026 (MEDIUM)\n- Qualifying begins Jan. 11; main draw Jan. 17 (MEDIUM)\n- Dayana Yastremska tops the women's list at No. 103; reached 2024 AO semifinals from qualifying (MEDIUM)\n- Sloane Stephens, 2017 US Open champion, No. 116; 2013 AO semifinalist (MEDIUM)\n- Sofia Kenin, 2020 AO champion, listed No. 189; another outlet says 191 last season - conflict (MEDIUM)\n- Nadia Podoroska, year-end No. 190 (MEDIUM)\n- Grigor Dimitrov and Jack Draper headline the men's list; Nick Kyrgios not on the list (Tennis Majors headline)\n- Draper ranked No. 158, has not played since Cincinnati in August (MEDIUM - Tennis365)\n**Sources:**\n- WTA: Kenin, Stephens, Yastremska headline Australian Open qualifying entry list — https://www.wtatennis.com/news/4627287/kenin-stephens-yastremska-headline-australian-open-qualifying-entry-list\n- Tennis Majors: Dimitrov, Draper, Stephens and Kenin in Australian Open 2027 qualifying, Kyrgios not on the list — https://www.tennismajors.com/atp/dimitrov-draper-stephens-and-kenin-in-australian-open-2027-qualifying-kyrgios-not-on-the-list-868463.html\n- Punto de Break: Here are the entry lists for the Australian Open qualifying rounds — https://www.puntodebreak.com/en/2026/12/22/here-are-the-entry-lists-for-the-australian-open-qualifying-rounds",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Kenin, Stephens, Yastremska headline Australian Open qualifying entry list",
+          "url": "https://www.wtatennis.com/news/4627287/kenin-stephens-yastremska-headline-australian-open-qualifying-entry-list",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "WTA"
+        },
+        {
+          "name": "Dimitrov, Draper, Stephens and Kenin in Australian Open 2027 qualifying, Kyrgios not on the list",
+          "url": "https://www.tennismajors.com/atp/dimitrov-draper-stephens-and-kenin-in-australian-open-2027-qualifying-kyrgios-not-on-the-list-868463.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Tennis Majors"
+        },
+        {
+          "name": "Here are the entry lists for the Australian Open qualifying rounds",
+          "url": "https://www.puntodebreak.com/en/2026/12/22/here-are-the-entry-lists-for-the-australian-open-qualifying-rounds",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ],
+          "publisher": "Punto de Break"
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
