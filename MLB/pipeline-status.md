@@ -30,6 +30,13 @@
 - **WordPress**: BLOCKED — fanrumor.com:443 rejected by agent proxy (403). Articles NOT published as drafts.
 - **Dashboard Published**: push failed (content-dashboards not authorized — known restriction)
 - **Source caveats**: Search summaries produced two wrong facts (Nationals "42" blown saves — verified 38th on Sept 8; "Chase Baez" — actually Joshua Baez); both corrected. Nationals final blown-save total unverified. HOF results date conflicts (Jan 17 vs Jan 19).
+
+## Pipeline Run: 2026-12-22
+- **Date**: 2026-12-22
+- **Steps Completed**: Full pipeline except WordPress publish — research (WebSearch; verified facts only: lockout began Dec 2, Dec 17 session ~1hr/cap not discussed/$258.2M cap $180.2M floor/talks resume January; Baker+Bochy 16/16 Dec 6/induction July 25; Skubal-Mets 9yr $450M; 2027 BBWAA ballot Posey+Lester new/Utley/Pettitte; transaction freeze/Winter Meetings canceled/Rule 5 MLB phase postponed), brief, notes, analysis, X posts (6, 3 hashtags each, all under 280), FB posts (5), image concepts (6), manifest, articles (5; Jake Torres/Ryan Calloway/Marcus Cole/Jake Torres/Ryan Calloway), fact-check, compile, dashboard (26 items), PostPlanner exports (6 + TOBI).
+- **Notes**: Offseason/lockout — no recent games, so no milestone/unusual game stats available. Earlier Dec 14-17 runs cited facts (e.g., Posey career stats, BBWAA results date Jan 19) that were not re-verified this run and were not reused.
+- **WordPress**: BLOCKED — fanrumor.com not allowed by agent proxy (403). Articles not published.
+- **Dashboard Published**: push failed (content-dashboards not authorized — known restriction)
 - **Git Push**: see commit
 
 ## Pipeline Run: 2026-12-17
