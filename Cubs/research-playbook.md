@@ -99,7 +99,7 @@ Fills out the schedule with evergreen and analysis content.
 **DISABLED — Do NOT use for Tier 3:**
 - ~~Fan culture content~~ — No generic Wrigley history posts, 7th inning stretch trivia, or fan engagement filler
 - ~~Engagement questions~~ — No "What do you think?", polls, or question-based posts of any kind
-- ~~Standalone countdowns~~ — No "X days until Opening Day" posts without a real news hook attached
+- ~~Countdowns~~ — No countdown posts or countdown hooks ("X days until Opening Day"), even with a news hook (d468)
 
 ## Slow News Day Strategies
 
