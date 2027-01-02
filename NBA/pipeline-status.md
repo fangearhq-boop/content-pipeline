@@ -1,5 +1,22 @@
 # Hoop Heroes — Pipeline Status
 
+## Current Run: 2027-01-02 ⚠️ (Automated)
+
+**Last run date:** 2027-01-02
+**Steps completed:** 1-13 (all content steps); WordPress BLOCKED (fanrumor.com 403 via agent proxy); content-dashboards push BLOCKED (repo not in session scope)
+
+- Steps 1-9: ✅ 5 stories, 8 X posts, 5 FB posts, 5 articles (Cole, Pierce, Torres, Cole, Pierce)
+- Step 10: ✅ verify-facts.py (image-manifest warnings only, as in prior runs)
+- Step 10b/13: ✅ compile-content-data / generate-review-dashboard
+- Step 14b/c: ⚠️ postplanner exports — 0 posts (known parsing issue)
+- Step 14d: ⚠️ publish-unified-dashboard — push blocked (403)
+- Step 15: ⚠️ publish-to-wordpress — blocked (403 on fanrumor.com)
+- Note: page fetches blocked; facts from multi-outlet search summaries. Articles are ~290-430 words (below 400 min for 4 of 5). Nine-steals franchise-record tie is MEDIUM confidence.
+
+**Stories:** 1 Celtics 121-107 Jazz (14th straight, no Tatum), 2 LeBron triple-double at 42, 76ers 113-101 Bucks, 3 Murray-Boyles 28 pts/9 stl, Raptors 130-95 Clippers, 4 Spurs 120-101 Wizards (8th straight), 5 Mavericks 114-104 Rockets (no starters)
+
+---
+
 ## Current Run: 2027-01-01 ⚠️ (Automated)
 
 **Last run date:** 2027-01-01

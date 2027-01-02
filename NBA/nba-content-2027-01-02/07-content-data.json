@@ -1,0 +1,340 @@
+{
+  "schema_version": "2.0",
+  "date": "2027-01-02",
+  "compiled_at": "2027-01-02T11:13:13.014027+00:00",
+  "niche": {
+    "brand_name": "Hoop Heroes",
+    "brand_short": "HH",
+    "content_prefix": "nba-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [
+    {
+      "time": "9:00 AM ET",
+      "description": "Celtics 14th straight",
+      "type": "Recap"
+    },
+    {
+      "time": "11:00 AM ET",
+      "description": "LeBron triple-double at 42",
+      "type": "Recap"
+    },
+    {
+      "time": "1:00 PM ET",
+      "description": "Murray-Boyles nine steals",
+      "type": "Recap"
+    },
+    {
+      "time": "3:00 PM ET",
+      "description": "Spurs eighth straight",
+      "type": "Recap"
+    },
+    {
+      "time": "4:00 PM ET",
+      "description": "Mavericks bench beats Rockets",
+      "type": "Recap"
+    }
+  ],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Paul George Scores 33 as Celtics Beat Jazz 121-107 Without Tatum for 14th Straight Win",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "Boston rested Jayson Tatum on the front end of a back-to-back and still won its 14th in a row, the longest active streak in the NBA.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "No Jayson Tatum, no problem.\n\nPaul George scored 33 and Derrick White added 28 as the Celtics beat the Jazz 121-107 for their 14th straight win, the NBA's longest active streak. #DifferentHere #NBA #HoopHeroes",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "Recap / Streak",
+          "hashtags": [
+            "#DifferentHere",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 209
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Boston rested Jayson Tatum and Mitchell Robinson before Saturday's back-to-back at Portland. The Celtics still won their sixth straight road game, and Utah fell to 9-26. #DifferentHere #NBA",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "Recap / Streak",
+          "hashtags": [
+            "#DifferentHere",
+            "#NBA"
+          ],
+          "char_count": 189
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 9:00 AM ET\n\nBoston opened 2027 the way it closed 2026: by winning.\n\nPaul George scored 33 points and Derrick White added 28 as the Celtics beat Utah 121-107 on Friday night without Jayson Tatum, who rested ahead of a back-to-back at Portland. It was Boston's 14th straight win, the longest active streak in the NBA, and its sixth in a row on the road.\n\nCan anyone in the East stop this team?",
+        "image_caption": "Window: 12:00 PM ET\nCeltics 121, Jazz 107. Fourteen straight wins. ☘️",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-celtics-beat-jazz-14th-straight-win-without-tatum.html",
+        "headline": "Paul George Scores 33 as Celtics Beat Jazz 121-107 Without Tatum for 14th Straight Win",
+        "word_count": 401
+      },
+      "image_concepts": [
+        {
+          "label": "Image 1A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Paul George Boston Celtics"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 1-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Celtics 121, Jazz 107\n- Final: Boston 121, Utah 107, Fri. Jan. 1, 2027, Salt Lake City [HIGH — AP, Yahoo, NBC Sports Boston, TheScore]\n- Paul George 33 points; Derrick White 28; Cam Thomas 17 off the bench for Utah [HIGH]\n- Jayson Tatum and Mitchell Robinson rested ahead of Saturday's game at Portland, second half of a back-to-back [HIGH — AP]\n- 14th straight win, longest active streak in the NBA; sixth straight road win [HIGH]\n- Jazz 9-26, lost eighth in last 10 [HIGH]\n- Boston record reported as 26-8 (Yahoo/AP) and 26-9 (nba.com) — conflicting, not used [LOW]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 2,
+      "title": "LeBron James Posts Triple-Double at 42 as 76ers Beat Bucks 113-101",
+      "tier": 1,
+      "status": "FOLLOW UP",
+      "angle": "LeBron James recorded another triple-double in his first game as a 42-year-old, and Jaylen Brown scored 30 as Milwaukee lost its 13th straight.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "LeBron James opened his age-42 season with another triple-double.\n\nJaylen Brown scored 30 as the 76ers beat the Bucks 113-101 and sent Milwaukee to its 13th straight loss. #HereTheyCome #NBA #HoopHeroes",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "Recap / Milestone",
+          "hashtags": [
+            "#HereTheyCome",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 202
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Philadelphia improved to 23-12 with the 113-101 win in Milwaukee, while the Bucks fell to 5-31. LeBron's latest triple-double came three days after he broke his own record as the oldest to record one. #HereTheyCome #NBA",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "Recap / Milestone",
+          "hashtags": [
+            "#HereTheyCome",
+            "#NBA"
+          ],
+          "char_count": 219
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 11:00 AM ET\n\nLeBron James is 42 years old and still stuffing box scores.\n\nHe recorded another triple-double in his first game since his birthday as Philadelphia beat Milwaukee 113-101. Jaylen Brown scored 30 for the 76ers, who improved to 23-12. The Bucks lost their 13th straight and fell to 5-31.\n\nIs there any limit to what LeBron can still do?",
+        "image_caption": "Window: 2:00 PM ET\n76ers 113, Bucks 101. LeBron adds another triple-double. 👑",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-lebron-james-triple-double-at-42-76ers-beat-bucks.html",
+        "headline": "LeBron James Posts Triple-Double at 42 as 76ers Beat Bucks 113-101",
+        "word_count": 294
+      },
+      "image_concepts": [
+        {
+          "label": "Image 2A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "LeBron James Philadelphia 76ers"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 2-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "76ers 113, Bucks 101\n- Final: Philadelphia 113, Milwaukee 101, Fri. Jan. 1, 2027, in Milwaukee [HIGH — WaPo, Yahoo, GMA]\n- LeBron James triple-double, described as record-breaking at age 42 (Yahoo headline); WaPo headline: \"James gets another triple-double\" [HIGH for triple-double; exact stat line MEDIUM, not used]\n- Jaylen Brown 30 points (WaPo headline) [HIGH]\n- Bucks' 13th straight loss [HIGH — GMA, Yahoo]\n- 76ers 23-12, Bucks 5-31 [HIGH — nba.com recap]\n- LeBron's previous triple-double Dec. 29 vs. Kings (128-85) [HIGH — searches]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 3,
+      "title": "Murray-Boyles Posts Career-High 28 and Nine Steals as Raptors Rout Clippers 130-95",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "A rare steals night: nine takeaways, reportedly tying a Raptors franchise mark, plus a career-high 28 points.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Collin Murray-Boyles: career-high 28 points and nine steals.\n\nThe Raptors routed the Clippers 130-95 for their third straight win. #WeTheNorth #NBA #HoopHeroes",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "Recap / Unusual stat",
+          "hashtags": [
+            "#WeTheNorth",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 159
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Nine steals in one game. Reports say Collin Murray-Boyles tied a Raptors franchise record, and the official scorer added a ninth after first crediting him with eight. #WeTheNorth #NBA",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "Recap / Unusual stat",
+          "hashtags": [
+            "#WeTheNorth",
+            "#NBA"
+          ],
+          "char_count": 183
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 1:00 PM ET\n\nCollin Murray-Boyles had himself a night in Toronto.\n\nHe scored a career-high 28 points and collected nine steals as the Raptors crushed the Clippers 130-95 for their third straight win. Reports say his nine steals tied a Raptors franchise record.\n\nHow good can this young Toronto forward become?",
+        "image_caption": "Window: 4:00 PM ET\nRaptors 130, Clippers 95. Murray-Boyles: 28 points, 9 steals. 🦖",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-murray-boyles-career-high-nine-steals-raptors-rout-clippers.html",
+        "headline": "Murray-Boyles Posts Career-High 28 and Nine Steals as Raptors Rout Clippers 130-95",
+        "word_count": 279
+      },
+      "image_concepts": [
+        {
+          "label": "Image 3A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Collin Murray-Boyles Toronto Raptors"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 3-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Raptors 130, Clippers 95\n- Final: Toronto 130, LA Clippers 95, Fri. Jan. 1, 2027 [HIGH — ESPN, Yahoo/AP]\n- Collin Murray-Boyles career-high 28 points [HIGH — Yahoo/AP, Archysport, IBTimes]\n- Nine steals; reportedly ties Doug Christie's Raptors record from Feb. 1997 [MEDIUM — IBTimes, JournalArta, TalkBasket headline \"makes Raptors history\"; could not be confirmed in a follow-up search]\n- Official scorer first credited eight steals, later a ninth [MEDIUM]\n- RJ Barrett 25 points [MEDIUM]\n- Raptors' third straight win [HIGH]\n- Raptors outscored LA 42-23 in fourth quarter [MEDIUM]\n- Keaton Wagler 27 for Clippers [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 4,
+      "title": "Spurs Beat Wizards 120-101 for Eighth Straight Win as Wembanyama's Streak Ends at 19",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Wembanyama scored 24 with 10 rebounds, ending his streak of 25-point games at 19, while Dylan Harper fell one rebound short of a triple-double.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Victor Wembanyama's streak of 25-point games ended at 19, and the Spurs did not care.\n\nHe had 24 points and 10 rebounds in a 120-101 win at Washington, San Antonio's eighth straight. #GoSpursGo #NBA #HoopHeroes",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "Recap / Streak",
+          "hashtags": [
+            "#GoSpursGo",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 210
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 3:00 PM ET\n\nThe Spurs kicked off 2027 with win No. 8 in a row.\n\nSan Antonio beat Washington 120-101 on Friday. Victor Wembanyama had 24 points and 10 rebounds, and his streak of 25-point games ended at 19. The Spurs led 62-53 at halftime and pulled away early in the third quarter.\n\nSan Antonio now has 31 wins, the league's best record.",
+        "image_caption": "Window: 6:00 PM ET\nSpurs 120, Wizards 101. Eight straight. 🖤",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-spurs-beat-wizards-eighth-straight-wembanyama-streak-ends.html",
+        "headline": "Spurs Beat Wizards 120-101 for Eighth Straight Win as Wembanyama's Streak Ends at 19",
+        "word_count": 285
+      },
+      "image_concepts": [
+        {
+          "label": "Image 4A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Victor Wembanyama San Antonio Spurs"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 4-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Spurs 120, Wizards 101\n- Final: San Antonio 120, Washington 101, Fri. Jan. 1, 2027 [HIGH — ESPN, France 24, VAVEL, Legion Report]\n- Wembanyama 24 points, 10 rebounds; streak of 25+ games ended at 19 [HIGH]\n- Eighth straight win [HIGH]\n- Dylan Harper 21 points, 12 assists, 9 rebounds, pulled just short of first triple-double [MEDIUM]\n- Spurs led 62-53 at half and opened third quarter on a 14-0 run [MEDIUM]\n- AJ Dybantsa 23 for Washington [MEDIUM]\n- Spurs record 31-6 (30-6 entering) [HIGH by arithmetic and nba.com]",
+        "sources": ""
+      },
+      "sources": []
+    },
+    {
+      "story_num": 5,
+      "title": "Mavericks' Reserves Beat Rockets 114-104 Without All Five Starters",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Dallas won its sixth straight with a bench that outscored Houston's 60-29.",
+      "posting_window": "4:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Mavericks without Flagg, Irving, Gafford, Martin and Washington: 114, Rockets 104.\n\nSanti Aldama scored 23, Marcus Sasser had 20 off the bench, and Dallas won its sixth straight. #MFFL #NBA #HoopHeroes",
+          "posting_time": "4:00 PM ET",
+          "tweet_type": "Recap / Unusual stat",
+          "hashtags": [
+            "#MFFL",
+            "#NBA",
+            "#HoopHeroes"
+          ],
+          "char_count": 201
+        }
+      ],
+      "facebook": {
+        "long_form": "Window: 4:00 PM ET\n\nWho needs starters?\n\nDallas played without Cooper Flagg, Kyrie Irving, Daniel Gafford, Caleb Martin and P.J. Washington Jr. and still beat Houston 114-104. Santi Aldama scored 23, Marcus Sasser added 20, and the Mavericks' bench outscored the Rockets' reserves 60-29.\n\nIt was Dallas's sixth straight win, a season high.",
+        "image_caption": "Window: 7:00 PM ET\nMavericks 114, Rockets 104. The bench delivers. 🐎",
+        "posting_time": "4:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-mavericks-reserves-beat-rockets-without-starters.html",
+        "headline": "Mavericks' Reserves Beat Rockets 114-104 Without All Five Starters",
+        "word_count": 246
+      },
+      "image_concepts": [
+        {
+          "label": "Image 5A",
+          "size_desc": "Social (1080x1350)",
+          "search_terms": [
+            "Santi Aldama Dallas Mavericks"
+          ],
+          "text_overlay": [],
+          "composition": "",
+          "usage": "X post 5-1, FB long-form"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Mavericks 114, Rockets 104\n- Final: Dallas 114, Houston 104, Fri. Jan. 1, 2027, Toyota Center [HIGH — AP, WaPo, ESPN, Mavs Moneyball]\n- Missing all five usual starters: Cooper Flagg (right arm bruise), Kyrie Irving (left knee soreness), Daniel Gafford (left knee sprain), Caleb Martin (left ankle bruise), P.J. Washington Jr. (sprained finger) [HIGH — AP]\n- Santi Aldama 23 points on 9-of-13; Marcus Sasser 20 off bench; Zaccharie Risacher 15 [HIGH — AP]\n- Bench outscored Houston's bench 60-29 [HIGH]\n- Alperen Sengun 21; Kevin Durant and Jabari Smith Jr. 18 each [HIGH]\n- Season-high sixth straight win; Mavs 21-11, Rockets 22-12, Houston's fourth straight loss [HIGH]\n- Rockets cut lead to 110-102 with ~2 min left [MEDIUM]",
+        "sources": ""
+      },
+      "sources": []
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

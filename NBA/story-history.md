@@ -2,6 +2,43 @@
 
 <!-- Append newest at top using ### STORY N: headers -->
 
+## 2027-01-02
+
+### STORY 1: Paul George Scores 33 as Celtics Beat Jazz 121-107 Without Tatum for 14th Straight Win
+- **Tier:** 1
+- **Category:** Boston Celtics / Paul George / Utah Jazz
+- **Key facts:** Jan 1; George 33, White 28; Tatum rested; 14th straight, longest active streak; sixth straight road win
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 2: LeBron James Posts Triple-Double at 42 as 76ers Beat Bucks 113-101
+- **Tier:** 1
+- **Category:** Philadelphia 76ers / LeBron James / Milwaukee Bucks
+- **Key facts:** Jan 1; triple-double; Brown 30; Bucks 13th straight loss, 5-31; 76ers 23-12
+- **Byline:** Damon Pierce
+- **Status:** FOLLOW UP
+
+### STORY 3: Murray-Boyles Posts Career-High 28 and Nine Steals as Raptors Rout Clippers 130-95
+- **Tier:** 1
+- **Category:** Toronto Raptors / Collin Murray-Boyles / LA Clippers
+- **Key facts:** Jan 1; career-high 28 pts, 9 steals (reportedly ties Christie franchise mark, MEDIUM); third straight win
+- **Byline:** Jake Torres
+- **Status:** NEW
+
+### STORY 4: Spurs Beat Wizards 120-101 for Eighth Straight as Wembanyama's Streak Ends at 19
+- **Tier:** 2
+- **Category:** San Antonio Spurs / Victor Wembanyama / Washington Wizards
+- **Key facts:** Jan 1; Wemby 24 pts 10 reb; 25+ streak ends at 19; Harper 21 pts 12 ast; 31-6
+- **Byline:** Marcus Cole
+- **Status:** FOLLOW UP
+
+### STORY 5: Mavericks' Reserves Beat Rockets 114-104 Without All Five Starters
+- **Tier:** 2
+- **Category:** Dallas Mavericks / Santi Aldama / Houston Rockets
+- **Key facts:** Jan 1; Aldama 23, Sasser 20; bench outscored Houston 60-29; sixth straight win, 21-11
+- **Byline:** Damon Pierce
+- **Status:** NEW
+
 ## 2027-01-01
 
 ### STORY 1: Wembanyama Breaks Gervin's Spurs Record as Spurs Rout Hornets 115-93
