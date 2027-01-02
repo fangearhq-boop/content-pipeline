@@ -1,5 +1,20 @@
 # Golf Fanrecap — Pipeline Status
 
+## Current Run: 2027-01-02 ⚠️ (Automated)
+
+**Last run date:** 2027-01-02
+**Steps completed:** 1-13 (all content steps); WordPress BLOCKED (fanrumor.com 403 via agent proxy); content-dashboards push BLOCKED (403)
+
+- Steps 1-9: ✅ 5 stories, 8 X posts, 5 FB posts, 5 articles (Calloway, Torres, Cole, Calloway, Torres)
+- Step 10-13: ✅ verify-facts (image-manifest warnings only), compile-content-data, generate-review-dashboard
+- Step 14b/c: ⚠️ postplanner exports — 0 posts (known parsing issue)
+- Step 14d/15: ⚠️ unified dashboard push and WordPress publish blocked (403)
+- Note: offseason; page fetches blocked; facts from search summaries. Several event dates conflicted across sources (American Express, LPGA Tournament of Champions, Sony Championship Hawaii) and are worded cautiously. Article word counts ~280-320 (below 400 min).
+
+**Stories:** 1 No Hawaii PGA Tour event in 2027, 2 Gooch drops LIV claim, 3 ex-LIV golfers on DP World Tour, 4 PGA Tour 2028 Championship Series, 5 LPGA 2027 schedule
+
+---
+
 ## Current Run: 2027-01-01 ⚠️ (Automated)
 
 **Last run date:** 2027-01-01

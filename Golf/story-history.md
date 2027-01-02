@@ -2,6 +2,43 @@
 
 Tracking published stories to avoid repeats and maintain coverage breadth.
 
+## 2027-01-02
+
+### STORY 1: Hawaii Goes Without a PGA Tour Event for the First Time in 56 Years
+- **Tier:** 1
+- **Category:** PGA Tour / Hawaii / Sony Open / The Sentry
+- **Key facts:** No Hawaii event in 2027; Sentry to Torrey Pines; American Express opens season
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 2: Gooch Drops LIV Claim as Reed and Hatton Expected to Follow DeChambeau
+- **Tier:** 1
+- **Category:** LIV Golf / bankruptcy / Talor Gooch
+- **Key facts:** Gooch settled Dec 29; Rahm in October; $30M pool; Jan 7 hearing
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
+### STORY 3: More Than 30 Ex-LIV Golfers Will Play the DP World Tour in 2027
+- **Tier:** 1
+- **Category:** DP World Tour / DeChambeau / Rahm
+- **Key facts:** 31 of 67 ex-LIV players; 42 events; nine limited invites
+- **Byline:** Marcus Cole
+- **Status:** NEW
+
+### STORY 4: PGA Tour's 2028 Overhaul Takes Shape
+- **Tier:** 2
+- **Category:** PGA Tour / Championship Series
+- **Key facts:** Two series; up to 24 events; schedule due Feb 22
+- **Byline:** Ryan Calloway
+- **Status:** NEW
+
+### STORY 5: LPGA's 2027 Schedule: New Events in Hong Kong and Hawaii
+- **Tier:** 2
+- **Category:** LPGA / 2027 schedule
+- **Key facts:** 33 events, $147M; Futu Ladies World Championship; Chevron at Memorial Park; AIG at Royal St George's
+- **Byline:** Jake Torres
+- **Status:** FOLLOW UP
+
 ## 2027-01-01
 
 ### STORY 1: Brian Rolapp Takes Over as PGA Tour Commissioner as Jay Monahan's Decade Ends
