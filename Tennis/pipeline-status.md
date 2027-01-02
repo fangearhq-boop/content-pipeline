@@ -1,6 +1,24 @@
 # Tennis Fanrecap — Pipeline Status
 
-## Current Run: 2027-01-01
+## Current Run: 2027-01-02
+
+| Step | Status | Notes |
+|------|--------|-------|
+| Research (web search) | COMPLETE | Facts from WebSearch summaries only; no United Cup 2027 results found |
+| Story History Check | COMPLETE | S1-S3 FOLLOW-UP; S4-S5 NEW |
+| Daily Brief / Notes / Analysis | COMPLETE | 5 stories, all T2; bylines Ryan Calloway [S1,S4], Elena Voss [S2,S5], Marcus Cole [S3] |
+| X / FB / Image Concepts | COMPLETE | 5 X posts (all <=280), 5 FB long-form + 5 captions, 10 image concepts |
+| Articles (5) | COMPLETE | ~350-490 words incl. headings, no figure blocks |
+| Fact-Check / Compile / Dashboard / PostPlanner (+TOBI) | COMPLETE | verify-facts ok; 25 dashboard items; both xlsx generated; posting-window warnings (pre-existing) |
+| Publish Dashboard | BLOCKED | content-dashboards push 403 (repo not in session's authorized set) |
+| WordPress Publish | BLOCKED | fanrumor.com:443 blocked by agent proxy 403 — articles NOT in WordPress |
+| Story History | COMPLETE | |
+
+- **Editor flags:** Search summaries only. Berrettini Hong Kong status conflicts (The Standard vs SCMP). Rublev Hong Kong entry unconfirmed. Hong Kong dates (Jan. 3-10) single source. Brisbane ATP start date conflicts (Jan. 3 vs Jan. 4). Kenin ranking No. 189 vs 191 conflict. Gauff AO entry from one WTA report. Zverev world No. 1 per Tennis365 only. No requirements.txt in repo.
+
+---
+
+## Previous Run: 2027-01-01
 
 | Step | Status | Notes |
 |------|--------|-------|

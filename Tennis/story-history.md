@@ -3306,3 +3306,51 @@ Track previously covered stories to avoid repetition and maintain content freshn
 - **Key Facts:** Keys confirmed in December 2026 she will miss the 2027 Australian Open (HIGH - WTA, Flashscore, Inquirer, News Tribune); Keys was the 2025 Australian Open champion (HIGH); Keys was the only top-20 player missing from the entry list (MEDIUM - search summary); No specific reason was announced; Keys said she is working to be back competing soon (MEDIUM)
 - **Follow-Up Opportunities:** Results, draw and entry-list updates
 
+
+## 2027-01-02
+
+### Story 1: Australian Open 2027 Men's Entry List: Zverev Leads, Alcaraz Defends and Sinner Is Absent
+- **Date:** 2027-01-02
+- **Angle:** FOLLOW-UP (Jan 1 S5 Keys and Sinner out of Australian Open) — The men's entry list has Alexander Zverev at No. 1 and Carlos Alcaraz defending his title, with Jannik Sinner missing.
+- **Content Produced:** Article, 1 X Text Post, Facebook Long-Form, Facebook Image Caption, 2 Image Concepts
+- **Tier:** 2
+- **Byline:** Ryan Calloway
+- **Key Facts:** Alexander Zverev leads the men's entry list as world No. 1 (MEDIUM - Tennis365 summary); Defending champion Carlos Alcaraz is second on the list, ranked No. 3, because world No. 2 Jannik Sinner is absent (MEDIUM); Djokovic is entered for a 22nd Australian Open main draw, an Open-era men's record; listed 11th (MEDIUM - Tennis365); Jack Draper, ranked No. 158, has not played since Cincinnati in August; he and Grigor Dimitrov lack direct entry and need a wildcard or qualifying (MEDIUM); 99 of the top 100 men entered (MEDIUM); main draw begins Jan. 17; qualifying begins Jan. 11 (MEDIUM); Entry list is pre-tournament and can change
+- **Follow-Up Opportunities:** Results, draw and entry-list updates
+
+### Story 2: Australian Open 2027 Women's Entry List: Rybakina Defends, Keys Is the Only Top-20 Absence
+- **Date:** 2027-01-02
+- **Angle:** FOLLOW-UP (Jan 1 S5 Keys absent from Australian Open) — Defending champion Elena Rybakina leads a 128-player field, with Mirra Andreeva and Aryna Sabalenka behind her.
+- **Content Produced:** Article, 1 X Text Post, Facebook Long-Form, Facebook Image Caption, 2 Image Concepts
+- **Tier:** 2
+- **Byline:** Elena Voss
+- **Key Facts:** Defending champion Elena Rybakina, ranked No. 1, leads the 128-player field (MEDIUM - WTA); Mirra Andreeva (WTA Finals champion), Aryna Sabalenka (two-time Australian Open champion), Coco Gauff and Jessica Pegula are named alongside (MEDIUM - Gauff named in WTA report only); Madison Keys, 2025 champion, is the only top-20 player absent (MEDIUM); Emma Raducanu and Victoria Mboko are back on the list; Mboko missed the second half of 2026 with a knee injury (MEDIUM - Tennis365); 97 of the top 100 women entered; main draw begins Jan. 17 (MEDIUM)
+- **Follow-Up Opportunities:** Results, draw and entry-list updates
+
+### Story 3: Brisbane International 2027 Preview: A Combined WTA 500 and ATP 250, With Sabalenka Defending
+- **Date:** 2027-01-02
+- **Angle:** FOLLOW-UP (Jan 1 S2 Brisbane field) — The Brisbane International runs Jan. 3-10 at the Queensland Tennis Centre, with eight of the world's top 11 women entered.
+- **Content Produced:** Article, 1 X Text Post, Facebook Long-Form, Facebook Image Caption, 2 Image Concepts
+- **Tier:** 2
+- **Byline:** Marcus Cole
+- **Key Facts:** Brisbane International runs Jan. 3-10, 2027 at the Queensland Tennis Centre (MEDIUM); one ATP-focused preview gives Jan. 4-10 (conflict noted); WTA 500 for women, ATP 250 for men (MEDIUM); WTA singles draw of 48, doubles 16 (MEDIUM); Organisers say eight of the world's top 11 women and four of the top 11 men are entered (MEDIUM); Sabalenka is the reigning champion; named women include Rybakina, Andreeva, Pegula, Muchova (MEDIUM); WTA 500 winner earns 500 points, ATP 250 winner 250 (MEDIUM); Prize money not confirmed; WTA preview total is a placeholder so it is not used; Seedings use rankings of Jan. 11 per one report - unsettled, omitted
+- **Follow-Up Opportunities:** Results, draw and entry-list updates
+
+### Story 4: Hong Kong Tennis Open 2027: Bublik Returns as Defending Champion, With Ruud and Musetti in the Field
+- **Date:** 2027-01-02
+- **Angle:** NEW STORY — The ATP 250 at Victoria Park has a defending champion, a top entrant in Casper Ruud and one open question about Matteo Berrettini.
+- **Content Produced:** Article, 1 X Text Post, Facebook Long-Form, Facebook Image Caption, 2 Image Concepts
+- **Tier:** 2
+- **Byline:** Ryan Calloway
+- **Key Facts:** Defending champion Alexander Bublik returns to Victoria Park for the Bank of China Hong Kong Tennis Open 2027 (MEDIUM - The Standard); Ruud is highest-ranked initial entrant; Musetti has a direct acceptance (MEDIUM - Tennis Tour Calendar); Event is an ATP 250, Jan. 3-10 per a calendar site (MEDIUM - single source); Coleman Wong of Hong Kong is the fourth alternate, entry ranking No. 86 (MEDIUM); Jerry Shang confirmed his participation (MEDIUM - SCMP); Berrettini: The Standard lists him in the lineup, SCMP reports his withdrawal - conflict, attributed; Rublev named on entry-list site but not in The Standard lineup - unconfirmed, flagged
+- **Follow-Up Opportunities:** Results, draw and entry-list updates
+
+### Story 5: Australian Open 2027 Qualifying: Kenin, Stephens and Yastremska Headline, With Draper and Dimitrov on the Men's List
+- **Date:** 2027-01-02
+- **Angle:** NEW STORY — Qualifying begins Jan. 11, and the entry lists include two Grand Slam champions and a former top-five man.
+- **Content Produced:** Article, 1 X Text Post, Facebook Long-Form, Facebook Image Caption, 2 Image Concepts
+- **Tier:** 2
+- **Byline:** Elena Voss
+- **Key Facts:** Entry lists released Dec. 22, 2026 (MEDIUM); Qualifying begins Jan. 11; main draw Jan. 17 (MEDIUM); Dayana Yastremska tops the women's list at No. 103; reached 2024 AO semifinals from qualifying (MEDIUM); Sloane Stephens, 2017 US Open champion, No. 116; 2013 AO semifinalist (MEDIUM); Sofia Kenin, 2020 AO champion, listed No. 189; another outlet says 191 last season - conflict (MEDIUM); Nadia Podoroska, year-end No. 190 (MEDIUM); Grigor Dimitrov and Jack Draper headline the men's list; Nick Kyrgios not on the list (Tennis Majors headline); Draper ranked No. 158, has not played since Cincinnati in August (MEDIUM - Tennis365)
+- **Follow-Up Opportunities:** Results, draw and entry-list updates
+
