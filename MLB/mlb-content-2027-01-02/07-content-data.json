@@ -1,0 +1,389 @@
+{
+  "schema_version": "2.0",
+  "date": "2027-01-02",
+  "compiled_at": "2027-01-02T10:11:18.999496+00:00",
+  "niche": {
+    "brand_name": "Ballpark Banter",
+    "brand_short": "BB",
+    "content_prefix": "mlb-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Nick Kurtz's 48-Game On-Base Streak Ties an Athletics Record",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Nick Kurtz reached base in 48 straight games, tying Mark McGwire's 1996 mark for the longest single-season streak in Athletics history, before it ended May 26, 2026.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Nick Kurtz reached base in 48 straight games in 2026, tying Mark McGwire's 1996 mark for the longest single-season on-base streak in Athletics history.\n\nIt ended May 26 when he went 0 for 4 against Seattle.\n\n#Athletics #MLB",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Athletics",
+            "#MLB"
+          ],
+          "char_count": 223
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Nick Kurtz's 48th straight game reaching base came on a third-inning walk in a 9-2 loss to the Mariners on May 25.\n\nThe next night, the streak ended in a 4-1 loss to Seattle.\n\n#Athletics #MLB",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Athletics",
+            "#MLB"
+          ],
+          "char_count": 191
+        }
+      ],
+      "facebook": {
+        "long_form": "Nick Kurtz came within one game of history for the Athletics in 2026.\n\nKurtz reached base in 48 straight games, tying Mark McGwire's 1996 mark for the longest single-season on-base streak in franchise history. Number 48 came on a third-inning walk in a 9-2 loss to Seattle on May 25. The next night, he went 0 for 4 with three strikeouts in a 4-1 loss to the Mariners, and the streak was over.\n\nMcGwire's longest streak in any span was 62 games across 1995 and 1996.",
+        "image_caption": "48 straight games on base for Nick Kurtz. ⚾",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-nick-kurtz-48-game-on-base-streak.html",
+        "headline": "Nick Kurtz's 48-Game On-Base Streak Ties an Athletics Record",
+        "word_count": 482
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Nick Kurtz's 48-Game On-Base Streak Ties an Athletics Record\n\n#### Image Concept 1 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Empty baseball dugout at dusk with green and gold accents, cinematic, moody light\n**Canva Text Overlay:** \"ON-BASE STREAK\" / \"Kurtz: 48 games\"\n**Suggested Posting:** Story 1, 9:00 AM ET slot\n\n---\n\n#### Image Concept 2 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Clean green and gold gradient background with subtle baseball stitching motif, minimal\n**Canva Text Overlay:** \"TIES MCGWIRE\" / \"A's single-season mark\"\n**Suggested Posting:** Story 1, 10:30 AM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/nick-kurtz-historic-48-game-on-base-streak-ends",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/nick-kurtz-ties-mark-mcgwire-with-48-game-on-base-streak-for-athletics",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "foxsports.com",
+          "url": "https://www.foxsports.com/articles/mlb/athletics-nick-kurtz-goes-0-for-4-as-48game-onbase-streak-ends-ties-mark-mcgwire-for-team-mark",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Reds Walk Seven Straight Pirates, Tying an MLB Record",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "On May 2, 2026, Pittsburgh drew seven consecutive walks in the second inning of a 17-7 win over Cincinnati, tying an MLB record.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "On May 2, the Reds walked seven straight Pirates in the second inning, tying an MLB record.\n\nPittsburgh scored five runs in the inning and won 17-7.\n\n#LetsGoBucs #MLB",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#LetsGoBucs",
+            "#MLB"
+          ],
+          "char_count": 166
+        },
+        {
+          "label": "Post 2-2",
+          "text": "Seven consecutive walks in one inning had happened twice in MLB history before the Pirates did it to the Reds on May 2.\n\nThe last time was 1983, when Atlanta did it to Pittsburgh.\n\n#LetsGoBucs #MLB",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#LetsGoBucs",
+            "#MLB"
+          ],
+          "char_count": 197
+        }
+      ],
+      "facebook": {
+        "long_form": "The Pittsburgh Pirates did not need a hit to start a rally on May 2. They needed patience.\n\nIn the second inning of a 17-7 win over Cincinnati, the Reds walked seven straight Pirates hitters, tying the MLB record for consecutive walks in an inning. Pittsburgh scored five runs in the inning. Starter Mlodzinski struck out 10 in the win.\n\nIt was the third time in MLB history a team has drawn that many consecutive walks in one inning.",
+        "image_caption": "Seven walks in a row. Pirates 17, Reds 7. ⚾",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-pirates-seven-straight-walks-reds.html",
+        "headline": "Reds Walk Seven Straight Pirates, Tying an MLB Record",
+        "word_count": 430
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Reds Walk Seven Straight Pirates, Tying an MLB Record\n\n#### Image Concept 3 (Social — 1080×1350)\n**Story:** 2\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Close-up of a baseball on home plate with a bat resting beside it, stadium lights, dramatic\n**Canva Text Overlay:** \"SEVEN STRAIGHT WALKS\" / \"Pirates tie MLB record\"\n**Suggested Posting:** Story 2, 11:00 AM ET slot\n\n---\n\n#### Image Concept 4 (Social — 1080×1350)\n**Story:** 2\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Black and gold gradient background with subtle baseball stitching motif, minimal\n**Canva Text Overlay:** \"17-7\" / \"Pirates top Reds\"\n**Suggested Posting:** Story 2, 12:30 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "wtop.com",
+          "url": "https://wtop.com/sports/2026/05/the-reds-tie-an-mlb-record-by-walking-seven-straight-pirates-batters-in-the-same-inning/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/reds-walk-seven-consecutive-pirates-batters",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "cbsnews.com",
+          "url": "https://www.cbsnews.com/pittsburgh/news/mlodzinski-pirates-beat-cincinnati-reds-17-7/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Misiorowski Strikes Out 15 on 95 Pitches in a One-Hit Shutout",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "On June 12, 2026, Jacob Misiorowski threw a complete-game one-hitter with 15 strikeouts and no walks on 95 pitches in a 6-0 Brewers win over the Phillies.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3-1",
+          "text": "Jacob Misiorowski struck out 15 on 95 pitches in a one-hit shutout of the Phillies on June 12.\n\nESPN Research: first complete game with 15 strikeouts on fewer than 100 pitches since 2000.\n\n#ThisIsMyCrew #MLB",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#ThisIsMyCrew",
+            "#MLB"
+          ],
+          "char_count": 207
+        },
+        {
+          "label": "Post 3-2",
+          "text": "Jacob Misiorowski's only hit allowed on June 12 was a leadoff single by Kyle Schwarber in the fourth.\n\nHe walked no one and faced the minimum in a 6-0 Brewers win.\n\n#ThisIsMyCrew #MLB",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#ThisIsMyCrew",
+            "#MLB"
+          ],
+          "char_count": 183
+        }
+      ],
+      "facebook": {
+        "long_form": "Jacob Misiorowski gave the Brewers one of the most dominant starts of 2026.\n\nOn June 12, he threw a complete-game one-hitter against the Phillies, striking out 15 without a walk in a 6-0 win. He needed only 95 pitches, 74 of them strikes. The lone hit was a leadoff single by Kyle Schwarber in the fourth inning.\n\nAccording to ESPN Research, it was the first complete game with 15 strikeouts on fewer than 100 pitches since 2000. It was also his first professional complete game.",
+        "image_caption": "15 strikeouts, one hit, zero walks. Jacob Misiorowski. ⚾",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-misiorowski-15-strikeouts-one-hitter-phillies.html",
+        "headline": "Misiorowski Strikes Out 15 on 95 Pitches in a One-Hit Shutout",
+        "word_count": 406
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Misiorowski Strikes Out 15 on 95 Pitches in a One-Hit Shutout\n\n#### Image Concept 5 (Social — 1080×1350)\n**Story:** 3\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Pitcher's mound at night under bright stadium lights with mist rising, cinematic\n**Canva Text Overlay:** \"15 STRIKEOUTS\" / \"Misiorowski's one-hitter\"\n**Suggested Posting:** Story 3, 1:00 PM ET slot\n\n---\n\n#### Image Concept 6 (Social — 1080×1350)\n**Story:** 3\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Navy and gold gradient background with subtle baseball stitching motif, minimal\n**Canva Text Overlay:** \"95 PITCHES\" / \"15 K, 1 hit, 0 walks\"\n**Suggested Posting:** Story 3, 3:00 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "africa.espn.com",
+          "url": "https://africa.espn.com/mlb/story/_/id/49045874/brewers-misiorowski-strikes-15-complete-game-1-hitter",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "foxsports.com",
+          "url": "https://www.foxsports.com/articles/mlb/brewers-misiorowski-throws-1045-mph-pitch-strikes-out-15-in-1hit-60-win-over-phillies",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ksl.com",
+          "url": "https://www.ksl.com/article/51510704/misiorowski-strikes-out-15-in-complete-game-1-hitter-as-brewers-beat-phillies-6-0",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Yamamoto's Perfect Game Bid Ends on a Betts Error",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Yoshinobu Yamamoto retired 45 consecutive batters before a Mookie Betts error with two outs in the eighth ended his perfect-game bid June 13, 2026; Tristan Peters' leadoff homer in the ninth ended the no-hit bid.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Yoshinobu Yamamoto lost his perfect game on June 13 when Mookie Betts made a two-out error in the eighth inning.\n\nHe had retired 45 straight batters at that point.\n\n#Dodgers #MLB",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Dodgers",
+            "#MLB"
+          ],
+          "char_count": 178
+        }
+      ],
+      "facebook": {
+        "long_form": "Yoshinobu Yamamoto came within four outs of a perfect game on June 13.\n\nThe Dodgers right-hander had retired 45 consecutive batters when Mookie Betts made a two-out error on a Chase Meidroth grounder in the eighth inning at Chicago. Tristan Peters then led off the ninth with a home run, ending the no-hit bid. Yamamoto finished with a season-high 109 pitches in a 7-1 Dodgers win.",
+        "image_caption": "Four outs from perfection. Yoshinobu Yamamoto. ⚾",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-yamamoto-perfect-game-bid-45-straight.html",
+        "headline": "Yamamoto's Perfect Game Bid Ends on a Betts Error",
+        "word_count": 395
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Yamamoto's Perfect Game Bid Ends on a Betts Error\n\n#### Image Concept 7 (Social — 1080×1350)\n**Story:** 4\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Lone pitcher on a mound at twilight with stadium lights coming on, blue tones, cinematic\n**Canva Text Overlay:** \"45 STRAIGHT\" / \"Yamamoto's perfect bid\"\n**Suggested Posting:** Story 4, 3:00 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/yoshinobu-yamamoto-loses-perfect-game-in-eighth-no-hitter-in-ninth",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/amp/news/most-consecutive-batters-retired-in-mlb-history.html",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "foxsports.com",
+          "url": "https://www.foxsports.com/articles/mlb/dodgers-yamamoto-loses-nohit-bid-on-peters-leadoff-homer-for-the-white-sox-in-the-9th-inning",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Brewers' 22-0 Win Ties the Modern-Era Record for Biggest Shutout",
+      "tier": 2,
+      "status": "FOLLOW UP",
+      "angle": "Milwaukee beat Seattle 22-0 on Aug. 18, 2026, matching the modern-era mark for the largest shutout win and a franchise record for margin.",
+      "posting_window": "8:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "The Brewers beat the Mariners 22-0 on Aug. 18, matching the modern-era record for the largest shutout win.\n\nIt was a franchise record for margin of victory.\n\n#ThisIsMyCrew #MLB",
+          "posting_time": "8:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#ThisIsMyCrew",
+            "#MLB"
+          ],
+          "char_count": 176
+        }
+      ],
+      "facebook": {
+        "long_form": "The Brewers did not just beat the Mariners on Aug. 18. They buried them.\n\nMilwaukee won 22-0 at American Family Field, matching the modern-era record for the largest shutout win and setting a franchise record for margin of victory. The Brewers also matched their club record for runs scored.\n\nThe game was 1-0 for a good stretch before a five-run fifth inning, capped by a Christian Yelich home run, broke it open.",
+        "image_caption": "22-0. The Brewers made history. ⚾",
+        "posting_time": "8:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-brewers-22-0-mariners-biggest-shutout.html",
+        "headline": "Brewers' 22-0 Win Ties the Modern-Era Record for Biggest Shutout",
+        "word_count": 368
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Brewers' 22-0 Win Ties the Modern-Era Record for Biggest Shutout\n\n#### Image Concept 8 (Social — 1080×1350)\n**Story:** 5\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Scoreboard glowing at night in an empty ballpark with a long row of zeros, cinematic\n**Canva Text Overlay:** \"22-0\" / \"Brewers match modern-era record\"\n**Suggested Posting:** Story 5, 8:00 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "abcnews.com",
+          "url": "https://abcnews.com/Sports/wireStory/brewers-match-baseballs-modern-era-record-biggest-shutout-135760017",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "mlb.com",
+          "url": "https://www.mlb.com/news/brewers-tie-franchise-record-22-runs-in-win-over-mariners",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "thescore.com",
+          "url": "https://thescore.com/mlb/news/3582122",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 8,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

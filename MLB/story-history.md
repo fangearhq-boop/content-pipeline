@@ -1410,6 +1410,43 @@ Each day's stories are appended at the top (newest first).
 
 ---
 
+## Pipeline Run: 2027-01-02
+
+### Story 1: Nick Kurtz's 48-Game On-Base Streak Ties an Athletics Record
+- **Date:** 2027-01-02
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** 48 straight games on base; ties McGwire 1996 single-season A's mark; ended May 26.
+- **Content Produced:** Article (article-01, Ryan Calloway), X posts, FB long-form + caption, image concept(s)
+
+### Story 2: Reds Walk Seven Straight Pirates, Tying an MLB Record
+- **Date:** 2027-01-02
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** May 2 second inning; 17-7 Pirates; third instance in MLB history.
+- **Content Produced:** Article (article-02, Marcus Cole), X posts, FB long-form + caption, image concept(s)
+
+### Story 3: Misiorowski Strikes Out 15 on 95 Pitches in a One-Hit Shutout
+- **Date:** 2027-01-02
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** June 12 vs Phillies; 6-0; first CG with 15 K under 100 pitches since 2000 (ESPN Research).
+- **Content Produced:** Article (article-03, Jake Torres), X posts, FB long-form + caption, image concept(s)
+
+### Story 4: Yamamoto's Perfect Game Bid Ends on a Betts Error
+- **Date:** 2027-01-02
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** June 13 at White Sox; 45 straight retired; Peters HR ended no-hit bid in 9th.
+- **Content Produced:** Article (article-04, Ryan Calloway), X posts, FB long-form + caption, image concept(s)
+
+### Story 5: Brewers' 22-0 Win Ties the Modern-Era Record for Biggest Shutout
+- **Date:** 2027-01-02
+- **Tier:** 2
+- **Classification:** FOLLOW UP
+- **Angle:** Aug 18 vs Mariners; franchise record margin; ties modern-era mark.
+- **Content Produced:** Article (article-05, Marcus Cole), X posts, FB long-form + caption, image concept(s)
+
 ## Pipeline Run: 2026-12-30
 
 ### Story 1: Jacob Misiorowski's Season in Numbers (105.5 mph, 66 pitches at 100+)
