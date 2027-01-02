@@ -1,5 +1,13 @@
 # Ballpark Banter Pipeline Status
 
+## Pipeline Run: 2027-01-02
+- **Date**: 2027-01-02
+- **Steps Completed**: Full pipeline (Steps 1-15) — lockout offseason, no January 2027 on-field news found. 5 stories (Kurtz 48-game on-base streak; Pirates seven straight walks vs Reds; Misiorowski 15 K one-hitter; Yamamoto 45 straight retired/perfect bid; Brewers 22-0 over Mariners). Articles by Ryan Calloway/Marcus Cole/Jake Torres/Ryan Calloway/Marcus Cole. verify-facts, compile (5 stories, 8 tweets, 5 FB, 5 articles), dashboard (28 items), PostPlanner exports (standard + TOBI) done. All tweets under 280.
+- **WordPress**: BLOCKED — fanrumor.com:443 rejected by agent proxy (403, network policy). Articles NOT published as drafts; re-run `publish-to-wordpress.py --niche MLB 2027-01-02 --images --status draft` from an allowed network.
+- **Dashboard Published**: push failed (content-dashboards 403 — known restriction)
+- **Source caveats**: Search summaries only; mlb.com WebFetch blocked (host not allowed). Kurtz 62-game/Williams 84 figures, Yamamoto record framing (45 vs 46), Misiorowski 104.5 mph/first-CG facts, 22-0 record cutoff (1887 vs 1888) and other-22-0 list are MEDIUM. Cubs six-walk inning (May 2024) deliberately excluded as not 2026. Misiorowski June 12 and Brewers 22-0 were touched in earlier runs; treated as new angle / FOLLOW UP.
+- **Git Push**: see commit
+
 ## Pipeline Run: 2027-01-01
 - **Date**: 2027-01-01
 - **Steps Completed**: Full pipeline (Steps 1-15) — lockout offseason, no January 2027 news found. 5 stories (Nationals record 38 blown saves; Misiorowski 66 pitches at 100+ mph; three 30-HR rookies; José Ramírez Guardians games-played record; record 15 debut HRs). Articles by Marcus Cole/Jake Torres/Ryan Calloway/Marcus Cole/Jake Torres. verify-facts, compile (5 stories, 10 tweets, 5 FB, 5 articles), dashboard (30 items), PostPlanner exports (standard + TOBI) done. All tweets under 280.
