@@ -11482,3 +11482,6 @@ Each day's stories are appended at the top (newest first).
 - **Angle:** NEW STORY — MLB/MLBPA final 2026 session Dec 31, no movement; cap proposal $258.2M/$180.2M; up-to-$285K ratification bonus if deal by Feb. 1.
 - **Tier:** 2
 - **Content Produced:** X Text Post (1 post — 6:00 PM CT, 269 chars)
+
+## 2027-01-02 (Saturday — Off day, Lockout Day 32)
+- No stories. Silent day: no verifiable source <24h; no new CBA session since Dec 31. No filler produced.
