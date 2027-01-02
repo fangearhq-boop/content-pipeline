@@ -1,0 +1,428 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-20",
+  "compiled_at": "2026-12-20T12:10:49.229870+00:00",
+  "niche": {
+    "brand_name": "COS Parenting",
+    "brand_short": "COSP",
+    "content_prefix": "parenting-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "MT",
+    "photo_source": "gemini"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Pajama Recall: Preppy Goose Children's Sets Fail the Flammability Standard",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 1",
+          "text": "COS parents, check the pajama drawer: the CPSC lists a Dec. 17 recall of Preppy Goose kids' pajama sets that fail the flammability standard. 🛏️\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 211
+        }
+      ],
+      "facebook": {
+        "long_form": "If you picked up holiday pajamas this season, take a minute to check the tag. 🛏️\n\nThe Consumer Product Safety Commission lists a Dec. 17 recall of Preppy Goose children's pajama sets. The CPSC says the sets fail the flammability standard for children's sleepwear, which creates a burn risk. According to the listing, families can get a refund or a $62 store credit.\n\nThe details on sizes, where the sets were sold, and how to claim the remedy are on the CPSC notice, so please confirm there before you act. Separately, the CPSC has also warned about Mikrdoo children's pajamas sold on Amazon, and Mallimoda pajama sets were recalled for the same type of burn hazard.\n\nMatching family pajamas are a COS tradition for a lot of us. Did you check yours before Christmas Eve? 👀\n\n---",
+        "image_caption": "Preppy Goose children's pajama sets are recalled for failing the sleepwear flammability standard. Check the CPSC notice before Christmas Eve.",
+        "posting_time": "8:00 AM MT"
+      },
+      "article": {
+        "filename": "article-01-preppy-goose-pajama-recall.html",
+        "headline": "Pajama Recall: Preppy Goose Children&#x27;s Sets Fail the Flammability Standard",
+        "word_count": 631
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Preppy Goose Pajama Recall\n\n**Image 1A (X/Twitter — 1200x675)**\nFolded children's pajama sets in soft winter colors stacked on a bed with a holiday garland nearby, warm morning light from a window, calm and careful mood, warm teal and coral palette, clean empty bottom third for text overlay, no text, no logos, no brand markings, photorealistic illustration style\n\n**Image 1B (Facebook — 1200x630)**\nParent's hands checking a clothing tag on a pair of kids' pajamas in a cozy bedroom, soft lamp light, helpful and organized mood, soft teal and gold palette, clean lower third for text overlay, no readable text, no logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Preppy Goose Pajama Recall\n**Confidence:** MEDIUM-HIGH on hazard and remedy (CPSC listing in search results; page not opened); LOW on model, size and sales details (not retrieved, omitted)\n- Preppy Goose children's pajama sets recalled; CPSC notice dated Dec. 17, 2026 (search summary of cpsc.gov listing)\n- Hazard: sets fail the flammability standard for children's sleepwear; risk of burn injury\n- Remedy per summary: refund or $62 store credit; details omitted from copy beyond that, point readers to CPSC notice\n- Related: CPSC warning (not recall) for Mikrdoo children's pajamas sold on Amazon Aug. 2025-May 2026 for $18-$20; company-level remedy not confirmed\n- Related: Mallimoda children's pajama sets recalled for burn hazard, sold on Amazon (CPSC listing); date not confirmed, omitted\n- Units, sizes, retailers and sale dates for Preppy Goose NOT retrieved; copy says to check the notice\n**Sources:**\n- CPSC: Preppy Goose children's pajama sets recall (listed in search results; page not opened) — https://www.cpsc.gov/node/67978 [OFFICIAL]\n- CPSC: Warns Consumers to Stop Using Mikrdoo Children's Pajamas (listed in search results; page not opened) — https://www.cpsc.gov/Warnings/2026/CPSC-Warns-Consumers-to-Stop-Using-Mikrdoo-Childrens-Pajamas-Immediately-Due-to-Risk-of-Serious-Injury-or-Death-from-Burns-Violate-Mandatory-Standard-for-Childrens-Sleepwear [OFFICIAL]\n- CPSC: Mallimoda Children's Pajama Sets Recalled (listed in search results; page not opened) — https://www.cpsc.gov/Recalls/2026/Mallimoda-Childrens-Pajama-Sets-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violates-Mandatory-Standards-for-Childrens-Sleepwear-Sold-on-Amazon-by-Mallimoda [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Preppy Goose children's pajama sets recall (listed in search results; page not opened)",
+          "url": "https://www.cpsc.gov/node/67978",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "Warns Consumers to Stop Using Mikrdoo Children's Pajamas (listed in search results; page not opened)",
+          "url": "https://www.cpsc.gov/Warnings/2026/CPSC-Warns-Consumers-to-Stop-Using-Mikrdoo-Childrens-Pajamas-Immediately-Due-to-Risk-of-Serious-Injury-or-Death-from-Burns-Violate-Mandatory-Standard-for-Childrens-Sleepwear",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "Mallimoda Children's Pajama Sets Recalled (listed in search results; page not opened)",
+          "url": "https://www.cpsc.gov/Recalls/2026/Mallimoda-Childrens-Pajama-Sets-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violates-Mandatory-Standards-for-Childrens-Sleepwear-Sold-on-Amazon-by-Mallimoda",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | results; page not opened)",
+          "url": "https://www.cpsc.gov/node/6",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "Magnet Safety Check: 101,000 Robot Toys Recalled and a Refrigerator Magnet Warning",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 2",
+          "text": "Magnet check, COS families: about 101,282 CHE US magnetic robot toys are recalled because the magnets can separate. Swallowed magnets can cause serious injury. 🧲\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 229
+        }
+      ],
+      "facebook": {
+        "long_form": "Before the toy pile gets any bigger, here's a safety check worth doing. 🧲\n\nThe CPSC announced a recall of about 101,282 CHE US magnetic robot toys. The high-powered magnets can separate when the figures are pulled apart, and a swallowed magnet can cause serious internal injury or death.\n\nOn Dec. 17, the CPSC also issued a warning, not a recall, about Cozycubbyco Yellowfish refrigerator magnets. About 3,150 units are involved, and the company hasn't agreed to a recall. Several other magnet toy sets were recalled earlier this year, so it's worth a look at any loose magnets in the house.\n\nFor the full notices and remedy steps, head to cpsc.gov. Have you done a magnet sweep of the toy bin lately? 👀\n\n---",
+        "image_caption": "About 101,282 CHE US magnetic robot toys are recalled. The CPSC also warned about refrigerator magnets on Dec. 17.",
+        "posting_time": "10:00 AM MT"
+      },
+      "article": {
+        "filename": "article-02-magnetic-robot-toy-recall-magnet-ingestion.html",
+        "headline": "Magnet Safety Check: 101,000 Robot Toys Recalled and a Refrigerator Magnet Warning",
+        "word_count": 651
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Magnet Toy Recall and Warning\n\n**Image 2A (X/Twitter — 1200x675)**\nChild's toy bin with generic colorful building blocks and soft toys on a playroom rug, soft winter window light, careful and helpful mood, warm teal and coral palette, shallow depth of field, clean empty bottom third for text overlay, no text, no logos, no magnets visible, photorealistic illustration style\n\n**Image 2B (Facebook — 1200x630)**\nRefrigerator with a few plain paper drawings held by simple round shapes in a bright family kitchen, warm morning light, organized and calm mood, soft teal and gold palette, clean lower third for text overlay, no readable text, no logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Magnet Toy Recall and Warning\n**Confidence:** MEDIUM-HIGH on recall scope (CPSC URL in results + NBC Montana); MEDIUM on warning details (CPSC summary); remedy contacts omitted\n- CHE US recalled magnetic robot toys, about 101,282 units; CPSC notice dated Nov. 19, 2026 (search summary + NBC Montana)\n- Hazard: high-powered magnets can separate when figures are pulled apart; swallowed magnets can cause serious internal injury or death\n- CPSC warning (not recall) dated Dec. 17, 2026: Cozycubbyco Yellowfish refrigerator magnets, about 3,150 units; company has not agreed to recall\n- Other 2026 magnet-toy recalls appeared (Grtard, Colerinsec, GBYMIUY, PIXLABBY); details not retrieved, brand names only\n- Remedy details for CHE US not retrieved; omitted\n**Sources:**\n- CPSC: CHE US Recalls Magnetic Robot Toys (listed in search results; page not opened) — https://cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys [OFFICIAL]\n- CPSC: Cozycubbyco Yellowfish refrigerator magnets warning (listed in search results; page not opened) — https://www.cpsc.gov/node/67987 [OFFICIAL]\n- NBC Montana: Magnetic robot toys, children's pajamas recalled over safety hazards — https://nbcmontana.com/news/local/magnetic-robot-toys-childrens-pajamas-recalled-over-safety-hazards",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "CHE US Recalls Magnetic Robot Toys (listed in search results; page not opened)",
+          "url": "https://cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "Cozycubbyco Yellowfish refrigerator magnets warning (listed in search results; page not opened)",
+          "url": "https://www.cpsc.gov/node/67987",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | rch results; page not opened)",
+          "url": "https://cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        },
+        {
+          "name": "Magnetic robot toys, children's pajamas recalled over safety hazards",
+          "url": "https://nbcmontana.com/news/local/magnetic-robot-toys-childrens-pajamas-recalled-over-safety-hazards",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "NBC Montana"
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Cheyenne Mountain Zoo Electric Safari: Holiday Hours for Christmas Eve, Christmas Day and New Year's Eve",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Cheyenne Mountain Zoo's Electric Safari is closed Dec. 24 but runs 5-8:30 p.m. on Christmas Day and New Year's Eve. Timed tickets required. ✨\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 209
+        }
+      ],
+      "facebook": {
+        "long_form": "Planning a zoo trip over winter break? ✨\n\nAccording to the Cheyenne Mountain Zoo's alerts page, Electric Safari runs Dec. 2-23 and Dec. 25 through Jan. 1, and it's closed on Christmas Eve. On Dec. 24, the zoo itself is open 9 a.m. to 3 p.m., with last timed tickets at 1 p.m.\n\nOn Christmas Day and New Year's Eve, Electric Safari runs 5 to 8:30 p.m., with early entry at 4 p.m. for members and their paying guests. Advance timed tickets are required for all visitors, though members at the Conservator, Patron and Patron Gold levels don't need to reserve.\n\nThe zoo says to buy tickets only through cmzoo.org, since third-party tickets may be fraudulent or overpriced. Which night is your family planning to go? 🎄\n\n---",
+        "image_caption": "Electric Safari is closed Dec. 24 and runs 5-8:30 p.m. on Christmas Day and New Year's Eve. Timed tickets are required.",
+        "posting_time": "12:00 PM MT"
+      },
+      "article": {
+        "filename": "article-03-cheyenne-mountain-zoo-electric-safari-holiday-hours.html",
+        "headline": "Cheyenne Mountain Zoo Electric Safari: Holiday Hours for Christmas Eve, Christmas Day and New Year&#x27;s Eve",
+        "word_count": 630
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "CMZoo Electric Safari Holiday Hours\n\n**Image 3A (X/Twitter — 1200x675)**\nCheyenne Mountain-style zoo path at dusk lined with glowing lantern shapes and evergreen trees, light snow on the ground, magical and welcoming mood, warm gold and teal palette, no animals in the foreground, clean empty bottom third for text overlay, no text, no logos, illustrated photorealistic style\n\n**Image 3B (Facebook — 1200x630)**\nFamily silhouette walking hand in hand along a softly lit winter path with colorful glowing light displays in the distance, mountains faintly visible, cozy mood, soft teal and gold palette, clean lower third for text overlay, no text, no logos, no real likenesses, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "CMZoo Electric Safari Holiday Hours\n**Confidence:** MEDIUM-HIGH (cmzoo.org alerts page per search summary; page not opened); evening hours on regular nights not retrieved\n- Electric Safari dates Dec. 2-23 and Dec. 25-Jan. 1, 2027 per zoo alerts page (search summary); closed Dec. 24\n- Christmas Eve zoo hours 9 a.m.-3 p.m.; last timed tickets 1 p.m.; last Sky Ride (if open) 2 p.m.; Shrine closes 2 p.m. (last car up 1 p.m.); Electric Safari closed\n- Christmas Day and New Year's Eve: Electric Safari 5-8:30 p.m., early entry 4 p.m. for members and paying guests\n- Advance timed tickets required for all Electric Safari visitors; Conservator, Patron and Patron Gold members don't need to reserve\n- Buy only through cmzoo.org; third-party tickets may be fraudulent or exorbitantly priced\n- Rideshare tickets never sell out (alerts page); single source\n- Prices not retrieved; regular-night evening hours not retrieved; copy says to confirm on cmzoo.org/electric\n**Sources:**\n- Cheyenne Mountain Zoo: Alerts (holiday hours; listed in search results, page not opened) — https://www.cmzoo.org/alerts [OFFICIAL]\n- Cheyenne Mountain Zoo: Electric Safari (listed in search results; page not opened) — https://www.cmzoo.org/events-programs/special-events/electric-safari/ [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Alerts (holiday hours; listed in search results, page not opened)",
+          "url": "https://www.cmzoo.org/alerts",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Cheyenne Mountain Zoo"
+        },
+        {
+          "name": "Electric Safari (listed in search results; page not opened)",
+          "url": "https://www.cmzoo.org/events-programs/special-events/electric-safari/",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Cheyenne Mountain Zoo"
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "D11 and D20 School Notes: Preliminary Ratings, Bond Committee Deadline and Underused Schools",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "D11 and D20 school notes: preliminary 2025-26 state results show D20 keeping accreditation with distinction, and D11 bond oversight applications closed Dec. 18. 🏫\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 230
+        }
+      ],
+      "facebook": {
+        "long_form": "A few school notes for COS families as winter break begins. 🏫\n\nPreliminary state results for 2025-26, as reported, show Academy District 20 maintaining its accreditation-with-distinction ranking and D11 high schools receiving the highest-performing ranks. Those are preliminary numbers, so keep an eye out for the final ratings.\n\nD11 also took applications for a new Citizens' Bond Oversight Committee through Dec. 18. The Board of Education will review them, with appointments expected in late January 2027. And a KRDO report from November said eleven D11 schools meet the state's criteria for being underused, but the district says it has increased enrollment and isn't closing schools.\n\nWhich school update are you watching most closely this spring? 👀\n\n---",
+        "image_caption": "D11 and D20 school notes: preliminary ratings, a bond committee deadline that has passed, and a KRDO report on school capacity.",
+        "posting_time": "3:00 PM MT"
+      },
+      "article": {
+        "filename": "article-04-d11-d20-preliminary-ratings-bond-committee-update.html",
+        "headline": "D11 and D20 School Notes: Preliminary Ratings, Bond Committee Deadline and Underused Schools",
+        "word_count": 614
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "D11 and D20 School Notes\n\n**Image 4A (X/Twitter — 1200x675)**\nElementary school building exterior in Colorado winter with a light dusting of snow and mountains in the distance, empty front walkway, hopeful and calm mood, warm teal and coral palette, clean empty bottom third for text overlay, no text, no logos, no signage, photorealistic illustration style\n\n**Image 4B (Facebook — 1200x630)**\nStack of colorful kids' backpacks and a notebook on a bench inside a bright school hallway, soft natural light, organized and warm mood, soft teal and gold palette, clean lower third for text overlay, no readable text, no logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "D11 and D20 School Notes\n**Confidence:** MEDIUM (search summaries of Gazette, KRDO and a D11 notice; pages not opened); free-meals item single-source\n- Preliminary state results for 2025-26: all D11 high schools receive highest-performing ranks (search summary of Gazette report) (MEDIUM)\n- Academy District 20 maintained accreditation-with-distinction ranking per preliminary state results (MEDIUM)\n- D20 undergoing districtwide upgrades funded by bonds passed by local taxpayers (MEDIUM)\n- D11 Citizens' Bond Oversight Committee applications opened Dec. 4 and were due 5 p.m. Friday Dec. 18, 2026; Board of Education to review; appointments expected late January 2027 (D11 notice via search summary) (MEDIUM-HIGH)\n- KRDO (Nov. 19): eleven D11 schools meet state criteria for being underused; district has increased enrollment and is not closing schools (MEDIUM)\n- D11 free lunch and breakfast (where served) for all students in 2026-27 (single search summary; attributed, confirm with D11) (MEDIUM-LOW)\n- No December 2026 D49 news found; D49 Feb. 2026 teaching cuts excluded as stale\n**Sources:**\n- Colorado Springs Gazette: Preliminary results show Colorado Springs' watchlist schools, districts improving (listed in search results; page not opened) — https://gazette.com/?p=2046621\n- KRDO: D11 enrollment, school capacity (Nov. 19; listed in search results; page not opened) — https://krdo.com/news/2026/11/19/d11-enrollment-school-capacity/\n- Colorado Springs SD 11 notices (listed in search results; page not opened) — https://flashalert.net/id/CSD11",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Preliminary results show Colorado Springs' watchlist schools, districts improving (listed in search results; page not opened)",
+          "url": "https://gazette.com/?p=2046621",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "Colorado Springs Gazette"
+        },
+        {
+          "name": "D11 enrollment, school capacity (Nov. 19; listed in search results; page not opened)",
+          "url": "https://krdo.com/news/2026/11/19/d11-enrollment-school-capacity/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "KRDO"
+        },
+        {
+          "name": "Colorado Springs SD 11 notices (listed in search results; page not opened)",
+          "url": "https://flashalert.net/id/CSD11",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ]
+        },
+        {
+          "name": "| MEDIUM | School District | d11 | ned)",
+          "url": "https://krdo.com/news/2026/11/19/d11-enrollment-",
+          "official": false,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "Before You Wrap It: A Five-Minute Recall Check for Holiday Gifts",
+      "tier": 0,
+      "status": "",
+      "angle": "",
+      "posting_window": "",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Five-minute gift check before you wrap: search the brand at cpsc.gov/Recalls, look for small parts, keep the receipt. 🎁\n\n[URL]\n\n#COSParenting #ColoradoSprings #COSKids #PikesPeakParenting",
+          "posting_time": "",
+          "tweet_type": "",
+          "hashtags": [
+            "#COSParenting",
+            "#ColoradoSprings",
+            "#COSKids",
+            "#PikesPeakParenting"
+          ],
+          "char_count": 187
+        }
+      ],
+      "facebook": {
+        "long_form": "Here's a five-minute routine that can save you a return trip after the holidays. 🎁\n\nBefore you wrap a gift for a child, search the brand and product name at cpsc.gov/Recalls. Look at the packaging for small or detachable parts, strong magnets, or sleepwear labels, and keep the receipt in case you need a refund.\n\nRecent CPSC notices show why it matters: children's pajama sets that fail the flammability standard, magnetic robot toys, and board books with parts that can detach. Used and hand-me-down items are worth the same check.\n\nWhat's your best tip for keeping track of gifts? ✨\n\n---",
+        "image_caption": "A five-minute recall check before you wrap: search the brand at cpsc.gov/Recalls, check for small parts, keep the receipt.",
+        "posting_time": "5:00 PM MT"
+      },
+      "article": {
+        "filename": "article-05-check-recalls-before-you-wrap-holiday-gifts.html",
+        "headline": "Before You Wrap It: A Five-Minute Recall Check for Holiday Gifts",
+        "word_count": 606
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Recall Check Before You Wrap\n\n**Image 5A (X/Twitter — 1200x675)**\nCozy living room scene with wrapped gifts, a laptop showing a blurred generic webpage, and a mug on a coffee table, soft warm lamp light, helpful and organized mood, warm teal and coral palette, clean empty bottom third for text overlay, no readable text, no logos, photorealistic illustration style\n\n**Image 5B (Facebook — 1200x630)**\nWrapping station with paper rolls, ribbon and scissors on a wooden table, a parent's hands holding a small gift box, warm winter light, calm and cheerful mood, soft teal and gold palette, clean lower third for text overlay, no text, no logos, realistic illustration style\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": {
+        "facts": "Recall Check Before You Wrap\n**Confidence:** MEDIUM-HIGH (advice piece; references only recalls already sourced in this run and prior days)\n- Evergreen advice; relies on CPSC listing recalls at cpsc.gov/Recalls\n- References today's notices: Preppy Goose pajama recall (Dec. 17), CHE US magnetic robot toys (Nov. 19, ~101,282 units), Cozycubbyco warning (Dec. 17, ~3,150 units)\n- References Dec. 19 coverage: 'I Spy a Fly' board book recall (about 17,200 copies) and Youth helmet recall\n- No new factual claims beyond those; advice is general\n**Sources:**\n- CPSC: Recalls listing (listed in search results; page not opened) — https://www.cpsc.gov/Recalls [OFFICIAL]\n- CPSC: Preppy Goose children's pajama sets recall (listed in search results; page not opened) — https://www.cpsc.gov/node/67978 [OFFICIAL]",
+        "sources": ""
+      },
+      "sources": [
+        {
+          "name": "Recalls listing (listed in search results; page not opened)",
+          "url": "https://www.cpsc.gov/Recalls",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "Preppy Goose children's pajama sets recall (listed in search results; page not opened)",
+          "url": "https://www.cpsc.gov/node/67978",
+          "official": true,
+          "found_in": [
+            "01-research-notes.md",
+            "00-daily-brief.md"
+          ],
+          "publisher": "CPSC"
+        },
+        {
+          "name": "| LOW | Organization | cpsc | results; page not opened)",
+          "url": "https://www.cpsc.gov/Recall",
+          "official": true,
+          "found_in": [
+            "06-fact-check-log.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 5,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Story 1: No posting window specified",
+      "Story 2: No posting window specified",
+      "Story 3: No posting window specified",
+      "Story 4: No posting window specified",
+      "Story 5: No posting window specified"
+    ],
+    "missing_files": []
+  }
+}
