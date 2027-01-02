@@ -1,0 +1,346 @@
+{
+  "schema_version": "2.0",
+  "date": "2027-01-02",
+  "compiled_at": "2027-01-02T10:08:09.039040+00:00",
+  "niche": {
+    "brand_name": "I Love Softball",
+    "brand_short": "ILS",
+    "content_prefix": "softball-content",
+    "platforms": [
+      "x_twitter",
+      "facebook"
+    ],
+    "timezone": "ET",
+    "photo_source": "imagn"
+  },
+  "schedule": [],
+  "stories": [
+    {
+      "story_num": 1,
+      "title": "Michelle Gascoigne Takes Over at Colorado State",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Colorado State announced June 8, 2026 that Northwestern pitching coach Michelle Gascoigne is the program's 13th head coach.",
+      "posting_window": "9:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 1-1",
+          "text": "Colorado State named Michelle Gascoigne its 13th head softball coach on June 8.\n\nShe spent the previous 11 seasons as Northwestern's pitching coach and pitched on Oklahoma's 2013 WCWS title team.\n\n#CSURams #SoftballTwitter",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#CSURams",
+            "#SoftballTwitter"
+          ],
+          "char_count": 222
+        },
+        {
+          "label": "Post 1-2",
+          "text": "Michelle Gascoigne's Colorado State staff took shape June 17: Tony Smith and Jake Long joined as assistants, and Taylor Gilmore stays on.\n\nHer first season leading the Rams is 2027.\n\n#CSURams #SoftballTwitter",
+          "posting_time": "9:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#CSURams",
+            "#SoftballTwitter"
+          ],
+          "char_count": 208
+        }
+      ],
+      "facebook": {
+        "long_form": "Colorado State has its next head softball coach, and she knows pitching.\n\nOn June 8, Director of Athletics John Weber announced Michelle Gascoigne as the program's 13th head coach. She spent the previous 11 seasons as Northwestern's pitching coach, and as a player she pitched at Oklahoma on the 2013 Women's College World Series title team.\n\nShe replaces Jen Fisher, who retired in May after 16 seasons. On June 17, Gascoigne added Tony Smith and Jake Long to her staff.",
+        "image_caption": "Michelle Gascoigne is the new head coach at Colorado State. 🥎",
+        "posting_time": "9:00 AM ET"
+      },
+      "article": {
+        "filename": "article-01-michelle-gascoigne-colorado-state-head-coach.html",
+        "headline": "Michelle Gascoigne Takes Over at Colorado State",
+        "word_count": 414
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Michelle Gascoigne Takes Over at Colorado State\n\n#### Image Concept 1 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Wide softball field at dawn with green and gold tones in the sky, cinematic\n**Canva Text Overlay:** \"NEW HEAD COACH\" / \"Michelle Gascoigne to Colorado State\"\n**Suggested Posting:** Story 1, 9:00 AM ET slot\n\n---\n\n#### Image Concept 2 (Social — 1080×1350)\n**Story:** 1\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Clean dark green and gold gradient background with subtle softball stitching motif, minimal\n**Canva Text Overlay:** \"COLORADO STATE SOFTBALL\" / \"Gascoigne named 13th head coach\"\n**Suggested Posting:** Story 1, 11:00 AM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "csurams.com",
+          "url": "https://csurams.com/news/2026/6/8/colorado-state-hires-michelle-gascoigne-as-softball-coach",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "csurams.com",
+          "url": "https://csurams.com/news/2026/6/17/colorado-state-softball-announces-additions-to-coaching-staff",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 2,
+      "title": "UC Davis Promotes Amy Klyse After Erin Thorpe Retires",
+      "tier": 1,
+      "status": "NEW STORY",
+      "angle": "Erin Thorpe retired in June after 12 seasons; UC Davis named longtime assistant Amy Klyse head coach Aug. 12 as the Aggies prepare to enter the Mountain West.",
+      "posting_window": "11:00 AM ET",
+      "x_posts": [
+        {
+          "label": "Post 2-1",
+          "text": "Erin Thorpe announced her retirement as UC Davis softball coach in June after 12 seasons.\n\nShe finished with 273 wins, second-most in program history.\n\n#UCDavis #SoftballTwitter",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#UCDavis",
+            "#SoftballTwitter"
+          ],
+          "char_count": 177
+        },
+        {
+          "label": "Post 2-2",
+          "text": "UC Davis named Amy Klyse its head softball coach on Aug. 12.\n\nShe spent the past 10 seasons as an Aggies assistant and previously was a head coach at South Dakota.\n\n#UCDavis #SoftballTwitter",
+          "posting_time": "11:00 AM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#UCDavis",
+            "#SoftballTwitter"
+          ],
+          "char_count": 190
+        }
+      ],
+      "facebook": {
+        "long_form": "UC Davis stayed in the family for its next softball coach.\n\nErin Thorpe announced her retirement in June after 12 seasons leading the Aggies. She finished with 273 wins, the second-most in program history.\n\nOn Aug. 12, UC Davis named Amy Klyse head coach. A Sacramento native, Klyse spent the past 10 seasons as an Aggies assistant and previously was a head coach at South Dakota. The 2027 season is UC Davis's first in the Mountain West.",
+        "image_caption": "Amy Klyse is the new head softball coach at UC Davis. 🥎",
+        "posting_time": "11:00 AM ET"
+      },
+      "article": {
+        "filename": "article-02-uc-davis-amy-klyse-head-coach-thorpe-retires.html",
+        "headline": "UC Davis Promotes Amy Klyse After Erin Thorpe Retires",
+        "word_count": 350
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "UC Davis Promotes Amy Klyse After Erin Thorpe Retires\n\n#### Image Concept 3 (Social — 1080×1350)\n**Story:** 2\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Softball dugout bench with bats and helmets in warm afternoon light, shallow depth of field\n**Canva Text Overlay:** \"NEW HEAD COACH\" / \"Amy Klyse leads UC Davis\"\n**Suggested Posting:** Story 2, 11:00 AM ET slot\n\n---\n\n#### Image Concept 4 (Social — 1080×1350)\n**Story:** 2\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Navy and gold gradient background with subtle softball stitching motif, minimal\n**Canva Text Overlay:** \"THANK YOU, COACH THORPE\" / \"12 seasons, 273 wins\"\n**Suggested Posting:** Story 2, 3:00 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "ucdavisaggies.com",
+          "url": "https://ucdavisaggies.com/news/2026/8/12/uc-davis-names-amy-klyse-head-softball-coach.aspx",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "ucdavisaggies.com",
+          "url": "https://ucdavisaggies.com/news/2026/6/12/uc-davis-softball-head-coach-erin-thorpe-announces-retirement.aspx",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 3,
+      "title": "Nebraska's Rhonda Revelle Extended Through 2031",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Nebraska announced July 8, 2026 that Rhonda Revelle's contract now runs through 2031 and that the 2027 staff is finalized after Lori Sippel's retirement.",
+      "posting_window": "1:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 3",
+          "text": "Nebraska extended Rhonda Revelle's contract through 2031, the school announced July 8.\n\nRevelle is the winningest coach in Huskers athletics history at 1,222-688 (.640).\n\n#Huskers #SoftballTwitter",
+          "posting_time": "1:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Huskers",
+            "#SoftballTwitter"
+          ],
+          "char_count": 196
+        }
+      ],
+      "facebook": {
+        "long_form": "Nebraska is betting on its longtime leader.\n\nOn July 8, the Huskers announced Rhonda Revelle's contract now runs through 2031. Revelle's career record is 1,222-688 (.640), and she is the winningest coach in Nebraska athletics history.\n\nThe announcement also finalized the 2027 coaching staff after assistant Lori Sippel retired. Revelle will take on a larger role with the pitchers.",
+        "image_caption": "Rhonda Revelle's Husker contract now runs through 2031. 🥎",
+        "posting_time": "1:00 PM ET"
+      },
+      "article": {
+        "filename": "article-03-nebraska-rhonda-revelle-extension-2031.html",
+        "headline": "Nebraska's Rhonda Revelle Extended Through 2031",
+        "word_count": 322
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Nebraska's Rhonda Revelle Extended Through 2031\n\n#### Image Concept 5 (Social — 1080×1350)\n**Story:** 3\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Softball field with red clay infield under stadium lights at twilight, cinematic\n**Canva Text Overlay:** \"CONTRACT EXTENSION\" / \"Rhonda Revelle through 2031\"\n**Suggested Posting:** Story 3, 1:00 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "huskers.com",
+          "url": "https://huskers.com/news/2026/07/08/revelle-extended-through-2031-huskers-finalize-coaching-staff",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "wowt.com",
+          "url": "https://www.wowt.com/2026/07/08/nebraska-softball-head-coach-signs-contract-extension/",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 4,
+      "title": "Gretta Melsted Builds Her Minnesota Staff",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "Minnesota named Gretta Melsted head coach May 21, 2026 after 20 seasons at Augustana, then announced Kelsey Thompson, Nat Wagner and Nicole Newman on June 9.",
+      "posting_window": "3:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 4",
+          "text": "Gretta Melsted was named Minnesota softball coach after 20 seasons at Augustana.\n\nHer June 9 staff: Kelsey Thompson (associate head coach), Nat Wagner and Nicole Newman.\n\n#Gophers #SoftballTwitter",
+          "posting_time": "3:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#Gophers",
+            "#SoftballTwitter"
+          ],
+          "char_count": 196
+        }
+      ],
+      "facebook": {
+        "long_form": "Minnesota's new softball coach has brought in a staff with Augustana ties.\n\nGretta Melsted was named head coach May 21 after 20 seasons leading Augustana. On June 9, she announced Kelsey Thompson as associate head coach, plus assistants Nat Wagner and Nicole Newman. Thompson spent eight seasons on the Augustana staff, Wagner was head coach at Minnesota Duluth for the past two seasons, and Newman worked with pitchers at Florida Atlantic.\n\nThe Gophers also announced five transfers for 2027 on Aug. 27.",
+        "image_caption": "Gretta Melsted's Minnesota staff is set for 2027. 🥎",
+        "posting_time": "3:00 PM ET"
+      },
+      "article": {
+        "filename": "article-04-gretta-melsted-minnesota-softball-staff.html",
+        "headline": "Gretta Melsted Builds Her Minnesota Staff",
+        "word_count": 329
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "Gretta Melsted Builds Her Minnesota Staff\n\n#### Image Concept 6 (Social — 1080×1350)\n**Story:** 4\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Softball bats and helmets lined up in a dugout with maroon and gold accents, warm light\n**Canva Text Overlay:** \"NEW STAFF\" / \"Melsted's Gophers\"\n**Suggested Posting:** Story 4, 3:00 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "gophersports.com",
+          "url": "https://gophersports.com/news/2026/5/21/melsted-named-head-softball-coach",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gophersports.com",
+          "url": "https://gophersports.com/news/2026/6/9/melsted-unveils-2027-softball-coaching-staff",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "gophersports.com",
+          "url": "https://gophersports.com/news/2026/8/27/softball-gophers-add-five-transfers-to-2027-roster",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    },
+    {
+      "story_num": 5,
+      "title": "New Head Coaches to Watch as the 2027 Softball Season Nears",
+      "tier": 2,
+      "status": "NEW STORY",
+      "angle": "A roundup of first-year head coaches: DJ Gasso (Tulsa), Michelle Gascoigne (Colorado State), Gretta Melsted (Minnesota), Kristen Zaleski (Utah State) and Amy Klyse (UC Davis).",
+      "posting_window": "8:00 PM ET",
+      "x_posts": [
+        {
+          "label": "Post 5",
+          "text": "Five new head coaches to watch in 2027: DJ Gasso (Tulsa), Michelle Gascoigne (Colorado State), Gretta Melsted (Minnesota), Kristen Zaleski (Utah State) and Amy Klyse (UC Davis).\n\n#SoftballTwitter #NCAASoftball",
+          "posting_time": "8:00 PM ET",
+          "tweet_type": "",
+          "hashtags": [
+            "#SoftballTwitter",
+            "#NCAASoftball"
+          ],
+          "char_count": 209
+        }
+      ],
+      "facebook": {
+        "long_form": "The 2026 coaching carousel is done, and several programs open 2027 with new leaders.\n\nDJ Gasso took over at Tulsa on June 5. Michelle Gascoigne was named Colorado State's head coach June 8. Gretta Melsted was hired at Minnesota on May 21, Amy Klyse was promoted at UC Davis on Aug. 12, and Kristen Zaleski was hired at Utah State for 2027.\n\nWhich first-year coach are you watching?",
+        "image_caption": "Five new head coaches, five new beginnings for 2027. 🥎",
+        "posting_time": "8:00 PM ET"
+      },
+      "article": {
+        "filename": "article-05-new-head-coaches-to-watch-2027-softball.html",
+        "headline": "New Head Coaches to Watch as the 2027 Softball Season Nears",
+        "word_count": 325
+      },
+      "image_concepts": [
+        {
+          "label": "Image",
+          "raw": "New Head Coaches to Watch as the 2027 Softball Season Nears\n\n#### Image Concept 7 (Social — 1080×1350)\n**Story:** 5\n**Type:** Gemini AI\n**Mode:** base_only\n**Prompt:** Softball on home plate with stadium lights glowing in the background, cinematic\n**Canva Text Overlay:** \"NEW FACES\" / \"5 first-year coaches to watch in 2027\"\n**Suggested Posting:** Story 5, 8:00 PM ET slot\n\n---"
+        }
+      ],
+      "fact_check": null,
+      "research": null,
+      "sources": [
+        {
+          "name": "si.com",
+          "url": "https://www.si.com/onsi/softball/news/2026-ncaa-softball-coaching-carousel-all-the-latest-hires-firings-and-openings",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        },
+        {
+          "name": "si.com",
+          "url": "https://www.si.com/onsi/softball/college/utah-state-hires-two-time-national-champion-to-lead-softball-program-2026-kristen-zaleski",
+          "official": false,
+          "found_in": [
+            "01-research-notes.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "pipeline_stats": {
+    "total_stories": 5,
+    "x_posts_count": 7,
+    "facebook_posts_count": 5,
+    "articles_count": 5,
+    "image_concepts_count": 5
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "missing_files": []
+  }
+}

@@ -3,6 +3,43 @@ _This file tracks every story covered, the angle used, content produced, and fol
 
 ---
 
+## Pipeline Run: 2027-01-02
+
+### Story 1: Michelle Gascoigne Takes Over at Colorado State
+- **Date:** 2027-01-02
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Colorado State named Gascoigne 13th head coach June 8, 2026; 11 seasons Northwestern pitching coach; staff June 17.
+- **Content Produced:** Article (article-01, Sarah Mitchell), X posts, FB long-form + caption, image concept(s)
+
+### Story 2: UC Davis Promotes Amy Klyse After Erin Thorpe Retires
+- **Date:** 2027-01-02
+- **Tier:** 1
+- **Classification:** NEW STORY
+- **Angle:** Thorpe retired June 2026 (12 seasons, 273 wins); Klyse named Aug 12; Mountain West entry 2027.
+- **Content Produced:** Article (article-02, Emily Rawlings), X posts, FB long-form + caption, image concept(s)
+
+### Story 3: Nebraska's Rhonda Revelle Extended Through 2031
+- **Date:** 2027-01-02
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Extension through 2031 announced July 8, 2026; Sippel retired; 1,222-688 career.
+- **Content Produced:** Article (article-03, Jordan Reeves), X posts, FB long-form + caption, image concept(s)
+
+### Story 4: Gretta Melsted Builds Her Minnesota Staff
+- **Date:** 2027-01-02
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Melsted named May 21 after 20 seasons at Augustana; staff June 9 (Thompson, Wagner, Newman).
+- **Content Produced:** Article (article-04, Sarah Mitchell), X posts, FB long-form + caption, image concept(s)
+
+### Story 5: New Head Coaches to Watch as the 2027 Softball Season Nears
+- **Date:** 2027-01-02
+- **Tier:** 2
+- **Classification:** NEW STORY
+- **Angle:** Roundup: Gasso, Gascoigne, Melsted, Zaleski, Klyse.
+- **Content Produced:** Article (article-05, Emily Rawlings), X posts, FB long-form + caption, image concept(s)
+
 ## Pipeline Run: 2027-01-01
 
 ### Story 1: DJ Gasso Takes the Reins at Tulsa
